@@ -212,6 +212,21 @@ function renderSubject(subject, partSlug) {
 // ---- exercises / quiz (interactive assignment bank) -------------------------
 let QUIZ = null;
 
+// Math-aware inline renderer: superscripts (x^{0.5}, Y^2), subscripts (p_x, Q_1),
+// **bold**, `code`. Escapes HTML first, then injects <sup>/<sub> tags.
+function mathInline(s) {
+  s = esc(String(s == null ? '' : s));
+  s = s.replace(/\^\{([^}]*)\}/g, '<sup>$1</sup>').replace(/\^(-?[0-9A-Za-z.]+)/g, '<sup>$1</sup>');
+  s = s.replace(/_\{([^}]*)\}/g, '<sub>$1</sub>').replace(/_([0-9A-Za-z]+)/g, '<sub>$1</sub>');
+  s = s.replace(/`([^`]+)`/g, '<code>$1</code>');
+  s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  return s;
+}
+function mathBlock(s) {
+  return String(s == null ? '' : s).trim().split(/\n{2,}/)
+    .map((p) => `<p>${mathInline(p).replace(/\n/g, '<br>')}</p>`).join('');
+}
+
 async function renderQuiz(subject, quizRef) {
   app.innerHTML = '<div class="loading">Loading exercises…</div>';
   let data;
@@ -248,7 +263,7 @@ function drawQuiz() {
       <a class="backbtn" href="${backHref}">← Back</a>
       <div class="crumbs"><a href="#/">Subjects</a> &nbsp;›&nbsp; <a href="${backHref}">${esc(subject.name)}</a> &nbsp;›&nbsp; <span>Exercises</span></div>
       <h1 class="fc-title">${esc(data.title || ref.title || 'Exercises')}</h1>
-      ${data.intro ? `<div class="fc-sub">${mdInline(data.intro)}</div>` : ''}
+      ${data.intro ? `<div class="fc-sub">${mathInline(data.intro)}</div>` : ''}
     </div>`;
 
   let body;
@@ -274,15 +289,15 @@ function drawQuiz() {
       const mark = QUIZ.revealed
         ? (o.correct ? '<span class="quiz-mark ok">✓</span>' : (i === QUIZ.picked ? '<span class="quiz-mark no">✗</span>' : '<span class="quiz-mark"></span>'))
         : '<span class="quiz-mark"></span>';
-      return `<button class="${cls}" data-opt="${i}" ${QUIZ.revealed ? 'disabled' : ''}>${mark}<span class="quiz-opt-text">${mdInline(o.text)}</span></button>`;
+      return `<button class="${cls}" data-opt="${i}" ${QUIZ.revealed ? 'disabled' : ''}>${mark}<span class="quiz-opt-text">${mathInline(o.text)}</span></button>`;
     }).join('');
     body = `
       <div class="fc-progress"><div class="fc-progress-bar" style="width:${pct}%"></div></div>
       <div class="fc-count">Question ${QUIZ.pos + 1} / ${total} &nbsp;·&nbsp; ${QUIZ.score} correct${tl ? ` &nbsp;·&nbsp; <span class="quiz-topic">${esc(tl)}</span>` : ''}</div>
       <div class="quiz-card">
-        <div class="quiz-prompt">${mdBlock(q.prompt)}</div>
+        <div class="quiz-prompt">${mathBlock(q.prompt)}</div>
         <div class="quiz-opts">${opts}</div>
-        ${QUIZ.revealed && q.explanation ? `<div class="quiz-expl"><strong>Solution.</strong> ${mdBlock(q.explanation)}</div>` : ''}
+        ${QUIZ.revealed && q.explanation ? `<div class="quiz-expl"><strong>Solution.</strong> ${mathBlock(q.explanation)}</div>` : ''}
       </div>
       <div class="fc-controls">
         <button class="btn btn-ghost" id="qz-prev" ${QUIZ.pos === 0 ? 'disabled' : ''}>← Prev</button>
