@@ -21,6 +21,7 @@
 - **[Lecture 10: Monopoly (Chapter 9)](#lecture-10-micro)** — [why monopolies exist](#micro10-why) · [the monopolist as price-maker](#micro10-pricemaker) · [★ deriving the MR curve](#micro10-mr) · [★ profit maximisation (MR = MC)](#micro10-profitmax) · [★ worked example](#micro10-example) · [deadweight loss & regulation](#micro10-dwl) · [★ market power & elasticity (Lerner index)](#micro10-power) · [why MR hits zero at the midpoint](#micro10-midpoint) · [formula sheet](#micro10-formulas) · [★ Fun facts](#ff-micro10)
 - **[Lecture 11: Price Discrimination (Chapter 12)](#lecture-11-micro)** — [why price-discriminate?](#micro11-why) · [★ the three conditions](#micro11-conditions) · [resale & arbitrage](#micro11-arbitrage) · [★ first-degree: perfect PD](#micro11-first) · [second-degree: quantity](#micro11-second) · [third-degree: group pricing](#micro11-third) · [two-part pricing · tie-in · bundling](#micro11-other) · [key terms](#micro11-terms) · [★ Fun facts](#ff-micro11)
 - **[Lecture 12: Game Theory (Chapter 11.1)](#lecture-12-micro)** — [strategic interaction & definitions](#micro12-intro) · [★ dominance & iterated elimination](#micro12-dominance) · [★ Nash equilibrium](#micro12-nash) · [★ three canonical games](#micro12-games) · [★ mixed strategies & expected value](#micro12-mixed) · [the Ronaldo penalty example](#micro12-ronaldo) · [game theory as a model](#micro12-model) · [★ auction theory](#micro12-auctions) · [key terms](#micro12-terms) · [★ Fun facts](#ff-micro12)
+- **[★ Exam-Style Practice Problems (with full solutions)](#exam-practice)** — [P1 consumer choice](#prac-p1) · [P2 markets, taxes & externalities](#prac-p2) · [P3 perfect competition (SR & LR)](#prac-p3) · [P4 monopoly](#prac-p4) · [P5 price discrimination](#prac-p5) · [P6 game theory & risk](#prac-p6) · [★ worked solutions](#prac-solutions)
 
 ---
 
@@ -2396,5 +2397,145 @@ Ronaldo (a proud left-footer) loves scoring, and **loves scoring to the left eve
 - **Penalty kicks have no pure equilibrium.** If you always shot the same way, the keeper would always guess it — so the equilibrium is to **randomise**, exactly as real kickers and keepers do.
 - **In a second-price auction, honesty is optimal.** Bid your true value: you win only when it's worth it, and you pay just the runner-up's bid — which is why eBay-style and English auctions reward telling the truth.
 - **The winner's curse.** Win a common-value auction and you should worry: winning means you probably **overbid**, because the biggest optimist takes the prize. The cure is to bid as if you'll win — and shade down.
+
+---
+
+<a id="exam-practice"></a>
+# ★ Exam-Style Practice Problems (with full solutions)
+
+> **Original** problems written in the style of the recent Applied Micro sit-in exams (three ~4-hour questions, each with parts A–E, heavily numerical). Covers the whole calculation toolkit: consumer optimisation, competitive firms (SR & LR), taxes/subsidies & externalities, monopoly, price discrimination, game theory & risk. **Try each problem first — the full worked solutions are in [§ Solutions](#prac-solutions) below.** *(Numbers are invented; the format mirrors the exams.)*
+
+---
+
+<a id="prac-p1"></a>
+## Problem 1 — Consumer choice
+
+Unless stated, income **I = 120**, prices **pₓ = 2, p_y = 3.**
+
+**A.** Nora's utility is **U(x,y) = x^{0.4}·y^{0.6}**. Derive her **MRS**, then find her optimal bundle (x\*, y\*).
+**B.** The government wants to move Nora to exactly **x\* = 30, y\* = 10** (same income I = 120) by **changing the two prices**. Find prices pₓ, p_y that make that bundle her optimum.
+**C.** Oliver has **U(x,y) = 2x + y** (same I, pₓ = 2, p_y = 3). Find his optimal bundle. Explain using the "utility-per-krone" logic.
+**D.** Petra has **U(x,y) = min{x, 2y}** (same I, prices). Find her optimal bundle and her utility.
+**E.** For **U = x^{0.5}·y^{0.5}**, derive **MUₓ**. Compute MUₓ at (x = 16, y = 1) and at (x = 4, y = 1). Explain why they differ.
+
+---
+
+<a id="prac-p2"></a>
+## Problem 2 — Markets, taxes & externalities
+
+A competitive market has inverse demand **p = 120 − 2Q** and inverse supply **p = 20 + 2Q.**
+
+**A.** Find equilibrium **p\*, Q\***, and the **elasticity of demand and of supply** at the equilibrium.
+**B.** The government puts a **per-unit tax τ = 24 on producers.** Find the new quantity, the **price consumers pay**, the **price producers keep**, the **government revenue**, and the **deadweight loss.**
+**C.** Suppose instead that each unit causes a **negative externality** with marginal external cost **MCE = 24.** Find the **socially optimal quantity.** What tax achieves it — and how does it compare to part B?
+**D.** Now forget the externality in C. Instead each unit creates a **positive externality MBE = 24.** Find the **socially optimal quantity**, the **subsidy** that achieves it, and the **government's cost.**
+**E.** In one or two sentences: why does a Pigouvian tax equal to the marginal external cost restore efficiency?
+
+---
+
+<a id="prac-p3"></a>
+## Problem 3 — Perfect competition (short & long run)
+
+Every firm has **TC = 72 + 2q².** Market inverse demand is **p = 120 − 0.2Q** (Q = total market output).
+
+**A.** In the short run the price is **p = 20.** Find each firm's **output q**, its **profit**, and whether it **produces or shuts down.**
+**B.** How many firms **n** operate in the short run?
+**C.** Find the **elasticity of demand** and the **consumer surplus** at the short-run equilibrium.
+**D.** Find the **long-run** equilibrium **price, market quantity, and number of firms.**
+**E.** Is demand more or less elastic in the long run? Is consumer surplus higher or lower? (Numbers optional; explain.)
+
+---
+
+<a id="prac-p4"></a>
+## Problem 4 — Monopoly
+
+A monopolist faces inverse demand **p = 100 − 2Q** and has **TC = 20 + 4Q + Q².**
+
+**A.** Find the monopoly **quantity, price, and profit.**
+**B.** Compute the **Lerner index** at the optimum and the **elasticity of demand** there.
+**C.** Find the **competitive** quantity and price (p = MC), and the **deadweight loss** of the monopoly.
+**D.** What **price ceiling** would eliminate the deadweight loss, and what quantity results?
+**E.** In one sentence, state the monopoly's inefficiency relative to competition.
+
+---
+
+<a id="prac-p5"></a>
+## Problem 5 — Price discrimination
+
+**A.** A monopolist has demand **p = 60 − Q** and **MC = 0.** Find (i) the **uniform** monopoly price, quantity and profit; (ii) the profit under **perfect (first-degree) price discrimination.** How much extra profit does PD generate?
+**B.** The firm can instead split buyers into two markets with **MC = 20**: Market 1 **p₁ = 100 − Q₁**, Market 2 **p₂ = 60 − 2Q₂.** Find the profit-maximising price and quantity **in each market.** Which group pays more, and why?
+**C.** Two buyers value two software products: **Buyer A** values (Word \$100, Excel \$40); **Buyer B** values (Word \$70, Excel \$60). Compare total revenue from **selling separately** (best single price each) vs **bundling** the two at one price. Which is more profitable?
+
+---
+
+<a id="prac-p6"></a>
+## Problem 6 — Game theory & risk
+
+**A.** Ann (rows) and Bob (columns) play once, simultaneously:
+
+| | Bob: Cooperate | Bob: Defect |
+|---|---|---|
+| **Ann: Cooperate** | 6, 6 | 1, 8 |
+| **Ann: Defect** | 8, 1 | 3, 3 |
+
+Find all pure-strategy **Nash equilibria** and name the game.
+**B.** The government pays a **reward r** to any player who **Cooperates** (added to that player's payoff). What is the **smallest r** that makes **(Cooperate, Cooperate)** the unique Nash equilibrium?
+**C.** A different one-shot game has **no pure-strategy** equilibrium:
+
+| | Bob: Heads | Bob: Tails |
+|---|---|---|
+| **Ann: Heads** | 2, 0 | 0, 2 |
+| **Ann: Tails** | 0, 2 | 2, 0 |
+
+Find the **mixed-strategy Nash equilibrium** and each player's expected payoff.
+**D.** Mette is **risk-seeking** with utility **U(Y) = Y².** She has **40,000 DKK.** She can invest it in a project that returns **0** with probability **0.8** and **150,000** with probability **0.2.** Using **expected utility**, should she invest?
+**E.** In a **common-value** auction, why do winners often overpay (the "winner's curse"), and what should a bidder do about it?
+
+---
+
+<a id="prac-solutions"></a>
+## ★ Worked solutions
+
+### Solution 1 — Consumer choice
+**A.** Cobb-Douglas **U = x^{0.4}y^{0.6}.** MUₓ = 0.4·x^{−0.6}y^{0.6}, MU_y = 0.6·x^{0.4}y^{−0.4}, so **MRS = MUₓ/MU_y = (0.4/0.6)·(y/x) = (2/3)(y/x).** Optimum: MRS = pₓ/p_y = 2/3 ⇒ (2/3)(y/x) = 2/3 ⇒ **y = x.** Budget 2x + 3y = 120 with y = x ⇒ 5x = 120 ⇒ **x\* = 24, y\* = 24.** *(Shortcut: Cobb-Douglas spends share 0.4 on x: pₓx = 0.4·120 = 48 ⇒ x = 24.)*
+**B.** Use the share rule in reverse: **pₓ·x\* = 0.4·I** ⇒ pₓ·30 = 48 ⇒ **pₓ = 1.6**; **p_y·y\* = 0.6·I** ⇒ p_y·10 = 72 ⇒ **p_y = 7.2.** *(Check: 1.6·30 + 7.2·10 = 48 + 72 = 120 ✓.)*
+**C.** Perfect substitutes **U = 2x + y**, so **MRS = 2** (constant). Utility per krone: good x = MUₓ/pₓ = 2/2 = **1**; good y = MU_y/p_y = 1/3. Since x gives more utility per krone, **spend everything on x**: **x\* = I/pₓ = 60, y\* = 0** (corner solution).
+**D.** Leontief **U = min{x, 2y}**: no waste ⇒ **x = 2y.** Budget 2x + 3y = 120 with x = 2y ⇒ 4y + 3y = 120 ⇒ **y\* = 120/7 ≈ 17.1, x\* = 240/7 ≈ 34.3.** Utility = min{x, 2y} = **x ≈ 34.3.**
+**E.** **MUₓ = 0.5·x^{−0.5}y^{0.5} = 0.5·√(y/x).** At (16,1): 0.5·√(1/16) = 0.5·0.25 = **0.125.** At (4,1): 0.5·√(1/4) = 0.5·0.5 = **0.25.** The person with **less x** has the **higher MUₓ** — **diminishing marginal utility** (each extra unit of x is worth less the more x you already have).
+
+### Solution 2 — Markets, taxes & externalities
+**A.** 120 − 2Q = 20 + 2Q ⇒ 100 = 4Q ⇒ **Q\* = 25, p\* = 70.** Demand Q = 60 − p/2 ⇒ dQ/dp = −½, so **ε_D = −½·(70/25) = −1.4.** Supply Q = (p−20)/2 ⇒ dQ/dp = ½, so **ε_S = ½·(70/25) = 1.4.**
+**B.** Tax on producers shifts supply up by τ: p = 20 + 2Q + 24 = 44 + 2Q. Set = demand: 120 − 2Q = 44 + 2Q ⇒ **Q = 19.** **Consumer price = 120 − 2·19 = 82.** **Producer price = 82 − 24 = 58.** **Revenue = τ·Q = 24·19 = 456.** **DWL = ½·τ·ΔQ = ½·24·(25 − 19) = 72.**
+**C.** Social MC = private supply + MCE = 20 + 2Q + 24 = 44 + 2Q. Optimum: 120 − 2Q = 44 + 2Q ⇒ **Q\* = 19.** The **Pigouvian tax = MCE = 24** achieves it — **exactly** the tax in B (so B's tax was already optimal).
+**D.** Positive externality: social demand = private + MBE = 144 − 2Q. Optimum: 144 − 2Q = 20 + 2Q ⇒ **Q\* = 31** (above the private 25). A **subsidy s = 24** to producers gives p = 20 + 2Q − 24 ⇒ 120 − 2Q = −4 + 2Q ⇒ Q = 31. **Government cost = s·Q = 24·31 = 744.**
+**E.** A tax of MCE makes each producer **internalise** the damage it imposes, so private marginal cost = **social** marginal cost and the market produces the efficient quantity.
+
+### Solution 3 — Perfect competition
+From TC = 72 + 2q²: **MC = 4q**, **AVC = VC/q = 2q**, **AC = 72/q + 2q.** Min AC where dAC/dq = −72/q² + 2 = 0 ⇒ q² = 36 ⇒ **q = 6, min AC = 72/6 + 2·6 = 24.**
+**A.** p = MC ⇒ 20 = 4q ⇒ **q = 5.** Profit = p·q − TC = 20·5 − (72 + 2·25) = 100 − 122 = **−22.** Since p = 20 > AVC(5) = 10, the firm **produces** (a loss of 22 beats shutting down and losing the fixed 72).
+**B.** Market quantity at p = 20: 20 = 120 − 0.2Q ⇒ **Q = 500.** Firms **n = Q/q = 500/5 = 100.**
+**C.** Demand Q = 600 − 5p ⇒ dQ/dp = −5, so **ε_D = −5·(20/500) = −0.2** (inelastic). CS = ½·(120 − 20)·500 = **25,000.**
+**D.** Long run: **p = min AC = 24**, each firm **q = 6.** Market Q: 24 = 120 − 0.2Q ⇒ **Q = 480.** Firms **n = 480/6 = 80.** *(SR firms lost money ⇒ exit ⇒ price rises to 24.)*
+**E.** **ε_D = −5·(24/480) = −0.25** — **more** elastic than SR (|−0.25| > |−0.2|). CS = ½·(120 − 24)·480 = **23,040 < 25,000** — **lower**, because the price rose (20 → 24) as loss-making firms exited.
+
+### Solution 4 — Monopoly
+MC = dTC/dQ = **4 + 2Q**; MR (twice the slope) = **100 − 4Q.**
+**A.** MR = MC ⇒ 100 − 4Q = 4 + 2Q ⇒ 96 = 6Q ⇒ **Q = 16.** Price off demand: **p = 100 − 2·16 = 68.** Profit = 68·16 − (20 + 4·16 + 16²) = 1088 − 340 = **748.**
+**B.** MC at Q = 16 is 4 + 2·16 = 36. **Lerner L = (p − MC)/p = (68 − 36)/68 = 32/68 ≈ 0.47.** Since L = 1/|ε|, **|ε| ≈ 2.13** *(check: ε = −½·(68/16) = −2.125 ✓).*
+**C.** Competition: p = MC ⇒ 100 − 2Q = 4 + 2Q ⇒ 96 = 4Q ⇒ **Qc = 24, pc = 52.** **DWL = ½·(Qc − Qm)·(pm − MC@Qm) = ½·(24 − 16)·(68 − 36) = ½·8·32 = 128.**
+**D.** A **price ceiling at the competitive price, p = 52**, makes the firm expand to **Q = 24** (it now takes p as given up to that cap) — **DWL eliminated.**
+**E.** The monopoly **restricts output (16 < 24) and charges above marginal cost (68 > 36)**, destroying the surplus on the trades between Qm and Qc.
+
+### Solution 5 — Price discrimination
+**A.** (i) Uniform: MC = 0, MR = 60 − 2Q = 0 ⇒ **Q = 30, p = 30, profit = 900.** (ii) Perfect PD: produce until p = MC = 0 ⇒ **Q = 60**; profit = whole area under demand = ½·60·60 = **1800.** **Extra profit = 1800 − 900 = 900** (PD doubles it; consumer surplus falls from 450 to 0).
+**B.** Set **MR = MC = 20** in each market. Market 1: MR₁ = 100 − 2Q₁ = 20 ⇒ **Q₁ = 40, p₁ = 60.** Market 2: MR₂ = 60 − 4Q₂ = 20 ⇒ **Q₂ = 10, p₂ = 40.** The **less elastic** market (1) pays the **higher** price — you can mark up more where buyers are less price-sensitive.
+**C.** **Separately:** Word — \$70 sells to both (= \$140) beats \$100 to one (= \$100); Excel — \$40 to both (= \$80) beats \$60 to one (= \$60). Total **= 140 + 80 = 220.** **Bundle at \$130:** both buy (A: 140 ≥ 130; B: 130 ≥ 130) ⇒ **2·130 = 260.** **Bundling wins (260 > 220)** — buyers' valuations are negatively correlated, so the bundle's total WTP is more uniform and easier to capture.
+
+### Solution 6 — Game theory & risk
+**A.** For Ann, **Defect** beats Cooperate in both columns (8 > 6 and 3 > 1) — dominant; same for Bob. Unique NE **(Defect, Defect) = (3, 3)** — a **prisoner's dilemma** (both would prefer (6,6)).
+**B.** With a reward **r** on Cooperate, Ann's Cooperate payoffs become 6 + r and 1 + r. For Cooperate to beat Defect in **both** columns: 6 + r > 8 **and** 1 + r > 3 ⇒ **r > 2** (the binding one is 1 + r > 3). By symmetry the same holds for Bob, so the **smallest reward is r = 2** (strictly, any r > 2 makes (C,C) strictly dominant and unique).
+**C.** Let Ann play Heads with prob **p**. Bob is indifferent when his Heads payoff = his Tails payoff: Heads = p·0 + (1 − p)·2 = 2(1 − p); Tails = p·2 + (1 − p)·0 = 2p. Equate ⇒ 2(1 − p) = 2p ⇒ **p = ½.** By symmetry Bob plays Heads with **q = ½.** Each player's expected payoff = **1** (they match half the time).
+**D.** Risk-seeking **U(Y) = Y².** **EU(invest) = 0.8·U(0) + 0.2·U(150,000) = 0.2·(150,000)² = 0.2·2.25×10¹⁰ = 4.5×10⁹.** **U(don't invest) = U(40,000) = (40,000)² = 1.6×10⁹.** Since **4.5×10⁹ > 1.6×10⁹, she invests** — her **convex** utility makes her love the upside despite the 80% chance of losing everything.
+**E.** In a common-value auction everyone estimates the same unknown value with error; the **winner is whoever most over-estimated it**, so the winning bid tends to **exceed** the true value. The remedy: **shade your bid down** — bid as if you already know you'd win (condition on being the highest).
 
 ---

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:53:52.109Z",
+  "generatedAt": "2026-11-29T17:05:27.229Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -7,7 +7,7 @@
       "full": {
         "title": "Applied Microeconomics — Full notes",
         "pdf": "pdfs/applied-micro/Applied-Micro-Notes.pdf",
-        "sizeKB": 15350
+        "sizeKB": 15501
       },
       "parts": [
         {
@@ -85,6 +85,13 @@
           "title": "Lecture 12: Game Theory (Chapter 11.1)",
           "pdf": "pdfs/applied-micro/lecture-12.pdf",
           "sizeKB": 319,
+          "section": null
+        },
+        {
+          "slug": "exam-style-practice-problems-with-full-solutions",
+          "title": "★ Exam-Style Practice Problems (with full solutions)",
+          "pdf": "pdfs/applied-micro/exam-style-practice-problems-with-full-solutions.pdf",
+          "sizeKB": 277,
           "section": null
         }
       ]
