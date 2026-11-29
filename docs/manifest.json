@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:51:30.625Z",
+  "generatedAt": "2026-11-29T18:02:19.826Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -101,6 +101,12 @@
           "title": "Applied Micro — Assignment Bank",
           "json": "exercises/applied-micro/applied-micro-assignment-bank.json",
           "count": 68
+        },
+        {
+          "slug": "applied-micro-concepts-bank",
+          "title": "Applied Micro — Terms & Concepts",
+          "json": "exercises/applied-micro/applied-micro-concepts-bank.json",
+          "count": 69
         }
       ],
       "hasExercises": true
