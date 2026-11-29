@@ -19,6 +19,7 @@
 - **[Lecture 7: Competition & Long-Run Production (Ch. 4)](#lecture-7-micro)** — [market structure & perfect competition](#micro7-structure) · [★ the three output rules](#micro7-rules) · [are short-run profits sustainable?](#micro7-sr) · [long-run output & shutdown](#micro7-lr) · [★ the long-run price = min AC](#micro7-price) · [★ worked example (entry → how many firms?)](#micro7-example) · [★ the long-run market supply curve](#micro7-supply) · [is the firm's demand really flat?](#micro7-elastic) · [when LR supply is *not* flat](#micro7-notflat) · [formula sheet](#micro7-formulas) · [★ Fun facts](#ff-micro7)
 - **[Lecture 8/9: The Benefits of Competition & How to Produce (Ch. 7 · 3.5)](#lecture-8-micro)** — [why competition benefits society](#micro8-why) · [★ consumer surplus](#micro8-cs) · [★ producer surplus](#micro8-ps) · [★ social welfare = CS + PS](#micro8-welfare) · [★ deadweight loss](#micro8-dwl) · [surplus & elasticity](#micro8-elasticity) · [policy applications](#micro8-policy) · [how to produce: cost minimisation (Ch. 3.5)](#micro8-produce) · [formula sheet](#micro8-formulas) · [★ Fun facts](#ff-micro8)
 - **[Lecture 10: Monopoly (Chapter 9)](#lecture-10-micro)** — [why monopolies exist](#micro10-why) · [the monopolist as price-maker](#micro10-pricemaker) · [★ deriving the MR curve](#micro10-mr) · [★ profit maximisation (MR = MC)](#micro10-profitmax) · [★ worked example](#micro10-example) · [deadweight loss & regulation](#micro10-dwl) · [★ market power & elasticity (Lerner index)](#micro10-power) · [why MR hits zero at the midpoint](#micro10-midpoint) · [formula sheet](#micro10-formulas) · [★ Fun facts](#ff-micro10)
+- **[Lecture 11: Price Discrimination (Chapter 12)](#lecture-11-micro)** — [why price-discriminate?](#micro11-why) · [★ the three conditions](#micro11-conditions) · [resale & arbitrage](#micro11-arbitrage) · [★ first-degree: perfect PD](#micro11-first) · [second-degree: quantity](#micro11-second) · [third-degree: group pricing](#micro11-third) · [two-part pricing · tie-in · bundling](#micro11-other) · [key terms](#micro11-terms) · [★ Fun facts](#ff-micro11)
 
 ---
 
@@ -2083,5 +2084,133 @@ Set **MR = MC** and rearrange for the **markup**:
 - **Market power is just 1 ÷ elasticity.** The Lerner index says it all: face highly elastic demand and you can barely mark up; face inelastic demand (|ε| = 1.01) and you could charge **101 times** marginal cost.
 - **No monopolist sells on the inelastic half.** There, selling less would raise both price *and* revenue — so profit-maximisers always live on the **elastic** side of demand, where MR is still positive.
 - **A price ceiling can *remove* deadweight loss.** Cap a monopoly's price at the competitive level (p = MC) and it expands output to Qc — the one case where regulation makes the market *more* efficient, not less.
+
+---
+
+<a id="lecture-11-micro"></a>
+# Lecture 11: Price Discrimination (Chapter 12)
+
+**Required reading:** Friberg, **Ch. 12 — Price discrimination**. *Lecturer: L. Butera — deck **"Price discrimination."*** *(Builds on [Lecture 10](#lecture-10-micro): a monopolist has **market power** — price discrimination is how it uses that power to capture even more surplus.)*
+
+**Résumé.** A uniform-price monopolist leaves money on the table: it loses the **extra willingness-to-pay** of eager buyers and the **sales** it could make to price-sensitive ones. **Price discrimination** — charging **different prices to different buyers (or units)** — recovers both. It takes **three conditions** (market power · identifiable demand differences · no resale) and comes in **three degrees**: **first** (perfect — each unit at its max WTP), **second** (by **quantity** bought), and **third** (by **group**). Perfect price discrimination is **efficient** (no DWL) — but transfers **all** the surplus to the firm. We finish with the common real-world tools: **two-part pricing, tie-in, and bundling.**
+
+<div class="heart">★ <strong>The heart of the lecture — charge each buyer what they'll pay.</strong>
+<br>• <strong>Why:</strong> a uniform price throws away two profits — the <strong>extra WTP of high-value buyers</strong> and the <strong>sales to low-value buyers</strong> priced out. Price discrimination recovers both.
+<br>• <strong>Three conditions:</strong> (1) <strong>market power</strong>, (2) buyers' demand <strong>differs</strong> and the firm can <strong>tell who's who</strong>, (3) it can <strong>prevent resale/arbitrage.</strong>
+<br>• <strong>Three degrees:</strong> <strong>1st</strong> (perfect — every unit at its max WTP); <strong>2nd</strong> (by <strong>quantity</strong> — bulk discounts); <strong>3rd</strong> (by <strong>group</strong> — student/senior prices).
+<br>• <strong>Welfare:</strong> <strong>perfect</strong> PD produces the <em>efficient</em> quantity (no deadweight loss) — but <strong>all</strong> surplus goes to the <strong>producer.</strong></div>
+
+**Key concepts / "modes" to use:** *price discrimination · uniform price · willingness to pay (WTP)* · *the **three conditions** (market power · identifiable demand differences · no resale)* · *resale · arbitrage* · ***three degrees**: first-degree (perfect) · second-degree (non-linear/quantity) · third-degree (group)* · *perfect PD → efficient but all surplus to the firm* · *two-part pricing (access fee + per-unit) · tie-in · bundling.*
+
+---
+
+<a id="micro11-why"></a>
+## Why price-discriminate?
+
+***Core:*** charging **one** price is leaving profit on the table — in **two** ways.
+
+Price discrimination is **everywhere**: students/seniors pay less at museums and cinemas; **bulk discounts**; airline fares rise **closer to departure**; a waiter steers a date toward pricier wine. The advantage over a **uniform price**:
+1. **Extract more surplus from high-WTP buyers** — charge them closer to what they'd actually pay (capturing their consumer surplus).
+2. **Sell to low-WTP buyers** who wouldn't buy at the uniform price at all (new sales the uniform price lost).
+
+*(Example — cinema: students' WTP = \$10, seniors' = \$5. One price can't capture both groups well; two prices can.)*
+
+<a id="micro11-conditions"></a>
+## ★ The three conditions
+
+***Core:*** price discrimination only works if **all three** hold.
+
+| Condition | Why it's needed |
+|---|---|
+| **1. Market power** | a price taker *can't* set different prices — it has no power over price at all |
+| **2. Identifiable demand differences** | groups/individuals must have **different** demand curves, **and** the firm must be able to **tell them apart** |
+| **3. No resale** | the firm must **prevent resale/arbitrage**, or low-price buyers resell to high-price ones and undercut it |
+
+**Not every price difference is price discrimination.** If two prices reflect a **cost difference**, it isn't discrimination — e.g. a magazine costs more at the **newsstand** than by **mail subscription** partly because of distribution costs.
+
+<a id="micro11-arbitrage"></a>
+## Resale & arbitrage — why it's hard
+
+***Core:*** condition 3 is the binding one in practice.
+
+- **Resale:** you **can't change the name** on an airline ticket — precisely to stop a low-fare buyer reselling to a high-WTP traveller.
+- **Arbitrage:** if the same good sells cheap in market A and dear in market B, someone buys low and sells high. Firms **physically or legally separate** the markets — e.g. a plastic ("MM") that costs **\$0.85/lb for industry** but **\$22/lb for dentistry** must be kept from flowing between uses; cheap pharmaceuticals meant for one region get **smuggled** to richer ones.
+- **Estimating WTP:** firms rarely know your exact WTP, so they use **proxies.** *Airlines:* charge more for **last-minute** (inflexible business) travel, less if you'll **stay over a Saturday** (leisure), less for **economy** vs economy-plus, and reportedly more if you book from a **Mac** — all signals of who is price-sensitive.
+
+<a id="micro11-first"></a>
+## ★ First-degree: perfect price discrimination
+
+***Core:*** the firm sells **each unit at the maximum any customer will pay for it** — so prices differ **across customers** *and* **across units** for the same customer.
+
+![Two panels. Left: a uniform-price monopoly with consumer surplus, producer surplus, and a deadweight-loss triangle. Right: perfect price discrimination, where each unit is sold at its willingness-to-pay along the demand curve (a staircase), the firm produces all the way to the efficient quantity Qc, and the entire area between demand and MC becomes producer surplus with no deadweight loss.](figures/l11-price-discrimination.png)
+
+**How to read it.**
+- **Left (uniform monopoly):** one price → buyers keep some **CS**, and output stops short, leaving a **deadweight-loss** triangle (from [Lecture 10](#micro10-dwl)).
+- **Right (perfect PD):** the firm charges each unit its **WTP** (the staircase down the demand curve), so it keeps producing until **demand = MC** at the **efficient quantity Qc.** **No deadweight loss** — but the **entire** surplus (the whole area between demand and MC) becomes **producer surplus.**
+- **The welfare twist:** perfect PD and perfect competition **both** maximise total surplus (CS + PS, no DWL) — but under perfect PD **all** of it goes to the **producer**, and buyers keep **nothing.**
+
+<a id="micro11-second"></a>
+## Second-degree: non-linear (quantity) price discrimination
+
+***Core:*** the firm charges **different prices by the quantity purchased**, without needing to know *who* you are.
+
+- It exploits the **law of demand**: your WTP for the **first** unit exceeds your WTP for the **second**, and so on.
+- So it offers **quantity-dependent** prices — **bulk discounts**, "buy two get one free," tiered data plans. The buyer **self-selects**: heavy users reveal themselves by buying more.
+
+<a id="micro11-third"></a>
+## Third-degree: group price discrimination
+
+***Core:*** the firm splits customers into **groups** and charges each group a **different price.**
+
+- Groups differ by **age, gender, location, income, spending habits** — student and senior discounts, regional pricing, "ladies' night."
+- *The logic (from [Lecture 10](#micro10-power)):* set **MR = MC in each group** — which means charging the **less elastic** group a **higher** price (they won't walk away) and the **more elastic** group a lower one.
+
+<a id="micro11-other"></a>
+## Other forms: two-part pricing, tie-in & bundling
+
+***Core:*** three more tools firms use to extract surplus.
+
+- **Two-part pricing:** an **access fee** for the *right* to buy, plus a **per-unit price.** Golf-club memberships, premium-channel subscriptions, car rental (**rental fee + per-mile**). The fee captures the consumer surplus; the per-unit price keeps quantity efficient.
+- **Tie-in:** you can only use the product **with** the firm's other product — **HP ink only in HP printers.** The printer is cheap; the locked-in ink is where the markup lives.
+- **Bundling:** force products to be bought **together** — Microsoft **Word + Excel.** It works by **shrinking the spread of WTP:**
+
+| | Word | Excel | Bundle |
+|---|---|---|---|
+| **John** | \$120 | \$50 | \$170 |
+| **Maria** | \$90 | \$70 | \$160 |
+| **Best separate price** | \$90 | \$50 | — |
+
+Sold **separately** at the profit-max prices: Word \$90 (both buy → \$180) + Excel \$50 (both buy → \$100) = **\$280.** Sold as a **bundle** at **\$160**, both buy (John 170 ≥ 160, Maria 160 ≥ 160) → **\$320.** → **Bundling earns more** because buyers' valuations are **negatively correlated** (John loves Word, Maria loves Excel), so the bundle's total WTP is **more similar across buyers** — easier to capture.
+
+---
+
+<a id="micro11-terms"></a>
+## Key terms
+
+| Term | Meaning |
+|---|---|
+| Price discrimination | charging different prices to different buyers/units of the same good |
+| Three conditions | market power · identifiable demand differences · no resale |
+| Arbitrage | buying where cheap and reselling where dear (defeats PD) |
+| First-degree (perfect) PD | each unit sold at its maximum WTP → efficient, all surplus to the firm |
+| Second-degree PD | price depends on **quantity** bought (bulk discounts; self-selection) |
+| Third-degree (group) PD | different prices for different **groups** (student/senior; MR=MC per group) |
+| Two-part pricing | access fee + per-unit price |
+| Tie-in | the good is usable only with the firm's other product (HP ink) |
+| Bundling | products sold only together; profits from less-dispersed total WTP |
+
+---
+
+<a id="ff-micro11"></a>
+## ★ Fun facts & memorable details (Lecture 11: Price Discrimination)
+
+> Sticky bits from the price-discrimination lecture.
+
+- **Perfect PD is efficient — and ruthless.** It produces exactly the competitive quantity (no deadweight loss), yet hands buyers **zero** surplus. Efficiency and fairness are not the same thing.
+- **The Saturday-night stayover is a WTP detector.** Airlines can't read your mind, so they make you **sort yourself**: flexible, price-sensitive holidaymakers accept the Saturday rule; inflexible business travellers pay up.
+- **Same pill, two prices — so they smuggle it.** The whole game is stopping **arbitrage**: cheap drugs meant for poorer markets get trafficked to rich ones, collapsing the price gap.
+- **The printer is a loss-leader for the ink.** Tie-in pricing: sell the device cheap, lock in the consumable, and make the margin on cartridges.
+- **Bundling works when tastes disagree.** John loves Word, Maria loves Excel — bundle them and both value the pair at ~\$160–170, so one bundle price (\$160) captures more than two separate prices ever could.
+- **Not every price gap is discrimination.** Mail vs newsstand, honeymoon suites — sometimes the price difference is just a **cost** difference, which isn't price discrimination at all.
 
 ---

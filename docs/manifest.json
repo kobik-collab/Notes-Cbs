@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:48:22.393Z",
+  "generatedAt": "2026-11-29T12:51:20.614Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -7,7 +7,7 @@
       "full": {
         "title": "Applied Microeconomics — Full notes",
         "pdf": "pdfs/applied-micro/Applied-Micro-Notes.pdf",
-        "sizeKB": 14966
+        "sizeKB": 15163
       },
       "parts": [
         {
@@ -71,6 +71,13 @@
           "title": "Lecture 10: Monopoly (Chapter 9)",
           "pdf": "pdfs/applied-micro/lecture-10.pdf",
           "sizeKB": 473,
+          "section": null
+        },
+        {
+          "slug": "lecture-11",
+          "title": "Lecture 11: Price Discrimination (Chapter 12)",
+          "pdf": "pdfs/applied-micro/lecture-11.pdf",
+          "sizeKB": 313,
           "section": null
         }
       ]
