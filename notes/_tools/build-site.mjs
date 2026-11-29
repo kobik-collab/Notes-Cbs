@@ -27,6 +27,7 @@ const ROOT = path.resolve(NOTES, '..');           // repo root
 const DOCS = path.join(ROOT, 'docs');
 const PDF_OUT = path.join(DOCS, 'pdfs');
 const FLASH_OUT = path.join(DOCS, 'flashcards');
+const EX_OUT = path.join(DOCS, 'exercises');
 const MAP_OUT = path.join(DOCS, 'mindmaps');
 
 const NO_PDF = process.argv.includes('--no-pdf');
@@ -205,6 +206,30 @@ for (const slug of subjects) {
       log(`  ✓ ${slug}/${cardSlug} — ${count} flashcards`);
     }
     if (attached) subj.hasFlashcards = true;
+  }
+
+  // ---- exercises / assignment banks: notes/<subject>/exercises/<name>.json -------
+  // Each JSON is a quiz (multiple-choice calculation questions). If <name> matches a
+  // part slug it attaches to that lecture; otherwise it becomes a subject-level bank.
+  const exDir = path.join(dir, 'exercises');
+  if (fs.existsSync(exDir)) {
+    const exOut = path.join(EX_OUT, slug);
+    for (const f of fs.readdirSync(exDir).filter((f) => f.endsWith('.json')).sort()) {
+      const srcPath = path.join(exDir, f);
+      let data;
+      try { data = JSON.parse(fs.readFileSync(srcPath, 'utf8')); }
+      catch (e) { log(`  ! skipped ${slug}/exercises/${f}: invalid JSON (${e.message})`); continue; }
+      const exSlug = f.replace(/\.json$/, '');
+      ensureDir(exOut);
+      const dest = path.join(exOut, f);
+      fs.copyFileSync(srcPath, dest);
+      const count = Array.isArray(data.questions) ? data.questions.length : 0;
+      const part = subj.parts.find((p) => p.slug === exSlug);
+      if (part) part.exercises = { json: rel(dest), count };
+      else (subj.exerciseBanks ||= []).push({ slug: exSlug, title: data.title || exSlug, json: rel(dest), count });
+      subj.hasExercises = true;
+      log(`  ✓ ${slug}/exercises ${exSlug} — ${count} questions`);
+    }
   }
 
   // ---- concept maps: notes/<subject>/mindmaps/<slug>.mmd (Mermaid source) --------

@@ -88,6 +88,15 @@ function route() {
     window.scrollTo(0, 0);
     return;
   }
+  if (seg[1] === 'quiz') {
+    const part = (subject.parts || []).find((p) => p.slug === seg[2] && p.exercises);
+    const bank = (subject.exerciseBanks || []).find((b) => b.slug === seg[2]);
+    const quiz = part ? { ...part.exercises, title: part.title, slug: part.slug } : bank;
+    if (quiz) { renderQuiz(subject, quiz); return; }
+    renderSubject(subject);
+    window.scrollTo(0, 0);
+    return;
+  }
   renderSubject(subject, seg[1]);
   window.scrollTo(0, 0);
 }
@@ -102,6 +111,7 @@ function renderHome() {
         <h2>${esc(s.name)}</h2>
         ${s.note ? `<span class="badge">${esc(s.note)}</span>` : ''}
         ${s.hasFlashcards ? '<span class="badge badge-cards">◧ Flashcards</span>' : ''}
+        ${s.hasExercises ? '<span class="badge badge-quiz">✎ Exercises</span>' : ''}
         ${s.maps && s.maps.length ? '<span class="badge badge-map">◉ Concept maps</span>' : ''}
         <div class="sc-meta">${esc(meta)}</div>
       </a>`;
@@ -138,7 +148,7 @@ function renderSubject(subject, partSlug) {
       <span class="doc-icon">${(d.section && sectionIcons[d.section]) || fileIcon}</span>
       <span class="doc-text">
         <span class="doc-title">${esc(d.full ? subject.name + ' — Full notes' : d.title)}</span>
-        <span class="doc-sub">${fmtSize(d.sizeKB)} · PDF${d.flashcards ? ` · ◧ ${d.flashcards.count} cards` : ''}</span>
+        <span class="doc-sub">${fmtSize(d.sizeKB)} · PDF${d.flashcards ? ` · ◧ ${d.flashcards.count} cards` : ''}${d.exercises ? ` · ✎ ${d.exercises.count} exercises` : ''}</span>
       </span>
     </button>`;
 
@@ -152,9 +162,20 @@ function renderSubject(subject, partSlug) {
       </span>
     </a>`;
 
+  const banks = subject.exerciseBanks || [];
+  const bankHtml = (b) => `
+    <a class="doc-item quiz-item" href="#/${encodeURIComponent(subject.slug)}/quiz/${encodeURIComponent(b.slug)}">
+      <span class="doc-icon quiz-icon">✎</span>
+      <span class="doc-text">
+        <span class="doc-title">${esc(b.title)}</span>
+        <span class="doc-sub">${b.count} questions · interactive · answers revealed as you go</span>
+      </span>
+    </a>`;
+
   const listHtml = `
     <div class="doc-list">
       ${maps.length ? `<div class="doc-group-label">Concept maps</div>${maps.map(mapHtml).join('')}` : ''}
+      ${banks.length ? `<div class="doc-group-label">Assignment bank</div>${banks.map(bankHtml).join('')}` : ''}
       ${fullItems.length ? `<div class="doc-group-label">Complete notes</div>${fullItems.map(itemHtml).join('')}` : ''}
       ${extraItems.length ? `<div class="doc-group-label">Exam case bank</div>${extraItems.map(itemHtml).join('')}` : ''}
       ${partItems.length ? `<div class="doc-group-label">By lecture</div>${partItems.map(itemHtml).join('')}` : ''}
@@ -163,6 +184,7 @@ function renderSubject(subject, partSlug) {
   const previewHtml = selected ? `
     <div class="preview-bar">
       <span class="pv-title">${esc(selected.full ? subject.name + ' — Full notes' : selected.title)}</span>
+      ${selected.exercises ? `<a class="btn btn-quiz" href="#/${encodeURIComponent(subject.slug)}/quiz/${encodeURIComponent(selected.slug)}">✎ Do ${selected.exercises.count} exercises</a>` : ''}
       ${selected.flashcards ? `<a class="btn btn-cards" href="#/${encodeURIComponent(subject.slug)}/cards/${encodeURIComponent(selected.slug)}">◧ Study ${selected.flashcards.count} flashcards</a>` : ''}
       <a class="btn" href="${esc(selected.pdf)}" download>${dlIcon} Download</a>
     </div>
@@ -185,6 +207,93 @@ function renderSubject(subject, partSlug) {
       location.hash = `#/${encodeURIComponent(subject.slug)}/${encodeURIComponent(btn.dataset.slug)}`;
     });
   });
+}
+
+// ---- exercises / quiz (interactive assignment bank) -------------------------
+let QUIZ = null;
+
+async function renderQuiz(subject, quizRef) {
+  app.innerHTML = '<div class="loading">Loading exercises…</div>';
+  let data;
+  try {
+    const res = await fetch(quizRef.json, { cache: 'no-cache' });
+    data = await res.json();
+  } catch (e) {
+    app.innerHTML = `<div class="loading">Could not load exercises. <a href="#/${esc(subject.slug)}">Back</a></div>`;
+    return;
+  }
+  const questions = Array.isArray(data.questions) ? data.questions : [];
+  QUIZ = { subject, ref: quizRef, data, questions, pos: 0, picked: null, revealed: false, score: 0, done: new Set() };
+  drawQuiz();
+}
+
+function pickQuizOption(i) {
+  if (!QUIZ || QUIZ.revealed) return;
+  QUIZ.picked = i; QUIZ.revealed = true;
+  const q = QUIZ.questions[QUIZ.pos];
+  if (q.options[i] && q.options[i].correct && !QUIZ.done.has(QUIZ.pos)) QUIZ.score++;
+  QUIZ.done.add(QUIZ.pos);
+  drawQuiz();
+}
+function nextQuizQ() { if (QUIZ && QUIZ.pos < QUIZ.questions.length) { QUIZ.pos++; QUIZ.picked = null; QUIZ.revealed = false; drawQuiz(); window.scrollTo(0, 0); } }
+function prevQuizQ() { if (QUIZ && QUIZ.pos > 0) { QUIZ.pos--; QUIZ.picked = null; QUIZ.revealed = false; drawQuiz(); window.scrollTo(0, 0); } }
+function restartQuiz() { if (!QUIZ) return; QUIZ.pos = 0; QUIZ.picked = null; QUIZ.revealed = false; QUIZ.score = 0; QUIZ.done = new Set(); drawQuiz(); window.scrollTo(0, 0); }
+
+function drawQuiz() {
+  const { subject, ref, data, questions } = QUIZ;
+  const total = questions.length;
+  const backHref = `#/${esc(subject.slug)}`;
+  const header = `
+    <div class="fc-head">
+      <a class="backbtn" href="${backHref}">← Back</a>
+      <div class="crumbs"><a href="#/">Subjects</a> &nbsp;›&nbsp; <a href="${backHref}">${esc(subject.name)}</a> &nbsp;›&nbsp; <span>Exercises</span></div>
+      <h1 class="fc-title">${esc(data.title || ref.title || 'Exercises')}</h1>
+      ${data.intro ? `<div class="fc-sub">${mdInline(data.intro)}</div>` : ''}
+    </div>`;
+
+  let body;
+  if (QUIZ.pos >= total) {
+    const pct = total ? Math.round((QUIZ.score / total) * 100) : 0;
+    body = `
+      <div class="fc-done">
+        <div class="fc-done-mark">${pct >= 70 ? '✓' : '✎'}</div>
+        <h2>Finished — ${QUIZ.score} / ${total} correct (${pct}%)</h2>
+        <div class="fc-done-actions">
+          <button class="btn" id="qz-restart">↻ Restart</button>
+          <a class="btn btn-ghost" href="${backHref}">Back to notes</a>
+        </div>
+      </div>`;
+  } else {
+    const q = questions[QUIZ.pos];
+    const topics = (data.topics) || {};
+    const tl = q.topic ? (topics[q.topic] || q.topic) : '';
+    const pct = Math.round((QUIZ.pos / total) * 100);
+    const opts = (q.options || []).map((o, i) => {
+      let cls = 'quiz-opt';
+      if (QUIZ.revealed) { if (o.correct) cls += ' correct'; else if (i === QUIZ.picked) cls += ' wrong'; else cls += ' dim'; }
+      const mark = QUIZ.revealed
+        ? (o.correct ? '<span class="quiz-mark ok">✓</span>' : (i === QUIZ.picked ? '<span class="quiz-mark no">✗</span>' : '<span class="quiz-mark"></span>'))
+        : '<span class="quiz-mark"></span>';
+      return `<button class="${cls}" data-opt="${i}" ${QUIZ.revealed ? 'disabled' : ''}>${mark}<span class="quiz-opt-text">${mdInline(o.text)}</span></button>`;
+    }).join('');
+    body = `
+      <div class="fc-progress"><div class="fc-progress-bar" style="width:${pct}%"></div></div>
+      <div class="fc-count">Question ${QUIZ.pos + 1} / ${total} &nbsp;·&nbsp; ${QUIZ.score} correct${tl ? ` &nbsp;·&nbsp; <span class="quiz-topic">${esc(tl)}</span>` : ''}</div>
+      <div class="quiz-card">
+        <div class="quiz-prompt">${mdBlock(q.prompt)}</div>
+        <div class="quiz-opts">${opts}</div>
+        ${QUIZ.revealed && q.explanation ? `<div class="quiz-expl"><strong>Solution.</strong> ${mdBlock(q.explanation)}</div>` : ''}
+      </div>
+      <div class="fc-controls">
+        <button class="btn btn-ghost" id="qz-prev" ${QUIZ.pos === 0 ? 'disabled' : ''}>← Prev</button>
+        ${QUIZ.revealed ? `<button class="btn btn-good" id="qz-next">${QUIZ.pos + 1 >= total ? 'Finish' : 'Next →'}</button>` : `<span class="quiz-hint">pick an answer</span>`}
+        <button class="btn btn-ghost" id="qz-skip">Skip →</button>
+      </div>`;
+  }
+  app.innerHTML = `<div class="flashcards quizpage">${header}${body}</div>`;
+  const on = (id, fn) => { const el = document.getElementById(id); if (el) el.addEventListener('click', fn); };
+  app.querySelectorAll('.quiz-opt').forEach((b) => b.addEventListener('click', () => pickQuizOption(Number(b.dataset.opt))));
+  on('qz-next', nextQuizQ); on('qz-skip', nextQuizQ); on('qz-prev', prevQuizQ); on('qz-restart', restartQuiz);
 }
 
 // ---- flashcards -------------------------------------------------------------

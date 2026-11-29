@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:05:27.229Z",
+  "generatedAt": "2026-11-29T17:41:32.285Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -94,7 +94,16 @@
           "sizeKB": 277,
           "section": null
         }
-      ]
+      ],
+      "exerciseBanks": [
+        {
+          "slug": "applied-micro-assignment-bank",
+          "title": "Applied Micro — Assignment Bank",
+          "json": "exercises/applied-micro/applied-micro-assignment-bank.json",
+          "count": 25
+        }
+      ],
+      "hasExercises": true
     },
     {
       "slug": "political-economic-thought",
