@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-02T09:57:51.524Z",
+  "generatedAt": "2026-11-29T12:48:22.393Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -7,7 +7,7 @@
       "full": {
         "title": "Applied Microeconomics — Full notes",
         "pdf": "pdfs/applied-micro/Applied-Micro-Notes.pdf",
-        "sizeKB": 14672
+        "sizeKB": 14966
       },
       "parts": [
         {
@@ -64,6 +64,13 @@
           "title": "Lecture 8/9: The Benefits of Competition & How to Produce (Chapters 7 · 3.5)",
           "pdf": "pdfs/applied-micro/lecture-8.pdf",
           "sizeKB": 470,
+          "section": null
+        },
+        {
+          "slug": "lecture-10",
+          "title": "Lecture 10: Monopoly (Chapter 9)",
+          "pdf": "pdfs/applied-micro/lecture-10.pdf",
+          "sizeKB": 473,
           "section": null
         }
       ]

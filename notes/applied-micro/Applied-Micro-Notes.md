@@ -18,6 +18,7 @@
 - **[Lecture 6: Firms & Production (Ch. 3–4)](#lecture-6-micro)** — [the firm & perfect competition](#micro6-firm) · [inputs & the production function](#micro6-production) · [short run vs long run](#micro6-timing) · [★ marginal product & diminishing returns](#micro6-mpl) · [returns to scale](#micro6-returns) · [★ short-run costs (MC · ATC · AVC · AFC)](#micro6-costs) · [revenue & profit](#micro6-rewards) · [★ profit maximisation: MR = MC = p](#micro6-profitmax) · [the shutdown rule](#micro6-shutdown) · [long-run entry & zero profit](#micro6-longrun) · [★ optimal inputs: isoquants, isocost & cost minimisation](#micro6-inputs) · [formula sheet](#micro6-formulas) · [★ practice problems (with solutions)](#micro6-practice) · [★ Fun facts](#ff-micro6)
 - **[Lecture 7: Competition & Long-Run Production (Ch. 4)](#lecture-7-micro)** — [market structure & perfect competition](#micro7-structure) · [★ the three output rules](#micro7-rules) · [are short-run profits sustainable?](#micro7-sr) · [long-run output & shutdown](#micro7-lr) · [★ the long-run price = min AC](#micro7-price) · [★ worked example (entry → how many firms?)](#micro7-example) · [★ the long-run market supply curve](#micro7-supply) · [is the firm's demand really flat?](#micro7-elastic) · [when LR supply is *not* flat](#micro7-notflat) · [formula sheet](#micro7-formulas) · [★ Fun facts](#ff-micro7)
 - **[Lecture 8/9: The Benefits of Competition & How to Produce (Ch. 7 · 3.5)](#lecture-8-micro)** — [why competition benefits society](#micro8-why) · [★ consumer surplus](#micro8-cs) · [★ producer surplus](#micro8-ps) · [★ social welfare = CS + PS](#micro8-welfare) · [★ deadweight loss](#micro8-dwl) · [surplus & elasticity](#micro8-elasticity) · [policy applications](#micro8-policy) · [how to produce: cost minimisation (Ch. 3.5)](#micro8-produce) · [formula sheet](#micro8-formulas) · [★ Fun facts](#ff-micro8)
+- **[Lecture 10: Monopoly (Chapter 9)](#lecture-10-micro)** — [why monopolies exist](#micro10-why) · [the monopolist as price-maker](#micro10-pricemaker) · [★ deriving the MR curve](#micro10-mr) · [★ profit maximisation (MR = MC)](#micro10-profitmax) · [★ worked example](#micro10-example) · [deadweight loss & regulation](#micro10-dwl) · [★ market power & elasticity (Lerner index)](#micro10-power) · [why MR hits zero at the midpoint](#micro10-midpoint) · [formula sheet](#micro10-formulas) · [★ Fun facts](#ff-micro10)
 
 ---
 
@@ -1906,5 +1907,181 @@ The firm's own (**residual**) demand elasticity depends on the market elasticity
 - **Deadweight loss is surplus that evaporates.** Unlike a tax transfer (surplus moves from you to the government), DWL goes to **no one** — it's the value of mutually-beneficial trades that simply never happen.
 - **The needier you are, the more competition does for you.** Inelastic demand = a big gap between your willingness to pay and the competitive price = **large consumer surplus**. Competition quietly helps most on the things you can't do without.
 - **Almost every policy is "shift a curve" or "drive a wedge."** Taxes, quotas, price controls, licensing — reduce the whole zoo to those two moves, draw it, and shade the deadweight-loss triangle. That's the exam skill.
+
+---
+
+<a id="lecture-10-micro"></a>
+# Lecture 10: Monopoly (Chapter 9)
+
+**Required reading:** Friberg, **Ch. 9 — Monopoly**. *Lecturer: L. Butera — deck **"Lecture 10: Monopoly."*** *(Lectures 6–8 built the **competitive** firm — a **price taker**; now we meet the **price maker**.)*
+
+**Résumé.** Everything so far assumed **perfect competition**, where each firm takes the price as given and **MR = p**. A **monopoly** is the **only seller** of a good with no close substitute, so its demand curve **is** the market demand — downward-sloping. That one fact changes everything: to sell more, the monopolist must **cut the price on every unit**, so its **marginal revenue falls faster than price** (**MR lies below demand**). It still produces where **MR = MC**, but that lands at a **lower quantity and a higher price** than competition — creating **deadweight loss**. How much it can mark price up above cost — its **market power** — depends entirely on the **elasticity of demand** (the **Lerner index**).
+
+<div class="heart">★ <strong>The heart of the lecture — the price maker.</strong>
+<br>• <strong>A monopolist faces the whole market demand</strong>, so selling more means a <strong>lower price on all units</strong>. Hence <strong>MR &lt; p</strong>, and for a linear demand the <strong>MR curve has twice the slope</strong>: <strong>p = a − bQ ⇒ MR = a − 2bQ.</strong>
+<br>• <strong>Same rule, different outcome:</strong> it maximises profit at <strong>MR = MC</strong> — but reads the <strong>price off the demand curve</strong> above that quantity, so <strong>p &gt; MC</strong>. Versus competition it is <strong>Q lower, p higher ⇒ deadweight loss.</strong>
+<br>• <strong>Market power = elasticity.</strong> <strong>MR = p(1 − 1/|ε|)</strong>, so <strong>p/MC = |ε|/(|ε|−1)</strong> and the <strong>Lerner index (p − MC)/p = 1/|ε|</strong>. The <strong>less elastic</strong> the demand, the bigger the markup; perfectly elastic demand ⇒ <strong>p = MC</strong> (back to competition).</div>
+
+**Key concepts / "modes" to use:** *monopoly (single seller, no close substitute) · price maker vs price taker* · *why monopolies exist (cost advantage · natural monopoly · government intervention)* · *the monopolist's demand = market demand* · ***marginal revenue MR = p + (Δp/ΔQ)·Q**; MR below demand; twice-the-slope rule* · *profit max **MR = MC** (FOC) + second-order condition* · *deadweight loss of monopoly · price regulation (optimal/non-optimal) · natural monopoly* · *market power · **MR = p(1 − 1/|ε|)** · the markup **p/MC = |ε|/(|ε|−1)** · the **Lerner index L = (p − MC)/p = 1/|ε|*** · *elasticity varies along a linear demand; MR = 0 at the midpoint (unit-elastic, revenue-max).*
+
+---
+
+<a id="micro10-why"></a>
+## Why monopolies exist
+
+***Core:*** competition **maximises consumer surplus** — so why do monopolies arise (and why are some deliberately **created**)? Three sources.
+
+| Source | What it is | Example |
+|---|---|---|
+| **Cost advantage** | an **essential facility** (a scarce input rivals need), or **superior technology** | the only **salt mine** in a region; Ford's assembly line |
+| **Natural monopoly** | one firm can supply the **whole market more cheaply** than several could — **high fixed cost, low ~constant MC** | water, gas, electricity, mail |
+| **Government intervention** | the state **creates** the monopoly | licensing barriers (hospital "certificate of need", taxi medallions); **granting** rights (patents, utility franchises); **auctioning** rights (privatisation) |
+
+*A natural monopoly* exists when, for output **Q = q₁ + q₂ + … + qₙ** split among **n > 1** firms, a **single** firm produces Q at **lower total cost** — so splitting production is wasteful.
+
+---
+
+<a id="micro10-pricemaker"></a>
+## The monopolist as price-maker
+
+***Core:*** the defining difference. A competitive firm is a **price taker** — it can sell any quantity at the going price **p**, so its **MR = p** (constant). A monopolist is the **only** seller, so **its demand curve is the market demand** — and to sell more it must **lower the price.**
+
+- A competitive firm's MR = the market price, **always the same** (recall [Lecture 7](#micro7-rules)).
+- A monopolist's MR is **not constant** — it **falls as output rises**, because the price falls. So the monopolist's output rule, **MR = MC**, lands somewhere very different from **p = MC**.
+
+<a id="micro10-mr"></a>
+## ★ Deriving the marginal revenue curve
+
+***Core:*** when the monopolist sells **one more unit**, two things happen — and the **net** of them is marginal revenue.
+
+To sell an extra **ΔQ**, the monopolist must cut the price by **Δp/ΔQ** per unit (the **slope of the inverse demand**, which is **negative**). So:
+- it **loses** (Δp/ΔQ)·Q on the units it *was* selling at the higher price — the **"lost margin" (area C)**; but
+- it **gains** p on the **extra** unit it now sells — **area B.**
+
+<div class="formula"><span class="flabel">Marginal revenue (monopolist)</span>MR = p + (Δp/ΔQ)·Q</div>
+
+*Reads:* **MR** = the price **p** (gain on the new unit) **plus** (Δp/ΔQ)·Q (the loss on all previous units; this term is **negative**, so **MR &lt; p**). · **Δp/ΔQ** = the slope of the inverse-demand curve · **Q** = units already being sold.
+
+**The twice-the-slope rule** (linear demand): if **p = a − bQ**, then Δp/ΔQ = −b, so **MR = a − bQ + (−b)Q = a − 2bQ** — same intercept, **double the slope.**
+
+| Inverse demand | MR | MR hits 0 at |
+|---|---|---|
+| **p = 12 − Q** | **MR = 12 − 2Q** | Q = 6 (demand reaches 0 at Q = 12) |
+| **p = 5 − 3Q** | **MR = 5 − 6Q** | Q = 5/6 |
+| **p = 3 − 4Q** | **MR = 3 − 8Q** | Q = 3/8 |
+
+---
+
+<a id="micro10-profitmax"></a>
+## ★ Profit maximisation (MR = MC)
+
+***Core:*** like **every** firm, the monopolist maximises **π(Q) = R(Q) − C(Q)** by producing where the **last unit's revenue equals its cost** — but then **sets the price off the demand curve.**
+
+<div class="formula"><span class="flabel">Monopoly profit max</span>max<sub>Q</sub>  π(Q) = R(Q) − C(Q)   ⇒  FOC: dR/dQ − dC/dQ = 0 ⇒ <strong>MR = MC</strong></div>
+
+*Reads:* choose Q to maximise profit = **revenue minus cost**; the first-order condition sets **marginal revenue = marginal cost.** · **Second-order (sufficient) condition:** MR must cut MC **from above** (MR falling faster than MC rises), so the point is a **maximum** not a minimum.
+
+![Monopoly diagram: a downward-sloping demand curve, the MR curve below it with twice the slope, and marginal cost. The monopolist produces Qm where MR = MC and charges pm read off the demand curve above Qm; the competitive outcome is Qc at p = MC, and the shaded triangle between Qm and Qc is the deadweight loss.](figures/l10-monopoly.png)
+
+**How to read it** *(illustrative: p = 12 − Q, MR = 12 − 2Q, MC = 2).*
+- Find **Qm where MR = MC** (here 12 − 2Q = 2 → **Qm = 5**), then read the **price off the demand curve** above it: **pm = 12 − 5 = 7.** Note **pm (7) > MC (2).**
+- **Competition** would produce where **p = MC** (**Qc = 10, pc = 2**) — **more** output, **lower** price.
+- The monopolist **restricts output** to push the price up; the lost mutually-beneficial trades between **Qm and Qc** are the **deadweight loss** (the shaded triangle).
+
+<a id="micro10-example"></a>
+## ★ Worked example (retake 2008)
+
+**Given:** inverse demand **p = 20 − 2Q**; total cost **TC = 10 + 4Q + 2Q².**
+
+**Step 1 — MR and MC.** MR (twice the slope): **MR = 20 − 4Q.** MC = dTC/dQ: **MC = 4 + 4Q.**
+
+**Step 2 — set MR = MC.**
+<div class="formula"><span class="flabel">Solve MR = MC</span>20 − 4Q = 4 + 4Q  ⇒  16 = 8Q  ⇒  <strong>Q* = 2</strong></div>
+
+*Reads:* equate marginal revenue and marginal cost and solve for the profit-maximising quantity, **Q\* = 2.**
+
+**Step 3 — price (off demand) and profit.**
+<div class="formula"><span class="flabel">Price & profit</span>p<sub>m</sub> = 20 − 2(2) = <strong>16</strong>   ·   π = R − C = 16·2 − (10 + 4·2 + 2·2²) = 32 − 26 = <strong>6</strong></div>
+
+*Reads:* read the price off the **demand** curve at Q\* = 2 → **p = 16**; profit = revenue (32) − cost (26) = **6.** · (Price **16** sits far above MC at Q=2, which is 4 + 4·2 = **12** — the monopoly markup.)
+
+---
+
+<a id="micro10-dwl"></a>
+## Deadweight loss & regulation
+
+***Core:*** because the monopolist produces **too little** (Qm < Qc) and charges **too much** (pm > MC), it creates a **deadweight loss** — surplus from trades that should happen but don't (recall [Lecture 8/9](#micro8-dwl)).
+
+- **The DWL** is the triangle between **Qm and Qc**, bounded above by **demand** (what those units are worth to buyers) and below by **MC** (what they cost to make).
+- **How governments cut monopoly market power:**
+  - **Optimal price regulation** — impose a **price ceiling at the competitive price** (p = MC): the monopolist expands to **Qc**, and the **DWL is eliminated.**
+  - **Non-optimal price regulation** — a ceiling **not** at the competitive level **reduces but does not eliminate** DWL (and for a **natural monopoly**, forcing p = MC can make the firm lose money, since MC < average cost when fixed costs are high).
+  - **Increasing competition** — allow **entry** by new domestic firms and **end import bans** that kept foreign rivals out.
+
+---
+
+<a id="micro10-power"></a>
+## ★ Market power & elasticity (the Lerner index)
+
+***Core:*** competitive firms have **zero** market power (price takers); a monopolist has some — but **how much depends entirely on the elasticity of demand.**
+
+Rewrite MR using the price elasticity of demand **ε = (ΔQ/Δp)(p/Q)** (negative):
+
+<div class="formula"><span class="flabel">MR in elasticity form</span>MR = p + (Δp/ΔQ)·Q = p·(1 + (Δp/ΔQ)·(Q/p)) = p·(1 + 1/ε) = p·(1 − 1/|ε|)</div>
+
+*Reads:* factor out p and recognise (Δp/ΔQ)(Q/p) = **1/ε**; since ε < 0, **MR = p(1 − 1/|ε|)** — marginal revenue is the price scaled down by the elasticity term. · (If demand is **perfectly elastic**, |ε| → ∞ and **MR → p** — the competitive case.)
+
+Set **MR = MC** and rearrange for the **markup**:
+
+<div class="formula"><span class="flabel">The monopoly markup</span>p·(1 − 1/|ε|) = MC   ⇒   p/MC = |ε| / (|ε| − 1)</div>
+
+*Reads:* the ratio of **price to marginal cost** depends **only on the elasticity** at the profit-maximising quantity. · The **more elastic** demand is, the **less** the monopolist can raise price above MC (and vice versa). E.g. **|ε| = 1.01 ⇒ p = 101·MC**; **perfectly elastic ⇒ p = MC.**
+
+<div class="formula"><span class="flabel">Lerner index (markup)</span>L = (p − MC) / p = 1/|ε|   ,   0 ≤ L ≤ 1</div>
+
+*Reads:* the **Lerner index** measures market power as the fraction of price that is **markup over MC.** · **Competitive firm: L = 0** (p = MC). **L → 1** as the firm gains market power (demand becomes less elastic). Note a monopolist always produces on the **elastic** part of demand (|ε| > 1), or MR would be negative.
+
+<a id="micro10-midpoint"></a>
+## Why MR hits zero at the demand midpoint
+
+***Core:*** elasticity is **not constant** along a straight-line demand curve — and that explains where MR crosses zero.
+
+![A linear demand curve with its marginal-revenue curve: the top half of demand (high price, low quantity) is elastic with MR > 0, the midpoint is unit-elastic where MR = 0 (revenue is maximised), and the bottom half (low price, high quantity) is inelastic with MR < 0.](figures/l10-mr-elasticity.png)
+
+**How to read it.**
+- **High price / low Q (top half):** demand is **relatively elastic** (|ε| > 1) → **MR > 0** (selling more raises revenue).
+- **The midpoint:** demand is **unit-elastic (ε = −1)** → **MR = 0** → **revenue is maximised** there.
+- **Low price / high Q (bottom half):** demand is **inelastic** (|ε| < 1) → **MR < 0** (selling more *lowers* revenue).
+
+→ So a profit-maximising monopolist **never** operates on the inelastic half (it could raise price *and* revenue by selling less) — it always sits where **MR = MC > 0**, i.e. on the **elastic** portion.
+
+---
+
+<a id="micro10-formulas"></a>
+## Formula sheet (Lecture 10)
+
+| Concept | Formula | In words |
+|---|---|---|
+| Marginal revenue | MR = p + (Δp/ΔQ)·Q | price minus the margin lost on previous units |
+| MR (linear demand) | p = a − bQ ⇒ **MR = a − 2bQ** | same intercept, twice the slope |
+| Profit max | **MR = MC** | last unit's revenue = its cost |
+| Price | read **p off the demand curve** at Q* | p > MC |
+| MR & elasticity | **MR = p(1 − 1/\|ε\|)** | marginal revenue via elasticity |
+| Markup | **p/MC = \|ε\|/(\|ε\|−1)** | depends only on elasticity |
+| Lerner index | **L = (p − MC)/p = 1/\|ε\|** | 0 (competitive) → 1 (max power) |
+
+---
+
+<a id="ff-micro10"></a>
+## ★ Fun facts & memorable details (Lecture 10: Monopoly)
+
+> Sticky bits from the monopoly lecture.
+
+- **To sell one more, cut the price on *all* of them.** That's the whole difference between a price-maker and a price-taker — and why the monopolist's MR sits **below** its demand curve.
+- **Twice the slope.** For any straight-line demand p = a − bQ, the MR line shares the intercept but falls twice as fast: MR = a − 2bQ. It hits zero exactly **halfway** to where demand hits zero.
+- **Same rule, worse outcome.** A monopoly still sets MR = MC — just like a competitive firm sets p = MC — but ends up producing **less** and charging **more**, carving out a deadweight-loss triangle.
+- **Market power is just 1 ÷ elasticity.** The Lerner index says it all: face highly elastic demand and you can barely mark up; face inelastic demand (|ε| = 1.01) and you could charge **101 times** marginal cost.
+- **No monopolist sells on the inelastic half.** There, selling less would raise both price *and* revenue — so profit-maximisers always live on the **elastic** side of demand, where MR is still positive.
+- **A price ceiling can *remove* deadweight loss.** Cap a monopoly's price at the competitive level (p = MC) and it expands output to Qc — the one case where regulation makes the market *more* efficient, not less.
 
 ---
