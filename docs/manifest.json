@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:51:20.614Z",
+  "generatedAt": "2026-11-29T12:53:52.109Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -7,7 +7,7 @@
       "full": {
         "title": "Applied Microeconomics — Full notes",
         "pdf": "pdfs/applied-micro/Applied-Micro-Notes.pdf",
-        "sizeKB": 15163
+        "sizeKB": 15350
       },
       "parts": [
         {
@@ -78,6 +78,13 @@
           "title": "Lecture 11: Price Discrimination (Chapter 12)",
           "pdf": "pdfs/applied-micro/lecture-11.pdf",
           "sizeKB": 313,
+          "section": null
+        },
+        {
+          "slug": "lecture-12",
+          "title": "Lecture 12: Game Theory (Chapter 11.1)",
+          "pdf": "pdfs/applied-micro/lecture-12.pdf",
+          "sizeKB": 319,
           "section": null
         }
       ]

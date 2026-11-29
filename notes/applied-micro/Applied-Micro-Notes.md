@@ -20,6 +20,7 @@
 - **[Lecture 8/9: The Benefits of Competition & How to Produce (Ch. 7 · 3.5)](#lecture-8-micro)** — [why competition benefits society](#micro8-why) · [★ consumer surplus](#micro8-cs) · [★ producer surplus](#micro8-ps) · [★ social welfare = CS + PS](#micro8-welfare) · [★ deadweight loss](#micro8-dwl) · [surplus & elasticity](#micro8-elasticity) · [policy applications](#micro8-policy) · [how to produce: cost minimisation (Ch. 3.5)](#micro8-produce) · [formula sheet](#micro8-formulas) · [★ Fun facts](#ff-micro8)
 - **[Lecture 10: Monopoly (Chapter 9)](#lecture-10-micro)** — [why monopolies exist](#micro10-why) · [the monopolist as price-maker](#micro10-pricemaker) · [★ deriving the MR curve](#micro10-mr) · [★ profit maximisation (MR = MC)](#micro10-profitmax) · [★ worked example](#micro10-example) · [deadweight loss & regulation](#micro10-dwl) · [★ market power & elasticity (Lerner index)](#micro10-power) · [why MR hits zero at the midpoint](#micro10-midpoint) · [formula sheet](#micro10-formulas) · [★ Fun facts](#ff-micro10)
 - **[Lecture 11: Price Discrimination (Chapter 12)](#lecture-11-micro)** — [why price-discriminate?](#micro11-why) · [★ the three conditions](#micro11-conditions) · [resale & arbitrage](#micro11-arbitrage) · [★ first-degree: perfect PD](#micro11-first) · [second-degree: quantity](#micro11-second) · [third-degree: group pricing](#micro11-third) · [two-part pricing · tie-in · bundling](#micro11-other) · [key terms](#micro11-terms) · [★ Fun facts](#ff-micro11)
+- **[Lecture 12: Game Theory (Chapter 11.1)](#lecture-12-micro)** — [strategic interaction & definitions](#micro12-intro) · [★ dominance & iterated elimination](#micro12-dominance) · [★ Nash equilibrium](#micro12-nash) · [★ three canonical games](#micro12-games) · [★ mixed strategies & expected value](#micro12-mixed) · [the Ronaldo penalty example](#micro12-ronaldo) · [game theory as a model](#micro12-model) · [★ auction theory](#micro12-auctions) · [key terms](#micro12-terms) · [★ Fun facts](#ff-micro12)
 
 ---
 
@@ -2212,5 +2213,188 @@ Sold **separately** at the profit-max prices: Word \$90 (both buy → \$180) + E
 - **The printer is a loss-leader for the ink.** Tie-in pricing: sell the device cheap, lock in the consumable, and make the margin on cartridges.
 - **Bundling works when tastes disagree.** John loves Word, Maria loves Excel — bundle them and both value the pair at ~\$160–170, so one bundle price (\$160) captures more than two separate prices ever could.
 - **Not every price gap is discrimination.** Mail vs newsstand, honeymoon suites — sometimes the price difference is just a **cost** difference, which isn't price discrimination at all.
+
+---
+
+<a id="lecture-12-micro"></a>
+# Lecture 12: Game Theory (Chapter 11.1)
+
+**Required reading:** Friberg, **Ch. 11.1 — Game theory** (+ auction theory). *Lecturer: L. Butera — decks **"Game theory" (Part 1 & Part 2).*** *(Where [Lectures 4–11](#lecture-4-micro) had each actor optimise against prices/costs alone, here payoffs depend on **what others do** — so we need a language for **strategic** choice. Compare the political-science treatment in [PS Tools 4.2](#lecture-tools-2).)*
+
+**Résumé.** So far every decision depended only on an actor's own preferences and constraints. **Game theory** handles **strategic interdependence** — when your best move depends on what others do, and theirs on you. We study **static games** (simultaneous, one-shot, complete information) and two ways to predict them: eliminate **dominated** strategies, and find the **Nash equilibrium** (a profile where no one wants to deviate). Three games — the **prisoner's dilemma**, the **coordination game**, and **hawk–dove** — cover most of politics and business. When **no pure-strategy** equilibrium exists (penalty kicks, matching pennies), players randomise: a **mixed-strategy** equilibrium, found by making each player **indifferent.** We close with **auction theory.**
+
+<div class="heart">★ <strong>The heart of the lecture — choose strategically.</strong>
+<br>• <strong>A game</strong> = players · actions/strategies · payoffs · rules. The twist is <strong>strategic interdependence</strong>: your best strategy depends on others'. Assume everyone is <strong>rational</strong> and that this is <strong>common knowledge.</strong>
+<br>• <strong>Predict by dominance:</strong> rational players never use a <strong>strictly dominated</strong> strategy; if everyone has a <strong>dominant</strong> strategy, the outcome is pinned down. <strong>Iterated elimination</strong> removes dominated strategies in turn.
+<br>• <strong>Nash equilibrium:</strong> a profile where every player's action is a <strong>best response</strong> to the others' — so <strong>no one can gain by deviating alone.</strong>
+<br>• <strong>Mixed strategies:</strong> when no pure NE exists, randomise over actions. The equilibrium mix makes the <strong>opponent indifferent</strong> between their actions (so they can't exploit you).</div>
+
+**Key concepts / "modes" to use:** *strategic interdependence · game · player · action · strategy · payoff · rules* · *static game (simultaneous · one-shot · complete info)* · *rationality & common knowledge · complete vs perfect information* · ***dominant / dominated strategy** (strict vs weak) · iterated elimination* · ***best response · Nash equilibrium*** · *prisoner's dilemma · coordination game · hawk–dove (chicken)* · ***mixed strategy · expected value · the indifference condition** · mixed-strategy Nash equilibrium* · *auctions (English · Dutch · sealed-bid first-/second-price) · strategic equivalence · the winner's curse (private vs common value).*
+
+---
+
+<a id="micro12-intro"></a>
+## Strategic interaction & definitions
+
+***Core:*** game theory is the **language of strategic choice** — for when your best action depends on others', and theirs on yours. *(Canonical image: two ice-cream stands on a beach both end up **side-by-side in the middle** — each moves toward the other's customers.)*
+
+| Term | Meaning |
+|---|---|
+| **Game** | an interaction between **players** (people, firms) who use strategies |
+| **Payoffs** | players' valuation of the outcome (profits, utility) |
+| **Rules** | the timing of moves and the actions available at each move |
+| **Action** | a single move at a stage of the game |
+| **Strategy** | a full **plan** specifying the action to take in every contingency |
+| **Strategic interdependence** | a player's **best strategy depends on others'** actions |
+
+**Assumptions:** everyone **maximises payoffs**; the **rules are common knowledge**; **complete information** (every player knows all payoff functions — "I know your payoffs in every scenario"); **rationality is common knowledge** ("everyone is rational, and everyone knows that everyone is rational, …"). A **static game**: players move **simultaneously, once**, with **complete** information about payoffs but **imperfect** information about rivals' current moves.
+
+<a id="micro12-dominance"></a>
+## ★ Dominance & iterated elimination
+
+***Core:*** the first prediction tool — rational players **never** play a strictly dominated strategy.
+
+- A **dominant strategy** gives a **higher payoff than any other**, for **every** combination of rivals' strategies.
+  - **Strictly** dominant: strictly better **no matter** what others do.
+  - **Weakly** dominant: at least as good always, and strictly better for *some* rival action.
+- If **every** player has a dominant strategy, the outcome is **pinned down** exactly.
+- **Iterated elimination of dominated strategies:** delete a dominated action, then re-check — an action not dominated before may become dominated once others are removed; repeat.
+
+*Example (Robert chooses the row, Colin the column):*
+
+| | Left | Middle | Right |
+|---|---|---|---|
+| **Up** | 1, 0 | 1, 2 | 0, 1 |
+| **Down** | 0, 3 | 0, 1 | 2, 0 |
+
+Here some actions are strictly dominated and can be removed — but **when no action is dominated**, iterated elimination fails to give a unique prediction, and we need a stronger concept.
+
+<a id="micro12-nash"></a>
+## ★ Nash equilibrium
+
+***Core:*** the central solution concept — works even when no one has a dominant strategy.
+
+- A **best response** is the action that **maximises a player's payoff given its beliefs** about what rivals do.
+- A set of strategies is a **Nash equilibrium** if, when everyone else plays theirs, **no player can get a higher payoff by switching** — i.e. **everyone is simultaneously best-responding**, and **no one has an incentive to deviate.**
+- **How to find it:** for each player, mark the **best response** to each of the other's actions; a cell where **both** are best-responding is a Nash equilibrium. *(Same recipe as [PS Tools 4.2](#rc-game).)*
+
+<a id="micro12-games"></a>
+## ★ Three canonical games
+
+***Core:*** three 2×2 games cover a huge share of strategic situations (payoffs: row player first).
+
+#### Prisoner's dilemma — a dominant strategy to defect
+| | Cooperate | Defect |
+|---|---|---|
+| **Cooperate** | 3, 3 | 1, 4 |
+| **Defect** | 4, 1 | **2, 2** |
+→ **Defect** is dominant for both; the unique NE **(Defect, Defect) = (2,2)** is **worse for both** than (Cooperate, Cooperate) — individually rational, collectively bad (see [PS 4.3](#ca-what)).
+
+#### Coordination game — two equilibria, need to match
+| | A | B |
+|---|---|---|
+| **A** | **2, 2** | 0, 0 |
+| **B** | 0, 0 | **1, 1** |
+→ **Two** pure NE (both pick A, or both pick B); the problem is **expectations** — which standard, side of the road, meeting place will everyone choose?
+
+#### Hawk–dove (chicken) — two equilibria, each wants the other to yield
+| | Hawk | Dove |
+|---|---|---|
+| **Hawk** | 0, 0 | **4, 1** |
+| **Dove** | **1, 4** | 2, 2 |
+→ Two pure NE **(Hawk, Dove)** and **(Dove, Hawk)**: each prefers to be the aggressor while the other backs down; if **both** play Hawk, the worst outcome for all. *(Models arms races, strikes, brinkmanship.)*
+
+<a id="micro12-mixed"></a>
+## ★ Mixed strategies & expected value
+
+***Core:*** some games have **no pure-strategy** Nash equilibrium (think **penalty kicks** or **matching pennies**) — but one still exists if players **randomise.**
+
+- A **pure strategy** picks a single action; a **mixed strategy** is a **probability distribution over actions** (play action x with some probability — "instruct a computer to play each action x% of the time").
+- **Expected value** — the tool for evaluating a random payoff:
+<div class="formula"><span class="flabel">Expected value</span>EV = Σ (probability of an outcome × its payoff)</div>
+
+*Reads:* the payoff you should expect, weighting each possible payoff by how likely it is. · *Example:* 20%·10 + 30%·50 + 50%·100 = 2 + 15 + 50 = **67.**
+
+- **The indifference condition** (how to find the mix): Player 1 chooses probabilities so that **Player 2 is indifferent** between their own actions — "play so the opponent has **no preferred action** to exploit." Player 2 does the same to Player 1.
+- **Matching pennies** (match → you win; mismatch → they win): no pure NE, and the mixed NE is **each plays 50/50.**
+
+<a id="micro12-ronaldo"></a>
+## The Ronaldo penalty example
+
+***Core:*** a worked mixed equilibrium — and a surprising lesson about **whose** payoffs set **whose** mix.
+
+Ronaldo (a proud left-footer) loves scoring, and **loves scoring to the left even more**; Carl the keeper only cares about saving (payoffs: Ronaldo first):
+
+| | Carl: Jump left | Carl: Jump right |
+|---|---|---|
+| **Kick left** | 0, 1 | **2, 0** |
+| **Kick right** | **1, 0** | 0, 1 |
+
+- **Carl's indifference** (let Ronaldo kick left with prob *p*): Jump-left payoff = *p*; Jump-right payoff = 1 − *p*; equal ⇒ **p = ½** — Ronaldo kicks **left half the time.**
+- **Ronaldo's indifference** (let Carl jump left with prob *q*): Kick-left payoff = 2(1 − *q*); Kick-right payoff = *q*; equal ⇒ **q = ⅔** — Carl jumps **left two-thirds of the time.**
+- **The twist:** Ronaldo's *preference* for scoring-left doesn't change **his own** mix (still 50/50) — it changes **Carl's** (Carl defends left more, ⅔, to counter the valued left shot). *In a mixed equilibrium, your payoffs determine the **other** player's probabilities.*
+
+<a id="micro12-model"></a>
+## Game theory as a model of behaviour
+
+***Core:*** "all models are wrong, some are useful." Game theory predicts well but **real people deviate** because they:
+- **make mistakes**;
+- have **other-regarding preferences** (care about more than their own payoff — fairness, spite);
+- have **limited cognition** (bounded "iterated rationality" — few people reason "I think that you think that I think…" very deep).
+
+<a id="micro12-auctions"></a>
+## ★ Auction theory
+
+***Core:*** an **auction** sells to the **highest bidder** — a strategic game defined by **(1) the number of units, (2) the bidding format, (3) how bidders value the good.**
+
+| Format | How it runs |
+|---|---|
+| **English** (ascending) | bids rise until no one will top the highest |
+| **Dutch** (descending) | the seller lowers the price until someone accepts — ends on the **first** "bid" |
+| **Sealed-bid, first-price** | all bid at once; highest wins and **pays its own bid** |
+| **Sealed-bid, second-price** (Vickrey) | highest wins but **pays the second-highest bid** |
+
+**Optimal bidding (strategic equivalence):**
+- **English ≡ second-price:** your dominant strategy is to **bid your true maximum value** (you only ever pay what the runner-up bids).
+- **Dutch ≡ first-price:** here you should **shade your bid below your value** (bidding your full value guarantees zero profit even if you win).
+
+**The winner's curse.** With a **private value**, each bidder values the good differently. With a **common value**, the good is worth the **same** to everyone but **no one knows** exactly what — and the **winner's curse** is that the winner's bid often **exceeds** the true value, because the one who **most overestimated** it wins. *The remedy: bid more cautiously the more uncertain the common value.*
+
+---
+
+<a id="micro12-terms"></a>
+## Key terms
+
+| Term | Meaning |
+|---|---|
+| Strategic interdependence | your best action depends on what others do |
+| Static game | simultaneous, one-shot, complete information |
+| Dominant strategy | best for a player no matter what others do (strict/weak) |
+| Iterated elimination | repeatedly delete dominated strategies to narrow the outcome |
+| Best response | the payoff-maximising action given beliefs about rivals |
+| Nash equilibrium | a profile where no one can gain by deviating alone |
+| Prisoner's dilemma | dominant to defect; NE is worse for both than cooperating |
+| Coordination game | multiple equilibria; need to match expectations |
+| Hawk–dove (chicken) | two equilibria; each wants the other to yield |
+| Mixed strategy | a probability distribution over actions |
+| Indifference condition | choose your mix so the opponent is indifferent |
+| Expected value | Σ probability × payoff |
+| English / Dutch auction | ascending / descending open auction |
+| First-/second-price sealed bid | winner pays own bid / the second-highest bid |
+| Winner's curse | overpaying for a common-value good under uncertainty |
+
+---
+
+<a id="ff-micro12"></a>
+## ★ Fun facts & memorable details (Lecture 12: Game Theory)
+
+> Sticky bits from the game-theory lecture.
+
+- **Two ice-cream stands end up side by side.** Each edges toward the other's customers until both sit in the middle of the beach — strategic interaction in one picture (and why rival shops, parties and petrol stations cluster).
+- **Nobody plays a strictly dominated strategy.** The simplest prediction in game theory: delete the strategies no rational player would ever use, and often the answer falls out.
+- **In a mixed equilibrium, your payoffs set your *opponent's* odds.** Ronaldo's love of scoring left doesn't change how often *he* kicks left — it makes *Carl* dive left more. Beautifully counter-intuitive.
+- **Penalty kicks have no pure equilibrium.** If you always shot the same way, the keeper would always guess it — so the equilibrium is to **randomise**, exactly as real kickers and keepers do.
+- **In a second-price auction, honesty is optimal.** Bid your true value: you win only when it's worth it, and you pay just the runner-up's bid — which is why eBay-style and English auctions reward telling the truth.
+- **The winner's curse.** Win a common-value auction and you should worry: winning means you probably **overbid**, because the biggest optimist takes the prize. The cure is to bid as if you'll win — and shade down.
 
 ---
