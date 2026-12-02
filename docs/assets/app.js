@@ -237,9 +237,18 @@ async function renderQuiz(subject, quizRef) {
     app.innerHTML = `<div class="loading">Could not load exercises. <a href="#/${esc(subject.slug)}">Back</a></div>`;
     return;
   }
-  const questions = Array.isArray(data.questions) ? data.questions : [];
+  const questions = shuffleOpts(Array.isArray(data.questions) ? data.questions : []);
   QUIZ = { subject, ref: quizRef, data, questions, pos: 0, picked: null, revealed: false, score: 0, done: new Set() };
   drawQuiz();
+}
+
+// Shuffle each question's answer options (so the correct one isn't always first).
+function shuffleOpts(qs) {
+  return qs.map((qq) => {
+    const o = [...(qq.options || [])];
+    for (let i = o.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [o[i], o[j]] = [o[j], o[i]]; }
+    return { ...qq, options: o };
+  });
 }
 
 function pickQuizOption(i) {
@@ -252,7 +261,7 @@ function pickQuizOption(i) {
 }
 function nextQuizQ() { if (QUIZ && QUIZ.pos < QUIZ.questions.length) { QUIZ.pos++; QUIZ.picked = null; QUIZ.revealed = false; drawQuiz(); window.scrollTo(0, 0); } }
 function prevQuizQ() { if (QUIZ && QUIZ.pos > 0) { QUIZ.pos--; QUIZ.picked = null; QUIZ.revealed = false; drawQuiz(); window.scrollTo(0, 0); } }
-function restartQuiz() { if (!QUIZ) return; QUIZ.pos = 0; QUIZ.picked = null; QUIZ.revealed = false; QUIZ.score = 0; QUIZ.done = new Set(); drawQuiz(); window.scrollTo(0, 0); }
+function restartQuiz() { if (!QUIZ) return; QUIZ.questions = shuffleOpts(QUIZ.questions); QUIZ.pos = 0; QUIZ.picked = null; QUIZ.revealed = false; QUIZ.score = 0; QUIZ.done = new Set(); drawQuiz(); window.scrollTo(0, 0); }
 
 function drawQuiz() {
   const { subject, ref, data, questions } = QUIZ;
