@@ -1,0 +1,118 @@
+{
+  "subject": "applied-micro",
+  "subjectName": "Applied Microeconomics",
+  "title": "Lecture 4 — Consumer Choice: self-check",
+  "intro": "Quick self-check after reading. Pick an answer to see if you got it (and why).",
+  "questions": [
+    {
+      "prompt": "**Diminishing marginal utility** means that as you consume more of a good:",
+      "options": [
+        {
+          "text": "each extra unit adds less utility than the last",
+          "correct": true
+        },
+        {
+          "text": "total utility falls",
+          "correct": false
+        },
+        {
+          "text": "marginal utility is constant",
+          "correct": false
+        },
+        {
+          "text": "price falls",
+          "correct": false
+        }
+      ],
+      "explanation": "Each additional unit yields **less** extra utility (MU declines)."
+    },
+    {
+      "prompt": "The **marginal rate of substitution (MRS)** equals:",
+      "options": [
+        {
+          "text": "MU_x / MU_y (slope of the indifference curve)",
+          "correct": true
+        },
+        {
+          "text": "p_x / p_y always",
+          "correct": false
+        },
+        {
+          "text": "MU_x × MU_y",
+          "correct": false
+        },
+        {
+          "text": "the budget line slope",
+          "correct": false
+        }
+      ],
+      "explanation": "MRS = MU_x/MU_y = the indifference-curve slope; at the optimum it **equals** the price ratio."
+    },
+    {
+      "prompt": "At the **interior optimum**, the consumer sets:",
+      "options": [
+        {
+          "text": "MRS = p_x/p_y",
+          "correct": true
+        },
+        {
+          "text": "MRS = 0",
+          "correct": false
+        },
+        {
+          "text": "MU_x = MU_y",
+          "correct": false
+        },
+        {
+          "text": "income = 0",
+          "correct": false
+        }
+      ],
+      "explanation": "Tangency of the indifference curve and budget line: **MRS = p_x/p_y**."
+    },
+    {
+      "prompt": "**Cobb-Douglas.** U = x^{0.5}·y^{0.5}, I = 80, p_x = 4, p_y = 2. Optimal **x**?",
+      "options": [
+        {
+          "text": "x = 10",
+          "correct": true
+        },
+        {
+          "text": "x = 20",
+          "correct": false
+        },
+        {
+          "text": "x = 5",
+          "correct": false
+        },
+        {
+          "text": "x = 40",
+          "correct": false
+        }
+      ],
+      "explanation": "Share 0.5 on x: p_x·x = 0.5·80 = 40 ⇒ x = 40/4 = **10**."
+    },
+    {
+      "prompt": "For **perfect substitutes** (U = 3x + 2y) with a higher utility-per-krone on x, the consumer:",
+      "options": [
+        {
+          "text": "buys only x (corner solution)",
+          "correct": true
+        },
+        {
+          "text": "splits spending equally",
+          "correct": false
+        },
+        {
+          "text": "buys only y",
+          "correct": false
+        },
+        {
+          "text": "is at an interior tangency",
+          "correct": false
+        }
+      ],
+      "explanation": "Constant MRS ⇒ buy only the good with higher utility per krone ⇒ **corner solution**."
+    }
+  ]
+}

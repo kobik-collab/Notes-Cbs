@@ -1,0 +1,118 @@
+{
+  "subject": "applied-micro",
+  "subjectName": "Applied Microeconomics",
+  "title": "Lecture 6 — Firms & Production: self-check",
+  "intro": "Quick self-check after reading. Pick an answer to see if you got it (and why).",
+  "questions": [
+    {
+      "prompt": "**Marginal cost.** TC = 40 + 3q². Then MC equals:",
+      "options": [
+        {
+          "text": "6q",
+          "correct": true
+        },
+        {
+          "text": "3q",
+          "correct": false
+        },
+        {
+          "text": "6q + 40",
+          "correct": false
+        },
+        {
+          "text": "3q²",
+          "correct": false
+        }
+      ],
+      "explanation": "MC = dTC/dq = **6q**."
+    },
+    {
+      "prompt": "**Returns to scale.** Q = K^{0.6}·L^{0.6}. The returns to scale are:",
+      "options": [
+        {
+          "text": "increasing",
+          "correct": true
+        },
+        {
+          "text": "constant",
+          "correct": false
+        },
+        {
+          "text": "decreasing",
+          "correct": false
+        },
+        {
+          "text": "none",
+          "correct": false
+        }
+      ],
+      "explanation": "Exponent sum = 1.2 > 1 ⇒ **increasing returns to scale**."
+    },
+    {
+      "prompt": "Marginal cost crosses average cost at:",
+      "options": [
+        {
+          "text": "the minimum of AC",
+          "correct": true
+        },
+        {
+          "text": "the maximum of AC",
+          "correct": false
+        },
+        {
+          "text": "zero output",
+          "correct": false
+        },
+        {
+          "text": "the y-axis",
+          "correct": false
+        }
+      ],
+      "explanation": "MC cuts AC (and AVC) at their **minimum**."
+    },
+    {
+      "prompt": "**Diminishing marginal returns** set in when:",
+      "options": [
+        {
+          "text": "a variable input is added to a fixed input",
+          "correct": true
+        },
+        {
+          "text": "all inputs are scaled up",
+          "correct": false
+        },
+        {
+          "text": "there are economies of scale",
+          "correct": false
+        },
+        {
+          "text": "the firm exits",
+          "correct": false
+        }
+      ],
+      "explanation": "With a **fixed** input, extra variable input eventually **lowers its marginal product**."
+    },
+    {
+      "prompt": "The cost-minimising input mix satisfies:",
+      "options": [
+        {
+          "text": "MP_L/w = MP_K/r",
+          "correct": true
+        },
+        {
+          "text": "MP_L = MP_K",
+          "correct": false
+        },
+        {
+          "text": "w = r",
+          "correct": false
+        },
+        {
+          "text": "MP_L·w = MP_K·r",
+          "correct": false
+        }
+      ],
+      "explanation": "The **last-dollar rule**: equal marginal product per dollar across inputs (MRTS = w/r)."
+    }
+  ]
+}

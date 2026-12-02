@@ -1,0 +1,118 @@
+{
+  "subject": "applied-micro",
+  "subjectName": "Applied Microeconomics",
+  "title": "Lecture 10 — Monopoly: self-check",
+  "intro": "Quick self-check after reading. Pick an answer to see if you got it (and why).",
+  "questions": [
+    {
+      "prompt": "**Marginal revenue.** For monopoly demand p = 80 − 2Q, MR is:",
+      "options": [
+        {
+          "text": "80 − 4Q",
+          "correct": true
+        },
+        {
+          "text": "80 − 2Q",
+          "correct": false
+        },
+        {
+          "text": "80 − Q",
+          "correct": false
+        },
+        {
+          "text": "40 − 2Q",
+          "correct": false
+        }
+      ],
+      "explanation": "Linear demand p = a − bQ ⇒ MR = a − 2bQ (twice the slope): **80 − 4Q**."
+    },
+    {
+      "prompt": "With demand p = 80 − 2Q and MC = 0, the monopoly quantity and price are:",
+      "options": [
+        {
+          "text": "Q = 20, p = 40",
+          "correct": true
+        },
+        {
+          "text": "Q = 40, p = 0",
+          "correct": false
+        },
+        {
+          "text": "Q = 20, p = 60",
+          "correct": false
+        },
+        {
+          "text": "Q = 10, p = 60",
+          "correct": false
+        }
+      ],
+      "explanation": "MR = MC: 80 − 4Q = 0 ⇒ Q = 20, p = 80 − 40 = **40**."
+    },
+    {
+      "prompt": "The **Lerner index** of market power equals:",
+      "options": [
+        {
+          "text": "(p − MC)/p = 1/|ε|",
+          "correct": true
+        },
+        {
+          "text": "p − MC",
+          "correct": false
+        },
+        {
+          "text": "MR − MC",
+          "correct": false
+        },
+        {
+          "text": "AC/MC",
+          "correct": false
+        }
+      ],
+      "explanation": "L = (p − MC)/p = 1/|ε|: 0 for competition, →1 for strong market power."
+    },
+    {
+      "prompt": "A monopoly's marginal revenue is **below** its price because:",
+      "options": [
+        {
+          "text": "selling one more unit means cutting the price on all units",
+          "correct": true
+        },
+        {
+          "text": "it is a price taker",
+          "correct": false
+        },
+        {
+          "text": "MC is high",
+          "correct": false
+        },
+        {
+          "text": "demand is horizontal",
+          "correct": false
+        }
+      ],
+      "explanation": "To sell more it lowers the price on **every** unit ⇒ MR = p + (slope)·Q < p."
+    },
+    {
+      "prompt": "Monopoly causes deadweight loss because it:",
+      "options": [
+        {
+          "text": "produces less than the competitive quantity (p > MC)",
+          "correct": true
+        },
+        {
+          "text": "produces more than efficient",
+          "correct": false
+        },
+        {
+          "text": "sets p = MC",
+          "correct": false
+        },
+        {
+          "text": "has no costs",
+          "correct": false
+        }
+      ],
+      "explanation": "It restricts output to raise price, leaving **p > MC** and forgoing beneficial trades."
+    }
+  ]
+}

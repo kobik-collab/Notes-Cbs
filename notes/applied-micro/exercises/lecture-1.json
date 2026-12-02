@@ -1,0 +1,118 @@
+{
+  "subject": "applied-micro",
+  "subjectName": "Applied Microeconomics",
+  "title": "Lecture 1 — Principles: self-check",
+  "intro": "Quick self-check after reading. Pick an answer to see if you got it (and why).",
+  "questions": [
+    {
+      "prompt": "**Opportunity cost** is best described as:",
+      "options": [
+        {
+          "text": "the value of the next-best alternative given up",
+          "correct": true
+        },
+        {
+          "text": "only the money spent",
+          "correct": false
+        },
+        {
+          "text": "total cost minus benefit",
+          "correct": false
+        },
+        {
+          "text": "the cost of the last unit",
+          "correct": false
+        }
+      ],
+      "explanation": "It's the value of the **best forgone alternative** — includes implicit costs, not just cash."
+    },
+    {
+      "prompt": "**Marginal thinking.** MB = 30 − Q, MC = Q + 6. The optimal Q is:",
+      "options": [
+        {
+          "text": "Q = 12",
+          "correct": true
+        },
+        {
+          "text": "Q = 8",
+          "correct": false
+        },
+        {
+          "text": "Q = 24",
+          "correct": false
+        },
+        {
+          "text": "Q = 18",
+          "correct": false
+        }
+      ],
+      "explanation": "Set MB = MC: 30 − Q = Q + 6 ⇒ 24 = 2Q ⇒ **Q = 12**."
+    },
+    {
+      "prompt": "\"The minimum wage **should** be raised\" is a:",
+      "options": [
+        {
+          "text": "normative statement",
+          "correct": true
+        },
+        {
+          "text": "positive statement",
+          "correct": false
+        },
+        {
+          "text": "testable prediction",
+          "correct": false
+        },
+        {
+          "text": "model assumption",
+          "correct": false
+        }
+      ],
+      "explanation": "'Should' = a **value judgement** ⇒ normative (positive = descriptive/testable)."
+    },
+    {
+      "prompt": "A **sunk cost** should be:",
+      "options": [
+        {
+          "text": "ignored in the decision going forward",
+          "correct": true
+        },
+        {
+          "text": "always recovered first",
+          "correct": false
+        },
+        {
+          "text": "added to marginal cost",
+          "correct": false
+        },
+        {
+          "text": "minimised",
+          "correct": false
+        }
+      ],
+      "explanation": "It's already spent and unrecoverable, so a rational decision **ignores** it."
+    },
+    {
+      "prompt": "In **equilibrium**, by definition:",
+      "options": [
+        {
+          "text": "no one can do better by changing their own behaviour",
+          "correct": true
+        },
+        {
+          "text": "everyone is equally well off",
+          "correct": false
+        },
+        {
+          "text": "prices are set by the government",
+          "correct": false
+        },
+        {
+          "text": "total output is zero",
+          "correct": false
+        }
+      ],
+      "explanation": "Equilibrium = a state where **no individual has an incentive to change** what they're doing."
+    }
+  ]
+}

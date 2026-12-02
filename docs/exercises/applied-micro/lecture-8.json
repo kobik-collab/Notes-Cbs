@@ -1,0 +1,118 @@
+{
+  "subject": "applied-micro",
+  "subjectName": "Applied Microeconomics",
+  "title": "Lecture 8/9 — Benefits of Competition: self-check",
+  "intro": "Quick self-check after reading. Pick an answer to see if you got it (and why).",
+  "questions": [
+    {
+      "prompt": "**Consumer surplus** is the area:",
+      "options": [
+        {
+          "text": "under the demand curve and above the price",
+          "correct": true
+        },
+        {
+          "text": "under the supply curve",
+          "correct": false
+        },
+        {
+          "text": "between MR and MC",
+          "correct": false
+        },
+        {
+          "text": "above demand",
+          "correct": false
+        }
+      ],
+      "explanation": "CS = willingness to pay (demand) minus the price paid, summed over units."
+    },
+    {
+      "prompt": "**Producer surplus** equals:",
+      "options": [
+        {
+          "text": "revenue minus variable cost (R − VC)",
+          "correct": true
+        },
+        {
+          "text": "total revenue",
+          "correct": false
+        },
+        {
+          "text": "fixed cost",
+          "correct": false
+        },
+        {
+          "text": "consumer surplus",
+          "correct": false
+        }
+      ],
+      "explanation": "PS = R − VC; it equals **profit** when fixed costs are zero (the long run)."
+    },
+    {
+      "prompt": "Total welfare W = CS + PS is **maximised** at:",
+      "options": [
+        {
+          "text": "the competitive equilibrium",
+          "correct": true
+        },
+        {
+          "text": "the monopoly quantity",
+          "correct": false
+        },
+        {
+          "text": "zero output",
+          "correct": false
+        },
+        {
+          "text": "any price floor",
+          "correct": false
+        }
+      ],
+      "explanation": "The competitive (Q, p) produces every unit worth more than its cost ⇒ **W is maximised**."
+    },
+    {
+      "prompt": "**Deadweight loss** is:",
+      "options": [
+        {
+          "text": "surplus lost that goes to no one",
+          "correct": true
+        },
+        {
+          "text": "a transfer to the government",
+          "correct": false
+        },
+        {
+          "text": "producer profit",
+          "correct": false
+        },
+        {
+          "text": "equal to tax revenue",
+          "correct": false
+        }
+      ],
+      "explanation": "DWL = the value of mutually beneficial trades that **don't happen** — pure loss."
+    },
+    {
+      "prompt": "Cost minimisation (how to produce) picks the input mix where:",
+      "options": [
+        {
+          "text": "the isoquant is tangent to the lowest isocost (MRTS = w/r)",
+          "correct": true
+        },
+        {
+          "text": "output is maximised",
+          "correct": false
+        },
+        {
+          "text": "MR = MC",
+          "correct": false
+        },
+        {
+          "text": "AFC is zero",
+          "correct": false
+        }
+      ],
+      "explanation": "Lowest-cost input mix = **tangency of isoquant and isocost**, i.e. MRTS = w/r."
+    }
+  ]
+}

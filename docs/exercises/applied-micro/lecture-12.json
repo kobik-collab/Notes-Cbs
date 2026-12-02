@@ -1,0 +1,118 @@
+{
+  "subject": "applied-micro",
+  "subjectName": "Applied Microeconomics",
+  "title": "Lecture 12 — Game Theory: self-check",
+  "intro": "Quick self-check after reading. Pick an answer to see if you got it (and why).",
+  "questions": [
+    {
+      "prompt": "A **Nash equilibrium** is a strategy profile where:",
+      "options": [
+        {
+          "text": "no player can gain by changing strategy alone",
+          "correct": true
+        },
+        {
+          "text": "everyone cooperates",
+          "correct": false
+        },
+        {
+          "text": "total payoff is maximised",
+          "correct": false
+        },
+        {
+          "text": "players move in turn",
+          "correct": false
+        }
+      ],
+      "explanation": "Everyone best-responds, so **no unilateral deviation** helps."
+    },
+    {
+      "prompt": "A **dominant strategy** is one that:",
+      "options": [
+        {
+          "text": "is best no matter what others do",
+          "correct": true
+        },
+        {
+          "text": "is best only if others cooperate",
+          "correct": false
+        },
+        {
+          "text": "requires randomising",
+          "correct": false
+        },
+        {
+          "text": "maximises joint welfare",
+          "correct": false
+        }
+      ],
+      "explanation": "Best regardless of rivals' choices; if all have one, the outcome is pinned down."
+    },
+    {
+      "prompt": "A **mixed strategy** (randomising) is needed when:",
+      "options": [
+        {
+          "text": "there is no pure-strategy equilibrium",
+          "correct": true
+        },
+        {
+          "text": "one action dominates",
+          "correct": false
+        },
+        {
+          "text": "players move sequentially",
+          "correct": false
+        },
+        {
+          "text": "payoffs are unknown",
+          "correct": false
+        }
+      ],
+      "explanation": "When no pure NE exists (matching pennies, penalties), players randomise to avoid being exploited."
+    },
+    {
+      "prompt": "In a sealed-bid **second-price (Vickrey)** auction, your optimal bid is:",
+      "options": [
+        {
+          "text": "your true value",
+          "correct": true
+        },
+        {
+          "text": "below your value",
+          "correct": false
+        },
+        {
+          "text": "above your value",
+          "correct": false
+        },
+        {
+          "text": "zero",
+          "correct": false
+        }
+      ],
+      "explanation": "Bidding your true value is (weakly) dominant — you pay only the runner-up's bid."
+    },
+    {
+      "prompt": "The **winner's curse** is the risk that, in a common-value auction, the winner:",
+      "options": [
+        {
+          "text": "overpaid relative to the true value",
+          "correct": true
+        },
+        {
+          "text": "got a bargain",
+          "correct": false
+        },
+        {
+          "text": "paid exactly the value",
+          "correct": false
+        },
+        {
+          "text": "never wins",
+          "correct": false
+        }
+      ],
+      "explanation": "The winner is usually whoever most **over-estimated** the uncertain value ⇒ likely overpaid."
+    }
+  ]
+}

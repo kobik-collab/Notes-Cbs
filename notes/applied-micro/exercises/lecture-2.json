@@ -1,0 +1,118 @@
+{
+  "subject": "applied-micro",
+  "subjectName": "Applied Microeconomics",
+  "title": "Lecture 2 — Supply & Demand: self-check",
+  "intro": "Quick self-check after reading. Pick an answer to see if you got it (and why).",
+  "questions": [
+    {
+      "prompt": "**Equilibrium.** Demand p = 50 − 2Q, supply p = 10 + 2Q. The equilibrium (Q, p) is:",
+      "options": [
+        {
+          "text": "Q = 10, p = 30",
+          "correct": true
+        },
+        {
+          "text": "Q = 20, p = 10",
+          "correct": false
+        },
+        {
+          "text": "Q = 10, p = 20",
+          "correct": false
+        },
+        {
+          "text": "Q = 15, p = 20",
+          "correct": false
+        }
+      ],
+      "explanation": "50 − 2Q = 10 + 2Q ⇒ 40 = 4Q ⇒ Q = 10, p = 30."
+    },
+    {
+      "prompt": "A rise in consumer **income** (for a normal good) causes:",
+      "options": [
+        {
+          "text": "a rightward shift of demand",
+          "correct": true
+        },
+        {
+          "text": "a movement up the demand curve",
+          "correct": false
+        },
+        {
+          "text": "a shift of supply",
+          "correct": false
+        },
+        {
+          "text": "no change",
+          "correct": false
+        }
+      ],
+      "explanation": "Income is a demand **shifter** (not the good's own price), so demand **shifts right**."
+    },
+    {
+      "prompt": "A **binding price ceiling** (below equilibrium) causes:",
+      "options": [
+        {
+          "text": "a shortage",
+          "correct": true
+        },
+        {
+          "text": "a surplus",
+          "correct": false
+        },
+        {
+          "text": "higher prices",
+          "correct": false
+        },
+        {
+          "text": "no effect",
+          "correct": false
+        }
+      ],
+      "explanation": "Price held below equilibrium ⇒ quantity demanded > supplied ⇒ **shortage**."
+    },
+    {
+      "prompt": "A change in the **good's own price** causes:",
+      "options": [
+        {
+          "text": "a movement along the demand curve",
+          "correct": true
+        },
+        {
+          "text": "a shift of the demand curve",
+          "correct": false
+        },
+        {
+          "text": "a shift of supply",
+          "correct": false
+        },
+        {
+          "text": "nothing",
+          "correct": false
+        }
+      ],
+      "explanation": "Own-price = **movement along**; other factors shift the curve."
+    },
+    {
+      "prompt": "A binding **price floor** (e.g. minimum wage above equilibrium) causes:",
+      "options": [
+        {
+          "text": "a surplus",
+          "correct": true
+        },
+        {
+          "text": "a shortage",
+          "correct": false
+        },
+        {
+          "text": "equilibrium",
+          "correct": false
+        },
+        {
+          "text": "higher demand",
+          "correct": false
+        }
+      ],
+      "explanation": "Price held above equilibrium ⇒ quantity supplied > demanded ⇒ **surplus** (e.g. unemployment)."
+    }
+  ]
+}

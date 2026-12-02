@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:02:19.826Z",
+  "generatedAt": "2026-12-02T17:41:10.250Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -15,77 +15,121 @@
           "title": "Lecture 1: Principles of Economics (Chapter 1)",
           "pdf": "pdfs/applied-micro/lecture-1.pdf",
           "sizeKB": 9167,
-          "section": null
+          "section": null,
+          "exercises": {
+            "json": "exercises/applied-micro/lecture-1.json",
+            "count": 5
+          }
         },
         {
           "slug": "lecture-2",
           "title": "Lecture 2: Supply and Demand (Chapter 2)",
           "pdf": "pdfs/applied-micro/lecture-2.pdf",
           "sizeKB": 1230,
-          "section": null
+          "section": null,
+          "exercises": {
+            "json": "exercises/applied-micro/lecture-2.json",
+            "count": 5
+          }
         },
         {
           "slug": "lecture-3",
           "title": "Lecture 3: Elasticities & Taxes — the Supply & Demand model II (Ch. 2 recap · §6.4)",
           "pdf": "pdfs/applied-micro/lecture-3.pdf",
           "sizeKB": 1416,
-          "section": null
+          "section": null,
+          "exercises": {
+            "json": "exercises/applied-micro/lecture-3.json",
+            "count": 5
+          }
         },
         {
           "slug": "lecture-4",
           "title": "Lecture 4: Consumer Choice (Chapter 5)",
           "pdf": "pdfs/applied-micro/lecture-4.pdf",
           "sizeKB": 1171,
-          "section": null
+          "section": null,
+          "exercises": {
+            "json": "exercises/applied-micro/lecture-4.json",
+            "count": 5
+          }
         },
         {
           "slug": "lecture-5",
           "title": "Lecture 5: Applying Consumer Theory (Chapter 5 · §6.5)",
           "pdf": "pdfs/applied-micro/lecture-5.pdf",
           "sizeKB": 1209,
-          "section": null
+          "section": null,
+          "exercises": {
+            "json": "exercises/applied-micro/lecture-5.json",
+            "count": 5
+          }
         },
         {
           "slug": "lecture-6",
           "title": "Lecture 6: Firms and Production (Chapters 3–4)",
           "pdf": "pdfs/applied-micro/lecture-6.pdf",
           "sizeKB": 806,
-          "section": null
+          "section": null,
+          "exercises": {
+            "json": "exercises/applied-micro/lecture-6.json",
+            "count": 5
+          }
         },
         {
           "slug": "lecture-7",
           "title": "Lecture 7: Competition & Long-Run Production (Chapter 4)",
           "pdf": "pdfs/applied-micro/lecture-7.pdf",
           "sizeKB": 598,
-          "section": null
+          "section": null,
+          "exercises": {
+            "json": "exercises/applied-micro/lecture-7.json",
+            "count": 5
+          }
         },
         {
           "slug": "lecture-8",
           "title": "Lecture 8/9: The Benefits of Competition & How to Produce (Chapters 7 · 3.5)",
           "pdf": "pdfs/applied-micro/lecture-8.pdf",
           "sizeKB": 470,
-          "section": null
+          "section": null,
+          "exercises": {
+            "json": "exercises/applied-micro/lecture-8.json",
+            "count": 5
+          }
         },
         {
           "slug": "lecture-10",
           "title": "Lecture 10: Monopoly (Chapter 9)",
           "pdf": "pdfs/applied-micro/lecture-10.pdf",
           "sizeKB": 473,
-          "section": null
+          "section": null,
+          "exercises": {
+            "json": "exercises/applied-micro/lecture-10.json",
+            "count": 5
+          }
         },
         {
           "slug": "lecture-11",
           "title": "Lecture 11: Price Discrimination (Chapter 12)",
           "pdf": "pdfs/applied-micro/lecture-11.pdf",
           "sizeKB": 313,
-          "section": null
+          "section": null,
+          "exercises": {
+            "json": "exercises/applied-micro/lecture-11.json",
+            "count": 5
+          }
         },
         {
           "slug": "lecture-12",
           "title": "Lecture 12: Game Theory (Chapter 11.1)",
           "pdf": "pdfs/applied-micro/lecture-12.pdf",
           "sizeKB": 319,
-          "section": null
+          "section": null,
+          "exercises": {
+            "json": "exercises/applied-micro/lecture-12.json",
+            "count": 5
+          }
         },
         {
           "slug": "exam-style-practice-problems-with-full-solutions",

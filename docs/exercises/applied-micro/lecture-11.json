@@ -1,0 +1,118 @@
+{
+  "subject": "applied-micro",
+  "subjectName": "Applied Microeconomics",
+  "title": "Lecture 11 — Price Discrimination: self-check",
+  "intro": "Quick self-check after reading. Pick an answer to see if you got it (and why).",
+  "questions": [
+    {
+      "prompt": "Which is **NOT** one of the three conditions for price discrimination?",
+      "options": [
+        {
+          "text": "the good is a public good",
+          "correct": true
+        },
+        {
+          "text": "the firm has market power",
+          "correct": false
+        },
+        {
+          "text": "demand differs and is identifiable",
+          "correct": false
+        },
+        {
+          "text": "resale can be prevented",
+          "correct": false
+        }
+      ],
+      "explanation": "The three conditions: market power, identifiable demand differences, no resale. 'Public good' is not one."
+    },
+    {
+      "prompt": "**Perfect (first-degree)** price discrimination is:",
+      "options": [
+        {
+          "text": "efficient, but all surplus goes to the firm",
+          "correct": true
+        },
+        {
+          "text": "inefficient (creates DWL)",
+          "correct": false
+        },
+        {
+          "text": "the same as a uniform price",
+          "correct": false
+        },
+        {
+          "text": "impossible",
+          "correct": false
+        }
+      ],
+      "explanation": "It produces the efficient quantity (no DWL) but captures each unit's full WTP ⇒ **all surplus to the producer**, CS = 0."
+    },
+    {
+      "prompt": "Under **group (third-degree)** price discrimination, the firm charges a higher price to the group with:",
+      "options": [
+        {
+          "text": "less elastic demand",
+          "correct": true
+        },
+        {
+          "text": "more elastic demand",
+          "correct": false
+        },
+        {
+          "text": "the lowest income",
+          "correct": false
+        },
+        {
+          "text": "the smallest size",
+          "correct": false
+        }
+      ],
+      "explanation": "Set MR = MC in each market; the **less elastic** group tolerates a higher markup."
+    },
+    {
+      "prompt": "**Two-part pricing** consists of:",
+      "options": [
+        {
+          "text": "an access fee plus a per-unit price",
+          "correct": true
+        },
+        {
+          "text": "two separate taxes",
+          "correct": false
+        },
+        {
+          "text": "two goods bundled",
+          "correct": false
+        },
+        {
+          "text": "a single price",
+          "correct": false
+        }
+      ],
+      "explanation": "E.g. a gym membership fee + per-visit charge: the fee captures consumer surplus."
+    },
+    {
+      "prompt": "**Arbitrage** undermines price discrimination because buyers:",
+      "options": [
+        {
+          "text": "resell from the cheap market to the dear one",
+          "correct": true
+        },
+        {
+          "text": "refuse to buy",
+          "correct": false
+        },
+        {
+          "text": "pay the access fee twice",
+          "correct": false
+        },
+        {
+          "text": "face higher marginal cost",
+          "correct": false
+        }
+      ],
+      "explanation": "If buyers can **buy low and resell high**, the price gap collapses ⇒ firms must prevent resale."
+    }
+  ]
+}

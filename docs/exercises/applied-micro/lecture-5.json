@@ -1,0 +1,118 @@
+{
+  "subject": "applied-micro",
+  "subjectName": "Applied Microeconomics",
+  "title": "Lecture 5 — Applying Consumer Theory: self-check",
+  "intro": "Quick self-check after reading. Pick an answer to see if you got it (and why).",
+  "questions": [
+    {
+      "prompt": "The **substitution effect** of a price fall always:",
+      "options": [
+        {
+          "text": "raises the quantity of that good",
+          "correct": true
+        },
+        {
+          "text": "lowers it",
+          "correct": false
+        },
+        {
+          "text": "is zero",
+          "correct": false
+        },
+        {
+          "text": "equals the income effect",
+          "correct": false
+        }
+      ],
+      "explanation": "The now-cheaper good becomes relatively more attractive ⇒ substitution effect **always raises** its quantity."
+    },
+    {
+      "prompt": "For an **inferior** good, the income effect of a price fall:",
+      "options": [
+        {
+          "text": "pushes quantity in the opposite direction to the substitution effect",
+          "correct": true
+        },
+        {
+          "text": "reinforces the substitution effect",
+          "correct": false
+        },
+        {
+          "text": "is zero",
+          "correct": false
+        },
+        {
+          "text": "makes demand vertical",
+          "correct": false
+        }
+      ],
+      "explanation": "Inferior: higher real income lowers demand, **opposing** the substitution effect."
+    },
+    {
+      "prompt": "A **Giffen good** has:",
+      "options": [
+        {
+          "text": "an upward-sloping demand curve",
+          "correct": true
+        },
+        {
+          "text": "a horizontal demand curve",
+          "correct": false
+        },
+        {
+          "text": "a vertical demand curve",
+          "correct": false
+        },
+        {
+          "text": "constant MU",
+          "correct": false
+        }
+      ],
+      "explanation": "A strongly inferior good whose **income effect dominates** ⇒ demand rises when price rises."
+    },
+    {
+      "prompt": "You derive an individual's **demand curve** by:",
+      "options": [
+        {
+          "text": "re-solving the optimum as the good's price varies",
+          "correct": true
+        },
+        {
+          "text": "fixing quantity and varying income",
+          "correct": false
+        },
+        {
+          "text": "summing marginal costs",
+          "correct": false
+        },
+        {
+          "text": "setting MR = MC",
+          "correct": false
+        }
+      ],
+      "explanation": "Change one price, re-solve the optimal bundle, repeat ⇒ the optimal quantities trace out **demand**."
+    },
+    {
+      "prompt": "The **backward-bending labour supply** curve occurs when, at high wages:",
+      "options": [
+        {
+          "text": "the income effect dominates, so people work less",
+          "correct": true
+        },
+        {
+          "text": "the substitution effect dominates",
+          "correct": false
+        },
+        {
+          "text": "leisure is inferior",
+          "correct": false
+        },
+        {
+          "text": "wages don't matter",
+          "correct": false
+        }
+      ],
+      "explanation": "At high wages the **income effect** (wanting more leisure) can outweigh the substitution effect ⇒ hours fall."
+    }
+  ]
+}
