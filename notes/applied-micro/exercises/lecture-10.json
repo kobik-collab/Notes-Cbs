@@ -12,15 +12,15 @@
           "correct": true
         },
         {
-          "text": "80 − 2Q",
-          "correct": false
-        },
-        {
           "text": "80 − Q",
           "correct": false
         },
         {
           "text": "40 − 2Q",
+          "correct": false
+        },
+        {
+          "text": "80 − 2Q",
           "correct": false
         }
       ],
@@ -34,15 +34,15 @@
           "correct": true
         },
         {
-          "text": "Q = 40, p = 0",
-          "correct": false
-        },
-        {
           "text": "Q = 20, p = 60",
           "correct": false
         },
         {
           "text": "Q = 10, p = 60",
+          "correct": false
+        },
+        {
+          "text": "Q = 40, p = 0",
           "correct": false
         }
       ],
@@ -52,20 +52,20 @@
       "prompt": "The **Lerner index** of market power equals:",
       "options": [
         {
-          "text": "(p − MC)/p = 1/|ε|",
-          "correct": true
-        },
-        {
-          "text": "p − MC",
-          "correct": false
-        },
-        {
           "text": "MR − MC",
           "correct": false
         },
         {
           "text": "AC/MC",
           "correct": false
+        },
+        {
+          "text": "p − MC",
+          "correct": false
+        },
+        {
+          "text": "(p − MC)/p = 1/|ε|",
+          "correct": true
         }
       ],
       "explanation": "L = (p − MC)/p = 1/|ε|: 0 for competition, →1 for strong market power."
@@ -73,10 +73,6 @@
     {
       "prompt": "A monopoly's marginal revenue is **below** its price because:",
       "options": [
-        {
-          "text": "selling one more unit means cutting the price on all units",
-          "correct": true
-        },
         {
           "text": "it is a price taker",
           "correct": false
@@ -88,6 +84,10 @@
         {
           "text": "demand is horizontal",
           "correct": false
+        },
+        {
+          "text": "selling one more unit means cutting the price on all units",
+          "correct": true
         }
       ],
       "explanation": "To sell more it lowers the price on **every** unit ⇒ MR = p + (slope)·Q < p."
@@ -96,16 +96,16 @@
       "prompt": "Monopoly causes deadweight loss because it:",
       "options": [
         {
-          "text": "produces less than the competitive quantity (p > MC)",
-          "correct": true
+          "text": "sets p = MC",
+          "correct": false
         },
         {
           "text": "produces more than efficient",
           "correct": false
         },
         {
-          "text": "sets p = MC",
-          "correct": false
+          "text": "produces less than the competitive quantity (p > MC)",
+          "correct": true
         },
         {
           "text": "has no costs",

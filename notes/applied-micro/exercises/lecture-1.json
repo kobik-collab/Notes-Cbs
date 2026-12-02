@@ -8,15 +8,15 @@
       "prompt": "**Opportunity cost** is best described as:",
       "options": [
         {
+          "text": "total cost minus benefit",
+          "correct": false
+        },
+        {
           "text": "the value of the next-best alternative given up",
           "correct": true
         },
         {
           "text": "only the money spent",
-          "correct": false
-        },
-        {
-          "text": "total cost minus benefit",
           "correct": false
         },
         {
@@ -30,11 +30,11 @@
       "prompt": "**Marginal thinking.** MB = 30 − Q, MC = Q + 6. The optimal Q is:",
       "options": [
         {
-          "text": "Q = 12",
-          "correct": true
+          "text": "Q = 8",
+          "correct": false
         },
         {
-          "text": "Q = 8",
+          "text": "Q = 18",
           "correct": false
         },
         {
@@ -42,8 +42,8 @@
           "correct": false
         },
         {
-          "text": "Q = 18",
-          "correct": false
+          "text": "Q = 12",
+          "correct": true
         }
       ],
       "explanation": "Set MB = MC: 30 − Q = Q + 6 ⇒ 24 = 2Q ⇒ **Q = 12**."
@@ -52,20 +52,20 @@
       "prompt": "\"The minimum wage **should** be raised\" is a:",
       "options": [
         {
-          "text": "normative statement",
-          "correct": true
+          "text": "testable prediction",
+          "correct": false
         },
         {
           "text": "positive statement",
           "correct": false
         },
         {
-          "text": "testable prediction",
+          "text": "model assumption",
           "correct": false
         },
         {
-          "text": "model assumption",
-          "correct": false
+          "text": "normative statement",
+          "correct": true
         }
       ],
       "explanation": "'Should' = a **value judgement** ⇒ normative (positive = descriptive/testable)."
@@ -73,10 +73,6 @@
     {
       "prompt": "A **sunk cost** should be:",
       "options": [
-        {
-          "text": "ignored in the decision going forward",
-          "correct": true
-        },
         {
           "text": "always recovered first",
           "correct": false
@@ -88,6 +84,10 @@
         {
           "text": "minimised",
           "correct": false
+        },
+        {
+          "text": "ignored in the decision going forward",
+          "correct": true
         }
       ],
       "explanation": "It's already spent and unrecoverable, so a rational decision **ignores** it."
@@ -104,11 +104,11 @@
           "correct": false
         },
         {
-          "text": "prices are set by the government",
+          "text": "total output is zero",
           "correct": false
         },
         {
-          "text": "total output is zero",
+          "text": "prices are set by the government",
           "correct": false
         }
       ],

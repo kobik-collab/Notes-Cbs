@@ -8,11 +8,7 @@
       "prompt": "**Marginal cost.** TC = 40 + 3q². Then MC equals:",
       "options": [
         {
-          "text": "6q",
-          "correct": true
-        },
-        {
-          "text": "3q",
+          "text": "3q²",
           "correct": false
         },
         {
@@ -20,8 +16,12 @@
           "correct": false
         },
         {
-          "text": "3q²",
+          "text": "3q",
           "correct": false
+        },
+        {
+          "text": "6q",
+          "correct": true
         }
       ],
       "explanation": "MC = dTC/dq = **6q**."
@@ -30,11 +30,11 @@
       "prompt": "**Returns to scale.** Q = K^{0.6}·L^{0.6}. The returns to scale are:",
       "options": [
         {
-          "text": "increasing",
-          "correct": true
+          "text": "constant",
+          "correct": false
         },
         {
-          "text": "constant",
+          "text": "none",
           "correct": false
         },
         {
@@ -42,8 +42,8 @@
           "correct": false
         },
         {
-          "text": "none",
-          "correct": false
+          "text": "increasing",
+          "correct": true
         }
       ],
       "explanation": "Exponent sum = 1.2 > 1 ⇒ **increasing returns to scale**."
@@ -56,15 +56,15 @@
           "correct": true
         },
         {
-          "text": "the maximum of AC",
-          "correct": false
-        },
-        {
           "text": "zero output",
           "correct": false
         },
         {
           "text": "the y-axis",
+          "correct": false
+        },
+        {
+          "text": "the maximum of AC",
           "correct": false
         }
       ],
@@ -74,20 +74,20 @@
       "prompt": "**Diminishing marginal returns** set in when:",
       "options": [
         {
-          "text": "a variable input is added to a fixed input",
-          "correct": true
-        },
-        {
-          "text": "all inputs are scaled up",
-          "correct": false
-        },
-        {
           "text": "there are economies of scale",
           "correct": false
         },
         {
           "text": "the firm exits",
           "correct": false
+        },
+        {
+          "text": "all inputs are scaled up",
+          "correct": false
+        },
+        {
+          "text": "a variable input is added to a fixed input",
+          "correct": true
         }
       ],
       "explanation": "With a **fixed** input, extra variable input eventually **lowers its marginal product**."
@@ -96,11 +96,11 @@
       "prompt": "The cost-minimising input mix satisfies:",
       "options": [
         {
-          "text": "MP_L/w = MP_K/r",
-          "correct": true
+          "text": "MP_L = MP_K",
+          "correct": false
         },
         {
-          "text": "MP_L = MP_K",
+          "text": "MP_L·w = MP_K·r",
           "correct": false
         },
         {
@@ -108,8 +108,8 @@
           "correct": false
         },
         {
-          "text": "MP_L·w = MP_K·r",
-          "correct": false
+          "text": "MP_L/w = MP_K/r",
+          "correct": true
         }
       ],
       "explanation": "The **last-dollar rule**: equal marginal product per dollar across inputs (MRTS = w/r)."

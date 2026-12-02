@@ -8,8 +8,8 @@
       "prompt": "Which is **NOT** one of the three conditions for price discrimination?",
       "options": [
         {
-          "text": "the good is a public good",
-          "correct": true
+          "text": "resale can be prevented",
+          "correct": false
         },
         {
           "text": "the firm has market power",
@@ -20,8 +20,8 @@
           "correct": false
         },
         {
-          "text": "resale can be prevented",
-          "correct": false
+          "text": "the good is a public good",
+          "correct": true
         }
       ],
       "explanation": "The three conditions: market power, identifiable demand differences, no resale. 'Public good' is not one."
@@ -52,19 +52,19 @@
       "prompt": "Under **group (third-degree)** price discrimination, the firm charges a higher price to the group with:",
       "options": [
         {
-          "text": "less elastic demand",
-          "correct": true
-        },
-        {
           "text": "more elastic demand",
           "correct": false
         },
         {
-          "text": "the lowest income",
-          "correct": false
+          "text": "less elastic demand",
+          "correct": true
         },
         {
           "text": "the smallest size",
+          "correct": false
+        },
+        {
+          "text": "the lowest income",
           "correct": false
         }
       ],
@@ -74,19 +74,19 @@
       "prompt": "**Two-part pricing** consists of:",
       "options": [
         {
-          "text": "an access fee plus a per-unit price",
-          "correct": true
-        },
-        {
-          "text": "two separate taxes",
-          "correct": false
-        },
-        {
           "text": "two goods bundled",
           "correct": false
         },
         {
+          "text": "an access fee plus a per-unit price",
+          "correct": true
+        },
+        {
           "text": "a single price",
+          "correct": false
+        },
+        {
+          "text": "two separate taxes",
           "correct": false
         }
       ],
@@ -100,15 +100,15 @@
           "correct": true
         },
         {
-          "text": "refuse to buy",
-          "correct": false
-        },
-        {
           "text": "pay the access fee twice",
           "correct": false
         },
         {
           "text": "face higher marginal cost",
+          "correct": false
+        },
+        {
+          "text": "refuse to buy",
           "correct": false
         }
       ],

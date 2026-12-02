@@ -8,19 +8,19 @@
       "prompt": "**Diminishing marginal utility** means that as you consume more of a good:",
       "options": [
         {
-          "text": "each extra unit adds less utility than the last",
-          "correct": true
-        },
-        {
-          "text": "total utility falls",
-          "correct": false
-        },
-        {
           "text": "marginal utility is constant",
           "correct": false
         },
         {
+          "text": "each extra unit adds less utility than the last",
+          "correct": true
+        },
+        {
           "text": "price falls",
+          "correct": false
+        },
+        {
+          "text": "total utility falls",
           "correct": false
         }
       ],
@@ -30,16 +30,16 @@
       "prompt": "The **marginal rate of substitution (MRS)** equals:",
       "options": [
         {
-          "text": "MU_x / MU_y (slope of the indifference curve)",
-          "correct": true
+          "text": "MU_x × MU_y",
+          "correct": false
         },
         {
           "text": "p_x / p_y always",
           "correct": false
         },
         {
-          "text": "MU_x × MU_y",
-          "correct": false
+          "text": "MU_x / MU_y (slope of the indifference curve)",
+          "correct": true
         },
         {
           "text": "the budget line slope",
@@ -52,19 +52,19 @@
       "prompt": "At the **interior optimum**, the consumer sets:",
       "options": [
         {
-          "text": "MRS = p_x/p_y",
-          "correct": true
-        },
-        {
           "text": "MRS = 0",
           "correct": false
         },
         {
-          "text": "MU_x = MU_y",
-          "correct": false
+          "text": "MRS = p_x/p_y",
+          "correct": true
         },
         {
           "text": "income = 0",
+          "correct": false
+        },
+        {
+          "text": "MU_x = MU_y",
           "correct": false
         }
       ],
@@ -74,11 +74,11 @@
       "prompt": "**Cobb-Douglas.** U = x^{0.5}·y^{0.5}, I = 80, p_x = 4, p_y = 2. Optimal **x**?",
       "options": [
         {
-          "text": "x = 10",
-          "correct": true
+          "text": "x = 20",
+          "correct": false
         },
         {
-          "text": "x = 20",
+          "text": "x = 40",
           "correct": false
         },
         {
@@ -86,8 +86,8 @@
           "correct": false
         },
         {
-          "text": "x = 40",
-          "correct": false
+          "text": "x = 10",
+          "correct": true
         }
       ],
       "explanation": "Share 0.5 on x: p_x·x = 0.5·80 = 40 ⇒ x = 40/4 = **10**."
@@ -100,11 +100,11 @@
           "correct": true
         },
         {
-          "text": "splits spending equally",
+          "text": "buys only y",
           "correct": false
         },
         {
-          "text": "buys only y",
+          "text": "splits spending equally",
           "correct": false
         },
         {

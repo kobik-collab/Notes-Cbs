@@ -23,7 +23,7 @@
       "prompt": "**Opportunity cost.** In one hour you can make 4 shirts **or** 12 loaves of bread. What is the opportunity cost of **one shirt**?",
       "options": [
         {
-          "text": "1/3 of a loaf",
+          "text": "12 loaves",
           "correct": false
         },
         {
@@ -31,11 +31,11 @@
           "correct": true
         },
         {
-          "text": "4 loaves",
+          "text": "1/3 of a loaf",
           "correct": false
         },
         {
-          "text": "12 loaves",
+          "text": "4 loaves",
           "correct": false
         }
       ],
@@ -47,10 +47,6 @@
       "prompt": "**Marginal thinking.** Marginal benefit is MB = 20 − 2Q and marginal cost is MC = 4 + 2Q. The optimal quantity (MB = MC) is:",
       "options": [
         {
-          "text": "Q = 2",
-          "correct": false
-        },
-        {
           "text": "Q = 4",
           "correct": true
         },
@@ -60,6 +56,10 @@
         },
         {
           "text": "Q = 16",
+          "correct": false
+        },
+        {
+          "text": "Q = 2",
           "correct": false
         }
       ],
@@ -71,19 +71,19 @@
       "prompt": "**Comparative advantage.** Per day Anna makes 10 bread or 5 wine; Ben makes 4 bread or 4 wine. Who has the comparative advantage in **wine**?",
       "options": [
         {
-          "text": "Anna",
-          "correct": false
-        },
-        {
           "text": "Ben",
           "correct": true
         },
         {
-          "text": "Neither",
+          "text": "Anna",
           "correct": false
         },
         {
           "text": "Both equally",
+          "correct": false
+        },
+        {
+          "text": "Neither",
           "correct": false
         }
       ],
@@ -95,11 +95,7 @@
       "prompt": "**Equilibrium.** Demand p = 100 − Q, supply p = 10 + 2Q. The equilibrium (Q, p) is:",
       "options": [
         {
-          "text": "Q = 30, p = 70",
-          "correct": true
-        },
-        {
-          "text": "Q = 40, p = 60",
+          "text": "Q = 45, p = 55",
           "correct": false
         },
         {
@@ -107,7 +103,11 @@
           "correct": false
         },
         {
-          "text": "Q = 45, p = 55",
+          "text": "Q = 30, p = 70",
+          "correct": true
+        },
+        {
+          "text": "Q = 40, p = 60",
           "correct": false
         }
       ],
@@ -119,15 +119,15 @@
       "prompt": "**Price ceiling.** Demand p = 120 − Q, supply p = Q (so equilibrium is Q = 60). A price **ceiling of 40** creates a:",
       "options": [
         {
+          "text": "shortage of 20",
+          "correct": false
+        },
+        {
           "text": "shortage of 40",
           "correct": true
         },
         {
           "text": "surplus of 40",
-          "correct": false
-        },
-        {
-          "text": "shortage of 20",
           "correct": false
         },
         {
@@ -143,19 +143,19 @@
       "prompt": "**Minimum wage (price floor).** Labour demand L = 100 − 2w, supply L = 4w − 20 (equilibrium w = 20). A wage floor of **25** causes:",
       "options": [
         {
-          "text": "unemployment of 30",
-          "correct": true
-        },
-        {
-          "text": "a labour shortage of 30",
-          "correct": false
-        },
-        {
           "text": "unemployment of 20",
           "correct": false
         },
         {
           "text": "no effect",
+          "correct": false
+        },
+        {
+          "text": "unemployment of 30",
+          "correct": true
+        },
+        {
+          "text": "a labour shortage of 30",
           "correct": false
         }
       ],
@@ -167,11 +167,11 @@
       "prompt": "**Comparative statics.** Demand increases (shifts right) while supply is unchanged. The new equilibrium has:",
       "options": [
         {
-          "text": "price ↑, quantity ↑",
-          "correct": true
+          "text": "price ↑, quantity ↓",
+          "correct": false
         },
         {
-          "text": "price ↑, quantity ↓",
+          "text": "price ↓, quantity ↓",
           "correct": false
         },
         {
@@ -179,8 +179,8 @@
           "correct": false
         },
         {
-          "text": "price ↓, quantity ↓",
-          "correct": false
+          "text": "price ↑, quantity ↑",
+          "correct": true
         }
       ],
       "explanation": "A rightward demand shift moves along the upward supply curve ⇒ both **price and quantity rise**."
@@ -191,11 +191,11 @@
       "prompt": "**Tax and quantity.** Demand p = 100 − Q, supply p = 20 + Q. A per-unit tax **τ = 10** reduces the traded quantity to:",
       "options": [
         {
-          "text": "Q = 45",
+          "text": "Q = 30",
           "correct": false
         },
         {
-          "text": "Q = 40",
+          "text": "Q = 45",
           "correct": false
         },
         {
@@ -203,7 +203,7 @@
           "correct": true
         },
         {
-          "text": "Q = 30",
+          "text": "Q = 40",
           "correct": false
         }
       ],
@@ -215,16 +215,16 @@
       "prompt": "**Point elasticity.** Demand Q = 200 − 4p. The price elasticity of demand at **p = 20** is:",
       "options": [
         {
-          "text": "−4",
-          "correct": false
-        },
-        {
           "text": "−1.5",
           "correct": false
         },
         {
           "text": "−0.67",
           "correct": true
+        },
+        {
+          "text": "−4",
+          "correct": false
         },
         {
           "text": "−0.8",
@@ -239,11 +239,11 @@
       "prompt": "**Elasticity & revenue.** Demand is **inelastic** (|ε| = 0.5). If the firm raises its price, total revenue:",
       "options": [
         {
-          "text": "rises",
-          "correct": true
+          "text": "falls",
+          "correct": false
         },
         {
-          "text": "falls",
+          "text": "cannot be determined",
           "correct": false
         },
         {
@@ -251,8 +251,8 @@
           "correct": false
         },
         {
-          "text": "cannot be determined",
-          "correct": false
+          "text": "rises",
+          "correct": true
         }
       ],
       "explanation": "When demand is inelastic, quantity falls proportionally less than price rises, so **revenue rises**."
@@ -262,6 +262,10 @@
       "topic": "elasticity",
       "prompt": "**Cross-price elasticity.** For good x, Q_x = 100 − 2p_x + 3p_y. Goods x and y are:",
       "options": [
+        {
+          "text": "both inferior",
+          "correct": false
+        },
         {
           "text": "substitutes",
           "correct": true
@@ -273,10 +277,6 @@
         {
           "text": "unrelated",
           "correct": false
-        },
-        {
-          "text": "both inferior",
-          "correct": false
         }
       ],
       "explanation": "∂Q_x/∂p_y = +3 > 0: a higher price of y raises demand for x ⇒ **substitutes**."
@@ -287,7 +287,7 @@
       "prompt": "**Income elasticity.** When consumers' income falls, demand for good z **rises**. Good z is:",
       "options": [
         {
-          "text": "a normal good",
+          "text": "a Giffen good",
           "correct": false
         },
         {
@@ -299,7 +299,7 @@
           "correct": false
         },
         {
-          "text": "a Giffen good",
+          "text": "a normal good",
           "correct": false
         }
       ],
@@ -311,11 +311,7 @@
       "prompt": "**Tax incidence.** A per-unit tax is placed on a market where **demand is inelastic and supply is elastic**. Who bears the larger share of the tax?",
       "options": [
         {
-          "text": "consumers",
-          "correct": true
-        },
-        {
-          "text": "producers",
+          "text": "the government",
           "correct": false
         },
         {
@@ -323,7 +319,11 @@
           "correct": false
         },
         {
-          "text": "the government",
+          "text": "consumers",
+          "correct": true
+        },
+        {
+          "text": "producers",
           "correct": false
         }
       ],
@@ -335,19 +335,19 @@
       "prompt": "**Tax revenue.** A tax of 5 per unit leaves an after-tax traded quantity of 40. The government's tax revenue is:",
       "options": [
         {
-          "text": "100",
-          "correct": false
-        },
-        {
           "text": "200",
           "correct": true
         },
         {
-          "text": "225",
+          "text": "400",
           "correct": false
         },
         {
-          "text": "400",
+          "text": "100",
+          "correct": false
+        },
+        {
+          "text": "225",
           "correct": false
         }
       ],
@@ -359,19 +359,19 @@
       "prompt": "**Unit-elastic point.** For linear demand p = 60 − 2Q, demand is **unit-elastic (|ε| = 1)** at:",
       "options": [
         {
-          "text": "Q = 10",
-          "correct": false
-        },
-        {
           "text": "Q = 15",
           "correct": true
+        },
+        {
+          "text": "Q = 30",
+          "correct": false
         },
         {
           "text": "Q = 20",
           "correct": false
         },
         {
-          "text": "Q = 30",
+          "text": "Q = 10",
           "correct": false
         }
       ],
@@ -411,15 +411,15 @@
           "correct": false
         },
         {
+          "text": "y = 30",
+          "correct": false
+        },
+        {
           "text": "y = 70",
           "correct": true
         },
         {
           "text": "y = 140",
-          "correct": false
-        },
-        {
-          "text": "y = 30",
           "correct": false
         }
       ],
@@ -431,6 +431,10 @@
       "prompt": "**Perfect substitutes.** U = 3x + 2y, p_x = 2, p_y = 1, I = 60. The optimal bundle is:",
       "options": [
         {
+          "text": "x = 20, y = 20",
+          "correct": false
+        },
+        {
           "text": "x = 30, y = 0",
           "correct": false
         },
@@ -440,10 +444,6 @@
         },
         {
           "text": "x = 15, y = 30",
-          "correct": false
-        },
-        {
-          "text": "x = 20, y = 20",
           "correct": false
         }
       ],
@@ -455,11 +455,11 @@
       "prompt": "**Leontief (fixed proportions).** U = min{2x, y}, I = 90, p_x = 3, p_y = 1. Optimal **x**?",
       "options": [
         {
-          "text": "x = 10",
+          "text": "x = 30",
           "correct": false
         },
         {
-          "text": "x = 15",
+          "text": "x = 10",
           "correct": false
         },
         {
@@ -467,7 +467,7 @@
           "correct": true
         },
         {
-          "text": "x = 30",
+          "text": "x = 15",
           "correct": false
         }
       ],
@@ -479,7 +479,7 @@
       "prompt": "**MRS.** For U = x^{0.4}·y^{0.6}, the MRS at the bundle (x = 12, y = 8) is:",
       "options": [
         {
-          "text": "2/3",
+          "text": "9/4",
           "correct": false
         },
         {
@@ -491,7 +491,7 @@
           "correct": false
         },
         {
-          "text": "9/4",
+          "text": "2/3",
           "correct": false
         }
       ],
@@ -507,12 +507,12 @@
           "correct": false
         },
         {
-          "text": "(x = 4, y = 1)",
-          "correct": true
-        },
-        {
           "text": "they are equal",
           "correct": false
+        },
+        {
+          "text": "(x = 4, y = 1)",
+          "correct": true
         },
         {
           "text": "cannot be determined",
@@ -527,19 +527,19 @@
       "prompt": "**Leontief utility level.** U = min{x, 2y}, I = 120, p_x = 2, p_y = 3. The utility at the optimum is about:",
       "options": [
         {
-          "text": "17.1",
-          "correct": false
-        },
-        {
           "text": "34.3",
           "correct": true
         },
         {
-          "text": "40",
+          "text": "17.1",
           "correct": false
         },
         {
           "text": "60",
+          "correct": false
+        },
+        {
+          "text": "40",
           "correct": false
         }
       ],
@@ -551,8 +551,8 @@
       "prompt": "**Income & substitution.** The price of a **normal** good falls. The substitution and income effects on quantity demanded are:",
       "options": [
         {
-          "text": "both increase quantity",
-          "correct": true
+          "text": "substitution ↓, income ↑",
+          "correct": false
         },
         {
           "text": "both decrease quantity",
@@ -563,8 +563,8 @@
           "correct": false
         },
         {
-          "text": "substitution ↓, income ↑",
-          "correct": false
+          "text": "both increase quantity",
+          "correct": true
         }
       ],
       "explanation": "A price fall: the substitution effect always raises quantity; for a **normal** good the income effect also raises it ⇒ **both increase** demand."
@@ -575,19 +575,19 @@
       "prompt": "**Giffen good.** A Giffen good is one where a price **increase** leads to a demand **increase** because:",
       "options": [
         {
-          "text": "the income effect (inferior good) outweighs the substitution effect",
-          "correct": true
-        },
-        {
-          "text": "it is a luxury",
-          "correct": false
-        },
-        {
           "text": "it has perfect substitutes",
           "correct": false
         },
         {
+          "text": "the income effect (inferior good) outweighs the substitution effect",
+          "correct": true
+        },
+        {
           "text": "marginal utility is constant",
+          "correct": false
+        },
+        {
+          "text": "it is a luxury",
           "correct": false
         }
       ],
@@ -599,16 +599,16 @@
       "prompt": "**Returns to scale.** Q = K^{0.5}·L^{0.5}. The returns to scale are:",
       "options": [
         {
+          "text": "decreasing",
+          "correct": false
+        },
+        {
           "text": "increasing",
           "correct": false
         },
         {
           "text": "constant",
           "correct": true
-        },
-        {
-          "text": "decreasing",
-          "correct": false
         },
         {
           "text": "none of these",
@@ -623,8 +623,8 @@
       "prompt": "**Returns to scale.** Q = K^{0.5}·L^{0.8}. The returns to scale are:",
       "options": [
         {
-          "text": "increasing",
-          "correct": true
+          "text": "impossible to tell",
+          "correct": false
         },
         {
           "text": "constant",
@@ -635,8 +635,8 @@
           "correct": false
         },
         {
-          "text": "impossible to tell",
-          "correct": false
+          "text": "increasing",
+          "correct": true
         }
       ],
       "explanation": "Sum of exponents = 1.3 > 1 ⇒ **increasing returns to scale**."
@@ -655,11 +655,11 @@
           "correct": false
         },
         {
-          "text": "below AC",
+          "text": "equal to zero",
           "correct": false
         },
         {
-          "text": "equal to zero",
+          "text": "below AC",
           "correct": false
         }
       ],
@@ -695,7 +695,7 @@
       "prompt": "**Average fixed cost.** TC = 100 + 5q². At q = 10, AFC equals:",
       "options": [
         {
-          "text": "5",
+          "text": "50",
           "correct": false
         },
         {
@@ -703,11 +703,11 @@
           "correct": true
         },
         {
-          "text": "50",
+          "text": "100",
           "correct": false
         },
         {
-          "text": "100",
+          "text": "5",
           "correct": false
         }
       ],
@@ -719,12 +719,12 @@
       "prompt": "**Last-dollar rule.** At the current input mix MP_L = 20, w = 4, MP_K = 15, r = 3. Is the firm minimising cost?",
       "options": [
         {
-          "text": "Yes — the marginal product per dollar is equal",
-          "correct": true
-        },
-        {
           "text": "No — it should use more labour",
           "correct": false
+        },
+        {
+          "text": "Yes — the marginal product per dollar is equal",
+          "correct": true
         },
         {
           "text": "No — it should use more capital",
@@ -743,8 +743,8 @@
       "prompt": "**Diminishing returns.** Adding more labour to a **fixed** amount of capital eventually causes:",
       "options": [
         {
-          "text": "the marginal product of labour to fall",
-          "correct": true
+          "text": "average cost to fall",
+          "correct": false
         },
         {
           "text": "total output to fall immediately",
@@ -755,8 +755,8 @@
           "correct": false
         },
         {
-          "text": "average cost to fall",
-          "correct": false
+          "text": "the marginal product of labour to fall",
+          "correct": true
         }
       ],
       "explanation": "The law of diminishing marginal returns: beyond some point each extra worker adds **less** output ⇒ **MP_L falls** (total output still rises until MP_L < 0)."
@@ -771,12 +771,12 @@
           "correct": false
         },
         {
-          "text": "4q",
-          "correct": true
-        },
-        {
           "text": "4q + 50",
           "correct": false
+        },
+        {
+          "text": "4q",
+          "correct": true
         },
         {
           "text": "2q²",
@@ -791,7 +791,7 @@
       "prompt": "**Long-run price.** With TC = 50 + 2q², the long-run competitive price equals min AC, which is:",
       "options": [
         {
-          "text": "10",
+          "text": "40",
           "correct": false
         },
         {
@@ -799,11 +799,11 @@
           "correct": true
         },
         {
-          "text": "25",
+          "text": "10",
           "correct": false
         },
         {
-          "text": "40",
+          "text": "25",
           "correct": false
         }
       ],
@@ -815,19 +815,19 @@
       "prompt": "**Short-run output.** A competitive firm with MC = 4q faces price p = 24. Optimal output:",
       "options": [
         {
-          "text": "q = 3",
-          "correct": false
-        },
-        {
           "text": "q = 6",
           "correct": true
         },
         {
-          "text": "q = 12",
+          "text": "q = 24",
           "correct": false
         },
         {
-          "text": "q = 24",
+          "text": "q = 3",
+          "correct": false
+        },
+        {
+          "text": "q = 12",
           "correct": false
         }
       ],
@@ -839,16 +839,16 @@
       "prompt": "**Number of firms.** Each firm's efficient scale is q = 5 at the LR price of 20. Market demand is p = 120 − 0.1Q. In the long run there are:",
       "options": [
         {
-          "text": "50 firms",
-          "correct": false
-        },
-        {
           "text": "100 firms",
           "correct": false
         },
         {
           "text": "200 firms",
           "correct": true
+        },
+        {
+          "text": "50 firms",
+          "correct": false
         },
         {
           "text": "1000 firms",
@@ -863,19 +863,19 @@
       "prompt": "**Short-run profit.** A firm has TC = 72 + 2q² and the short-run price is 20. Its profit is:",
       "options": [
         {
-          "text": "−22",
-          "correct": true
-        },
-        {
           "text": "+22",
           "correct": false
         },
         {
-          "text": "0",
+          "text": "−72",
           "correct": false
         },
         {
-          "text": "−72",
+          "text": "−22",
+          "correct": true
+        },
+        {
+          "text": "0",
           "correct": false
         }
       ],
@@ -891,11 +891,11 @@
           "correct": true
         },
         {
-          "text": "shut down",
+          "text": "be indifferent",
           "correct": false
         },
         {
-          "text": "be indifferent",
+          "text": "shut down",
           "correct": false
         },
         {
@@ -911,19 +911,19 @@
       "prompt": "**Firm-level demand.** Market demand elasticity is −1, other firms' supply elasticity is 2, and there are n = 50 firms. The residual demand elasticity facing **one** firm, ε = n·ε_D − (n−1)·η, is about:",
       "options": [
         {
-          "text": "about −3",
-          "correct": false
+          "text": "about −148",
+          "correct": true
         },
         {
           "text": "about −50",
           "correct": false
         },
         {
-          "text": "about −148",
-          "correct": true
+          "text": "about −1",
+          "correct": false
         },
         {
-          "text": "about −1",
+          "text": "about −3",
           "correct": false
         }
       ],
@@ -963,16 +963,16 @@
           "correct": false
         },
         {
-          "text": "200",
-          "correct": true
-        },
-        {
           "text": "300",
           "correct": false
         },
         {
           "text": "400",
           "correct": false
+        },
+        {
+          "text": "200",
+          "correct": true
         }
       ],
       "explanation": "PS = ½·(30 − 10)·20 = ½·20·20 = **200**."
@@ -987,11 +987,11 @@
           "correct": true
         },
         {
-          "text": "100",
+          "text": "250",
           "correct": false
         },
         {
-          "text": "250",
+          "text": "100",
           "correct": false
         },
         {
@@ -1007,11 +1007,7 @@
       "prompt": "**Pigouvian tax.** A good's production causes a marginal external cost MCE = 20. The tax that restores the socially optimal quantity is:",
       "options": [
         {
-          "text": "τ = 0",
-          "correct": false
-        },
-        {
-          "text": "τ = 10",
+          "text": "τ = 40",
           "correct": false
         },
         {
@@ -1019,7 +1015,11 @@
           "correct": true
         },
         {
-          "text": "τ = 40",
+          "text": "τ = 0",
+          "correct": false
+        },
+        {
+          "text": "τ = 10",
           "correct": false
         }
       ],
@@ -1031,20 +1031,20 @@
       "prompt": "**Subsidy cost.** With a positive externality, the optimal subsidy is s = 24 and the subsidised quantity is 31. The government's total outlay is:",
       "options": [
         {
-          "text": "124",
-          "correct": false
-        },
-        {
-          "text": "456",
-          "correct": false
+          "text": "744",
+          "correct": true
         },
         {
           "text": "620",
           "correct": false
         },
         {
-          "text": "744",
-          "correct": true
+          "text": "124",
+          "correct": false
+        },
+        {
+          "text": "456",
+          "correct": false
         }
       ],
       "explanation": "Cost = s · Q = 24 · 31 = **744**."
@@ -1055,19 +1055,19 @@
       "prompt": "**Monopoly output.** Demand p = 100 − 2Q, constant MC = 20. Monopoly quantity and price:",
       "options": [
         {
-          "text": "Q = 20, p = 60",
-          "correct": true
-        },
-        {
-          "text": "Q = 40, p = 20",
-          "correct": false
-        },
-        {
           "text": "Q = 20, p = 40",
           "correct": false
         },
         {
           "text": "Q = 16, p = 68",
+          "correct": false
+        },
+        {
+          "text": "Q = 20, p = 60",
+          "correct": true
+        },
+        {
+          "text": "Q = 40, p = 20",
           "correct": false
         }
       ],
@@ -1083,16 +1083,16 @@
           "correct": false
         },
         {
-          "text": "400",
-          "correct": true
-        },
-        {
           "text": "800",
           "correct": false
         },
         {
           "text": "1,600",
           "correct": false
+        },
+        {
+          "text": "400",
+          "correct": true
         }
       ],
       "explanation": "Competitive Q: 100 − 2Q = 20 ⇒ Q = 40. DWL = ½·(40 − 20)·(60 − 20) = ½·20·40 = **400**."
@@ -1103,20 +1103,20 @@
       "prompt": "**Lerner index.** At the optimum a monopolist faces demand elasticity |ε| = 3. The Lerner index (p − MC)/p is:",
       "options": [
         {
-          "text": "1/3",
-          "correct": true
+          "text": "1.5",
+          "correct": false
         },
         {
           "text": "2/3",
           "correct": false
         },
         {
-          "text": "1.5",
+          "text": "3",
           "correct": false
         },
         {
-          "text": "3",
-          "correct": false
+          "text": "1/3",
+          "correct": true
         }
       ],
       "explanation": "L = 1/|ε| = **1/3**. (Equivalently p/MC = |ε|/(|ε|−1) = 3/2.)"
@@ -1135,12 +1135,12 @@
           "correct": false
         },
         {
-          "text": "p = 2·MC",
-          "correct": true
-        },
-        {
           "text": "p = 3·MC",
           "correct": false
+        },
+        {
+          "text": "p = 2·MC",
+          "correct": true
         }
       ],
       "explanation": "p/MC = |ε|/(|ε| − 1) = 2/1 = **2**, so p = 2·MC."
@@ -1151,20 +1151,20 @@
       "prompt": "**MR curve.** For demand p = 200 − 5Q, the marginal revenue curve is:",
       "options": [
         {
-          "text": "MR = 200 − 5Q",
+          "text": "MR = 100 − 5Q",
           "correct": false
         },
         {
-          "text": "MR = 200 − 10Q",
-          "correct": true
+          "text": "MR = 200 − 5Q",
+          "correct": false
         },
         {
           "text": "MR = 200 − 2.5Q",
           "correct": false
         },
         {
-          "text": "MR = 100 − 5Q",
-          "correct": false
+          "text": "MR = 200 − 10Q",
+          "correct": true
         }
       ],
       "explanation": "Linear demand p = a − bQ gives MR = a − 2bQ (twice the slope): **MR = 200 − 10Q**."
@@ -1203,12 +1203,12 @@
           "correct": false
         },
         {
-          "text": "512",
-          "correct": false
-        },
-        {
           "text": "748",
           "correct": true
+        },
+        {
+          "text": "512",
+          "correct": false
         },
         {
           "text": "1,088",
@@ -1223,11 +1223,7 @@
       "prompt": "**Price regulation.** Capping a monopolist's price at the **competitive** level (p = MC):",
       "options": [
         {
-          "text": "eliminates the deadweight loss (output rises to the competitive level)",
-          "correct": true
-        },
-        {
-          "text": "increases the deadweight loss",
+          "text": "forces the firm to shut down",
           "correct": false
         },
         {
@@ -1235,8 +1231,12 @@
           "correct": false
         },
         {
-          "text": "forces the firm to shut down",
+          "text": "increases the deadweight loss",
           "correct": false
+        },
+        {
+          "text": "eliminates the deadweight loss (output rises to the competitive level)",
+          "correct": true
         }
       ],
       "explanation": "At the cap the firm takes p as given and expands to where p = MC — the competitive quantity — so the **deadweight loss is eliminated**."
@@ -1246,10 +1246,6 @@
       "topic": "pricediscrim",
       "prompt": "**Perfect price discrimination.** A monopolist has demand p = 80 − Q and MC = 0. Profit under **perfect** price discrimination is:",
       "options": [
-        {
-          "text": "800",
-          "correct": false
-        },
         {
           "text": "1,600",
           "correct": false
@@ -1261,6 +1257,10 @@
         {
           "text": "6,400",
           "correct": false
+        },
+        {
+          "text": "800",
+          "correct": false
         }
       ],
       "explanation": "Perfect PD produces to p = MC = 0 ⇒ Q = 80, capturing the whole triangle under demand: ½·80·80 = **3,200** (vs 1,600 under a uniform price)."
@@ -1271,19 +1271,19 @@
       "prompt": "**Group pricing.** With MC = 10, market 1 has demand p_1 = 50 − Q_1. The profit-maximising **price** in market 1 is:",
       "options": [
         {
-          "text": "20",
-          "correct": false
-        },
-        {
-          "text": "25",
-          "correct": false
-        },
-        {
           "text": "30",
           "correct": true
         },
         {
+          "text": "20",
+          "correct": false
+        },
+        {
           "text": "40",
+          "correct": false
+        },
+        {
+          "text": "25",
           "correct": false
         }
       ],
@@ -1295,7 +1295,11 @@
       "prompt": "**Bundling.** Buyer A values (Word 100, Excel 40); Buyer B values (Word 70, Excel 60). Which earns more revenue?",
       "options": [
         {
-          "text": "selling separately (best single prices)",
+          "text": "they earn the same",
+          "correct": false
+        },
+        {
+          "text": "it depends on costs",
           "correct": false
         },
         {
@@ -1303,11 +1307,7 @@
           "correct": true
         },
         {
-          "text": "they earn the same",
-          "correct": false
-        },
-        {
-          "text": "it depends on costs",
+          "text": "selling separately (best single prices)",
           "correct": false
         }
       ],
@@ -1319,10 +1319,6 @@
       "prompt": "**Two-part tariff.** Demand p = 20 − Q, MC = 4. With an efficient per-unit price (= MC), the profit-maximising **access fee** equals:",
       "options": [
         {
-          "text": "64",
-          "correct": false
-        },
-        {
           "text": "100",
           "correct": false
         },
@@ -1332,6 +1328,10 @@
         },
         {
           "text": "256",
+          "correct": false
+        },
+        {
+          "text": "64",
           "correct": false
         }
       ],
@@ -1343,20 +1343,20 @@
       "prompt": "**Welfare of perfect PD.** Perfect price discrimination produces the **efficient** quantity, but the surplus goes:",
       "options": [
         {
-          "text": "entirely to the producer (consumer surplus = 0)",
-          "correct": true
-        },
-        {
-          "text": "entirely to consumers",
-          "correct": false
-        },
-        {
           "text": "split evenly",
           "correct": false
         },
         {
           "text": "it creates deadweight loss",
           "correct": false
+        },
+        {
+          "text": "entirely to consumers",
+          "correct": false
+        },
+        {
+          "text": "entirely to the producer (consumer surplus = 0)",
+          "correct": true
         }
       ],
       "explanation": "No deadweight loss (efficient quantity), but the firm charges each unit its WTP, so **all surplus goes to the producer** and CS = 0."
@@ -1367,7 +1367,7 @@
       "prompt": "**Prisoner's dilemma.** Payoffs: (C,C) = (3,3), (C,D) = (0,5), (D,C) = (5,0), (D,D) = (1,1). The pure-strategy Nash equilibrium is:",
       "options": [
         {
-          "text": "(C, C)",
+          "text": "both (C,D) and (D,C)",
           "correct": false
         },
         {
@@ -1375,11 +1375,11 @@
           "correct": true
         },
         {
-          "text": "both (C,D) and (D,C)",
+          "text": "there is none",
           "correct": false
         },
         {
-          "text": "there is none",
+          "text": "(C, C)",
           "correct": false
         }
       ],
@@ -1395,7 +1395,7 @@
           "correct": true
         },
         {
-          "text": "Down",
+          "text": "both",
           "correct": false
         },
         {
@@ -1403,7 +1403,7 @@
           "correct": false
         },
         {
-          "text": "both",
+          "text": "Down",
           "correct": false
         }
       ],
@@ -1423,11 +1423,11 @@
           "correct": false
         },
         {
-          "text": "each plays heads with probability ⅔",
+          "text": "there is no equilibrium",
           "correct": false
         },
         {
-          "text": "there is no equilibrium",
+          "text": "each plays heads with probability ⅔",
           "correct": false
         }
       ],
@@ -1439,16 +1439,16 @@
       "prompt": "**Nash equilibrium — definition.** A Nash equilibrium is a strategy profile in which:",
       "options": [
         {
-          "text": "no player can gain by changing strategy alone",
-          "correct": true
-        },
-        {
           "text": "total payoff is maximised",
           "correct": false
         },
         {
           "text": "everyone cooperates",
           "correct": false
+        },
+        {
+          "text": "no player can gain by changing strategy alone",
+          "correct": true
         },
         {
           "text": "the outcome is fair",
@@ -1467,11 +1467,11 @@
           "correct": true
         },
         {
-          "text": "somewhat below your value",
+          "text": "above your value",
           "correct": false
         },
         {
-          "text": "above your value",
+          "text": "somewhat below your value",
           "correct": false
         },
         {
@@ -1487,15 +1487,15 @@
       "prompt": "**Winner's curse.** In a **common-value** auction, winners often:",
       "options": [
         {
+          "text": "pay exactly the value",
+          "correct": false
+        },
+        {
           "text": "overpay (bid above the true value)",
           "correct": true
         },
         {
           "text": "underpay",
-          "correct": false
-        },
-        {
-          "text": "pay exactly the value",
           "correct": false
         },
         {
@@ -1511,19 +1511,19 @@
       "prompt": "**Hawk–dove.** In a hawk–dove (chicken) game, how many **pure-strategy** Nash equilibria are there?",
       "options": [
         {
-          "text": "0",
-          "correct": false
-        },
-        {
-          "text": "1",
-          "correct": false
-        },
-        {
           "text": "2",
           "correct": true
         },
         {
           "text": "3",
+          "correct": false
+        },
+        {
+          "text": "0",
+          "correct": false
+        },
+        {
+          "text": "1",
           "correct": false
         }
       ],
@@ -1535,6 +1535,10 @@
       "prompt": "**Expected value.** A lottery pays 0 with probability 0.7 and 300 with probability 0.3. Its expected value is:",
       "options": [
         {
+          "text": "210",
+          "correct": false
+        },
+        {
           "text": "90",
           "correct": true
         },
@@ -1544,10 +1548,6 @@
         },
         {
           "text": "150",
-          "correct": false
-        },
-        {
-          "text": "210",
           "correct": false
         }
       ],
@@ -1559,7 +1559,7 @@
       "prompt": "**Risk-seeking.** Mette has utility U(Y) = Y². Choose: a sure 40, or a gamble paying 0 (½) or 100 (½). By expected utility she prefers:",
       "options": [
         {
-          "text": "the sure 40",
+          "text": "she is indifferent",
           "correct": false
         },
         {
@@ -1567,11 +1567,11 @@
           "correct": true
         },
         {
-          "text": "she is indifferent",
+          "text": "cannot be determined",
           "correct": false
         },
         {
-          "text": "cannot be determined",
+          "text": "the sure 40",
           "correct": false
         }
       ],
@@ -1583,19 +1583,19 @@
       "prompt": "**Risk-averse.** Lars has U(Y) = √Y. Choose: a sure 64, or a gamble paying 0 (½) or 144 (½). He prefers:",
       "options": [
         {
-          "text": "the sure 64",
-          "correct": true
+          "text": "cannot be determined",
+          "correct": false
         },
         {
-          "text": "the gamble",
-          "correct": false
+          "text": "the sure 64",
+          "correct": true
         },
         {
           "text": "he is indifferent",
           "correct": false
         },
         {
-          "text": "cannot be determined",
+          "text": "the gamble",
           "correct": false
         }
       ],
@@ -1607,20 +1607,20 @@
       "prompt": "**A costly bet.** You pay 10 to play a game that pays 30 with probability 0.3 and 0 otherwise. The net expected value is:",
       "options": [
         {
+          "text": "+1",
+          "correct": false
+        },
+        {
           "text": "+9",
           "correct": false
         },
         {
-          "text": "+1",
+          "text": "−10",
           "correct": false
         },
         {
           "text": "−1",
           "correct": true
-        },
-        {
-          "text": "−10",
-          "correct": false
         }
       ],
       "explanation": "Expected winnings = 0.3·30 = 9; minus the 10 cost ⇒ net EV = **−1** (don't play on EV grounds)."
@@ -1639,11 +1639,11 @@
           "correct": false
         },
         {
-          "text": "exactly zero",
+          "text": "exactly the expected loss",
           "correct": false
         },
         {
-          "text": "exactly the expected loss",
+          "text": "exactly zero",
           "correct": false
         }
       ],

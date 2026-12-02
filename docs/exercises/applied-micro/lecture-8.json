@@ -8,11 +8,11 @@
       "prompt": "**Consumer surplus** is the area:",
       "options": [
         {
-          "text": "under the demand curve and above the price",
-          "correct": true
+          "text": "under the supply curve",
+          "correct": false
         },
         {
-          "text": "under the supply curve",
+          "text": "above demand",
           "correct": false
         },
         {
@@ -20,8 +20,8 @@
           "correct": false
         },
         {
-          "text": "above demand",
-          "correct": false
+          "text": "under the demand curve and above the price",
+          "correct": true
         }
       ],
       "explanation": "CS = willingness to pay (demand) minus the price paid, summed over units."
@@ -30,11 +30,11 @@
       "prompt": "**Producer surplus** equals:",
       "options": [
         {
-          "text": "revenue minus variable cost (R − VC)",
-          "correct": true
+          "text": "total revenue",
+          "correct": false
         },
         {
-          "text": "total revenue",
+          "text": "consumer surplus",
           "correct": false
         },
         {
@@ -42,8 +42,8 @@
           "correct": false
         },
         {
-          "text": "consumer surplus",
-          "correct": false
+          "text": "revenue minus variable cost (R − VC)",
+          "correct": true
         }
       ],
       "explanation": "PS = R − VC; it equals **profit** when fixed costs are zero (the long run)."
@@ -56,15 +56,15 @@
           "correct": true
         },
         {
+          "text": "any price floor",
+          "correct": false
+        },
+        {
           "text": "the monopoly quantity",
           "correct": false
         },
         {
           "text": "zero output",
-          "correct": false
-        },
-        {
-          "text": "any price floor",
           "correct": false
         }
       ],
@@ -74,19 +74,19 @@
       "prompt": "**Deadweight loss** is:",
       "options": [
         {
-          "text": "surplus lost that goes to no one",
-          "correct": true
-        },
-        {
-          "text": "a transfer to the government",
-          "correct": false
-        },
-        {
           "text": "producer profit",
           "correct": false
         },
         {
           "text": "equal to tax revenue",
+          "correct": false
+        },
+        {
+          "text": "surplus lost that goes to no one",
+          "correct": true
+        },
+        {
+          "text": "a transfer to the government",
           "correct": false
         }
       ],
@@ -96,11 +96,7 @@
       "prompt": "Cost minimisation (how to produce) picks the input mix where:",
       "options": [
         {
-          "text": "the isoquant is tangent to the lowest isocost (MRTS = w/r)",
-          "correct": true
-        },
-        {
-          "text": "output is maximised",
+          "text": "AFC is zero",
           "correct": false
         },
         {
@@ -108,8 +104,12 @@
           "correct": false
         },
         {
-          "text": "AFC is zero",
+          "text": "output is maximised",
           "correct": false
+        },
+        {
+          "text": "the isoquant is tangent to the lowest isocost (MRTS = w/r)",
+          "correct": true
         }
       ],
       "explanation": "Lowest-cost input mix = **tangency of isoquant and isocost**, i.e. MRTS = w/r."

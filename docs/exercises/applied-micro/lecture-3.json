@@ -8,19 +8,19 @@
       "prompt": "**Point elasticity.** Demand Q = 100 − 2p. At p = 20, the price elasticity of demand is:",
       "options": [
         {
-          "text": "−0.67",
-          "correct": true
-        },
-        {
-          "text": "−2",
-          "correct": false
-        },
-        {
           "text": "−1.5",
           "correct": false
         },
         {
+          "text": "−0.67",
+          "correct": true
+        },
+        {
           "text": "−0.5",
+          "correct": false
+        },
+        {
+          "text": "−2",
           "correct": false
         }
       ],
@@ -30,11 +30,7 @@
       "prompt": "For an **elastic** good (|ε| > 1), a price **increase** makes total revenue:",
       "options": [
         {
-          "text": "fall",
-          "correct": true
-        },
-        {
-          "text": "rise",
+          "text": "double",
           "correct": false
         },
         {
@@ -42,8 +38,12 @@
           "correct": false
         },
         {
-          "text": "double",
+          "text": "rise",
           "correct": false
+        },
+        {
+          "text": "fall",
+          "correct": true
         }
       ],
       "explanation": "Elastic: quantity falls more than proportionally ⇒ **revenue falls**."
@@ -52,11 +52,7 @@
       "prompt": "A tax is levied where **demand is elastic and supply is inelastic**. Who bears more of the tax?",
       "options": [
         {
-          "text": "producers",
-          "correct": true
-        },
-        {
-          "text": "consumers",
+          "text": "the government",
           "correct": false
         },
         {
@@ -64,8 +60,12 @@
           "correct": false
         },
         {
-          "text": "the government",
+          "text": "consumers",
           "correct": false
+        },
+        {
+          "text": "producers",
+          "correct": true
         }
       ],
       "explanation": "The **more inelastic** side bears more; here that's **producers**."
@@ -74,11 +74,7 @@
       "prompt": "A per-unit tax drives a **wedge** so that:",
       "options": [
         {
-          "text": "price paid by buyers − price kept by sellers = the tax",
-          "correct": true
-        },
-        {
-          "text": "buyers and sellers pay the same",
+          "text": "supply becomes vertical",
           "correct": false
         },
         {
@@ -86,7 +82,11 @@
           "correct": false
         },
         {
-          "text": "supply becomes vertical",
+          "text": "price paid by buyers − price kept by sellers = the tax",
+          "correct": true
+        },
+        {
+          "text": "buyers and sellers pay the same",
           "correct": false
         }
       ],
@@ -96,20 +96,20 @@
       "prompt": "A **negative** cross-price elasticity between two goods means they are:",
       "options": [
         {
-          "text": "complements",
-          "correct": true
-        },
-        {
-          "text": "substitutes",
-          "correct": false
-        },
-        {
           "text": "unrelated",
           "correct": false
         },
         {
           "text": "inferior",
           "correct": false
+        },
+        {
+          "text": "substitutes",
+          "correct": false
+        },
+        {
+          "text": "complements",
+          "correct": true
         }
       ],
       "explanation": "Negative cross elasticity: a higher price of one lowers demand for the other ⇒ **complements**."

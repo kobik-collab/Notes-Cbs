@@ -8,15 +8,15 @@
       "prompt": "For a **competitive (price-taking) firm**, marginal revenue equals:",
       "options": [
         {
+          "text": "zero",
+          "correct": false
+        },
+        {
           "text": "the market price",
           "correct": true
         },
         {
           "text": "MR = a − 2bQ",
-          "correct": false
-        },
-        {
-          "text": "zero",
           "correct": false
         },
         {
@@ -30,19 +30,19 @@
       "prompt": "**Long-run price.** TC = 50 + 2q². The long-run competitive price (= min AC) is:",
       "options": [
         {
-          "text": "20",
-          "correct": true
-        },
-        {
           "text": "10",
           "correct": false
         },
         {
-          "text": "25",
+          "text": "40",
           "correct": false
         },
         {
-          "text": "40",
+          "text": "20",
+          "correct": true
+        },
+        {
+          "text": "25",
           "correct": false
         }
       ],
@@ -56,7 +56,7 @@
           "correct": true
         },
         {
-          "text": "100",
+          "text": "50",
           "correct": false
         },
         {
@@ -64,7 +64,7 @@
           "correct": false
         },
         {
-          "text": "50",
+          "text": "100",
           "correct": false
         }
       ],
@@ -74,15 +74,15 @@
       "prompt": "A competitive firm maximises profit by producing where:",
       "options": [
         {
+          "text": "MR = 0",
+          "correct": false
+        },
+        {
           "text": "MR = MC (so p = MC)",
           "correct": true
         },
         {
           "text": "p = AC",
-          "correct": false
-        },
-        {
-          "text": "MR = 0",
           "correct": false
         },
         {

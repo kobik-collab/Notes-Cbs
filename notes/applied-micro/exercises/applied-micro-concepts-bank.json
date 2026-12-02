@@ -23,19 +23,19 @@
       "prompt": "**Opportunity cost** of an action is best defined as:",
       "options": [
         {
-          "text": "the value of the next-best alternative you give up",
-          "correct": true
-        },
-        {
-          "text": "the money you spend on it",
-          "correct": false
-        },
-        {
           "text": "only the out-of-pocket cost",
           "correct": false
         },
         {
+          "text": "the value of the next-best alternative you give up",
+          "correct": true
+        },
+        {
           "text": "the cost minus the benefit",
+          "correct": false
+        },
+        {
+          "text": "the money you spend on it",
           "correct": false
         }
       ],
@@ -47,19 +47,19 @@
       "prompt": "A **sunk cost** is a cost that:",
       "options": [
         {
-          "text": "has already been incurred and cannot be recovered",
-          "correct": true
-        },
-        {
           "text": "varies with output",
           "correct": false
         },
         {
-          "text": "you pay in the future",
-          "correct": false
+          "text": "has already been incurred and cannot be recovered",
+          "correct": true
         },
         {
           "text": "equals marginal cost",
+          "correct": false
+        },
+        {
+          "text": "you pay in the future",
           "correct": false
         }
       ],
@@ -71,19 +71,19 @@
       "prompt": "The **marginal** principle says you should keep doing an activity until:",
       "options": [
         {
-          "text": "marginal benefit equals marginal cost",
-          "correct": true
-        },
-        {
-          "text": "total benefit is zero",
-          "correct": false
-        },
-        {
           "text": "average cost is minimised",
           "correct": false
         },
         {
           "text": "marginal cost is zero",
+          "correct": false
+        },
+        {
+          "text": "marginal benefit equals marginal cost",
+          "correct": true
+        },
+        {
+          "text": "total benefit is zero",
           "correct": false
         }
       ],
@@ -95,19 +95,19 @@
       "prompt": "A **normative** statement is one that:",
       "options": [
         {
-          "text": "makes a value judgement about what *should* be",
-          "correct": true
-        },
-        {
-          "text": "describes what *is*, and can be tested with data",
-          "correct": false
-        },
-        {
           "text": "is always true",
           "correct": false
         },
         {
           "text": "contains numbers",
+          "correct": false
+        },
+        {
+          "text": "makes a value judgement about what *should* be",
+          "correct": true
+        },
+        {
+          "text": "describes what *is*, and can be tested with data",
           "correct": false
         }
       ],
@@ -119,19 +119,19 @@
       "prompt": "A country has a **comparative advantage** in a good if it can produce it at a lower:",
       "options": [
         {
-          "text": "opportunity cost than others",
-          "correct": true
-        },
-        {
           "text": "absolute quantity",
           "correct": false
         },
         {
-          "text": "wage",
-          "correct": false
+          "text": "opportunity cost than others",
+          "correct": true
         },
         {
           "text": "market price",
+          "correct": false
+        },
+        {
+          "text": "wage",
           "correct": false
         }
       ],
@@ -143,11 +143,7 @@
       "prompt": "The **law of demand** states that, holding other things equal, a higher price leads to:",
       "options": [
         {
-          "text": "a lower quantity demanded",
-          "correct": true
-        },
-        {
-          "text": "a higher quantity demanded",
+          "text": "a shift of the demand curve",
           "correct": false
         },
         {
@@ -155,8 +151,12 @@
           "correct": false
         },
         {
-          "text": "a shift of the demand curve",
+          "text": "a higher quantity demanded",
           "correct": false
+        },
+        {
+          "text": "a lower quantity demanded",
+          "correct": true
         }
       ],
       "explanation": "Higher price ⇒ **lower quantity demanded** — a **movement along** the demand curve."
@@ -167,19 +167,19 @@
       "prompt": "A change in the **price of the good itself** causes:",
       "options": [
         {
-          "text": "a movement along the demand curve",
-          "correct": true
+          "text": "no change",
+          "correct": false
         },
         {
           "text": "a shift of the demand curve",
           "correct": false
         },
         {
-          "text": "a shift of supply",
-          "correct": false
+          "text": "a movement along the demand curve",
+          "correct": true
         },
         {
-          "text": "no change",
+          "text": "a shift of supply",
           "correct": false
         }
       ],
@@ -215,19 +215,19 @@
       "prompt": "Two goods are **complements** if a rise in the price of one:",
       "options": [
         {
-          "text": "lowers demand for the other",
-          "correct": true
-        },
-        {
           "text": "raises demand for the other",
           "correct": false
         },
         {
-          "text": "has no effect",
+          "text": "raises its own supply",
           "correct": false
         },
         {
-          "text": "raises its own supply",
+          "text": "lowers demand for the other",
+          "correct": true
+        },
+        {
+          "text": "has no effect",
           "correct": false
         }
       ],
@@ -239,20 +239,20 @@
       "prompt": "**Market equilibrium** is the price at which:",
       "options": [
         {
-          "text": "quantity demanded equals quantity supplied",
-          "correct": true
+          "text": "the government sets the price",
+          "correct": false
         },
         {
           "text": "demand is zero",
           "correct": false
         },
         {
-          "text": "the government sets the price",
+          "text": "producer surplus is zero",
           "correct": false
         },
         {
-          "text": "producer surplus is zero",
-          "correct": false
+          "text": "quantity demanded equals quantity supplied",
+          "correct": true
         }
       ],
       "explanation": "Equilibrium clears the market: **Q_d = Q_s**, with no tendency to change."
@@ -263,19 +263,19 @@
       "prompt": "The **price elasticity of demand** measures:",
       "options": [
         {
-          "text": "the % change in quantity demanded per % change in price",
-          "correct": true
-        },
-        {
-          "text": "the slope of the demand curve",
-          "correct": false
-        },
-        {
           "text": "total revenue",
           "correct": false
         },
         {
+          "text": "the % change in quantity demanded per % change in price",
+          "correct": true
+        },
+        {
           "text": "the change in price",
+          "correct": false
+        },
+        {
+          "text": "the slope of the demand curve",
           "correct": false
         }
       ],
@@ -287,12 +287,12 @@
       "prompt": "Demand is **elastic** when:",
       "options": [
         {
-          "text": "|ε| > 1",
-          "correct": true
-        },
-        {
           "text": "|ε| < 1",
           "correct": false
+        },
+        {
+          "text": "|ε| > 1",
+          "correct": true
         },
         {
           "text": "|ε| = 0",
@@ -335,11 +335,11 @@
       "prompt": "A **positive** cross-price elasticity between goods x and y means they are:",
       "options": [
         {
-          "text": "substitutes",
-          "correct": true
+          "text": "complements",
+          "correct": false
         },
         {
-          "text": "complements",
+          "text": "both inferior",
           "correct": false
         },
         {
@@ -347,8 +347,8 @@
           "correct": false
         },
         {
-          "text": "both inferior",
-          "correct": false
+          "text": "substitutes",
+          "correct": true
         }
       ],
       "explanation": "Positive cross-price elasticity: a higher price of y **raises** demand for x ⇒ **substitutes**."
@@ -359,12 +359,12 @@
       "prompt": "A good with a **negative income elasticity** of demand is:",
       "options": [
         {
-          "text": "an inferior good",
-          "correct": true
-        },
-        {
           "text": "a normal good",
           "correct": false
+        },
+        {
+          "text": "an inferior good",
+          "correct": true
         },
         {
           "text": "a luxury",
@@ -383,16 +383,16 @@
       "prompt": "When demand is **inelastic**, a price increase causes total revenue to:",
       "options": [
         {
-          "text": "rise",
-          "correct": true
+          "text": "stay the same",
+          "correct": false
         },
         {
           "text": "fall",
           "correct": false
         },
         {
-          "text": "stay the same",
-          "correct": false
+          "text": "rise",
+          "correct": true
         },
         {
           "text": "fall to zero",
@@ -407,19 +407,19 @@
       "prompt": "A tax falls **more heavily on the side of the market that is**:",
       "options": [
         {
-          "text": "more inelastic",
-          "correct": true
+          "text": "always the buyer",
+          "correct": false
         },
         {
           "text": "more elastic",
           "correct": false
         },
         {
-          "text": "always the seller",
-          "correct": false
+          "text": "more inelastic",
+          "correct": true
         },
         {
-          "text": "always the buyer",
+          "text": "always the seller",
           "correct": false
         }
       ],
@@ -431,15 +431,15 @@
       "prompt": "**Marginal utility** is:",
       "options": [
         {
+          "text": "utility divided by price",
+          "correct": false
+        },
+        {
           "text": "the extra utility from one more unit of a good",
           "correct": true
         },
         {
           "text": "total satisfaction from all units",
-          "correct": false
-        },
-        {
-          "text": "utility divided by price",
           "correct": false
         },
         {
@@ -455,11 +455,7 @@
       "prompt": "The principle of **diminishing marginal utility** says that as you consume more of a good:",
       "options": [
         {
-          "text": "each extra unit adds less utility than the last",
-          "correct": true
-        },
-        {
-          "text": "total utility falls",
+          "text": "price falls",
           "correct": false
         },
         {
@@ -467,7 +463,11 @@
           "correct": false
         },
         {
-          "text": "price falls",
+          "text": "each extra unit adds less utility than the last",
+          "correct": true
+        },
+        {
+          "text": "total utility falls",
           "correct": false
         }
       ],
@@ -479,20 +479,20 @@
       "prompt": "An **indifference curve** shows:",
       "options": [
         {
-          "text": "bundles that give the same utility",
-          "correct": true
+          "text": "the demand curve",
+          "correct": false
         },
         {
           "text": "the budget constraint",
           "correct": false
         },
         {
-          "text": "the demand curve",
+          "text": "cost-minimising inputs",
           "correct": false
         },
         {
-          "text": "cost-minimising inputs",
-          "correct": false
+          "text": "bundles that give the same utility",
+          "correct": true
         }
       ],
       "explanation": "An indifference curve connects consumption bundles among which the consumer is **indifferent** (equal utility)."
@@ -507,7 +507,7 @@
           "correct": true
         },
         {
-          "text": "the price ratio",
+          "text": "marginal cost / marginal revenue",
           "correct": false
         },
         {
@@ -515,7 +515,7 @@
           "correct": false
         },
         {
-          "text": "marginal cost / marginal revenue",
+          "text": "the price ratio",
           "correct": false
         }
       ],
@@ -527,19 +527,19 @@
       "prompt": "At the **interior consumer optimum**, the condition is:",
       "options": [
         {
-          "text": "MRS = price ratio (p_x/p_y)",
-          "correct": true
-        },
-        {
           "text": "MRS = 0",
           "correct": false
         },
         {
-          "text": "MU_x = MU_y",
+          "text": "income = 0",
           "correct": false
         },
         {
-          "text": "income = 0",
+          "text": "MRS = price ratio (p_x/p_y)",
+          "correct": true
+        },
+        {
+          "text": "MU_x = MU_y",
           "correct": false
         }
       ],
@@ -551,10 +551,6 @@
       "prompt": "A **Leontief** (perfect complements) utility like min{x, y} means the goods are:",
       "options": [
         {
-          "text": "used in fixed proportions",
-          "correct": true
-        },
-        {
           "text": "perfect substitutes",
           "correct": false
         },
@@ -565,6 +561,10 @@
         {
           "text": "always a corner solution on one good",
           "correct": false
+        },
+        {
+          "text": "used in fixed proportions",
+          "correct": true
         }
       ],
       "explanation": "Perfect complements are consumed in **fixed proportions** (left & right shoes); extra of one alone adds no utility."
@@ -575,19 +575,19 @@
       "prompt": "For **perfect substitutes** (e.g. U = ax + by), the optimum is typically:",
       "options": [
         {
-          "text": "a corner solution — spend all on the good with higher utility per krone",
-          "correct": true
-        },
-        {
-          "text": "always an interior tangency",
-          "correct": false
-        },
-        {
           "text": "to split spending equally",
           "correct": false
         },
         {
+          "text": "a corner solution — spend all on the good with higher utility per krone",
+          "correct": true
+        },
+        {
           "text": "undefined",
+          "correct": false
+        },
+        {
+          "text": "always an interior tangency",
           "correct": false
         }
       ],
@@ -599,19 +599,19 @@
       "prompt": "The **substitution effect** of a price fall always:",
       "options": [
         {
-          "text": "increases quantity demanded of that good",
-          "correct": true
-        },
-        {
-          "text": "decreases it",
-          "correct": false
-        },
-        {
           "text": "is zero",
           "correct": false
         },
         {
           "text": "equals the income effect",
+          "correct": false
+        },
+        {
+          "text": "increases quantity demanded of that good",
+          "correct": true
+        },
+        {
+          "text": "decreases it",
           "correct": false
         }
       ],
@@ -623,19 +623,19 @@
       "prompt": "A **Giffen good** has a demand curve that:",
       "options": [
         {
-          "text": "slopes upward (more demanded when price rises)",
-          "correct": true
-        },
-        {
-          "text": "is horizontal",
-          "correct": false
-        },
-        {
           "text": "is vertical",
           "correct": false
         },
         {
+          "text": "slopes upward (more demanded when price rises)",
+          "correct": true
+        },
+        {
           "text": "slopes down steeply",
+          "correct": false
+        },
+        {
+          "text": "is horizontal",
           "correct": false
         }
       ],
@@ -651,15 +651,15 @@
           "correct": true
         },
         {
+          "text": "preferences never change",
+          "correct": false
+        },
+        {
           "text": "the consumer can rank any two bundles",
           "correct": false
         },
         {
           "text": "more is always better",
-          "correct": false
-        },
-        {
-          "text": "preferences never change",
           "correct": false
         }
       ],
@@ -671,19 +671,19 @@
       "prompt": "A **production function** describes:",
       "options": [
         {
-          "text": "the maximum output from given inputs",
-          "correct": true
-        },
-        {
-          "text": "total cost at each output",
-          "correct": false
-        },
-        {
           "text": "the demand for a good",
           "correct": false
         },
         {
           "text": "profit at each price",
+          "correct": false
+        },
+        {
+          "text": "the maximum output from given inputs",
+          "correct": true
+        },
+        {
+          "text": "total cost at each output",
           "correct": false
         }
       ],
@@ -719,19 +719,19 @@
       "prompt": "A technology has **constant returns to scale** if doubling all inputs:",
       "options": [
         {
-          "text": "doubles output",
-          "correct": true
+          "text": "leaves output unchanged",
+          "correct": false
         },
         {
-          "text": "more than doubles output",
-          "correct": false
+          "text": "doubles output",
+          "correct": true
         },
         {
           "text": "less than doubles output",
           "correct": false
         },
         {
-          "text": "leaves output unchanged",
+          "text": "more than doubles output",
           "correct": false
         }
       ],
@@ -743,20 +743,20 @@
       "prompt": "**Marginal cost** cuts the average-cost curve at:",
       "options": [
         {
-          "text": "the minimum of average cost",
-          "correct": true
-        },
-        {
-          "text": "the maximum of average cost",
-          "correct": false
-        },
-        {
           "text": "the vertical axis",
           "correct": false
         },
         {
           "text": "zero output",
           "correct": false
+        },
+        {
+          "text": "the maximum of average cost",
+          "correct": false
+        },
+        {
+          "text": "the minimum of average cost",
+          "correct": true
         }
       ],
       "explanation": "MC crosses AC (and AVC) at their **minimum** — below it MC drags the average down, above it MC pushes it up."
@@ -766,10 +766,6 @@
       "topic": "production",
       "prompt": "**Economies of scale** mean that as output rises, long-run average cost:",
       "options": [
-        {
-          "text": "falls",
-          "correct": true
-        },
         {
           "text": "rises",
           "correct": false
@@ -781,6 +777,10 @@
         {
           "text": "becomes marginal cost",
           "correct": false
+        },
+        {
+          "text": "falls",
+          "correct": true
         }
       ],
       "explanation": "Economies of scale = **falling long-run average cost** as the firm grows (often from specialisation/spreading fixed costs)."
@@ -791,19 +791,19 @@
       "prompt": "The cost-minimising input mix satisfies the **last-dollar rule**:",
       "options": [
         {
-          "text": "MP_L/w = MP_K/r",
-          "correct": true
-        },
-        {
-          "text": "MP_L = MP_K",
-          "correct": false
-        },
-        {
           "text": "w = r",
           "correct": false
         },
         {
+          "text": "MP_L/w = MP_K/r",
+          "correct": true
+        },
+        {
           "text": "MP_L·w = MP_K·r",
+          "correct": false
+        },
+        {
+          "text": "MP_L = MP_K",
           "correct": false
         }
       ],
@@ -815,11 +815,7 @@
       "prompt": "**Fixed costs** are costs that:",
       "options": [
         {
-          "text": "do not change with the quantity produced in the short run",
-          "correct": true
-        },
-        {
-          "text": "rise with output",
+          "text": "equal marginal cost",
           "correct": false
         },
         {
@@ -827,8 +823,12 @@
           "correct": false
         },
         {
-          "text": "equal marginal cost",
+          "text": "rise with output",
           "correct": false
+        },
+        {
+          "text": "do not change with the quantity produced in the short run",
+          "correct": true
         }
       ],
       "explanation": "Fixed costs (rent, machines) are **independent of output** in the short run; variable costs rise with output."
@@ -839,11 +839,11 @@
       "prompt": "A firm in **perfect competition** is a **price taker**, meaning it:",
       "options": [
         {
-          "text": "must sell at the market price and cannot influence it",
-          "correct": true
+          "text": "sets its own price",
+          "correct": false
         },
         {
-          "text": "sets its own price",
+          "text": "has market power",
           "correct": false
         },
         {
@@ -851,8 +851,8 @@
           "correct": false
         },
         {
-          "text": "has market power",
-          "correct": false
+          "text": "must sell at the market price and cannot influence it",
+          "correct": true
         }
       ],
       "explanation": "With many firms and identical products, each is tiny relative to the market and **takes the market price as given** (horizontal firm demand)."
@@ -863,19 +863,19 @@
       "prompt": "For a competitive firm, marginal revenue equals:",
       "options": [
         {
-          "text": "the market price",
-          "correct": true
-        },
-        {
-          "text": "MR = a − 2bQ",
-          "correct": false
-        },
-        {
           "text": "zero",
           "correct": false
         },
         {
           "text": "average cost",
+          "correct": false
+        },
+        {
+          "text": "the market price",
+          "correct": true
+        },
+        {
+          "text": "MR = a − 2bQ",
           "correct": false
         }
       ],
@@ -887,20 +887,20 @@
       "prompt": "The short-run **shutdown rule**: a firm should stop producing if price falls below:",
       "options": [
         {
-          "text": "minimum average variable cost",
-          "correct": true
+          "text": "marginal cost",
+          "correct": false
         },
         {
           "text": "minimum average total cost",
           "correct": false
         },
         {
-          "text": "marginal cost",
+          "text": "zero",
           "correct": false
         },
         {
-          "text": "zero",
-          "correct": false
+          "text": "minimum average variable cost",
+          "correct": true
         }
       ],
       "explanation": "In the short run, produce while price covers **variable** cost; shut down if **p < min AVC** (fixed costs are sunk either way)."
@@ -911,20 +911,20 @@
       "prompt": "In **long-run** competitive equilibrium, firms earn:",
       "options": [
         {
-          "text": "zero economic profit",
-          "correct": true
+          "text": "negative profit",
+          "correct": false
         },
         {
           "text": "maximum profit",
           "correct": false
         },
         {
-          "text": "negative profit",
+          "text": "a Lerner markup",
           "correct": false
         },
         {
-          "text": "a Lerner markup",
-          "correct": false
+          "text": "zero economic profit",
+          "correct": true
         }
       ],
       "explanation": "Free entry/exit drives **economic profit to zero** (p = min AC); every input earns its opportunity cost."
@@ -935,19 +935,19 @@
       "prompt": "**Economic profit** differs from accounting profit because it also subtracts:",
       "options": [
         {
-          "text": "implicit (opportunity) costs",
-          "correct": true
-        },
-        {
           "text": "fixed costs",
           "correct": false
         },
         {
-          "text": "taxes",
-          "correct": false
+          "text": "implicit (opportunity) costs",
+          "correct": true
         },
         {
           "text": "variable costs",
+          "correct": false
+        },
+        {
+          "text": "taxes",
           "correct": false
         }
       ],
@@ -963,15 +963,15 @@
           "correct": true
         },
         {
+          "text": "p = 0",
+          "correct": false
+        },
+        {
           "text": "maximum output",
           "correct": false
         },
         {
           "text": "zero marginal cost",
-          "correct": false
-        },
-        {
-          "text": "p = 0",
           "correct": false
         }
       ],
@@ -987,7 +987,7 @@
           "correct": true
         },
         {
-          "text": "total spending",
+          "text": "producer profit",
           "correct": false
         },
         {
@@ -995,7 +995,7 @@
           "correct": false
         },
         {
-          "text": "producer profit",
+          "text": "total spending",
           "correct": false
         }
       ],
@@ -1007,19 +1007,19 @@
       "prompt": "**Producer surplus** equals:",
       "options": [
         {
-          "text": "the price received minus the minimum the seller would accept",
-          "correct": true
-        },
-        {
-          "text": "total revenue",
-          "correct": false
-        },
-        {
           "text": "fixed cost",
           "correct": false
         },
         {
+          "text": "the price received minus the minimum the seller would accept",
+          "correct": true
+        },
+        {
           "text": "consumer surplus",
+          "correct": false
+        },
+        {
+          "text": "total revenue",
           "correct": false
         }
       ],
@@ -1031,16 +1031,16 @@
       "prompt": "**Deadweight loss** is:",
       "options": [
         {
-          "text": "surplus lost that is not transferred to anyone",
-          "correct": true
+          "text": "always equal to tax revenue",
+          "correct": false
         },
         {
           "text": "a transfer from buyers to the government",
           "correct": false
         },
         {
-          "text": "always equal to tax revenue",
-          "correct": false
+          "text": "surplus lost that is not transferred to anyone",
+          "correct": true
         },
         {
           "text": "producer profit",
@@ -1055,15 +1055,15 @@
       "prompt": "An outcome is **Pareto efficient** if:",
       "options": [
         {
+          "text": "total output is maximised",
+          "correct": false
+        },
+        {
           "text": "no one can be made better off without making someone worse off",
           "correct": true
         },
         {
           "text": "everyone is equally well off",
-          "correct": false
-        },
-        {
-          "text": "total output is maximised",
           "correct": false
         },
         {
@@ -1079,19 +1079,19 @@
       "prompt": "A **negative externality** (e.g. pollution) leads a free market to produce:",
       "options": [
         {
-          "text": "more than the socially optimal quantity",
-          "correct": true
-        },
-        {
-          "text": "less than optimal",
-          "correct": false
-        },
-        {
           "text": "exactly the optimum",
           "correct": false
         },
         {
+          "text": "more than the socially optimal quantity",
+          "correct": true
+        },
+        {
           "text": "nothing",
+          "correct": false
+        },
+        {
+          "text": "less than optimal",
           "correct": false
         }
       ],
@@ -1107,7 +1107,7 @@
           "correct": true
         },
         {
-          "text": "rival and excludable",
+          "text": "always provided by firms",
           "correct": false
         },
         {
@@ -1115,7 +1115,7 @@
           "correct": false
         },
         {
-          "text": "always provided by firms",
+          "text": "rival and excludable",
           "correct": false
         }
       ],
@@ -1127,20 +1127,20 @@
       "prompt": "**Free riding** is the problem that people:",
       "options": [
         {
-          "text": "enjoy a public good without paying for it",
-          "correct": true
+          "text": "cannot buy a good",
+          "correct": false
         },
         {
           "text": "pay twice for a good",
           "correct": false
         },
         {
-          "text": "cannot buy a good",
+          "text": "always cooperate",
           "correct": false
         },
         {
-          "text": "always cooperate",
-          "correct": false
+          "text": "enjoy a public good without paying for it",
+          "correct": true
         }
       ],
       "explanation": "Since you benefit from a public good whether or not you contribute, the rational choice is **not to contribute** — so it's under-provided."
@@ -1151,19 +1151,19 @@
       "prompt": "A **monopoly** is a market with:",
       "options": [
         {
-          "text": "a single seller of a good with no close substitutes",
-          "correct": true
-        },
-        {
-          "text": "many small firms",
-          "correct": false
-        },
-        {
           "text": "free entry",
           "correct": false
         },
         {
+          "text": "a single seller of a good with no close substitutes",
+          "correct": true
+        },
+        {
           "text": "identical products",
+          "correct": false
+        },
+        {
+          "text": "many small firms",
           "correct": false
         }
       ],
@@ -1175,16 +1175,16 @@
       "prompt": "**Market power** is the ability of a firm to:",
       "options": [
         {
-          "text": "set price above marginal cost and earn positive profit",
-          "correct": true
-        },
-        {
           "text": "produce at the lowest cost",
           "correct": false
         },
         {
           "text": "take the market price as given",
           "correct": false
+        },
+        {
+          "text": "set price above marginal cost and earn positive profit",
+          "correct": true
         },
         {
           "text": "avoid all taxes",
@@ -1199,15 +1199,15 @@
       "prompt": "The **Lerner index** equals:",
       "options": [
         {
+          "text": "MR − MC",
+          "correct": false
+        },
+        {
           "text": "(p − MC)/p = 1/|ε|",
           "correct": true
         },
         {
           "text": "p − MC",
-          "correct": false
-        },
-        {
-          "text": "MR − MC",
           "correct": false
         },
         {
@@ -1223,19 +1223,19 @@
       "prompt": "A **natural monopoly** arises when:",
       "options": [
         {
-          "text": "one firm can supply the whole market more cheaply than several",
-          "correct": true
-        },
-        {
-          "text": "the government bans competitors",
-          "correct": false
-        },
-        {
           "text": "demand is perfectly elastic",
           "correct": false
         },
         {
           "text": "there are no fixed costs",
+          "correct": false
+        },
+        {
+          "text": "one firm can supply the whole market more cheaply than several",
+          "correct": true
+        },
+        {
+          "text": "the government bans competitors",
           "correct": false
         }
       ],
@@ -1251,11 +1251,11 @@
           "correct": true
         },
         {
-          "text": "it is a price taker",
+          "text": "marginal cost is high",
           "correct": false
         },
         {
-          "text": "marginal cost is high",
+          "text": "it is a price taker",
           "correct": false
         },
         {
@@ -1275,15 +1275,15 @@
           "correct": true
         },
         {
-          "text": "produces more than efficient",
-          "correct": false
-        },
-        {
           "text": "sets p = MC",
           "correct": false
         },
         {
           "text": "has no fixed costs",
+          "correct": false
+        },
+        {
+          "text": "produces more than efficient",
           "correct": false
         }
       ],
@@ -1295,8 +1295,8 @@
       "prompt": "**Price discrimination** means:",
       "options": [
         {
-          "text": "charging different prices to different buyers/units of the same good",
-          "correct": true
+          "text": "charging below cost",
+          "correct": false
         },
         {
           "text": "charging everyone the same price",
@@ -1307,8 +1307,8 @@
           "correct": false
         },
         {
-          "text": "charging below cost",
-          "correct": false
+          "text": "charging different prices to different buyers/units of the same good",
+          "correct": true
         }
       ],
       "explanation": "PD charges **different prices** (across buyers or units) for the same good, to capture more surplus."
@@ -1319,11 +1319,7 @@
       "prompt": "Which is **NOT** one of the three conditions for price discrimination?",
       "options": [
         {
-          "text": "the good must be a public good",
-          "correct": true
-        },
-        {
-          "text": "the firm must have market power",
+          "text": "resale must be preventable",
           "correct": false
         },
         {
@@ -1331,8 +1327,12 @@
           "correct": false
         },
         {
-          "text": "resale must be preventable",
+          "text": "the firm must have market power",
           "correct": false
+        },
+        {
+          "text": "the good must be a public good",
+          "correct": true
         }
       ],
       "explanation": "The three conditions are **market power**, **identifiable demand differences**, and **no resale**. Being a public good is not required."
@@ -1343,12 +1343,12 @@
       "prompt": "**First-degree (perfect)** price discrimination means the firm:",
       "options": [
         {
-          "text": "charges each unit the buyer's maximum willingness to pay",
-          "correct": true
-        },
-        {
           "text": "charges by quantity bought",
           "correct": false
+        },
+        {
+          "text": "charges each unit the buyer's maximum willingness to pay",
+          "correct": true
         },
         {
           "text": "splits buyers into groups",
@@ -1371,11 +1371,11 @@
           "correct": true
         },
         {
-          "text": "the government bans it",
+          "text": "demand becomes inelastic",
           "correct": false
         },
         {
-          "text": "demand becomes inelastic",
+          "text": "the government bans it",
           "correct": false
         },
         {
@@ -1391,10 +1391,6 @@
       "prompt": "**Two-part pricing** consists of:",
       "options": [
         {
-          "text": "an access fee plus a per-unit price",
-          "correct": true
-        },
-        {
           "text": "two separate goods",
           "correct": false
         },
@@ -1405,6 +1401,10 @@
         {
           "text": "buying two units at once",
           "correct": false
+        },
+        {
+          "text": "an access fee plus a per-unit price",
+          "correct": true
         }
       ],
       "explanation": "Two-part tariffs (gym, car rental) charge an **entry/access fee** plus a **per-unit** price — the fee captures consumer surplus."
@@ -1415,20 +1415,20 @@
       "prompt": "A **Nash equilibrium** is a set of strategies where:",
       "options": [
         {
-          "text": "no player can gain by changing strategy alone",
-          "correct": true
+          "text": "total payoff is maximised",
+          "correct": false
         },
         {
           "text": "everyone cooperates",
           "correct": false
         },
         {
-          "text": "total payoff is maximised",
+          "text": "players move in turn",
           "correct": false
         },
         {
-          "text": "players move in turn",
-          "correct": false
+          "text": "no player can gain by changing strategy alone",
+          "correct": true
         }
       ],
       "explanation": "At a Nash equilibrium every player **best-responds**, so no one benefits from a **unilateral** deviation."
@@ -1439,19 +1439,19 @@
       "prompt": "A **dominant strategy** is one that:",
       "options": [
         {
-          "text": "gives the highest payoff regardless of what others do",
-          "correct": true
-        },
-        {
           "text": "is best only if others cooperate",
           "correct": false
         },
         {
-          "text": "involves randomising",
+          "text": "maximises total welfare",
           "correct": false
         },
         {
-          "text": "maximises total welfare",
+          "text": "gives the highest payoff regardless of what others do",
+          "correct": true
+        },
+        {
+          "text": "involves randomising",
           "correct": false
         }
       ],
@@ -1463,19 +1463,19 @@
       "prompt": "The **prisoner's dilemma** illustrates that:",
       "options": [
         {
-          "text": "individually rational choices can be collectively bad",
-          "correct": true
+          "text": "players always randomise",
+          "correct": false
         },
         {
           "text": "cooperation is always the equilibrium",
           "correct": false
         },
         {
-          "text": "there is never an equilibrium",
-          "correct": false
+          "text": "individually rational choices can be collectively bad",
+          "correct": true
         },
         {
-          "text": "players always randomise",
+          "text": "there is never an equilibrium",
           "correct": false
         }
       ],
@@ -1487,6 +1487,10 @@
       "prompt": "A **mixed strategy** is used when:",
       "options": [
         {
+          "text": "payoffs are unknown",
+          "correct": false
+        },
+        {
           "text": "there is no pure-strategy equilibrium; players randomise",
           "correct": true
         },
@@ -1496,10 +1500,6 @@
         },
         {
           "text": "players move sequentially",
-          "correct": false
-        },
-        {
-          "text": "payoffs are unknown",
           "correct": false
         }
       ],
@@ -1535,20 +1535,20 @@
       "prompt": "The **winner's curse** is the risk that, in a **common-value** auction, the winner:",
       "options": [
         {
-          "text": "overpaid relative to the true value",
-          "correct": true
-        },
-        {
-          "text": "got a bargain",
-          "correct": false
-        },
-        {
           "text": "paid exactly the value",
           "correct": false
         },
         {
           "text": "never wins",
           "correct": false
+        },
+        {
+          "text": "got a bargain",
+          "correct": false
+        },
+        {
+          "text": "overpaid relative to the true value",
+          "correct": true
         }
       ],
       "explanation": "The winner tends to be the one who **most over-estimated** the uncertain common value ⇒ they likely **overpaid**."
@@ -1559,19 +1559,19 @@
       "prompt": "The **expected value** of a gamble is:",
       "options": [
         {
-          "text": "the probability-weighted average of its payoffs",
-          "correct": true
-        },
-        {
-          "text": "the largest possible payoff",
-          "correct": false
-        },
-        {
           "text": "the smallest payoff",
           "correct": false
         },
         {
+          "text": "the probability-weighted average of its payoffs",
+          "correct": true
+        },
+        {
           "text": "the payoff you are guaranteed",
+          "correct": false
+        },
+        {
+          "text": "the largest possible payoff",
           "correct": false
         }
       ],
@@ -1583,19 +1583,19 @@
       "prompt": "A **risk-averse** person has a utility-of-wealth function that is:",
       "options": [
         {
-          "text": "concave",
-          "correct": true
-        },
-        {
           "text": "convex",
           "correct": false
         },
         {
-          "text": "linear",
+          "text": "vertical",
           "correct": false
         },
         {
-          "text": "vertical",
+          "text": "concave",
+          "correct": true
+        },
+        {
+          "text": "linear",
           "correct": false
         }
       ],
@@ -1607,19 +1607,19 @@
       "prompt": "A person who is **indifferent** between a fair gamble and its expected value for certain is:",
       "options": [
         {
-          "text": "risk-neutral",
-          "correct": true
-        },
-        {
           "text": "risk-averse",
           "correct": false
         },
         {
-          "text": "risk-seeking",
+          "text": "irrational",
           "correct": false
         },
         {
-          "text": "irrational",
+          "text": "risk-neutral",
+          "correct": true
+        },
+        {
+          "text": "risk-seeking",
           "correct": false
         }
       ],
@@ -1631,20 +1631,20 @@
       "prompt": "The **risk premium** is:",
       "options": [
         {
-          "text": "the extra amount a risk-averse person will pay to avoid uncertainty",
-          "correct": true
-        },
-        {
-          "text": "the expected value of a gamble",
-          "correct": false
-        },
-        {
           "text": "the insurance payout",
           "correct": false
         },
         {
           "text": "the probability of a loss",
           "correct": false
+        },
+        {
+          "text": "the expected value of a gamble",
+          "correct": false
+        },
+        {
+          "text": "the extra amount a risk-averse person will pay to avoid uncertainty",
+          "correct": true
         }
       ],
       "explanation": "It's how much **more than the expected loss** a risk-averse person will pay (e.g. for insurance) to get certainty."
@@ -1655,16 +1655,16 @@
       "prompt": "A **risk-seeking** person (convex utility) facing a sure amount vs a fair gamble of equal EV will:",
       "options": [
         {
-          "text": "prefer the gamble",
-          "correct": true
+          "text": "be indifferent",
+          "correct": false
         },
         {
           "text": "prefer the sure amount",
           "correct": false
         },
         {
-          "text": "be indifferent",
-          "correct": false
+          "text": "prefer the gamble",
+          "correct": true
         },
         {
           "text": "refuse both",

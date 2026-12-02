@@ -8,19 +8,19 @@
       "prompt": "The **substitution effect** of a price fall always:",
       "options": [
         {
-          "text": "raises the quantity of that good",
-          "correct": true
-        },
-        {
-          "text": "lowers it",
-          "correct": false
-        },
-        {
           "text": "is zero",
           "correct": false
         },
         {
+          "text": "raises the quantity of that good",
+          "correct": true
+        },
+        {
           "text": "equals the income effect",
+          "correct": false
+        },
+        {
+          "text": "lowers it",
           "correct": false
         }
       ],
@@ -30,8 +30,8 @@
       "prompt": "For an **inferior** good, the income effect of a price fall:",
       "options": [
         {
-          "text": "pushes quantity in the opposite direction to the substitution effect",
-          "correct": true
+          "text": "makes demand vertical",
+          "correct": false
         },
         {
           "text": "reinforces the substitution effect",
@@ -42,8 +42,8 @@
           "correct": false
         },
         {
-          "text": "makes demand vertical",
-          "correct": false
+          "text": "pushes quantity in the opposite direction to the substitution effect",
+          "correct": true
         }
       ],
       "explanation": "Inferior: higher real income lowers demand, **opposing** the substitution effect."
@@ -52,19 +52,19 @@
       "prompt": "A **Giffen good** has:",
       "options": [
         {
-          "text": "an upward-sloping demand curve",
-          "correct": true
+          "text": "constant MU",
+          "correct": false
         },
         {
-          "text": "a horizontal demand curve",
-          "correct": false
+          "text": "an upward-sloping demand curve",
+          "correct": true
         },
         {
           "text": "a vertical demand curve",
           "correct": false
         },
         {
-          "text": "constant MU",
+          "text": "a horizontal demand curve",
           "correct": false
         }
       ],
@@ -74,11 +74,7 @@
       "prompt": "You derive an individual's **demand curve** by:",
       "options": [
         {
-          "text": "re-solving the optimum as the good's price varies",
-          "correct": true
-        },
-        {
-          "text": "fixing quantity and varying income",
+          "text": "setting MR = MC",
           "correct": false
         },
         {
@@ -86,7 +82,11 @@
           "correct": false
         },
         {
-          "text": "setting MR = MC",
+          "text": "re-solving the optimum as the good's price varies",
+          "correct": true
+        },
+        {
+          "text": "fixing quantity and varying income",
           "correct": false
         }
       ],
@@ -96,20 +96,20 @@
       "prompt": "The **backward-bending labour supply** curve occurs when, at high wages:",
       "options": [
         {
-          "text": "the income effect dominates, so people work less",
-          "correct": true
+          "text": "leisure is inferior",
+          "correct": false
         },
         {
           "text": "the substitution effect dominates",
           "correct": false
         },
         {
-          "text": "leisure is inferior",
+          "text": "wages don't matter",
           "correct": false
         },
         {
-          "text": "wages don't matter",
-          "correct": false
+          "text": "the income effect dominates, so people work less",
+          "correct": true
         }
       ],
       "explanation": "At high wages the **income effect** (wanting more leisure) can outweigh the substitution effect ⇒ hours fall."

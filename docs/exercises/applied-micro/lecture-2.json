@@ -8,19 +8,19 @@
       "prompt": "**Equilibrium.** Demand p = 50 − 2Q, supply p = 10 + 2Q. The equilibrium (Q, p) is:",
       "options": [
         {
-          "text": "Q = 10, p = 30",
-          "correct": true
+          "text": "Q = 15, p = 20",
+          "correct": false
         },
         {
           "text": "Q = 20, p = 10",
           "correct": false
         },
         {
-          "text": "Q = 10, p = 20",
-          "correct": false
+          "text": "Q = 10, p = 30",
+          "correct": true
         },
         {
-          "text": "Q = 15, p = 20",
+          "text": "Q = 10, p = 20",
           "correct": false
         }
       ],
@@ -30,19 +30,19 @@
       "prompt": "A rise in consumer **income** (for a normal good) causes:",
       "options": [
         {
-          "text": "a rightward shift of demand",
-          "correct": true
-        },
-        {
-          "text": "a movement up the demand curve",
-          "correct": false
-        },
-        {
           "text": "a shift of supply",
           "correct": false
         },
         {
           "text": "no change",
+          "correct": false
+        },
+        {
+          "text": "a rightward shift of demand",
+          "correct": true
+        },
+        {
+          "text": "a movement up the demand curve",
           "correct": false
         }
       ],
@@ -52,16 +52,16 @@
       "prompt": "A **binding price ceiling** (below equilibrium) causes:",
       "options": [
         {
-          "text": "a shortage",
-          "correct": true
+          "text": "higher prices",
+          "correct": false
         },
         {
           "text": "a surplus",
           "correct": false
         },
         {
-          "text": "higher prices",
-          "correct": false
+          "text": "a shortage",
+          "correct": true
         },
         {
           "text": "no effect",
@@ -78,15 +78,15 @@
           "correct": true
         },
         {
+          "text": "nothing",
+          "correct": false
+        },
+        {
           "text": "a shift of the demand curve",
           "correct": false
         },
         {
           "text": "a shift of supply",
-          "correct": false
-        },
-        {
-          "text": "nothing",
           "correct": false
         }
       ],
@@ -96,19 +96,19 @@
       "prompt": "A binding **price floor** (e.g. minimum wage above equilibrium) causes:",
       "options": [
         {
-          "text": "a surplus",
-          "correct": true
-        },
-        {
-          "text": "a shortage",
-          "correct": false
-        },
-        {
           "text": "equilibrium",
           "correct": false
         },
         {
           "text": "higher demand",
+          "correct": false
+        },
+        {
+          "text": "a surplus",
+          "correct": true
+        },
+        {
+          "text": "a shortage",
           "correct": false
         }
       ],
