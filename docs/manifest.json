@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:18:58.365Z",
+  "generatedAt": "2026-12-04T16:22:10.458Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -7,7 +7,7 @@
       "full": {
         "title": "Applied Microeconomics — Full notes",
         "pdf": "pdfs/applied-micro/Applied-Micro-Notes.pdf",
-        "sizeKB": 15540
+        "sizeKB": 15572
       },
       "parts": [
         {
@@ -36,7 +36,7 @@
           "slug": "lecture-3",
           "title": "Lecture 3: Elasticities & Taxes — the Supply & Demand model II (Ch. 2 recap · §6.4)",
           "pdf": "pdfs/applied-micro/lecture-3.pdf",
-          "sizeKB": 1449,
+          "sizeKB": 1488,
           "section": null,
           "exercises": {
             "json": "exercises/applied-micro/lecture-3.json",

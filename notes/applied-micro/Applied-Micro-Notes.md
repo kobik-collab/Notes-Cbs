@@ -554,24 +554,82 @@ Each: *the example → the concept it teaches.*
   - **Unit (specific) tax** — a fixed **amount *t* per unit** (per litre of petrol, per cigarette).
   - **Ad valorem tax** ("sales tax"/VAT) — a **fraction α of the price/spend** (government keeps a share of each euro spent).
 
-<div class="heart">★ <strong>The wedge — fully worked unit-tax example (t = €3).</strong> Market: <strong>Q<sub>D</sub> = 23 − p<sub>b</sub></strong>, <strong>Q<sub>S</sub> = −1 + p<sub>s</sub>/2</strong>.<br><br>
 
-<strong>Step 0 — no-tax equilibrium first</strong> (so we can see what the tax changes). With no tax, buyers and sellers face the same price: p<sub>b</sub> = p<sub>s</sub> = p. Set Q<sub>D</sub> = Q<sub>S</sub>:<br>
-&nbsp;&nbsp;23 − p = −1 + p/2<br>
-&nbsp;&nbsp;23 + 1 = p + p/2 → 24 = 1.5p → <strong>p = 16</strong>, and Q = 23 − 16 = <strong>7</strong>.<br><br>
+#### ★ Worked example: a €3 tax, step by step
 
-<strong>Step 1 — add the tax.</strong> A €3 unit tax drives a wedge: <strong>p<sub>b</sub> = p<sub>s</sub> + 3</strong>. Quantity still has to satisfy Q<sub>D</sub> = Q<sub>S</sub>, so substitute p<sub>b</sub> = p<sub>s</sub> + 3 into demand and set it equal to supply:<br>
-&nbsp;&nbsp;23 − (p<sub>s</sub> + 3) = −1 + p<sub>s</sub>/2<br>
-&nbsp;&nbsp;20 − p<sub>s</sub> = −1 + p<sub>s</sub>/2 &nbsp;&nbsp;(collect the p<sub>s</sub> terms)<br>
-&nbsp;&nbsp;20 + 1 = p<sub>s</sub> + p<sub>s</sub>/2 → 21 = 1.5·p<sub>s</sub> → <strong>p<sub>s</sub> = 14</strong>.<br><br>
+**The story in plain words.** The government takes **€3 for every unit sold**. That means the price the **buyer pays** and the price the **seller keeps** are no longer the same — there's a €3 gap between them (that gap is the "wedge").
 
-<strong>Step 2 — back out the rest.</strong> p<sub>b</sub> = p<sub>s</sub> + 3 = <strong>17</strong>. Quantity: Q = 23 − p<sub>b</sub> = 23 − 17 = <strong>6</strong> &nbsp;(check with supply: −1 + 14/2 = −1 + 7 = 6 ✓).<br><br>
+**Two prices to keep apart:**
 
-<strong>Step 3 — revenue & deadweight loss.</strong><br>
-&nbsp;&nbsp;Tax revenue = t × Q = 3 × 6 = <strong>€18</strong>.<br>
-&nbsp;&nbsp;Quantity fell from 7 (no tax) to 6 (with tax), i.e. ΔQ = 1. The DWL is the little triangle: <strong>DWL = ½ × t × ΔQ = ½ × 3 × 1 = €1.5</strong> — the value of trades that *would* have happened but now don't.<br><br>
+- **p<sub>b</sub>** = the price the **buyer** pays
+- **p<sub>s</sub>** = the price the **seller** keeps
+- They're linked by the tax: **p<sub>b</sub> = p<sub>s</sub> + 3** (buyer pays what the seller keeps, plus the €3 to the government)
 
-<strong>In words:</strong> buyers pay €17, sellers keep €14, the €3 gap is the tax; the government takes €18 and €1.5 of surplus simply vanishes.</div>
+**The market:**
+
+- Demand (how much buyers want): **Q<sub>D</sub> = 23 − p<sub>b</sub>** → buyers react to the price *they* pay
+- Supply (how much sellers offer): **Q<sub>S</sub> = −1 + p<sub>s</sub>/2** → sellers react to the price *they* keep
+
+&nbsp;
+
+**Step 1 — What happens with NO tax?** (we need this to compare later)
+
+With no tax, buyer and seller see the same price, so just call it *p*. The market clears where amount wanted = amount offered:
+
+| What I write | What I did |
+|---|---|
+| 23 − p = −1 + p/2 | set demand equal to supply |
+| 23 + 1 = p + p/2 | moved −1 to the left, moved −p to the right |
+| 24 = 1.5p | p + p/2 is 1.5p |
+| **p = 16** | divided both sides by 1.5 |
+| Q = 23 − 16 = **7** | put p back into demand |
+
+→ Without the tax: **price 16, quantity 7.**
+
+&nbsp;
+
+**Step 2 — Now add the tax.**
+
+Buyers bought = sellers sold, so still set demand = supply. But demand uses p<sub>b</sub> and supply uses p<sub>s</sub> — two unknowns. Fix that by swapping p<sub>b</sub> for (p<sub>s</sub> + 3):
+
+| What I write | What I did |
+|---|---|
+| 23 − p<sub>b</sub> = −1 + p<sub>s</sub>/2 | demand = supply |
+| 23 − (p<sub>s</sub> + 3) = −1 + p<sub>s</sub>/2 | replaced p<sub>b</sub> with p<sub>s</sub> + 3 |
+| 20 − p<sub>s</sub> = −1 + p<sub>s</sub>/2 | 23 − 3 = 20 |
+| 21 = 1.5·p<sub>s</sub> | moved −1 left, moved −p<sub>s</sub> right |
+| **p<sub>s</sub> = 14** | divided by 1.5 |
+
+&nbsp;
+
+**Step 3 — Get the buyer price and the quantity.**
+
+- Buyer price: p<sub>b</sub> = p<sub>s</sub> + 3 = 14 + 3 = **17**
+- Quantity: plug p<sub>b</sub> into demand → Q = 23 − 17 = **6**
+- Check with supply: −1 + 14/2 = −1 + 7 = **6** ✓ (both sides agree, so it's right)
+
+&nbsp;
+
+**Step 4 — Tax revenue and deadweight loss.**
+
+- **Tax revenue** = tax per unit × units sold = 3 × 6 = **€18**
+- **Deadweight loss** = the trades that died because of the tax. Quantity fell from **7 to 6**, so **1 unit** of trade was lost. On a graph that's a small triangle:
+  - base = units lost = 7 − 6 = **1**
+  - height = the tax = **3**
+  - area = ½ × base × height = ½ × 1 × 3 = **€1.5**
+
+&nbsp;
+
+**What it all means:**
+
+| | No tax | With €3 tax |
+|---|---|---|
+| Buyer pays | 16 | **17** (up €1) |
+| Seller keeps | 16 | **14** (down €2) |
+| Quantity | 7 | **6** |
+
+So the €3 tax is **split**: buyers carry €1 of it, sellers carry €2. The government collects €18, and €1.5 of value simply disappears (deadweight loss).
+
 - **Legal incidence ≠ economic incidence (the key result).** It **doesn't matter** whether the tax is collected from **firms** (supply shifts up by *t*) or **consumers** (demand shifts down by *t*) — the quantity, the prices actually paid/received, and the DWL are **identical.** *All that matters is that the tax drives a wedge.* (Perfect-competition assumptions make this exact: no transaction costs, perfect information.)
 
 ![Two panels showing that it makes no difference whether a $0.55 tax on avocados is collected from firms or from consumers. (a) Tax on firms: supply shifts up S¹→S², new equilibrium e₂ at Q=74, buyers pay p₂=2.15, sellers receive p₂−t=1.60. (b) Tax on consumers: demand shifts down D¹→D², new equilibrium e₂ at Q=74, buyers pay p₂+t=2.15, sellers receive p₂=1.60. Same outcome either way.](figures/l3-tax-equivalence.png)
