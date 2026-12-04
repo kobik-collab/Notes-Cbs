@@ -553,8 +553,25 @@ Each: *the example → the concept it teaches.*
 - **Two types of tax (deck):**
   - **Unit (specific) tax** — a fixed **amount *t* per unit** (per litre of petrol, per cigarette).
   - **Ad valorem tax** ("sales tax"/VAT) — a **fraction α of the price/spend** (government keeps a share of each euro spent).
-- **The wedge (worked unit-tax example, t = €3):** with `Q_D = 23 − p_b`, `Q_S = −1 + p_s/2`, and `p_b = p_s + 3`, solving gives **p_s = 14, p_b = 17, Q = 6.** Buyers pay **€3 more** than sellers receive; quantity falls from the no-tax equilibrium.
-  - **Tax revenue** = `t × Q` = `3 × 6 = €18`. The rest of the surplus lost is **deadweight loss** (here `3 × (7−6)/2 = €1.5`) — trades that *would* have happened but now don't.
+
+<div class="heart">★ <strong>The wedge — fully worked unit-tax example (t = €3).</strong> Market: <strong>Q<sub>D</sub> = 23 − p<sub>b</sub></strong>, <strong>Q<sub>S</sub> = −1 + p<sub>s</sub>/2</strong>.<br><br>
+
+<strong>Step 0 — no-tax equilibrium first</strong> (so we can see what the tax changes). With no tax, buyers and sellers face the same price: p<sub>b</sub> = p<sub>s</sub> = p. Set Q<sub>D</sub> = Q<sub>S</sub>:<br>
+&nbsp;&nbsp;23 − p = −1 + p/2<br>
+&nbsp;&nbsp;23 + 1 = p + p/2 → 24 = 1.5p → <strong>p = 16</strong>, and Q = 23 − 16 = <strong>7</strong>.<br><br>
+
+<strong>Step 1 — add the tax.</strong> A €3 unit tax drives a wedge: <strong>p<sub>b</sub> = p<sub>s</sub> + 3</strong>. Quantity still has to satisfy Q<sub>D</sub> = Q<sub>S</sub>, so substitute p<sub>b</sub> = p<sub>s</sub> + 3 into demand and set it equal to supply:<br>
+&nbsp;&nbsp;23 − (p<sub>s</sub> + 3) = −1 + p<sub>s</sub>/2<br>
+&nbsp;&nbsp;20 − p<sub>s</sub> = −1 + p<sub>s</sub>/2 &nbsp;&nbsp;(collect the p<sub>s</sub> terms)<br>
+&nbsp;&nbsp;20 + 1 = p<sub>s</sub> + p<sub>s</sub>/2 → 21 = 1.5·p<sub>s</sub> → <strong>p<sub>s</sub> = 14</strong>.<br><br>
+
+<strong>Step 2 — back out the rest.</strong> p<sub>b</sub> = p<sub>s</sub> + 3 = <strong>17</strong>. Quantity: Q = 23 − p<sub>b</sub> = 23 − 17 = <strong>6</strong> &nbsp;(check with supply: −1 + 14/2 = −1 + 7 = 6 ✓).<br><br>
+
+<strong>Step 3 — revenue & deadweight loss.</strong><br>
+&nbsp;&nbsp;Tax revenue = t × Q = 3 × 6 = <strong>€18</strong>.<br>
+&nbsp;&nbsp;Quantity fell from 7 (no tax) to 6 (with tax), i.e. ΔQ = 1. The DWL is the little triangle: <strong>DWL = ½ × t × ΔQ = ½ × 3 × 1 = €1.5</strong> — the value of trades that *would* have happened but now don't.<br><br>
+
+<strong>In words:</strong> buyers pay €17, sellers keep €14, the €3 gap is the tax; the government takes €18 and €1.5 of surplus simply vanishes.</div>
 - **Legal incidence ≠ economic incidence (the key result).** It **doesn't matter** whether the tax is collected from **firms** (supply shifts up by *t*) or **consumers** (demand shifts down by *t*) — the quantity, the prices actually paid/received, and the DWL are **identical.** *All that matters is that the tax drives a wedge.* (Perfect-competition assumptions make this exact: no transaction costs, perfect information.)
 
 ![Two panels showing that it makes no difference whether a $0.55 tax on avocados is collected from firms or from consumers. (a) Tax on firms: supply shifts up S¹→S², new equilibrium e₂ at Q=74, buyers pay p₂=2.15, sellers receive p₂−t=1.60. (b) Tax on consumers: demand shifts down D¹→D², new equilibrium e₂ at Q=74, buyers pay p₂+t=2.15, sellers receive p₂=1.60. Same outcome either way.](figures/l3-tax-equivalence.png)
@@ -574,7 +591,11 @@ Each: *the example → the concept it teaches.*
   - **Read it as "the other side's elasticity on top":** the **consumer** share carries **E_S** (supply's elasticity); the **producer** share carries **|E_D|** (demand's elasticity). Same denominator; the two shares **add to 1** (they split the whole tax — a handy check).
   - **Why the *other* side's elasticity?** A side pays a big share when it **can't escape** — i.e. when it's inelastic *and the other side is elastic*. If supply is very elastic (big E_S), sellers walk away rather than absorb the tax, so it lands on **consumers** → E_S on top of the consumer share. This is the same "inelastic side bears more" rule from the diagrams, now as an equation. *(Worked in [practice problem 11](#micro3-practice).)*
 - **Subsidies are the mirror image:** `p_s = p_b + s` — a subsidy lowers the buyer price, raises the seller price, **expands** quantity above the efficient level, and also creates a **deadweight loss** (units produced that cost more than consumers value them). Its incidence, too, depends on elasticities (inelastic demand — e.g. emergency care, primary education — → small DWL).
-  - **Worked example (subsidy s = €3):** same market (`Q_D = 23 − p_b`, `Q_S = −1 + p_s/2`) but now `p_s = p_b + 3` → solving gives **p_b = 15, p_s = 18, Q = 8** — buyers pay **less** and sellers get **more**, and quantity *rises* above the no-subsidy level (6 → 8). The subsidy costs the government `s × Q = 3 × 8 = €24`, part of which is **deadweight loss**.
+  - **Worked example (subsidy s = €3), fully:** same market (Q<sub>D</sub> = 23 − p<sub>b</sub>, Q<sub>S</sub> = −1 + p<sub>s</sub>/2), but a subsidy flips the wedge so **sellers receive €3 more than buyers pay: p<sub>s</sub> = p<sub>b</sub> + 3.**
+    - **Step 1 — substitute** p<sub>s</sub> = p<sub>b</sub> + 3 into supply and set Q<sub>D</sub> = Q<sub>S</sub>:
+      23 − p<sub>b</sub> = −1 + (p<sub>b</sub> + 3)/2 = −1 + p<sub>b</sub>/2 + 1.5 = 0.5 + p<sub>b</sub>/2.
+    - **Step 2 — solve:** 23 − 0.5 = p<sub>b</sub> + p<sub>b</sub>/2 → 22.5 = 1.5·p<sub>b</sub> → **p<sub>b</sub> = 15**. Then **p<sub>s</sub> = 18**, and Q = 23 − 15 = **8** (check: −1 + 18/2 = 8 ✓).
+    - **Step 3:** buyers pay **less** (15 < 16) and sellers get **more** (18 > 16); quantity *rises* above the no-subsidy level (7 → 8). Government cost = s × Q = 3 × 8 = **€24**; DWL = ½ × s × ΔQ = ½ × 3 × 1 = **€1.5** (units produced that cost more than consumers value).
 
 ### Cases & examples
 *Read each as a worked use of an elasticity number (or a tax result).*
