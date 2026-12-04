@@ -2022,6 +2022,12 @@ To sell an extra **ΔQ**, the monopolist must cut the price by **Δp/ΔQ** per u
 ***Core:*** because the monopolist produces **too little** (Qm < Qc) and charges **too much** (pm > MC), it creates a **deadweight loss** — surplus from trades that should happen but don't (recall [Lecture 8/9](#micro8-dwl)).
 
 - **The DWL** is the triangle between **Qm and Qc**, bounded above by **demand** (what those units are worth to buyers) and below by **MC** (what they cost to make).
+
+<div class="heart">★ <strong>CS & PS under monopoly (how to actually compute them).</strong> Once you have the monopoly point (Q<sub>m</sub>, p<sub>m</sub>), use the <strong>same</strong> surplus rules as competition (<a href="#micro8-cs">Lecture 8/9</a>) — just measured at the monopoly price:<br>
+• <strong>Consumer surplus = the triangle</strong> under demand and above p<sub>m</sub>, out to Q<sub>m</sub>: <strong>CS = ½ × (choke price − p<sub>m</sub>) × Q<sub>m</sub></strong> &nbsp;(the "choke price" is where demand hits the vertical axis, Q = 0).<br>
+• <strong>Producer surplus = the area above MC, below p<sub>m</sub></strong>, out to Q<sub>m</sub>. When <strong>MC is constant (flat)</strong> this is a clean <strong>rectangle</strong>: <strong>PS = (p<sub>m</sub> − MC) × Q<sub>m</sub></strong> — and with no fixed cost this equals the monopolist's <strong>profit</strong>.<br>
+<strong>Worked (the Rural market: p = 22 − 2Q, MC = 14, so Q<sub>m</sub> = 2, p<sub>m</sub> = 18):</strong> CS = ½ × (22 − 18) × 2 = <strong>4</strong>; PS = (18 − 14) × 2 = <strong>8</strong>. (If MC sloped up instead, PS would be a <strong>triangle/trapezoid</strong> — area above the MC line, not a rectangle.)</div>
+
 - **How governments cut monopoly market power:**
   - **Optimal price regulation** — impose a **price ceiling at the competitive price** (p = MC): the monopolist expands to **Qc**, and the **DWL is eliminated.**
   - **Non-optimal price regulation** — a ceiling **not** at the competitive level **reduces but does not eliminate** DWL (and for a **natural monopoly**, forcing p = MC can make the firm lose money, since MC < average cost when fixed costs are high).

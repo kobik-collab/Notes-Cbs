@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:16:38.268Z",
+  "generatedAt": "2026-12-04T15:39:43.938Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -102,7 +102,7 @@
           "slug": "lecture-10",
           "title": "Lecture 10: Monopoly (Chapter 9)",
           "pdf": "pdfs/applied-micro/lecture-10.pdf",
-          "sizeKB": 473,
+          "sizeKB": 492,
           "section": null,
           "exercises": {
             "json": "exercises/applied-micro/lecture-10.json",
