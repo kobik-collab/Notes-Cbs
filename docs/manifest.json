@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:29:38.464Z",
+  "generatedAt": "2026-12-04T15:16:38.268Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -154,6 +154,24 @@
         }
       ],
       "hasExercises": true
+    },
+    {
+      "slug": "applied-micro-exams",
+      "name": "Applied Micro — Exam Solutions",
+      "full": {
+        "title": "Applied Micro — Exam Solutions — Full notes",
+        "pdf": "pdfs/applied-micro-exams/Applied-Micro-Exams-Notes.pdf",
+        "sizeKB": 420
+      },
+      "parts": [
+        {
+          "slug": "exam-regular-2024-25-dec-12-2024",
+          "title": "Exam: Regular 2024/25 (Dec 12, 2024)",
+          "pdf": "pdfs/applied-micro-exams/exam-regular-2024-25-dec-12-2024.pdf",
+          "sizeKB": 423,
+          "section": null
+        }
+      ]
     },
     {
       "slug": "political-economic-thought",
