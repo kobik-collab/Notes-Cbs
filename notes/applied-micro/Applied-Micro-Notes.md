@@ -555,80 +555,21 @@ Each: *the example → the concept it teaches.*
   - **Ad valorem tax** ("sales tax"/VAT) — a **fraction α of the price/spend** (government keeps a share of each euro spent).
 
 
-#### ★ Worked example: a €3 tax, step by step
+#### ★ Worked example: a €3 tax
 
-**The story in plain words.** The government takes **€3 for every unit sold**. That means the price the **buyer pays** and the price the **seller keeps** are no longer the same — there's a €3 gap between them (that gap is the "wedge").
+**The trick:** the tax means **p<sub>b</sub> = p<sub>s</sub> + 3**. Put that into demand, set demand = supply, solve.
 
-**Two prices to keep apart:**
+Demand: Q = 23 − p<sub>b</sub> · Supply: Q = −1 + p<sub>s</sub>/2
 
-- **p<sub>b</sub>** = the price the **buyer** pays
-- **p<sub>s</sub>** = the price the **seller** keeps
-- They're linked by the tax: **p<sub>b</sub> = p<sub>s</sub> + 3** (buyer pays what the seller keeps, plus the €3 to the government)
+23 − **(p<sub>s</sub> + 3)** = −1 + p<sub>s</sub>/2
 
-**The market:**
+20 − p<sub>s</sub> = −1 + p<sub>s</sub>/2
 
-- Demand (how much buyers want): **Q<sub>D</sub> = 23 − p<sub>b</sub>** → buyers react to the price *they* pay
-- Supply (how much sellers offer): **Q<sub>S</sub> = −1 + p<sub>s</sub>/2** → sellers react to the price *they* keep
+21 = 1.5p<sub>s</sub> → **p<sub>s</sub> = 14**
 
-&nbsp;
+p<sub>b</sub> = 14 + 3 = **17** · Q = 23 − 17 = **6**
 
-**Step 1 — What happens with NO tax?** (we need this to compare later)
-
-With no tax, buyer and seller see the same price, so just call it *p*. The market clears where amount wanted = amount offered:
-
-| What I write | What I did |
-|---|---|
-| 23 − p = −1 + p/2 | set demand equal to supply |
-| 23 + 1 = p + p/2 | moved −1 to the left, moved −p to the right |
-| 24 = 1.5p | p + p/2 is 1.5p |
-| **p = 16** | divided both sides by 1.5 |
-| Q = 23 − 16 = **7** | put p back into demand |
-
-→ Without the tax: **price 16, quantity 7.**
-
-&nbsp;
-
-**Step 2 — Now add the tax.**
-
-Buyers bought = sellers sold, so still set demand = supply. But demand uses p<sub>b</sub> and supply uses p<sub>s</sub> — two unknowns. Fix that by swapping p<sub>b</sub> for (p<sub>s</sub> + 3):
-
-| What I write | What I did |
-|---|---|
-| 23 − p<sub>b</sub> = −1 + p<sub>s</sub>/2 | demand = supply |
-| 23 − (p<sub>s</sub> + 3) = −1 + p<sub>s</sub>/2 | replaced p<sub>b</sub> with p<sub>s</sub> + 3 |
-| 20 − p<sub>s</sub> = −1 + p<sub>s</sub>/2 | 23 − 3 = 20 |
-| 21 = 1.5·p<sub>s</sub> | moved −1 left, moved −p<sub>s</sub> right |
-| **p<sub>s</sub> = 14** | divided by 1.5 |
-
-&nbsp;
-
-**Step 3 — Get the buyer price and the quantity.**
-
-- Buyer price: p<sub>b</sub> = p<sub>s</sub> + 3 = 14 + 3 = **17**
-- Quantity: plug p<sub>b</sub> into demand → Q = 23 − 17 = **6**
-- Check with supply: −1 + 14/2 = −1 + 7 = **6** ✓ (both sides agree, so it's right)
-
-&nbsp;
-
-**Step 4 — Tax revenue and deadweight loss.**
-
-- **Tax revenue** = tax per unit × units sold = 3 × 6 = **€18**
-- **Deadweight loss** = the trades that died because of the tax. Quantity fell from **7 to 6**, so **1 unit** of trade was lost. On a graph that's a small triangle:
-  - base = units lost = 7 − 6 = **1**
-  - height = the tax = **3**
-  - area = ½ × base × height = ½ × 1 × 3 = **€1.5**
-
-&nbsp;
-
-**What it all means:**
-
-| | No tax | With €3 tax |
-|---|---|---|
-| Buyer pays | 16 | **17** (up €1) |
-| Seller keeps | 16 | **14** (down €2) |
-| Quantity | 7 | **6** |
-
-So the €3 tax is **split**: buyers carry €1 of it, sellers carry €2. The government collects €18, and €1.5 of value simply disappears (deadweight loss).
+**Tax revenue** = 3 × 6 = **€18** · **DWL** = ½ × 3 × (7 − 6) = **€1.5** (7 = quantity with no tax)
 
 - **Legal incidence ≠ economic incidence (the key result).** It **doesn't matter** whether the tax is collected from **firms** (supply shifts up by *t*) or **consumers** (demand shifts down by *t*) — the quantity, the prices actually paid/received, and the DWL are **identical.** *All that matters is that the tax drives a wedge.* (Perfect-competition assumptions make this exact: no transaction costs, perfect information.)
 
