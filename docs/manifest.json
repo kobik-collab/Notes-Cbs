@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:15:42.565Z",
+  "generatedAt": "2026-12-04T16:18:58.365Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -7,7 +7,7 @@
       "full": {
         "title": "Applied Microeconomics — Full notes",
         "pdf": "pdfs/applied-micro/Applied-Micro-Notes.pdf",
-        "sizeKB": 15501
+        "sizeKB": 15540
       },
       "parts": [
         {
