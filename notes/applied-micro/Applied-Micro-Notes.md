@@ -481,10 +481,11 @@ Each: *the example → the concept it teaches.*
 
 ***Core:*** we **name** the ranges of elasticity, and each has a sharp economic meaning for **how supply shocks split into price vs quantity.**
 
-<div class="heart">★ <strong>Don't mix them up (30-second version):</strong> compare the <strong>%</strong> change in quantity to the <strong>%</strong> change in price.<br>
-• <strong>EL</strong>astic = <strong>EL</strong>ongated response: quantity reacts <strong>a lot</strong> → <strong>|E| &gt; 1</strong> → curve is <strong>flat</strong> → think <strong>luxuries / lots of substitutes</strong> (restaurant meals, one brand of beer).<br>
-• <strong>IN</strong>elastic = response is <strong>IN</strong>sensitive: quantity barely moves → <strong>|E| &lt; 1</strong> → curve is <strong>steep</strong> → think <strong>necessities / few substitutes</strong> (insulin, petrol, cigarettes).<br>
-<strong>Memory hook:</strong> "<strong>in</strong>elastic = <strong>in</strong>sensitive = <strong>in</strong>distinguishable quantity." And the number rule: the <strong>smaller |E|</strong> (closer to 0), the <strong>more inelastic</strong>; the <strong>bigger |E|</strong>, the <strong>more elastic</strong>. Unit elastic (|E| = 1) sits exactly between.</div>
+<div class="heart">★ <strong>Don't mix them up:</strong><br>
+• <strong>Elastic</strong> = price goes up a bit → people buy <strong>way less</strong>. (flat curve · think <strong>luxuries</strong>: restaurant meals, one brand of beer)<br>
+• <strong>Inelastic</strong> = price goes up → people buy <strong>about the same</strong>. (steep curve · think <strong>needs</strong>: insulin, petrol, cigarettes)<br>
+<strong>The number:</strong> <strong>|E| bigger than 1 = elastic.</strong> <strong>|E| smaller than 1 = inelastic.</strong> So the <strong>smaller the number, the more inelastic.</strong><br>
+<strong>Memory trick:</strong> <strong>IN</strong>elastic = <strong>IN</strong>sensitive (quantity barely moves).</div>
 
 | Name | Level (of E_D) | Meaning | Curve looks… |
 |---|---|---|---|

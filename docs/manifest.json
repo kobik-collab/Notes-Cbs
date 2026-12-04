@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:25:58.255Z",
+  "generatedAt": "2026-12-04T14:29:38.464Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -36,7 +36,7 @@
           "slug": "lecture-3",
           "title": "Lecture 3: Elasticities & Taxes — the Supply & Demand model II (Ch. 2 recap · §6.4)",
           "pdf": "pdfs/applied-micro/lecture-3.pdf",
-          "sizeKB": 1425,
+          "sizeKB": 1422,
           "section": null,
           "exercises": {
             "json": "exercises/applied-micro/lecture-3.json",
