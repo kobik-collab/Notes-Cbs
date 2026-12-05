@@ -2454,8 +2454,8 @@
      "to": "g-ide"
     }
    ],
-   "fig": null,
-   "figCaption": null
+   "fig": "g-pure.png",
+   "figCaption": "Blue underline = row player's best reply, orange = column player's. Both underlined = Nash equilibrium."
   },
   "g-ide": {
    "type": "recipe",
@@ -2518,8 +2518,8 @@
     }
    ],
    "next": [],
-   "fig": null,
-   "figCaption": null
+   "fig": "g-ide.png",
+   "figCaption": "Each red line is one round of crossing out. What's left (green) is the answer."
   },
   "g-mixed": {
    "type": "recipe",
@@ -2533,15 +2533,22 @@
    "goal": "The probability each player puts on each action.",
    "steps": [
     {
-     "t": "Let the column player play Left with q. Make the **row player indifferent**: his payoff from Up = from Down.",
+     "t": "**Name the numbers.** Write the matrix with letters: the row player's payoffs are a, b, c, d; the column player's are e, f, g, h.",
      "m": [
-      "Up: q·a + (1 − q)·b = Down: q·c + (1 − q)·d → solve q"
+      "(Up, Left) = (a, e)   (Up, Right) = (b, f)",
+      "(Down, Left) = (c, g)   (Down, Right) = (d, h)"
      ]
     },
     {
-     "t": "Let the row player play Up with p. Make the **column player indifferent**.",
+     "t": "Let the column player play Left with q. Make the **row player indifferent**: Up must pay the same as Down. Use only the row player's numbers (a, b, c, d).",
      "m": [
-      "Left = Right → solve p"
+      "Up: q·a + (1 − q)·b  =  Down: q·c + (1 − q)·d  → solve q"
+     ]
+    },
+    {
+     "t": "Let the row player play Up with p. Make the **column player indifferent**: Left must pay the same as Right. Use only the column player's numbers (e, f, g, h).",
+     "m": [
+      "Left: p·e + (1 − p)·g  =  Right: p·f + (1 − p)·h  → solve p"
      ]
     },
     {
@@ -2560,6 +2567,10 @@
      "src": "Retake 2024/25 · Q3 B",
      "q": "Ralf (rows) vs Camilla (columns):\n\n| | Left | Right |\n|---|---|---|\n| Up | 4, 1 | 2, 4 |\n| Down | 2, 4 | 3, 2 |",
      "lines": [
+      {
+       "s": "a = 4, b = 2, c = 2, d = 3  ·  e = 1, f = 4, g = 4, h = 2",
+       "n": "Read the letters off the Ralf/Camilla table"
+      },
       {
        "s": "E[u_Ralf(Up)] = q·u(Up,L) + (1 − q)·u(Up,R) ;  E[u_Ralf(Down)] = q·u(Down,L) + (1 − q)·u(Down,R)",
        "n": "Camilla plays Left with q: Ralf Up = 4q + 2(1 − q), Down = 2q + 3(1 − q)"
@@ -2601,8 +2612,10 @@
      "to": "g-br"
     }
    ],
-   "fig": null,
-   "figCaption": null
+   "fig": "g-mixed.png",
+   "figCaption": "Ralf's two lines cross at the q that makes him indifferent — that's q*.",
+   "figBefore": "g-mixed-letters.png",
+   "figBeforeCaption": "Every letter below comes from this table. Swap in the numbers from your exam matrix."
   },
   "g-br": {
    "type": "recipe",
@@ -2658,8 +2671,8 @@
     }
    ],
    "next": [],
-   "fig": null,
-   "figCaption": null
+   "fig": "g-br.png",
+   "figCaption": "Put the given mix (q = ½) on the axis and read off the higher line."
   },
   "g-change": {
    "type": "recipe",
@@ -3911,8 +3924,8 @@
     }
    ],
    "next": [],
-   "fig": null,
-   "figCaption": null
+   "fig": "g-sequential.png",
+   "figCaption": "Start at the bottom: the incumbent's choice first, then the entrant's."
   },
   "olig": {
    "type": "choice",

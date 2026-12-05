@@ -1561,6 +1561,31 @@ for rid, exs in SYM.items():
         E[j]["lines"] = [dict(s=sy, n=ln) for sy, ln in zip(syms, L)]
 print("SYM length mismatches:", _bad)
 
+
+# ============================================================ DIAGRAMS (drawn by _figs.py into solver/fig/)
+FIGS = {
+ "g-mixed": ("g-mixed.png", "Left: which numbers go into which equation. Right: where Ralf's two lines cross is the q that makes him indifferent."),
+ "g-br": ("g-br.png", "Put the given mix (q = ½) on the axis and read off the higher line."),
+ "g-pure": ("g-pure.png", "Blue underline = row player's best reply, orange = column player's. Both underlined = Nash equilibrium."),
+ "g-ide": ("g-ide.png", "Each red line is one round of crossing out. What's left (green) is the answer."),
+ "g-sequential": ("g-sequential.png", "Start at the bottom: the incumbent's choice first, then the entrant's."),
+}
+for rid, (f, cap) in FIGS.items():
+    N[rid]["fig"] = f; N[rid]["figCaption"] = cap
+N["g-mixed"]["steps"][0]["m"] = ["Up: q·a + (1 − q)·b  =  Down: q·c + (1 − q)·d  → solve q"]
+N["g-mixed"]["steps"][1]["m"] = ["Left: p·e + (1 − p)·g  =  Right: p·f + (1 − p)·h  → solve p"]
+
+
+N["g-mixed"]["figBefore"] = "g-mixed-letters.png"
+N["g-mixed"]["figBeforeCaption"] = "Every letter below comes from this table. Swap in the numbers from your exam matrix."
+N["g-mixed"]["figCaption"] = "Ralf's two lines cross at the q that makes him indifferent — that's q*."
+N["g-mixed"]["steps"].insert(0, dict(t="**Name the numbers.** Write the matrix with letters: the row player's payoffs are a, b, c, d; the column player's are e, f, g, h.",
+    m=["(Up, Left) = (a, e)   (Up, Right) = (b, f)", "(Down, Left) = (c, g)   (Down, Right) = (d, h)"]))
+N["g-mixed"]["steps"][1]["t"] = "Let the column player play Left with q. Make the **row player indifferent**: Up must pay the same as Down. Use only the row player's numbers (a, b, c, d)."
+N["g-mixed"]["steps"][2]["t"] = "Let the row player play Up with p. Make the **column player indifferent**: Left must pay the same as Right. Use only the column player's numbers (e, f, g, h)."
+# show the letters in the first exam example too
+N["g-mixed"]["examples"][0]["lines"].insert(0, dict(s="a = 4, b = 2, c = 2, d = 3  ·  e = 1, f = 4, g = 4, h = 2", n="Read the letters off the Ralf/Camilla table"))
+
 out = dict(title="Exam question solver", start="start", nodes=N)
 p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "solver.json")
 json.dump(out, open(p, "w"), ensure_ascii=False, indent=1)

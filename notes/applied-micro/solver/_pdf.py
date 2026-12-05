@@ -77,12 +77,15 @@ def page(i):
         h.append(f'<h1>{m(n["title"])}</h1>')
         if n.get('spot'): h.append('<div class="box spot"><div class="bl">How you spot it</div><ul>' + ''.join(f'<li>{m(x)}</li>' for x in n['spot']) + '</ul></div>')
         if n.get('goal'): h.append(f'<div class="box goal"><div class="bl">What you are looking for</div><p>{m(n["goal"])}</p></div>')
+        if n.get('figBefore') and os.path.exists(os.path.join(HERE, 'fig', n['figBefore'])):
+            h.append(f'<figure><img src="file://{os.path.join(HERE, "fig", n["figBefore"])}">' + (f'<figcaption>{m(n.get("figBeforeCaption"))}</figcaption>' if n.get('figBeforeCaption') else '') + '</figure>')
         if n.get('steps'):
             st = ''.join(f'<li><div class="st">{m(s["t"])}</div>' + (('<div class="mt">' + ''.join(f'<div>{m(l)}</div>' for l in s['m']) + '</div>') if s.get('m') else '') + '</li>' for s in n['steps'])
             h.append(f'<div class="box steps"><div class="bl">Steps</div><ol>{st}</ol></div>')
         if n.get('traps'): h.append('<div class="box trap"><div class="bl">Watch out</div><ul>' + ''.join(f'<li>{m(x)}</li>' for x in n['traps']) + '</ul></div>')
-        if n.get('fig') and os.path.exists(os.path.join(FIG, n['fig'])):
-            h.append(f'<figure><img src="file://{os.path.abspath(os.path.join(FIG, n["fig"]))}">' + (f'<figcaption>{m(n.get("figCaption"))}</figcaption>' if n.get('figCaption') else '') + '</figure>')
+        figp = next((q for q in [os.path.join(HERE, 'fig', n.get('fig') or ''), os.path.join(FIG, n.get('fig') or '')] if n.get('fig') and os.path.exists(q)), None)
+        if figp:
+            h.append(f'<figure><img src="file://{os.path.abspath(figp)}">' + (f'<figcaption>{m(n.get("figCaption"))}</figcaption>' if n.get('figCaption') else '') + '</figure>')
         for e in n.get('examples') or []:
             h.append('<div class="box ex"><div class="src">' + m(e.get('src')) + '</div>' + block(e.get('q')) +
                      '<div class="mt">' + ''.join(exline(l) for l in e.get('lines') or []) + '</div>' +
@@ -142,7 +145,7 @@ h2 { font-family: Georgia, serif; color:#1f4e79; font-size: 16pt; margin: 18px 0
 .ans { margin-top: 6px; font-weight: 700; color:#176a38; background:#effaf3; border-radius: 6px; padding: 5px 10px; }
 table.mx { border-collapse: collapse; margin: 4px 0 6px; font-family: Georgia, serif; }
 table.mx th, table.mx td { border: 1.2px solid #c9d3df; padding: 3px 12px; text-align:center; } table.mx th { background:#eaf1f8; color:#1f4e79; }
-figure { text-align:center; margin: 6px 0 12px; page-break-inside: avoid; } figure img { max-width: 75%; max-height: 70mm; }
+figure { text-align:center; margin: 6px 0 12px; page-break-inside: avoid; } figure img { max-width: 100%; max-height: 95mm; }
 figcaption { font-size: 11pt; color:#5b6572; }
 .related { font-size: 12pt; margin-top: 8px; }
 .idx a { display:block; padding: 4px 0; border-bottom: 1px dotted #dfe4ea; page-break-inside: avoid; color:#1a1a1a; }

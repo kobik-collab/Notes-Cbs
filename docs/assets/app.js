@@ -445,6 +445,7 @@ async function renderSolver(subject, ids) {
       <h1 class="sv-title">${M(node.title)}</h1>
       ${box('sv-spot', '👀 How you spot it', list(node.spot))}
       ${box('sv-goal', '🎯 What you are looking for', node.goal ? `<p>${M(node.goal)}</p>` : '')}
+      ${node.figBefore ? `<figure class="sv-fig"><img src="${esc(data._base + 'fig/' + node.figBefore)}" alt="">${node.figBeforeCaption ? `<figcaption>${M(node.figBeforeCaption)}</figcaption>` : ''}</figure>` : ''}
       ${steps ? `<section class="sv-box sv-steps-box"><div class="sv-box-label">🪜 Steps</div><ol class="sv-steps">${steps}</ol></section>` : ''}
       ${fig}
       ${box('sv-trap', '⚠️ Watch out', list(node.traps))}

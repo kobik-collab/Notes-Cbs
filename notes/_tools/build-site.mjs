@@ -278,10 +278,11 @@ for (const slug of subjects) {
       fs.copyFileSync(solverSrc, dest);
       const nodes = Object.values(data.nodes || {});
       for (const n of nodes) {
-        if (!n.fig) continue;
-        const figSrc = [path.join(dir, 'solver', 'fig', n.fig), path.join(dir, 'figures', n.fig)].find((p) => fs.existsSync(p));
-        if (figSrc) fs.copyFileSync(figSrc, path.join(outDir, 'fig', n.fig));
-        else log(`  ! solver figure missing: ${n.fig}`);
+        for (const f of [n.fig, n.figBefore].filter(Boolean)) {
+          const figSrc = [path.join(dir, 'solver', 'fig', f), path.join(dir, 'figures', f)].find((p) => fs.existsSync(p));
+          if (figSrc) fs.copyFileSync(figSrc, path.join(outDir, 'fig', f));
+          else log(`  ! solver figure missing: ${f}`);
+        }
       }
       const count = nodes.filter((n) => n.type === 'recipe').length;
       subj.solver = { json: rel(dest), title: data.title || 'Exam question solver', count };
