@@ -561,3 +561,8 @@ main {
 .sv-write p, .sv-write li { font-size: 18px; line-height: 1.55; } .sv-write ol, .sv-write ul { padding-left: 26px; margin: 0 0 10px; } .sv-write li { margin-bottom: 6px; }
 .sv-write .sv-table { font-family: var(--sans); font-size: 16px; } .sv-write .sv-table td, .sv-write .sv-table th { text-align: left; }
 .gl { font-weight: normal; font-style: normal; color: #7a8591; font-size: .82em; }
+.sv-freq { font-size: 16px; color: var(--muted); margin: -12px 0 22px; }
+.sv-stars { color: #e0a800; letter-spacing: 1px; font-size: 18px; } .sv-stars.s0 { color: #c9d3df; }
+.sv-opt .sv-stars { float: right; margin-top: -30px; }
+.sv-opt-top { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; }
+.sv-opt .sv-stars { float: none; margin-top: 0; flex: 0 0 auto; }

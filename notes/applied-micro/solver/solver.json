@@ -11,42 +11,50 @@
     {
      "label": "Consumer choice",
      "cue": "A person splits a budget between two goods to be as happy as possible. You see a utility ⟨= how happy a choice makes you⟩ function U(x, y), a budget M and prices p_x, p_y.",
-     "to": "cc"
+     "to": "cc",
+     "stars": 5
     },
     {
      "label": "Risk & expected utility",
      "cue": "A person faces a gamble with chances. You see probabilities (20% / 80%), U(Y) like √Y or Y², and words like lottery, insurance, risk averse ⟨= dislikes risk⟩.",
-     "to": "risk"
+     "to": "risk",
+     "stars": 4
     },
     {
      "label": "Firm costs & perfect competition",
      "cue": "Many small firms that just take the market price. You see TC = … for one firm, a price, and \"short run\", \"long run\" or \"how many firms\".",
-     "to": "pc"
+     "to": "pc",
+     "stars": 4
     },
     {
      "label": "Monopoly, price discrimination & oligopoly",
      "cue": "One firm (or a few) sets the price. You see \"monopoly\" / \"monopolist\", a demand curve and TC — maybe two markets, a price cap, or Cournot / Stackelberg firms.",
-     "to": "mono"
+     "to": "mono",
+     "stars": 4
     },
     {
      "label": "Supply & demand, taxes & subsidies",
      "cue": "A whole market with a demand curve and a supply curve. You find where they meet; then the government may add a tax, a subsidy ⟨= the government pays per unit⟩ or a price limit.",
-     "to": "sd-topic"
+     "to": "sd-topic",
+     "stars": 4
     },
     {
      "label": "Externalities",
      "cue": "Buying or producing hurts or helps people outside the deal. You see MC_E or MB_E, pollution, smoke, vaccines, \"socially optimal ⟨= the amount that is best for society as a whole⟩\", permits.",
-     "to": "ext"
+     "to": "ext",
+     "stars": 2
     },
     {
      "label": "Game theory",
      "cue": "Two players choose actions and each payoff depends on both. You see a payoff table (matrix) or someone moving first.",
-     "to": "game-topic"
+     "to": "game-topic",
+     "stars": 5
     },
     {
      "label": "Experiments & explain-in-words",
      "cue": "No calculation — explain with economic intuition. You see \"In class we played…\", \"use your intuition\", \"motivate your answer\".",
-     "to": "disc"
+     "to": "disc",
+     "stars": 2
     },
     {
      "label": "Can't find your question?",
@@ -64,37 +72,44 @@
     {
      "label": "The best bundle",
      "cue": "Find how much x and y they buy. The shape of U decides the method.",
-     "to": "cc-best"
+     "to": "cc-best",
+     "stars": 5
     },
     {
      "label": "MU, MRS, budget line, indifference curve",
      "cue": "Derive MU ⟨= marginal utility⟩ / MRS ⟨= marginal rate of substitution — how much y you'd give for one more x⟩, the budget line ⟨= all bundles that cost exactly your money⟩ or an indifference curve — or check a given bundle.",
-     "to": "cc-margin"
+     "to": "cc-margin",
+     "stars": 3
     },
     {
      "label": "Prices, income or a policy",
      "cue": "A switch price, prices for a target bundle, demand as a formula, or food stamps vs cash.",
-     "to": "cc-prices"
+     "to": "cc-prices",
+     "stars": 2
     },
     {
      "label": "What a price change does",
      "cue": "Split it into substitution and income effects (numbers or graph), or name the good normal / inferior / Giffen ⟨= you buy more when the price rises⟩.",
-     "to": "cc-effects"
+     "to": "cc-effects",
+     "stars": 0
     },
     {
      "label": "Work vs leisure (labour supply)",
      "cue": "Hours, a wage and leisure: how much does she work, and what does a wage rise or a tax do?",
-     "to": "cc-labor"
+     "to": "cc-labor",
+     "stars": 0
     },
     {
      "label": "Show the method",
      "cue": "\"Use the Lagrangian ⟨= a way to maximise with a constraint⟩\", substitution method, minimum spending to reach a utility ⟨= how happy a choice makes you⟩, or preference rules.",
-     "to": "cc-method"
+     "to": "cc-method",
+     "stars": 0
     },
     {
      "label": "Explain in words & assumptions",
      "cue": "A definition, an assumption (axioms) or an \"explain why\" question about consumer choice.",
-     "to": "cc-words"
+     "to": "cc-words",
+     "stars": 0
     }
    ]
   },
@@ -272,7 +287,12 @@
    ],
    "fig": "l4-utility-max.png",
    "figCaption": "The optimum is where the indifference curve just touches the budget line (MRS = price ratio).",
-   "write": "**Find Anna's optimal bundle.**\n\n1. With Cobb-Douglas ⟨= U = x^a·y^b type utility⟩, the powers give the share of the budget for each good: share on x = a/(a+b) = 1/4, share on y = b/(a+b) = 3/4.\n2. Money on x = ¼ · 80 = 20. So x* = share_x·M / p_x = 20 / 4 = 5.\n3. Money on y = ¾ · 80 = 60. So y* = share_y·M / p_y = 60 / 2 = 30.\n4. Check the budget: p_x·x* + p_y·y* = 4·5 + 2·30 = 20 + 60 = 80 = M ✓\n\n**Answer:** The optimal bundle is x* = 5, y* = 30."
+   "write": "**Find Anna's optimal bundle.**\n\n1. With Cobb-Douglas ⟨= U = x^a·y^b type utility⟩, the powers give the share of the budget for each good: share on x = a/(a+b) = 1/4, share on y = b/(a+b) = 3/4.\n2. Money on x = ¼ · 80 = 20. So x* = share_x·M / p_x = 20 / 4 = 5.\n3. Money on y = ¾ · 80 = 60. So y* = share_y·M / p_y = 60 / 2 = 30.\n4. Check the budget: p_x·x* + p_y·y* = 4·5 + 2·30 = 20 + 60 = 80 = M ✓\n\n**Answer:** The optimal bundle is x* = 5, y* = 30.",
+   "freq": {
+    "recent": 9,
+    "old": 3,
+    "stars": 5
+   }
   },
   "cc-subs": {
    "type": "recipe",
@@ -392,7 +412,12 @@
    ],
    "fig": "l4-preference-types.png",
    "figCaption": "Substitutes = straight indifference curves → you end up in a corner.",
-   "write": "**Find Jacob's optimal bundle.**\n\n1. U = x + 3y is perfect substitutes ⟨= goods you swap at a fixed rate⟩, so compare bang per buck (MU / price) for each good.\n2. Good x: MU_x / p_x = 1 / 4 = 0.25.\n3. Good y: MU_y / p_y = 3 / 2 = 1.5. So y gives more utility ⟨= how happy a choice makes you⟩ per krone.\n4. He spends all his money on y: y* = M / p_y = 80 / 2 = 40, and x* = 0.\n\n**Answer:** x* = 0, y* = 40. This is a corner solution: he buys only y."
+   "write": "**Find Jacob's optimal bundle.**\n\n1. U = x + 3y is perfect substitutes ⟨= goods you swap at a fixed rate⟩, so compare bang per buck (MU / price) for each good.\n2. Good x: MU_x / p_x = 1 / 4 = 0.25.\n3. Good y: MU_y / p_y = 3 / 2 = 1.5. So y gives more utility ⟨= how happy a choice makes you⟩ per krone.\n4. He spends all his money on y: y* = M / p_y = 80 / 2 = 40, and x* = 0.\n\n**Answer:** x* = 0, y* = 40. This is a corner solution: he buys only y.",
+   "freq": {
+    "recent": 5,
+    "old": 0,
+    "stars": 3
+   }
   },
   "cc-comp": {
    "type": "recipe",
@@ -485,7 +510,12 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Does junk food (x) fall and healthy food (y) rise when p_x goes from 1 to 1.5?**\n\n1. U = min{x, 4y} is perfect complements ⟨= goods you only use together⟩, so he always buys where the two parts are equal: x = 4y.\n2. Before: put x = 4y into the budget: p_x·(4y) + p_y·y = M → 4y + y = 100, so y = 20 and x = 80.\n3. After: 1.5·(4y) + y = 100 → 7y = 100, so y ≈ 14.29 and x ≈ 57.14.\n4. Compare: x falls from 80 to 57.14, and y also falls from 20 to 14.29.\n\n**Answer:** Junk food falls, but healthy food **also** falls. The goods are complements, so a higher price of x makes him buy less of both — the policy fails on healthy food."
+   "write": "**Does junk food (x) fall and healthy food (y) rise when p_x goes from 1 to 1.5?**\n\n1. U = min{x, 4y} is perfect complements ⟨= goods you only use together⟩, so he always buys where the two parts are equal: x = 4y.\n2. Before: put x = 4y into the budget: p_x·(4y) + p_y·y = M → 4y + y = 100, so y = 20 and x = 80.\n3. After: 1.5·(4y) + y = 100 → 7y = 100, so y ≈ 14.29 and x ≈ 57.14.\n4. Compare: x falls from 80 to 57.14, and y also falls from 20 to 14.29.\n\n**Answer:** Junk food falls, but healthy food **also** falls. The goods are complements, so a higher price of x makes him buy less of both — the policy fails on healthy food.",
+   "freq": {
+    "recent": 4,
+    "old": 1,
+    "stars": 3
+   }
   },
   "cc-mu": {
    "type": "recipe",
@@ -493,7 +523,7 @@
    "title": "Find MU_x, MU_y and the MRS",
    "short": "MU & MRS",
    "spot": [
-    "\"Calculate the marginal utility ⟨= how happy a choice makes you⟩ ⟨= extra happiness from one more unit⟩\"",
+    "\"Calculate the marginal utility ⟨= extra happiness from one more unit⟩\"",
     "\"derive the MRS ⟨= marginal rate of substitution — how much y you'd give for one more x⟩ showing all steps\""
    ],
    "goal": "MU_x, MU_y (formulas) and MRS = MU_x / MU_y.",
@@ -617,7 +647,12 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Find MU_x, MU_y and the MRS for U = x^{0.75}·y^{0.25}.**\n\n1. MU_x: take the derivative of U with respect to x (treat y as a number): MU_x = 0.75·x^{−0.25}·y^{0.25}.\n2. MU_y: take the derivative with respect to y: MU_y = 0.25·x^{0.75}·y^{−0.75}.\n3. MRS = MU_x / MU_y = (0.75·y) / (0.25·x) = 3y / x.\n\n**Answer:** MU_x = 0.75·x^{−0.25}·y^{0.25}, MU_y = 0.25·x^{0.75}·y^{−0.75}, MRS = 3y/x. MU_x is the extra utility from one more x; the MRS is how many y the person would give up for one more x."
+   "write": "**Find MU_x, MU_y and the MRS for U = x^{0.75}·y^{0.25}.**\n\n1. MU_x: take the derivative of U with respect to x (treat y as a number): MU_x = 0.75·x^{−0.25}·y^{0.25}.\n2. MU_y: take the derivative with respect to y: MU_y = 0.25·x^{0.75}·y^{−0.75}.\n3. MRS = MU_x / MU_y = (0.75·y) / (0.25·x) = 3y / x.\n\n**Answer:** MU_x = 0.75·x^{−0.25}·y^{0.25}, MU_y = 0.25·x^{0.75}·y^{−0.75}, MRS = 3y/x. MU_x is the extra utility ⟨= how happy a choice makes you⟩ from one more x; the MRS is how many y the person would give up for one more x.",
+   "freq": {
+    "recent": 4,
+    "old": 3,
+    "stars": 3
+   }
   },
   "cc-check": {
    "type": "recipe",
@@ -690,7 +725,12 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Is the bundle x = 12, y = 4 optimal?**\n\n1. Cost of the bundle: p_x·x + p_y·y = 90·12 + 30·4 = 1080 + 120 = 1200 = M. It is exactly on the budget line ⟨= all bundles that cost exactly your money⟩.\n2. MRS at the bundle: MRS = 3y / x = 3·4 / 12 = 1.\n3. Price ratio: p_x / p_y = 90 / 30 = 3.\n4. MRS < p_x / p_y (1 < 3): x is too expensive for what it gives. She should buy less x and more y.\n5. Real optimum (Cobb-Douglas shortcut): x* = 0.75·1200 / 90 = 10, y* = 0.25·1200 / 30 = 10.\n\n**Answer:** The bundle is affordable (costs exactly 1200), but not optimal. The optimum is (10, 10)."
+   "write": "**Is the bundle x = 12, y = 4 optimal?**\n\n1. Cost of the bundle: p_x·x + p_y·y = 90·12 + 30·4 = 1080 + 120 = 1200 = M. It is exactly on the budget line ⟨= all bundles that cost exactly your money⟩.\n2. MRS at the bundle: MRS = 3y / x = 3·4 / 12 = 1.\n3. Price ratio: p_x / p_y = 90 / 30 = 3.\n4. MRS < p_x / p_y (1 < 3): x is too expensive for what it gives. She should buy less x and more y.\n5. Real optimum (Cobb-Douglas shortcut): x* = 0.75·1200 / 90 = 10, y* = 0.25·1200 / 30 = 10.\n\n**Answer:** The bundle is affordable (costs exactly 1200), but not optimal. The optimum is (10, 10).",
+   "freq": {
+    "recent": 1,
+    "old": 1,
+    "stars": 1
+   }
   },
   "cc-switch": {
    "type": "recipe",
@@ -775,7 +815,12 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the smallest whole-number p_y that makes Jacob buy only x.**\n\n1. He buys only x when x has the bigger bang per buck: a / p_x > b / p_y.\n2. Put in the numbers: 1/4 > 3/p_y.\n3. Solve for p_y: p_y > 12.\n4. At p_y = 12 it is a tie (1/4 = 3/12), so he is indifferent. We need one step past the tie.\n\n**Answer:** p_y = 13 is the smallest whole-number price that makes him buy only x."
+   "write": "**Find the smallest whole-number p_y that makes Jacob buy only x.**\n\n1. He buys only x when x has the bigger bang per buck: a / p_x > b / p_y.\n2. Put in the numbers: 1/4 > 3/p_y.\n3. Solve for p_y: p_y > 12.\n4. At p_y = 12 it is a tie (1/4 = 3/12), so he is indifferent. We need one step past the tie.\n\n**Answer:** p_y = 13 is the smallest whole-number price that makes him buy only x.",
+   "freq": {
+    "recent": 2,
+    "old": 0,
+    "stars": 2
+   }
   },
   "pc": {
    "type": "choice",
@@ -786,22 +831,26 @@
     {
      "label": "Cost formulas from TC (no price yet)",
      "cue": "\"What are AC ⟨= average cost⟩, FC ⟨= fixed cost⟩, VC ⟨= variable cost⟩, AVC ⟨= average variable cost⟩, MC ⟨= marginal cost⟩?\" · production function K, L · supply curve",
-     "to": "pc-costgroup"
+     "to": "pc-costgroup",
+     "stars": 3
     },
     {
      "label": "Short run: a price is given",
      "cue": "\"the price in the short run is 10\" · produce or shut down ⟨= stop producing⟩ · how many firms now",
-     "to": "pc-srgroup"
+     "to": "pc-srgroup",
+     "stars": 4
     },
     {
      "label": "Long run",
      "cue": "Long-run price, firm size and number of firms — or the shape of long-run market supply.",
-     "to": "pc-lrgroup"
+     "to": "pc-lrgroup",
+     "stars": 4
     },
     {
      "label": "Explain in words & assumptions",
      "cue": "The perfect competition assumptions ⟨= what the model takes as true⟩, key definitions, entry experiment.",
-     "to": "pc-words"
+     "to": "pc-words",
+     "stars": 2
     }
    ]
   },
@@ -913,7 +962,12 @@
    ],
    "fig": "l6-cost-curves.png",
    "figCaption": "MC cuts AVC and AC at their lowest points.",
-   "write": "**Find FC, VC, AC, AVC and MC for TC = q² + 4q + 16.**\n\n1. Fixed cost ⟨= cost that doesn't change with output⟩ is the part of TC without q: FC = 16.\n2. Variable cost ⟨= cost that grows with output⟩ is the rest: VC = TC − FC = q² + 4q.\n3. Average cost ⟨= cost per unit⟩ is TC divided by q: AC = TC/q = q + 4 + 16/q.\n4. Average variable cost is VC divided by q: AVC = VC/q = q + 4.\n5. Marginal cost ⟨= extra cost of one more unit⟩ is the derivative of TC: MC = dTC/dq = 2q + 4.\n\n**Answer:** FC = 16, VC = q² + 4q, AC = q + 4 + 16/q, AVC = q + 4, MC = 2q + 4."
+   "write": "**Find FC, VC, AC, AVC and MC for TC = q² + 4q + 16.**\n\n1. Fixed cost ⟨= cost that doesn't change with output⟩ is the part of TC without q: FC = 16.\n2. Variable cost ⟨= cost that grows with output⟩ is the rest: VC = TC − FC = q² + 4q.\n3. Average cost ⟨= cost per unit⟩ is TC divided by q: AC = TC/q = q + 4 + 16/q.\n4. Average variable cost is VC divided by q: AVC = VC/q = q + 4.\n5. Marginal cost ⟨= extra cost of one more unit⟩ is the derivative of TC: MC = dTC/dq = 2q + 4.\n\n**Answer:** FC = 16, VC = q² + 4q, AC = q + 4 + 16/q, AVC = q + 4, MC = 2q + 4.",
+   "freq": {
+    "recent": 4,
+    "old": 0,
+    "stars": 3
+   }
   },
   "pc-sr": {
    "type": "recipe",
@@ -1008,7 +1062,12 @@
    ],
    "fig": "l6-profit-max.png",
    "figCaption": null,
-   "write": "**Find the firm's quantity and profit at p = 10. Should it produce or shut down?**\n\n1. The firm is a price taker, so it sets p = MC: 10 = 2q + 4, so q = 3.\n2. Profit is revenue minus cost: π = p·q − TC(q) = 10·3 − (9 + 12 + 16) = 30 − 37 = −7.\n3. Shut down only if p < min AVC. AVC = q + 4, so min AVC = 4.\n4. Compare: p = 10 > 4, so the firm keeps producing.\n5. Shutting down would lose FC = 16; producing loses only 7.\n\n**Answer:** q = 3, profit = −7. Keep producing: the price covers AVC."
+   "write": "**Find the firm's quantity and profit at p = 10. Should it produce or shut down?**\n\n1. The firm is a price taker, so it sets p = MC: 10 = 2q + 4, so q = 3.\n2. Profit is revenue minus cost: π = p·q − TC(q) = 10·3 − (9 + 12 + 16) = 30 − 37 = −7.\n3. Shut down only if p < min AVC. AVC = q + 4, so min AVC = 4.\n4. Compare: p = 10 > 4, so the firm keeps producing.\n5. Shutting down would lose FC = 16; producing loses only 7.\n\n**Answer:** q = 3, profit = −7. Keep producing: the price covers AVC.",
+   "freq": {
+    "recent": 6,
+    "old": 0,
+    "stars": 4
+   }
   },
   "pc-nfirms": {
    "type": "recipe",
@@ -1060,7 +1119,12 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the number of firms in the market.**\n\n1. Put the price into market demand: Q = 40 − p = 40 − 10 = 30.\n2. Each firm makes q = 3.\n3. Number of firms = market quantity ÷ quantity per firm: n = Q/q = 30/3 = 10.\n\n**Answer:** There are 10 firms in the market."
+   "write": "**Find the number of firms in the market.**\n\n1. Put the price into market demand: Q = 40 − p = 40 − 10 = 30.\n2. Each firm makes q = 3.\n3. Number of firms = market quantity ÷ quantity per firm: n = Q/q = 30/3 = 10.\n\n**Answer:** There are 10 firms in the market.",
+   "freq": {
+    "recent": 3,
+    "old": 0,
+    "stars": 2
+   }
   },
   "pc-lr": {
    "type": "recipe",
@@ -1176,7 +1240,12 @@
    "next": [],
    "fig": "l7-lr-equilibrium.png",
    "figCaption": null,
-   "write": "**Find the long-run price, firm size and number of firms.**\n\n1. Short-run profit was −7 < 0, so firms leave the market.\n2. In the long run p = min AC. Set MC = AC: 2q + 4 = q + 4 + 16/q, so q = 16/q and q = 4.\n3. Long-run price = AC at q = 4: p = 4 + 4 + 4 = 12.\n4. Market quantity from demand: Q = 40 − 12 = 28.\n5. Number of firms: n = Q/q = 28/4 = 7.\n6. Check profit: π = 12·4 − (16 + 16 + 16) = 0.\n\n**Answer:** p = 12, q = 4 per firm, 7 firms, profit = 0. Firms left, so the price rose from 10 to 12."
+   "write": "**Find the long-run price, firm size and number of firms.**\n\n1. Short-run profit was −7 < 0, so firms leave the market.\n2. In the long run p = min AC. Set MC = AC: 2q + 4 = q + 4 + 16/q, so q = 16/q and q = 4.\n3. Long-run price = AC at q = 4: p = 4 + 4 + 4 = 12.\n4. Market quantity from demand: Q = 40 − 12 = 28.\n5. Number of firms: n = Q/q = 28/4 = 7.\n6. Check profit: π = 12·4 − (16 + 16 + 16) = 0.\n\n**Answer:** p = 12, q = 4 per firm, 7 firms, profit = 0. Firms left, so the price rose from 10 to 12.",
+   "freq": {
+    "recent": 7,
+    "old": 0,
+    "stars": 4
+   }
   },
   "mono": {
    "type": "choice",
@@ -1187,32 +1256,38 @@
     {
      "label": "One market",
      "cue": "one demand curve + TC ⟨= total cost⟩",
-     "to": "mono-one"
+     "to": "mono-one",
+     "stars": 4
     },
     {
      "label": "Two markets (e.g. Rural & Urban)",
      "cue": "Rural & Urban · Denmark & Sweden · two demand curves",
-     "to": "mono-two"
+     "to": "mono-two",
+     "stars": 3
     },
     {
      "label": "The government steps in (cap, tax, subsidy)",
      "cue": "a price cap · a tax · a subsidy ⟨= the government pays per unit⟩ to the monopolist",
-     "to": "mono-gov"
+     "to": "mono-gov",
+     "stars": 1
     },
     {
      "label": "A few firms competing (oligopoly)",
      "cue": "Cournot (quantities), Stackelberg (leader/follower), Bertrand (prices) — old exams 2011–13.",
-     "to": "olig"
+     "to": "olig",
+     "stars": 0
     },
     {
      "label": "Other pricing tricks",
      "cue": "Perfect price discrimination ⟨= charging different prices for the same good⟩, two-part pricing (fee + price), bundling, quantity discounts.",
-     "to": "mono-tricks"
+     "to": "mono-tricks",
+     "stars": 0
     },
     {
      "label": "Explain in words & assumptions",
      "cue": "Why monopolies exist, market power ⟨= able to set a price above marginal cost⟩, conditions for price discrimination.",
-     "to": "mono-words"
+     "to": "mono-words",
+     "stars": 0
     }
    ]
   },
@@ -1384,7 +1459,12 @@
    ],
    "fig": "l10-monopoly.png",
    "figCaption": "Q where MR meets MC, then go UP to the demand curve for the price.",
-   "write": "**Find Starfly's profit-maximising quantity, price and profit.**\n\n1. Find MR: same start as demand, double the slope: MR = a − 2b·Q = 100 − 2Q.\n2. Find MC from TC = 10Q: MC = 10.\n3. Set MR = MC: 100 − 2Q = 10 → Q* = 45.\n4. Put Q* into demand (not MR) to get the price: P* = 100 − 45 = 55.\n5. Profit: π = P*·Q* − TC(Q*) = 55·45 − 10·45 = 2475 − 450 = 2025.\n\n**Answer:** Q* = 45, P* = 55, profit = 2025. The monopolist uses MR = MC, not P = MC."
+   "write": "**Find Starfly's profit-maximising quantity, price and profit.**\n\n1. Find MR: same start as demand, double the slope: MR = a − 2b·Q = 100 − 2Q.\n2. Find MC from TC = 10Q: MC = 10.\n3. Set MR = MC: 100 − 2Q = 10 → Q* = 45.\n4. Put Q* into demand (not MR) to get the price: P* = 100 − 45 = 55.\n5. Profit: π = P*·Q* − TC(Q*) = 55·45 − 10·45 = 2475 − 450 = 2025.\n\n**Answer:** Q* = 45, P* = 55, profit = 2025. The monopolist uses MR = MC, not P = MC.",
+   "freq": {
+    "recent": 6,
+    "old": 4,
+    "stars": 4
+   }
   },
   "mono-pd": {
    "type": "recipe",
@@ -1485,7 +1565,12 @@
    ],
    "fig": "l11-price-discrimination.png",
    "figCaption": null,
-   "write": "**Find Q, P and profit in the rural and the urban market (price discrimination ⟨= charging different prices for the same good⟩).**\n\n1. Treat each market as its own monopoly. Do not add the demands.\n2. Rural: MR_R = 22 − 4Q and MC_R = 14. Set MR_R = MC_R: 22 − 4Q = 14 → Q = 2.\n3. Rural price from demand: P = 18. Profit: π = 18·2 − 14·2 = 36 − 28 = 8.\n4. Urban: MR_U = 20 − 2Q and MC_U = 4. Set MR_U = MC_U: 20 − 2Q = 4 → Q = 8.\n5. Urban price from demand: P = 12. Profit: π = 96 − 32 = 64.\n\n**Answer:** Rural: Q = 2, P = 18, profit 8. Urban: Q = 8, P = 12, profit 64."
+   "write": "**Find Q, P and profit in the rural and the urban market (price discrimination ⟨= charging different prices for the same good⟩).**\n\n1. Treat each market as its own monopoly. Do not add the demands.\n2. Rural: MR_R = 22 − 4Q and MC_R = 14. Set MR_R = MC_R: 22 − 4Q = 14 → Q = 2.\n3. Rural price from demand: P = 18. Profit: π = 18·2 − 14·2 = 36 − 28 = 8.\n4. Urban: MR_U = 20 − 2Q and MC_U = 4. Set MR_U = MC_U: 20 − 2Q = 4 → Q = 8.\n5. Urban price from demand: P = 12. Profit: π = 96 − 32 = 64.\n\n**Answer:** Rural: Q = 2, P = 18, profit 8. Urban: Q = 8, P = 12, profit 64.",
+   "freq": {
+    "recent": 4,
+    "old": 0,
+    "stars": 3
+   }
   },
   "mono-welfare": {
    "type": "recipe",
@@ -1620,7 +1705,12 @@
    "next": [],
    "fig": "l8-deadweight.png",
    "figCaption": null,
-   "write": "**Find CS, PS, government revenue and DWL for Starfly's monopoly.**\n\n1. CS = triangle under demand, above P*: CS = ½·(top − P*)·Q* = ½·(100 − 55)·45 = 1012.5.\n2. PS = rectangle between P* and the flat MC: PS = (P* − MC)·Q* = (55 − 10)·45 = 2025.\n3. Government revenue = 0, because there is no tax.\n4. Competitive Q, where demand = MC: 100 − Q = 10 → Q_c = 90.\n5. DWL = triangle between Q* and Q_c: DWL = ½·(P* − MC)·(Q_c − Q*) = ½·(55 − 10)·(90 − 45) = 1012.5.\n\n**Answer:** CS = 1012.5, PS = 2025, Gov = 0, DWL = 1012.5. The DWL exists because the monopoly sells 45 instead of 90."
+   "write": "**Find CS, PS, government revenue and DWL for Starfly's monopoly.**\n\n1. CS = triangle under demand, above P*: CS = ½·(top − P*)·Q* = ½·(100 − 55)·45 = 1012.5.\n2. PS = rectangle between P* and the flat MC: PS = (P* − MC)·Q* = (55 − 10)·45 = 2025.\n3. Government revenue = 0, because there is no tax.\n4. Competitive Q, where demand = MC: 100 − Q = 10 → Q_c = 90.\n5. DWL = triangle between Q* and Q_c: DWL = ½·(P* − MC)·(Q_c − Q*) = ½·(55 − 10)·(90 − 45) = 1012.5.\n\n**Answer:** CS = 1012.5, PS = 2025, Gov = 0, DWL = 1012.5. The DWL exists because the monopoly sells 45 instead of 90.",
+   "freq": {
+    "recent": 4,
+    "old": 0,
+    "stars": 3
+   }
   },
   "mono-cap": {
    "type": "recipe",
@@ -1704,7 +1794,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Is a cap of 12 on the rural price a good idea, and what is the best cap?**\n\n1. Under a cap, demand becomes flat at the cap, so MR = p̄ for those units.\n2. The cap 12 is below MC = 14. The firm loses 2 per unit, so it sells nothing.\n3. CS falls from 4 to 0. The cap backfires.\n4. The best cap for consumers is p̄ = MC = 14. Q from demand: 14 = 22 − 2Q → Q = 4.\n5. New CS = ½·(top − p̄)·Q = ½·(22 − 14)·4 = 16.\n\n**Answer:** A cap of 12 is a bad idea (CS = 0). The best cap is 14 = MC, which gives Q = 4 and CS = 16."
+   "write": "**Is a cap of 12 on the rural price a good idea, and what is the best cap?**\n\n1. Under a cap, demand becomes flat at the cap, so MR = p̄ for those units.\n2. The cap 12 is below MC = 14. The firm loses 2 per unit, so it sells nothing.\n3. CS falls from 4 to 0. The cap backfires.\n4. The best cap for consumers is p̄ = MC = 14. Q from demand: 14 = 22 − 2Q → Q = 4.\n5. New CS = ½·(top − p̄)·Q = ½·(22 − 14)·4 = 16.\n\n**Answer:** A cap of 12 is a bad idea (CS = 0). The best cap is 14 = MC, which gives Q = 4 and CS = 16.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "mono-subsidy": {
    "type": "recipe",
@@ -1774,7 +1869,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the per-unit subsidy that makes Starfly produce the competitive Q, its cost and the welfare effect.**\n\n1. Competitive Q, where demand = MC: 100 − Q = 10 → Q_c = 90.\n2. With a subsidy the firm sets MR + s = MC. At Q_c: (100 − 2·90) + s = 10 → s = 90.\n3. Cost to the government = s·Q_c = 90·90 = 8100. Consumers pay 100 − 90 = 10.\n4. Welfare with subsidy: CS = ½·90·90 = 4050, PS = (10 + 90 − 10)·90 = 8100, minus the cost 8100 → W = 4050.\n5. Welfare without subsidy: CS + PS = 1012.5 + 2025 = 3037.5.\n\n**Answer:** s = 90 and it costs 8100. Welfare rises by 1012.5 (the old DWL), so yes, if the goal is total welfare."
+   "write": "**Find the per-unit subsidy that makes Starfly produce the competitive Q, its cost and the welfare effect.**\n\n1. Competitive Q, where demand = MC: 100 − Q = 10 → Q_c = 90.\n2. With a subsidy the firm sets MR + s = MC. At Q_c: (100 − 2·90) + s = 10 → s = 90.\n3. Cost to the government = s·Q_c = 90·90 = 8100. Consumers pay 100 − 90 = 10.\n4. Welfare with subsidy: CS = ½·90·90 = 4050, PS = (10 + 90 − 10)·90 = 8100, minus the cost 8100 → W = 4050.\n5. Welfare without subsidy: CS + PS = 1012.5 + 2025 = 3037.5.\n\n**Answer:** s = 90 and it costs 8100. Welfare rises by 1012.5 (the old DWL), so yes, if the goal is total welfare.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "mono-elast": {
    "type": "recipe",
@@ -1843,7 +1943,12 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the slopes of the two demand curves and say which market is more inelastic.**\n\n1. Flip rural demand to Q = …: P = 22 − 2Q → Q = 11 − P/2, so the slope ΔQ/ΔP = −½.\n2. Flip urban demand: P = 20 − Q → Q = 20 − P, so the slope ΔQ/ΔP = −1.\n3. The slope alone is not elasticity. Use ε = (ΔQ/ΔP)·P/Q.\n4. At the same price P (in absolute value): ε_R = P/(22 − P) and ε_U = P/(20 − P).\n5. 22 − P > 20 − P, so the rural elasticity is smaller in absolute value.\n\n**Answer:** Rural consumers are more inelastic (for example, they have fewer other things to do)."
+   "write": "**Find the slopes of the two demand curves and say which market is more inelastic.**\n\n1. Flip rural demand to Q = …: P = 22 − 2Q → Q = 11 − P/2, so the slope ΔQ/ΔP = −½.\n2. Flip urban demand: P = 20 − Q → Q = 20 − P, so the slope ΔQ/ΔP = −1.\n3. The slope alone is not elasticity. Use ε = (ΔQ/ΔP)·P/Q.\n4. At the same price P (in absolute value): ε_R = P/(22 − P) and ε_U = P/(20 − P).\n5. 22 − P > 20 − P, so the rural elasticity is smaller in absolute value.\n\n**Answer:** Rural consumers are more inelastic (for example, they have fewer other things to do).",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "sd-eq": {
    "type": "recipe",
@@ -1927,7 +2032,12 @@
    ],
    "fig": "l2-equilibrium.png",
    "figCaption": null,
-   "write": "**Find the equilibrium ⟨= where nobody wants to change⟩ price and quantity.**\n\n1. Both curves are written as Q = …, so they are in the same form.\n2. Set demand equal to supply: 20 − ½P = ½P − 2.\n3. Solve for P: 22 = P, so P* = 22.\n4. Put P* back into demand: Q = 20 − ½·22 = 20 − 11 = 9.\n\n**Answer:** P* = 22 and Q* = 9."
+   "write": "**Find the equilibrium ⟨= where nobody wants to change⟩ price and quantity.**\n\n1. Both curves are written as Q = …, so they are in the same form.\n2. Set demand equal to supply: 20 − ½P = ½P − 2.\n3. Solve for P: 22 = P, so P* = 22.\n4. Put P* back into demand: Q = 20 − ½·22 = 20 − 11 = 9.\n\n**Answer:** P* = 22 and Q* = 9.",
+   "freq": {
+    "recent": 8,
+    "old": 2,
+    "stars": 4
+   }
   },
   "sd-elast": {
    "type": "recipe",
@@ -2021,7 +2131,12 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the price elasticity of demand and supply at the equilibrium (Q = 50, p = 100).**\n\n1. Write demand as Q = …: p = 200 − 2Q gives Q = 100 − ½p, so ΔQ/ΔP = −½.\n2. Demand elasticity: ε_D = (ΔQ/ΔP)·P/Q = −½ · 100/50 = −1.\n3. Write supply as Q = …: p = 2Q gives Q = p/2, so ΔQ/ΔP = ½.\n4. Supply elasticity: ε_S = (ΔQ/ΔP)·P/Q = ½ · 100/50 = 1.\n5. |ε_D| = 1, so demand is unit elastic at this point.\n\n**Answer:** ε_D = −1 (unit elastic) and ε_S = 1. A 1% price rise lowers quantity demanded by 1%."
+   "write": "**Find the price elasticity of demand and supply at the equilibrium (Q = 50, p = 100).**\n\n1. Write demand as Q = …: p = 200 − 2Q gives Q = 100 − ½p, so ΔQ/ΔP = −½.\n2. Demand elasticity: ε_D = (ΔQ/ΔP)·P/Q = −½ · 100/50 = −1.\n3. Write supply as Q = …: p = 2Q gives Q = p/2, so ΔQ/ΔP = ½.\n4. Supply elasticity: ε_S = (ΔQ/ΔP)·P/Q = ½ · 100/50 = 1.\n5. |ε_D| = 1, so demand is unit elastic at this point.\n\n**Answer:** ε_D = −1 (unit elastic) and ε_S = 1. A 1% price rise lowers quantity demanded by 1%.",
+   "freq": {
+    "recent": 8,
+    "old": 1,
+    "stars": 4
+   }
   },
   "sd-tax": {
    "type": "recipe",
@@ -2145,7 +2260,12 @@
    ],
    "fig": "l3-tax-equivalence.png",
    "figCaption": "Taxing firms or consumers gives the same result.",
-   "write": "**Find the new quantity, the price consumers pay and the price producers keep with a tax of 8.**\n\n1. The tax makes a gap between the two prices: p_b = p_s + t = p_s + 8.\n2. Demand uses p_b, supply uses p_s. Set them equal: 20 − ½(p_s + 8) = ½p_s − 2.\n3. Simplify: 20 − ½p_s − 4 = ½p_s − 2, so p_s = 18.\n4. Price consumers pay: p_b = 18 + 8 = 26.\n5. Quantity from supply: Q = ½·18 − 2 = 7.\n6. Check: 26 − 18 = 8 = t.\n\n**Answer:** Q = 7, consumers pay 26 and producers keep 18."
+   "write": "**Find the new quantity, the price consumers pay and the price producers keep with a tax of 8.**\n\n1. The tax makes a gap between the two prices: p_b = p_s + t = p_s + 8.\n2. Demand uses p_b, supply uses p_s. Set them equal: 20 − ½(p_s + 8) = ½p_s − 2.\n3. Simplify: 20 − ½p_s − 4 = ½p_s − 2, so p_s = 18.\n4. Price consumers pay: p_b = 18 + 8 = 26.\n5. Quantity from supply: Q = ½·18 − 2 = 7.\n6. Check: 26 − 18 = 8 = t.\n\n**Answer:** Q = 7, consumers pay 26 and producers keep 18.",
+   "freq": {
+    "recent": 8,
+    "old": 0,
+    "stars": 4
+   }
   },
   "sd-subsidy": {
    "type": "recipe",
@@ -2212,7 +2332,12 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the new quantity, the two prices and the cost to the government of a subsidy s = 60.**\n\n1. With a subsidy, sellers get more than buyers pay: p_s = p_b + s.\n2. Set demand equal to supply minus the subsidy: 200 − 2Q = 2Q − 60.\n3. Solve: 260 = 4Q, so Q = 65.\n4. Consumers pay p_b = 200 − 2·65 = 70.\n5. Producers get p_s = 70 + 60 = 130.\n6. Government cost = s·Q = 60·65 = 3900.\n\n**Answer:** Q = 65, consumers pay 70, producers get 130, and the subsidy costs 3900."
+   "write": "**Find the new quantity, the two prices and the cost to the government of a subsidy s = 60.**\n\n1. With a subsidy, sellers get more than buyers pay: p_s = p_b + s.\n2. Set demand equal to supply minus the subsidy: 200 − 2Q = 2Q − 60.\n3. Solve: 260 = 4Q, so Q = 65.\n4. Consumers pay p_b = 200 − 2·65 = 70.\n5. Producers get p_s = 70 + 60 = 130.\n6. Government cost = s·Q = 60·65 = 3900.\n\n**Answer:** Q = 65, consumers pay 70, producers get 130, and the subsidy costs 3900.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "sd-welfare": {
    "type": "recipe",
@@ -2326,7 +2451,12 @@
    "next": [],
    "fig": "l8-deadweight.png",
    "figCaption": null,
-   "write": "**Find the consumer surplus lost and the deadweight loss from the tax τ = 8.**\n\n1. Top of demand (price where Q = 0): 40.\n2. CS before the tax: CS = ½·(40 − 22)·9 = 81.\n3. CS after the tax, using the price buyers pay: CS = ½·(40 − 26)·7 = 49.\n4. CS lost = CS before − CS after = 81 − 49 = 32.\n5. DWL = ½·t·(Q before − Q after) = ½·8·(9 − 7) = 8.\n\n**Answer:** Consumers lose 32 of surplus and the DWL is 8. If consumers were more elastic ⟨= quantity reacts a lot to price⟩, Q would fall more and the DWL would be bigger."
+   "write": "**Find the consumer surplus lost and the deadweight loss from the tax τ = 8.**\n\n1. Top of demand (price where Q = 0): 40.\n2. CS before the tax: CS = ½·(40 − 22)·9 = 81.\n3. CS after the tax, using the price buyers pay: CS = ½·(40 − 26)·7 = 49.\n4. CS lost = CS before − CS after = 81 − 49 = 32.\n5. DWL = ½·t·(Q before − Q after) = ½·8·(9 − 7) = 8.\n\n**Answer:** Consumers lose 32 of surplus and the DWL is 8. If consumers were more elastic ⟨= quantity reacts a lot to price⟩, Q would fall more and the DWL would be bigger.",
+   "freq": {
+    "recent": 7,
+    "old": 0,
+    "stars": 4
+   }
   },
   "sd-incidence": {
    "type": "recipe",
@@ -2363,7 +2493,12 @@
    "next": [],
    "fig": "l3-tax-incidence-ped.png",
    "figCaption": null,
-   "write": "Under perfect competition it **does not matter who is legally taxed**. A tax of 100 on consumers (country A) or on producers (country B) gives the **same** price paid by buyers, the same price kept by sellers and the same quantity — the tax just drives a wedge ⟨= gap between the buyer's and the seller's price⟩ between the two prices (p_b = p_s + 100).\n\nThis relies on the assumptions: many price-taking buyers and sellers, an identical product ⟨= every firm's good is the same⟩, **full information** (everyone sees the full price including the tax), **no transaction costs**, and that the government can collect the tax from either side at no cost.\n\nSo consumers in A and B pay the **same share**. Who pays more depends only on the elasticities: the **more inelastic** side pays the larger share."
+   "write": "Under perfect competition it **does not matter who is legally taxed**. A tax of 100 on consumers (country A) or on producers (country B) gives the **same** price paid by buyers, the same price kept by sellers and the same quantity — the tax just drives a wedge ⟨= gap between the buyer's and the seller's price⟩ between the two prices (p_b = p_s + 100).\n\nThis relies on the assumptions: many price-taking buyers and sellers, an identical product ⟨= every firm's good is the same⟩, **full information** (everyone sees the full price including the tax), **no transaction costs**, and that the government can collect the tax from either side at no cost.\n\nSo consumers in A and B pay the **same share**. Who pays more depends only on the elasticities: the **more inelastic** side pays the larger share.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "ext": {
    "type": "choice",
@@ -2374,22 +2509,26 @@
     {
      "label": "A harm per unit is given (MC_E = …)",
      "cue": "pollution, sugar, \"damage of 480 per unit\"",
-     "to": "ext-neg"
+     "to": "ext-neg",
+     "stars": 1
     },
     {
      "label": "A benefit per unit is given (MB_E = …)",
      "cue": "vaccines, \"benefit to others of 40\"",
-     "to": "ext-pos"
+     "to": "ext-pos",
+     "stars": 1
     },
     {
      "label": "Two people can make a deal (Coase)",
      "cue": "\"Greg smokes at the window\" · payoff table · \"private agreement\"",
-     "to": "ext-coase"
+     "to": "ext-coase",
+     "stars": 1
     },
     {
      "label": "Explain in words & assumptions",
      "cue": "Explain the effect and the fixes, permits, Coase, public goods.",
-     "to": "ext-words-menu"
+     "to": "ext-words-menu",
+     "stars": 2
     }
    ]
   },
@@ -2474,7 +2613,12 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Which gives less output: a tax of 480, or turning the market into a monopoly?**\n\n1. Tax: the seller keeps the demand price minus t, so set P_D(Q) − t = P_S(Q).\n2. (1200 − 4Q) − 480 = 2Q → 720 = 6Q → Q = 120.\n3. Monopoly: set MR = MC. MR = 1200 − 8Q (double slope) and MC = supply = 2Q.\n4. 1200 − 8Q = 2Q → Q = 120.\n5. Compare the two quantities: they are equal.\n\n**Answer:** Both give the same output, Q = 120. This is also the social optimum, because the tax equals MC_E = 480."
+   "write": "**Which gives less output: a tax of 480, or turning the market into a monopoly?**\n\n1. Tax: the seller keeps the demand price minus t, so set P_D(Q) − t = P_S(Q).\n2. (1200 − 4Q) − 480 = 2Q → 720 = 6Q → Q = 120.\n3. Monopoly: set MR = MC. MR = 1200 − 8Q (double slope) and MC = supply = 2Q.\n4. 1200 − 8Q = 2Q → Q = 120.\n5. Compare the two quantities: they are equal.\n\n**Answer:** Both give the same output, Q = 120. This is also the social optimum, because the tax equals MC_E = 480.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "ext-pos": {
    "type": "recipe",
@@ -2537,7 +2681,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the social optimum and say if the old subsidy of 60 was too high.**\n\n1. Social demand = private demand + MB_E: (200 − 2Q) + 40 = 240 − 2Q.\n2. Set social demand = supply: 240 − 2Q = 2Q → Q = 60, price = 120.\n3. The optimal subsidy is s* = MB_E = 40.\n4. The old subsidy gave Q = 65 > 60, so s = 60 was too high.\n5. Spending: old 60·65 = 3900, new 40·60 = 2400 → 1500 less.\n\n**Answer:** Q* = 60 and p = 120. The subsidy of 60 was too high (optimal is 40), and the government would spend 1500 less."
+   "write": "**Find the social optimum and say if the old subsidy of 60 was too high.**\n\n1. Social demand = private demand + MB_E: (200 − 2Q) + 40 = 240 − 2Q.\n2. Set social demand = supply: 240 − 2Q = 2Q → Q = 60, price = 120.\n3. The optimal subsidy is s* = MB_E = 40.\n4. The old subsidy gave Q = 65 > 60, so s = 60 was too high.\n5. Spending: old 60·65 = 3900, new 40·60 = 2400 → 1500 less.\n\n**Answer:** Q* = 60 and p = 120. The subsidy of 60 was too high (optimal is 40), and the government would spend 1500 less.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "ext-coase": {
    "type": "recipe",
@@ -2603,7 +2752,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Socially best:** the action with the highest **total** payoff (add both people's payoffs).\n\n**Without a deal** the person with the legal right does what's best for **himself**, which may not be socially best.\n\n**Coase theorem:** if property rights are clear and **transaction costs are zero**, the two can bargain to the socially best outcome — **whoever** holds the right. The right only decides **who pays whom**. With high transaction costs (many people, hard to agree) the deal may not happen."
+   "write": "**Socially best:** the action with the highest **total** payoff (add both people's payoffs).\n\n**Without a deal** the person with the legal right does what's best for **himself**, which may not be socially best.\n\n**Coase theorem:** if property rights are clear and **transaction costs are zero**, the two can bargain to the socially best outcome — **whoever** holds the right. The right only decides **who pays whom**. With high transaction costs (many people, hard to agree) the deal may not happen.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "ext-permits": {
    "type": "recipe",
@@ -2648,7 +2802,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Total permits:** the monthly water target ÷ the water used per laundry cycle.\n\n**A rule to hand them out:** e.g. a number of permits per person living in the unit (or equal per unit, or based on past use).\n\n**Why it may not be cheapest:** the manager doesn't know how much each household values a laundry cycle, or how cheaply it could cut back (fuller loads, washing less often). So some households get permits they value little, while others need more.\n\n**Better system:** let residents **trade** permits. Those who value laundry most buy from those who value it least — the **same total water**, but a **lower total cost**."
+   "write": "**Total permits:** the monthly water target ÷ the water used per laundry cycle.\n\n**A rule to hand them out:** e.g. a number of permits per person living in the unit (or equal per unit, or based on past use).\n\n**Why it may not be cheapest:** the manager doesn't know how much each household values a laundry cycle, or how cheaply it could cut back (fuller loads, washing less often). So some households get permits they value little, while others need more.\n\n**Better system:** let residents **trade** permits. Those who value laundry most buy from those who value it least — the **same total water**, but a **lower total cost**.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "ext-words": {
    "type": "recipe",
@@ -2678,7 +2837,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "1. **Effect:** with a negative externality, buyers ignore the harm to others, so demand only shows the private benefit. The market quantity is **too high** and the price **too low** compared with the social optimum, where the harm is counted.\n2. **Tools:** (a) a **Pigouvian tax** per unit equal to the marginal external cost; (b) a **quota or tradable permits** that cap the quantity. (Also: regulation, information campaigns.)\n3. **Trade-off:** cutting the quantity removes the external damage, but also removes the consumer and producer surplus on the units no longer traded, plus admin costs. It is worth it as long as the damage avoided is bigger than the surplus lost."
+   "write": "1. **Effect:** with a negative externality, buyers ignore the harm to others, so demand only shows the private benefit. The market quantity is **too high** and the price **too low** compared with the social optimum, where the harm is counted.\n2. **Tools:** (a) a **Pigouvian tax** per unit equal to the marginal external cost; (b) a **quota or tradable permits** that cap the quantity. (Also: regulation, information campaigns.)\n3. **Trade-off:** cutting the quantity removes the external damage, but also removes the consumer and producer surplus on the units no longer traded, plus admin costs. It is worth it as long as the damage avoided is bigger than the surplus lost.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "g-pure": {
    "type": "recipe",
@@ -2704,7 +2868,7 @@
      ]
     },
     {
-     "t": "A cell with **both** numbers underlined = Nash equilibrium ⟨= nobody gains by changing their own choice⟩ ⟨= where nobody wants to change⟩. Ties: underline both.",
+     "t": "A cell with **both** numbers underlined = Nash equilibrium ⟨= nobody gains by changing their own choice⟩. Ties: underline both.",
      "m": [
       "NE: a* = BR(b*) and b* = BR(a*)"
      ]
@@ -2786,7 +2950,12 @@
    ],
    "fig": "g-pure.png",
    "figCaption": "Blue underline = row player's best reply, orange = column player's. Both underlined = Nash equilibrium.",
-   "write": "**Find all pure-strategy Nash equilibria in the Ron/Chris game.**\n\n1. Ron (first number): if Chris plays Left, Ron's best reply ⟨= the best move given what the other does⟩ is Up (9 > 7).\n2. If Chris plays Right, Ron's best reply is Down (8 > 0).\n3. Chris (second number): if Ron plays Up, Chris's best reply is Left (9 > 7).\n4. If Ron plays Down, Chris's best reply is Right (8 > 0).\n5. Underline the best replies. Cells with both numbers underlined: (Up, Left) and (Down, Right).\n\n**Answer:** Two pure NE: (Up, Left) with payoffs (9, 9) and (Down, Right) with payoffs (8, 8). In these cells nobody wants to switch."
+   "write": "**Find all pure-strategy Nash equilibria in the Ron/Chris game.**\n\n1. Ron (first number): if Chris plays Left, Ron's best reply ⟨= the best move given what the other does⟩ is Up (9 > 7).\n2. If Chris plays Right, Ron's best reply is Down (8 > 0).\n3. Chris (second number): if Ron plays Up, Chris's best reply is Left (9 > 7).\n4. If Ron plays Down, Chris's best reply is Right (8 > 0).\n5. Underline the best replies. Cells with both numbers underlined: (Up, Left) and (Down, Right).\n\n**Answer:** Two pure NE: (Up, Left) with payoffs (9, 9) and (Down, Right) with payoffs (8, 8). In these cells nobody wants to switch.",
+   "freq": {
+    "recent": 12,
+    "old": 0,
+    "stars": 5
+   }
   },
   "g-ide": {
    "type": "recipe",
@@ -2870,7 +3039,12 @@
    "next": [],
    "fig": "g-ide.png",
    "figCaption": "Each red line is one round of crossing out. What's left (green) is the answer.",
-   "write": "**Find the strategies that survive iterated elimination of strictly dominated strategies.**\n\n1. Carl: D (2, 0, 0, 2) is worse than B (4, 4, 5, 4) in every row → remove D.\n2. Rita: Q (1, 1, 0) is worse than X (2, 2, 3) in every column left → remove Q.\n3. Carl: A (2, 2, 1) is worse than B (4, 4, 5) → remove A.\n4. Rita: Z (0, 0) is worse than X (2, 3) → remove Z.\n5. Left: Rita X, Y and Carl B, C. Nothing more is strictly dominated, so stop.\n\n**Answer:** Rita keeps {X, Y} and Carl keeps {B, C}."
+   "write": "**Find the strategies that survive iterated elimination of strictly dominated strategies.**\n\n1. Carl: D (2, 0, 0, 2) is worse than B (4, 4, 5, 4) in every row → remove D.\n2. Rita: Q (1, 1, 0) is worse than X (2, 2, 3) in every column left → remove Q.\n3. Carl: A (2, 2, 1) is worse than B (4, 4, 5) → remove A.\n4. Rita: Z (0, 0) is worse than X (2, 3) → remove Z.\n5. Left: Rita X, Y and Carl B, C. Nothing more is strictly dominated, so stop.\n\n**Answer:** Rita keeps {X, Y} and Carl keeps {B, C}.",
+   "freq": {
+    "recent": 5,
+    "old": 1,
+    "stars": 3
+   }
   },
   "g-mixed": {
    "type": "recipe",
@@ -2878,7 +3052,7 @@
    "title": "Mixed-strategy Nash equilibrium",
    "short": "Mixed NE",
    "spot": [
-    "\"mixed strategy ⟨= choosing actions with probabilities⟩ Nash equilibrium ⟨= nobody gains by changing their own choice⟩ ⟨= where nobody wants to change⟩\"",
+    "\"mixed strategy ⟨= choosing actions with probabilities⟩ Nash equilibrium ⟨= nobody gains by changing their own choice⟩\"",
     "No pure NE ⟨= Nash equilibrium⟩, or penalty-kick style questions",
     "Also asked when there are **several** pure NE (coordination, hawk-dove)"
    ],
@@ -3027,7 +3201,12 @@
    "figCaption": "Ralf's two lines cross at the q that makes him indifferent — that's q*.",
    "figBefore": "g-mixed-letters.png",
    "figBeforeCaption": "Every letter below comes from this table. Swap in the numbers from your exam matrix.",
-   "write": "**Find the mixed-strategy Nash equilibrium in the Ralf/Camilla game.**\n\n1. Camilla plays Left with q. Make Ralf indifferent between Up and Down (use Ralf's numbers).\n2. Up = 4q + 2(1 − q) = 2 + 2q. Down = 2q + 3(1 − q) = 3 − q.\n3. Up = Down: 2 + 2q = 3 − q → 3q = 1 → q = 1/3.\n4. Ralf plays Up with p. Make Camilla indifferent between Left and Right (use Camilla's numbers).\n5. Left = p + 4(1 − p) = 4 − 3p. Right = 4p + 2(1 − p) = 2 + 2p.\n6. Left = Right: 4 − 3p = 2 + 2p → 2 = 5p → p = 2/5.\n\n**Answer:** Ralf plays Up 2/5, Down 3/5. Camilla plays Left 1/3, Right 2/3. Each mix makes the other player indifferent."
+   "write": "**Find the mixed-strategy Nash equilibrium ⟨= where nobody wants to change⟩ in the Ralf/Camilla game.**\n\n1. Camilla plays Left with q. Make Ralf indifferent between Up and Down (use Ralf's numbers).\n2. Up = 4q + 2(1 − q) = 2 + 2q. Down = 2q + 3(1 − q) = 3 − q.\n3. Up = Down: 2 + 2q = 3 − q → 3q = 1 → q = 1/3.\n4. Ralf plays Up with p. Make Camilla indifferent between Left and Right (use Camilla's numbers).\n5. Left = p + 4(1 − p) = 4 − 3p. Right = 4p + 2(1 − p) = 2 + 2p.\n6. Left = Right: 4 − 3p = 2 + 2p → 2 = 5p → p = 2/5.\n\n**Answer:** Ralf plays Up 2/5, Down 3/5. Camilla plays Left 1/3, Right 2/3. Each mix makes the other player indifferent.",
+   "freq": {
+    "recent": 7,
+    "old": 0,
+    "stars": 4
+   }
   },
   "g-br": {
    "type": "recipe",
@@ -3106,7 +3285,12 @@
    "next": [],
    "fig": "g-br.png",
    "figCaption": "Put the given mix (q = ½) on the axis and read off the higher line.",
-   "write": "**Camilla plays Left/Right 50-50. What should Ralf play, and is this an equilibrium?**\n\n1. Expected payoff of Up: 0.5·4 + 0.5·2 = 3.\n2. Expected payoff of Down: 0.5·2 + 0.5·3 = 2.5.\n3. 3 > 2.5, so Ralf's best response ⟨= the best move given what the other does⟩ is Up.\n4. If Ralf plays Up, Camilla's best reply is Right (4 > 1).\n5. So Camilla would leave 50-50. A 50-50 mix only works if it makes Ralf indifferent, and it does not.\n\n**Answer:** Ralf plays Up. It is not an equilibrium, because Camilla would switch to Right."
+   "write": "**Camilla plays Left/Right 50-50. What should Ralf play, and is this an equilibrium?**\n\n1. Expected payoff of Up: 0.5·4 + 0.5·2 = 3.\n2. Expected payoff of Down: 0.5·2 + 0.5·3 = 2.5.\n3. 3 > 2.5, so Ralf's best response ⟨= the best move given what the other does⟩ is Up.\n4. If Ralf plays Up, Camilla's best reply is Right (4 > 1).\n5. So Camilla would leave 50-50. A 50-50 mix only works if it makes Ralf indifferent, and it does not.\n\n**Answer:** Ralf plays Up. It is not an equilibrium, because Camilla would switch to Right.",
+   "freq": {
+    "recent": 4,
+    "old": 0,
+    "stars": 3
+   }
   },
   "g-change": {
    "type": "recipe",
@@ -3164,7 +3348,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Does the government's plan work, and how can Cecilia make (Out, High) the only NE?**\n\n1. Build the new matrix: each payoff = total surplus (Robin + Cecilia): HH 100, HL 25, LH 25, LL 40, (Out, H) 200, (Out, L) 20.\n2. Find the NE again with underlining: (Out, High) = 200 and (Low, Low) = 40.\n3. There are two NE, so the players may end in (Low, Low). The plan fails.\n4. Transfer: Cecilia promises Robin 51 if he stays out.\n5. Now Out beats High (50) for Robin, so (Out, High) is the only NE.\n\n**Answer:** The government's plan fails (two NE). A transfer of about 51 from Cecilia makes (Out, High) the unique NE."
+   "write": "**Does the government's plan work, and how can Cecilia make (Out, High) the only NE?**\n\n1. Build the new matrix: each payoff = total surplus (Robin + Cecilia): HH 100, HL 25, LH 25, LL 40, (Out, H) 200, (Out, L) 20.\n2. Find the NE again with underlining: (Out, High) = 200 and (Low, Low) = 40.\n3. There are two NE, so the players may end in (Low, Low). The plan fails.\n4. Transfer: Cecilia promises Robin 51 if he stays out.\n5. Now Out beats High (50) for Robin, so (Out, High) is the only NE.\n\n**Answer:** The government's plan fails (two NE). A transfer of about 51 from Cecilia makes (Out, High) the unique NE.",
+   "freq": {
+    "recent": 2,
+    "old": 0,
+    "stars": 2
+   }
   },
   "disc": {
    "type": "choice",
@@ -3175,12 +3364,14 @@
     {
      "label": "A game we played in class",
      "cue": "ultimatum · public goods · trading pit · cab drivers · prisoner's dilemma",
-     "to": "disc-exp"
+     "to": "disc-exp",
+     "stars": 2
     },
     {
      "label": "A concept or a policy",
      "cue": "elasticity ⟨= % change in quantity when price changes 1%⟩ · externalities · competition assumptions ⟨= what the model takes as true⟩ · pros & cons",
-     "to": "disc-concept"
+     "to": "disc-concept",
+     "stars": 2
     },
     {
      "label": "Definitions (per lecture)",
@@ -3209,7 +3400,7 @@
      "m": []
     },
     {
-     "t": "**Name the concept** (elasticity ⟨= % change in quantity when price changes 1%⟩, externality ⟨= an effect on people outside the deal⟩, Nash equilibrium ⟨= nobody gains by changing their own choice⟩ ⟨= where nobody wants to change⟩, social preferences, MR = MC…).",
+     "t": "**Name the concept** (elasticity ⟨= % change in quantity when price changes 1%⟩, externality ⟨= an effect on people outside the deal⟩, Nash equilibrium ⟨= nobody gains by changing their own choice⟩, social preferences, MR = MC…).",
      "m": []
     },
     {
@@ -3234,7 +3425,7 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**How to write an \"explain\" answer (3–5 short sentences).**\n\n1. Answer first, in one line: yes/no, bigger/smaller.\n2. Name the concept: elasticity, externality, Nash equilibrium, social preferences, MR = MC ⟨= marginal cost⟩ …\n3. Give the mechanism: \"because …, so …\".\n4. Add an example or a number from the question, if there is one.\n5. If they ask for assumptions: say what must be true for your story (e.g. people care about fairness).\n6. Say what **will** happen (positive), not what **should** happen (normative), unless they ask for your opinion."
+   "write": "**How to write an \"explain\" answer (3–5 short sentences).**\n\n1. Answer first, in one line: yes/no, bigger/smaller.\n2. Name the concept: elasticity, externality, Nash equilibrium ⟨= where nobody wants to change⟩, social preferences, MR = MC ⟨= marginal cost⟩ …\n3. Give the mechanism: \"because …, so …\".\n4. Add an example or a number from the question, if there is one.\n5. If they ask for assumptions: say what must be true for your story (e.g. people care about fairness).\n6. Say what **will** happen (positive), not what **should** happen (normative), unless they ask for your opinion."
   },
   "d-ultimatum": {
    "type": "recipe",
@@ -3272,7 +3463,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Theory:** if players only care about their own money, the receiver accepts any offer above 0, so the proposer offers the smallest possible amount (1 dkk) and it is accepted.\n\n**Data:** offers are usually around 40–50% and low offers are often rejected — this **disconfirms** the selfish prediction.\n\n**Why:** **social preferences** — fairness / inequity aversion (receivers dislike unequal splits and will pay to punish them) and reciprocity. Proposers expect this, so they offer more (some are also simply altruistic).\n\n**Twists:**\n- *A computer sometimes sends 0:* a 0 may not be the proposer's fault, so receivers punish less → proposers can offer less.\n- *Receiver can send a message:* cheap talk, the Nash equilibrium ⟨= nobody gains by changing their own choice⟩ ⟨= where nobody wants to change⟩ is unchanged; in practice proposers may offer more (fear of blame, guilt).\n- *Roles from an ability test:* proposers feel they **earned** it (entitlement) → lower offers, and receivers accept them more. Nash equilibrium unchanged."
+   "write": "**Theory:** if players only care about their own money, the receiver accepts any offer above 0, so the proposer offers the smallest possible amount (1 dkk) and it is accepted.\n\n**Data:** offers are usually around 40–50% and low offers are often rejected — this **disconfirms** the selfish prediction.\n\n**Why:** **social preferences** — fairness / inequity aversion (receivers dislike unequal splits and will pay to punish them) and reciprocity. Proposers expect this, so they offer more (some are also simply altruistic).\n\n**Twists:**\n- *A computer sometimes sends 0:* a 0 may not be the proposer's fault, so receivers punish less → proposers can offer less.\n- *Receiver can send a message:* cheap talk, the Nash equilibrium ⟨= nobody gains by changing their own choice⟩ is unchanged; in practice proposers may offer more (fear of blame, guilt).\n- *Roles from an ability test:* proposers feel they **earned** it (entitlement) → lower offers, and receivers accept them more. Nash equilibrium ⟨= where nobody wants to change⟩ unchanged.",
+   "freq": {
+    "recent": 3,
+    "old": 0,
+    "stars": 2
+   }
   },
   "d-public": {
    "type": "recipe",
@@ -3311,7 +3507,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Nash equilibrium:** contribute **0** in every round. Each 1 dkk I put in returns only 0.5 to me, so free-riding is always better for me (with a known last round, this unravels back to round 1).\n\n**Social optimum:** everyone contributes **everything** — each 1 dkk becomes 2 for the group.\n\n**Data:** contributions start around half and **fall** over the rounds, because conditional cooperators lower their contributions when they see others free-ride.\n\n**Fixes (and why they can fail):**\n- **Punishment** of free-riders → but punishing is costly and can trigger revenge.\n- **Communication / promises** → but talk is cheap.\n- **Smaller groups / same partners** → but the last round still collapses."
+   "write": "**Nash equilibrium:** contribute **0** in every round. Each 1 dkk I put in returns only 0.5 to me, so free-riding is always better for me (with a known last round, this unravels back to round 1).\n\n**Social optimum:** everyone contributes **everything** — each 1 dkk becomes 2 for the group.\n\n**Data:** contributions start around half and **fall** over the rounds, because conditional cooperators lower their contributions when they see others free-ride.\n\n**Fixes (and why they can fail):**\n- **Punishment** of free-riders → but punishing is costly and can trigger revenge.\n- **Communication / promises** → but talk is cheap.\n- **Smaller groups / same partners** → but the last round still collapses.",
+   "freq": {
+    "recent": 3,
+    "old": 0,
+    "stars": 2
+   }
   },
   "d-pit": {
    "type": "recipe",
@@ -3341,7 +3542,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "Trades end up close to the **predicted equilibrium** (here price ≈ 0.98, 40 units): buyers whose WTP ⟨= willingness to pay⟩ is below the going price and sellers whose cost is above it drop out, and bargaining pushes prices to where demand meets supply.\n\nTo cut output when buyers cause a negative externality: **charge buyers a fee per unit** equal to the damage (or cap the number of trades).\n\n**Who reacts:** the **marginal buyers** — e.g. a buyer with a maximum WTP just above 0.98 no longer buys, while buyers with a high WTP still trade. The quantity falls below 40, closer to the social optimum ⟨= the amount that is best for society as a whole⟩."
+   "write": "Trades end up close to the **predicted equilibrium** (here price ≈ 0.98, 40 units): buyers whose WTP ⟨= willingness to pay⟩ is below the going price and sellers whose cost is above it drop out, and bargaining pushes prices to where demand meets supply.\n\nTo cut output when buyers cause a negative externality: **charge buyers a fee per unit** equal to the damage (or cap the number of trades).\n\n**Who reacts:** the **marginal buyers** — e.g. a buyer with a maximum WTP just above 0.98 no longer buys, while buyers with a high WTP still trade. The quantity falls below 40, closer to the social optimum ⟨= the amount that is best for society as a whole⟩.",
+   "freq": {
+    "recent": 3,
+    "old": 0,
+    "stars": 2
+   }
   },
   "d-elast": {
    "type": "recipe",
@@ -3380,7 +3586,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Today's parent faces the higher cost.** Teenagers today have strong habits and network effects (all their friends are online) and few substitutes, so their demand for social-media hours is very **inelastic**: the parent needs a lot of effort and conflict to cut even a few hours. In the early days demand was more **elastic** (fewer friends online, more alternatives), so limits cost less.\n\n**As a new parent:** keep the future demand **elastic** — delay the habit, build substitutes (sport, hobbies, offline friends) and set rules early, so cutting use later is cheap."
+   "write": "**Today's parent faces the higher cost.** Teenagers today have strong habits and network effects (all their friends are online) and few substitutes, so their demand for social-media hours is very **inelastic**: the parent needs a lot of effort and conflict to cut even a few hours. In the early days demand was more **elastic** (fewer friends online, more alternatives), so limits cost less.\n\n**As a new parent:** keep the future demand **elastic** — delay the habit, build substitutes (sport, hobbies, offline friends) and set rules early, so cutting use later is cheap.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "d-proscons": {
    "type": "recipe",
@@ -3418,7 +3629,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Should you open the restaurant in Copenhagen or in a smaller city?**\n\n1. For Copenhagen: bigger demand (more people, tourists) → more sales, higher profit.\n2. For Copenhagen: agglomeration (workers, suppliers, reputation) → easier to run the restaurant, higher profit.\n3. Against Copenhagen: higher rent and wages → higher costs, lower profit.\n4. Against Copenhagen: more competition → less market power, lower profit.\n\n**Answer:** It depends on whether the bigger demand and agglomeration outweigh the higher costs and the extra competition."
+   "write": "**Should you open the restaurant in Copenhagen or in a smaller city?**\n\n1. For Copenhagen: bigger demand (more people, tourists) → more sales, higher profit.\n2. For Copenhagen: agglomeration (workers, suppliers, reputation) → easier to run the restaurant, higher profit.\n3. Against Copenhagen: higher rent and wages → higher costs, lower profit.\n4. Against Copenhagen: more competition → less market power, lower profit.\n\n**Answer:** It depends on whether the bigger demand and agglomeration outweigh the higher costs and the extra competition.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "edge-plan": {
    "type": "recipe",
@@ -3534,7 +3750,12 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Find B* and S* as formulas of the budget M.**\n\n1. Cobb-Douglas: the powers 2/3 and 1/3 add to 1, so the share on B is 2/3 and the share on S is 1/3.\n2. B* = [a/(a+b)]·M / P_B = (2/3)·M / 60 = M / 90.\n3. S* = [b/(a+b)]·M / P_S = (1/3)·M / 30 = M / 90.\n4. Both rise when M rises, so both are normal goods.\n\n**Answer:** B* = S* = M/90."
+   "write": "**Find B* and S* as formulas of the budget M.**\n\n1. Cobb-Douglas: the powers 2/3 and 1/3 add to 1, so the share on B is 2/3 and the share on S is 1/3.\n2. B* = [a/(a+b)]·M / P_B = (2/3)·M / 60 = M / 90.\n3. S* = [b/(a+b)]·M / P_S = (1/3)·M / 30 = M / 90.\n4. Both rise when M rises, so both are normal goods.\n\n**Answer:** B* = S* = M/90.",
+   "freq": {
+    "recent": 2,
+    "old": 0,
+    "stars": 2
+   }
   },
   "cc-inverse": {
    "type": "recipe",
@@ -3595,7 +3816,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the prices p_x and p_y that make x = 40, y = 5 optimal.**\n\n1. At the optimum MRS = p_x / p_y. MRS at the target: MRS = (a/b)·(y/x) = (0.2/0.8)·(5/40) = 1/32.\n2. So p_x / p_y = 1/32, which gives p_y = 32·p_x.\n3. Put both prices into the budget p_x·x + p_y·y = M: 40·p_x + 5·32·p_x = 100 → 200·p_x = 100.\n4. So p_x = 0.5 and p_y = 32·0.5 = 16.\n\n**Answer:** p_x = 0.5 and p_y = 16."
+   "write": "**Find the prices p_x and p_y that make x = 40, y = 5 optimal.**\n\n1. At the optimum MRS = p_x / p_y. MRS at the target: MRS = (a/b)·(y/x) = (0.2/0.8)·(5/40) = 1/32.\n2. So p_x / p_y = 1/32, which gives p_y = 32·p_x.\n3. Put both prices into the budget p_x·x + p_y·y = M: 40·p_x + 5·32·p_x = 100 → 200·p_x = 100.\n4. So p_x = 0.5 and p_y = 32·0.5 = 16.\n\n**Answer:** p_x = 0.5 and p_y = 16.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "cc-incsub": {
    "type": "recipe",
@@ -3636,7 +3862,12 @@
    "next": [],
    "fig": "l5-is-normal.png",
    "figCaption": "Substitution effect then income effect for a normal good.",
-   "write": "When the price of x rises, the change in x splits into two parts. The **substitution effect** (move along the original indifference curve to the new price ratio) always lowers x, because x is now relatively more expensive. The **income effect** (parallel shift from the compensated ⟨= given just enough money to stay as happy as before⟩ line to the new budget line) comes from being poorer: for a **normal** good it also lowers x, for an **inferior** good it raises x. Total effect = substitution effect + income effect."
+   "write": "When the price of x rises, the change in x splits into two parts. The **substitution effect** (move along the original indifference curve to the new price ratio) always lowers x, because x is now relatively more expensive. The **income effect** (parallel shift from the compensated ⟨= given just enough money to stay as happy as before⟩ line to the new budget line) comes from being poorer: for a **normal** good it also lowers x, for an **inferior** good it raises x. Total effect = substitution effect + income effect.",
+   "freq": {
+    "recent": 0,
+    "old": 1,
+    "stars": 0
+   }
   },
   "cc-axioms": {
    "type": "recipe",
@@ -3686,7 +3917,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "1. **Completeness** — you can always rank any two bundles. *Example: \"can't rank C and E\" breaks completeness.*\n2. **Transitivity** — if A > B and B > C, then A > C. *Example: the circle B > C, E > B, C > E breaks transitivity.*\n3. **More is better (monotonicity)** — more of both goods is better; this is why indifference curves slope down. *Example: preferring B(6,3) to F(6,5) breaks it — F has more y and the same x.*\n4. **Convexity** — averages are better than extremes. *Example: E ~ B but E > G breaks it — G is the middle point of E and B.*\n5. **Indifference curves** — further out is better, every bundle is on one, they can't cross (that breaks transitivity), they slope down and aren't thick (more is better). *Example: two crossing curves would break transitivity.*"
+   "write": "1. **Completeness** — you can always rank any two bundles. *Example: \"can't rank C and E\" breaks completeness.*\n2. **Transitivity** — if A > B and B > C, then A > C. *Example: the circle B > C, E > B, C > E breaks transitivity.*\n3. **More is better (monotonicity)** — more of both goods is better; this is why indifference curves slope down. *Example: preferring B(6,3) to F(6,5) breaks it — F has more y and the same x.*\n4. **Convexity** — averages are better than extremes. *Example: E ~ B but E > G breaks it — G is the middle point of E and B.*\n5. **Indifference curves** — further out is better, every bundle is on one, they can't cross (that breaks transitivity), they slope down and aren't thick (more is better). *Example: two crossing curves would break transitivity.*",
+   "freq": {
+    "recent": 0,
+    "old": 2,
+    "stars": 0
+   }
   },
   "sd-aggregate": {
    "type": "recipe",
@@ -3807,7 +4043,12 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Find market demand for the two groups. Is it linear?**\n\n1. Write each curve as q = … (add quantities, not prices).\n2. Group 1: p = 30 − 2q₁ gives q₁ = 15 − p/2, only if p < 30.\n3. Group 2: p = 80 − 2q₂ gives q₂ = 40 − p/2, only if p < 80.\n4. For 30 ≤ p < 80 only group 2 buys: Q = 40 − p/2.\n5. For p < 30 both groups buy: Q = q₁ + q₂ = 55 − p.\n\n**Answer:** Q = 40 − p/2 for 30 ≤ p < 80, and Q = 55 − p for p < 30. It kinks at p = 30, so it is not linear."
+   "write": "**Find market demand for the two groups. Is it linear?**\n\n1. Write each curve as q = … (add quantities, not prices).\n2. Group 1: p = 30 − 2q₁ gives q₁ = 15 − p/2, only if p < 30.\n3. Group 2: p = 80 − 2q₂ gives q₂ = 40 − p/2, only if p < 80.\n4. For 30 ≤ p < 80 only group 2 buys: Q = 40 − p/2.\n5. For p < 30 both groups buy: Q = q₁ + q₂ = 55 − p.\n\n**Answer:** Q = 40 − p/2 for 30 ≤ p < 80, and Q = 55 − p for p < 30. It kinks at p = 30, so it is not linear.",
+   "freq": {
+    "recent": 1,
+    "old": 2,
+    "stars": 1
+   }
   },
   "sd-share": {
    "type": "recipe",
@@ -3884,7 +4125,12 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the share of the tax paid by consumers in Denmark and Jamaica.**\n\n1. Denmark, no tax: 10 − Q = Q, so P* = 5.\n2. Denmark, with tax: 10 − Q − 2 = Q, so Q = 4 and p_b = 6.\n3. Consumer share = (p_b − P*)/t = (6 − 5)/2 = 50%.\n4. Jamaica, no tax: P* = 2.5.\n5. Jamaica, with tax: 10 − 3Q − 2 = Q, so Q = 2 and p_b = 4.\n6. Consumer share = (4 − 2.5)/2 = 75%.\n\n**Answer:** Consumers pay 50% in Denmark and 75% in Jamaica. Jamaican demand is steeper (more inelastic), so consumers there pay more of the tax."
+   "write": "**Find the share of the tax paid by consumers in Denmark and Jamaica.**\n\n1. Denmark, no tax: 10 − Q = Q, so P* = 5.\n2. Denmark, with tax: 10 − Q − 2 = Q, so Q = 4 and p_b = 6.\n3. Consumer share = (p_b − P*)/t = (6 − 5)/2 = 50%.\n4. Jamaica, no tax: P* = 2.5.\n5. Jamaica, with tax: 10 − 3Q − 2 = Q, so Q = 2 and p_b = 4.\n6. Consumer share = (4 − 2.5)/2 = 75%.\n\n**Answer:** Consumers pay 50% in Denmark and 75% in Jamaica. Jamaican demand is steeper (more inelastic), so consumers there pay more of the tax.",
+   "freq": {
+    "recent": 3,
+    "old": 0,
+    "stars": 2
+   }
   },
   "sd-whichmarket": {
    "type": "recipe",
@@ -3940,7 +4186,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Which market to tax for most revenue, and for the least harm to consumers?**\n\n1. Without the tax, both markets have q = 10 and p = 10.\n2. Market A with tax 3: 15 − ½q − 3 = q, so q = 8. Revenue = 3·8 = 24.\n3. CS in A goes from 25 to 16, so the loss is 9.\n4. Market B with tax 3: 30 − 2q − 3 = q, so q = 9. Revenue = 3·9 = 27.\n5. CS in B goes from 100 to 81, so the loss is 19.\n6. B is more inelastic: Q falls less, so revenue is higher.\n\n**Answer:** Tax B for the most revenue (27 > 24). Tax A for the smallest CS loss (9 < 19)."
+   "write": "**Which market to tax for most revenue, and for the least harm to consumers?**\n\n1. Without the tax, both markets have q = 10 and p = 10.\n2. Market A with tax 3: 15 − ½q − 3 = q, so q = 8. Revenue = 3·8 = 24.\n3. CS in A goes from 25 to 16, so the loss is 9.\n4. Market B with tax 3: 30 − 2q − 3 = q, so q = 9. Revenue = 3·9 = 27.\n5. CS in B goes from 100 to 81, so the loss is 19.\n6. B is more inelastic: Q falls less, so revenue is higher.\n\n**Answer:** Tax B for the most revenue (27 > 24). Tax A for the smallest CS loss (9 < 19).",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "sd-ceiling": {
    "type": "recipe",
@@ -4051,7 +4302,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the effect of a price ceiling at 40 (P* = 50, Q* = 50).**\n\n1. The ceiling 40 is below P* = 50, so it binds. Sellers decide: Q = Q_S(40) = 40.\n2. Demand at 40: Q_D = 60. Shortage = Q_D − Q_S = 60 − 40 = 20.\n3. PS = ½·40·40 = 800.\n4. CS = (60 − 40)·40 + ½·(100 − 60)·40 = 800 + 800 = 1600.\n5. DWL = ½·(60 − 40)·(50 − 40) = 100.\n\n**Answer:** Q = 40, shortage of 20, CS = 1600, PS = 800 and DWL = 100."
+   "write": "**Find the effect of a price ceiling at 40 (P* = 50, Q* = 50).**\n\n1. The ceiling 40 is below P* = 50, so it binds. Sellers decide: Q = Q_S(40) = 40.\n2. Demand at 40: Q_D = 60. Shortage = Q_D − Q_S = 60 − 40 = 20.\n3. PS = ½·40·40 = 800.\n4. CS = (60 − 40)·40 + ½·(100 − 60)·40 = 800 + 800 = 1600.\n5. DWL = ½·(60 − 40)·(50 − 40) = 100.\n\n**Answer:** Q = 40, shortage of 20, CS = 1600, PS = 800 and DWL = 100.",
+   "freq": {
+    "recent": 0,
+    "old": 1,
+    "stars": 0
+   }
   },
   "mono-uniform": {
    "type": "recipe",
@@ -4149,7 +4405,12 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Find Q and P when the monopolist must charge one price in DK and the UK.**\n\n1. Flip each demand to Q = …: Q_DK = 10 − P/5 and Q_UK = 20 − P/5.\n2. Add them (both buy when P < 50): Q = 30 − 0.4P → P = 75 − 2.5Q.\n3. MR from the combined demand (double the slope): MR = 75 − 5Q. MC = 10.\n4. Set MR = MC: 75 − 5Q = 10 → Q = 13.\n5. Price from the combined demand: P = 75 − 2.5·13 = 42.5.\n6. Check: 42.5 < 50, so both markets buy ✓.\n\n**Answer:** Q = 13 and P = 42.5 in both markets."
+   "write": "**Find Q and P when the monopolist must charge one price in DK and the UK.**\n\n1. Flip each demand to Q = …: Q_DK = 10 − P/5 and Q_UK = 20 − P/5.\n2. Add them (both buy when P < 50): Q = 30 − 0.4P → P = 75 − 2.5Q.\n3. MR from the combined demand (double the slope): MR = 75 − 5Q. MC = 10.\n4. Set MR = MC: 75 − 5Q = 10 → Q = 13.\n5. Price from the combined demand: P = 75 − 2.5·13 = 42.5.\n6. Check: 42.5 < 50, so both markets buy ✓.\n\n**Answer:** Q = 13 and P = 42.5 in both markets.",
+   "freq": {
+    "recent": 2,
+    "old": 0,
+    "stars": 2
+   }
   },
   "mono-tax": {
    "type": "recipe",
@@ -4213,7 +4474,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find Q, the price consumers pay and the price the firm keeps, with a tax of 2 on consumers.**\n\n1. Flip demand: Q = 20 − 2P → P = 10 − ½Q.\n2. The firm keeps the demand price minus t: 10 − ½Q − 2 = 8 − ½Q, so MR = 8 − Q.\n3. MC from TC = Q² + 2Q + 1: MC = 2Q + 2.\n4. Set MR = MC: 8 − Q = 2Q + 2 → Q = 2.\n5. Consumers pay the demand price at Q = 2: 10 − 1 = 9. The firm keeps 9 − 2 = 7.\n6. Compare with no tax: 10 − Q = 2Q + 2 → Q ≈ 2.67, P ≈ 8.67.\n\n**Answer:** Q = 2, consumers pay 9 and the firm keeps 7. The tax lowers Q and raises the consumer price."
+   "write": "**Find Q, the price consumers pay and the price the firm keeps, with a tax of 2 on consumers.**\n\n1. Flip demand: Q = 20 − 2P → P = 10 − ½Q.\n2. The firm keeps the demand price minus t: 10 − ½Q − 2 = 8 − ½Q, so MR = 8 − Q.\n3. MC from TC = Q² + 2Q + 1: MC = 2Q + 2.\n4. Set MR = MC: 8 − Q = 2Q + 2 → Q = 2.\n5. Consumers pay the demand price at Q = 2: 10 − 1 = 9. The firm keeps 9 − 2 = 7.\n6. Compare with no tax: 10 − Q = 2Q + 2 → Q ≈ 2.67, P ≈ 8.67.\n\n**Answer:** Q = 2, consumers pay 9 and the firm keeps 7. The tax lowers Q and raises the consumer price.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "mono-lerner": {
    "type": "recipe",
@@ -4269,7 +4535,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the Lerner index ⟨= markup as a share of price⟩ and say what it means for market power.**\n\n1. Use the monopoly solution (MR = MC): q = 3, p = 23.\n2. MC at q = 3: MC = 6·3 + 2 = 20.\n3. Lerner index: L = (p − MC)/p = (23 − 20)/23 ≈ 0.13.\n4. Check with elasticity: ε = (dq/dp)·p/q = −1·23/3 ≈ −7.7, and 1/7.7 ≈ 0.13 ✓.\n\n**Answer:** L ≈ 0.13, a markup of about 13%. The firm has little market power, because demand is very elastic."
+   "write": "**Find the Lerner index ⟨= markup as a share of price⟩ and say what it means for market power.**\n\n1. Use the monopoly solution (MR = MC): q = 3, p = 23.\n2. MC at q = 3: MC = 6·3 + 2 = 20.\n3. Lerner index: L = (p − MC)/p = (23 − 20)/23 ≈ 0.13.\n4. Check with elasticity: ε = (dq/dp)·p/q = −1·23/3 ≈ −7.7, and 1/7.7 ≈ 0.13 ✓.\n\n**Answer:** L ≈ 0.13, a markup of about 13%. The firm has little market power, because demand is very elastic.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "pc-supply": {
    "type": "recipe",
@@ -4336,7 +4607,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the supply curve and the long-run equilibrium ⟨= where nobody wants to change⟩.**\n\n1. MC is the derivative of TC: MC = 3Q² − 8Q + 5.\n2. AVC = VC/Q = Q² − 4Q + 5 (no FC ⟨= fixed cost⟩, so AVC = AC).\n3. Min AVC: 2Q − 4 = 0, so Q = 2 and min AVC = 1.\n4. Supply: p = MC = 3q² − 8q + 5 for p ≥ 1, and q = 0 below p = 1.\n5. Long run: p = min AC = 1, each firm makes q = 2.\n6. Market quantity: Q = 15 − 1 = 14, so n = 14/2 = 7.\n\n**Answer:** Supply = MC above p = 1. Long run: p = 1, q = 2, 7 firms."
+   "write": "**Find the supply curve and the long-run equilibrium ⟨= where nobody wants to change⟩.**\n\n1. MC is the derivative of TC: MC = 3Q² − 8Q + 5.\n2. AVC = VC/Q = Q² − 4Q + 5 (no FC ⟨= fixed cost⟩, so AVC = AC).\n3. Min AVC: 2Q − 4 = 0, so Q = 2 and min AVC = 1.\n4. Supply: p = MC = 3q² − 8q + 5 for p ≥ 1, and q = 0 below p = 1.\n5. Long run: p = min AC = 1, each firm makes q = 2.\n6. Market quantity: Q = 15 − 1 = 14, so n = 14/2 = 7.\n\n**Answer:** Supply = MC above p = 1. Long run: p = 1, q = 2, 7 firms.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "pc-production": {
    "type": "recipe",
@@ -4463,7 +4739,12 @@
    "next": [],
    "fig": "l6-isoquant-isocost.png",
    "figCaption": null,
-   "write": "**Find the cheapest L and K to make Q = 100 (r = 5, w = 10).**\n\n1. MRTS = MP_L / MP_K = 0.75K / 0.25L = 3K/L.\n2. Cheapest mix: MRTS = w/r, so 3K/L = 10/5 = 2.\n3. Solve for K: K = (2/3)·L.\n4. Put this into Q = 100: 100 = ((2/3)L)^{0.25}·L^{0.75} = (2/3)^{0.25}·L.\n5. Solve: L ≈ 110.67, and K = (2/3)·L ≈ 73.78.\n\n**Answer:** The cheapest way to make 100 units is L ≈ 110.7 and K ≈ 73.8."
+   "write": "**Find the cheapest L and K to make Q = 100 (r = 5, w = 10).**\n\n1. MRTS = MP_L / MP_K = 0.75K / 0.25L = 3K/L.\n2. Cheapest mix: MRTS = w/r, so 3K/L = 10/5 = 2.\n3. Solve for K: K = (2/3)·L.\n4. Put this into Q = 100: 100 = ((2/3)L)^{0.25}·L^{0.75} = (2/3)^{0.25}·L.\n5. Solve: L ≈ 110.67, and K = (2/3)·L ≈ 73.78.\n\n**Answer:** The cheapest way to make 100 units is L ≈ 110.7 and K ≈ 73.8.",
+   "freq": {
+    "recent": 3,
+    "old": 1,
+    "stars": 2
+   }
   },
   "g-repeated": {
    "type": "recipe",
@@ -4494,7 +4775,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "With a **known last round**, theory predicts **defection in every round**: in the last round there is no future to protect, so both defect; knowing that, the round before is like a one-shot game too, and so on back to round 1 (backward induction).\n\nCooperation can only be sustained if there is **no known end** (the game may continue), using strategies like \"I cooperate as long as you do\" (tit-for-tat).\n\nIn experiments people **cooperate early and defect near the end**. Ways to raise cooperation: communication, punishment, reputation, an unknown end."
+   "write": "With a **known last round**, theory predicts **defection in every round**: in the last round there is no future to protect, so both defect; knowing that, the round before is like a one-shot game too, and so on back to round 1 (backward induction).\n\nCooperation can only be sustained if there is **no known end** (the game may continue), using strategies like \"I cooperate as long as you do\" (tit-for-tat).\n\nIn experiments people **cooperate early and defect near the end**. Ways to raise cooperation: communication, punishment, reputation, an unknown end.",
+   "freq": {
+    "recent": 2,
+    "old": 0,
+    "stars": 2
+   }
   },
   "g-sequential": {
    "type": "recipe",
@@ -4544,7 +4830,12 @@
    "next": [],
    "fig": "g-sequential.png",
    "figCaption": "Start at the bottom: the incumbent's choice first, then the entrant's.",
-   "write": "**Find the subgame-perfect equilibrium of the entry game.**\n\n1. Use backward induction: start at the end of the tree.\n2. Last move: after In, the incumbent compares Fight (2) and Accommodate (5) → Accommodate.\n3. Replace that branch with its payoff (3, 5) and step back one move.\n4. The entrant compares Out (0) and In (3) → In.\n5. The threat to Fight is not credible: carrying it out would hurt the incumbent (2 < 5).\n\n**Answer:** The SPE is (In, Accommodate) with payoffs (3, 5). The fight threat is not credible."
+   "write": "**Find the subgame-perfect equilibrium of the entry game.**\n\n1. Use backward induction: start at the end of the tree.\n2. Last move: after In, the incumbent compares Fight (2) and Accommodate (5) → Accommodate.\n3. Replace that branch with its payoff (3, 5) and step back one move.\n4. The entrant compares Out (0) and In (3) → In.\n5. The threat to Fight is not credible: carrying it out would hurt the incumbent (2 < 5).\n\n**Answer:** The SPE is (In, Accommodate) with payoffs (3, 5). The fight threat is not credible.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "olig": {
    "type": "choice",
@@ -4555,17 +4846,20 @@
     {
      "label": "Cournot: choose quantities at the same time",
      "cue": "\"Cournot\", \"simultaneously choose output\"",
-     "to": "o-cournot"
+     "to": "o-cournot",
+     "stars": 0
     },
     {
      "label": "Stackelberg: one firm chooses first",
      "cue": "\"leader\", \"follower\", \"moves first\"",
-     "to": "o-stackelberg"
+     "to": "o-stackelberg",
+     "stars": 0
     },
     {
      "label": "Bertrand: choose prices",
      "cue": "\"Bertrand\", \"compete in prices\"",
-     "to": "o-bertrand"
+     "to": "o-bertrand",
+     "stars": 0
     }
    ]
   },
@@ -4619,7 +4913,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find each firm's q, total Q and P in a Cournot duopoly (P = 15 − Q, MC = 5).**\n\n1. Firm 1's MR treats q_2 as fixed: MR_1 = a − 2b·q_1 − b·q_2.\n2. Set MR_1 = MC to get firm 1's best response: q_1 = (a − c − b·q_2)/(2b).\n3. The firms are the same, so q_1 = q_2. Shortcut: q = (a − c)/(3b) = (15 − 5)/3 ≈ 3.33 each.\n4. Total Q = 2q ≈ 6.67. Price from demand: P ≈ 8.33.\n5. Compare: monopoly Q = 5, P = 10. Competition Q = 10, P = 5.\n\n**Answer:** Each firm makes ≈ 3.33, Q ≈ 6.67, P ≈ 8.33. Cournot sits between monopoly and competition."
+   "write": "**Find each firm's q, total Q and P in a Cournot duopoly (P = 15 − Q, MC = 5).**\n\n1. Firm 1's MR treats q_2 as fixed: MR_1 = a − 2b·q_1 − b·q_2.\n2. Set MR_1 = MC to get firm 1's best response: q_1 = (a − c − b·q_2)/(2b).\n3. The firms are the same, so q_1 = q_2. Shortcut: q = (a − c)/(3b) = (15 − 5)/3 ≈ 3.33 each.\n4. Total Q = 2q ≈ 6.67. Price from demand: P ≈ 8.33.\n5. Compare: monopoly Q = 5, P = 10. Competition Q = 10, P = 5.\n\n**Answer:** Each firm makes ≈ 3.33, Q ≈ 6.67, P ≈ 8.33. Cournot sits between monopoly and competition.",
+   "freq": {
+    "recent": 0,
+    "old": 2,
+    "stars": 0
+   }
   },
   "o-stackelberg": {
    "type": "recipe",
@@ -4679,7 +4978,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the leader's and follower's q, the price and the profits (P = 78 − 2Q, TC = 10 + 2Q each).**\n\n1. Follower's best response (as in Cournot): q_2 = (a − c − b·q_1)/(2b).\n2. Put it into the leader's demand and set MR = MC. Shortcut (same costs): q_1 = (a − c)/(2b) = (78 − 2)/(2·2) = 19.\n3. Follower: q_2 = (76 − 2·19)/4 = 9.5.\n4. Price from demand: P = 78 − 2·28.5 = 21.\n5. Profits: π_i = (P − c)·q_i − FC. π_1 = 19·19 − 10 = 351, π_2 = 9.5·19 − 10 = 170.5.\n\n**Answer:** Leader 19, follower 9.5, P = 21, profits 351 and 170.5. The leader earns more by moving first."
+   "write": "**Find the leader's and follower's q, the price and the profits (P = 78 − 2Q, TC = 10 + 2Q each).**\n\n1. Follower's best response (as in Cournot): q_2 = (a − c − b·q_1)/(2b).\n2. Put it into the leader's demand and set MR = MC. Shortcut (same costs): q_1 = (a − c)/(2b) = (78 − 2)/(2·2) = 19.\n3. Follower: q_2 = (76 − 2·19)/4 = 9.5.\n4. Price from demand: P = 78 − 2·28.5 = 21.\n5. Profits: π_i = (P − c)·q_i − FC. π_1 = 19·19 − 10 = 351, π_2 = 9.5·19 − 10 = 170.5.\n\n**Answer:** Leader 19, follower 9.5, P = 21, profits 351 and 170.5. The leader earns more by moving first.",
+   "freq": {
+    "recent": 0,
+    "old": 1,
+    "stars": 0
+   }
   },
   "o-bertrand": {
    "type": "recipe",
@@ -4705,7 +5009,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**What price do two firms set when they compete in prices (Bertrand)?**\n\n1. The firms sell the same product and have the same MC.\n2. The cheaper firm takes all the buyers.\n3. So each firm undercuts the other's price a little.\n4. This only stops at P = MC.\n5. At P = MC profit is zero, even with only two firms.\n\n**Answer:** P = MC and zero profit, the same result as perfect competition."
+   "write": "**What price do two firms set when they compete in prices (Bertrand)?**\n\n1. The firms sell the same product and have the same MC.\n2. The cheaper firm takes all the buyers.\n3. So each firm undercuts the other's price a little.\n4. This only stops at P = MC.\n5. At P = MC profit is zero, even with only two firms.\n\n**Answer:** P = MC and zero profit, the same result as perfect competition.",
+   "freq": {
+    "recent": 0,
+    "old": 1,
+    "stars": 0
+   }
   },
   "risk": {
    "type": "choice",
@@ -4716,27 +5025,32 @@
     {
      "label": "Risk averse, neutral or loving?",
      "cue": "\"attitude towards risk\" · risk averse ⟨= dislikes risk⟩ / neutral / loving",
-     "to": "r-attitude"
+     "to": "r-attitude",
+     "stars": 2
     },
     {
      "label": "Value of a gamble (EV, EU, CE, risk premium)",
      "cue": "EV, EU, certainty equivalent ⟨= sure amount as good as the gamble⟩, risk premium ⟨= what you'd pay to avoid the risk⟩, buy or sell it",
-     "to": "risk-value"
+     "to": "risk-value",
+     "stars": 4
     },
     {
      "label": "Paying to avoid a risk (insurance)",
      "cue": "insurance · a protection · \"maximum willingness to pay ⟨= the most a buyer would pay⟩\"",
-     "to": "r-insurance"
+     "to": "r-insurance",
+     "stars": 1
     },
     {
      "label": "Moving money between two people",
      "cue": "\"does total utility ⟨= how happy a choice makes you⟩ rise if 1 kr moves…\"",
-     "to": "r-redis"
+     "to": "r-redis",
+     "stars": 1
     },
     {
      "label": "Explain in words & assumptions",
      "cue": "Define EV, EU, risk attitudes, certainty equivalent, risk premium.",
-     "to": "risk-words"
+     "to": "risk-words",
+     "stars": 2
     }
    ]
   },
@@ -4770,7 +5084,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "1. **Risk averse** — U curves down (power of Y below 1, U″ < 0). *Example: U = √Y.*\n2. **Risk neutral** — U is a straight line (power of Y equal to 1, U″ = 0). *Example: U = 4Y.*\n3. **Risk loving** — U curves up (power of Y above 1, U″ > 0). *Example: U = Y².*\n4. **Formal check** — for U = Y^{r}: U″ = r(r − 1)·Y^{r−2}, so r < 1 averse, r = 1 neutral, r > 1 loving. *Example: U = √Y has r = ½ < 1, so risk averse.*"
+   "write": "1. **Risk averse** — U curves down (power of Y below 1, U″ < 0). *Example: U = √Y.*\n2. **Risk neutral** — U is a straight line (power of Y equal to 1, U″ = 0). *Example: U = 4Y.*\n3. **Risk loving** — U curves up (power of Y above 1, U″ > 0). *Example: U = Y².*\n4. **Formal check** — for U = Y^{r}: U″ = r(r − 1)·Y^{r−2}, so r < 1 averse, r = 1 neutral, r > 1 loving. *Example: U = √Y has r = ½ < 1, so risk averse.*",
+   "freq": {
+    "recent": 2,
+    "old": 2,
+    "stars": 2
+   }
   },
   "r-eu": {
    "type": "recipe",
@@ -4838,7 +5157,12 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Find EV, EU and U(EV), and say the risk attitude (U = Y²).**\n\n1. Expected value: EV = Σ p_i·Y_i = 0.8·10 + 0.2·2000 = 408.\n2. Expected utility (apply U first, then average): EU = Σ p_i·U(Y_i) = 0.8·100 + 0.2·4,000,000 = 800,080.\n3. Utility of the expected value: U(EV) = 408² = 166,464.\n4. Compare: EU > U(EV) (800,080 > 166,464).\n\n**Answer:** EU > U(EV), so the person is risk loving: he likes the gamble more than getting its average for sure."
+   "write": "**Find EV, EU and U(EV), and say the risk attitude (U = Y²).**\n\n1. Expected value: EV = Σ p_i·Y_i = 0.8·10 + 0.2·2000 = 408.\n2. Expected utility (apply U first, then average): EU = Σ p_i·U(Y_i) = 0.8·100 + 0.2·4,000,000 = 800,080.\n3. Utility of the expected value: U(EV) = 408² = 166,464.\n4. Compare: EU > U(EV) (800,080 > 166,464).\n\n**Answer:** EU > U(EV), so the person is risk loving: he likes the gamble more than getting its average for sure.",
+   "freq": {
+    "recent": 4,
+    "old": 2,
+    "stars": 3
+   }
   },
   "r-ce": {
    "type": "recipe",
@@ -4928,7 +5252,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the certainty equivalent (CE) and the risk premium (RP) for U = √Y.**\n\n1. Expected value: EV = Σ p_i·Y_i = 0.2·100 + 0.8·25 = 20 + 20 = 40.\n2. Expected utility: EU = Σ p_i·U(Y_i) = 0.2·√100 + 0.8·√25 = 0.2·10 + 0.8·5 = 6.\n3. CE: solve U(CE) = EU → √CE = 6 → CE = 6² = 36.\n4. Risk premium: RP = EV − CE = 40 − 36 = 4.\n\n**Answer:** CE = 36 and risk premium = 4. So the person would sell the lottery only for at least 36."
+   "write": "**Find the certainty equivalent (CE) and the risk premium (RP) for U = √Y.**\n\n1. Expected value: EV = Σ p_i·Y_i = 0.2·100 + 0.8·25 = 20 + 20 = 40.\n2. Expected utility: EU = Σ p_i·U(Y_i) = 0.2·√100 + 0.8·√25 = 0.2·10 + 0.8·5 = 6.\n3. CE: solve U(CE) = EU → √CE = 6 → CE = 6² = 36.\n4. Risk premium: RP = EV − CE = 40 − 36 = 4.\n\n**Answer:** CE = 36 and risk premium = 4. So the person would sell the lottery only for at least 36.",
+   "freq": {
+    "recent": 7,
+    "old": 0,
+    "stars": 4
+   }
   },
   "r-insurance": {
    "type": "recipe",
@@ -4990,7 +5319,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the most Pat would pay for the pass, and whether she buys it.**\n\n1. Without the pass (1% risk): EU = Σ p_i·U(W_i) = 0.99·√1000 + 0.01·√300 ≈ 31.48.\n2. With the pass she is certain: utility = U(W − X) = √(1000 − X).\n3. Max willingness to pay: set √(1000 − X) = EU → 1000 − X = 31.48² ≈ 991 → X ≈ 9.\n4. Compare: the price 75 > 9, so she does not buy.\n5. With a 10% chance: EU = 0.9·√1000 + 0.1·√300 ≈ 30.19, which gives X ≈ 88.4. Now 75 < 88.4, so she buys.\n\n**Answer:** At 1% she would pay at most 9, so she doesn't buy. At 10% she would pay at most 88.4, so she buys."
+   "write": "**Find the most Pat would pay for the pass, and whether she buys it.**\n\n1. Without the pass (1% risk): EU = Σ p_i·U(W_i) = 0.99·√1000 + 0.01·√300 ≈ 31.48.\n2. With the pass she is certain: utility = U(W − X) = √(1000 − X).\n3. Max willingness to pay: set √(1000 − X) = EU → 1000 − X = 31.48² ≈ 991 → X ≈ 9.\n4. Compare: the price 75 > 9, so she does not buy.\n5. With a 10% chance: EU = 0.9·√1000 + 0.1·√300 ≈ 30.19, which gives X ≈ 88.4. Now 75 < 88.4, so she buys.\n\n**Answer:** At 1% she would pay at most 9, so she doesn't buy. At 10% she would pay at most 88.4, so she buys.",
+   "freq": {
+    "recent": 1,
+    "old": 3,
+    "stars": 1
+   }
   },
   "r-redis": {
    "type": "recipe",
@@ -5042,7 +5376,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Does total utility rise if 1 kr moves from Linda to Mark?**\n\n1. U = 3√Y is concave, so the MU of money is higher for the poorer person (Mark).\n2. Before: U(Y_Mark) + U(Y_Linda) = 3·√9 + 3·√25 = 3·3 + 3·5 = 24.\n3. After: U(Y_Mark + 1) + U(Y_Linda − 1) = 3·√10 + 3·√24 ≈ 9.49 + 14.70 = 24.18.\n4. Mark gains more utility than Linda loses.\n\n**Answer:** Yes, total utility rises from 24 to 24.18, because of diminishing marginal utility ⟨= extra happiness from one more unit⟩ of money."
+   "write": "**Does total utility rise if 1 kr moves from Linda to Mark?**\n\n1. U = 3√Y is concave, so the MU of money is higher for the poorer person (Mark).\n2. Before: U(Y_Mark) + U(Y_Linda) = 3·√9 + 3·√25 = 3·3 + 3·5 = 24.\n3. After: U(Y_Mark + 1) + U(Y_Linda − 1) = 3·√10 + 3·√24 ≈ 9.49 + 14.70 = 24.18.\n4. Mark gains more utility than Linda loses.\n\n**Answer:** Yes, total utility rises from 24 to 24.18, because of diminishing marginal utility ⟨= extra happiness from one more unit⟩ of money.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "d-entry": {
    "type": "recipe",
@@ -5072,7 +5411,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "When too many drivers enter, each makes a **loss**, so some leave next round; when too few enter, each makes a **profit**, so more come in. Entry therefore swings **around** the long-run number where profit is zero. That is free entry and exit at work: profits attract entry, losses cause exit."
+   "write": "When too many drivers enter, each makes a **loss**, so some leave next round; when too few enter, each makes a **profit**, so more come in. Entry therefore swings **around** the long-run number where profit is zero. That is free entry and exit at work: profits attract entry, losses cause exit.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "d-assumptions": {
    "type": "recipe",
@@ -5103,7 +5447,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Perfect competition assumes:**\n\n1. **Many buyers and many sellers** — each one is too small to affect the price, so everyone is a **price taker** ⟨= too small to change the price, takes it as given⟩.\n2. **Identical (homogeneous ⟨= every firm's good is the same⟩) product** — buyers see every firm's good as exactly the same.\n3. **Full information** — everyone knows all prices and the quality of the good.\n4. **Free entry ⟨= firms can join the market freely⟩ and exit** — firms can join or leave the market at no cost.\n5. **No transaction costs** — buying and selling costs nothing extra.\n\n*(The lecture also adds: firms know the demand curve, and the government can collect a tax from either side at no cost.)*\n\n**Which assumption to relax** — to *relax* an assumption means: say it is **not true** in this case, and use that to explain what you see:\n\n| What you observe | Relax | Why |\n|---|---|---|\n| Prices differ between sellers (e.g. dentists) | identical product · full information | quality differs · customers don't know all prices (search costs) |\n| Consumers pay more when the tax is on producers | full information · price taking | consumers don't notice a tax hidden in the price · firms have market power ⟨= able to set a price above marginal cost⟩ |\n| Firms keep making profit in the long run | free entry and exit | new firms can't come in and compete it away |\n| One firm sets the price | many sellers | a monopolist is not a price taker |"
+   "write": "**Perfect competition assumes:**\n\n1. **Many buyers and many sellers** — each one is too small to affect the price, so everyone is a **price taker** ⟨= too small to change the price, takes it as given⟩.\n2. **Identical (homogeneous ⟨= every firm's good is the same⟩) product** — buyers see every firm's good as exactly the same.\n3. **Full information** — everyone knows all prices and the quality of the good.\n4. **Free entry ⟨= firms can join the market freely⟩ and exit** — firms can join or leave the market at no cost.\n5. **No transaction costs** — buying and selling costs nothing extra.\n\n*(The lecture also adds: firms know the demand curve, and the government can collect a tax from either side at no cost.)*\n\n**Which assumption to relax** — to *relax* an assumption means: say it is **not true** in this case, and use that to explain what you see:\n\n| What you observe | Relax | Why |\n|---|---|---|\n| Prices differ between sellers (e.g. dentists) | identical product · full information | quality differs · customers don't know all prices (search costs) |\n| Consumers pay more when the tax is on producers | full information · price taking | consumers don't notice a tax hidden in the price · firms have market power ⟨= able to set a price above marginal cost⟩ |\n| Firms keep making profit in the long run | free entry and exit | new firms can't come in and compete it away |\n| One firm sets the price | many sellers | a monopolist is not a price taker |",
+   "freq": {
+    "recent": 2,
+    "old": 0,
+    "stars": 2
+   }
   },
   "cc-best": {
    "type": "choice",
@@ -5114,17 +5463,20 @@
     {
      "label": "Multiplied with powers: U = x^{a}·y^{b}",
      "cue": "Cobb-Douglas — e.g. x^{1/4}·y^{3/4}, x²·y, 0.4·ln x + 0.6·ln y",
-     "to": "cc-cd"
+     "to": "cc-cd",
+     "stars": 5
     },
     {
      "label": "Added, no powers: U = a·x + b·y",
      "cue": "Perfect substitutes — e.g. 4x + 2y, x + 3y",
-     "to": "cc-subs"
+     "to": "cc-subs",
+     "stars": 3
     },
     {
      "label": "U = min{ … , … }",
      "cue": "Perfect complements — e.g. min{x, 4y}",
-     "to": "cc-comp"
+     "to": "cc-comp",
+     "stars": 3
     }
    ]
   },
@@ -5137,22 +5489,26 @@
     {
      "label": "Find MU or MRS",
      "cue": "\"Calculate MU_x, MU_y and derive the MRS\" · \"how many bananas would she give up\"",
-     "to": "cc-mu"
+     "to": "cc-mu",
+     "stars": 3
     },
     {
      "label": "Is this bundle affordable / optimal?",
      "cue": "They give you numbers for x and y",
-     "to": "cc-check"
+     "to": "cc-check",
+     "stars": 1
     },
     {
      "label": "Budget line",
      "cue": "End points, slope (MRT), and what a price or income change does to it.",
-     "to": "cc-budget"
+     "to": "cc-budget",
+     "stars": 2
     },
     {
      "label": "Indifference curve",
      "cue": "Derive q_2 = f(q_1) for a fixed utility ⟨= how happy a choice makes you⟩ and check if it's convex.",
-     "to": "cc-indiff"
+     "to": "cc-indiff",
+     "stars": 1
     }
    ]
   },
@@ -5165,22 +5521,26 @@
     {
      "label": "The price that makes them switch good",
      "cue": "Perfect substitutes ⟨= goods you swap at a fixed rate⟩ · \"minimum price … only consume x\"",
-     "to": "cc-switch"
+     "to": "cc-switch",
+     "stars": 2
     },
     {
      "label": "The prices that make a given bundle optimal",
      "cue": "\"wants him to consume exactly x = 40, y = 5\"",
-     "to": "cc-inverse"
+     "to": "cc-inverse",
+     "stars": 1
     },
     {
      "label": "Demand written with M or p in it",
      "cue": "\"as a function of M\" · \"derive the demand curve\"",
-     "to": "cc-demandfn"
+     "to": "cc-demandfn",
+     "stars": 2
     },
     {
      "label": "Food stamps vs cash",
      "cue": "An in-kind transfer gives a kinked budget line ⟨= all bundles that cost exactly your money⟩. Is the person worse off?",
-     "to": "cc-stamps"
+     "to": "cc-stamps",
+     "stars": 0
     }
    ]
   },
@@ -5192,13 +5552,15 @@
    "options": [
     {
      "label": "EV, EU and U(EV)",
-     "cue": "\"calculate the expected value ⟨= probability-weighted average⟩ and expected utility ⟨= probability-weighted average of utility⟩ ⟨= how happy a choice makes you⟩\"",
-     "to": "r-eu"
+     "cue": "\"calculate the expected value ⟨= probability-weighted average⟩ and expected utility ⟨= probability-weighted average of utility⟩\"",
+     "to": "r-eu",
+     "stars": 3
     },
     {
      "label": "Certainty equivalent / risk premium / a price for it",
      "cue": "\"how much would she pay\" · \"minimum price to sell\" · \"accept 230?\"",
-     "to": "r-ce"
+     "to": "r-ce",
+     "stars": 4
     }
    ]
   },
@@ -5211,32 +5573,38 @@
     {
      "label": "TC = … and they want the cost formulas",
      "cue": "TC = q² + 4q + 16 → FC ⟨= fixed cost⟩, VC ⟨= variable cost⟩, AC ⟨= average cost⟩, AVC ⟨= average variable cost⟩, MC ⟨= marginal cost⟩",
-     "to": "pc-costs"
+     "to": "pc-costs",
+     "stars": 3
     },
     {
      "label": "TC = … and they want the supply curve",
      "cue": "\"derive the firm's supply\" · cubic TC",
-     "to": "pc-supply"
+     "to": "pc-supply",
+     "stars": 1
     },
     {
      "label": "Q = K^{a}·L^{b} (inputs)",
      "cue": "MRTS ⟨= how much K can replace one L⟩ · returns to scale ⟨= what happens to output when all inputs double⟩ · cheapest K and L",
-     "to": "pc-production"
+     "to": "pc-production",
+     "stars": 2
     },
     {
      "label": "Marginal product & diminishing returns",
      "cue": "K is fixed: how much does one more worker add?",
-     "to": "pc-mp"
+     "to": "pc-mp",
+     "stars": 1
     },
     {
      "label": "Cost function from Q = f(L, K)",
      "cue": "Cheapest inputs for every q → C(q), MC, AC; λ = MC.",
-     "to": "pc-costfn"
+     "to": "pc-costfn",
+     "stars": 1
     },
     {
      "label": "Fill in a cost table",
      "cue": "TC, VC, AVC, ATC ⟨= average total cost⟩, AFC ⟨= average fixed cost⟩, MC from a table of workers and output.",
-     "to": "pc-costtable"
+     "to": "pc-costtable",
+     "stars": 0
     }
    ]
   },
@@ -5249,22 +5617,26 @@
     {
      "label": "How much to make, profit, shut down?",
      "cue": "\"optimal quantity and profit\" · \"produce or shut down ⟨= stop producing⟩\"",
-     "to": "pc-sr"
+     "to": "pc-sr",
+     "stars": 4
     },
     {
      "label": "How many firms are in the market?",
      "cue": "market demand ⟨= everyone's demand added up⟩ Q = … is given",
-     "to": "pc-nfirms"
+     "to": "pc-nfirms",
+     "stars": 2
     },
     {
      "label": "Read profit / shutdown off a graph",
      "cue": "p, MC ⟨= marginal cost⟩, AC ⟨= average cost⟩ and AVC ⟨= average variable cost⟩ on a graph: profit rectangle, fixed cost ⟨= cost that doesn't change with output⟩, produce or not.",
-     "to": "pc-graph"
+     "to": "pc-graph",
+     "stars": 0
     },
     {
      "label": "One firm's producer surplus",
      "cue": "PS = revenue − variable cost ⟨= cost that grows with output⟩; how it differs from profit.",
-     "to": "pc-firmps"
+     "to": "pc-firmps",
+     "stars": 0
     }
    ]
   },
@@ -5277,22 +5649,26 @@
     {
      "label": "Quantity, price, profit",
      "cue": "\"find the optimal quantity and price and the profit\"",
-     "to": "mono-basic"
+     "to": "mono-basic",
+     "stars": 4
     },
     {
      "label": "CS, PS, deadweight loss",
      "cue": "\"consumer surplus ⟨= what buyers would pay minus what they pay⟩\" · \"deadweight loss ⟨= value of trades that no longer happen⟩ from the market being monopolistic\"",
-     "to": "mono-welfare"
+     "to": "mono-welfare",
+     "stars": 3
     },
     {
      "label": "Market power or elasticity",
      "cue": "\"markup ⟨= how far price is above marginal cost⟩\" · \"Lerner\" · \"which consumers are more inelastic ⟨= quantity barely reacts to price⟩\"",
-     "to": "mono-power"
+     "to": "mono-power",
+     "stars": 1
     },
     {
      "label": "Just the cost formulas",
      "cue": "\"What is AC ⟨= average cost⟩, MC ⟨= marginal cost⟩, AVC ⟨= average variable cost⟩, FC ⟨= fixed cost⟩ of the company?\"",
-     "to": "pc-costs"
+     "to": "pc-costs",
+     "stars": 3
     }
    ]
   },
@@ -5305,22 +5681,26 @@
     {
      "label": "Price from the elasticity (markup rule)",
      "cue": "Given MC ⟨= marginal cost⟩ and ε: p = MC / (1 + 1/ε).",
-     "to": "mono-markup"
+     "to": "mono-markup",
+     "stars": 0
     },
     {
      "label": "Markup / Lerner index",
      "cue": "\"price markup ⟨= how far price is above marginal cost⟩\" · \"a lot of or little market power ⟨= able to set a price above marginal cost⟩\"",
-     "to": "mono-lerner"
+     "to": "mono-lerner",
+     "stars": 1
     },
     {
      "label": "Slopes / which group is more inelastic",
      "cue": "\"compute the slope ΔQ/ΔP\" · \"more inelastic ⟨= quantity barely reacts to price⟩\"",
-     "to": "mono-elast"
+     "to": "mono-elast",
+     "stars": 1
     },
     {
      "label": "Revenue & elasticity",
      "cue": "Where MR = 0 and why a monopolist stays on the elastic ⟨= quantity reacts a lot to price⟩ part.",
-     "to": "sd-revenue"
+     "to": "sd-revenue",
+     "stars": 0
     }
    ]
   },
@@ -5333,17 +5713,20 @@
     {
      "label": "Price discrimination (a different price in each)",
      "cue": "\"can price discriminate\"",
-     "to": "mono-pd"
+     "to": "mono-pd",
+     "stars": 3
     },
     {
      "label": "One price for both markets",
      "cue": "\"not able to price discriminate\"",
-     "to": "mono-uniform"
+     "to": "mono-uniform",
+     "stars": 2
     },
     {
      "label": "Groups with a fixed WTP",
      "cue": "\"10 students pay $10, 20 seniors pay $5\": one price vs group prices.",
-     "to": "mono-groups"
+     "to": "mono-groups",
+     "stars": 0
     }
    ]
   },
@@ -5356,22 +5739,26 @@
     {
      "label": "A price cap",
      "cue": "\"cannot charge more than …\"",
-     "to": "mono-cap"
+     "to": "mono-cap",
+     "stars": 1
     },
     {
      "label": "A tax",
      "cue": "\"tax of … per unit\"",
-     "to": "mono-tax"
+     "to": "mono-tax",
+     "stars": 1
     },
     {
      "label": "A subsidy",
      "cue": "\"subsidize the monopolist… as much as a perfectly competitive market\"",
-     "to": "mono-subsidy"
+     "to": "mono-subsidy",
+     "stars": 1
     },
     {
      "label": "Regulate a natural monopoly",
      "cue": "A huge fixed cost: compare no rule, price = MC ⟨= marginal cost⟩ and price = AC ⟨= average cost⟩.",
-     "to": "mono-natural"
+     "to": "mono-natural",
+     "stars": 0
     }
    ]
   },
@@ -5384,27 +5771,32 @@
     {
      "label": "New prices and quantity",
      "cue": "\"quantity, the price consumers pay and producers pocket\"",
-     "to": "sd-tax"
+     "to": "sd-tax",
+     "stars": 4
     },
     {
      "label": "CS lost / deadweight loss",
      "cue": "\"how much consumer surplus ⟨= what buyers would pay minus what they pay⟩ is lost\" · \"DWL\"",
-     "to": "sd-welfare"
+     "to": "sd-welfare",
+     "stars": 4
     },
     {
      "label": "Who pays the tax?",
      "cue": "\"what % is paid by consumers\" · \"which consumers pay the larger share\"",
-     "to": "mkt-taxwho"
+     "to": "mkt-taxwho",
+     "stars": 2
     },
     {
      "label": "Which market should be taxed?",
      "cue": "two markets · \"maximise revenue\" · \"smallest loss\"",
-     "to": "sd-whichmarket"
+     "to": "sd-whichmarket",
+     "stars": 1
     },
     {
      "label": "A percentage (ad valorem) tax",
      "cue": "A tax as a % of the price (VAT): p_s = (1 − α)·p_b.",
-     "to": "sd-advalorem"
+     "to": "sd-advalorem",
+     "stars": 0
     }
    ]
   },
@@ -5417,12 +5809,14 @@
     {
      "label": "With numbers (%)",
      "cue": "\"what percentage of the tax is paid by consumers\"",
-     "to": "sd-share"
+     "to": "sd-share",
+     "stars": 2
     },
     {
      "label": "In words (assumptions)",
      "cue": "tax on consumers in A vs producers in B · \"state the assumptions ⟨= what the model takes as true⟩\"",
-     "to": "sd-incidence"
+     "to": "sd-incidence",
+     "stars": 1
     }
    ]
   },
@@ -5435,22 +5829,26 @@
     {
      "label": "Ultimatum game",
      "cue": "proposer / receiver split 100 dkk",
-     "to": "d-ultimatum"
+     "to": "d-ultimatum",
+     "stars": 2
     },
     {
      "label": "Public goods game",
      "cue": "put money in a group pot · contributions fall",
-     "to": "d-public"
+     "to": "d-public",
+     "stars": 2
     },
     {
      "label": "A market game",
      "cue": "trading pit (buyers & sellers) · cab drivers entering",
-     "to": "disc-market"
+     "to": "disc-market",
+     "stars": 2
     },
     {
      "label": "Prisoner's dilemma over rounds",
      "cue": "\"played 4 rounds with a fixed partner\"",
-     "to": "g-repeated"
+     "to": "g-repeated",
+     "stars": 2
     }
    ]
   },
@@ -5463,12 +5861,14 @@
     {
      "label": "Trading pit",
      "cue": "buyers and sellers with secret max / min prices",
-     "to": "d-pit"
+     "to": "d-pit",
+     "stars": 2
     },
     {
      "label": "Cab drivers / entry",
      "cue": "rounds where players choose to enter",
-     "to": "d-entry"
+     "to": "d-entry",
+     "stars": 1
     }
    ]
   },
@@ -5481,32 +5881,38 @@
     {
      "label": "Opportunity cost & MB = MC (Lecture 1)",
      "cue": "Time is money; keep going while marginal benefit ⟨= extra benefit from one more unit⟩ ≥ marginal cost ⟨= extra cost of one more unit⟩.",
-     "to": "l1-oc"
+     "to": "l1-oc",
+     "stars": 0
     },
     {
      "label": "Elasticity",
      "cue": "\"which parent faces a higher cost\" · sin taxes · habits",
-     "to": "d-elast"
+     "to": "d-elast",
+     "stars": 1
     },
     {
      "label": "Externalities",
      "cue": "\"effect on price and quantity\" · \"tools\"",
-     "to": "ext-words"
+     "to": "ext-words",
+     "stars": 1
     },
     {
      "label": "Perfect competition assumptions",
      "cue": "\"state the assumptions ⟨= what the model takes as true⟩\" · \"which assumption to relax ⟨= say it no longer holds, and see what changes⟩\"",
-     "to": "d-assumptions"
+     "to": "d-assumptions",
+     "stars": 2
     },
     {
      "label": "Pros & cons",
      "cue": "\"two arguments in favor and two against\"",
-     "to": "d-proscons"
+     "to": "d-proscons",
+     "stars": 1
     },
     {
      "label": "Limits of the rational model",
      "cue": "Mistakes, fairness, limited thinking — and why models are still useful.",
-     "to": "d-behav"
+     "to": "d-behav",
+     "stars": 0
     }
    ]
   },
@@ -5519,37 +5925,44 @@
     {
      "label": "Equilibrium and shifts",
      "cue": "Where demand meets supply, what a shock does, or adding two groups of buyers.",
-     "to": "sd-eqgroup"
+     "to": "sd-eqgroup",
+     "stars": 4
     },
     {
      "label": "Consumer & producer surplus (no policy)",
      "cue": "CS ⟨= consumer surplus⟩, PS ⟨= producer surplus⟩ and total welfare ⟨= total surplus, CS + PS⟩ at the free-market equilibrium ⟨= where nobody wants to change⟩, also from step tables.",
-     "to": "sd-surplus"
+     "to": "sd-surplus",
+     "stars": 3
     },
     {
      "label": "Elasticity",
      "cue": "Own-price, cross-price or income elasticity ⟨= % change in quantity when price changes 1%⟩, and what it means for revenue.",
-     "to": "sd-elgroup"
+     "to": "sd-elgroup",
+     "stars": 4
     },
     {
      "label": "A tax",
      "cue": "A per-unit tax τ or t: new prices, quantity, revenue, CS lost, DWL ⟨= deadweight loss⟩, who pays.",
-     "to": "mkt-tax"
+     "to": "mkt-tax",
+     "stars": 4
     },
     {
      "label": "A subsidy",
      "cue": "The government pays s per unit: buyers pay less, sellers get more.",
-     "to": "sd-subsidy"
+     "to": "sd-subsidy",
+     "stars": 1
     },
     {
      "label": "A price limit or a quota",
      "cue": "Maximum price, minimum price (e.g. minimum wage), or a cap on quantity.",
-     "to": "sd-limits"
+     "to": "sd-limits",
+     "stars": 0
     },
     {
      "label": "Explain in words & assumptions",
      "cue": "Definitions, who really pays a tax (and the assumptions ⟨= what the model takes as true⟩ behind it), elasticity intuition.",
-     "to": "sd-words"
+     "to": "sd-words",
+     "stars": 2
     }
    ]
   },
@@ -5561,33 +5974,39 @@
    "options": [
     {
      "label": "Find the equilibria",
-     "cue": "Pure or mixed Nash equilibrium ⟨= nobody gains by changing their own choice⟩ ⟨= where nobody wants to change⟩, or the best reply ⟨= the best move given what the other does⟩ to a given mix.",
-     "to": "game-eqs"
+     "cue": "Pure or mixed Nash equilibrium ⟨= nobody gains by changing their own choice⟩, or the best reply ⟨= the best move given what the other does⟩ to a given mix.",
+     "to": "game-eqs",
+     "stars": 5
     },
     {
      "label": "Dominated strategies",
      "cue": "Cross out what is always worse; dominant strategies; prisoner's dilemma and the other classic games.",
-     "to": "game-dom"
+     "to": "game-dom",
+     "stars": 3
     },
     {
      "label": "Change the game",
      "cue": "Payoffs rewritten as total surplus, transfers or promises.",
-     "to": "g-change"
+     "to": "g-change",
+     "stars": 2
     },
     {
      "label": "Timing: someone moves first, or play repeats",
      "cue": "A game tree solved from the end, or the same game over several rounds.",
-     "to": "game-time"
+     "to": "game-time",
+     "stars": 2
     },
     {
      "label": "Auctions",
      "cue": "English, Dutch, first-price, second-price: who wins and what to bid.",
-     "to": "g-auction"
+     "to": "g-auction",
+     "stars": 0
     },
     {
      "label": "Explain in words & assumptions",
      "cue": "Definitions, ultimatum game, repeated games, location game.",
-     "to": "game-words"
+     "to": "game-words",
+     "stars": 2
     }
    ]
   },
@@ -5697,7 +6116,12 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Split the effect of p_x rising from 1 to 2 into substitution and income effects.**\n\n1. Old optimum (p_x = 1): x_old = 0.5·100 / 1 = 50, y_old = 50, U_old = √(50·50) = 50.\n2. New optimum (p_x = 2): x_new = 0.5·100 / 2 = 25.\n3. Compensated point (new prices, old utility): MRS = y/x = p_x'/p_y = 2, so y = 2x.\n4. Put it into U = U_old: √(x·2x) = 50 → x·√2 = 50 → x_comp ≈ 35.36.\n5. Substitution effect = x_comp − x_old = 35.36 − 50 = −14.64.\n6. Income effect = x_new − x_comp = 25 − 35.36 = −10.36.\n7. Check: total = −14.64 + (−10.36) = −25 = 25 − 50 ✓\n\n**Answer:** SE = −14.64, IE = −10.36, total = −25. Both effects are negative (same sign), so x is a normal good ⟨= you buy more when richer⟩."
+   "write": "**Split the effect of p_x rising from 1 to 2 into substitution and income effects.**\n\n1. Old optimum (p_x = 1): x_old = 0.5·100 / 1 = 50, y_old = 50, U_old = √(50·50) = 50.\n2. New optimum (p_x = 2): x_new = 0.5·100 / 2 = 25.\n3. Compensated point (new prices, old utility): MRS = y/x = p_x'/p_y = 2, so y = 2x.\n4. Put it into U = U_old: √(x·2x) = 50 → x·√2 = 50 → x_comp ≈ 35.36.\n5. Substitution effect = x_comp − x_old = 35.36 − 50 = −14.64.\n6. Income effect = x_new − x_comp = 25 − 35.36 = −10.36.\n7. Check: total = −14.64 + (−10.36) = −25 = 25 − 50 ✓\n\n**Answer:** SE = −14.64, IE = −10.36, total = −25. Both effects are negative (same sign), so x is a normal good ⟨= you buy more when richer⟩.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "cc-goodtype": {
    "type": "recipe",
@@ -5756,7 +6180,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Are instant noodles a normal or an inferior good?**\n\n1. Percent change in income: %ΔI = ΔI / I = 20 / 100 = +20%.\n2. Percent change in quantity: %ΔQ = ΔQ / Q = −1 / 10 = −10%.\n3. Income elasticity: ε_I = %ΔQ / %ΔI = −10% / 20% = −0.5.\n\n**Answer:** ε_I = −0.5 < 0: income goes up but quantity goes down, so instant noodles are an inferior good."
+   "write": "**Are instant noodles a normal or an inferior good?**\n\n1. Percent change in income: %ΔI = ΔI / I = 20 / 100 = +20%.\n2. Percent change in quantity: %ΔQ = ΔQ / Q = −1 / 10 = −10%.\n3. Income elasticity: ε_I = %ΔQ / %ΔI = −10% / 20% = −0.5.\n\n**Answer:** ε_I = −0.5 < 0: income goes up but quantity goes down, so instant noodles are an inferior good.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "cc-labor": {
    "type": "recipe",
@@ -5838,7 +6267,12 @@
    ],
    "fig": "l5-is-labor.png",
    "figCaption": "A wage rise split into a substitution effect (work more) and an income effect (work less).",
-   "write": "**How do leisure and work hours change when the wage rises from 10 to 20?**\n\n1. Leisure N is a good with price w. Budget: C + w·N = w·T + V.\n2. At w = 10: full income = 10·24 + 60 = 300.\n3. Cobb-Douglas shortcut: N* = [b/(a+b)]·full income / w = 0.5·300 / 10 = 15, so H* = 24 − 15 = 9 hours of work.\n4. At w = 20: full income = 20·24 + 60 = 540.\n5. N* = 0.5·540 / 20 = 13.5, so H* = 24 − 13.5 = 10.5 hours of work.\n\n**Answer:** Work rises from 9 to 10.5 hours. A higher wage makes leisure more expensive (substitution effect: work more) but also makes the person richer (income effect: work less). Here the substitution effect wins."
+   "write": "**How do leisure and work hours change when the wage rises from 10 to 20?**\n\n1. Leisure N is a good with price w. Budget: C + w·N = w·T + V.\n2. At w = 10: full income = 10·24 + 60 = 300.\n3. Cobb-Douglas shortcut: N* = [b/(a+b)]·full income / w = 0.5·300 / 10 = 15, so H* = 24 − 15 = 9 hours of work.\n4. At w = 20: full income = 20·24 + 60 = 540.\n5. N* = 0.5·540 / 20 = 13.5, so H* = 24 − 13.5 = 10.5 hours of work.\n\n**Answer:** Work rises from 9 to 10.5 hours. A higher wage makes leisure more expensive (substitution effect: work more) but also makes the person richer (income effect: work less). Here the substitution effect wins.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "cc-lagrange": {
    "type": "recipe",
@@ -5879,7 +6313,7 @@
      ]
     },
     {
-     "t": "λ = MU_x / p_x = **marginal utility ⟨= how happy a choice makes you⟩ ⟨= extra happiness from one more unit⟩ of one more euro** of income.",
+     "t": "λ = MU_x / p_x = **marginal utility ⟨= extra happiness from one more unit⟩ of one more euro** of income.",
      "m": [
       "λ = MU_x / p_x"
      ]
@@ -5918,7 +6352,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find x* and y* with the Lagrangian and interpret λ.**\n\n1. Set up the Lagrangian: 𝓛 = xy + λ(120 − 4x − 2y).\n2. First-order conditions: ∂𝓛/∂x = y − 4λ = 0, ∂𝓛/∂y = x − 2λ = 0, ∂𝓛/∂λ = 120 − 4x − 2y = 0.\n3. Divide the first two: y / x = 4 / 2, so y = 2x (this is MRS = p_x/p_y).\n4. Put it into the budget: 4x + 2·2x = 120 → 8x = 120 → x* = 15, y* = 30.\n5. λ = MU_x / p_x = y / 4 = 30 / 4 = 7.5.\n\n**Answer:** x* = 15, y* = 30, λ = 7.5. One more euro of budget adds about 7.5 units of utility."
+   "write": "**Find x* and y* with the Lagrangian and interpret λ.**\n\n1. Set up the Lagrangian: 𝓛 = xy + λ(120 − 4x − 2y).\n2. First-order conditions: ∂𝓛/∂x = y − 4λ = 0, ∂𝓛/∂y = x − 2λ = 0, ∂𝓛/∂λ = 120 − 4x − 2y = 0.\n3. Divide the first two: y / x = 4 / 2, so y = 2x (this is MRS = p_x/p_y).\n4. Put it into the budget: 4x + 2·2x = 120 → 8x = 120 → x* = 15, y* = 30.\n5. λ = MU_x / p_x = y / 4 = 30 / 4 = 7.5.\n\n**Answer:** x* = 15, y* = 30, λ = 7.5. One more euro of budget adds about 7.5 units of utility ⟨= how happy a choice makes you⟩.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "cc-expmin": {
    "type": "recipe",
@@ -5975,7 +6414,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the cheapest bundle that gives Ū = 20, and its cost.**\n\n1. Tangency: MRS = y/x = p_x/p_y = 4, so y = 4x.\n2. Use the utility level as the constraint: √(x·4x) = 20 → 2x = 20 → x = 10, y = 40.\n3. Cost of this bundle: E = p_x·x + p_y·y = 4·10 + 1·40 = 80.\n\n**Answer:** x = 10, y = 40. The minimum spending needed to reach U = 20 is E = 80."
+   "write": "**Find the cheapest bundle that gives Ū = 20, and its cost.**\n\n1. Tangency: MRS = y/x = p_x/p_y = 4, so y = 4x.\n2. Use the utility level as the constraint: √(x·4x) = 20 → 2x = 20 → x = 10, y = 40.\n3. Cost of this bundle: E = p_x·x + p_y·y = 4·10 + 1·40 = 80.\n\n**Answer:** x = 10, y = 40. The minimum spending needed to reach U = 20 is E = 80.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "sd-shift": {
    "type": "recipe",
@@ -6044,7 +6488,12 @@
    "next": [],
    "fig": "l2-shift-demand-eq.png",
    "figCaption": null,
-   "write": "**Income rises from 200 to 300. Which curve moves, and what is the new equilibrium?**\n\n1. Income changes buyers' plans, so demand shifts (supply stays).\n2. Old demand (Y = 200): Q_D = 60 − 2p + 20 = 80 − 2p.\n3. Old equilibrium: 80 − 2p = 3p − 10, so p = 18 and Q = 44.\n4. New demand (Y = 300): Q_D = 60 − 2p + 30 = 90 − 2p. Demand shifts right.\n5. New equilibrium: 90 − 2p = 3p − 10, so p = 20 and Q = 50.\n\n**Answer:** Demand shifts out. Price rises from 18 to 20 and quantity from 44 to 50. Demand rises with income, so it is a normal good ⟨= you buy more when richer⟩."
+   "write": "**Income rises from 200 to 300. Which curve moves, and what is the new equilibrium?**\n\n1. Income changes buyers' plans, so demand shifts (supply stays).\n2. Old demand (Y = 200): Q_D = 60 − 2p + 20 = 80 − 2p.\n3. Old equilibrium: 80 − 2p = 3p − 10, so p = 18 and Q = 44.\n4. New demand (Y = 300): Q_D = 60 − 2p + 30 = 90 − 2p. Demand shifts right.\n5. New equilibrium: 90 − 2p = 3p − 10, so p = 20 and Q = 50.\n\n**Answer:** Demand shifts out. Price rises from 18 to 20 and quantity from 44 to 50. Demand rises with income, so it is a normal good ⟨= you buy more when richer⟩.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "sd-otherelast": {
    "type": "recipe",
@@ -6119,7 +6568,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the cross-price and income elasticity of good A, and say what they mean.**\n\n1. Quantity at the point: Q_A = 100 − 20 + 10 + 50 = 140.\n2. Cross-price elasticity: ε_cross = (ΔQ_A/Δp_B)·p_B/Q_A = 0.5·20/140 ≈ 0.07.\n3. ε_cross > 0, so A and B are substitutes (but only weakly).\n4. Income elasticity: ε_I = (ΔQ/ΔI)·I/Q = 0.1·500/140 ≈ 0.36.\n5. 0 < ε_I < 1, so A is a normal good ⟨= you buy more when richer⟩ and a necessity.\n\n**Answer:** ε_cross ≈ 0.07 (weak substitutes) and ε_I ≈ 0.36 (normal good, necessity)."
+   "write": "**Find the cross-price and income elasticity of good A, and say what they mean.**\n\n1. Quantity at the point: Q_A = 100 − 20 + 10 + 50 = 140.\n2. Cross-price elasticity: ε_cross = (ΔQ_A/Δp_B)·p_B/Q_A = 0.5·20/140 ≈ 0.07.\n3. ε_cross > 0, so A and B are substitutes (but only weakly).\n4. Income elasticity: ε_I = (ΔQ/ΔI)·I/Q = 0.1·500/140 ≈ 0.36.\n5. 0 < ε_I < 1, so A is a normal good ⟨= you buy more when richer⟩ and a necessity.\n\n**Answer:** ε_cross ≈ 0.07 (weak substitutes) and ε_I ≈ 0.36 (normal good, necessity).",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "sd-revenue": {
    "type": "recipe",
@@ -6179,7 +6633,12 @@
    "next": [],
    "fig": "l10-mr-elasticity.png",
    "figCaption": null,
-   "write": "**Should the firm raise the price from 30? Where is revenue highest?**\n\n1. Quantity at p = 30: 30 = 100 − 2Q, so Q = 35.\n2. Write demand as Q = …: ΔQ/ΔP = −½.\n3. Elasticity: ε = −½·30/35 ≈ −0.43. |ε| < 1, so demand is inelastic.\n4. Inelastic demand: a higher price raises revenue.\n5. Revenue is highest where MR = 0: MR = 100 − 4Q = 0, so Q = 25 and p = 50.\n6. Maximum revenue: R = 50·25 = 1250.\n\n**Answer:** Yes, raise the price, because demand is inelastic at p = 30. Revenue is highest at p = 50 (R = 1250), where |ε| = 1."
+   "write": "**Should the firm raise the price from 30? Where is revenue highest?**\n\n1. Quantity at p = 30: 30 = 100 − 2Q, so Q = 35.\n2. Write demand as Q = …: ΔQ/ΔP = −½.\n3. Elasticity: ε = −½·30/35 ≈ −0.43. |ε| < 1, so demand is inelastic.\n4. Inelastic demand: a higher price raises revenue.\n5. Revenue is highest where MR = 0: MR = 100 − 4Q = 0, so Q = 25 and p = 50.\n6. Maximum revenue: R = 50·25 = 1250.\n\n**Answer:** Yes, raise the price, because demand is inelastic at p = 30. Revenue is highest at p = 50 (R = 1250), where |ε| = 1.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "sd-quota": {
    "type": "recipe",
@@ -6249,7 +6708,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the prices, quota rent and DWL with a quota of 30.**\n\n1. Free market: 100 − Q = 20 + Q, so Q* = 40 and p* = 60.\n2. With the quota, Q = 30.\n3. Buyers pay p_b = 100 − 30 = 70. Sellers' cost is p_s = 20 + 30 = 50.\n4. Quota rent = (p_b − p_s)·Q = 20·30 = 600. It goes to the licence holders.\n5. DWL = ½·(p_b − p_s)·(Q* − Q) = ½·20·10 = 100.\n6. CS falls from 800 to 450.\n\n**Answer:** Q = 30, buyers pay 70, sellers' cost is 50, quota rent = 600 and DWL = 100."
+   "write": "**Find the prices, quota rent and DWL with a quota of 30.**\n\n1. Free market: 100 − Q = 20 + Q, so Q* = 40 and p* = 60.\n2. With the quota, Q = 30.\n3. Buyers pay p_b = 100 − 30 = 70. Sellers' cost is p_s = 20 + 30 = 50.\n4. Quota rent = (p_b − p_s)·Q = 20·30 = 600. It goes to the licence holders.\n5. DWL = ½·(p_b − p_s)·(Q* − Q) = ½·20·10 = 100.\n6. CS falls from 800 to 450.\n\n**Answer:** Q = 30, buyers pay 70, sellers' cost is 50, quota rent = 600 and DWL = 100.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "pc-mp": {
    "type": "recipe",
@@ -6315,7 +6779,12 @@
    "next": [],
    "fig": "l6-marginal-product.png",
    "figCaption": null,
-   "write": "**Find MP_L at L = 4 and L = 9. Are there diminishing returns?**\n\n1. Put K = 9 into the function: Q = 4·√(9L) = 12·√L.\n2. MP_L is the derivative w.r.t. L: MP_L = 6/√L.\n3. At L = 4: MP_L = 6/2 = 3.\n4. At L = 9: MP_L = 6/3 = 2.\n5. MP_L falls as L rises.\n\n**Answer:** MP_L goes from 3 to 2, so there are diminishing marginal returns to labour. Output still rises, but each extra worker adds less."
+   "write": "**Find MP_L at L = 4 and L = 9. Are there diminishing returns?**\n\n1. Put K = 9 into the function: Q = 4·√(9L) = 12·√L.\n2. MP_L is the derivative w.r.t. L: MP_L = 6/√L.\n3. At L = 4: MP_L = 6/2 = 3.\n4. At L = 9: MP_L = 6/3 = 2.\n5. MP_L falls as L rises.\n\n**Answer:** MP_L goes from 3 to 2, so there are diminishing marginal returns to labour. Output still rises, but each extra worker adds less.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "pc-lrsupply": {
    "type": "recipe",
@@ -6362,7 +6831,12 @@
    "next": [],
    "fig": "l7-lr-supply.png",
    "figCaption": null,
-   "write": "**Find the demand elasticity one soybean farm faces. Why is it a price taker ⟨= too small to change the price, takes it as given⟩?**\n\n1. Formula: ε_A = n·ε − (n − 1)·η.\n2. Put in n = 78, ε = −1.1, η = 3.1.\n3. ε_A = 78·(−1.1) − 77·3.1 = −85.8 − 238.7 ≈ −324.5.\n4. This is very large in size, so the farm's demand curve is almost flat.\n5. If the farm raises its price even a little, it loses almost all its buyers.\n\n**Answer:** ε_A ≈ −324.5. One farm faces an almost flat demand, so it is a price taker."
+   "write": "**Find the demand elasticity one soybean farm faces. Why is it a price taker ⟨= too small to change the price, takes it as given⟩?**\n\n1. Formula: ε_A = n·ε − (n − 1)·η.\n2. Put in n = 78, ε = −1.1, η = 3.1.\n3. ε_A = 78·(−1.1) − 77·3.1 = −85.8 − 238.7 ≈ −324.5.\n4. This is very large in size, so the farm's demand curve is almost flat.\n5. If the farm raises its price even a little, it loses almost all its buyers.\n\n**Answer:** ε_A ≈ −324.5. One farm faces an almost flat demand, so it is a price taker.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "l1-oc": {
    "type": "recipe",
@@ -6434,7 +6908,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Should you drive or fly to Berlin? Use opportunity cost.**\n\n1. Flying costs more money: 1,930 − 1,280 = 650 DKK extra.\n2. Flying saves time: 14 − 3 = 11 hours. Value of that time = hours × wage = 11 × 118 = 1,298 DKK.\n3. Full cost of driving vs flying: you save 650 DKK in money but lose 1,298 DKK in time: 650 − 1,298 = −648.\n\n**Answer:** Driving is 648 DKK worse once time is counted, so you should fly."
+   "write": "**Should you drive or fly to Berlin? Use opportunity cost.**\n\n1. Flying costs more money: 1,930 − 1,280 = 650 DKK extra.\n2. Flying saves time: 14 − 3 = 11 hours. Value of that time = hours × wage = 11 × 118 = 1,298 DKK.\n3. Full cost of driving vs flying: you save 650 DKK in money but lose 1,298 DKK in time: 650 − 1,298 = −648.\n\n**Answer:** Driving is 648 DKK worse once time is counted, so you should fly.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "mono-perfectpd": {
    "type": "recipe",
@@ -6516,7 +6995,12 @@
    "next": [],
    "fig": "l11-price-discrimination.png",
    "figCaption": null,
-   "write": "**Find Q, CS, PS and DWL with perfect price discrimination (p = 100 − Q, MC = 10).**\n\n1. Every unit is sold at the buyer's WTP, so the demand curve becomes the MR curve.\n2. The firm sells until demand = MC: 100 − Q = 10 → Q = 90 (the competitive Q).\n3. CS = 0: the firm takes all the surplus.\n4. PS = ½·(top − MC)·Q = ½·90·90 = 4050.\n5. DWL = 0, because the efficient Q is sold.\n6. Compare with one price: Q = 45, CS = 1012.5, PS = 2025, DWL = 1012.5.\n\n**Answer:** Q = 90, CS = 0, PS = 4050, DWL = 0. Efficient, but consumers get nothing."
+   "write": "**Find Q, CS, PS and DWL with perfect price discrimination (p = 100 − Q, MC = 10).**\n\n1. Every unit is sold at the buyer's WTP, so the demand curve becomes the MR curve.\n2. The firm sells until demand = MC: 100 − Q = 10 → Q = 90 (the competitive Q).\n3. CS = 0: the firm takes all the surplus.\n4. PS = ½·(top − MC)·Q = ½·90·90 = 4050.\n5. DWL = 0, because the efficient Q is sold.\n6. Compare with one price: Q = 45, CS = 1012.5, PS = 2025, DWL = 1012.5.\n\n**Answer:** Q = 90, CS = 0, PS = 4050, DWL = 0. Efficient, but consumers get nothing.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "mono-twopart": {
    "type": "recipe",
@@ -6578,7 +7062,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the best fee and unit price, and the profit (100 identical customers, p = 20 − q, MC = 4).**\n\n1. Set the unit price = MC = 4. Each buyer then buys q = 20 − 4 = 16.\n2. Fee = each buyer's whole CS: fee = ½·(top − MC)·q = ½·16·16 = 128.\n3. Profit = number of buyers × fee (unit sales only cover MC): π = 100·128 = 12,800.\n4. Compare with one price: MR = MC → 20 − 2q = 4 → q = 8, p = 12 → π = 100·8·8 = 6,400.\n\n**Answer:** Unit price 4, fee 128, profit 12,800. That is double the one-price profit."
+   "write": "**Find the best fee and unit price, and the profit (100 identical customers, p = 20 − q, MC = 4).**\n\n1. Set the unit price = MC = 4. Each buyer then buys q = 20 − 4 = 16.\n2. Fee = each buyer's whole CS: fee = ½·(top − MC)·q = ½·16·16 = 128.\n3. Profit = number of buyers × fee (unit sales only cover MC): π = 100·128 = 12,800.\n4. Compare with one price: MR = MC → 20 − 2q = 4 → q = 8, p = 12 → π = 100·8·8 = 6,400.\n\n**Answer:** Unit price 4, fee 128, profit 12,800. That is double the one-price profit.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "mono-bundle": {
    "type": "recipe",
@@ -6635,7 +7124,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Compare revenue from selling Word and Excel separately vs as a bundle.**\n\n1. Separately, try each WTP as the price. Word at 90: both buy → 180.\n2. Excel at 50: both buy → 100. Total separately = 280.\n3. Bundle: total WTP is John 170, Maria 160.\n4. Bundle price = the lowest total, 160, so both buy: 160·2 = 320.\n5. WTPs are negatively correlated (John values Word more, Maria values Excel more), so bundling wins.\n\n**Answer:** The bundle earns 320 > 280, so the firm should bundle."
+   "write": "**Compare revenue from selling Word and Excel separately vs as a bundle.**\n\n1. Separately, try each WTP as the price. Word at 90: both buy → 180.\n2. Excel at 50: both buy → 100. Total separately = 280.\n3. Bundle: total WTP is John 170, Maria 160.\n4. Bundle price = the lowest total, 160, so both buy: 160·2 = 320.\n5. WTPs are negatively correlated (John values Word more, Maria values Excel more), so bundling wins.\n\n**Answer:** The bundle earns 320 > 280, so the firm should bundle.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "mono-second": {
    "type": "recipe",
@@ -6688,7 +7182,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**A firm can price discriminate only if:**\n\n1. It has **market power** (it can set its own price).\n2. It can **tell buyers apart** — identify groups or how much each values the good.\n3. Buyers **can't resell** the good (no arbitrage) — otherwise low-price buyers resell to high-price buyers.\n\n**Why it pays:** it captures consumer surplus ⟨= what buyers would pay minus what they pay⟩ from high-WTP buyers and still sells to price-sensitive buyers who wouldn't buy at one high price."
+   "write": "**A firm can price discriminate only if:**\n\n1. It has **market power** (it can set its own price).\n2. It can **tell buyers apart** — identify groups or how much each values the good.\n3. Buyers **can't resell** the good (no arbitrage) — otherwise low-price buyers resell to high-price buyers.\n\n**Why it pays:** it captures consumer surplus ⟨= what buyers would pay minus what they pay⟩ from high-WTP buyers and still sells to price-sensitive buyers who wouldn't buy at one high price.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "mono-natural": {
    "type": "recipe",
@@ -6755,7 +7254,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find Q, P and profit with no rule, with P = MC and with P = AC, and show it is a natural monopoly.**\n\n1. No rule, MR = MC: 100 − 2Q = 10 → Q = 45, p = 55, π = 2475 − 450 − 500 = 1525.\n2. P = MC: 100 − Q = 10 → Q = 90, p = 10, π = −500 (the firm loses its fixed cost).\n3. P = AC: 100 − Q = 10 + 500/Q → Q² − 90Q + 500 = 0. Take the larger Q: Q ≈ 84.05, p ≈ 15.95, π = 0.\n4. Natural monopoly: C(90) = 500 + 900 = 1400 < 2·C(45) = 2·(500 + 450) = 1900. One firm is cheaper than two.\n\n**Answer:** Unregulated: Q = 45, p = 55. P = MC loses 500. P = AC gives Q ≈ 84, p ≈ 16 and zero profit."
+   "write": "**Find Q, P and profit with no rule, with P = MC and with P = AC, and show it is a natural monopoly.**\n\n1. No rule, MR = MC: 100 − 2Q = 10 → Q = 45, p = 55, π = 2475 − 450 − 500 = 1525.\n2. P = MC: 100 − Q = 10 → Q = 90, p = 10, π = −500 (the firm loses its fixed cost).\n3. P = AC: 100 − Q = 10 + 500/Q → Q² − 90Q + 500 = 0. Take the larger Q: Q ≈ 84.05, p ≈ 15.95, π = 0.\n4. Natural monopoly: C(90) = 500 + 900 = 1400 < 2·C(45) = 2·(500 + 450) = 1900. One firm is cheaper than two.\n\n**Answer:** Unregulated: Q = 45, p = 55. P = MC loses 500. P = AC gives Q ≈ 84, p ≈ 16 and zero profit.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "g-classic": {
    "type": "recipe",
@@ -6827,7 +7331,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Name the game and find its equilibrium.**\n\n1. Row player: Defect is best in both columns (4 > 3 and 2 > 1), so Defect is dominant.\n2. Column player: Defect is best in both rows (4 > 3 and 2 > 1), so Defect is dominant.\n3. Both play their dominant strategy: NE = (Defect, Defect) = (2, 2).\n4. But (Cooperate, Cooperate) = (3, 3) would be better for both.\n\n**Answer:** This is a prisoner's dilemma. The only NE is (Defect, Defect), even though both would be better off cooperating."
+   "write": "**Name the game and find its equilibrium.**\n\n1. Row player: Defect is best in both columns (4 > 3 and 2 > 1), so Defect is dominant.\n2. Column player: Defect is best in both rows (4 > 3 and 2 > 1), so Defect is dominant.\n3. Both play their dominant strategy: NE = (Defect, Defect) = (2, 2).\n4. But (Cooperate, Cooperate) = (3, 3) would be better for both.\n\n**Answer:** This is a prisoner's dilemma. The only NE is (Defect, Defect), even though both would be better off cooperating.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "g-auction": {
    "type": "recipe",
@@ -6896,7 +7405,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Second-price auction with values A 50, B 70, C 90: who wins, what do they pay, and what do they gain?**\n\n1. In a second-price auction, bidding your true value is best, so bids = values.\n2. The highest bid wins: C (90).\n3. The winner pays the 2nd-highest bid: 70.\n4. Gain = value − price paid = 90 − 70 = 20.\n5. Why bid the truth: overbidding can make you pay more than it is worth; underbidding can lose a win you would profit from.\n\n**Answer:** C wins, pays 70 and gains 20."
+   "write": "**Second-price auction with values A 50, B 70, C 90: who wins, what do they pay, and what do they gain?**\n\n1. In a second-price auction, bidding your true value is best, so bids = values.\n2. The highest bid wins: C (90).\n3. The winner pays the 2nd-highest bid: 70.\n4. Gain = value − price paid = 90 − 70 = 20.\n5. Why bid the truth: overbidding can make you pay more than it is worth; underbidding can lose a win you would profit from.\n\n**Answer:** C wins, pays 70 and gains 20.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "d-behav": {
    "type": "recipe",
@@ -6932,7 +7446,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "Real people deviate from the rational model because they (1) make **mistakes** and have limited attention, (2) have **other-regarding preferences** (fairness, reciprocity, inequity aversion), and (3) don't think many steps ahead (limited \"I think that you think…\" reasoning).\n\nStill, \"all models are wrong, some are useful\": the model usually predicts the **direction** of behaviour correctly, and it can be extended (e.g. adding fairness to utility ⟨= how happy a choice makes you⟩) to fit the data better."
+   "write": "Real people deviate from the rational model because they (1) make **mistakes** and have limited attention, (2) have **other-regarding preferences** (fairness, reciprocity, inequity aversion), and (3) don't think many steps ahead (limited \"I think that you think…\" reasoning).\n\nStill, \"all models are wrong, some are useful\": the model usually predicts the **direction** of behaviour correctly, and it can be extended (e.g. adding fairness to utility ⟨= how happy a choice makes you⟩) to fit the data better.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "cc-effects": {
    "type": "choice",
@@ -6943,17 +7462,20 @@
     {
      "label": "Income & substitution effect with numbers",
      "cue": "Old optimum, new optimum, and the compensated ⟨= given just enough money to stay as happy as before⟩ point in between.",
-     "to": "cc-slutsky"
+     "to": "cc-slutsky",
+     "stars": 0
     },
     {
      "label": "Income & substitution effect as a graph",
      "cue": "\"Explain with a graph\": draw the helper budget line ⟨= all bundles that cost exactly your money⟩.",
-     "to": "cc-incsub"
+     "to": "cc-incsub",
+     "stars": 0
     },
     {
      "label": "Normal, inferior or Giffen?",
      "cue": "Classify the good from how quantity reacts to income or price.",
-     "to": "cc-goodtype"
+     "to": "cc-goodtype",
+     "stars": 0
     }
    ]
   },
@@ -6966,17 +7488,20 @@
     {
      "label": "Lagrangian / substitution method",
      "cue": "Solve the optimum step by step and interpret λ.",
-     "to": "cc-lagrange"
+     "to": "cc-lagrange",
+     "stars": 0
     },
     {
      "label": "Cheapest way to reach a utility level",
      "cue": "\"Minimum expenditure\", \"expenditure function\", \"compensated ⟨= given just enough money to stay as happy as before⟩ demand\".",
-     "to": "cc-expmin"
+     "to": "cc-expmin",
+     "stars": 0
     },
     {
      "label": "Preference rules (old exams)",
      "cue": "\"Which property of preferences is violated?\"",
-     "to": "cc-axioms"
+     "to": "cc-axioms",
+     "stars": 0
     }
    ]
   },
@@ -6989,22 +7514,26 @@
     {
      "label": "Equilibrium price and quantity",
      "cue": "Set demand = supply. Watch out for Q = … vs p = … forms.",
-     "to": "sd-eq"
+     "to": "sd-eq",
+     "stars": 4
     },
     {
      "label": "A shock shifts a curve",
      "cue": "Income, costs, weather, technology: which curve moves and where is the new equilibrium ⟨= where nobody wants to change⟩?",
-     "to": "sd-shift"
+     "to": "sd-shift",
+     "stars": 0
     },
     {
      "label": "Two groups → one market demand",
      "cue": "Add two demand curves; it usually has a kink.",
-     "to": "sd-aggregate"
+     "to": "sd-aggregate",
+     "stars": 1
     },
     {
      "label": "Excess demand / supply",
      "cue": "At a price that isn't the equilibrium: shortage ⟨= people want more than is sold⟩ or surplus, and which way the price moves.",
-     "to": "sd-excess"
+     "to": "sd-excess",
+     "stars": 0
     }
    ]
   },
@@ -7017,22 +7546,26 @@
     {
      "label": "Own-price elasticity at a point",
      "cue": "ε = (ΔQ/ΔP)·P/Q for demand or supply.",
-     "to": "sd-elast"
+     "to": "sd-elast",
+     "stars": 4
     },
     {
      "label": "Elasticity from two points",
      "cue": "Price and quantity before and after: use % changes from the starting point.",
-     "to": "sd-twopoint"
+     "to": "sd-twopoint",
+     "stars": 0
     },
     {
      "label": "Cross-price or income elasticity",
      "cue": "Substitutes vs complements, normal vs inferior.",
-     "to": "sd-otherelast"
+     "to": "sd-otherelast",
+     "stars": 0
     },
     {
      "label": "Revenue & elasticity",
      "cue": "Should the price go up? Where is revenue highest (MR = 0)?",
-     "to": "sd-revenue"
+     "to": "sd-revenue",
+     "stars": 0
     }
    ]
   },
@@ -7045,17 +7578,20 @@
     {
      "label": "Price ceiling or floor (incl. minimum wage)",
      "cue": "Shortage ⟨= people want more than is sold⟩ or surplus, CS ⟨= consumer surplus⟩, PS ⟨= producer surplus⟩ and DWL ⟨= deadweight loss⟩.",
-     "to": "sd-ceiling"
+     "to": "sd-ceiling",
+     "stars": 0
     },
     {
      "label": "A quota",
      "cue": "A cap on how many units can be sold: two prices, quota ⟨= a cap on how much can be sold⟩ rent ⟨= extra money for whoever holds the quota⟩, DWL.",
-     "to": "sd-quota"
+     "to": "sd-quota",
+     "stars": 0
     },
     {
      "label": "A limit on the number of firms",
      "cue": "Fewer licences → supply shifts left → higher price and a welfare ⟨= total surplus, CS + PS⟩ loss.",
-     "to": "sd-firmcap"
+     "to": "sd-firmcap",
+     "stars": 0
     }
    ]
   },
@@ -7068,17 +7604,20 @@
     {
      "label": "Price, firm size, number of firms",
      "cue": "Price = min AC ⟨= average cost⟩, profit = 0, n = Q / q.",
-     "to": "pc-lr"
+     "to": "pc-lr",
+     "stars": 4
     },
     {
      "label": "Long-run market supply / price taker",
      "cue": "Flat, rising or falling LR supply; one firm's demand elasticity ⟨= % change in quantity when price changes 1%⟩.",
-     "to": "pc-lrsupply"
+     "to": "pc-lrsupply",
+     "stars": 0
     },
     {
      "label": "Demand shock: short run → long run",
      "cue": "Demand rises: short-run price and profit, then entry until price = min AC.",
-     "to": "pc-shock"
+     "to": "pc-shock",
+     "stars": 0
     }
    ]
   },
@@ -7091,22 +7630,26 @@
     {
      "label": "Perfect (first-degree) price discrimination",
      "cue": "Each unit sold at the buyer's maximum WTP ⟨= willingness to pay⟩.",
-     "to": "mono-perfectpd"
+     "to": "mono-perfectpd",
+     "stars": 0
     },
     {
      "label": "Two-part pricing (fee + price per unit)",
      "cue": "A membership or access fee plus a price per unit.",
-     "to": "mono-twopart"
+     "to": "mono-twopart",
+     "stars": 0
     },
     {
      "label": "Bundling",
      "cue": "Sell two products together or separately?",
-     "to": "mono-bundle"
+     "to": "mono-bundle",
+     "stars": 0
     },
     {
      "label": "Quantity discounts & the 3 conditions",
      "cue": "Second-degree price discrimination ⟨= charging different prices for the same good⟩, and when price discrimination is possible.",
-     "to": "mono-second"
+     "to": "mono-second",
+     "stars": 0
     }
    ]
   },
@@ -7119,22 +7662,26 @@
     {
      "label": "Pure strategies",
      "cue": "Underline best replies ⟨= the best move given what the other does⟩; cells with both underlined.",
-     "to": "g-pure"
+     "to": "g-pure",
+     "stars": 5
     },
     {
      "label": "Mixed strategies",
      "cue": "Each player's mix makes the other indifferent ⟨= both options give the same⟩.",
-     "to": "g-mixed"
+     "to": "g-mixed",
+     "stars": 4
     },
     {
      "label": "Best reply to a given mix",
      "cue": "One player's mix is known (e.g. 50-50).",
-     "to": "g-br"
+     "to": "g-br",
+     "stars": 3
     },
     {
      "label": "Location game (vendors on a beach)",
      "cue": "Where do two sellers stand? Both end up in the middle.",
-     "to": "g-hotelling"
+     "to": "g-hotelling",
+     "stars": 0
     }
    ]
   },
@@ -7147,12 +7694,14 @@
     {
      "label": "Iterated elimination",
      "cue": "Cross out strictly dominated ⟨= always worse than another action⟩ actions again and again.",
-     "to": "g-ide"
+     "to": "g-ide",
+     "stars": 3
     },
     {
      "label": "Dominant strategies & classic games",
      "cue": "Prisoner's dilemma, coordination, chicken.",
-     "to": "g-classic"
+     "to": "g-classic",
+     "stars": 1
     }
    ]
   },
@@ -7165,12 +7714,14 @@
     {
      "label": "Someone moves first (game tree)",
      "cue": "Solve from the end; spot non-credible threats.",
-     "to": "g-sequential"
+     "to": "g-sequential",
+     "stars": 0
     },
     {
      "label": "The same game many times",
      "cue": "Known last round → no cooperation; unknown end → maybe.",
-     "to": "g-repeated"
+     "to": "g-repeated",
+     "stars": 2
     }
    ]
   },
@@ -7244,7 +7795,12 @@
    "next": [],
    "fig": "l4-budget-constraint.png",
    "figCaption": null,
-   "write": "**Find the budget line, its end points and slope, and how it moves.**\n\n1. Budget: p_1·q_1 + p_2·q_2 = Y. Solve for q_2: q_2 = Y/p_2 − (p_1/p_2)·q_1 = 25 − ½·q_1.\n2. End points: all on pizza: Y/p_1 = 50 pizzas. All on burritos: Y/p_2 = 25 burritos.\n3. Slope: MRT = −p_1/p_2 = −½. This is the rate the market lets you trade.\n4. If p_1 → 2: Y/p_1 = 50/2 = 25, so the line turns inward; the 25-burrito end stays.\n5. If instead Y → 100: end points become 100 and 50, so the line shifts out parallel.\n\n**Answer:** q_2 = 25 − ½q_1, MRT = −½. A price rise turns the line in; more income shifts it out parallel."
+   "write": "**Find the budget line, its end points and slope, and how it moves.**\n\n1. Budget: p_1·q_1 + p_2·q_2 = Y. Solve for q_2: q_2 = Y/p_2 − (p_1/p_2)·q_1 = 25 − ½·q_1.\n2. End points: all on pizza: Y/p_1 = 50 pizzas. All on burritos: Y/p_2 = 25 burritos.\n3. Slope: MRT = −p_1/p_2 = −½. This is the rate the market lets you trade.\n4. If p_1 → 2: Y/p_1 = 50/2 = 25, so the line turns inward; the 25-burrito end stays.\n5. If instead Y → 100: end points become 100 and 50, so the line shifts out parallel.\n\n**Answer:** q_2 = 25 − ½q_1, MRT = −½. A price rise turns the line in; more income shifts it out parallel.",
+   "freq": {
+    "recent": 2,
+    "old": 0,
+    "stars": 2
+   }
   },
   "cc-indiff": {
    "type": "recipe",
@@ -7309,7 +7865,12 @@
    "next": [],
    "fig": "l4-indifference-map.png",
    "figCaption": null,
-   "write": "**Derive the indifference curve U = 1 for U = √(q_1·q_2) and check its shape.**\n\n1. Fix U = 1 and solve for q_2: √(q_1q_2) = 1 → q_2 = 1/q_1.\n2. Slope: dq_2/dq_1 = −1/q_1² < 0, so the curve slopes down.\n3. Curvature: d²q_2/dq_1² = 2/q_1³ > 0, so the curve is convex (bowed in).\n4. For U = q_1 + q_2 = 1: q_2 = 1 − q_1. Slope −1, second derivative 0, so it is a straight line (substitutes).\n\n**Answer:** U = √(q_1q_2) gives a downward-sloping, convex curve. U = q_1 + q_2 gives a straight line."
+   "write": "**Derive the indifference curve U = 1 for U = √(q_1·q_2) and check its shape.**\n\n1. Fix U = 1 and solve for q_2: √(q_1q_2) = 1 → q_2 = 1/q_1.\n2. Slope: dq_2/dq_1 = −1/q_1² < 0, so the curve slopes down.\n3. Curvature: d²q_2/dq_1² = 2/q_1³ > 0, so the curve is convex (bowed in).\n4. For U = q_1 + q_2 = 1: q_2 = 1 − q_1. Slope −1, second derivative 0, so it is a straight line (substitutes).\n\n**Answer:** U = √(q_1q_2) gives a downward-sloping, convex curve. U = q_1 + q_2 gives a straight line.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "cc-stamps": {
    "type": "recipe",
@@ -7367,7 +7928,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Is the person worse off with 100 in food stamps than with 100 in cash?**\n\n1. With cash the budget is p_F·F + p_G·G = M + S = 300 + 100 = 400.\n2. (a) U = F^{0.2}·G^{0.8}: cash optimum F = 0.2·400 = 80. This is less than 100, so the stamps bind.\n3. With stamps she is stuck at the kink (F = 100, G = 300). The cash bundle (80, 320) beats the kink.\n4. (b) U = F^{0.5}·G^{0.5}: cash optimum F = 0.5·400 = 200 ≥ 100, so the stamps don't bind and give the same result.\n\n**Answer:** (a) She is worse off with stamps — cash is better. (b) She is indifferent ⟨= both options give the same⟩ between stamps and cash."
+   "write": "**Is the person worse off with 100 in food stamps than with 100 in cash?**\n\n1. With cash the budget is p_F·F + p_G·G = M + S = 300 + 100 = 400.\n2. (a) U = F^{0.2}·G^{0.8}: cash optimum F = 0.2·400 = 80. This is less than 100, so the stamps bind.\n3. With stamps she is stuck at the kink (F = 100, G = 300). The cash bundle (80, 320) beats the kink.\n4. (b) U = F^{0.5}·G^{0.5}: cash optimum F = 0.5·400 = 200 ≥ 100, so the stamps don't bind and give the same result.\n\n**Answer:** (a) She is worse off with stamps — cash is better. (b) She is indifferent ⟨= both options give the same⟩ between stamps and cash.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "sd-excess": {
    "type": "recipe",
@@ -7422,7 +7988,12 @@
    "next": [],
    "fig": "l2-excess-supply.png",
    "figCaption": null,
-   "write": "**Is there excess demand or excess supply at p = 40 and p = 20?**\n\n1. Equilibrium: 100 − 2p = p, so p* = 33.3.\n2. At p = 40: Q_D = 20 and Q_S = 40. Excess supply = 20.\n3. Excess supply means the price falls towards p*.\n4. At p = 20: Q_D = 60 and Q_S = 20. Excess demand = 40.\n5. Excess demand (shortage) means the price rises towards p*.\n\n**Answer:** At 40 there is a surplus of 20 (price falls). At 20 there is a shortage of 40 (price rises)."
+   "write": "**Is there excess demand or excess supply at p = 40 and p = 20?**\n\n1. Equilibrium: 100 − 2p = p, so p* = 33.3.\n2. At p = 40: Q_D = 20 and Q_S = 40. Excess supply = 20.\n3. Excess supply means the price falls towards p*.\n4. At p = 20: Q_D = 60 and Q_S = 20. Excess demand = 40.\n5. Excess demand (shortage) means the price rises towards p*.\n\n**Answer:** At 40 there is a surplus of 20 (price falls). At 20 there is a shortage of 40 (price rises).",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "sd-twopoint": {
    "type": "recipe",
@@ -7479,7 +8050,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the elasticity ⟨= % change in quantity when price changes 1%⟩ for the price changes 1 → 2 and 10 → 14 (q = 100 − 2p).**\n\n1. Use ε = (ΔQ/ΔP)·(P_old/Q_old), with the starting values.\n2. Price 1 → 2: Q goes from 98 to 96.\n3. ε = (−2/1)·(1/98) ≈ −0.02.\n4. Price 10 → 14: Q goes from 80 to 72.\n5. ε = (−8/4)·(10/80) = −0.25.\n\n**Answer:** ε ≈ −0.02 and ε = −0.25. The slope is the same, but elasticity is different, because P/Q changes along the line."
+   "write": "**Find the elasticity ⟨= % change in quantity when price changes 1%⟩ for the price changes 1 → 2 and 10 → 14 (q = 100 − 2p).**\n\n1. Use ε = (ΔQ/ΔP)·(P_old/Q_old), with the starting values.\n2. Price 1 → 2: Q goes from 98 to 96.\n3. ε = (−2/1)·(1/98) ≈ −0.02.\n4. Price 10 → 14: Q goes from 80 to 72.\n5. ε = (−8/4)·(10/80) = −0.25.\n\n**Answer:** ε ≈ −0.02 and ε = −0.25. The slope is the same, but elasticity is different, because P/Q changes along the line.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "sd-advalorem": {
    "type": "recipe",
@@ -7537,7 +8113,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the prices, quantity and tax revenue with a 25% tax on the buyer's price.**\n\n1. The seller keeps 75% of the buyer's price: p_s = (1 − 0.25)·p_b = 0.75·p_b.\n2. Set demand at p_b equal to supply at p_s: 100 − 2p_b = 0.75·p_b.\n3. Solve: p_b ≈ 36.36.\n4. Seller's price: p_s ≈ 27.27. Quantity from supply: Q ≈ 27.27.\n5. Revenue: R = α·p_b·Q ≈ 0.25·36.36·27.27 ≈ 247.9.\n\n**Answer:** Buyers pay 36.36, sellers keep 27.27, Q ≈ 27.27 and tax revenue ≈ 248."
+   "write": "**Find the prices, quantity and tax revenue with a 25% tax on the buyer's price.**\n\n1. The seller keeps 75% of the buyer's price: p_s = (1 − 0.25)·p_b = 0.75·p_b.\n2. Set demand at p_b equal to supply at p_s: 100 − 2p_b = 0.75·p_b.\n3. Solve: p_b ≈ 36.36.\n4. Seller's price: p_s ≈ 27.27. Quantity from supply: Q ≈ 27.27.\n5. Revenue: R = α·p_b·Q ≈ 0.25·36.36·27.27 ≈ 247.9.\n\n**Answer:** Buyers pay 36.36, sellers keep 27.27, Q ≈ 27.27 and tax revenue ≈ 248.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "sd-surplus": {
    "type": "recipe",
@@ -7626,7 +8207,12 @@
    "next": [],
    "fig": "l8-surplus.png",
    "figCaption": null,
-   "write": "**Find CS, PS and total welfare in the free market.**\n\n1. Equilibrium: 20 − Q = 10 + 3Q, so Q* = 2.5 and P* = 17.5.\n2. CS = ½·(top of demand ⟨= price where nobody buys (Q = 0)⟩ − P*)·Q* = ½·(20 − 17.5)·2.5 = 3.125.\n3. PS = ½·(P* − start of supply)·Q* = ½·(17.5 − 10)·2.5 = 9.375.\n4. Total welfare: W = CS + PS = 3.125 + 9.375 = 12.5.\n\n**Answer:** CS = 3.125, PS = 9.375, W = 12.5."
+   "write": "**Find CS, PS and total welfare in the free market.**\n\n1. Equilibrium: 20 − Q = 10 + 3Q, so Q* = 2.5 and P* = 17.5.\n2. CS = ½·(top of demand ⟨= price where nobody buys (Q = 0)⟩ − P*)·Q* = ½·(20 − 17.5)·2.5 = 3.125.\n3. PS = ½·(P* − start of supply)·Q* = ½·(17.5 − 10)·2.5 = 9.375.\n4. Total welfare: W = CS + PS = 3.125 + 9.375 = 12.5.\n\n**Answer:** CS = 3.125, PS = 9.375, W = 12.5.",
+   "freq": {
+    "recent": 5,
+    "old": 0,
+    "stars": 3
+   }
   },
   "sd-firmcap": {
    "type": "recipe",
@@ -7686,7 +8272,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the new price, quantity and welfare loss when 10 firms are cut to 5.**\n\n1. Market supply = n·q(p). With 10 firms: Q_S = 10·P/10 = P.\n2. Old equilibrium: P = Q = 50, and W = 2500.\n3. With 5 firms supply shifts left: 100 − P = P/2, so P ≈ 66.7 and Q ≈ 33.3.\n4. New surplus: CS ⟨= consumer surplus⟩ ≈ 555.6, PS ⟨= producer surplus⟩ ≈ 1111.1, so W ≈ 1666.7.\n5. Welfare loss = W before − W after = 2500 − 1666.7 ≈ 833.3.\n\n**Answer:** The price rises from 50 to about 66.7, Q falls to about 33.3, and welfare falls by about 833."
+   "write": "**Find the new price, quantity and welfare loss when 10 firms are cut to 5.**\n\n1. Market supply = n·q(p). With 10 firms: Q_S = 10·P/10 = P.\n2. Old equilibrium: P = Q = 50, and W = 2500.\n3. With 5 firms supply shifts left: 100 − P = P/2, so P ≈ 66.7 and Q ≈ 33.3.\n4. New surplus: CS ⟨= consumer surplus⟩ ≈ 555.6, PS ⟨= producer surplus⟩ ≈ 1111.1, so W ≈ 1666.7.\n5. Welfare loss = W before − W after = 2500 − 1666.7 ≈ 833.3.\n\n**Answer:** The price rises from 50 to about 66.7, Q falls to about 33.3, and welfare falls by about 833.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "pc-costfn": {
    "type": "recipe",
@@ -7780,7 +8371,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the cost function C(q), MC and AC (w = 4, r = 1).**\n\n1. Cheapest mix: MP_L/MP_K = w/r, so K/L = 4 and K = 4L.\n2. Put K = 4L into the production function: (4L²)^{0.25} = q.\n3. Solve: L = q²/2 and K = 2q².\n4. Cost: C = w·L + r·K = 4·q²/2 + 2q² = 4q².\n5. MC = C′(q) = 8q and AC = C/q = 4q.\n\n**Answer:** C(q) = 4q², MC = 8q, AC = 4q. AC rises with q, so there are decreasing returns to scale ⟨= what happens to output when all inputs double⟩."
+   "write": "**Find the cost function C(q), MC and AC (w = 4, r = 1).**\n\n1. Cheapest mix: MP_L/MP_K = w/r, so K/L = 4 and K = 4L.\n2. Put K = 4L into the production function: (4L²)^{0.25} = q.\n3. Solve: L = q²/2 and K = 2q².\n4. Cost: C = w·L + r·K = 4·q²/2 + 2q² = 4q².\n5. MC = C′(q) = 8q and AC = C/q = 4q.\n\n**Answer:** C(q) = 4q², MC = 8q, AC = 4q. AC rises with q, so there are decreasing returns to scale ⟨= what happens to output when all inputs double⟩.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
   },
   "pc-costtable": {
    "type": "recipe",
@@ -7844,7 +8440,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Fill in the cost table and decide how much to produce at p = 0.75.**\n\n1. TC = VC ⟨= variable cost⟩ + FC ⟨= fixed cost⟩, where VC = 72 × number of workers.\n2. MC = ΔTC/ΔQ. From 100 to 207: MC = 72/107 ≈ 0.67. The lowest MC is 0.585, at 444.\n3. AVC = VC/Q. The lowest AVC is ≈ 0.645, at 558.\n4. ATC = TC/Q. At 854: (576 + 200)/854 ≈ 0.91, and ATC is still falling.\n5. At p = 0.75, produce while MC ≤ p: up to Q = 762.\n6. Profit: π = p·Q − TC = 571.5 − 704 = −132.5.\n\n**Answer:** Produce 762. The loss 132.5 is less than FC = 200, so keep producing."
+   "write": "**Fill in the cost table and decide how much to produce at p = 0.75.**\n\n1. TC = VC ⟨= variable cost⟩ + FC ⟨= fixed cost⟩, where VC = 72 × number of workers.\n2. MC = ΔTC/ΔQ. From 100 to 207: MC = 72/107 ≈ 0.67. The lowest MC is 0.585, at 444.\n3. AVC = VC/Q. The lowest AVC is ≈ 0.645, at 558.\n4. ATC = TC/Q. At 854: (576 + 200)/854 ≈ 0.91, and ATC is still falling.\n5. At p = 0.75, produce while MC ≤ p: up to Q = 762.\n6. Profit: π = p·Q − TC = 571.5 − 704 = −132.5.\n\n**Answer:** Produce 762. The loss 132.5 is less than FC = 200, so keep producing.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "pc-graph": {
    "type": "recipe",
@@ -7904,7 +8505,12 @@
    "next": [],
    "fig": "l6-profit-max.png",
    "figCaption": null,
-   "write": "**Find the firm's profit and fixed cost. Should it produce or shut down?**\n\n1. The firm produces where p = MC: q = 100,000.\n2. Profit: π = (p − AC)·q = (5.50 − 6.12)·100,000 = −62,000.\n3. Fixed cost: FC = (AC − AVC)·q = (6.12 − 5.14)·100,000 = 98,000.\n4. If it shuts down it loses FC = 98,000. If it produces it loses 62,000.\n5. 62,000 < 98,000, and p = 5.50 > AVC = 5.14.\n\n**Answer:** The firm makes a loss of 62,000 but keeps producing in the short run, because the price covers AVC."
+   "write": "**Find the firm's profit and fixed cost. Should it produce or shut down?**\n\n1. The firm produces where p = MC: q = 100,000.\n2. Profit: π = (p − AC)·q = (5.50 − 6.12)·100,000 = −62,000.\n3. Fixed cost: FC = (AC − AVC)·q = (6.12 − 5.14)·100,000 = 98,000.\n4. If it shuts down it loses FC = 98,000. If it produces it loses 62,000.\n5. 62,000 < 98,000, and p = 5.50 > AVC = 5.14.\n\n**Answer:** The firm makes a loss of 62,000 but keeps producing in the short run, because the price covers AVC.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "pc-firmps": {
    "type": "recipe",
@@ -7961,7 +8567,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the firm's producer surplus and profit at p = 100.**\n\n1. Price taker: p = MC, so 100 = 4q + 50 and q = 12.5.\n2. PS = revenue − variable cost: PS = 1250 − (312.5 + 625) = 312.5.\n3. Profit = PS − FC = 312.5 − 50 = 262.5.\n4. PS and profit differ by the fixed cost ⟨= cost that doesn't change with output⟩. In the long run FC = 0, so PS = profit.\n\n**Answer:** PS = 312.5 and profit = 262.5."
+   "write": "**Find the firm's producer surplus and profit at p = 100.**\n\n1. Price taker: p = MC, so 100 = 4q + 50 and q = 12.5.\n2. PS = revenue − variable cost: PS = 1250 − (312.5 + 625) = 312.5.\n3. Profit = PS − FC = 312.5 − 50 = 262.5.\n4. PS and profit differ by the fixed cost ⟨= cost that doesn't change with output⟩. In the long run FC = 0, so PS = profit.\n\n**Answer:** PS = 312.5 and profit = 262.5.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "pc-shock": {
    "type": "recipe",
@@ -8028,7 +8639,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Demand rises to p = 250 − Q. Find the short-run and long-run outcome.**\n\n1. Short run, 28 firms: p = MC gives q = (p − 50)/4, so Q_S = 28·q = 7p − 350.\n2. New short-run equilibrium: 250 − p = 7p − 350, so p_SR = 75 and Q = 175.\n3. Each firm makes q = 6.25 with AC = 70.5, so π ≈ 28 > 0.\n4. Profit > 0, so new firms enter.\n5. Long run: price goes back to min AC = 70. Q = 250 − 70 = 180.\n6. New number of firms: n = 180/5 = 36.\n\n**Answer:** Short run: p = 75 with profits. Long run: p = 70 and 36 firms."
+   "write": "**Demand rises to p = 250 − Q. Find the short-run and long-run outcome.**\n\n1. Short run, 28 firms: p = MC gives q = (p − 50)/4, so Q_S = 28·q = 7p − 350.\n2. New short-run equilibrium: 250 − p = 7p − 350, so p_SR = 75 and Q = 175.\n3. Each firm makes q = 6.25 with AC = 70.5, so π ≈ 28 > 0.\n4. Profit > 0, so new firms enter.\n5. Long run: price goes back to min AC = 70. Q = 250 − 70 = 180.\n6. New number of firms: n = 180/5 = 36.\n\n**Answer:** Short run: p = 75 with profits. Long run: p = 70 and 36 firms.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "mono-markup": {
    "type": "recipe",
@@ -8089,7 +8705,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the monopoly price, the markup and the Lerner index (MC = 10, ε = −3).**\n\n1. Write MR in elasticity form: MR = p·(1 + 1/ε).\n2. Set MR = MC and solve for p: p = MC/(1 + 1/ε) = 10/(1 − 1/3) = 15.\n3. Markup: the price is 1.5 × MC.\n4. Lerner index: L = (p − MC)/p = −1/ε = 1/3.\n\n**Answer:** p = 15 (1.5 × MC) and the Lerner index is 1/3."
+   "write": "**Find the monopoly price, the markup and the Lerner index (MC = 10, ε = −3).**\n\n1. Write MR in elasticity form: MR = p·(1 + 1/ε).\n2. Set MR = MC and solve for p: p = MC/(1 + 1/ε) = 10/(1 − 1/3) = 15.\n3. Markup: the price is 1.5 × MC.\n4. Lerner index: L = (p − MC)/p = −1/ε = 1/3.\n\n**Answer:** p = 15 (1.5 × MC) and the Lerner index is 1/3.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "mono-groups": {
    "type": "recipe",
@@ -8146,7 +8767,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Compare profit with one price and with group prices (10 students WTP 10, 20 seniors WTP 5, MC = 0).**\n\n1. Single price 5: everyone buys → π = 5·30 = 150. Students keep CS = 50.\n2. Single price 10: only students buy → π = 10·10 = 100.\n3. Best single price = 5, because 150 > 100.\n4. Group prices: each group pays its WTP → π = 100 + 100 = 200, CS = 0.\n\n**Answer:** Group prices give 200 vs 150 with the best single price. The extra 50 is the students' CS, now taken by the firm."
+   "write": "**Compare profit with one price and with group prices (10 students WTP 10, 20 seniors WTP 5, MC = 0).**\n\n1. Single price 5: everyone buys → π = 5·30 = 150. Students keep CS = 50.\n2. Single price 10: only students buy → π = 10·10 = 100.\n3. Best single price = 5, because 150 > 100.\n4. Group prices: each group pays its WTP → π = 100 + 100 = 200, CS = 0.\n\n**Answer:** Group prices give 200 vs 150 with the best single price. The extra 50 is the students' CS, now taken by the firm.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "g-hotelling": {
    "type": "recipe",
@@ -8178,7 +8804,12 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "Each vendor wants to be **closer to more customers**. A vendor who is not in the middle can move toward the rival and win the customers between them, so neither stays away from the centre. In equilibrium ⟨= where nobody wants to change⟩ both stand **back to back in the middle** and split the beach 50/50 — this is the Nash equilibrium (minimum differentiation). It is not socially best: at ¼ and ¾ they would still split 50/50, but customers would walk less."
+   "write": "Each vendor wants to be **closer to more customers**. A vendor who is not in the middle can move toward the rival and win the customers between them, so neither stays away from the centre. In equilibrium ⟨= where nobody wants to change⟩ both stand **back to back in the middle** and split the beach 50/50 — this is the Nash equilibrium (minimum differentiation). It is not socially best: at ¼ and ¾ they would still split 50/50, but customers would walk less.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   },
   "def-l1": {
    "type": "recipe",
@@ -8505,7 +9136,7 @@
     },
     {
      "label": "Game theory (Lecture 12)",
-     "cue": "Best response ⟨= the best move given what the other does⟩, Nash equilibrium ⟨= nobody gains by changing their own choice⟩ ⟨= where nobody wants to change⟩, dominance, mixed strategies ⟨= choosing actions with probabilities⟩, auctions.",
+     "cue": "Best response ⟨= the best move given what the other does⟩, Nash equilibrium ⟨= nobody gains by changing their own choice⟩, dominance, mixed strategies ⟨= choosing actions with probabilities⟩, auctions.",
      "to": "def-l12"
     }
    ]
@@ -8576,17 +9207,20 @@
     {
      "label": "Preference assumptions (axioms)",
      "cue": "Completeness, transitivity, more is better, convexity — and which one is broken.",
-     "to": "cc-axioms"
+     "to": "cc-axioms",
+     "stars": 0
     },
     {
      "label": "Income & substitution effect (explain)",
      "cue": "Why a price change works through two effects.",
-     "to": "cc-incsub"
+     "to": "cc-incsub",
+     "stars": 0
     },
     {
      "label": "Limits of the rational model",
      "cue": "Mistakes, fairness, limited thinking.",
-     "to": "d-behav"
+     "to": "d-behav",
+     "stars": 0
     }
    ]
   },
@@ -8604,7 +9238,8 @@
     {
      "label": "Risk averse, neutral or loving?",
      "cue": "Read it off the shape of U.",
-     "to": "r-attitude"
+     "to": "r-attitude",
+     "stars": 2
     }
    ]
   },
@@ -8617,7 +9252,8 @@
     {
      "label": "Perfect competition assumptions",
      "cue": "The 5 assumptions ⟨= what the model takes as true⟩ as a list, and which one to relax ⟨= say it no longer holds, and see what changes⟩ for what.",
-     "to": "d-assumptions"
+     "to": "d-assumptions",
+     "stars": 2
     },
     {
      "label": "Definitions (Lectures 6–9)",
@@ -8627,12 +9263,14 @@
     {
      "label": "Why one firm is a price taker / LR supply shape",
      "cue": "Residual demand elasticity ⟨= % change in quantity when price changes 1%⟩; flat, rising or falling long-run supply.",
-     "to": "pc-lrsupply"
+     "to": "pc-lrsupply",
+     "stars": 0
     },
     {
      "label": "Free entry experiment (cab drivers)",
      "cue": "Why entry swings around the long-run number.",
-     "to": "d-entry"
+     "to": "d-entry",
+     "stars": 1
     }
    ]
   },
@@ -8650,12 +9288,14 @@
     {
      "label": "When can a firm price discriminate?",
      "cue": "The 3 conditions and why it pays.",
-     "to": "mono-second"
+     "to": "mono-second",
+     "stars": 0
     },
     {
      "label": "Natural monopoly",
      "cue": "Why one firm is cheapest, and how to regulate it.",
-     "to": "mono-natural"
+     "to": "mono-natural",
+     "stars": 0
     }
    ]
   },
@@ -8673,17 +9313,20 @@
     {
      "label": "Who really pays a tax? (assumptions)",
      "cue": "Tax on consumers vs producers gives the same result — and why.",
-     "to": "sd-incidence"
+     "to": "sd-incidence",
+     "stars": 1
     },
     {
      "label": "Elasticity intuition (policy, habits)",
      "cue": "Which side is more elastic ⟨= quantity reacts a lot to price⟩ and why it matters.",
-     "to": "d-elast"
+     "to": "d-elast",
+     "stars": 1
     },
     {
      "label": "Trading pit (market experiment)",
      "cue": "Why trades end near the equilibrium ⟨= where nobody wants to change⟩; who reacts to a fee.",
-     "to": "d-pit"
+     "to": "d-pit",
+     "stars": 2
     }
    ]
   },
@@ -8696,22 +9339,26 @@
     {
      "label": "Explain the effect and the fixes",
      "cue": "Too much quantity, tools (tax, permits), trade-offs.",
-     "to": "ext-words"
+     "to": "ext-words",
+     "stars": 1
     },
     {
      "label": "Permits / quotas",
      "cue": "How many, how to hand them out, why trading lowers cost.",
-     "to": "ext-permits"
+     "to": "ext-permits",
+     "stars": 1
     },
     {
      "label": "Coase: a private deal",
      "cue": "Gains from trade and the Coase theorem.",
-     "to": "ext-coase"
+     "to": "ext-coase",
+     "stars": 1
     },
     {
      "label": "Public goods game",
      "cue": "Why contributions fall and how to raise them.",
-     "to": "d-public"
+     "to": "d-public",
+     "stars": 2
     }
    ]
   },
@@ -8723,28 +9370,32 @@
    "options": [
     {
      "label": "Definitions (Lecture 12)",
-     "cue": "Best response ⟨= the best move given what the other does⟩, Nash equilibrium ⟨= nobody gains by changing their own choice⟩ ⟨= where nobody wants to change⟩, dominance, mixed strategies ⟨= choosing actions with probabilities⟩, auctions.",
+     "cue": "Best response ⟨= the best move given what the other does⟩, Nash equilibrium ⟨= nobody gains by changing their own choice⟩, dominance, mixed strategies ⟨= choosing actions with probabilities⟩, auctions.",
      "to": "def-l12"
     },
     {
      "label": "Ultimatum game",
      "cue": "Theory vs data, social preferences, the twists.",
-     "to": "d-ultimatum"
+     "to": "d-ultimatum",
+     "stars": 2
     },
     {
      "label": "Repeated prisoner's dilemma",
      "cue": "Why theory says defect, and what people actually do.",
-     "to": "g-repeated"
+     "to": "g-repeated",
+     "stars": 2
     },
     {
      "label": "Location game",
      "cue": "Why two sellers end up in the middle.",
-     "to": "g-hotelling"
+     "to": "g-hotelling",
+     "stars": 0
     },
     {
      "label": "Limits of the rational model",
      "cue": "Why real players deviate from Nash predictions.",
-     "to": "d-behav"
+     "to": "d-behav",
+     "stars": 0
     }
    ]
   }

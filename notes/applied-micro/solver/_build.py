@@ -2620,6 +2620,44 @@ for _f in sorted(_glob.glob(os.path.join(_wdir, "*.json"))):
 print("recipes with a write-up:", sum(1 for n in N.values() if n["type"] == "recipe" and n.get("write")), "/", sum(1 for n in N.values() if n["type"] == "recipe"))
 
 
+
+# ============================================================ FREQUENCY: how often the type appeared in past exams
+# (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
+FREQ = {
+ "cc-cd": (9, 3), "cc-subs": (5, 0), "cc-comp": (4, 1), "cc-mu": (4, 3), "cc-check": (1, 1), "cc-switch": (2, 0),
+ "cc-inverse": (1, 0), "cc-demandfn": (2, 0), "cc-axioms": (0, 2), "cc-incsub": (0, 1), "cc-budget": (2, 0), "cc-indiff": (1, 0),
+ "r-attitude": (2, 2), "r-eu": (4, 2), "r-ce": (7, 0), "r-insurance": (1, 3), "r-redis": (1, 0),
+ "pc-costs": (4, 0), "pc-sr": (6, 0), "pc-nfirms": (3, 0), "pc-lr": (7, 0), "pc-supply": (1, 0), "pc-production": (3, 1),
+ "pc-costfn": (1, 0), "pc-mp": (1, 0),
+ "mono-basic": (6, 4), "mono-pd": (4, 0), "mono-uniform": (2, 0), "mono-welfare": (4, 0), "mono-tax": (1, 0),
+ "mono-subsidy": (1, 0), "mono-cap": (1, 0), "mono-lerner": (1, 0), "mono-elast": (1, 0),
+ "o-cournot": (0, 2), "o-stackelberg": (0, 1), "o-bertrand": (0, 1),
+ "sd-eq": (8, 2), "sd-aggregate": (1, 2), "sd-elast": (8, 1), "sd-tax": (8, 0), "sd-share": (3, 0), "sd-welfare": (7, 0),
+ "sd-whichmarket": (1, 0), "sd-subsidy": (1, 0), "sd-incidence": (1, 0), "sd-ceiling": (0, 1), "sd-surplus": (5, 0),
+ "ext-pos": (1, 0), "ext-neg": (1, 0), "ext-coase": (1, 0), "ext-permits": (1, 0), "ext-words": (1, 0),
+ "g-pure": (12, 0), "g-ide": (5, 1), "g-mixed": (7, 0), "g-br": (4, 0), "g-change": (2, 0), "g-repeated": (2, 0), "g-classic": (1, 0),
+ "d-public": (3, 0), "d-ultimatum": (3, 0), "d-pit": (3, 0), "d-entry": (1, 0), "d-assumptions": (2, 0), "d-elast": (1, 0), "d-proscons": (1, 0),
+}
+NO_STARS = {"d-howto", "edge-plan"} | {k for k, n in N.items() if n.get("tag") == "Definitions"}
+def _stars(r):
+    return 5 if r >= 9 else 4 if r >= 6 else 3 if r >= 4 else 2 if r >= 2 else 1 if r >= 1 else 0
+for k, n in N.items():
+    if n["type"] != "recipe" or k in NO_STARS: continue
+    r, o = FREQ.get(k, (0, 0))
+    n["freq"] = dict(recent=r, old=o, stars=_stars(r))
+# menu options: show the best (max) rating found below
+def _best(k, seen=None):
+    seen = seen or set()
+    if k in seen or k not in N: return -1
+    seen.add(k); n = N[k]
+    if n["type"] == "recipe": return n.get("freq", {}).get("stars", -1)
+    return max([_best(o["to"], seen) for o in n["options"]] + [-1])
+for k, n in N.items():
+    if n["type"] != "choice": continue
+    for o in n["options"]:
+        b = _best(o["to"])
+        if b >= 0: o["stars"] = b
+
 # ============================================================ GLOSSARY: explain each term the first time it is used on a page
 # Rendered as a small grey "(= …)" after the term. Marker syntax: ⟨= gloss⟩ (both renderers turn it into a span).
 GLOSS = [
@@ -2721,6 +2759,7 @@ GLOSS_ABBR = [  # case-sensitive abbreviations, only when standing alone
  ("EU", "expected utility"), ("CE", "certainty equivalent"), ("RP", "risk premium"),
 ]
 import re as _re
+GLOSS.sort(key=lambda tg: -len(tg[0].split("|")[0]))   # longest terms first ("nash equilibrium" before "equilibrium")
 _gl_rx = [(_re.compile(r"(?<![\w-])(" + t + r")(?![\w-])(\*\*)?", _re.I), g) for t, g in GLOSS]
 _gl_rx += [(_re.compile(r"(?<![\w-])(" + a + r")(?=[\s,.;:!?]|\*\*|$)(\*\*)?"), g) for a, g in GLOSS_ABBR]
 def _gloss_text(t, used):
@@ -2728,7 +2767,8 @@ def _gloss_text(t, used):
     for rx, g in _gl_rx:
         if g in used: continue
         prot = [(a.start(), a.end()) for a in _re.finditer(r"⟨[^⟩]*⟩", t)]
-        m_ = next((x for x in rx.finditer(t) if not any(a <= x.start() < b for a, b in prot)), None)
+        m_ = next((x for x in rx.finditer(t) if not any(a <= x.start() < b for a, b in prot)
+                   and not t[x.end():].startswith(" ⟨")), None)
         if not m_: continue
         used.add(g)
         end = m_.end()

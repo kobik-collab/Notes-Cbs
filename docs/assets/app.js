@@ -411,7 +411,7 @@ async function renderSolver(subject, ids) {
     const opts = (node.options || []).map((o) => {
       return `
       <div class="sv-opt">
-        <a class="sv-opt-label" href="${linkTo(o.to)}">${M(o.label)} <span class="sv-opt-arrow">→</span></a>
+        <div class="sv-opt-top"><a class="sv-opt-label" href="${linkTo(o.to)}">${M(o.label)} <span class="sv-opt-arrow">→</span></a>${o.stars != null ? `<span class="sv-stars s${o.stars}">${'★'.repeat(o.stars)}${'☆'.repeat(5 - o.stars)}</span>` : ''}</div>
         ${o.cue ? `<p class="sv-opt-desc">${M(o.cue)}</p>` : ''}
       </div>`;
     }).join('');
@@ -448,6 +448,7 @@ async function renderSolver(subject, ids) {
     body = `
       ${node.tag ? `<div class="sv-tag">${esc(node.tag)}</div>` : ''}
       <h1 class="sv-title">${M(node.title)}</h1>
+      ${node.freq ? `<div class="sv-freq"><span class="sv-stars s${node.freq.stars}">${'★'.repeat(node.freq.stars)}${'☆'.repeat(5 - node.freq.stars)}</span> ${node.freq.recent ? `Seen in ${node.freq.recent} of the 15 exams since 2016` : 'Not in a past exam yet — from the lectures'}${node.freq.old ? ` (+ ${node.freq.old} older)` : ''}</div>` : ''}
       ${box('sv-spot', '👀 How you spot it', list(node.spot))}
       ${box('sv-goal', '🎯 What you are looking for', node.goal ? `<p>${M(node.goal)}</p>` : '')}
       ${node.figBefore ? `<figure class="sv-fig"><img src="${esc(data._base + 'fig/' + node.figBefore)}" alt="">${node.figBeforeCaption ? `<figcaption>${M(node.figBeforeCaption)}</figcaption>` : ''}</figure>` : ''}

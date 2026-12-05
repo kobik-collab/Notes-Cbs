@@ -48,6 +48,15 @@ def block(s):
             out.append('<p>' + '<br>'.join(m(l) for l in lines) + '</p>')
     return ''.join(out)
 
+def starstr(n):
+    return '★' * n + '☆' * (5 - n)
+
+def freqline(f):
+    if not f: return ''
+    r, o, st = f['recent'], f['old'], f['stars']
+    txt = (f'Seen in {r} of the 15 exams since 2016' if r else 'Not in a past exam yet — from the lectures') + (f' (+ {o} older)' if o else '')
+    return f'<div class="freq"><span class="stars s{st}">{starstr(st)}</span> {txt}</div>'
+
 def exline(l):
     if isinstance(l, dict):
         return f'<div class="exl"><div class="sym">{m(l["s"])}</div><div class="num">{m(l["n"])}</div></div>'
@@ -74,12 +83,14 @@ def page(i):
         h.append(f'<h1 class="q">{m(n["title"])}</h1>')
         if n.get('help'): h.append(f'<div class="help">{block(n["help"])}</div>')
         for o in n['options']:
-            h.append(f'<div class="opt"><a class="lab" href="#{o["to"]}">{m(o["label"])} <span class="arr">→</span></a>'
+            stars = f' <span class="stars s{o["stars"]}">{starstr(o["stars"])}</span>' if o.get('stars') is not None else ''
+            h.append(f'<div class="opt"><div class="top"><a class="lab" href="#{o["to"]}">{m(o["label"])} <span class="arr">→</span></a>{stars}</div>'
                      + (f'<p class="desc">{m(o.get("cue"))}</p>' if o.get("cue") else '')
                      + '</div>')
     else:
         if n.get('tag'): h.append(f'<div class="tag">{m(n["tag"])}</div>')
         h.append(f'<h1>{m(n["title"])}</h1>')
+        h.append(freqline(n.get('freq')))
         if n.get('spot'): h.append('<div class="box spot"><div class="bl">How you spot it</div><ul>' + ''.join(f'<li>{m(x)}</li>' for x in n['spot']) + '</ul></div>')
         if n.get('goal'): h.append(f'<div class="box goal"><div class="bl">What you are looking for</div><p>{m(n["goal"])}</p></div>')
         if n.get('figBefore') and os.path.exists(os.path.join(HERE, 'fig', n['figBefore'])):
@@ -107,7 +118,7 @@ for i in order:
 idx = ['<section class="page" id="index"><div class="crumbs"><span></span><a class="home" href="#start">← Back</a></div><h1 class="q">All question types (A–Z list)</h1>',
        '<p class="help">Click any line to jump to it. Or Cmd+F a word from the exam question.</p>']
 for g, ids in groups.items():
-    idx.append(f'<h2>{m(g)}</h2><div class="idx">' + ''.join(f'<a href="#{i}"><b>{m(N[i]["title"])}</b><span>{" · ".join(m(x) for x in N[i].get("spot") or [])}</span></a>' for i in ids) + '</div>')
+    idx.append(f'<h2>{m(g)}</h2><div class="idx">' + ''.join(f'<a href="#{i}"><b>{m(N[i]["title"])}</b> {(chr(32) + starstr(N[i]["freq"]["stars"])) if N[i].get("freq") else ""}<span>{" · ".join(m(x) for x in N[i].get("spot") or [])}</span></a>' for i in ids) + '</div>')
 idx.append('</section>')
 
 cover = ('<section class="cover"><h1>Applied Micro<br>Exam Question Solver</h1>'
@@ -165,6 +176,8 @@ figcaption { font-size: 11pt; color:#5b6572; }
 .write table.mx { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 11.5pt; } .write table.mx td, .write table.mx th { text-align: left; padding: 4px 8px; }
 em { color:#5b6572; }
 .gl { font-weight: normal; font-style: normal; color:#7a8591; font-size: .82em; }
+.freq { font-size: 11.5pt; color:#5b6572; margin: -6px 0 12px; } .stars { color:#e0a800; letter-spacing: 1px; font-size: 13pt; } .stars.s0 { color:#c9d3df; }
+.opt .top { display:flex; justify-content:space-between; align-items:baseline; gap: 12px; } .opt .stars { flex: 0 0 auto; font-size: 13pt; }
 sup, sub { font-size: .7em; } code { font-size: .9em; }
 '''
 doc = f'<!doctype html><html><head><meta charset="utf-8"><title>Applied Micro — Exam Question Solver</title><style>{css}</style></head><body>{"".join(page(i) for i in order)}{"".join(idx)}</body></html>'
