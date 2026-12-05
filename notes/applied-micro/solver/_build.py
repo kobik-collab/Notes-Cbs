@@ -2502,6 +2502,91 @@ W["cc-incsub"] = """When the price of x rises, the change in x splits into two p
 for k, v in W.items():
     N[k]["write"] = v
 
+
+# ============================================================ EXPLAIN-IN-WORDS inside every topic
+defs("def-risk", "Risk (definitions)", "Definitions: risk & expected utility", [
+ ("**Expected value (EV)**: the average money outcome.", "EV = Σ p_i·Y_i"),
+ ("**Expected utility (EU)**: the average happiness — apply U before averaging.", "EU = Σ p_i·U(Y_i)"),
+ ("**Risk averse / neutral / loving**: U curves down / is straight / curves up.", "EU < U(EV) · EU = U(EV) · EU > U(EV)"),
+ ("**Certainty equivalent (CE)**: the sure amount that feels as good as the gamble.", "U(CE) = EU"),
+ ("**Risk premium**: what you'd give up to avoid the risk.", "RP = EV − CE"),
+ ("**Insurance**: a risk-averse person pays more than the expected loss to remove the risk.")])
+N["def-risk"]["write"] = """1. **Expected value** = the probability-weighted average of the money outcomes.
+2. **Expected utility** = the probability-weighted average of the utility of each outcome.
+3. A person is **risk averse** if EU < U(EV) (concave U, e.g. √Y), **risk neutral** if EU = U(EV) (linear U), **risk loving** if EU > U(EV) (convex U, e.g. Y²).
+4. The **certainty equivalent** is the sure amount with the same utility as the gamble: U(CE) = EU.
+5. The **risk premium** RP = EV − CE is what a person would give up to avoid the risk (positive if risk averse, negative if risk loving)."""
+
+N["mono-second"]["write"] = """**A firm can price discriminate only if:**
+
+1. It has **market power** (it can set its own price).
+2. It can **tell buyers apart** — identify groups or how much each values the good.
+3. Buyers **can't resell** the good (no arbitrage) — otherwise low-price buyers resell to high-price buyers.
+
+**Why it pays:** it captures consumer surplus from high-WTP buyers and still sells to price-sensitive buyers who wouldn't buy at one high price."""
+
+N["ext-coase"]["write"] = """**Socially best:** the action with the highest **total** payoff (add both people's payoffs).
+
+**Without a deal** the person with the legal right does what's best for **himself**, which may not be socially best.
+
+**Coase theorem:** if property rights are clear and **transaction costs are zero**, the two can bargain to the socially best outcome — **whoever** holds the right. The right only decides **who pays whom**. With high transaction costs (many people, hard to agree) the deal may not happen."""
+
+N["g-hotelling"]["write"] = """Each vendor wants to be **closer to more customers**. A vendor who is not in the middle can move toward the rival and win the customers between them, so neither stays away from the centre. In equilibrium both stand **back to back in the middle** and split the beach 50/50 — this is the Nash equilibrium (minimum differentiation). It is not socially best: at ¼ and ¾ they would still split 50/50, but customers would walk less."""
+
+choice("cc-words", "Consumer choice: explain in words & assumptions", short="Explain (consumer)", options=[
+ ("Definitions (Lectures 4–5)", "Axioms, utility, MU, MRS, MRT, effects, types of goods.", "def-l45"),
+ ("Preference assumptions (axioms)", "Completeness, transitivity, more is better, convexity — and which one is broken.", "cc-axioms"),
+ ("Income & substitution effect (explain)", "Why a price change works through two effects.", "cc-incsub"),
+ ("Limits of the rational model", "Mistakes, fairness, limited thinking.", "d-behav"),
+])
+choice("risk-words", "Risk: explain in words", short="Explain (risk)", options=[
+ ("Definitions: risk & expected utility", "EV, EU, risk attitudes, certainty equivalent, risk premium, insurance.", "def-risk"),
+ ("Risk averse, neutral or loving?", "Read it off the shape of U.", "r-attitude"),
+])
+choice("pc-words", "Firms & competition: explain in words & assumptions", short="Explain (firms)", options=[
+ ("Perfect competition assumptions", "The 5 assumptions as a list, and which one to relax for what.", "d-assumptions"),
+ ("Definitions (Lectures 6–9)", "Short vs long run, returns to scale, output rules, shutdown, surplus.", "def-l69"),
+ ("Why one firm is a price taker / LR supply shape", "Residual demand elasticity; flat, rising or falling long-run supply.", "pc-lrsupply"),
+ ("Free entry experiment (cab drivers)", "Why entry swings around the long-run number.", "d-entry"),
+])
+choice("mono-words", "Monopoly: explain in words", short="Explain (monopoly)", options=[
+ ("Definitions (Lectures 10–11)", "Why monopolies exist, market power, MR < p, ways to reduce market power.", "def-l1011"),
+ ("When can a firm price discriminate?", "The 3 conditions and why it pays.", "mono-second"),
+ ("Natural monopoly", "Why one firm is cheapest, and how to regulate it.", "mono-natural"),
+])
+choice("sd-words", "Supply & demand: explain in words & assumptions", short="Explain (S&D)", options=[
+ ("Definitions (Lectures 2–3)", "Law of demand, shifts vs movements, elasticity, specific vs ad valorem tax.", "def-l23"),
+ ("Who really pays a tax? (assumptions)", "Tax on consumers vs producers gives the same result — and why.", "sd-incidence"),
+ ("Elasticity intuition (policy, habits)", "Which side is more elastic and why it matters.", "d-elast"),
+ ("Trading pit (market experiment)", "Why trades end near the equilibrium; who reacts to a fee.", "d-pit"),
+])
+choice("ext-words-menu", "Externalities: explain in words", short="Explain (externalities)", options=[
+ ("Explain the effect and the fixes", "Too much quantity, tools (tax, permits), trade-offs.", "ext-words"),
+ ("Permits / quotas", "How many, how to hand them out, why trading lowers cost.", "ext-permits"),
+ ("Coase: a private deal", "Gains from trade and the Coase theorem.", "ext-coase"),
+ ("Public goods game", "Why contributions fall and how to raise them.", "d-public"),
+])
+choice("game-words", "Game theory: explain in words", short="Explain (games)", options=[
+ ("Definitions (Lecture 12)", "Best response, Nash equilibrium, dominance, mixed strategies, auctions.", "def-l12"),
+ ("Ultimatum game", "Theory vs data, social preferences, the twists.", "d-ultimatum"),
+ ("Repeated prisoner's dilemma", "Why theory says defect, and what people actually do.", "g-repeated"),
+ ("Location game", "Why two sellers end up in the middle.", "g-hotelling"),
+ ("Limits of the rational model", "Why real players deviate from Nash predictions.", "d-behav"),
+])
+_tw = {"cc": ("cc-words", "A definition, an assumption (axioms) or an \"explain why\" question about consumer choice."),
+       "risk": ("risk-words", "Define EV, EU, risk attitudes, certainty equivalent, risk premium."),
+       "pc": ("pc-words", "The perfect competition assumptions, key definitions, entry experiment."),
+       "mono": ("mono-words", "Why monopolies exist, market power, conditions for price discrimination."),
+       "sd-topic": ("sd-words", "Definitions, who really pays a tax (and the assumptions behind it), elasticity intuition."),
+       "ext": ("ext-words-menu", "Explain the effect and the fixes, permits, Coase, public goods."),
+       "game-topic": ("game-words", "Definitions, ultimatum game, repeated games, location game.")}
+for topic, (menu, cue) in _tw.items():
+    N[topic]["options"].append(dict(label="Explain in words & assumptions", cue=cue, to=menu))
+# old ext-nonum entry is now covered by the explain menu
+N["ext"]["options"] = [o for o in N["ext"]["options"] if o["to"] != "ext-nonum"]
+N["def-l1"]["write"] = None
+N.pop("ext-nonum", None)
+
 out = dict(title="Exam question solver", start="start", nodes=N)
 p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "solver.json")
 json.dump(out, open(p, "w"), ensure_ascii=False, indent=1)

@@ -90,6 +90,11 @@
      "label": "Show the method",
      "cue": "\"Use the Lagrangian\", substitution method, minimum spending to reach a utility, or preference rules.",
      "to": "cc-method"
+    },
+    {
+     "label": "Explain in words & assumptions",
+     "cue": "A definition, an assumption (axioms) or an \"explain why\" question about consumer choice.",
+     "to": "cc-words"
     }
    ]
   },
@@ -786,6 +791,11 @@
      "label": "Long run",
      "cue": "Long-run price, firm size and number of firms — or the shape of long-run market supply.",
      "to": "pc-lrgroup"
+    },
+    {
+     "label": "Explain in words & assumptions",
+     "cue": "The perfect competition assumptions, key definitions, entry experiment.",
+     "to": "pc-words"
     }
    ]
   },
@@ -1183,6 +1193,11 @@
      "label": "Other pricing tricks",
      "cue": "Perfect price discrimination, two-part pricing (fee + price), bundling, quantity discounts.",
      "to": "mono-tricks"
+    },
+    {
+     "label": "Explain in words & assumptions",
+     "cue": "Why monopolies exist, market power, conditions for price discrimination.",
+     "to": "mono-words"
     }
    ]
   },
@@ -2346,9 +2361,9 @@
      "to": "ext-coase"
     },
     {
-     "label": "No numbers: permits, or explain the effect",
-     "cue": "\"permits\" · \"explain the effect\" · \"tools the government could use\"",
-     "to": "ext-nonum"
+     "label": "Explain in words & assumptions",
+     "cue": "Explain the effect and the fixes, permits, Coase, public goods.",
+     "to": "ext-words-menu"
     }
    ]
   },
@@ -2559,7 +2574,8 @@
    ],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "write": "**Socially best:** the action with the highest **total** payoff (add both people's payoffs).\n\n**Without a deal** the person with the legal right does what's best for **himself**, which may not be socially best.\n\n**Coase theorem:** if property rights are clear and **transaction costs are zero**, the two can bargain to the socially best outcome — **whoever** holds the right. The right only decides **who pays whom**. With high transaction costs (many people, hard to agree) the deal may not happen."
   },
   "ext-permits": {
    "type": "recipe",
@@ -4692,6 +4708,11 @@
      "label": "Moving money between two people",
      "cue": "\"does total utility rise if 1 kr moves…\"",
      "to": "r-redis"
+    },
+    {
+     "label": "Explain in words & assumptions",
+     "cue": "Define EV, EU, risk attitudes, certainty equivalent, risk premium.",
+     "to": "risk-words"
     }
    ]
   },
@@ -5376,24 +5397,6 @@
     }
    ]
   },
-  "ext-nonum": {
-   "type": "choice",
-   "title": "No numbers: permits or explain?",
-   "short": "No numbers",
-   "help": null,
-   "options": [
-    {
-     "label": "Permits / quotas",
-     "cue": "\"how many permits\" · \"how to allocate them\"",
-     "to": "ext-permits"
-    },
-    {
-     "label": "Explain the effect and the fixes",
-     "cue": "\"effect on price and quantity\" · \"two tools\" · \"trade-offs\"",
-     "to": "ext-words"
-    }
-   ]
-  },
   "disc-exp": {
    "type": "choice",
    "title": "Which class game?",
@@ -5559,6 +5562,11 @@
      "label": "A price limit or a quota",
      "cue": "Maximum price, minimum price (e.g. minimum wage), or a cap on quantity.",
      "to": "sd-limits"
+    },
+    {
+     "label": "Explain in words & assumptions",
+     "cue": "Definitions, who really pays a tax (and the assumptions behind it), elasticity intuition.",
+     "to": "sd-words"
     }
    ]
   },
@@ -5592,6 +5600,11 @@
      "label": "Auctions",
      "cue": "English, Dutch, first-price, second-price: who wins and what to bid.",
      "to": "g-auction"
+    },
+    {
+     "label": "Explain in words & assumptions",
+     "cue": "Definitions, ultimatum game, repeated games, location game.",
+     "to": "game-words"
     }
    ]
   },
@@ -6676,7 +6689,8 @@
    ],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "write": "**A firm can price discriminate only if:**\n\n1. It has **market power** (it can set its own price).\n2. It can **tell buyers apart** — identify groups or how much each values the good.\n3. Buyers **can't resell** the good (no arbitrage) — otherwise low-price buyers resell to high-price buyers.\n\n**Why it pays:** it captures consumer surplus from high-WTP buyers and still sells to price-sensitive buyers who wouldn't buy at one high price."
   },
   "mono-natural": {
    "type": "recipe",
@@ -8147,7 +8161,8 @@
    "examples": [],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "write": "Each vendor wants to be **closer to more customers**. A vendor who is not in the middle can move toward the rival and win the customers between them, so neither stays away from the centre. In equilibrium both stand **back to back in the middle** and split the beach 50/50 — this is the Nash equilibrium (minimum differentiation). It is not socially best: at ¼ and ¾ they would still split 50/50, but customers would walk less."
   },
   "def-l1": {
    "type": "recipe",
@@ -8190,7 +8205,8 @@
    "examples": [],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "write": null
   },
   "def-l23": {
    "type": "recipe",
@@ -8470,6 +8486,244 @@
      "label": "Game theory (Lecture 12)",
      "cue": "Best response, Nash equilibrium, dominance, mixed strategies, auctions.",
      "to": "def-l12"
+    }
+   ]
+  },
+  "def-risk": {
+   "type": "recipe",
+   "tag": "Definitions",
+   "title": "Definitions: risk & expected utility",
+   "short": "Risk (definitions)",
+   "spot": [
+    "\"define …\", \"explain what … means\", \"why …?\""
+   ],
+   "goal": "The definition in one line, then one example.",
+   "steps": [
+    {
+     "t": "**Expected value (EV)**: the average money outcome.",
+     "m": [
+      "EV = Σ p_i·Y_i"
+     ]
+    },
+    {
+     "t": "**Expected utility (EU)**: the average happiness — apply U before averaging.",
+     "m": [
+      "EU = Σ p_i·U(Y_i)"
+     ]
+    },
+    {
+     "t": "**Risk averse / neutral / loving**: U curves down / is straight / curves up.",
+     "m": [
+      "EU < U(EV) · EU = U(EV) · EU > U(EV)"
+     ]
+    },
+    {
+     "t": "**Certainty equivalent (CE)**: the sure amount that feels as good as the gamble.",
+     "m": [
+      "U(CE) = EU"
+     ]
+    },
+    {
+     "t": "**Risk premium**: what you'd give up to avoid the risk.",
+     "m": [
+      "RP = EV − CE"
+     ]
+    },
+    {
+     "t": "**Insurance**: a risk-averse person pays more than the expected loss to remove the risk.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [],
+   "next": [],
+   "fig": null,
+   "figCaption": null,
+   "write": "1. **Expected value** = the probability-weighted average of the money outcomes.\n2. **Expected utility** = the probability-weighted average of the utility of each outcome.\n3. A person is **risk averse** if EU < U(EV) (concave U, e.g. √Y), **risk neutral** if EU = U(EV) (linear U), **risk loving** if EU > U(EV) (convex U, e.g. Y²).\n4. The **certainty equivalent** is the sure amount with the same utility as the gamble: U(CE) = EU.\n5. The **risk premium** RP = EV − CE is what a person would give up to avoid the risk (positive if risk averse, negative if risk loving)."
+  },
+  "cc-words": {
+   "type": "choice",
+   "title": "Consumer choice: explain in words & assumptions",
+   "short": "Explain (consumer)",
+   "help": null,
+   "options": [
+    {
+     "label": "Definitions (Lectures 4–5)",
+     "cue": "Axioms, utility, MU, MRS, MRT, effects, types of goods.",
+     "to": "def-l45"
+    },
+    {
+     "label": "Preference assumptions (axioms)",
+     "cue": "Completeness, transitivity, more is better, convexity — and which one is broken.",
+     "to": "cc-axioms"
+    },
+    {
+     "label": "Income & substitution effect (explain)",
+     "cue": "Why a price change works through two effects.",
+     "to": "cc-incsub"
+    },
+    {
+     "label": "Limits of the rational model",
+     "cue": "Mistakes, fairness, limited thinking.",
+     "to": "d-behav"
+    }
+   ]
+  },
+  "risk-words": {
+   "type": "choice",
+   "title": "Risk: explain in words",
+   "short": "Explain (risk)",
+   "help": null,
+   "options": [
+    {
+     "label": "Definitions: risk & expected utility",
+     "cue": "EV, EU, risk attitudes, certainty equivalent, risk premium, insurance.",
+     "to": "def-risk"
+    },
+    {
+     "label": "Risk averse, neutral or loving?",
+     "cue": "Read it off the shape of U.",
+     "to": "r-attitude"
+    }
+   ]
+  },
+  "pc-words": {
+   "type": "choice",
+   "title": "Firms & competition: explain in words & assumptions",
+   "short": "Explain (firms)",
+   "help": null,
+   "options": [
+    {
+     "label": "Perfect competition assumptions",
+     "cue": "The 5 assumptions as a list, and which one to relax for what.",
+     "to": "d-assumptions"
+    },
+    {
+     "label": "Definitions (Lectures 6–9)",
+     "cue": "Short vs long run, returns to scale, output rules, shutdown, surplus.",
+     "to": "def-l69"
+    },
+    {
+     "label": "Why one firm is a price taker / LR supply shape",
+     "cue": "Residual demand elasticity; flat, rising or falling long-run supply.",
+     "to": "pc-lrsupply"
+    },
+    {
+     "label": "Free entry experiment (cab drivers)",
+     "cue": "Why entry swings around the long-run number.",
+     "to": "d-entry"
+    }
+   ]
+  },
+  "mono-words": {
+   "type": "choice",
+   "title": "Monopoly: explain in words",
+   "short": "Explain (monopoly)",
+   "help": null,
+   "options": [
+    {
+     "label": "Definitions (Lectures 10–11)",
+     "cue": "Why monopolies exist, market power, MR < p, ways to reduce market power.",
+     "to": "def-l1011"
+    },
+    {
+     "label": "When can a firm price discriminate?",
+     "cue": "The 3 conditions and why it pays.",
+     "to": "mono-second"
+    },
+    {
+     "label": "Natural monopoly",
+     "cue": "Why one firm is cheapest, and how to regulate it.",
+     "to": "mono-natural"
+    }
+   ]
+  },
+  "sd-words": {
+   "type": "choice",
+   "title": "Supply & demand: explain in words & assumptions",
+   "short": "Explain (S&D)",
+   "help": null,
+   "options": [
+    {
+     "label": "Definitions (Lectures 2–3)",
+     "cue": "Law of demand, shifts vs movements, elasticity, specific vs ad valorem tax.",
+     "to": "def-l23"
+    },
+    {
+     "label": "Who really pays a tax? (assumptions)",
+     "cue": "Tax on consumers vs producers gives the same result — and why.",
+     "to": "sd-incidence"
+    },
+    {
+     "label": "Elasticity intuition (policy, habits)",
+     "cue": "Which side is more elastic and why it matters.",
+     "to": "d-elast"
+    },
+    {
+     "label": "Trading pit (market experiment)",
+     "cue": "Why trades end near the equilibrium; who reacts to a fee.",
+     "to": "d-pit"
+    }
+   ]
+  },
+  "ext-words-menu": {
+   "type": "choice",
+   "title": "Externalities: explain in words",
+   "short": "Explain (externalities)",
+   "help": null,
+   "options": [
+    {
+     "label": "Explain the effect and the fixes",
+     "cue": "Too much quantity, tools (tax, permits), trade-offs.",
+     "to": "ext-words"
+    },
+    {
+     "label": "Permits / quotas",
+     "cue": "How many, how to hand them out, why trading lowers cost.",
+     "to": "ext-permits"
+    },
+    {
+     "label": "Coase: a private deal",
+     "cue": "Gains from trade and the Coase theorem.",
+     "to": "ext-coase"
+    },
+    {
+     "label": "Public goods game",
+     "cue": "Why contributions fall and how to raise them.",
+     "to": "d-public"
+    }
+   ]
+  },
+  "game-words": {
+   "type": "choice",
+   "title": "Game theory: explain in words",
+   "short": "Explain (games)",
+   "help": null,
+   "options": [
+    {
+     "label": "Definitions (Lecture 12)",
+     "cue": "Best response, Nash equilibrium, dominance, mixed strategies, auctions.",
+     "to": "def-l12"
+    },
+    {
+     "label": "Ultimatum game",
+     "cue": "Theory vs data, social preferences, the twists.",
+     "to": "d-ultimatum"
+    },
+    {
+     "label": "Repeated prisoner's dilemma",
+     "cue": "Why theory says defect, and what people actually do.",
+     "to": "g-repeated"
+    },
+    {
+     "label": "Location game",
+     "cue": "Why two sellers end up in the middle.",
+     "to": "g-hotelling"
+    },
+    {
+     "label": "Limits of the rational model",
+     "cue": "Why real players deviate from Nash predictions.",
+     "to": "d-behav"
     }
    ]
   }
