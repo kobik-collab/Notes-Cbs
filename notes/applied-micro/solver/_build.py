@@ -654,6 +654,387 @@ recipe("edge", "New question type", "None of these fit — how to attack it", sh
         ("Write the method in words even if the numbers fail — that still earns points.")],
  next=[("Back to the start", "start")])
 
+
+# ============================================================ ADDITIONS (full exam library 2011–2026)
+def add_opt(node, label, cue, to, pos=None):
+    o = dict(label=label, cue=cue, to=to)
+    N[node]["options"].insert(len(N[node]["options"]) if pos is None else pos, o)
+def add_ex(node, src, q, lines, ans):
+    N[node]["examples"].append(dict(src=src, q=q, lines=list(lines), ans=ans))
+def add_trap(node, t): N[node]["traps"].append(t)
+def add_step(node, t, *m): N[node]["steps"].append(dict(t=t, m=list(m)))
+def add_next(node, label, to): N[node]["next"].append(dict(label=label, to=to))
+
+# ---- start: new topic + edge becomes a menu
+add_opt("start", "Risk & expected utility", "A lottery / gamble, probabilities, U(Y) = √Y or Y², \"risk averse\", \"insurance\"", "risk", pos=6)
+N["edge-plan"] = N.pop("edge"); N["edge-plan"]["title"] = "General attack plan for a new question"; N["edge-plan"]["short"] = "Attack plan"
+choice("edge", "Doesn't fit? Pick the closest", short="Other / new", help=
+"Older papers (2011–2013) had a few topics that haven't come back since. And some variants are **likely** but haven't shown up yet. They're all here.", options=[
+ ("Two or more firms competing (oligopoly)", "Cournot, Stackelberg, Bertrand, \"duopoly\", \"leader/follower\" — only 2011–2013", "olig"),
+ ("Production with K and L", "Q = K^{a}·L^{b}, \"MRTS\", \"returns to scale\", \"cost-minimising inputs\"", "pc-production"),
+ ("A game drawn as a tree (who moves first)", "\"moves first\", \"sequential\", \"backward induction\", \"credible threat\"", "g-sequential"),
+ ("Preference rules (old)", "\"which property of preferences is violated?\", \"monotonicity\", \"transitivity\"", "cc-axioms"),
+ ("Price floor / ceiling in a normal market", "\"price ceiling\", \"maximum price\", \"minimum price\"", "sd-ceiling"),
+ ("Still nothing fits", "Use the general attack plan", "edge-plan"),
+])
+
+# ---- consumer choice
+add_opt("cc", "Demand as a formula of M or prices", "\"as a function of her budget M\", \"derive the demand curve\"", "cc-demandfn")
+add_opt("cc", "Find the prices that make a bundle optimal", "\"government wants him to consume exactly x = 40, y = 5. Find p_x, p_y\"", "cc-inverse")
+add_opt("cc", "Income & substitution effect (graph)", "\"explain with a graph the income and substitution effect\"", "cc-incsub")
+add_trap("cc-cd", "Powers that don't add to 1 (e.g. X^{½}·Y^{¼}): shares are ½ ÷ ¾ = 2/3 and ¼ ÷ ¾ = 1/3. A number in front (100·…) changes nothing.")
+add_trap("cc-cd", "Log form a·ln x + b·ln y works exactly the same: shares a/(a+b) and b/(a+b).")
+add_ex("cc-cd", "Retake Jan 2013 · Q3 (powers don't add to 1)", "U = 100·X^{½}·Y^{¼}, M = 150, P_X = 1, P_Y = 10.",
+ ["½ + ¼ = ¾", "share X = ½ ÷ ¾ = 2/3, share Y = ¼ ÷ ¾ = 1/3",
+  "X* = (2/3)·150 / 1 = 100", "Y* = (1/3)·150 / 10 = 5"], "X* = 100, Y* = 5")
+add_ex("cc-cd", "Regular 2017/18 · Q1 A (a square)", "U = X²·Y, P_X = 1, P_Y = 2, M = 150. Also give the utility.",
+ ["Powers 2 and 1 → shares 2/3 and 1/3", "X* = (2/3)·150 / 1 = 100", "Y* = (1/3)·150 / 2 = 25",
+  "U = 100²·25 = 250,000"], "X* = 100, Y* = 25, U = 250,000")
+add_ex("cc-subs", "Retake 2020/21 · Q2 C (a tie)", "U = 4x + y, M = 100, p_x = 8, p_y = 2.",
+ ["x: 4/8 = 0.5", "y: 1/2 = 0.5", "Equal → tie"], "Indifferent: any bundle with 8x + 2y = 100 is optimal")
+add_trap("cc-subs", "Asked to draw? Budget line hits the axes at M/p_x and M/p_y. Indifference curves are straight lines.")
+add_ex("cc-switch", "Regular 2022/23 · Q2 B", "U = x + 0.2y, budget 140, p_y = 10. Smallest integer p_x that makes her buy only y? How many y?",
+ ["Only y when 0.2/10 > 1/p_x", "0.02 > 1/p_x → p_x > 50", "Tie at 50 → take 51", "y = 140 / 10 = 14"], "p_x = 51, she buys 14 units of y")
+add_trap("cc-comp", "Asked \"what type of preferences?\" → perfect complements (L-shaped indifference curves).")
+add_ex("cc-comp", "Regular 2023/24 · Q2 C", "U = min{2x, y}, M = 100, p_x = 1, p_y = 2.",
+ ["Ratio: y = 2x", "x + 2·(2x) = 100 → 5x = 100", "x = 20, y = 40, U = min{40, 40} = 40"], "x = 20, y = 40")
+add_ex("cc-mu", "Regular 2011 · Q5 (MRS at a bundle)", "U = 0.4·ln A + 0.6·ln B, bananas cost twice as much as apples. (a) With 9 bananas and 3 apples, how many bananas would she give up for one more apple? (b) Optimal apples = 8: how many bananas?",
+ ["MU_A = 0.4/A, MU_B = 0.6/B", "MRS = MU_A/MU_B = (0.4·B)/(0.6·A) = (2/3)·B/A",
+  "(a) (2/3)·9/3 = 2 bananas", "(b) optimum: MRS = P_A/P_B = ½ → (2/3)·B/8 = ½ → B = 6"], "(a) 2 bananas (b) 6 bananas")
+
+recipe("cc-demandfn", "Consumer choice", "Demand as a formula of the budget or the price", short="Demand formula",
+ spot=["\"as a function of M\"", "\"derive the demand curve\"", "\"price elasticity of demand\" for a Cobb-Douglas person"],
+ goal="x* written with M (or p_x) still in it.",
+ steps=[("Use the Cobb-Douglas shortcut but **keep the letter** you don't know.", "x* = [a/(a+b)] · M / p_x"),
+        ("Income rises → x* rises → normal good."),
+        ("Price elasticity of a Cobb-Douglas demand = **−1** (spending on x never changes).")],
+ examples=[("Regular 2019/20 · Q3 C", "U = B^{⅔}·S^{⅓}, P_B = 60, P_S = 30, budget M (unknown).",
+   ["B* = (2/3)·M / 60 = M / 90", "S* = (1/3)·M / 30 = M / 90"], "B* = S* = M/90")],
+ next=[("Cobb-Douglas bundle", "cc-cd")])
+
+recipe("cc-inverse", "Consumer choice", "Find the prices that make a given bundle optimal", short="Prices for a target bundle",
+ spot=["\"wants him to consume exactly x = …, y = …\"", "\"find p_x and p_y\""],
+ goal="Two prices.",
+ steps=[("Optimum needs MRS = p_x / p_y. Compute MRS at the target bundle."),
+        ("That gives p_y in terms of p_x."),
+        ("Put both into the budget p_x·x + p_y·y = M and solve.")],
+ examples=[("Regular 2023/24 · Q2 B", "U = 12·x^{0.2}·y^{0.8}, M = 100. Target x = 40, y = 5.",
+   ["MRS = (0.2/0.8)·(y/x) = 0.25·5/40 = 1/32", "p_x/p_y = 1/32 → p_y = 32·p_x",
+    "40·p_x + 5·32·p_x = 100 → 200·p_x = 100", "p_x = 0.5, p_y = 16"], "p_x = 0.5, p_y = 16")])
+
+recipe("cc-incsub", "Consumer choice", "Income & substitution effect (graph)", short="Income & substitution",
+ spot=["\"income and substitution effect\"", "\"explain with a graph\""],
+ goal="A graph that splits a price change into two moves.",
+ steps=[("Draw the old budget line and the optimum A."),
+        ("Price of x falls → budget line pivots out. New optimum C."),
+        ("Draw a **helper line**: new slope, but tangent to the **old** indifference curve → point B."),
+        ("A → B = **substitution effect** (x got relatively cheaper, always more x)."),
+        ("B → C = **income effect** (you feel richer: more x if normal, less if inferior).")],
+ traps=["Perfect complements: no substitution effect. Perfect substitutes: can jump corner to corner."],
+ fig="l5-is-normal.png", figCaption="Substitution effect then income effect for a normal good.")
+
+recipe("cc-axioms", "Consumer choice", "Which preference rule is broken? (old exams)", short="Preference rules",
+ spot=["\"which property/assumption of preferences is violated?\""],
+ goal="Name the rule.",
+ steps=[("**Completeness**: you can always rank any two bundles. \"Can't compare C and E\" breaks it."),
+        ("**Transitivity**: A > B and B > C means A > C. A circle (B > C, E > B, C > E) breaks it."),
+        ("**More is better (monotonicity)**: more of both is better. Preferring a bundle with **less** breaks it. Also why indifference curves slope down."),
+        ("**Convexity**: averages beat extremes. Liking the ends more than the middle point breaks it.")],
+ examples=[("Retake Jan 2013 · Q1", "A(2,3), B(6,3), C(2,7), E(4,5), F(6,5), G(5,4). Which rule is broken? (a) B preferred to F (b) can't rank C and E (c) B > C, E > B, C > E (d) E ~ B but E > G.",
+   ["(a) F has more of y, same x → monotonicity", "(b) completeness", "(c) transitivity",
+    "(d) G is the middle of E and B → convexity"], None)])
+
+# ---- supply & demand
+add_opt("sd", "Two groups → one market demand", "two demand curves, \"aggregate / market demand\", \"is it linear?\"", "sd-aggregate", pos=1)
+add_opt("sd", "% of the tax paid by consumers", "\"what percentage of the tax is paid by consumers\", \"tax burden\"", "sd-share")
+add_opt("sd", "Which market should be taxed?", "two markets, \"maximise revenue\", \"smallest loss of CS\"", "sd-whichmarket")
+add_opt("sd", "Price ceiling or floor", "\"maximum price\", \"price ceiling\", \"minimum price\"", "sd-ceiling")
+add_trap("sd-eq", "Odd demand like Q = 1/p: set 1/p = supply and solve (you may get p² = …).")
+add_trap("sd-elast", "Q = 1/p or P = 100/Q: elasticity is **−1 at every point** (constant elasticity).")
+add_step("sd-elast", "Revenue: if |ε| < 1, raising the price **raises** revenue. If |ε| > 1, it lowers revenue.")
+add_ex("sd-tax", "Retake 2021/22 · Q1 D (tax on producers)", "p = 30 − ¼Q (demand), p = ⅙Q (supply), tax 10 on producers.",
+ ["Producers need p_b − 10 = ⅙Q", "30 − ¼Q − 10 = ⅙Q", "20 = (¼ + ⅙)Q = (5/12)Q → Q = 48",
+  "p_b = 30 − 12 = 18, p_s = 18 − 10 = 8"], "Q = 48, consumers pay 18, producers keep 8")
+add_step("sd-subsidy", "Target Q given? The subsidy = demand price − supply price **at that Q**.")
+add_trap("sd-welfare", "Flat (horizontal) long-run supply → PS = 0 and consumers pay the whole tax.")
+add_ex("sd-welfare", "Retake 2023/24 · Q1 E (% drop)", "q = 12 − 6p (demand, top price 2). Before: p = 1, q = 6. After τ = 1: p_b = 1.25, q = 4.5. Scrap the tax if CS falls more than 50%?",
+ ["CS before = ½·(2 − 1)·6 = 3", "CS after = ½·(2 − 1.25)·4.5 = 1.6875",
+  "Fall = (3 − 1.6875)/3 = 43.75%"], "43.75% < 50% → keep the tax")
+
+recipe("sd-aggregate", "Supply & demand", "Add two demand curves (market demand, kink)", short="Aggregate demand",
+ spot=["Two buyer groups / markets", "\"market demand\", \"aggregate demand\", \"is it linear?\""],
+ goal="One demand curve, usually with a kink.",
+ steps=[("Write each as **Q = …** (direct). You add quantities, not prices.", "p = 30 − 2q → q = 15 − p/2"),
+        ("Each group only buys **below its top price**."),
+        ("Above the lower top price: only the bigger group buys. Below it: add both."),
+        ("So it is **not** linear — it kinks at the lower top price.")],
+ traps=["Adding p = … equations directly is wrong.", "Check which piece your answer price lands on."],
+ examples=[("Retake 2022/23 · Q2 A", "p₁ = 30 − 2q₁ and p₂ = 80 − 2q₂.",
+   ["q₁ = 15 − p/2 (only if p < 30)", "q₂ = 40 − p/2 (only if p < 80)",
+    "p < 30: Q = 55 − p", "30 ≤ p < 80: Q = 40 − p/2"], "Kinked at p = 30, so not linear")],
+ next=[("Monopoly with one price for both", "mono-uniform")])
+
+recipe("sd-share", "Taxes", "% of the tax paid by consumers", short="Tax share %",
+ spot=["\"what percentage of the tax is paid by consumers?\""],
+ goal="Consumer share and producer share in %.",
+ steps=[("Find the price **without** tax (P*) and the price buyers pay **with** tax (p_b)."),
+        ("Consumer share = (p_b − P*) / t.", "producer share = 1 − consumer share"),
+        ("Check with elasticities: the more **inelastic** side pays more.")],
+ examples=[("Regular 2020/21 · Q1", "Supply p = Q, tax 2 on consumers. Denmark demand p = 10 − Q, Jamaica demand p = 10 − 3Q.",
+   ["Denmark: no tax P* = 5. Tax: 10 − Q − 2 = Q → Q = 4, p_b = 6 → (6 − 5)/2 = 50%",
+    "Jamaica: no tax P* = 2.5. Tax: 10 − 3Q − 2 = Q → Q = 2, p_b = 4 → (4 − 2.5)/2 = 75%"],
+   "Denmark 50%, Jamaica 75% (steeper, more inelastic demand pays more)")],
+ next=[("Who pays? (explain)", "sd-incidence")])
+
+recipe("sd-whichmarket", "Taxes", "Which market to tax?", short="Which market to tax",
+ spot=["Two markets, same tax, \"which gives more revenue / hurts consumers least?\""],
+ goal="Compare revenue and CS loss.",
+ steps=[("Do the tax in each market (p_b = p_s + t)."),
+        ("Revenue = t · Q_new. CS loss = CS before − CS after."),
+        ("Rule: **inelastic** market → more revenue (Q barely falls). **Elastic** market → buyers dodge it.")],
+ examples=[("Regular 2022/23 · Q1 D–E", "Supply q = p. A: p = 15 − ½q. B: p = 30 − 2q. Tax 3 on consumers.",
+   ["Both start at q = 10, p = 10",
+    "A: 15 − ½q − 3 = q → q = 8 → revenue 24; CS 25 → 16, loss 9",
+    "B: 30 − 2q − 3 = q → q = 9 → revenue 27; CS 100 → 81, loss 19"],
+   "Revenue: tax B (27 > 24). Smallest CS loss: tax A (9 < 19)")])
+
+recipe("sd-ceiling", "Supply & demand", "Price ceiling or price floor", short="Ceiling / floor",
+ spot=["\"price ceiling\", \"maximum price\" (below P*)", "\"price floor\", \"minimum price\" (above P*)"],
+ goal="New Q, shortage/surplus, CS, PS, DWL.",
+ steps=[("Ceiling **below** P* → sellers decide: Q = supply at the ceiling. Shortage = demand − supply."),
+        ("Floor **above** P* → buyers decide: Q = demand at the floor. Surplus = supply − demand."),
+        ("CS and PS: areas up to the **new** Q. DWL = triangle between new Q and old Q*.")],
+ traps=["A ceiling above P* (or floor below P*) does nothing."],
+ examples=[("Regular 2013 · Q1 c", "Q_D = 100 − P, Q_S = P (so P* = 50, Q* = 50). Ceiling at 40.",
+   ["Q_S = 40, Q_D = 60 → shortage 20", "PS = ½·40·40 = 800",
+    "CS = area under demand above 40, for 40 units = 60·40 − ½·40·40 = 1600",
+    "DWL = ½·(60 − 40)·(50 − 40) = 100"], "Q = 40, shortage 20, CS 1600, PS 800, DWL 100")])
+
+# ---- monopoly
+add_opt("mono", "Two markets, but ONE price for both", "\"not able to price discriminate\"", "mono-uniform", pos=2)
+add_opt("mono", "Tax on a monopolist", "\"tax of … per unit\" + \"monopolist\"", "mono-tax")
+add_opt("mono", "Markup, Lerner index, market power", "\"price markup\", \"a lot of or little market power\"", "mono-lerner")
+add_trap("mono-basic", "Rising MC (TC = 3q² + 2q → MC = 6q + 2): set MR = MC, both sides have Q.")
+add_trap("mono-basic", "Big fixed cost? Check profit > 0, else it wouldn't operate in the long run.")
+add_ex("mono-basic", "Retake 2023/24 · Q2 A (rising MC, direct demand)", "TC = 3q² + 2q, demand q = 26 − p.",
+ ["Flip: p = 26 − q → MR = 26 − 2q", "MC = 6q + 2", "26 − 2q = 6q + 2 → 24 = 8q → q = 3",
+  "p = 26 − 3 = 23"], "q = 3, p = 23")
+add_step("mono-pd", "MC rises with **total** output (e.g. TC = 2Q²)? Set MR₁ = MR₂ = MC(q₁ + q₂). If one q comes out **negative**, that market isn't served: set it to 0 and redo with the other.")
+add_ex("mono-pd", "Retake 2022/23 · Q2 B–C (corner!)", "TC = 2Q² (MC = 4Q, Q = q₁ + q₂). p₁ = 30 − 2q₁, p₂ = 80 − 2q₂.",
+ ["MR₁ = 30 − 4q₁, MR₂ = 80 − 4q₂", "Solving both gives q₁ < 0 → market 1 not served",
+  "Only market 2: 80 − 4q₂ = 4q₂ → q₂ = 10, p₂ = 60",
+  "Check: MC = 40 > MR₁(0) = 30 → serving market 1 loses money"], "Market 1: nothing. Market 2: q = 10, p = 60")
+
+recipe("mono-uniform", "Monopoly", "Two markets, one price (no discrimination)", short="One price, two markets",
+ spot=["Two demand curves but \"not able to price discriminate\""],
+ goal="One Q and one P for the combined market.",
+ steps=[("Add the two demands as **Q = …** (see aggregate demand)."),
+        ("Flip back to p = … for the part where both buy."),
+        ("MR = MC → Q, then P from that combined demand."),
+        ("Check the price is below **both** top prices. If not, only one market buys — redo with that one.")],
+ examples=[("Regular 2019/20 · Q2 E", "P_DK = 50 − 5Q, P_UK = 100 − 5Q, TC = 10Q.",
+   ["Q_DK = 10 − P/5, Q_UK = 20 − P/5", "Both buy (P < 50): Q = 30 − 0.4P → P = 75 − 2.5Q",
+    "MR = 75 − 5Q = 10 → Q = 13", "P = 75 − 2.5·13 = 42.5 (< 50 ✓)"], "Q = 13, P = 42.5")],
+ next=[("Aggregate demand", "sd-aggregate"), ("With price discrimination", "mono-pd")])
+
+recipe("mono-tax", "Monopoly", "Tax on a monopolist", short="Monopoly + tax",
+ spot=["\"monopolist\" + \"tax of … per unit\""],
+ goal="New Q, price consumers pay, price the firm keeps.",
+ steps=[("Tax on consumers: the firm keeps demand price − t. So shift demand **down** by t.", "p_firm = (a − bQ) − t"),
+        ("New MR from that: same start (a − t), double slope."),
+        ("MR = MC → Q. Consumers pay the demand price at Q; the firm keeps that minus t.")],
+ examples=[("Regular 2017/18 · Q2 E", "Q = 20 − 2P (→ P = 10 − ½Q), TC = Q² + 2Q + 1, tax 2 on consumers.",
+   ["Firm keeps 10 − ½Q − 2 = 8 − ½Q → MR = 8 − Q", "MC = 2Q + 2",
+    "8 − Q = 2Q + 2 → Q = 2", "Consumers pay 10 − 1 = 9, firm keeps 7",
+    "(No tax: 10 − Q = 2Q + 2 → Q ≈ 2.67, P ≈ 8.67)"], "Q = 2, consumers pay 9, firm keeps 7")])
+
+recipe("mono-lerner", "Monopoly", "Markup, Lerner index, market power", short="Lerner index",
+ spot=["\"markup\", \"market power\", \"Lerner\""],
+ goal="L = (P − MC)/P, and what it says.",
+ steps=[("Solve the monopoly (MR = MC) → P, MC at that Q."),
+        ("Lerner = (P − MC) / P. It also equals 1 / |ε| at that point.", "L = (P − MC)/P = 1/|ε|"),
+        ("Big L (close to 1) = a lot of market power. Elastic demand → small L.")],
+ examples=[("Retake 2023/24 · Q2 B", "TC = 3q² + 2q, demand q = 26 − p. Solution q = 3, p = 23.",
+   ["MC = 6·3 + 2 = 20", "L = (23 − 20)/23 ≈ 0.13", "ε = (dq/dp)·p/q = −1·23/3 ≈ −7.7 → 1/7.7 ≈ 0.13 ✓"],
+   "Markup ≈ 13% — little market power (very elastic demand)")])
+
+# ---- perfect competition
+add_opt("pc", "Firm supply curve from TC", "\"derive the supply curve of the firm\", cubic TC, \"minimum of MC\"", "pc-supply")
+add_opt("pc", "Production function (K, L)", "Q = K^{a}·L^{b}, MRTS, returns to scale, cheapest inputs, supply from production", "pc-production")
+add_trap("pc-lr", "q can be ugly (q = √(65/15) ≈ 2.08) and n can be a fraction (12.5) — that's fine, say \"about\".")
+add_trap("pc-lr", "Short-run **losses** → firms **leave** → price goes **up** in the long run.")
+add_ex("pc-lr", "Retake 2022/23 · Q1 D (losses → exit)", "TC = 15Q² + 5Q + 65.",
+ ["AC = 15Q + 5 + 65/Q", "Lowest AC: 15 − 65/Q² = 0 → Q = √(65/15) ≈ 2.08",
+  "p = AC(2.08) ≈ 31.2 + 5 + 31.2 ≈ 67.4"], "q ≈ 2.08, long-run price ≈ 67.4")
+
+recipe("pc-supply", "Perfect competition", "The firm's supply curve from TC", short="Supply from TC",
+ spot=["\"derive the supply curve\"", "cubic TC like Q³ − 4Q² + 5Q"],
+ goal="Supply = the MC curve, above min AVC.",
+ steps=[("MC = derivative of TC."),
+        ("Min AVC: derivative of AVC = 0."),
+        ("Supply: P = MC for prices **above** min AVC. Below it: Q = 0."),
+        ("Market supply of n firms: write q = … and multiply by n.")],
+ examples=[("Regular 2019/20 · Q1 B–D", "TC = Q³ − 4Q² + 5Q (no FC), demand Q = 15 − P.",
+   ["MC = 3Q² − 8Q + 5; lowest MC: 6Q − 8 = 0 → Q = 4/3",
+    "AVC = AC = Q² − 4Q + 5; lowest: 2Q − 4 = 0 → Q = 2, AC = 1",
+    "Long run: p = 1, each firm q = 2", "Q = 15 − 1 = 14 → n = 7, PS = 0"], "LR p = 1, q = 2, 7 firms")])
+
+recipe("pc-production", "Firm costs", "Production function: MRTS, cheapest inputs, returns to scale", short="Production (K, L)",
+ spot=["Q = K^{a}·L^{b}", "\"MRTS\", \"returns to scale\", \"cost-minimising\", wage w and rental rate r"],
+ goal="Depends on the question — pick the line below.",
+ steps=[("**MP**: derivative of Q w.r.t. L (MP_L) or K (MP_K)."),
+        ("**MRTS** = MP_L / MP_K. For Cobb-Douglas: (b·K)/(a·L)."),
+        ("**Cheapest inputs** for a given Q: MRTS = w / r → K in terms of L → put into Q."),
+        ("**Returns to scale**: add the powers. > 1 increasing, = 1 constant, < 1 decreasing."),
+        ("**Supply with K fixed**: write L from Q, VC = w·L, MC = VC′, then P = MC.")],
+ examples=[("Regular 2017/18 · Q3 C", "Q = K^{0.25}·L^{0.75}, r = 5, w = 10, make Q = 100 cheaply.",
+   ["MRTS = 0.75K / 0.25L = 3K/L", "3K/L = 10/5 = 2 → K = (2/3)·L",
+    "100 = ((2/3)L)^{0.25}·L^{0.75} = (2/3)^{0.25}·L", "L ≈ 110.67, K ≈ 73.78"], "L ≈ 110.7, K ≈ 73.8"),
+  ("Regular 2016/17 · Q1 B–C (supply)", "Q = K^{0.5}·L^{0.5}, K = 9, w = 9, 10 firms.",
+   ["Q = 3·√L → L = Q²/9", "VC = 9·Q²/9 = Q² → MC = 2Q", "Firm: P = 2q → q = P/2", "10 firms: Q = 5P"], "Market supply Q = 5P"),
+  ("Regular 2019/20 · Q1 A", "Q = L^{0.25}·K^{0.25}.", ["0.25 + 0.25 = 0.5 < 1"], "Decreasing returns to scale")],
+ fig="l6-isoquant-isocost.png")
+
+# ---- externalities
+add_trap("ext-coase", "Right reversed (you have the right to clean air)? Then **Greg** must pay **you** to smoke — the outcome is the same efficient one, only who pays changes.")
+add_trap("ext-coase", "If transaction costs are bigger than the gains, no deal happens.")
+add_ex("ext-neg", "Built from Regular 2024/25 · Q2 D", "p = 1200 − 4Q, supply p = 2Q, MC_E = 480. Market Q vs social Q, and the DWL of doing nothing?",
+ ["Market: 1200 − 4Q = 2Q → Q = 200", "Social: 1200 − 4Q = 2Q + 480 → Q = 120",
+  "DWL = ½·480·(200 − 120) = 19,200"], "Market 200, optimum 120, DWL 19,200, tax 480 fixes it")
+add_ex("ext-permits", "Practice (made up)", "Two households must cut 10 units of water in total. Cutting costs A 2 per unit, B 5 per unit. Manager gives 5 cuts each. Can trading help?",
+ ["Equal split: 5·2 + 5·5 = 35", "Let A do all 10 cuts (B pays A for it): 10·2 = 20",
+  "Same total cut, 15 cheaper"], "Yes: trading moves the cutting to whoever does it cheapest")
+
+# ---- game theory
+add_opt("game", "Repeated game (prisoner's dilemma)", "\"played 7 times\", \"can cooperation be sustained?\"", "g-repeated")
+add_opt("game", "Someone moves first (game tree)", "\"moves first\", \"sequential\", \"credible\"", "g-sequential")
+add_trap("g-ide", "**Weakly** dominated (equal in one cell) is not strictly dominated — don't remove it when they ask for strict.")
+add_trap("g-pure", "Ties give **several** best responses — that can create extra equilibria (e.g. a 2×4 with three NE).")
+
+recipe("g-repeated", "Game theory", "Repeated prisoner's dilemma", short="Repeated game",
+ spot=["The same game \"played N times\"", "\"can cooperation be sustained?\""],
+ goal="Prediction with a known end vs an unknown end.",
+ steps=[("**Known last round**: in the last round nobody can be punished → defect. Then the round before is like the last → defect. All the way back: **defect every round** (backward induction)."),
+        ("**No known end** (could go on): cooperation can survive with \"I cooperate as long as you do\" strategies."),
+        ("**Real data**: people cooperate early and drop near the end. Fixes: communication, punishment, reputation, unknown end.")])
+
+recipe("g-sequential", "Game theory", "Game tree: one player moves first", short="Game tree",
+ spot=["\"moves first\", \"observes\", \"sequential\", \"credible threat\""],
+ goal="The subgame-perfect equilibrium.",
+ steps=[("Start at the **end** of the tree. Pick the best move for whoever moves last."),
+        ("Replace that branch with its payoff. Step back one move. Repeat."),
+        ("A threat is **not credible** if carrying it out would hurt the player making it.")],
+ examples=[("Practice (made up)", "Entrant: Out → (0, 10). In → Incumbent chooses Fight → (−2, 2) or Accommodate → (3, 5). (Entrant first.)",
+   ["Last move: incumbent compares Fight 2 vs Accommodate 5 → Accommodate",
+    "Entrant compares Out 0 vs In 3 → In"], "(In, Accommodate). The fight threat is not credible")])
+
+# ---- oligopoly (old)
+choice("olig", "Two or more firms competing (old exams 2011–2013)", short="Oligopoly", options=[
+ ("Cournot: choose quantities at the same time", "\"Cournot\", \"simultaneously choose output\"", "o-cournot"),
+ ("Stackelberg: one firm chooses first", "\"leader\", \"follower\", \"moves first\"", "o-stackelberg"),
+ ("Bertrand: choose prices", "\"Bertrand\", \"compete in prices\"", "o-bertrand"),
+])
+recipe("o-cournot", "Oligopoly", "Cournot duopoly", short="Cournot",
+ spot=["Two identical firms choose quantities simultaneously"],
+ goal="q for each firm, total Q, P.",
+ steps=[("Firm 1's MR treats q₂ as fixed: P = a − b(q₁ + q₂) → MR₁ = a − 2b·q₁ − b·q₂."),
+        ("MR₁ = MC → q₁ in terms of q₂ (best response)."),
+        ("Same firms → q₁ = q₂. Shortcut: q = (a − c) / (3b) each.")],
+ examples=[("Regular 2013 · Q4", "P = 15 − Q, TC = 5Q each.",
+   ["q = (15 − 5)/3 ≈ 3.33 each, Q ≈ 6.67, P ≈ 8.33",
+    "Compare: monopoly Q = 5, P = 10 · competition Q = 10, P = 5"], "Cournot sits between monopoly and competition")])
+recipe("o-stackelberg", "Oligopoly", "Stackelberg: leader and follower", short="Stackelberg",
+ spot=["One firm picks quantity first, the other sees it"],
+ goal="Leader q, follower q, price, profits.",
+ steps=[("Follower's best response (as in Cournot): q₂ = (a − c − b·q₁)/(2b)."),
+        ("Put it into the leader's demand, then leader does MR = MC. Shortcut (same costs): q₁ = (a − c)/(2b), q₂ = half of that."),
+        ("Price from demand. Profit = (P − MC)·q − FC.")],
+ examples=[("Regular 2011 · Q1 b", "P = 78 − 2Q, TC = 10 + 2Q each.",
+   ["q₁ = (78 − 2)/(2·2) = 19", "q₂ = (76 − 2·19)/4 = 9.5", "P = 78 − 2·28.5 = 21",
+    "π₁ = 19·19 − 10 = 351, π₂ = 9.5·19 − 10 = 170.5"], "Leader 19, follower 9.5, P = 21, profits 351 and 170.5")])
+recipe("o-bertrand", "Oligopoly", "Bertrand: competing in prices", short="Bertrand",
+ spot=["Identical firms choose prices"],
+ goal="The price.",
+ steps=[("Same product, same MC: whoever is cheaper takes all the buyers → they undercut each other."),
+        ("Ends at **P = MC**, zero profit — even with only two firms.")])
+
+# ---- risk & expected utility
+choice("risk", "Risk & expected utility: what are they asking?", short="Risk", help=
+"**EV** = average money. **EU** = average happiness. **CE** = sure money that feels as good as the gamble.", options=[
+ ("Risk averse, neutral or loving?", "\"what is his attitude towards risk?\", U = √Y, Y², Y^{r}", "r-attitude"),
+ ("Expected value & expected utility", "\"calculate EV, EU and U(EV)\"", "r-eu"),
+ ("Certainty equivalent, risk premium, offer to buy/sell", "\"how much is she willing to pay\", \"minimum price to sell\", \"risk premium\"", "r-ce"),
+ ("Insurance / protection / pay to avoid a risk", "\"maximum willingness to pay for insurance / the pass\"", "r-insurance"),
+ ("Moving money from rich to poor", "\"does total utility rise if 1 kr moves from Linda to Mark?\"", "r-redis"),
+])
+recipe("r-attitude", "Risk", "Risk averse, neutral or loving?", short="Risk attitude",
+ spot=["U(Y) given, \"attitude towards risk\""],
+ goal="Name it from the shape of U.",
+ steps=[("Look at the power of Y:", "U = √Y (power < 1) → curved down → **risk averse**",
+         "U = 4Y (power = 1) → straight → **risk neutral**", "U = Y² (power > 1) → curved up → **risk loving**"),
+        ("Formal: U″ < 0 averse, = 0 neutral, > 0 loving.", "U = Y^{r}: U″ = r(r − 1)·Y^{r−2} → r < 1 averse, r = 1 neutral, r > 1 loving")])
+recipe("r-eu", "Risk", "Expected value, expected utility, U(EV)", short="EV & EU",
+ spot=["Probabilities and money amounts", "\"calculate EV, EU\""],
+ goal="Three numbers and a comparison.",
+ steps=[("EV = Σ probability · money."),
+        ("EU = Σ probability · U(money). Apply U **before** averaging."),
+        ("U(EV) = U of the average."),
+        ("EU < U(EV) → averse. EU = U(EV) → neutral. EU > U(EV) → loving.")],
+ examples=[("Regular 2020/21 · Q2 B", "U = Y². 80%: 10 kr, 20%: 2000 kr.",
+   ["EV = 0.8·10 + 0.2·2000 = 408", "EU = 0.8·100 + 0.2·4,000,000 = 800,080",
+    "U(EV) = 408² = 166,464"], "EU > U(EV) → risk loving")],
+ next=[("Certainty equivalent", "r-ce")])
+recipe("r-ce", "Risk", "Certainty equivalent, risk premium, buy/sell a lottery", short="CE & risk premium",
+ spot=["\"how much would she pay for the ticket\"", "\"minimum price to sell\"", "\"risk premium\"", "\"will he accept an offer of …\""],
+ goal="CE and RP.",
+ steps=[("Compute EU."), ("CE: solve U(CE) = EU.", "√: CE = EU²   ·   Y²: CE = √EU"),
+        ("Risk premium = EV − CE (negative for a risk lover)."),
+        ("Sell the lottery only for **at least CE**. Buy it only for **at most CE**.")],
+ traps=["Prizes × 100 → EV, CE and RP all × 100 (for power utilities)."],
+ examples=[("Regular 2017/18 · Q1 D", "U = √Y. 20%: 100, 80%: 25.",
+   ["EV = 20 + 20 = 40", "EU = 0.2·10 + 0.8·5 = 6", "CE = 6² = 36", "RP = 40 − 36 = 4"], "CE = 36, risk premium = 4"),
+  ("Regular 2022/23 · Q3 C–D", "Bob U = w². 30%: 0, 70%: 300. Someone offers 230 for his lottery.",
+   ["EU = 0.7·90,000 = 63,000", "CE = √63,000 ≈ 251", "EV = 210 → RP = 210 − 251 = −41"],
+   "Reject 230. Minimum price ≈ 251 (risk lover, negative RP)")])
+recipe("r-insurance", "Risk", "Insurance: most you'd pay to remove a risk", short="Insurance / WTP",
+ spot=["\"maximum willingness to pay\" for insurance, a pass, protection"],
+ goal="The biggest sure payment that still beats taking the risk.",
+ steps=[("EU without protection = Σ p · U(wealth in each case)."),
+        ("With protection you're certain: U(W − X)."), ("Max WTP: U(W − X) = EU → solve X."),
+        ("Buy if the price ≤ X.")],
+ examples=[("Regular 2013 · Q3", "Pat: U = √W, W = 1000. 1% chance of a 700 fine; a pass costs 75. Then she thinks the chance is 10%.",
+   ["1%: EU = 0.99·√1000 + 0.01·√300 ≈ 31.48 → 1000 − X = 31.48² ≈ 991 → X ≈ 9",
+    "75 > 9 → don't buy",
+    "10%: EU = 0.9·√1000 + 0.1·√300 ≈ 30.19 → X ≈ 88.4 → buy (75 < 88.4)"],
+   "1%: max 9, don't buy. 10%: max 88.4, buy")])
+recipe("r-redis", "Risk", "Moving money between people (diminishing MU)", short="Redistribution",
+ spot=["Two people with the same U, different incomes, \"move 1 kr\""],
+ goal="Does total utility rise?",
+ steps=[("MU of money is higher for the poorer person (concave U)."),
+        ("Moving 1 kr poor ← rich: the poor gain more than the rich lose → total rises."),
+        ("Check with numbers: total U before vs after.")],
+ examples=[("Retake 2023/24 · Q3 D–E", "U = 3√Y. Mark has 9, Linda 25. Move 1 kr from Linda to Mark.",
+   ["Before: 3·3 + 3·5 = 24", "After: 3·√10 + 3·√24 ≈ 9.49 + 14.70 = 24.18"], "Total utility rises (24 → 24.18)")])
+
+# ---- discussion
+add_opt("disc", "Free entry experiment (cab drivers)", "\"how many drivers entered\", rounds of entry", "d-entry")
+add_opt("disc", "Perfect-competition assumptions", "\"state the assumptions\", \"which assumption would you relax\"", "d-assumptions")
+add_opt("disc", "Repeated prisoner's dilemma experiment", "\"played 4 rounds with a fixed partner\"", "g-repeated")
+add_step("d-public", "Payoff check with numbers: endowment 10, each 1 put in pays 0.5 to everyone. Your payoff = 10 − c + 0.5·(all contributions). Putting in 1 more costs you 1 and returns 0.5 → free-riding pays.")
+recipe("d-entry", "Explain in words", "Free entry experiment (cab drivers)", short="Entry experiment",
+ spot=["Rounds where players choose to enter a market, long-run prediction given"],
+ goal="Explain why entry goes up and down.",
+ steps=[("Too many entered → losses → some leave next round."), ("Too few → profits → more enter."),
+        ("Over the rounds it swings **around** the long-run number (zero profit). That's free entry at work.")])
+recipe("d-assumptions", "Explain in words", "Perfect competition assumptions", short="PC assumptions",
+ spot=["\"state the assumptions of perfect competition\"", "\"which assumption would you relax to explain …\""],
+ goal="List them, then relax the right one.",
+ steps=[("Many buyers & sellers (price takers) · same product · full information · free entry & exit · no transaction costs."),
+        ("Prices differ between sellers (dentists)? Relax **same product** or **full information** (search costs)."),
+        ("Tax: consumers pay more when it's on producers? Relax **full information** (they don't notice taxes in the price) or **price taking**.")])
+
+N["edge-plan"]["next"] = [dict(label="Back to the start", to="start")]
+
 out = dict(title="Exam question solver", start="start", nodes=N)
 p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "solver.json")
 json.dump(out, open(p, "w"), ensure_ascii=False, indent=1)
