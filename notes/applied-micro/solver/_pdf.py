@@ -43,6 +43,11 @@ def block(s):
             out.append('<p>' + '<br>'.join(m(l) for l in lines) + '</p>')
     return ''.join(out)
 
+def exline(l):
+    if isinstance(l, dict):
+        return f'<div class="exl"><div class="sym">{m(l["s"])}</div><div class="num">{m(l["n"])}</div></div>'
+    return f'<div class="exl"><div class="num">{m(l)}</div></div>'
+
 def examples_of(t):
     n = N[t]
     if n['type'] == 'choice': return [o['label'] for o in n['options']]
@@ -80,7 +85,7 @@ def page(i):
             h.append(f'<figure><img src="file://{os.path.abspath(os.path.join(FIG, n["fig"]))}">' + (f'<figcaption>{m(n.get("figCaption"))}</figcaption>' if n.get('figCaption') else '') + '</figure>')
         for e in n.get('examples') or []:
             h.append('<div class="box ex"><div class="src">' + m(e.get('src')) + '</div>' + block(e.get('q')) +
-                     '<div class="mt">' + ''.join(f'<div>{m(l)}</div>' for l in e.get('lines') or []) + '</div>' +
+                     '<div class="mt">' + ''.join(exline(l) for l in e.get('lines') or []) + '</div>' +
                      (f'<div class="ans">✓ {m(e["ans"])}</div>' if e.get('ans') else '') + '</div>')
         if n.get('next'): h.append('<div class="related">Related: ' + ' · '.join(f'<a href="#{x["to"]}">{m(x["label"])} →</a>' for x in n['next'] if x['to'] in N) + '</div>')
     p = paths.get(i, [START, i])
@@ -145,6 +150,9 @@ figcaption { font-size: 11pt; color:#5b6572; }
 #start h1.q { font-size: 22pt; margin: 2px 0 6px; } #start .help { font-size: 12pt; margin-bottom: 6px; }
 #start .crumbs { margin-bottom: 6px; } #start .opt { padding: 5px 14px 3px; margin: 0 0 6px; border-width: 2px; } #start .lab { font-size: 14pt; } #start .exs { font-size: 10pt; margin-top: 1px; line-height: 1.3; } #start .exs li { margin: 0; }
 .opt .desc { margin: 4px 0 2px; font-size: 13pt; color:#3d4651; line-height: 1.4; } #start .desc { font-size: 11.5pt; margin: 1px 0 1px; line-height: 1.3; }
+.exl { margin: 0 0 7px; page-break-inside: avoid; } .exl:last-child { margin-bottom: 0; }
+.sym { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 11pt; color:#2c6aa8; font-weight: 600; }
+.num { font-size: 14pt; }
 sup, sub { font-size: .7em; } code { font-size: .9em; }
 '''
 doc = f'<!doctype html><html><head><meta charset="utf-8"><title>Applied Micro — Exam Question Solver</title><style>{css}</style></head><body>{"".join(page(i) for i in order)}{"".join(idx)}</body></html>'

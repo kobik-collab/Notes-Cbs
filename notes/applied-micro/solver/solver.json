@@ -110,7 +110,9 @@
     },
     {
      "t": "Check: p_x·x* + p_y·y* = M. If yes, you're done.",
-     "m": []
+     "m": [
+      "p_x·x* + p_y·y* = M"
+     ]
     },
     {
      "t": "If they want you to **show the method**: set MRS = p_x / p_y, solve for y in terms of x, put it in the budget.",
@@ -132,10 +134,22 @@
      "src": "Retake 2025/26 · Q1 A",
      "q": "U = x^{1/4} · y^{3/4}, budget M = 80, p_x = 4, p_y = 2. Find the optimal bundle.",
      "lines": [
-      "Shares: x gets 1/4, y gets 3/4 (they add to 1)",
-      "Money on x = ¼ · 80 = 20  →  x* = 20 / 4 = 5",
-      "Money on y = ¾ · 80 = 60  →  y* = 60 / 2 = 30",
-      "Check: 4·5 + 2·30 = 20 + 60 = 80 ✓"
+      {
+       "s": "share_x = a/(a+b) ,  share_y = b/(a+b)",
+       "n": "Shares: x gets 1/4, y gets 3/4 (they add to 1)"
+      },
+      {
+       "s": "x* = share_x·M / p_x",
+       "n": "Money on x = ¼ · 80 = 20  →  x* = 20 / 4 = 5"
+      },
+      {
+       "s": "y* = share_y·M / p_y",
+       "n": "Money on y = ¾ · 80 = 60  →  y* = 60 / 2 = 30"
+      },
+      {
+       "s": "p_x·x* + p_y·y* = M",
+       "n": "Check: 4·5 + 2·30 = 20 + 60 = 80 ✓"
+      }
      ],
      "ans": "x* = 5, y* = 30"
     },
@@ -143,8 +157,14 @@
      "src": "Retake 2025/26 · Q1 B",
      "q": "Same Anna, but now p_y = 4.",
      "lines": [
-      "Money on x is still 20  →  x* = 20 / 4 = 5 (unchanged)",
-      "Money on y is still 60  →  y* = 60 / 4 = 15"
+      {
+       "s": "x* = share_x·M / p_x",
+       "n": "Money on x is still 20  →  x* = 20 / 4 = 5 (unchanged)"
+      },
+      {
+       "s": "y* = share_y·M / p_y",
+       "n": "Money on y is still 60  →  y* = 60 / 4 = 15"
+      }
      ],
      "ans": "x* = 5, y* = 15"
     },
@@ -152,8 +172,14 @@
      "src": "Retake 2024/25 · Q2 C",
      "q": "U = x^{0.75} · y^{0.25}, budget 1200, p_x = 60, p_y = 30. Find the optimal bundle.",
      "lines": [
-      "x* = 0.75 · 1200 / 60 = 900 / 60 = 15",
-      "y* = 0.25 · 1200 / 30 = 300 / 30 = 10"
+      {
+       "s": "x* = [a/(a+b)]·M / p_x",
+       "n": "x* = 0.75 · 1200 / 60 = 900 / 60 = 15"
+      },
+      {
+       "s": "y* = [b/(a+b)]·M / p_y",
+       "n": "y* = 0.25 · 1200 / 30 = 300 / 30 = 10"
+      }
      ],
      "ans": "x* = 15, y* = 10"
     },
@@ -161,10 +187,22 @@
      "src": "Retake Jan 2013 · Q3 (powers don't add to 1)",
      "q": "U = 100·X^{½}·Y^{¼}, M = 150, P_X = 1, P_Y = 10.",
      "lines": [
-      "½ + ¼ = ¾",
-      "share X = ½ ÷ ¾ = 2/3, share Y = ¼ ÷ ¾ = 1/3",
-      "X* = (2/3)·150 / 1 = 100",
-      "Y* = (1/3)·150 / 10 = 5"
+      {
+       "s": "a + b",
+       "n": "½ + ¼ = ¾"
+      },
+      {
+       "s": "share_X = a/(a+b) ,  share_Y = b/(a+b)",
+       "n": "share X = ½ ÷ ¾ = 2/3, share Y = ¼ ÷ ¾ = 1/3"
+      },
+      {
+       "s": "X* = share_X·M / P_X",
+       "n": "X* = (2/3)·150 / 1 = 100"
+      },
+      {
+       "s": "Y* = share_Y·M / P_Y",
+       "n": "Y* = (1/3)·150 / 10 = 5"
+      }
      ],
      "ans": "X* = 100, Y* = 5"
     },
@@ -172,10 +210,22 @@
      "src": "Regular 2017/18 · Q1 A (a square)",
      "q": "U = X²·Y, P_X = 1, P_Y = 2, M = 150. Also give the utility.",
      "lines": [
-      "Powers 2 and 1 → shares 2/3 and 1/3",
-      "X* = (2/3)·150 / 1 = 100",
-      "Y* = (1/3)·150 / 2 = 25",
-      "U = 100²·25 = 250,000"
+      {
+       "s": "share_X = a/(a+b) ,  share_Y = b/(a+b)",
+       "n": "Powers 2 and 1 → shares 2/3 and 1/3"
+      },
+      {
+       "s": "X* = share_X·M / P_X",
+       "n": "X* = (2/3)·150 / 1 = 100"
+      },
+      {
+       "s": "Y* = share_Y·M / P_Y",
+       "n": "Y* = (1/3)·150 / 2 = 25"
+      },
+      {
+       "s": "U* = U(X*, Y*)",
+       "n": "U = 100²·25 = 250,000"
+      }
      ],
      "ans": "X* = 100, Y* = 25, U = 250,000"
     }
@@ -218,7 +268,9 @@
     },
     {
      "t": "If they are **equal**: any bundle on the budget line is optimal. Say that.",
-     "m": []
+     "m": [
+      "a/p_x = b/p_y → any (x, y) with p_x·x + p_y·y = M"
+     ]
     }
    ],
    "traps": [
@@ -232,9 +284,18 @@
      "src": "Retake 2025/26 · Q1 C",
      "q": "Jacob: U = x + 3y, M = 80, p_x = 4, p_y = 2. Find the optimal bundle.",
      "lines": [
-      "x: 1 / 4 = 0.25",
-      "y: 3 / 2 = 1.5  →  y wins",
-      "y* = 80 / 2 = 40, x* = 0"
+      {
+       "s": "MU_x / p_x",
+       "n": "x: 1 / 4 = 0.25"
+      },
+      {
+       "s": "MU_y / p_y",
+       "n": "y: 3 / 2 = 1.5  →  y wins"
+      },
+      {
+       "s": "y* = M / p_y ,  x* = 0",
+       "n": "y* = 80 / 2 = 40, x* = 0"
+      }
      ],
      "ans": "x* = 0, y* = 40"
     },
@@ -242,9 +303,18 @@
      "src": "Retake 2025/26 · Q1 D",
      "q": "Same Jacob, p_y rises to 4.",
      "lines": [
-      "x: 1/4 = 0.25",
-      "y: 3/4 = 0.75  →  y still wins",
-      "y* = 80 / 4 = 20, x* = 0"
+      {
+       "s": "MU_x / p_x",
+       "n": "x: 1/4 = 0.25"
+      },
+      {
+       "s": "MU_y / p_y",
+       "n": "y: 3/4 = 0.75  →  y still wins"
+      },
+      {
+       "s": "y* = M / p_y ,  x* = 0",
+       "n": "y* = 80 / 4 = 20, x* = 0"
+      }
      ],
      "ans": "x* = 0, y* = 20 — the price rise did not make him buy any vegetables"
     },
@@ -252,8 +322,14 @@
      "src": "Regular 2024/25 · Q1 A–B",
      "q": "Anna: U = 4x + 2y, budget 100. (A) p_x = 1, p_y = 1. (B) p_x = 1.5.",
      "lines": [
-      "A: x: 4/1 = 4, y: 2/1 = 2 → x wins → x* = 100, y* = 0",
-      "B: x: 4/1.5 ≈ 2.67, y: 2 → x still wins → x* = 100/1.5 ≈ 66.67, y* = 0"
+      {
+       "s": "MU_x/p_x vs MU_y/p_y → x* = M / p_x",
+       "n": "A: x: 4/1 = 4, y: 2/1 = 2 → x wins → x* = 100, y* = 0"
+      },
+      {
+       "s": "MU_x/p_x vs MU_y/p_y → x* = M / p_x",
+       "n": "B: x: 4/1.5 ≈ 2.67, y: 2 → x still wins → x* = 100/1.5 ≈ 66.67, y* = 0"
+      }
      ],
      "ans": "A: (100, 0). B: (66.67, 0) — less junk food, but still no healthy food"
     },
@@ -261,9 +337,18 @@
      "src": "Retake 2020/21 · Q2 C (a tie)",
      "q": "U = 4x + y, M = 100, p_x = 8, p_y = 2.",
      "lines": [
-      "x: 4/8 = 0.5",
-      "y: 1/2 = 0.5",
-      "Equal → tie"
+      {
+       "s": "MU_x / p_x",
+       "n": "x: 4/8 = 0.5"
+      },
+      {
+       "s": "MU_y / p_y",
+       "n": "y: 1/2 = 0.5"
+      },
+      {
+       "s": "MU_x/p_x = MU_y/p_y",
+       "n": "Equal → tie"
+      }
      ],
      "ans": "Indifferent: any bundle with 8x + 2y = 100 is optimal"
     }
@@ -310,9 +395,18 @@
      "src": "Regular 2024/25 · Q1 D",
      "q": "Mark: U = min{x, 4y}, budget 100. p_x goes from 1 to 1.5 (p_y = 1). Does junk food (x) fall? Does healthy food (y) rise?",
      "lines": [
-      "Ratio: x = 4y",
-      "Before: 4y + y = 100 → y = 20, x = 80",
-      "After: 1.5·(4y) + y = 100 → 7y = 100 → y ≈ 14.29, x ≈ 57.14"
+      {
+       "s": "a·x = b·y",
+       "n": "Ratio: x = 4y"
+      },
+      {
+       "s": "p_x·(4y) + p_y·y = M",
+       "n": "Before: 4y + y = 100 → y = 20, x = 80"
+      },
+      {
+       "s": "p_x·(4y) + p_y·y = M",
+       "n": "After: 1.5·(4y) + y = 100 → 7y = 100 → y ≈ 14.29, x ≈ 57.14"
+      }
      ],
      "ans": "Junk food falls (80 → 57), but healthy food **also** falls (20 → 14) — the policy fails on healthy food"
     },
@@ -320,9 +414,18 @@
      "src": "Regular 2023/24 · Q2 C",
      "q": "U = min{2x, y}, M = 100, p_x = 1, p_y = 2.",
      "lines": [
-      "Ratio: y = 2x",
-      "x + 2·(2x) = 100 → 5x = 100",
-      "x = 20, y = 40, U = min{40, 40} = 40"
+      {
+       "s": "a·x = b·y",
+       "n": "Ratio: y = 2x"
+      },
+      {
+       "s": "p_x·x + p_y·(2x) = M",
+       "n": "x + 2·(2x) = 100 → 5x = 100"
+      },
+      {
+       "s": "U = min{2x, y}",
+       "n": "x = 20, y = 40, U = min{40, 40} = 40"
+      }
      ],
      "ans": "x = 20, y = 40"
     }
@@ -350,12 +453,15 @@
     {
      "t": "MU_x: take the derivative of U with respect to x. Treat y like a number.",
      "m": [
+      "MU_x = ∂U/∂x",
       "power rule: x^{a} → a·x^{a−1}"
      ]
     },
     {
      "t": "MU_y: same, with respect to y.",
-     "m": []
+     "m": [
+      "MU_y = ∂U/∂y"
+     ]
     },
     {
      "t": "MRS = MU_x / MU_y. Cancel what you can.",
@@ -377,9 +483,18 @@
      "src": "Retake 2024/25 · Q2 A",
      "q": "U = x^{0.75} · y^{0.25}. Find MU_x, MU_y and the MRS.",
      "lines": [
-      "MU_x = 0.75 · x^{−0.25} · y^{0.25}",
-      "MU_y = 0.25 · x^{0.75} · y^{−0.75}",
-      "MRS = MU_x / MU_y = (0.75 · y) / (0.25 · x) = 3y / x"
+      {
+       "s": "MU_x = ∂U/∂x",
+       "n": "MU_x = 0.75 · x^{−0.25} · y^{0.25}"
+      },
+      {
+       "s": "MU_y = ∂U/∂y",
+       "n": "MU_y = 0.25 · x^{0.75} · y^{−0.75}"
+      },
+      {
+       "s": "MRS = MU_x / MU_y",
+       "n": "MRS = MU_x / MU_y = (0.75 · y) / (0.25 · x) = 3y / x"
+      }
      ],
      "ans": "MRS = 3y / x"
     },
@@ -387,9 +502,18 @@
      "src": "Regular 2024/25 · Q1 E",
      "q": "U = x^{0.5}·y^{0.5}. Amalia has x = 25, Lone has x = 64, both y = 1. MU_x for each?",
      "lines": [
-      "MU_x = 0.5 · x^{−0.5} · y^{0.5} = 0.5 · √y / √x",
-      "Amalia: 0.5 · 1 / 5 = 0.10",
-      "Lone: 0.5 · 1 / 8 = 0.0625"
+      {
+       "s": "MU_x = ∂U/∂x",
+       "n": "MU_x = 0.5 · x^{−0.5} · y^{0.5} = 0.5 · √y / √x"
+      },
+      {
+       "s": "MU_x(x = 25, y = 1)",
+       "n": "Amalia: 0.5 · 1 / 5 = 0.10"
+      },
+      {
+       "s": "MU_x(x = 64, y = 1)",
+       "n": "Lone: 0.5 · 1 / 8 = 0.0625"
+      }
      ],
      "ans": "0.10 vs 0.0625 — Lone already has more x, so one more unit adds less (diminishing MU)"
     },
@@ -397,10 +521,22 @@
      "src": "Regular 2011 · Q5 (MRS at a bundle)",
      "q": "U = 0.4·ln A + 0.6·ln B, bananas cost twice as much as apples. (a) With 9 bananas and 3 apples, how many bananas would she give up for one more apple? (b) Optimal apples = 8: how many bananas?",
      "lines": [
-      "MU_A = 0.4/A, MU_B = 0.6/B",
-      "MRS = MU_A/MU_B = (0.4·B)/(0.6·A) = (2/3)·B/A",
-      "(a) (2/3)·9/3 = 2 bananas",
-      "(b) optimum: MRS = P_A/P_B = ½ → (2/3)·B/8 = ½ → B = 6"
+      {
+       "s": "MU_A = ∂U/∂A ,  MU_B = ∂U/∂B",
+       "n": "MU_A = 0.4/A, MU_B = 0.6/B"
+      },
+      {
+       "s": "MRS = MU_A / MU_B",
+       "n": "MRS = MU_A/MU_B = (0.4·B)/(0.6·A) = (2/3)·B/A"
+      },
+      {
+       "s": "MRS(A = 3, B = 9)",
+       "n": "(a) (2/3)·9/3 = 2 bananas"
+      },
+      {
+       "s": "MRS = P_A / P_B",
+       "n": "(b) optimum: MRS = P_A/P_B = ½ → (2/3)·B/8 = ½ → B = 6"
+      }
      ],
      "ans": "(a) 2 bananas (b) 6 bananas"
     }
@@ -446,7 +582,9 @@
     },
     {
      "t": "Give the real optimum if you can (Cobb-Douglas shortcut).",
-     "m": []
+     "m": [
+      "x* = [a/(a+b)]·M/p_x ,  y* = [b/(a+b)]·M/p_y"
+     ]
     }
    ],
    "traps": [],
@@ -455,11 +593,26 @@
      "src": "Retake 2024/25 · Q2 B",
      "q": "U = x^{0.75}·y^{0.25}, budget 1200, p_x = 90, p_y = 30. Is x = 12, y = 4 optimal?",
      "lines": [
-      "Cost: 90·12 + 30·4 = 1080 + 120 = 1200 → exactly the budget",
-      "MRS = 3y / x = 3·4 / 12 = 1",
-      "p_x / p_y = 90 / 30 = 3",
-      "1 < 3 → not optimal: buy less x, more y",
-      "Real optimum: x* = 0.75·1200/90 = 10, y* = 0.25·1200/30 = 10"
+      {
+       "s": "p_x·x + p_y·y  vs  M",
+       "n": "Cost: 90·12 + 30·4 = 1080 + 120 = 1200 → exactly the budget"
+      },
+      {
+       "s": "MRS(x, y)",
+       "n": "MRS = 3y / x = 3·4 / 12 = 1"
+      },
+      {
+       "s": "p_x / p_y",
+       "n": "p_x / p_y = 90 / 30 = 3"
+      },
+      {
+       "s": "MRS  vs  p_x / p_y",
+       "n": "1 < 3 → not optimal: buy less x, more y"
+      },
+      {
+       "s": "x* = [a/(a+b)]·M/p_x ,  y* = [b/(a+b)]·M/p_y",
+       "n": "Real optimum: x* = 0.75·1200/90 = 10, y* = 0.25·1200/30 = 10"
+      }
      ],
      "ans": "Affordable (costs exactly 1200), but not optimal. Optimum is (10, 10)"
     }
@@ -492,11 +645,15 @@
     },
     {
      "t": "Put in the numbers you know and solve for the unknown price.",
-     "m": []
+     "m": [
+      "a/p_x = b/p_y → solve for the unknown price"
+     ]
     },
     {
      "t": "At exact equality they are indifferent. If they ask for \"only x\" in integers, go one step past the tie.",
-     "m": []
+     "m": [
+      "only x: a/p_x > b/p_y (strict) → next integer"
+     ]
     }
    ],
    "traps": [],
@@ -505,9 +662,18 @@
      "src": "Retake 2025/26 · Q1 E",
      "q": "Jacob: U = x + 3y, p_x = 4. Smallest integer p_y that makes him buy only x?",
      "lines": [
-      "Only x when 1/4 > 3/p_y",
-      "→ p_y > 12",
-      "At p_y = 12 it's a tie (indifferent)"
+      {
+       "s": "a/p_x > b/p_y",
+       "n": "Only x when 1/4 > 3/p_y"
+      },
+      {
+       "s": "solve for p_y",
+       "n": "→ p_y > 12"
+      },
+      {
+       "s": "a/p_x = b/p_y",
+       "n": "At p_y = 12 it's a tie (indifferent)"
+      }
      ],
      "ans": "p_y = 13"
     },
@@ -515,10 +681,22 @@
      "src": "Regular 2022/23 · Q2 B",
      "q": "U = x + 0.2y, budget 140, p_y = 10. Smallest integer p_x that makes her buy only y? How many y?",
      "lines": [
-      "Only y when 0.2/10 > 1/p_x",
-      "0.02 > 1/p_x → p_x > 50",
-      "Tie at 50 → take 51",
-      "y = 140 / 10 = 14"
+      {
+       "s": "b/p_y > a/p_x",
+       "n": "Only y when 0.2/10 > 1/p_x"
+      },
+      {
+       "s": "solve for p_x",
+       "n": "0.02 > 1/p_x → p_x > 50"
+      },
+      {
+       "s": "a/p_x = b/p_y",
+       "n": "Tie at 50 → take 51"
+      },
+      {
+       "s": "y* = M / p_y",
+       "n": "y = 140 / 10 = 14"
+      }
      ],
      "ans": "p_x = 51, she buys 14 units of y"
     }
@@ -600,11 +778,26 @@
      "src": "Retake 2025/26 · Q2 A",
      "q": "TC = q² + 4q + 16. Find AC, FC, VC, AVC, MC.",
      "lines": [
-      "FC = 16",
-      "VC = q² + 4q",
-      "AC = q + 4 + 16/q",
-      "AVC = q + 4",
-      "MC = 2q + 4"
+      {
+       "s": "FC = TC(0)",
+       "n": "FC = 16"
+      },
+      {
+       "s": "VC = TC − FC",
+       "n": "VC = q² + 4q"
+      },
+      {
+       "s": "AC = TC / q",
+       "n": "AC = q + 4 + 16/q"
+      },
+      {
+       "s": "AVC = VC / q",
+       "n": "AVC = q + 4"
+      },
+      {
+       "s": "MC = dTC/dq",
+       "n": "MC = 2q + 4"
+      }
      ],
      "ans": null
     },
@@ -612,9 +805,18 @@
      "src": "Retake 2024/25 · Q1 A",
      "q": "Monopolist Starfly: TC = 10Q. Find AC, MC, AVC, FC.",
      "lines": [
-      "FC = 0",
-      "AC = AVC = 10Q/Q = 10",
-      "MC = 10"
+      {
+       "s": "FC = TC(0)",
+       "n": "FC = 0"
+      },
+      {
+       "s": "AC = TC/Q ,  AVC = VC/Q",
+       "n": "AC = AVC = 10Q/Q = 10"
+      },
+      {
+       "s": "MC = dTC/dQ",
+       "n": "MC = 10"
+      }
      ],
      "ans": "AC = MC = AVC = 10, FC = 0"
     }
@@ -653,7 +855,10 @@
     },
     {
      "t": "Shut down only if **p < min AVC**. Losing money is OK in the short run if price covers AVC (you lose less than FC).",
-     "m": []
+     "m": [
+      "shut down if p < min AVC",
+      "min AVC: dAVC/dq = 0"
+     ]
     }
    ],
    "traps": [
@@ -665,9 +870,18 @@
      "src": "Retake 2025/26 · Q2 B",
      "q": "TC = q² + 4q + 16, short-run price p = 10. Find q, profit. Produce or shut down?",
      "lines": [
-      "p = MC: 10 = 2q + 4 → q = 3",
-      "π = 10·3 − (9 + 12 + 16) = 30 − 37 = −7",
-      "min AVC = 4 < 10 → keep producing (loses 7, would lose 16 if shut)"
+      {
+       "s": "p = MC(q) → q*",
+       "n": "p = MC: 10 = 2q + 4 → q = 3"
+      },
+      {
+       "s": "π = p·q* − TC(q*)",
+       "n": "π = 10·3 − (9 + 12 + 16) = 30 − 37 = −7"
+      },
+      {
+       "s": "p  vs  min AVC",
+       "n": "min AVC = 4 < 10 → keep producing (loses 7, would lose 16 if shut)"
+      }
      ],
      "ans": "q = 3, profit = −7, keep producing"
     }
@@ -698,7 +912,9 @@
    "steps": [
     {
      "t": "Put the price into market demand → total Q.",
-     "m": []
+     "m": [
+      "Q = Q_D(p)"
+     ]
     },
     {
      "t": "Divide by one firm's q.",
@@ -713,8 +929,14 @@
      "src": "Retake 2025/26 · Q2 C",
      "q": "Demand Q = 40 − p, p = 10, each firm makes q = 3.",
      "lines": [
-      "Q = 40 − 10 = 30",
-      "n = 30 / 3 = 10"
+      {
+       "s": "Q = Q_D(p)",
+       "n": "Q = 40 − 10 = 30"
+      },
+      {
+       "s": "n = Q / q",
+       "n": "n = 30 / 3 = 10"
+      }
      ],
      "ans": "10 firms"
     }
@@ -741,7 +963,9 @@
    "steps": [
     {
      "t": "Direction: short-run profit > 0 → firms **enter**. Profit < 0 → firms **leave**.",
-     "m": []
+     "m": [
+      "π_SR > 0 → enter ,  π_SR < 0 → leave"
+     ]
     },
     {
      "t": "Find min AC: set **MC = AC** (or dAC/dq = 0) and solve for q.",
@@ -751,11 +975,17 @@
     },
     {
      "t": "Long-run price = AC at that q.",
-     "m": []
+     "m": [
+      "p_LR = AC(q_LR)"
+     ]
     },
     {
      "t": "Total Q from market demand at that price. n = Q / q_LR. Profit = 0 (check it).",
-     "m": []
+     "m": [
+      "Q = Q_D(p_LR)",
+      "n = Q / q_LR",
+      "π = p_LR·q_LR − TC(q_LR) = 0"
+     ]
     }
    ],
    "traps": [
@@ -769,11 +999,26 @@
      "src": "Retake 2025/26 · Q2 D–E",
      "q": "TC = q² + 4q + 16, demand Q = 40 − p. Long run?",
      "lines": [
-      "Short run profit was −7 → firms leave",
-      "MC = AC: 2q + 4 = q + 4 + 16/q → q = 16/q → q = 4",
-      "p = AC(4) = 4 + 4 + 4 = 12",
-      "Q = 40 − 12 = 28 → n = 28 / 4 = 7",
-      "π = 12·4 − (16 + 16 + 16) = 0 ✓"
+      {
+       "s": "π_SR < 0 → firms leave",
+       "n": "Short run profit was −7 → firms leave"
+      },
+      {
+       "s": "MC(q) = AC(q) → q_LR",
+       "n": "MC = AC: 2q + 4 = q + 4 + 16/q → q = 16/q → q = 4"
+      },
+      {
+       "s": "p_LR = AC(q_LR)",
+       "n": "p = AC(4) = 4 + 4 + 4 = 12"
+      },
+      {
+       "s": "Q = Q_D(p_LR) → n = Q / q_LR",
+       "n": "Q = 40 − 12 = 28 → n = 28 / 4 = 7"
+      },
+      {
+       "s": "π = p_LR·q_LR − TC(q_LR)",
+       "n": "π = 12·4 − (16 + 16 + 16) = 0 ✓"
+      }
      ],
      "ans": "p = 12, q = 4, 7 firms, profit 0"
     },
@@ -781,9 +1026,18 @@
      "src": "Retake 2022/23 · Q1 D (losses → exit)",
      "q": "TC = 15Q² + 5Q + 65.",
      "lines": [
-      "AC = 15Q + 5 + 65/Q",
-      "Lowest AC: 15 − 65/Q² = 0 → Q = √(65/15) ≈ 2.08",
-      "p = AC(2.08) ≈ 31.2 + 5 + 31.2 ≈ 67.4"
+      {
+       "s": "AC = TC / Q",
+       "n": "AC = 15Q + 5 + 65/Q"
+      },
+      {
+       "s": "dAC/dQ = 0 → q_LR",
+       "n": "Lowest AC: 15 − 65/Q² = 0 → Q = √(65/15) ≈ 2.08"
+      },
+      {
+       "s": "p_LR = AC(q_LR)",
+       "n": "p = AC(2.08) ≈ 31.2 + 5 + 31.2 ≈ 67.4"
+      }
      ],
      "ans": "q ≈ 2.08, long-run price ≈ 67.4"
     }
@@ -841,15 +1095,21 @@
     },
     {
      "t": "Set MR = MC, solve for Q*.",
-     "m": []
+     "m": [
+      "MR(Q) = MC(Q) → Q*"
+     ]
     },
     {
      "t": "Put Q* into **demand** (not MR!) to get P*.",
-     "m": []
+     "m": [
+      "P* = P(Q*)   (the demand curve)"
+     ]
     },
     {
      "t": "Profit = P*·Q* − TC(Q*).",
-     "m": []
+     "m": [
+      "π = P*·Q* − TC(Q*)"
+     ]
     }
    ],
    "traps": [
@@ -864,10 +1124,22 @@
      "src": "Retake 2024/25 · Q1 B",
      "q": "Starfly: p = 100 − Q, TC = 10Q.",
      "lines": [
-      "MR = 100 − 2Q, MC = 10",
-      "100 − 2Q = 10 → Q* = 45",
-      "P* = 100 − 45 = 55",
-      "π = 55·45 − 10·45 = 2475 − 450 = 2025"
+      {
+       "s": "MR = a − 2b·Q ,  MC = dTC/dQ",
+       "n": "MR = 100 − 2Q, MC = 10"
+      },
+      {
+       "s": "MR(Q) = MC → Q*",
+       "n": "100 − 2Q = 10 → Q* = 45"
+      },
+      {
+       "s": "P* = P(Q*)",
+       "n": "P* = 100 − 45 = 55"
+      },
+      {
+       "s": "π = P*·Q* − TC(Q*)",
+       "n": "π = 55·45 − 10·45 = 2475 − 450 = 2025"
+      }
      ],
      "ans": "Q* = 45, P* = 55, profit = 2025"
     },
@@ -875,10 +1147,22 @@
      "src": "Regular 2025/26 · Q1 B (Rural market)",
      "q": "P_R = 22 − 2Q_R, TC_R = 14Q_R.",
      "lines": [
-      "MR = 22 − 4Q, MC = 14",
-      "22 − 4Q = 14 → Q = 2",
-      "P = 22 − 2·2 = 18",
-      "π = 18·2 − 14·2 = 36 − 28 = 8"
+      {
+       "s": "MR = a − 2b·Q ,  MC = dTC/dQ",
+       "n": "MR = 22 − 4Q, MC = 14"
+      },
+      {
+       "s": "MR(Q) = MC → Q*",
+       "n": "22 − 4Q = 14 → Q = 2"
+      },
+      {
+       "s": "P* = P(Q*)",
+       "n": "P = 22 − 2·2 = 18"
+      },
+      {
+       "s": "π = P*·Q* − TC(Q*)",
+       "n": "π = 18·2 − 14·2 = 36 − 28 = 8"
+      }
      ],
      "ans": "Q = 2, P = 18, profit = 8"
     },
@@ -886,10 +1170,22 @@
      "src": "Retake 2023/24 · Q2 A (rising MC, direct demand)",
      "q": "TC = 3q² + 2q, demand q = 26 − p.",
      "lines": [
-      "Flip: p = 26 − q → MR = 26 − 2q",
-      "MC = 6q + 2",
-      "26 − 2q = 6q + 2 → 24 = 8q → q = 3",
-      "p = 26 − 3 = 23"
+      {
+       "s": "q = 26 − p → p = P(q) → MR = a − 2b·q",
+       "n": "Flip: p = 26 − q → MR = 26 − 2q"
+      },
+      {
+       "s": "MC = dTC/dq",
+       "n": "MC = 6q + 2"
+      },
+      {
+       "s": "MR(q) = MC(q) → q*",
+       "n": "26 − 2q = 6q + 2 → 24 = 8q → q = 3"
+      },
+      {
+       "s": "p* = P(q*)",
+       "n": "p = 26 − 3 = 23"
+      }
      ],
      "ans": "q = 3, p = 23"
     }
@@ -919,7 +1215,9 @@
    "steps": [
     {
      "t": "Treat each market as its **own** monopoly.",
-     "m": []
+     "m": [
+      "P_1(Q_1) and P_2(Q_2): two separate demands"
+     ]
     },
     {
      "t": "In each: MR = MC → Q, then demand → P, then profit.",
@@ -930,15 +1228,22 @@
     },
     {
      "t": "Total profit = sum of the two (if asked).",
-     "m": []
+     "m": [
+      "π = π_1 + π_2"
+     ]
     },
     {
      "t": "Sanity check: the **more inelastic** market gets the **higher** price (when MC is the same).",
-     "m": []
+     "m": [
+      "|ε_1| < |ε_2| → P_1 > P_2"
+     ]
     },
     {
      "t": "MC rises with **total** output (e.g. TC = 2Q²)? Set MR₁ = MR₂ = MC(q₁ + q₂). If one q comes out **negative**, that market isn't served: set it to 0 and redo with the other.",
-     "m": []
+     "m": [
+      "MR_1(q_1) = MR_2(q_2) = MC(q_1 + q_2)",
+      "q_i < 0 → set q_i = 0"
+     ]
     }
    ],
    "traps": [
@@ -950,8 +1255,14 @@
      "src": "Regular 2025/26 · Q1 B",
      "q": "Rural: P_R = 22 − 2Q_R, TC_R = 14Q_R. Urban: P_U = 20 − Q_U, TC_U = 4Q_U.",
      "lines": [
-      "Rural: 22 − 4Q = 14 → Q = 2, P = 18, π = 36 − 28 = 8",
-      "Urban: 20 − 2Q = 4 → Q = 8, P = 12, π = 96 − 32 = 64"
+      {
+       "s": "MR_R(Q) = MC_R → Q ;  P = P_R(Q) ;  π = P·Q − TC_R",
+       "n": "Rural: 22 − 4Q = 14 → Q = 2, P = 18, π = 36 − 28 = 8"
+      },
+      {
+       "s": "MR_U(Q) = MC_U → Q ;  P = P_U(Q) ;  π = P·Q − TC_U",
+       "n": "Urban: 20 − 2Q = 4 → Q = 8, P = 12, π = 96 − 32 = 64"
+      }
      ],
      "ans": "Rural (2, 18, 8) · Urban (8, 12, 64)"
     },
@@ -959,10 +1270,22 @@
      "src": "Retake 2022/23 · Q2 B–C (corner!)",
      "q": "TC = 2Q² (MC = 4Q, Q = q₁ + q₂). p₁ = 30 − 2q₁, p₂ = 80 − 2q₂.",
      "lines": [
-      "MR₁ = 30 − 4q₁, MR₂ = 80 − 4q₂",
-      "Solving both gives q₁ < 0 → market 1 not served",
-      "Only market 2: 80 − 4q₂ = 4q₂ → q₂ = 10, p₂ = 60",
-      "Check: MC = 40 > MR₁(0) = 30 → serving market 1 loses money"
+      {
+       "s": "MR_i = a_i − 2b_i·q_i",
+       "n": "MR₁ = 30 − 4q₁, MR₂ = 80 − 4q₂"
+      },
+      {
+       "s": "MR_1 = MR_2 = MC(q_1 + q_2) → q_1 < 0",
+       "n": "Solving both gives q₁ < 0 → market 1 not served"
+      },
+      {
+       "s": "q_1 = 0:  MR_2(q_2) = MC(q_2)",
+       "n": "Only market 2: 80 − 4q₂ = 4q₂ → q₂ = 10, p₂ = 60"
+      },
+      {
+       "s": "MC(q_2)  vs  MR_1(0)",
+       "n": "Check: MC = 40 > MR₁(0) = 30 → serving market 1 loses money"
+      }
      ],
      "ans": "Market 1: nothing. Market 2: q = 10, p = 60"
     }
@@ -1024,10 +1347,22 @@
      "src": "Retake 2024/25 · Q1 C",
      "q": "Starfly: p = 100 − Q, MC = 10, Q* = 45, P* = 55.",
      "lines": [
-      "CS = ½ · (100 − 55) · 45 = 1012.5",
-      "PS = (55 − 10) · 45 = 2025",
-      "Competitive: 100 − Q = 10 → Q_c = 90",
-      "DWL = ½ · (55 − 10) · (90 − 45) = 1012.5"
+      {
+       "s": "CS = ½·(top − P*)·Q*",
+       "n": "CS = ½ · (100 − 55) · 45 = 1012.5"
+      },
+      {
+       "s": "PS = (P* − MC)·Q*",
+       "n": "PS = (55 − 10) · 45 = 2025"
+      },
+      {
+       "s": "P(Q_c) = MC → Q_c",
+       "n": "Competitive: 100 − Q = 10 → Q_c = 90"
+      },
+      {
+       "s": "DWL = ½·(P* − MC)·(Q_c − Q*)",
+       "n": "DWL = ½ · (55 − 10) · (90 − 45) = 1012.5"
+      }
      ],
      "ans": "CS = 1012.5, PS = 2025, Gov = 0, DWL = 1012.5"
     },
@@ -1035,8 +1370,14 @@
      "src": "Regular 2025/26 · Q1 C",
      "q": "Rural (Q = 2, P = 18, MC = 14, top = 22). Urban (Q = 8, P = 12, MC = 4, top = 20).",
      "lines": [
-      "Rural: CS = ½·(22 − 18)·2 = 4, PS = (18 − 14)·2 = 8",
-      "Urban: CS = ½·(20 − 12)·8 = 32, PS = (12 − 4)·8 = 64"
+      {
+       "s": "CS = ½·(top − P*)·Q* ,  PS = (P* − MC)·Q*",
+       "n": "Rural: CS = ½·(22 − 18)·2 = 4, PS = (18 − 14)·2 = 8"
+      },
+      {
+       "s": "CS = ½·(top − P*)·Q* ,  PS = (P* − MC)·Q*",
+       "n": "Urban: CS = ½·(20 − 12)·8 = 32, PS = (12 − 4)·8 = 64"
+      }
      ],
      "ans": "Rural CS 4, PS 8 · Urban CS 32, PS 64"
     }
@@ -1057,19 +1398,28 @@
    "steps": [
     {
      "t": "Under the cap, demand becomes **flat** at the cap. For those units, MR = the cap.",
-     "m": []
+     "m": [
+      "p ≤ p̄ → MR = p̄ for Q up to Q_D(p̄)"
+     ]
     },
     {
      "t": "**Cap below MC** → each unit loses money → it sells **nothing** → CS = 0.",
-     "m": []
+     "m": [
+      "p̄ < MC → Q = 0, CS = 0"
+     ]
     },
     {
      "t": "**Cap between MC and old price** → it sells the Q from demand at the cap → more Q, more CS.",
-     "m": []
+     "m": [
+      "MC ≤ p̄ < P* → Q = Q_D(p̄)"
+     ]
     },
     {
      "t": "**Best cap for consumers = MC** (the competitive price). Q from demand at p = MC.",
-     "m": []
+     "m": [
+      "p̄ = MC → Q = Q_D(MC)",
+      "CS = ½·(top − p̄)·Q"
+     ]
     }
    ],
    "traps": [
@@ -1080,9 +1430,18 @@
      "src": "Regular 2025/26 · Q1 D–E",
      "q": "Rural: P = 22 − 2Q, MC = 14, now P = 18. Cap rural price at the urban price (12). Good idea? Best cap?",
      "lines": [
-      "12 < MC 14 → loses 2 per unit → sells nothing → CS goes from 4 to 0 ✗",
-      "Best cap = MC = 14: 14 = 22 − 2Q → Q = 4",
-      "CS = ½ · (22 − 14) · 4 = 16"
+      {
+       "s": "p̄ < MC → Q = 0",
+       "n": "12 < MC 14 → loses 2 per unit → sells nothing → CS goes from 4 to 0 ✗"
+      },
+      {
+       "s": "p̄ = MC → Q = Q_D(p̄)",
+       "n": "Best cap = MC = 14: 14 = 22 − 2Q → Q = 4"
+      },
+      {
+       "s": "CS = ½·(top − p̄)·Q",
+       "n": "CS = ½ · (22 − 14) · 4 = 16"
+      }
      ],
      "ans": "Cap at 12 backfires (CS = 0). Best cap is 14 → CS = 16"
     }
@@ -1103,7 +1462,9 @@
    "steps": [
     {
      "t": "Find the competitive Q_c (demand = MC).",
-     "m": []
+     "m": [
+      "P(Q_c) = MC → Q_c"
+     ]
     },
     {
      "t": "With a subsidy the firm gets p + s per unit, so it sets **MR + s = MC**. Put in Q_c, solve for s.",
@@ -1113,11 +1474,15 @@
     },
     {
      "t": "Cost to government = s · Q_c.",
-     "m": []
+     "m": [
+      "Cost = s·Q_c"
+     ]
     },
     {
      "t": "Welfare = CS + PS − subsidy cost. Compare with no subsidy.",
-     "m": []
+     "m": [
+      "W = CS + PS − s·Q_c"
+     ]
     }
    ],
    "traps": [],
@@ -1126,11 +1491,26 @@
      "src": "Retake 2024/25 · Q1 D–E",
      "q": "Starfly: p = 100 − Q, MC = 10.",
      "lines": [
-      "Q_c: 100 − Q = 10 → Q_c = 90",
-      "MR + s = MC: (100 − 2·90) + s = 10 → s = 90",
-      "Cost = 90 · 90 = 8100; price paid = 100 − 90 = 10",
-      "With subsidy: CS = ½·90·90 = 4050, PS = (10 + 90 − 10)·90 = 8100, minus 8100 → W = 4050",
-      "Without: CS + PS = 1012.5 + 2025 = 3037.5"
+      {
+       "s": "P(Q_c) = MC → Q_c",
+       "n": "Q_c: 100 − Q = 10 → Q_c = 90"
+      },
+      {
+       "s": "MR(Q_c) + s = MC → s",
+       "n": "MR + s = MC: (100 − 2·90) + s = 10 → s = 90"
+      },
+      {
+       "s": "Cost = s·Q_c ;  p = P(Q_c)",
+       "n": "Cost = 90 · 90 = 8100; price paid = 100 − 90 = 10"
+      },
+      {
+       "s": "W = CS + PS − s·Q_c",
+       "n": "With subsidy: CS = ½·90·90 = 4050, PS = (10 + 90 − 10)·90 = 8100, minus 8100 → W = 4050"
+      },
+      {
+       "s": "W = CS + PS   (no subsidy)",
+       "n": "Without: CS + PS = 1012.5 + 2025 = 3037.5"
+      }
      ],
      "ans": "s = 90, costs 8100. Welfare rises by 1012.5 (the old DWL) — so yes, if the goal is total welfare"
     }
@@ -1158,11 +1538,15 @@
     },
     {
      "t": "Elasticity = slope · P/Q. Slope alone is **not** elasticity.",
-     "m": []
+     "m": [
+      "ε = (ΔQ/ΔP)·P/Q"
+     ]
     },
     {
      "t": "Compare at the **same price** P (or at each market's chosen price). Smaller |ε| = more inelastic.",
-     "m": []
+     "m": [
+      "compare |ε_1(P)| and |ε_2(P)| at the same P"
+     ]
     }
    ],
    "traps": [
@@ -1174,10 +1558,22 @@
      "src": "Regular 2025/26 · Q1 A",
      "q": "Rural: P = 22 − 2Q. Urban: P = 20 − Q.",
      "lines": [
-      "Rural: Q = 11 − P/2 → slope −½",
-      "Urban: Q = 20 − P → slope −1",
-      "At the same P: |ε_R| = P/(22 − P), |ε_U| = P/(20 − P)",
-      "22 − P > 20 − P → |ε_R| smaller"
+      {
+       "s": "Q_R(P) → ΔQ/ΔP",
+       "n": "Rural: Q = 11 − P/2 → slope −½"
+      },
+      {
+       "s": "Q_U(P) → ΔQ/ΔP",
+       "n": "Urban: Q = 20 − P → slope −1"
+      },
+      {
+       "s": "|ε| = |ΔQ/ΔP|·P / Q(P)",
+       "n": "At the same P: |ε_R| = P/(22 − P), |ε_U| = P/(20 − P)"
+      },
+      {
+       "s": "compare |ε_R(P)| and |ε_U(P)|",
+       "n": "22 − P > 20 − P → |ε_R| smaller"
+      }
      ],
      "ans": "Rural consumers are more inelastic (e.g. fewer other things to do)"
     }
@@ -1203,15 +1599,21 @@
    "steps": [
     {
      "t": "Make both curves the **same form**: both p = … or both Q = …",
-     "m": []
+     "m": [
+      "Q_D(p) and Q_S(p)   (or P_D(Q) and P_S(Q))"
+     ]
     },
     {
      "t": "Set them equal, solve.",
-     "m": []
+     "m": [
+      "Q_D(p) = Q_S(p) → p*"
+     ]
     },
     {
      "t": "Put the answer back into either curve.",
-     "m": []
+     "m": [
+      "Q* = Q_D(p*)"
+     ]
     }
    ],
    "traps": [
@@ -1224,9 +1626,18 @@
      "src": "Regular 2025/26 · Q2 A",
      "q": "Demand Q = 20 − ½P, supply Q = ½P − 2.",
      "lines": [
-      "20 − ½P = ½P − 2",
-      "22 = P",
-      "Q = 20 − 11 = 9"
+      {
+       "s": "Q_D(P) = Q_S(P)",
+       "n": "20 − ½P = ½P − 2"
+      },
+      {
+       "s": "→ P*",
+       "n": "22 = P"
+      },
+      {
+       "s": "Q* = Q_D(P*)",
+       "n": "Q = 20 − 11 = 9"
+      }
      ],
      "ans": "P* = 22, Q* = 9"
     },
@@ -1234,8 +1645,14 @@
      "src": "Regular 2024/25 · Q2 A",
      "q": "Inverse demand p = 200 − 2Q, inverse supply p = 2Q.",
      "lines": [
-      "200 − 2Q = 2Q → Q = 50",
-      "p = 2·50 = 100"
+      {
+       "s": "P_D(Q) = P_S(Q) → Q*",
+       "n": "200 − 2Q = 2Q → Q = 50"
+      },
+      {
+       "s": "p* = P_S(Q*)",
+       "n": "p = 2·50 = 100"
+      }
      ],
      "ans": "Q* = 50, p* = 100"
     }
@@ -1278,11 +1695,15 @@
     },
     {
      "t": "Name it: |ε| > 1 elastic, |ε| < 1 inelastic, |ε| = 1 unit elastic.",
-     "m": []
+     "m": [
+      "|ε| > 1 elastic · |ε| < 1 inelastic · |ε| = 1 unit elastic"
+     ]
     },
     {
      "t": "Revenue: if |ε| < 1, raising the price **raises** revenue. If |ε| > 1, it lowers revenue.",
-     "m": []
+     "m": [
+      "|ε| < 1: p↑ → revenue p·Q ↑"
+     ]
     }
    ],
    "traps": [
@@ -1295,8 +1716,14 @@
      "src": "Regular 2024/25 · Q2 A",
      "q": "p = 200 − 2Q (demand), p = 2Q (supply), equilibrium Q = 50, p = 100.",
      "lines": [
-      "Demand: ΔQ/ΔP = −½ → ε_D = −½ · 100/50 = −1",
-      "Supply: Q = p/2 → ΔQ/ΔP = ½ → ε_S = ½ · 100/50 = 1"
+      {
+       "s": "ε_D = (ΔQ_D/ΔP)·P*/Q*",
+       "n": "Demand: ΔQ/ΔP = −½ → ε_D = −½ · 100/50 = −1"
+      },
+      {
+       "s": "ε_S = (ΔQ_S/ΔP)·P*/Q*",
+       "n": "Supply: Q = p/2 → ΔQ/ΔP = ½ → ε_S = ½ · 100/50 = 1"
+      }
      ],
      "ans": "ε_D = −1 (unit elastic), ε_S = 1"
     }
@@ -1322,7 +1749,9 @@
    "steps": [
     {
      "t": "The trick: **p_b = p_s + t**. Who is taxed doesn't matter for the answer.",
-     "m": []
+     "m": [
+      "p_b = p_s + t"
+     ]
     },
     {
      "t": "Demand uses p_b, supply uses p_s. Put p_b = p_s + t into demand, set = supply.",
@@ -1332,11 +1761,15 @@
     },
     {
      "t": "Solve for p_s. Then p_b = p_s + t. Then Q.",
-     "m": []
+     "m": [
+      "p_s → p_b = p_s + t → Q = Q_S(p_s)"
+     ]
     },
     {
      "t": "Tax revenue = t · Q.",
-     "m": []
+     "m": [
+      "Revenue = t·Q"
+     ]
     }
    ],
    "traps": [
@@ -1348,10 +1781,22 @@
      "src": "Regular 2025/26 · Q2 B",
      "q": "Demand Q = 20 − ½P, supply Q = ½P − 2, tax τ = 8 on consumers.",
      "lines": [
-      "20 − ½(p_s + 8) = ½p_s − 2",
-      "20 − ½p_s − 4 = ½p_s − 2",
-      "18 = p_s",
-      "p_b = 18 + 8 = 26, Q = ½·18 − 2 = 7"
+      {
+       "s": "Q_D(p_s + t) = Q_S(p_s)",
+       "n": "20 − ½(p_s + 8) = ½p_s − 2"
+      },
+      {
+       "s": "(simplify)",
+       "n": "20 − ½p_s − 4 = ½p_s − 2"
+      },
+      {
+       "s": "→ p_s",
+       "n": "18 = p_s"
+      },
+      {
+       "s": "p_b = p_s + t ,  Q = Q_S(p_s)",
+       "n": "p_b = 18 + 8 = 26, Q = ½·18 − 2 = 7"
+      }
      ],
      "ans": "Q = 7, consumers pay 26, producers keep 18"
     },
@@ -1359,10 +1804,22 @@
      "src": "Lecture 3 example",
      "q": "Q_D = 23 − p_b, Q_S = −1 + p_s/2, t = 3.",
      "lines": [
-      "23 − (p_s + 3) = −1 + p_s/2",
-      "21 = 1.5p_s → p_s = 14",
-      "p_b = 17, Q = 6",
-      "Revenue = 3·6 = 18"
+      {
+       "s": "Q_D(p_s + t) = Q_S(p_s)",
+       "n": "23 − (p_s + 3) = −1 + p_s/2"
+      },
+      {
+       "s": "→ p_s",
+       "n": "21 = 1.5p_s → p_s = 14"
+      },
+      {
+       "s": "p_b = p_s + t ,  Q = Q_D(p_b)",
+       "n": "p_b = 17, Q = 6"
+      },
+      {
+       "s": "Revenue = t·Q",
+       "n": "Revenue = 3·6 = 18"
+      }
      ],
      "ans": "p_s = 14, p_b = 17, Q = 6"
     },
@@ -1370,10 +1827,22 @@
      "src": "Retake 2021/22 · Q1 D (tax on producers)",
      "q": "p = 30 − ¼Q (demand), p = ⅙Q (supply), tax 10 on producers.",
      "lines": [
-      "Producers need p_b − 10 = ⅙Q",
-      "30 − ¼Q − 10 = ⅙Q",
-      "20 = (¼ + ⅙)Q = (5/12)Q → Q = 48",
-      "p_b = 30 − 12 = 18, p_s = 18 − 10 = 8"
+      {
+       "s": "P_S(Q) = p_b − t",
+       "n": "Producers need p_b − 10 = ⅙Q"
+      },
+      {
+       "s": "P_D(Q) − t = P_S(Q)",
+       "n": "30 − ¼Q − 10 = ⅙Q"
+      },
+      {
+       "s": "→ Q",
+       "n": "20 = (¼ + ⅙)Q = (5/12)Q → Q = 48"
+      },
+      {
+       "s": "p_b = P_D(Q) ,  p_s = p_b − t",
+       "n": "p_b = 30 − 12 = 18, p_s = 18 − 10 = 8"
+      }
      ],
      "ans": "Q = 48, consumers pay 18, producers keep 8"
     }
@@ -1403,7 +1872,9 @@
    "steps": [
     {
      "t": "The trick: **p_s = p_b + s** (sellers get more than buyers pay).",
-     "m": []
+     "m": [
+      "p_s = p_b + s"
+     ]
     },
     {
      "t": "Put it in, set demand = supply, solve.",
@@ -1413,11 +1884,15 @@
     },
     {
      "t": "Government cost = s · Q.",
-     "m": []
+     "m": [
+      "Cost = s·Q"
+     ]
     },
     {
      "t": "Target Q given? The subsidy = demand price − supply price **at that Q**.",
-     "m": []
+     "m": [
+      "s = P_D(Q_target) − P_S(Q_target)"
+     ]
     }
    ],
    "traps": [],
@@ -1426,9 +1901,18 @@
      "src": "Regular 2024/25 · Q2 B",
      "q": "p = 200 − 2Q (demand), p = 2Q (supply), s = 60.",
      "lines": [
-      "200 − 2Q = 2Q − 60 → 260 = 4Q → Q = 65",
-      "consumers pay 200 − 130 = 70, producers get 70 + 60 = 130",
-      "cost = 60 · 65 = 3900"
+      {
+       "s": "P_D(Q) = P_S(Q) − s → Q",
+       "n": "200 − 2Q = 2Q − 60 → 260 = 4Q → Q = 65"
+      },
+      {
+       "s": "p_b = P_D(Q) ,  p_s = p_b + s",
+       "n": "consumers pay 200 − 130 = 70, producers get 70 + 60 = 130"
+      },
+      {
+       "s": "Cost = s·Q",
+       "n": "cost = 60 · 65 = 3900"
+      }
      ],
      "ans": "Q = 65, pay 70, pocket 130, cost 3900"
     }
@@ -1455,17 +1939,22 @@
    "steps": [
     {
      "t": "Find the top of demand (price where Q = 0).",
-     "m": []
+     "m": [
+      "top = P_D(0)   (price where Q = 0)"
+     ]
     },
     {
      "t": "CS = ½ · (top − price) · Q. Do it before and after the tax.",
      "m": [
-      "CS lost = CS before − CS after"
+      "CS = ½·(top − p_b)·Q",
+      "CS lost = CS_before − CS_after"
      ]
     },
     {
      "t": "DWL = ½ · t · (Q before − Q after).",
-     "m": []
+     "m": [
+      "DWL = ½·t·(Q_before − Q_after)"
+     ]
     }
    ],
    "traps": [
@@ -1478,10 +1967,22 @@
      "src": "Regular 2025/26 · Q2 C",
      "q": "Demand Q = 20 − ½P (top = 40). Before: P = 22, Q = 9. After τ = 8: p_b = 26, Q = 7.",
      "lines": [
-      "CS before = ½·(40 − 22)·9 = 81",
-      "CS after = ½·(40 − 26)·7 = 49",
-      "CS lost = 32",
-      "DWL = ½·8·(9 − 7) = 8"
+      {
+       "s": "CS_before = ½·(top − P*)·Q*",
+       "n": "CS before = ½·(40 − 22)·9 = 81"
+      },
+      {
+       "s": "CS_after = ½·(top − p_b)·Q_t",
+       "n": "CS after = ½·(40 − 26)·7 = 49"
+      },
+      {
+       "s": "CS lost = CS_before − CS_after",
+       "n": "CS lost = 32"
+      },
+      {
+       "s": "DWL = ½·t·(Q* − Q_t)",
+       "n": "DWL = ½·8·(9 − 7) = 8"
+      }
      ],
      "ans": "CS lost = 32, DWL = 8. More elastic consumers → bigger DWL"
     },
@@ -1489,9 +1990,18 @@
      "src": "Retake 2023/24 · Q1 E (% drop)",
      "q": "q = 12 − 6p (demand, top price 2). Before: p = 1, q = 6. After τ = 1: p_b = 1.25, q = 4.5. Scrap the tax if CS falls more than 50%?",
      "lines": [
-      "CS before = ½·(2 − 1)·6 = 3",
-      "CS after = ½·(2 − 1.25)·4.5 = 1.6875",
-      "Fall = (3 − 1.6875)/3 = 43.75%"
+      {
+       "s": "CS_before = ½·(top − P*)·Q*",
+       "n": "CS before = ½·(2 − 1)·6 = 3"
+      },
+      {
+       "s": "CS_after = ½·(top − p_b)·Q_t",
+       "n": "CS after = ½·(2 − 1.25)·4.5 = 1.6875"
+      },
+      {
+       "s": "% fall = (CS_before − CS_after) / CS_before",
+       "n": "Fall = (3 − 1.6875)/3 = 43.75%"
+      }
      ],
      "ans": "43.75% < 50% → keep the tax"
     }
@@ -1583,15 +2093,21 @@
     },
     {
      "t": "Social optimum: demand = social cost → Q_social.",
-     "m": []
+     "m": [
+      "P_D(Q) = P_S(Q) + MC_E → Q_social"
+     ]
     },
     {
      "t": "Optimal tax t = MC_E. It gives exactly Q_social.",
-     "m": []
+     "m": [
+      "t* = MC_E"
+     ]
     },
     {
      "t": "If they compare with a monopoly: solve MR = MC and compare Q.",
-     "m": []
+     "m": [
+      "MR(Q) = MC(Q) → Q_monopoly"
+     ]
     }
    ],
    "traps": [],
@@ -1600,8 +2116,14 @@
      "src": "Regular 2024/25 · Q2 D",
      "q": "Sugary drinks: p = 1200 − 4Q, supply p = 2Q, MC_E = 480. Tax τ = 480 vs turning it into a monopoly. Which gives less output?",
      "lines": [
-      "Tax: (1200 − 4Q) − 480 = 2Q → 720 = 6Q → Q = 120",
-      "Monopoly: MR = 1200 − 8Q = 2Q → Q = 120"
+      {
+       "s": "P_D(Q) − t = P_S(Q)",
+       "n": "Tax: (1200 − 4Q) − 480 = 2Q → 720 = 6Q → Q = 120"
+      },
+      {
+       "s": "MR(Q) = MC(Q)",
+       "n": "Monopoly: MR = 1200 − 8Q = 2Q → Q = 120"
+      }
      ],
      "ans": "Both give Q = 120 — the same"
     },
@@ -1609,9 +2131,18 @@
      "src": "Built from Regular 2024/25 · Q2 D",
      "q": "p = 1200 − 4Q, supply p = 2Q, MC_E = 480. Market Q vs social Q, and the DWL of doing nothing?",
      "lines": [
-      "Market: 1200 − 4Q = 2Q → Q = 200",
-      "Social: 1200 − 4Q = 2Q + 480 → Q = 120",
-      "DWL = ½·480·(200 − 120) = 19,200"
+      {
+       "s": "P_D(Q) = P_S(Q) → Q_market",
+       "n": "Market: 1200 − 4Q = 2Q → Q = 200"
+      },
+      {
+       "s": "P_D(Q) = P_S(Q) + MC_E → Q_social",
+       "n": "Social: 1200 − 4Q = 2Q + 480 → Q = 120"
+      },
+      {
+       "s": "DWL = ½·MC_E·(Q_market − Q_social)",
+       "n": "DWL = ½·480·(200 − 120) = 19,200"
+      }
      ],
      "ans": "Market 200, optimum 120, DWL 19,200, tax 480 fixes it"
     }
@@ -1639,20 +2170,26 @@
     {
      "t": "Social demand = private demand + MB_E.",
      "m": [
-      "p = (demand) + MB_E"
+      "P_social(Q) = P_D(Q) + MB_E"
      ]
     },
     {
      "t": "Set = supply → Q_social.",
-     "m": []
+     "m": [
+      "P_social(Q) = P_S(Q) → Q_social"
+     ]
     },
     {
      "t": "Optimal subsidy s = MB_E. Compare with the subsidy they used: bigger Q than Q_social → too high.",
-     "m": []
+     "m": [
+      "s* = MB_E"
+     ]
     },
     {
      "t": "Spending difference = (old s · old Q) − (MB_E · Q_social).",
-     "m": []
+     "m": [
+      "difference = s_old·Q_old − MB_E·Q_social"
+     ]
     }
    ],
    "traps": [],
@@ -1661,9 +2198,18 @@
      "src": "Regular 2024/25 · Q2 C",
      "q": "p = 200 − 2Q, supply p = 2Q, MB_E = 40. Earlier subsidy s = 60 gave Q = 65.",
      "lines": [
-      "240 − 2Q = 2Q → Q = 60, price = 120",
-      "65 > 60 → s = 60 was too high; optimal s = 40",
-      "Spending: 60·65 = 3900 vs 40·60 = 2400 → 1500 less"
+      {
+       "s": "P_D(Q) + MB_E = P_S(Q) → Q_social",
+       "n": "240 − 2Q = 2Q → Q = 60, price = 120"
+      },
+      {
+       "s": "Q_old > Q_social → s too high ;  s* = MB_E",
+       "n": "65 > 60 → s = 60 was too high; optimal s = 40"
+      },
+      {
+       "s": "s_old·Q_old − s*·Q_social",
+       "n": "Spending: 60·65 = 3900 vs 40·60 = 2400 → 1500 less"
+      }
      ],
      "ans": "Q* = 60, p = 120; subsidy too high; would spend 1500 less"
     }
@@ -1685,7 +2231,9 @@
    "steps": [
     {
      "t": "Social best = the action with the **highest total** payoff (add both).",
-     "m": []
+     "m": [
+      "W = U_A + U_B for each action → pick the biggest"
+     ]
     },
     {
      "t": "Without a deal: the person with the right does what's best **for them**.",
@@ -1693,11 +2241,15 @@
     },
     {
      "t": "Gains from trade = how much the other side gains − how much the actor loses. If positive → a deal exists.",
-     "m": []
+     "m": [
+      "gain = ΔU_other − ΔU_actor > 0 → a deal exists"
+     ]
     },
     {
      "t": "Deal: pay them **between** their loss and your gain. With no transaction costs you reach the social best (Coase).",
-     "m": []
+     "m": [
+      "ΔU_actor ≤ payment ≤ ΔU_other"
+     ]
     }
    ],
    "traps": [
@@ -1709,9 +2261,18 @@
      "src": "Retake 2024/25 · Q3 D–E",
      "q": "| | Greg | You |\n|---|---|---|\n| Greg smokes | 14 | 1 |\n| Greg doesn't | 8 | 10 |",
      "lines": [
-      "Total: smoke 15, not smoke 18 → not smoking is socially best",
-      "Alone, Greg smokes (14 > 8)",
-      "Greg loses 6 by stopping, you gain 9 → pay him between 6 and 9"
+      {
+       "s": "W = U_Greg + U_you",
+       "n": "Total: smoke 15, not smoke 18 → not smoking is socially best"
+      },
+      {
+       "s": "Greg alone: max U_Greg",
+       "n": "Alone, Greg smokes (14 > 8)"
+      },
+      {
+       "s": "ΔU_Greg ≤ payment ≤ ΔU_you",
+       "n": "Greg loses 6 by stopping, you gain 9 → pay him between 6 and 9"
+      }
      ],
      "ans": "Pay Greg 6–9 to smoke downstairs → both better off, social optimum reached"
     }
@@ -1814,7 +2375,9 @@
     },
     {
      "t": "A cell with **both** numbers underlined = Nash equilibrium. Ties: underline both.",
-     "m": []
+     "m": [
+      "NE: a* = BR(b*) and b* = BR(a*)"
+     ]
     },
     {
      "t": "None found? Say \"no pure NE\" and go to mixed.",
@@ -1831,8 +2394,14 @@
      "src": "Retake 2025/26 · Q3 A",
      "q": "Ron (rows) vs Chris (columns):\n\n| | Left | Right |\n|---|---|---|\n| Up | 9, 9 | 0, 7 |\n| Down | 7, 0 | 8, 8 |",
      "lines": [
-      "Ron: Left → Up (9 > 7), Right → Down (8 > 0)",
-      "Chris: Up → Left (9 > 7), Down → Right (8 > 0)"
+      {
+       "s": "BR_Ron(Left) ,  BR_Ron(Right)",
+       "n": "Ron: Left → Up (9 > 7), Right → Down (8 > 0)"
+      },
+      {
+       "s": "BR_Chris(Up) ,  BR_Chris(Down)",
+       "n": "Chris: Up → Left (9 > 7), Down → Right (8 > 0)"
+      }
      ],
      "ans": "(Up, Left) and (Down, Right)"
     },
@@ -1840,9 +2409,18 @@
      "src": "Regular 2025/26 · Q3 A",
      "q": "Rita (rows) vs Carl (columns):\n\n| | A | B | C | D |\n|---|---|---|---|---|\n| X | 2, 2 | 2, 4 | 3, 4 | 1, 2 |\n| Y | 0, 2 | 3, 4 | 2, 4 | 2, 0 |\n| Z | 4, 1 | 0, 5 | 0, 2 | 2, 0 |\n| Q | 1, 5 | 1, 4 | 0, 0 | 4, 2 |",
      "lines": [
-      "Rita's best per column: A → Z, B → Y, C → X, D → Q",
-      "Carl's best per row: X → B, C · Y → B, C · Z → B · Q → A",
-      "Both underlined: (Y, B) and (X, C)"
+      {
+       "s": "BR_Rita(each column)",
+       "n": "Rita's best per column: A → Z, B → Y, C → X, D → Q"
+      },
+      {
+       "s": "BR_Carl(each row)",
+       "n": "Carl's best per row: X → B, C · Y → B, C · Z → B · Q → A"
+      },
+      {
+       "s": "NE: both are best responses",
+       "n": "Both underlined: (Y, B) and (X, C)"
+      }
      ],
      "ans": "(Y, B) and (X, C), both pay (3, 4)"
     },
@@ -1850,9 +2428,18 @@
      "src": "Retake 2024/25 · Q3 A",
      "q": "Ralf (rows) vs Camilla (columns):\n\n| | Left | Right |\n|---|---|---|\n| Up | 4, 1 | 2, 4 |\n| Down | 2, 4 | 3, 2 |",
      "lines": [
-      "Ralf: Left → Up, Right → Down",
-      "Camilla: Up → Right, Down → Left",
-      "No cell has both"
+      {
+       "s": "BR_Ralf(Left) ,  BR_Ralf(Right)",
+       "n": "Ralf: Left → Up, Right → Down"
+      },
+      {
+       "s": "BR_Camilla(Up) ,  BR_Camilla(Down)",
+       "n": "Camilla: Up → Right, Down → Left"
+      },
+      {
+       "s": "no cell is a best response for both",
+       "n": "No cell has both"
+      }
      ],
      "ans": "No pure NE → go to mixed"
     }
@@ -1883,7 +2470,9 @@
    "steps": [
     {
      "t": "A strategy is **strictly dominated** if another one is **better in every** column (or row). Remove it.",
-     "m": []
+     "m": [
+      "A strictly dominated by B: u(A, ·) < u(B, ·) in every case"
+     ]
     },
     {
      "t": "Look at the smaller matrix. Something new may now be dominated. Remove it.",
@@ -1904,11 +2493,26 @@
      "src": "Regular 2025/26 · Q3 B",
      "q": "Rita (rows) vs Carl (columns):\n\n| | A | B | C | D |\n|---|---|---|---|---|\n| X | 2, 2 | 2, 4 | 3, 4 | 1, 2 |\n| Y | 0, 2 | 3, 4 | 2, 4 | 2, 0 |\n| Z | 4, 1 | 0, 5 | 0, 2 | 2, 0 |\n| Q | 1, 5 | 1, 4 | 0, 0 | 4, 2 |",
      "lines": [
-      "Carl: D (2,0,0,2) < B (4,4,5,4) everywhere → remove D",
-      "Rita: Q (1,1,0) < X (2,2,3) → remove Q",
-      "Carl: A (2,2,1) < B (4,4,5) → remove A",
-      "Rita: Z (0,0) < X (2,3) → remove Z",
-      "Left: Rita X, Y · Carl B, C. Nothing more is strictly dominated"
+      {
+       "s": "u_Carl(D, ·) < u_Carl(B, ·)",
+       "n": "Carl: D (2,0,0,2) < B (4,4,5,4) everywhere → remove D"
+      },
+      {
+       "s": "u_Rita(Q, ·) < u_Rita(X, ·)",
+       "n": "Rita: Q (1,1,0) < X (2,2,3) → remove Q"
+      },
+      {
+       "s": "u_Carl(A, ·) < u_Carl(B, ·)",
+       "n": "Carl: A (2,2,1) < B (4,4,5) → remove A"
+      },
+      {
+       "s": "u_Rita(Z, ·) < u_Rita(X, ·)",
+       "n": "Rita: Z (0,0) < X (2,3) → remove Z"
+      },
+      {
+       "s": "no strict dominance left",
+       "n": "Left: Rita X, Y · Carl B, C. Nothing more is strictly dominated"
+      }
      ],
      "ans": "{X, Y} for Rita and {B, C} for Carl"
     }
@@ -1942,7 +2546,9 @@
     },
     {
      "t": "Answer: row plays Up with p, column plays Left with q.",
-     "m": []
+     "m": [
+      "(Up: p, Down: 1 − p) ,  (Left: q, Right: 1 − q)"
+     ]
     }
    ],
    "traps": [
@@ -1954,10 +2560,22 @@
      "src": "Retake 2024/25 · Q3 B",
      "q": "Ralf (rows) vs Camilla (columns):\n\n| | Left | Right |\n|---|---|---|\n| Up | 4, 1 | 2, 4 |\n| Down | 2, 4 | 3, 2 |",
      "lines": [
-      "Camilla plays Left with q: Ralf Up = 4q + 2(1 − q), Down = 2q + 3(1 − q)",
-      "2 + 2q = 3 − q → q = 1/3",
-      "Ralf plays Up with p: Camilla Left = p + 4(1 − p), Right = 4p + 2(1 − p)",
-      "4 − 3p = 2 + 2p → p = 2/5"
+      {
+       "s": "E[u_Ralf(Up)] = q·u(Up,L) + (1 − q)·u(Up,R) ;  E[u_Ralf(Down)] = q·u(Down,L) + (1 − q)·u(Down,R)",
+       "n": "Camilla plays Left with q: Ralf Up = 4q + 2(1 − q), Down = 2q + 3(1 − q)"
+      },
+      {
+       "s": "E[u(Up)] = E[u(Down)] → q",
+       "n": "2 + 2q = 3 − q → q = 1/3"
+      },
+      {
+       "s": "E[u_Cam(L)] = p·u(Up,L) + (1 − p)·u(Down,L) ;  E[u_Cam(R)] = p·u(Up,R) + (1 − p)·u(Down,R)",
+       "n": "Ralf plays Up with p: Camilla Left = p + 4(1 − p), Right = 4p + 2(1 − p)"
+      },
+      {
+       "s": "E[u(L)] = E[u(R)] → p",
+       "n": "4 − 3p = 2 + 2p → p = 2/5"
+      }
      ],
      "ans": "Ralf: Up 2/5, Down 3/5 · Camilla: Left 1/3, Right 2/3"
     },
@@ -1965,8 +2583,14 @@
      "src": "Retake 2025/26 · Q3 B",
      "q": "Ron (rows) vs Chris (columns):\n\n| | Left | Right |\n|---|---|---|\n| Up | 9, 9 | 0, 7 |\n| Down | 7, 0 | 8, 8 |",
      "lines": [
-      "Ron indifferent: 9q = 7q + 8(1 − q) → 9q = 8 − q → q = 0.8",
-      "Chris indifferent: 9p = 7p + 8(1 − p) → p = 0.8"
+      {
+       "s": "E[u_Ron(Up)] = E[u_Ron(Down)] → q",
+       "n": "Ron indifferent: 9q = 7q + 8(1 − q) → 9q = 8 − q → q = 0.8"
+      },
+      {
+       "s": "E[u_Chris(L)] = E[u_Chris(R)] → p",
+       "n": "Chris indifferent: 9p = 7p + 8(1 − p) → p = 0.8"
+      }
      ],
      "ans": "Up 0.8, Left 0.8"
     }
@@ -1992,11 +2616,15 @@
    "steps": [
     {
      "t": "Expected payoff of each action = probability · payoff, summed.",
-     "m": []
+     "m": [
+      "E[u(Up)] = q·u(Up, L) + (1 − q)·u(Up, R)"
+     ]
     },
     {
      "t": "Pick the bigger one.",
-     "m": []
+     "m": [
+      "choose the action with the biggest E[u]"
+     ]
     },
     {
      "t": "Not an equilibrium: the other player would then switch to beat that action — so 50-50 isn't stable unless it makes the opponent indifferent.",
@@ -2009,10 +2637,22 @@
      "src": "Retake 2024/25 · Q3 C",
      "q": "Camilla plays Left/Right 50-50 and Ralf knows it.\n\n| | Left | Right |\n|---|---|---|\n| Up | 4, 1 | 2, 4 |\n| Down | 2, 4 | 3, 2 |",
      "lines": [
-      "Up: 0.5·4 + 0.5·2 = 3",
-      "Down: 0.5·2 + 0.5·3 = 2.5",
-      "Ralf plays Up",
-      "Then Camilla prefers Right (4 > 1) → she'd leave 50-50"
+      {
+       "s": "E[u(Up)] = ½·u(Up,L) + ½·u(Up,R)",
+       "n": "Up: 0.5·4 + 0.5·2 = 3"
+      },
+      {
+       "s": "E[u(Down)] = ½·u(Down,L) + ½·u(Down,R)",
+       "n": "Down: 0.5·2 + 0.5·3 = 2.5"
+      },
+      {
+       "s": "pick the biggest E[u]",
+       "n": "Ralf plays Up"
+      },
+      {
+       "s": "BR_Camilla(Up)",
+       "n": "Then Camilla prefers Right (4 > 1) → she'd leave 50-50"
+      }
      ],
      "ans": "Up. Not an equilibrium: Camilla would switch to Right"
     }
@@ -2034,7 +2674,10 @@
    "steps": [
     {
      "t": "Build the new matrix cell by cell (e.g. each payoff = sum of both, or add/subtract the transfer).",
-     "m": []
+     "m": [
+      "surplus: new u_i(cell) = u_1 + u_2",
+      "transfer: u_i ± T"
+     ]
     },
     {
      "t": "Find the NE again with underlining.",
@@ -2046,7 +2689,9 @@
     },
     {
      "t": "Transfers: pay the other just a bit more than their best alternative to make your favourite cell their best reply.",
-     "m": []
+     "m": [
+      "u_R(Out) + T > u_R(best other) → T"
+     ]
     }
    ],
    "traps": [],
@@ -2055,8 +2700,14 @@
      "src": "Regular 2024/25 · Q3 B–C",
      "q": "Robin/Cecilia. Surplus: HH 100, HL 25, LH 25, LL 40, (Out,H) 200, (Out,L) 20.",
      "lines": [
-      "New NE: (Out, High) = 200 and (Low, Low) = 40 → two NE, so the plan fails",
-      "Cecilia promises Robin 51 if he stays out → Out beats High (50) for Robin → unique NE (Out, High)"
+      {
+       "s": "new u_i(cell) = u_R + u_C → find NE",
+       "n": "New NE: (Out, High) = 200 and (Low, Low) = 40 → two NE, so the plan fails"
+      },
+      {
+       "s": "u_R(Out) + T > u_R(High) → T",
+       "n": "Cecilia promises Robin 51 if he stays out → Out beats High (50) for Robin → unique NE (Out, High)"
+      }
      ],
      "ans": "Government fails (2 NE). Cecilia's transfer of ~51 makes (Out, High) the only NE"
     }
@@ -2389,11 +3040,15 @@
     },
     {
      "t": "Income rises → x* rises → normal good.",
-     "m": []
+     "m": [
+      "∂x*/∂M > 0 → normal good"
+     ]
     },
     {
      "t": "Price elasticity of a Cobb-Douglas demand = **−1** (spending on x never changes).",
-     "m": []
+     "m": [
+      "x* = [a/(a+b)]·M/p_x → ε = (∂x*/∂p_x)·p_x/x* = −1"
+     ]
     }
    ],
    "traps": [],
@@ -2402,8 +3057,14 @@
      "src": "Regular 2019/20 · Q3 C",
      "q": "U = B^{⅔}·S^{⅓}, P_B = 60, P_S = 30, budget M (unknown).",
      "lines": [
-      "B* = (2/3)·M / 60 = M / 90",
-      "S* = (1/3)·M / 30 = M / 90"
+      {
+       "s": "B* = [a/(a+b)]·M / P_B",
+       "n": "B* = (2/3)·M / 60 = M / 90"
+      },
+      {
+       "s": "S* = [b/(a+b)]·M / P_S",
+       "n": "S* = (1/3)·M / 30 = M / 90"
+      }
      ],
      "ans": "B* = S* = M/90"
     }
@@ -2430,15 +3091,21 @@
    "steps": [
     {
      "t": "Optimum needs MRS = p_x / p_y. Compute MRS at the target bundle.",
-     "m": []
+     "m": [
+      "MRS(x_target, y_target) = p_x / p_y"
+     ]
     },
     {
      "t": "That gives p_y in terms of p_x.",
-     "m": []
+     "m": [
+      "p_y = p_x / MRS"
+     ]
     },
     {
      "t": "Put both into the budget p_x·x + p_y·y = M and solve.",
-     "m": []
+     "m": [
+      "p_x·x + p_y·y = M → p_x, p_y"
+     ]
     }
    ],
    "traps": [],
@@ -2447,10 +3114,22 @@
      "src": "Regular 2023/24 · Q2 B",
      "q": "U = 12·x^{0.2}·y^{0.8}, M = 100. Target x = 40, y = 5.",
      "lines": [
-      "MRS = (0.2/0.8)·(y/x) = 0.25·5/40 = 1/32",
-      "p_x/p_y = 1/32 → p_y = 32·p_x",
-      "40·p_x + 5·32·p_x = 100 → 200·p_x = 100",
-      "p_x = 0.5, p_y = 16"
+      {
+       "s": "MRS = (a/b)·(y/x)",
+       "n": "MRS = (0.2/0.8)·(y/x) = 0.25·5/40 = 1/32"
+      },
+      {
+       "s": "MRS = p_x / p_y",
+       "n": "p_x/p_y = 1/32 → p_y = 32·p_x"
+      },
+      {
+       "s": "p_x·x + p_y·y = M",
+       "n": "40·p_x + 5·32·p_x = 100 → 200·p_x = 100"
+      },
+      {
+       "s": "→ p_x , p_y",
+       "n": "p_x = 0.5, p_y = 16"
+      }
      ],
      "ans": "p_x = 0.5, p_y = 16"
     }
@@ -2563,15 +3242,21 @@
     },
     {
      "t": "Each group only buys **below its top price**.",
-     "m": []
+     "m": [
+      "q_i = 0 if p ≥ top_i"
+     ]
     },
     {
      "t": "Above the lower top price: only the bigger group buys. Below it: add both.",
-     "m": []
+     "m": [
+      "Q(p) = q_1(p) + q_2(p) for p below both tops"
+     ]
     },
     {
      "t": "So it is **not** linear — it kinks at the lower top price.",
-     "m": []
+     "m": [
+      "kink at p = min(top_1, top_2)"
+     ]
     }
    ],
    "traps": [
@@ -2583,10 +3268,22 @@
      "src": "Retake 2022/23 · Q2 A",
      "q": "p₁ = 30 − 2q₁ and p₂ = 80 − 2q₂.",
      "lines": [
-      "q₁ = 15 − p/2 (only if p < 30)",
-      "q₂ = 40 − p/2 (only if p < 80)",
-      "p < 30: Q = 55 − p",
-      "30 ≤ p < 80: Q = 40 − p/2"
+      {
+       "s": "q_1(p): flip P_1",
+       "n": "q₁ = 15 − p/2 (only if p < 30)"
+      },
+      {
+       "s": "q_2(p): flip P_2",
+       "n": "q₂ = 40 − p/2 (only if p < 80)"
+      },
+      {
+       "s": "Q = q_1 + q_2   (p below both tops)",
+       "n": "p < 30: Q = 55 − p"
+      },
+      {
+       "s": "Q = q_2   (between the two tops)",
+       "n": "30 ≤ p < 80: Q = 40 − p/2"
+      }
      ],
      "ans": "Kinked at p = 30, so not linear"
     }
@@ -2612,17 +3309,22 @@
    "steps": [
     {
      "t": "Find the price **without** tax (P*) and the price buyers pay **with** tax (p_b).",
-     "m": []
+     "m": [
+      "Q_D(P*) = Q_S(P*) → P* ;  tax → p_b"
+     ]
     },
     {
      "t": "Consumer share = (p_b − P*) / t.",
      "m": [
+      "consumer share = (p_b − P*) / t",
       "producer share = 1 − consumer share"
      ]
     },
     {
      "t": "Check with elasticities: the more **inelastic** side pays more.",
-     "m": []
+     "m": [
+      "consumer share = ε_S / (ε_S + |ε_D|)"
+     ]
     }
    ],
    "traps": [],
@@ -2631,8 +3333,14 @@
      "src": "Regular 2020/21 · Q1",
      "q": "Supply p = Q, tax 2 on consumers. Denmark demand p = 10 − Q, Jamaica demand p = 10 − 3Q.",
      "lines": [
-      "Denmark: no tax P* = 5. Tax: 10 − Q − 2 = Q → Q = 4, p_b = 6 → (6 − 5)/2 = 50%",
-      "Jamaica: no tax P* = 2.5. Tax: 10 − 3Q − 2 = Q → Q = 2, p_b = 4 → (4 − 2.5)/2 = 75%"
+      {
+       "s": "P_D(Q) − t = P_S(Q) → Q, p_b ;  share = (p_b − P*) / t",
+       "n": "Denmark: no tax P* = 5. Tax: 10 − Q − 2 = Q → Q = 4, p_b = 6 → (6 − 5)/2 = 50%"
+      },
+      {
+       "s": "P_D(Q) − t = P_S(Q) → Q, p_b ;  share = (p_b − P*) / t",
+       "n": "Jamaica: no tax P* = 2.5. Tax: 10 − 3Q − 2 = Q → Q = 2, p_b = 4 → (4 − 2.5)/2 = 75%"
+      }
      ],
      "ans": "Denmark 50%, Jamaica 75% (steeper, more inelastic demand pays more)"
     }
@@ -2658,15 +3366,21 @@
    "steps": [
     {
      "t": "Do the tax in each market (p_b = p_s + t).",
-     "m": []
+     "m": [
+      "P_D(Q) − t = P_S(Q) in each market"
+     ]
     },
     {
      "t": "Revenue = t · Q_new. CS loss = CS before − CS after.",
-     "m": []
+     "m": [
+      "Rev = t·Q_new ;  CS lost = CS_before − CS_after"
+     ]
     },
     {
      "t": "Rule: **inelastic** market → more revenue (Q barely falls). **Elastic** market → buyers dodge it.",
-     "m": []
+     "m": [
+      "|ε| small → Q falls little → revenue big"
+     ]
     }
    ],
    "traps": [],
@@ -2675,9 +3389,18 @@
      "src": "Regular 2022/23 · Q1 D–E",
      "q": "Supply q = p. A: p = 15 − ½q. B: p = 30 − 2q. Tax 3 on consumers.",
      "lines": [
-      "Both start at q = 10, p = 10",
-      "A: 15 − ½q − 3 = q → q = 8 → revenue 24; CS 25 → 16, loss 9",
-      "B: 30 − 2q − 3 = q → q = 9 → revenue 27; CS 100 → 81, loss 19"
+      {
+       "s": "P_D(Q) = P_S(Q) → Q*, P*",
+       "n": "Both start at q = 10, p = 10"
+      },
+      {
+       "s": "P_D(Q) − t = P_S(Q) → Q ;  Rev = t·Q ;  CS lost",
+       "n": "A: 15 − ½q − 3 = q → q = 8 → revenue 24; CS 25 → 16, loss 9"
+      },
+      {
+       "s": "P_D(Q) − t = P_S(Q) → Q ;  Rev = t·Q ;  CS lost",
+       "n": "B: 30 − 2q − 3 = q → q = 9 → revenue 27; CS 100 → 81, loss 19"
+      }
      ],
      "ans": "Revenue: tax B (27 > 24). Smallest CS loss: tax A (9 < 19)"
     }
@@ -2699,15 +3422,21 @@
    "steps": [
     {
      "t": "Ceiling **below** P* → sellers decide: Q = supply at the ceiling. Shortage = demand − supply.",
-     "m": []
+     "m": [
+      "p̄ < P* → Q = Q_S(p̄) ;  shortage = Q_D(p̄) − Q_S(p̄)"
+     ]
     },
     {
      "t": "Floor **above** P* → buyers decide: Q = demand at the floor. Surplus = supply − demand.",
-     "m": []
+     "m": [
+      "p_floor > P* → Q = Q_D(p_floor) ;  surplus = Q_S − Q_D"
+     ]
     },
     {
      "t": "CS and PS: areas up to the **new** Q. DWL = triangle between new Q and old Q*.",
-     "m": []
+     "m": [
+      "DWL = ½·(P_D(Q) − P_S(Q))·(Q* − Q)"
+     ]
     }
    ],
    "traps": [
@@ -2718,10 +3447,22 @@
      "src": "Regular 2013 · Q1 c",
      "q": "Q_D = 100 − P, Q_S = P (so P* = 50, Q* = 50). Ceiling at 40.",
      "lines": [
-      "Q_S = 40, Q_D = 60 → shortage 20",
-      "PS = ½·40·40 = 800",
-      "CS = area under demand above 40, for 40 units = 60·40 − ½·40·40 = 1600",
-      "DWL = ½·(60 − 40)·(50 − 40) = 100"
+      {
+       "s": "Q = Q_S(p̄) ;  shortage = Q_D(p̄) − Q_S(p̄)",
+       "n": "Q_S = 40, Q_D = 60 → shortage 20"
+      },
+      {
+       "s": "PS = ½·(p̄ − P_S(0))·Q",
+       "n": "PS = ½·40·40 = 800"
+      },
+      {
+       "s": "CS = (P_D(Q) − p̄)·Q + ½·(top − P_D(Q))·Q",
+       "n": "CS = (60 − 40)·40 + ½·(100 − 60)·40 = 800 + 800 = 1600"
+      },
+      {
+       "s": "DWL = ½·(P_D(Q) − p̄)·(Q* − Q)",
+       "n": "DWL = ½·(60 − 40)·(50 − 40) = 100"
+      }
      ],
      "ans": "Q = 40, shortage 20, CS 1600, PS 800, DWL 100"
     }
@@ -2742,19 +3483,27 @@
    "steps": [
     {
      "t": "Add the two demands as **Q = …** (see aggregate demand).",
-     "m": []
+     "m": [
+      "Q(P) = Q_1(P) + Q_2(P)"
+     ]
     },
     {
      "t": "Flip back to p = … for the part where both buy.",
-     "m": []
+     "m": [
+      "P(Q) = inverse of Q(P)"
+     ]
     },
     {
      "t": "MR = MC → Q, then P from that combined demand.",
-     "m": []
+     "m": [
+      "MR(Q) = MC → Q* → P* = P(Q*)"
+     ]
     },
     {
      "t": "Check the price is below **both** top prices. If not, only one market buys — redo with that one.",
-     "m": []
+     "m": [
+      "P* < top_1 and P* < top_2"
+     ]
     }
    ],
    "traps": [],
@@ -2763,10 +3512,22 @@
      "src": "Regular 2019/20 · Q2 E",
      "q": "P_DK = 50 − 5Q, P_UK = 100 − 5Q, TC = 10Q.",
      "lines": [
-      "Q_DK = 10 − P/5, Q_UK = 20 − P/5",
-      "Both buy (P < 50): Q = 30 − 0.4P → P = 75 − 2.5Q",
-      "MR = 75 − 5Q = 10 → Q = 13",
-      "P = 75 − 2.5·13 = 42.5 (< 50 ✓)"
+      {
+       "s": "Q_i(P): flip each P_i(Q)",
+       "n": "Q_DK = 10 − P/5, Q_UK = 20 − P/5"
+      },
+      {
+       "s": "Q(P) = Q_DK(P) + Q_UK(P) → P(Q)",
+       "n": "Both buy (P < 50): Q = 30 − 0.4P → P = 75 − 2.5Q"
+      },
+      {
+       "s": "MR(Q) = MC → Q*",
+       "n": "MR = 75 − 5Q = 10 → Q = 13"
+      },
+      {
+       "s": "P* = P(Q*)  (check < both tops)",
+       "n": "P = 75 − 2.5·13 = 42.5 (< 50 ✓)"
+      }
      ],
      "ans": "Q = 13, P = 42.5"
     }
@@ -2802,11 +3563,15 @@
     },
     {
      "t": "New MR from that: same start (a − t), double slope.",
-     "m": []
+     "m": [
+      "MR = (a − t) − 2b·Q"
+     ]
     },
     {
      "t": "MR = MC → Q. Consumers pay the demand price at Q; the firm keeps that minus t.",
-     "m": []
+     "m": [
+      "MR = MC → Q* ;  p_consumer = a − b·Q* ;  p_firm = p_consumer − t"
+     ]
     }
    ],
    "traps": [],
@@ -2815,11 +3580,26 @@
      "src": "Regular 2017/18 · Q2 E",
      "q": "Q = 20 − 2P (→ P = 10 − ½Q), TC = Q² + 2Q + 1, tax 2 on consumers.",
      "lines": [
-      "Firm keeps 10 − ½Q − 2 = 8 − ½Q → MR = 8 − Q",
-      "MC = 2Q + 2",
-      "8 − Q = 2Q + 2 → Q = 2",
-      "Consumers pay 10 − 1 = 9, firm keeps 7",
-      "(No tax: 10 − Q = 2Q + 2 → Q ≈ 2.67, P ≈ 8.67)"
+      {
+       "s": "p_firm = P(Q) − t → MR",
+       "n": "Firm keeps 10 − ½Q − 2 = 8 − ½Q → MR = 8 − Q"
+      },
+      {
+       "s": "MC = dTC/dQ",
+       "n": "MC = 2Q + 2"
+      },
+      {
+       "s": "MR = MC → Q*",
+       "n": "8 − Q = 2Q + 2 → Q = 2"
+      },
+      {
+       "s": "p_consumer = P(Q*) ,  p_firm = P(Q*) − t",
+       "n": "Consumers pay 10 − 1 = 9, firm keeps 7"
+      },
+      {
+       "s": "no tax: MR(Q) = MC(Q)",
+       "n": "(No tax: 10 − Q = 2Q + 2 → Q ≈ 2.67, P ≈ 8.67)"
+      }
      ],
      "ans": "Q = 2, consumers pay 9, firm keeps 7"
     }
@@ -2840,7 +3620,9 @@
    "steps": [
     {
      "t": "Solve the monopoly (MR = MC) → P, MC at that Q.",
-     "m": []
+     "m": [
+      "MR(Q) = MC(Q) → Q*, P*, MC(Q*)"
+     ]
     },
     {
      "t": "Lerner = (P − MC) / P. It also equals 1 / |ε| at that point.",
@@ -2850,7 +3632,9 @@
     },
     {
      "t": "Big L (close to 1) = a lot of market power. Elastic demand → small L.",
-     "m": []
+     "m": [
+      "L → 1: lots of power · L → 0: like competition"
+     ]
     }
    ],
    "traps": [],
@@ -2859,9 +3643,18 @@
      "src": "Retake 2023/24 · Q2 B",
      "q": "TC = 3q² + 2q, demand q = 26 − p. Solution q = 3, p = 23.",
      "lines": [
-      "MC = 6·3 + 2 = 20",
-      "L = (23 − 20)/23 ≈ 0.13",
-      "ε = (dq/dp)·p/q = −1·23/3 ≈ −7.7 → 1/7.7 ≈ 0.13 ✓"
+      {
+       "s": "MC(q*)",
+       "n": "MC = 6·3 + 2 = 20"
+      },
+      {
+       "s": "L = (p* − MC) / p*",
+       "n": "L = (23 − 20)/23 ≈ 0.13"
+      },
+      {
+       "s": "ε = (dq/dp)·p*/q* → 1/|ε|",
+       "n": "ε = (dq/dp)·p/q = −1·23/3 ≈ −7.7 → 1/7.7 ≈ 0.13 ✓"
+      }
      ],
      "ans": "Markup ≈ 13% — little market power (very elastic demand)"
     }
@@ -2883,19 +3676,27 @@
    "steps": [
     {
      "t": "MC = derivative of TC.",
-     "m": []
+     "m": [
+      "MC = dTC/dq"
+     ]
     },
     {
      "t": "Min AVC: derivative of AVC = 0.",
-     "m": []
+     "m": [
+      "dAVC/dq = 0 → q_min → min AVC"
+     ]
     },
     {
      "t": "Supply: P = MC for prices **above** min AVC. Below it: Q = 0.",
-     "m": []
+     "m": [
+      "p = MC(q) for p ≥ min AVC ;  q = 0 below"
+     ]
     },
     {
      "t": "Market supply of n firms: write q = … and multiply by n.",
-     "m": []
+     "m": [
+      "Q_S(p) = n·q(p)"
+     ]
     }
    ],
    "traps": [],
@@ -2904,10 +3705,22 @@
      "src": "Regular 2019/20 · Q1 B–D",
      "q": "TC = Q³ − 4Q² + 5Q (no FC), demand Q = 15 − P.",
      "lines": [
-      "MC = 3Q² − 8Q + 5; lowest MC: 6Q − 8 = 0 → Q = 4/3",
-      "AVC = AC = Q² − 4Q + 5; lowest: 2Q − 4 = 0 → Q = 2, AC = 1",
-      "Long run: p = 1, each firm q = 2",
-      "Q = 15 − 1 = 14 → n = 7, PS = 0"
+      {
+       "s": "MC = dTC/dQ ;  dMC/dQ = 0",
+       "n": "MC = 3Q² − 8Q + 5; lowest MC: 6Q − 8 = 0 → Q = 4/3"
+      },
+      {
+       "s": "AVC = VC/Q ;  dAVC/dQ = 0 → min AVC",
+       "n": "AVC = AC = Q² − 4Q + 5; lowest: 2Q − 4 = 0 → Q = 2, AC = 1"
+      },
+      {
+       "s": "p_LR = min AC ,  q = q_min",
+       "n": "Long run: p = 1, each firm q = 2"
+      },
+      {
+       "s": "Q = Q_D(p_LR) ,  n = Q / q",
+       "n": "Q = 15 − 1 = 14 → n = 7, PS = 0"
+      }
      ],
      "ans": "LR p = 1, q = 2, 7 firms"
     }
@@ -2929,23 +3742,33 @@
    "steps": [
     {
      "t": "**MP**: derivative of Q w.r.t. L (MP_L) or K (MP_K).",
-     "m": []
+     "m": [
+      "MP_L = ∂Q/∂L ,  MP_K = ∂Q/∂K"
+     ]
     },
     {
      "t": "**MRTS** = MP_L / MP_K. For Cobb-Douglas: (b·K)/(a·L).",
-     "m": []
+     "m": [
+      "MRTS = MP_L / MP_K"
+     ]
     },
     {
      "t": "**Cheapest inputs** for a given Q: MRTS = w / r → K in terms of L → put into Q.",
-     "m": []
+     "m": [
+      "MP_L / MP_K = w / r → K(L) → Q(K(L), L) = Q̄"
+     ]
     },
     {
      "t": "**Returns to scale**: add the powers. > 1 increasing, = 1 constant, < 1 decreasing.",
-     "m": []
+     "m": [
+      "a + b > 1 increasing · = 1 constant · < 1 decreasing"
+     ]
     },
     {
      "t": "**Supply with K fixed**: write L from Q, VC = w·L, MC = VC′, then P = MC.",
-     "m": []
+     "m": [
+      "L(Q) → VC = w·L(Q) → MC = dVC/dQ → p = MC"
+     ]
     }
    ],
    "traps": [],
@@ -2954,10 +3777,22 @@
      "src": "Regular 2017/18 · Q3 C",
      "q": "Q = K^{0.25}·L^{0.75}, r = 5, w = 10, make Q = 100 cheaply.",
      "lines": [
-      "MRTS = 0.75K / 0.25L = 3K/L",
-      "3K/L = 10/5 = 2 → K = (2/3)·L",
-      "100 = ((2/3)L)^{0.25}·L^{0.75} = (2/3)^{0.25}·L",
-      "L ≈ 110.67, K ≈ 73.78"
+      {
+       "s": "MRTS = MP_L / MP_K",
+       "n": "MRTS = 0.75K / 0.25L = 3K/L"
+      },
+      {
+       "s": "MRTS = w / r → K(L)",
+       "n": "3K/L = 10/5 = 2 → K = (2/3)·L"
+      },
+      {
+       "s": "Q(K(L), L) = 100",
+       "n": "100 = ((2/3)L)^{0.25}·L^{0.75} = (2/3)^{0.25}·L"
+      },
+      {
+       "s": "L* ,  K* = K(L*)",
+       "n": "L ≈ 110.67, K ≈ 73.78"
+      }
      ],
      "ans": "L ≈ 110.7, K ≈ 73.8"
     },
@@ -2965,10 +3800,22 @@
      "src": "Regular 2016/17 · Q1 B–C (supply)",
      "q": "Q = K^{0.5}·L^{0.5}, K = 9, w = 9, 10 firms.",
      "lines": [
-      "Q = 3·√L → L = Q²/9",
-      "VC = 9·Q²/9 = Q² → MC = 2Q",
-      "Firm: P = 2q → q = P/2",
-      "10 firms: Q = 5P"
+      {
+       "s": "Q = f(K̄, L) → L(Q)",
+       "n": "Q = 3·√L → L = Q²/9"
+      },
+      {
+       "s": "VC = w·L(Q) ,  MC = dVC/dQ",
+       "n": "VC = 9·Q²/9 = Q² → MC = 2Q"
+      },
+      {
+       "s": "p = MC(q) → q(p)",
+       "n": "Firm: P = 2q → q = P/2"
+      },
+      {
+       "s": "Q_S = n·q(p)",
+       "n": "10 firms: Q = 5P"
+      }
      ],
      "ans": "Market supply Q = 5P"
     },
@@ -2976,7 +3823,10 @@
      "src": "Regular 2019/20 · Q1 A",
      "q": "Q = L^{0.25}·K^{0.25}.",
      "lines": [
-      "0.25 + 0.25 = 0.5 < 1"
+      {
+       "s": "a + b  vs  1",
+       "n": "0.25 + 0.25 = 0.5 < 1"
+      }
      ],
      "ans": "Decreasing returns to scale"
     }
@@ -3027,11 +3877,15 @@
    "steps": [
     {
      "t": "Start at the **end** of the tree. Pick the best move for whoever moves last.",
-     "m": []
+     "m": [
+      "last mover: pick max u_last"
+     ]
     },
     {
      "t": "Replace that branch with its payoff. Step back one move. Repeat.",
-     "m": []
+     "m": [
+      "replace the node by its payoff ;  step back"
+     ]
     },
     {
      "t": "A threat is **not credible** if carrying it out would hurt the player making it.",
@@ -3044,8 +3898,14 @@
      "src": "Practice (made up)",
      "q": "Entrant: Out → (0, 10). In → Incumbent chooses Fight → (−2, 2) or Accommodate → (3, 5). (Entrant first.)",
      "lines": [
-      "Last move: incumbent compares Fight 2 vs Accommodate 5 → Accommodate",
-      "Entrant compares Out 0 vs In 3 → In"
+      {
+       "s": "incumbent: max u_I",
+       "n": "Last move: incumbent compares Fight 2 vs Accommodate 5 → Accommodate"
+      },
+      {
+       "s": "entrant: max u_E given the incumbent's reply",
+       "n": "Entrant compares Out 0 vs In 3 → In"
+      }
      ],
      "ans": "(In, Accommodate). The fight threat is not credible"
     }
@@ -3089,15 +3949,21 @@
    "steps": [
     {
      "t": "Firm 1's MR treats q₂ as fixed: P = a − b(q₁ + q₂) → MR₁ = a − 2b·q₁ − b·q₂.",
-     "m": []
+     "m": [
+      "P = a − b(q_1 + q_2) → MR_1 = a − 2b·q_1 − b·q_2"
+     ]
     },
     {
      "t": "MR₁ = MC → q₁ in terms of q₂ (best response).",
-     "m": []
+     "m": [
+      "MR_1 = c → q_1 = (a − c − b·q_2) / (2b)"
+     ]
     },
     {
      "t": "Same firms → q₁ = q₂. Shortcut: q = (a − c) / (3b) each.",
-     "m": []
+     "m": [
+      "q_1 = q_2 = (a − c) / (3b)"
+     ]
     }
    ],
    "traps": [],
@@ -3106,8 +3972,14 @@
      "src": "Regular 2013 · Q4",
      "q": "P = 15 − Q, TC = 5Q each.",
      "lines": [
-      "q = (15 − 5)/3 ≈ 3.33 each, Q ≈ 6.67, P ≈ 8.33",
-      "Compare: monopoly Q = 5, P = 10 · competition Q = 10, P = 5"
+      {
+       "s": "q = (a − c)/(3b) ,  Q = 2q ,  P = a − b·Q",
+       "n": "q = (15 − 5)/3 ≈ 3.33 each, Q ≈ 6.67, P ≈ 8.33"
+      },
+      {
+       "s": "monopoly: MR = MC · competition: P = MC",
+       "n": "Compare: monopoly Q = 5, P = 10 · competition Q = 10, P = 5"
+      }
      ],
      "ans": "Cournot sits between monopoly and competition"
     }
@@ -3128,15 +4000,21 @@
    "steps": [
     {
      "t": "Follower's best response (as in Cournot): q₂ = (a − c − b·q₁)/(2b).",
-     "m": []
+     "m": [
+      "q_2 = (a − c − b·q_1) / (2b)"
+     ]
     },
     {
      "t": "Put it into the leader's demand, then leader does MR = MC. Shortcut (same costs): q₁ = (a − c)/(2b), q₂ = half of that.",
-     "m": []
+     "m": [
+      "q_1 = (a − c) / (2b) ,  q_2 = q_1 / 2"
+     ]
     },
     {
      "t": "Price from demand. Profit = (P − MC)·q − FC.",
-     "m": []
+     "m": [
+      "P = a − b(q_1 + q_2) ;  π_i = (P − c)·q_i − FC"
+     ]
     }
    ],
    "traps": [],
@@ -3145,10 +4023,22 @@
      "src": "Regular 2011 · Q1 b",
      "q": "P = 78 − 2Q, TC = 10 + 2Q each.",
      "lines": [
-      "q₁ = (78 − 2)/(2·2) = 19",
-      "q₂ = (76 − 2·19)/4 = 9.5",
-      "P = 78 − 2·28.5 = 21",
-      "π₁ = 19·19 − 10 = 351, π₂ = 9.5·19 − 10 = 170.5"
+      {
+       "s": "q_1 = (a − c) / (2b)",
+       "n": "q₁ = (78 − 2)/(2·2) = 19"
+      },
+      {
+       "s": "q_2 = (a − c − b·q_1) / (2b)",
+       "n": "q₂ = (76 − 2·19)/4 = 9.5"
+      },
+      {
+       "s": "P = a − b(q_1 + q_2)",
+       "n": "P = 78 − 2·28.5 = 21"
+      },
+      {
+       "s": "π_i = (P − c)·q_i − FC",
+       "n": "π₁ = 19·19 − 10 = 351, π₂ = 9.5·19 − 10 = 170.5"
+      }
      ],
      "ans": "Leader 19, follower 9.5, P = 21, profits 351 and 170.5"
     }
@@ -3254,19 +4144,27 @@
    "steps": [
     {
      "t": "EV = Σ probability · money.",
-     "m": []
+     "m": [
+      "EV = Σ p_i·Y_i"
+     ]
     },
     {
      "t": "EU = Σ probability · U(money). Apply U **before** averaging.",
-     "m": []
+     "m": [
+      "EU = Σ p_i·U(Y_i)"
+     ]
     },
     {
      "t": "U(EV) = U of the average.",
-     "m": []
+     "m": [
+      "U(EV)"
+     ]
     },
     {
      "t": "EU < U(EV) → averse. EU = U(EV) → neutral. EU > U(EV) → loving.",
-     "m": []
+     "m": [
+      "EU < U(EV) averse · EU = U(EV) neutral · EU > U(EV) loving"
+     ]
     }
    ],
    "traps": [],
@@ -3275,9 +4173,18 @@
      "src": "Regular 2020/21 · Q2 B",
      "q": "U = Y². 80%: 10 kr, 20%: 2000 kr.",
      "lines": [
-      "EV = 0.8·10 + 0.2·2000 = 408",
-      "EU = 0.8·100 + 0.2·4,000,000 = 800,080",
-      "U(EV) = 408² = 166,464"
+      {
+       "s": "EV = Σ p_i·Y_i",
+       "n": "EV = 0.8·10 + 0.2·2000 = 408"
+      },
+      {
+       "s": "EU = Σ p_i·U(Y_i)",
+       "n": "EU = 0.8·100 + 0.2·4,000,000 = 800,080"
+      },
+      {
+       "s": "U(EV)",
+       "n": "U(EV) = 408² = 166,464"
+      }
      ],
      "ans": "EU > U(EV) → risk loving"
     }
@@ -3306,7 +4213,9 @@
    "steps": [
     {
      "t": "Compute EU.",
-     "m": []
+     "m": [
+      "EU = Σ p_i·U(Y_i)"
+     ]
     },
     {
      "t": "CE: solve U(CE) = EU.",
@@ -3316,11 +4225,15 @@
     },
     {
      "t": "Risk premium = EV − CE (negative for a risk lover).",
-     "m": []
+     "m": [
+      "RP = EV − CE"
+     ]
     },
     {
      "t": "Sell the lottery only for **at least CE**. Buy it only for **at most CE**.",
-     "m": []
+     "m": [
+      "sell if price ≥ CE ;  buy if price ≤ CE"
+     ]
     }
    ],
    "traps": [
@@ -3331,10 +4244,22 @@
      "src": "Regular 2017/18 · Q1 D",
      "q": "U = √Y. 20%: 100, 80%: 25.",
      "lines": [
-      "EV = 20 + 20 = 40",
-      "EU = 0.2·10 + 0.8·5 = 6",
-      "CE = 6² = 36",
-      "RP = 40 − 36 = 4"
+      {
+       "s": "EV = Σ p_i·Y_i",
+       "n": "EV = 20 + 20 = 40"
+      },
+      {
+       "s": "EU = Σ p_i·U(Y_i)",
+       "n": "EU = 0.2·10 + 0.8·5 = 6"
+      },
+      {
+       "s": "U(CE) = EU → CE = EU²",
+       "n": "CE = 6² = 36"
+      },
+      {
+       "s": "RP = EV − CE",
+       "n": "RP = 40 − 36 = 4"
+      }
      ],
      "ans": "CE = 36, risk premium = 4"
     },
@@ -3342,9 +4267,18 @@
      "src": "Regular 2022/23 · Q3 C–D",
      "q": "Bob U = w². 30%: 0, 70%: 300. Someone offers 230 for his lottery.",
      "lines": [
-      "EU = 0.7·90,000 = 63,000",
-      "CE = √63,000 ≈ 251",
-      "EV = 210 → RP = 210 − 251 = −41"
+      {
+       "s": "EU = Σ p_i·U(Y_i)",
+       "n": "EU = 0.7·90,000 = 63,000"
+      },
+      {
+       "s": "U(CE) = EU → CE = √EU",
+       "n": "CE = √63,000 ≈ 251"
+      },
+      {
+       "s": "RP = EV − CE",
+       "n": "EV = 210 → RP = 210 − 251 = −41"
+      }
      ],
      "ans": "Reject 230. Minimum price ≈ 251 (risk lover, negative RP)"
     }
@@ -3365,19 +4299,27 @@
    "steps": [
     {
      "t": "EU without protection = Σ p · U(wealth in each case).",
-     "m": []
+     "m": [
+      "EU = Σ p_i·U(W_i)"
+     ]
     },
     {
      "t": "With protection you're certain: U(W − X).",
-     "m": []
+     "m": [
+      "U(W − X)"
+     ]
     },
     {
      "t": "Max WTP: U(W − X) = EU → solve X.",
-     "m": []
+     "m": [
+      "U(W − X) = EU → X_max"
+     ]
     },
     {
      "t": "Buy if the price ≤ X.",
-     "m": []
+     "m": [
+      "buy if price ≤ X_max"
+     ]
     }
    ],
    "traps": [],
@@ -3386,9 +4328,18 @@
      "src": "Regular 2013 · Q3",
      "q": "Pat: U = √W, W = 1000. 1% chance of a 700 fine; a pass costs 75. Then she thinks the chance is 10%.",
      "lines": [
-      "1%: EU = 0.99·√1000 + 0.01·√300 ≈ 31.48 → 1000 − X = 31.48² ≈ 991 → X ≈ 9",
-      "75 > 9 → don't buy",
-      "10%: EU = 0.9·√1000 + 0.1·√300 ≈ 30.19 → X ≈ 88.4 → buy (75 < 88.4)"
+      {
+       "s": "EU = Σ p_i·U(W_i) ;  U(W − X) = EU → X",
+       "n": "1%: EU = 0.99·√1000 + 0.01·√300 ≈ 31.48 → 1000 − X = 31.48² ≈ 991 → X ≈ 9"
+      },
+      {
+       "s": "price  vs  X",
+       "n": "75 > 9 → don't buy"
+      },
+      {
+       "s": "EU = Σ p_i·U(W_i) ;  U(W − X) = EU → X",
+       "n": "10%: EU = 0.9·√1000 + 0.1·√300 ≈ 30.19 → X ≈ 88.4 → buy (75 < 88.4)"
+      }
      ],
      "ans": "1%: max 9, don't buy. 10%: max 88.4, buy"
     }
@@ -3409,15 +4360,21 @@
    "steps": [
     {
      "t": "MU of money is higher for the poorer person (concave U).",
-     "m": []
+     "m": [
+      "MU(Y) = U′(Y) is bigger when Y is small"
+     ]
     },
     {
      "t": "Moving 1 kr poor ← rich: the poor gain more than the rich lose → total rises.",
-     "m": []
+     "m": [
+      "gain ≈ MU_poor − MU_rich > 0"
+     ]
     },
     {
      "t": "Check with numbers: total U before vs after.",
-     "m": []
+     "m": [
+      "U(Y_A + 1) + U(Y_B − 1)  vs  U(Y_A) + U(Y_B)"
+     ]
     }
    ],
    "traps": [],
@@ -3426,8 +4383,14 @@
      "src": "Retake 2023/24 · Q3 D–E",
      "q": "U = 3√Y. Mark has 9, Linda 25. Move 1 kr from Linda to Mark.",
      "lines": [
-      "Before: 3·3 + 3·5 = 24",
-      "After: 3·√10 + 3·√24 ≈ 9.49 + 14.70 = 24.18"
+      {
+       "s": "U(Y_Mark) + U(Y_Linda)",
+       "n": "Before: 3·3 + 3·5 = 24"
+      },
+      {
+       "s": "U(Y_Mark + 1) + U(Y_Linda − 1)",
+       "n": "After: 3·√10 + 3·√24 ≈ 9.49 + 14.70 = 24.18"
+      }
      ],
      "ans": "Total utility rises (24 → 24.18)"
     }

@@ -555,3 +555,5 @@ main {
 .sv-head { position: relative; }
 .sv-home { position: absolute; top: 0; right: 0; background: var(--accent); color: #fff; font-weight: 700; font-size: 15px; padding: 8px 14px; border-radius: 8px; }
 .sv-home:hover { background: var(--accent-2); color: #fff; }
+.sv-exl { margin-bottom: 10px; } .sv-exl:last-child { margin-bottom: 0; }
+.sv-sym { font-family: var(--sans); font-size: 15px; font-weight: 600; color: var(--accent-2); }
