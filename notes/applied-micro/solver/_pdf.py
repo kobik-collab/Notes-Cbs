@@ -54,7 +54,8 @@ def crumbs(i):
     for j in p[:-1]:
         parts.append(f'<a href="#{j}">{m(N[j].get("short") or N[j]["title"])}</a>')
     parts.append(f'<span>{m(N[i].get("short") or N[i]["title"])}</span>')
-    home = ''
+    up = p[-2] if len(p) > 1 else None
+    home = f'<a class="home" href="#{up}">← Back</a>' if up else ''
     return '<div class="crumbs"><span>' + ' › '.join(parts) + '</span>' + home + '</div>'
 
 def page(i):
@@ -82,13 +83,15 @@ def page(i):
                      '<div class="mt">' + ''.join(f'<div>{m(l)}</div>' for l in e.get('lines') or []) + '</div>' +
                      (f'<div class="ans">✓ {m(e["ans"])}</div>' if e.get('ans') else '') + '</div>')
         if n.get('next'): h.append('<div class="related">Related: ' + ' · '.join(f'<a href="#{x["to"]}">{m(x["label"])} →</a>' for x in n['next'] if x['to'] in N) + '</div>')
+    p = paths.get(i, [START, i])
+    if len(p) > 1: h.append(f'<div class="bottomback"><a class="home" href="#{p[-2]}">← Back</a></div>')
     h.append('</section>'); return ''.join(h)
 
 # index page (A–Z by topic) — Cmd+F friendly
 groups = collections.OrderedDict()
 for i in order:
     if N[i]['type'] == 'recipe': groups.setdefault(N[i].get('tag') or 'Other', []).append(i)
-idx = ['<section class="page" id="index"><div class="crumbs"><span></span></div><h1 class="q">All question types (A–Z list)</h1>',
+idx = ['<section class="page" id="index"><div class="crumbs"><span></span><a class="home" href="#start">← Back</a></div><h1 class="q">All question types (A–Z list)</h1>',
        '<p class="help">Click any line to jump to it. Or Cmd+F a word from the exam question.</p>']
 for g, ids in groups.items():
     idx.append(f'<h2>{m(g)}</h2><div class="idx">' + ''.join(f'<a href="#{i}"><b>{m(N[i]["title"])}</b><span>{" · ".join(m(x) for x in N[i].get("spot") or [])}</span></a>' for i in ids) + '</div>')
@@ -112,8 +115,7 @@ a { color:#1f4e79; text-decoration:none; }
 .crumbs { font-size: 11pt; color:#5b6572; border-bottom: 1px solid #dfe4ea; padding-bottom: 6px; margin-bottom: 14px; }
 .crumbs { display:flex; justify-content:space-between; align-items:center; gap: 12px; }
 .crumbs a { font-weight: 600; }
-.fixedhome { position: fixed; top: 0; right: 0; z-index: 9; }
-.crumbs { padding-right: 140px; }
+.bottomback { text-align: right; margin-top: 14px; page-break-before: avoid; }
 .home { flex: 0 0 auto; background:#1f4e79; color:#fff; border-radius: 8px; padding: 5px 12px; font-size: 11.5pt; }
 h1 { font-family: Georgia, serif; font-size: 22pt; margin: 6px 0 14px; line-height: 1.2; }
 h1.q { color:#1f4e79; font-size: 27pt; margin-bottom: 18px; }
@@ -145,7 +147,7 @@ figcaption { font-size: 11pt; color:#5b6572; }
 .opt .desc { margin: 4px 0 2px; font-size: 13pt; color:#3d4651; line-height: 1.4; } #start .desc { font-size: 11.5pt; margin: 1px 0 1px; line-height: 1.3; }
 sup, sub { font-size: .7em; } code { font-size: .9em; }
 '''
-doc = f'<!doctype html><html><head><meta charset="utf-8"><title>Applied Micro — Exam Question Solver</title><style>{css}</style></head><body><a class="home fixedhome" href="#start">⌂ Back to topics</a>{"".join(page(i) for i in order)}{"".join(idx)}</body></html>'
+doc = f'<!doctype html><html><head><meta charset="utf-8"><title>Applied Micro — Exam Question Solver</title><style>{css}</style></head><body>{"".join(page(i) for i in order)}{"".join(idx)}</body></html>'
 hp = os.path.join(HERE, '_solver.html'); open(hp, 'w').write(doc)
 pdf = os.path.join(HERE, 'Exam-Question-Solver.pdf')
 subprocess.run(['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '--headless=new', '--disable-gpu', '--no-pdf-header-footer',
