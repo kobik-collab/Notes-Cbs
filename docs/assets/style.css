@@ -557,3 +557,6 @@ main {
 .sv-home:hover { background: var(--accent-2); color: #fff; }
 .sv-exl { margin-bottom: 10px; } .sv-exl:last-child { margin-bottom: 0; }
 .sv-sym { font-family: var(--sans); font-size: 15px; font-weight: 600; color: var(--accent-2); }
+.sv-write { border-left: 6px solid #2f9e5b; background: #f4fbf6; }
+.sv-write p, .sv-write li { font-size: 18px; line-height: 1.55; } .sv-write ol, .sv-write ul { padding-left: 26px; margin: 0 0 10px; } .sv-write li { margin-bottom: 6px; }
+.sv-write .sv-table { font-family: var(--sans); font-size: 16px; } .sv-write .sv-table td, .sv-write .sv-table th { text-align: left; }

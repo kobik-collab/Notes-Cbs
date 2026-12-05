@@ -2321,7 +2321,8 @@
    "examples": [],
    "next": [],
    "fig": "l3-tax-incidence-ped.png",
-   "figCaption": null
+   "figCaption": null,
+   "write": "Under perfect competition it **does not matter who is legally taxed**. A tax of 100 on consumers (country A) or on producers (country B) gives the **same** price paid by buyers, the same price kept by sellers and the same quantity — the tax just drives a wedge between the two prices (p_b = p_s + 100).\n\nThis relies on the assumptions: many price-taking buyers and sellers, an identical product, **full information** (everyone sees the full price including the tax), **no transaction costs**, and that the government can collect the tax from either side at no cost.\n\nSo consumers in A and B pay the **same share**. Who pays more depends only on the elasticities: the **more inelastic** side pays the larger share."
   },
   "ext": {
    "type": "choice",
@@ -2602,7 +2603,8 @@
    ],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "write": "**Total permits:** the monthly water target ÷ the water used per laundry cycle.\n\n**A rule to hand them out:** e.g. a number of permits per person living in the unit (or equal per unit, or based on past use).\n\n**Why it may not be cheapest:** the manager doesn't know how much each household values a laundry cycle, or how cheaply it could cut back (fuller loads, washing less often). So some households get permits they value little, while others need more.\n\n**Better system:** let residents **trade** permits. Those who value laundry most buy from those who value it least — the **same total water**, but a **lower total cost**."
   },
   "ext-words": {
    "type": "recipe",
@@ -2631,7 +2633,8 @@
    "examples": [],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "write": "1. **Effect:** with a negative externality, buyers ignore the harm to others, so demand only shows the private benefit. The market quantity is **too high** and the price **too low** compared with the social optimum, where the harm is counted.\n2. **Tools:** (a) a **Pigouvian tax** per unit equal to the marginal external cost; (b) a **quota or tradable permits** that cap the quantity. (Also: regulation, information campaigns.)\n3. **Trade-off:** cutting the quantity removes the external damage, but also removes the consumer and producer surplus on the units no longer traded, plus admin costs. It is worth it as long as the damage avoided is bigger than the surplus lost."
   },
   "g-pure": {
    "type": "recipe",
@@ -3218,7 +3221,8 @@
    "examples": [],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "write": "**Theory:** if players only care about their own money, the receiver accepts any offer above 0, so the proposer offers the smallest possible amount (1 dkk) and it is accepted.\n\n**Data:** offers are usually around 40–50% and low offers are often rejected — this **disconfirms** the selfish prediction.\n\n**Why:** **social preferences** — fairness / inequity aversion (receivers dislike unequal splits and will pay to punish them) and reciprocity. Proposers expect this, so they offer more (some are also simply altruistic).\n\n**Twists:**\n- *A computer sometimes sends 0:* a 0 may not be the proposer's fault, so receivers punish less → proposers can offer less.\n- *Receiver can send a message:* cheap talk, the Nash equilibrium is unchanged; in practice proposers may offer more (fear of blame, guilt).\n- *Roles from an ability test:* proposers feel they **earned** it (entitlement) → lower offers, and receivers accept them more. Nash equilibrium unchanged."
   },
   "d-public": {
    "type": "recipe",
@@ -3256,7 +3260,8 @@
    "examples": [],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "write": "**Nash equilibrium:** contribute **0** in every round. Each 1 dkk I put in returns only 0.5 to me, so free-riding is always better for me (with a known last round, this unravels back to round 1).\n\n**Social optimum:** everyone contributes **everything** — each 1 dkk becomes 2 for the group.\n\n**Data:** contributions start around half and **fall** over the rounds, because conditional cooperators lower their contributions when they see others free-ride.\n\n**Fixes (and why they can fail):**\n- **Punishment** of free-riders → but punishing is costly and can trigger revenge.\n- **Communication / promises** → but talk is cheap.\n- **Smaller groups / same partners** → but the last round still collapses."
   },
   "d-pit": {
    "type": "recipe",
@@ -3285,7 +3290,8 @@
    "examples": [],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "write": "Trades end up close to the **predicted equilibrium** (here price ≈ 0.98, 40 units): buyers whose WTP is below the going price and sellers whose cost is above it drop out, and bargaining pushes prices to where demand meets supply.\n\nTo cut output when buyers cause a negative externality: **charge buyers a fee per unit** equal to the damage (or cap the number of trades).\n\n**Who reacts:** the **marginal buyers** — e.g. a buyer with a maximum WTP just above 0.98 no longer buys, while buyers with a high WTP still trade. The quantity falls below 40, closer to the social optimum."
   },
   "d-elast": {
    "type": "recipe",
@@ -3323,7 +3329,8 @@
    "examples": [],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "write": "**Today's parent faces the higher cost.** Teenagers today have strong habits and network effects (all their friends are online) and few substitutes, so their demand for social-media hours is very **inelastic**: the parent needs a lot of effort and conflict to cut even a few hours. In the early days demand was more **elastic** (fewer friends online, more alternatives), so limits cost less.\n\n**As a new parent:** keep the future demand **elastic** — delay the habit, build substitutes (sport, hobbies, offline friends) and set rules early, so cutting use later is cheap."
   },
   "d-proscons": {
    "type": "recipe",
@@ -3602,7 +3609,8 @@
    "examples": [],
    "next": [],
    "fig": "l5-is-normal.png",
-   "figCaption": "Substitution effect then income effect for a normal good."
+   "figCaption": "Substitution effect then income effect for a normal good.",
+   "write": "When the price of x rises, the change in x splits into two parts. The **substitution effect** (move along the original indifference curve to the new price ratio) always lowers x, because x is now relatively more expensive. The **income effect** (parallel shift from the compensated line to the new budget line) comes from being poorer: for a **normal** good it also lowers x, for an **inferior** good it raises x. Total effect = substitution effect + income effect."
   },
   "cc-axioms": {
    "type": "recipe",
@@ -4449,7 +4457,8 @@
    "examples": [],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "write": "With a **known last round**, theory predicts **defection in every round**: in the last round there is no future to protect, so both defect; knowing that, the round before is like a one-shot game too, and so on back to round 1 (backward induction).\n\nCooperation can only be sustained if there is **no known end** (the game may continue), using strategies like \"I cooperate as long as you do\" (tit-for-tat).\n\nIn experiments people **cooperate early and defect near the end**. Ways to raise cooperation: communication, punishment, reputation, an unknown end."
   },
   "g-sequential": {
    "type": "recipe",
@@ -5012,7 +5021,8 @@
    "examples": [],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "write": "When too many drivers enter, each makes a **loss**, so some leave next round; when too few enter, each makes a **profit**, so more come in. Entry therefore swings **around** the long-run number where profit is zero. That is free entry and exit at work: profits attract entry, losses cause exit."
   },
   "d-assumptions": {
    "type": "recipe",
@@ -5026,15 +5036,15 @@
    "goal": "List them, then relax the right one.",
    "steps": [
     {
-     "t": "Many buyers & sellers (price takers) · same product · full information · free entry & exit · no transaction costs.",
+     "t": "Write the **5 assumptions** as a numbered list (see the answer box below).",
      "m": []
     },
     {
-     "t": "Prices differ between sellers (dentists)? Relax **same product** or **full information** (search costs).",
+     "t": "Match what the question describes to the assumption that breaks (table below).",
      "m": []
     },
     {
-     "t": "Tax: consumers pay more when it's on producers? Relax **full information** (they don't notice taxes in the price) or **price taking**.",
+     "t": "Say **why** that assumption explains it, in one line.",
      "m": []
     }
    ],
@@ -5042,7 +5052,8 @@
    "examples": [],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "write": "**Perfect competition assumes:**\n\n1. **Many buyers and many sellers** — each one is too small to affect the price, so everyone is a **price taker**.\n2. **Identical (homogeneous) product** — buyers see every firm's good as exactly the same.\n3. **Full information** — everyone knows all prices and the quality of the good.\n4. **Free entry and exit** — firms can join or leave the market at no cost.\n5. **No transaction costs** — buying and selling costs nothing extra.\n\n*(The lecture also adds: firms know the demand curve, and the government can collect a tax from either side at no cost.)*\n\n**Which assumption to relax:**\n\n| What you observe | Relax | Why |\n|---|---|---|\n| Prices differ between sellers (e.g. dentists) | identical product · full information | quality differs · customers don't know all prices (search costs) |\n| Consumers pay more when the tax is on producers | full information · price taking | consumers don't notice a tax hidden in the price · firms have market power |\n| Firms keep making profit in the long run | free entry and exit | new firms can't come in and compete it away |\n| One firm sets the price | many sellers | a monopolist is not a price taker |"
   },
   "cc-best": {
    "type": "choice",
@@ -6905,7 +6916,8 @@
    "examples": [],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "write": "Real people deviate from the rational model because they (1) make **mistakes** and have limited attention, (2) have **other-regarding preferences** (fairness, reciprocity, inequity aversion), and (3) don't think many steps ahead (limited \"I think that you think…\" reasoning).\n\nStill, \"all models are wrong, some are useful\": the model usually predicts the **direction** of behaviour correctly, and it can be extended (e.g. adding fairness to utility) to fit the data better."
   },
   "cc-effects": {
    "type": "choice",

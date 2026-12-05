@@ -374,7 +374,11 @@ function svBlock(s) {
       return `<table class="sv-table"><thead><tr>${head.map((c) => `<th>${mathInline(c)}</th>`).join('')}</tr></thead><tbody>${
         body.map((r) => `<tr>${r.map((c, i) => i === 0 ? `<th>${mathInline(c)}</th>` : `<td>${mathInline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
     }
-    return `<p>${mathInline(p).replace(/\n/g, '<br>')}</p>`;
+    if (lines.every((l) => /^\s*(\d+\.|-)\s/.test(l))) {
+      const tag = /^\s*\d+\./.test(lines[0]) ? 'ol' : 'ul';
+      return `<${tag}>${lines.map((l) => `<li>${mathInline(l.replace(/^\s*(\d+\.|-)\s+/, ''))}</li>`).join('')}</${tag}>`;
+    }
+    return `<p>${mathInline(p).replace(/\n/g, '<br>').replace(/(^|[^*\w])\*([^*]+)\*(?![*\w])/g, '$1<em>$2</em>')}</p>`;
   }).join('');
 }
 
@@ -448,6 +452,7 @@ async function renderSolver(subject, ids) {
       ${node.figBefore ? `<figure class="sv-fig"><img src="${esc(data._base + 'fig/' + node.figBefore)}" alt="">${node.figBeforeCaption ? `<figcaption>${M(node.figBeforeCaption)}</figcaption>` : ''}</figure>` : ''}
       ${steps ? `<section class="sv-box sv-steps-box"><div class="sv-box-label">🪜 Steps</div><ol class="sv-steps">${steps}</ol></section>` : ''}
       ${fig}
+      ${node.write ? `<section class="sv-box sv-write"><div class="sv-box-label">✍️ Answer you can write</div>${svBlock(node.write)}</section>` : ''}
       ${box('sv-trap', '⚠️ Watch out', list(node.traps))}
       ${ex ? `<section class="sv-box sv-ex-box"><div class="sv-box-label">📝 From past exams</div>${ex}</section>` : ''}
       ${next ? `<section class="sv-box sv-next-box"><div class="sv-box-label">🔗 Related</div><div class="sv-nexts">${next}</div></section>` : ''}`;

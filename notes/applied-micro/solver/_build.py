@@ -2409,6 +2409,99 @@ while _q:
 print("unreachable after audit:", [k for k in N if k not in _seen])
 print("max options per page (excl. start):", max((len(n["options"]), k) for k, n in N.items() if n["type"] == "choice" and k != "start"))
 
+
+# ============================================================ COPY-READY ANSWERS for explain-in-words types
+W = {}
+W["d-assumptions"] = """**Perfect competition assumes:**
+
+1. **Many buyers and many sellers** — each one is too small to affect the price, so everyone is a **price taker**.
+2. **Identical (homogeneous) product** — buyers see every firm's good as exactly the same.
+3. **Full information** — everyone knows all prices and the quality of the good.
+4. **Free entry and exit** — firms can join or leave the market at no cost.
+5. **No transaction costs** — buying and selling costs nothing extra.
+
+*(The lecture also adds: firms know the demand curve, and the government can collect a tax from either side at no cost.)*
+
+**Which assumption to relax:**
+
+| What you observe | Relax | Why |
+|---|---|---|
+| Prices differ between sellers (e.g. dentists) | identical product · full information | quality differs · customers don't know all prices (search costs) |
+| Consumers pay more when the tax is on producers | full information · price taking | consumers don't notice a tax hidden in the price · firms have market power |
+| Firms keep making profit in the long run | free entry and exit | new firms can't come in and compete it away |
+| One firm sets the price | many sellers | a monopolist is not a price taker |"""
+N["d-assumptions"]["steps"] = [
+ dict(t="Write the **5 assumptions** as a numbered list (see the answer box below).", m=[]),
+ dict(t="Match what the question describes to the assumption that breaks (table below).", m=[]),
+ dict(t="Say **why** that assumption explains it, in one line.", m=[])]
+
+W["sd-incidence"] = """Under perfect competition it **does not matter who is legally taxed**. A tax of 100 on consumers (country A) or on producers (country B) gives the **same** price paid by buyers, the same price kept by sellers and the same quantity — the tax just drives a wedge between the two prices (p_b = p_s + 100).
+
+This relies on the assumptions: many price-taking buyers and sellers, an identical product, **full information** (everyone sees the full price including the tax), **no transaction costs**, and that the government can collect the tax from either side at no cost.
+
+So consumers in A and B pay the **same share**. Who pays more depends only on the elasticities: the **more inelastic** side pays the larger share."""
+
+W["ext-words"] = """1. **Effect:** with a negative externality, buyers ignore the harm to others, so demand only shows the private benefit. The market quantity is **too high** and the price **too low** compared with the social optimum, where the harm is counted.
+2. **Tools:** (a) a **Pigouvian tax** per unit equal to the marginal external cost; (b) a **quota or tradable permits** that cap the quantity. (Also: regulation, information campaigns.)
+3. **Trade-off:** cutting the quantity removes the external damage, but also removes the consumer and producer surplus on the units no longer traded, plus admin costs. It is worth it as long as the damage avoided is bigger than the surplus lost."""
+
+W["d-ultimatum"] = """**Theory:** if players only care about their own money, the receiver accepts any offer above 0, so the proposer offers the smallest possible amount (1 dkk) and it is accepted.
+
+**Data:** offers are usually around 40–50% and low offers are often rejected — this **disconfirms** the selfish prediction.
+
+**Why:** **social preferences** — fairness / inequity aversion (receivers dislike unequal splits and will pay to punish them) and reciprocity. Proposers expect this, so they offer more (some are also simply altruistic).
+
+**Twists:**
+- *A computer sometimes sends 0:* a 0 may not be the proposer's fault, so receivers punish less → proposers can offer less.
+- *Receiver can send a message:* cheap talk, the Nash equilibrium is unchanged; in practice proposers may offer more (fear of blame, guilt).
+- *Roles from an ability test:* proposers feel they **earned** it (entitlement) → lower offers, and receivers accept them more. Nash equilibrium unchanged."""
+
+W["d-public"] = """**Nash equilibrium:** contribute **0** in every round. Each 1 dkk I put in returns only 0.5 to me, so free-riding is always better for me (with a known last round, this unravels back to round 1).
+
+**Social optimum:** everyone contributes **everything** — each 1 dkk becomes 2 for the group.
+
+**Data:** contributions start around half and **fall** over the rounds, because conditional cooperators lower their contributions when they see others free-ride.
+
+**Fixes (and why they can fail):**
+- **Punishment** of free-riders → but punishing is costly and can trigger revenge.
+- **Communication / promises** → but talk is cheap.
+- **Smaller groups / same partners** → but the last round still collapses."""
+
+W["ext-permits"] = """**Total permits:** the monthly water target ÷ the water used per laundry cycle.
+
+**A rule to hand them out:** e.g. a number of permits per person living in the unit (or equal per unit, or based on past use).
+
+**Why it may not be cheapest:** the manager doesn't know how much each household values a laundry cycle, or how cheaply it could cut back (fuller loads, washing less often). So some households get permits they value little, while others need more.
+
+**Better system:** let residents **trade** permits. Those who value laundry most buy from those who value it least — the **same total water**, but a **lower total cost**."""
+
+W["g-repeated"] = """With a **known last round**, theory predicts **defection in every round**: in the last round there is no future to protect, so both defect; knowing that, the round before is like a one-shot game too, and so on back to round 1 (backward induction).
+
+Cooperation can only be sustained if there is **no known end** (the game may continue), using strategies like \"I cooperate as long as you do\" (tit-for-tat).
+
+In experiments people **cooperate early and defect near the end**. Ways to raise cooperation: communication, punishment, reputation, an unknown end."""
+
+W["d-pit"] = """Trades end up close to the **predicted equilibrium** (here price ≈ 0.98, 40 units): buyers whose WTP is below the going price and sellers whose cost is above it drop out, and bargaining pushes prices to where demand meets supply.
+
+To cut output when buyers cause a negative externality: **charge buyers a fee per unit** equal to the damage (or cap the number of trades).
+
+**Who reacts:** the **marginal buyers** — e.g. a buyer with a maximum WTP just above 0.98 no longer buys, while buyers with a high WTP still trade. The quantity falls below 40, closer to the social optimum."""
+
+W["d-elast"] = """**Today's parent faces the higher cost.** Teenagers today have strong habits and network effects (all their friends are online) and few substitutes, so their demand for social-media hours is very **inelastic**: the parent needs a lot of effort and conflict to cut even a few hours. In the early days demand was more **elastic** (fewer friends online, more alternatives), so limits cost less.
+
+**As a new parent:** keep the future demand **elastic** — delay the habit, build substitutes (sport, hobbies, offline friends) and set rules early, so cutting use later is cheap."""
+
+W["d-entry"] = """When too many drivers enter, each makes a **loss**, so some leave next round; when too few enter, each makes a **profit**, so more come in. Entry therefore swings **around** the long-run number where profit is zero. That is free entry and exit at work: profits attract entry, losses cause exit."""
+
+W["d-behav"] = """Real people deviate from the rational model because they (1) make **mistakes** and have limited attention, (2) have **other-regarding preferences** (fairness, reciprocity, inequity aversion), and (3) don't think many steps ahead (limited \"I think that you think…\" reasoning).
+
+Still, \"all models are wrong, some are useful\": the model usually predicts the **direction** of behaviour correctly, and it can be extended (e.g. adding fairness to utility) to fit the data better."""
+
+W["cc-incsub"] = """When the price of x rises, the change in x splits into two parts. The **substitution effect** (move along the original indifference curve to the new price ratio) always lowers x, because x is now relatively more expensive. The **income effect** (parallel shift from the compensated line to the new budget line) comes from being poorer: for a **normal** good it also lowers x, for an **inferior** good it raises x. Total effect = substitution effect + income effect."""
+
+for k, v in W.items():
+    N[k]["write"] = v
+
 out = dict(title="Exam question solver", start="start", nodes=N)
 p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "solver.json")
 json.dump(out, open(p, "w"), ensure_ascii=False, indent=1)

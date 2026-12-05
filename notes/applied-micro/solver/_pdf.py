@@ -26,6 +26,7 @@ def m(s):
     s = re.sub(r'_([0-9A-Za-z]+)', r'<sub>\1</sub>', s)
     s = re.sub(r'`([^`]+)`', r'<code>\1</code>', s)
     s = re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', s)
+    s = re.sub(r'(?<![*\w])\*([^*]+)\*(?![*\w])', r'<em>\1</em>', s)
     return s
 
 def block(s):
@@ -39,6 +40,9 @@ def block(s):
             for r in body:
                 t += '<tr>' + ''.join((f'<th>{m(c)}</th>' if i == 0 else f'<td>{m(c)}</td>') for i, c in enumerate(r)) + '</tr>'
             out.append(t + '</table>')
+        elif all(re.match(r'^\s*(\d+\.|-)\s', l) for l in lines):
+            tag = 'ol' if re.match(r'^\s*\d+\.', lines[0]) else 'ul'
+            out.append(f'<{tag}>' + ''.join('<li>' + m(re.sub(r'^\s*(\d+\.|-)\s+', '', l)) + '</li>' for l in lines) + f'</{tag}>')
         else:
             out.append('<p>' + '<br>'.join(m(l) for l in lines) + '</p>')
     return ''.join(out)
@@ -82,6 +86,8 @@ def page(i):
         if n.get('steps'):
             st = ''.join(f'<li><div class="st">{m(s["t"])}</div>' + (('<div class="mt">' + ''.join(f'<div>{m(l)}</div>' for l in s['m']) + '</div>') if s.get('m') else '') + '</li>' for s in n['steps'])
             h.append(f'<div class="box steps"><div class="bl">Steps</div><ol>{st}</ol></div>')
+        if n.get('write'):
+            h.append(f'<div class="box write"><div class="bl">✍️ Answer you can write</div>{block(n["write"])}</div>')
         if n.get('traps'): h.append('<div class="box trap"><div class="bl">Watch out</div><ul>' + ''.join(f'<li>{m(x)}</li>' for x in n['traps']) + '</ul></div>')
         figp = next((q for q in [os.path.join(HERE, 'fig', n.get('fig') or ''), os.path.join(FIG, n.get('fig') or '')] if n.get('fig') and os.path.exists(q)), None)
         if figp:
@@ -156,6 +162,9 @@ figcaption { font-size: 11pt; color:#5b6572; }
 .exl { margin: 0 0 7px; page-break-inside: avoid; } .exl:last-child { margin-bottom: 0; }
 .sym { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 11pt; color:#2c6aa8; font-weight: 600; }
 .num { font-size: 14pt; }
+.write { border-left-color:#2f9e5b; background:#f4fbf6; } .write p { margin: 0 0 8px; } .write ol, .write ul { margin: 0 0 8px; padding-left: 24px; } .write li { margin: 0 0 6px; }
+.write table.mx { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 11.5pt; } .write table.mx td, .write table.mx th { text-align: left; padding: 4px 8px; }
+em { color:#5b6572; }
 sup, sub { font-size: .7em; } code { font-size: .9em; }
 '''
 doc = f'<!doctype html><html><head><meta charset="utf-8"><title>Applied Micro — Exam Question Solver</title><style>{css}</style></head><body>{"".join(page(i) for i in order)}{"".join(idx)}</body></html>'
