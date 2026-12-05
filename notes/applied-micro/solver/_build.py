@@ -2587,6 +2587,38 @@ N["ext"]["options"] = [o for o in N["ext"]["options"] if o["to"] != "ext-nonum"]
 N["def-l1"]["write"] = None
 N.pop("ext-nonum", None)
 
+
+
+# ============================================================ DISSOLVE the "Other" topic into the real topics
+N["mono"]["options"].insert(3, dict(label="A few firms competing (oligopoly)", cue="Cournot (quantities), Stackelberg (leader/follower), Bertrand (prices) — old exams 2011–13.", to="olig"))
+N["mono"]["title"] = "Monopoly, price discrimination & oligopoly: which kind of question?"
+N["mono"]["short"] = "Monopoly & oligopoly"
+N["disc-concept"]["options"].insert(0, dict(label="Opportunity cost & MB = MC (Lecture 1)", cue="Time is money; keep going while marginal benefit ≥ marginal cost.", to="l1-oc"))
+for o in N["start"]["options"]:
+    if o["to"] == "mono":
+        o["label"] = "Monopoly, price discrimination & oligopoly"
+        o["cue"] = "One firm (or a few) sets the price. You see \"monopoly\" / \"monopolist\", a demand curve and TC — maybe two markets, a price cap, or Cournot / Stackelberg firms."
+    if o["to"] == "edge":
+        o["label"] = "Can't find your question?"
+        o["cue"] = "A general attack plan: what are you given, what do they want, who decides?"
+        o["to"] = "edge-plan"
+N["edge-plan"]["next"] = [dict(label="Back to the topics", to="start")]
+_seen = {"start"}; _q = _c.deque(["start"])
+while _q:
+    _i = _q.popleft()
+    for _o in (N[_i].get("options") or []) + (N[_i].get("next") or []):
+        if _o["to"] in N and _o["to"] not in _seen: _seen.add(_o["to"]); _q.append(_o["to"])
+for _k in [k for k in N if k not in _seen]:
+    print("dropping (moved into topics):", _k); del N[_k]
+
+# ============================================================ MODEL EXAM ANSWERS for every type (writeups/*.json)
+import glob as _glob
+_wdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "writeups")
+for _f in sorted(_glob.glob(os.path.join(_wdir, "*.json"))):
+    for _k, _v in json.load(open(_f)).items():
+        if _k in N and not N[_k].get("write"): N[_k]["write"] = _v
+print("recipes with a write-up:", sum(1 for n in N.values() if n["type"] == "recipe" and n.get("write")), "/", sum(1 for n in N.values() if n["type"] == "recipe"))
+
 out = dict(title="Exam question solver", start="start", nodes=N)
 p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "solver.json")
 json.dump(out, open(p, "w"), ensure_ascii=False, indent=1)

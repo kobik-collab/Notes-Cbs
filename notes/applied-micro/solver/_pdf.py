@@ -97,8 +97,6 @@ def page(i):
                      '<div class="mt">' + ''.join(exline(l) for l in e.get('lines') or []) + '</div>' +
                      (f'<div class="ans">✓ {m(e["ans"])}</div>' if e.get('ans') else '') + '</div>')
         if n.get('next'): h.append('<div class="related">Related: ' + ' · '.join(f'<a href="#{x["to"]}">{m(x["label"])} →</a>' for x in n['next'] if x['to'] in N) + '</div>')
-    p = paths.get(i, [START, i])
-    if len(p) > 1: h.append(f'<div class="bottomback"><a class="home" href="#{p[-2]}">← Back</a></div>')
     h.append('</section>'); return ''.join(h)
 
 # index page (A–Z by topic) — Cmd+F friendly
