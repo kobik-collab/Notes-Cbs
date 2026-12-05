@@ -50,7 +50,7 @@ def examples_of(t):
 
 def crumbs(i):
     p = paths.get(i, [START, i])
-    parts = [f'<a href="#index">☰ Index</a>']
+    parts = []
     for j in p[:-1]:
         parts.append(f'<a href="#{j}">{m(N[j].get("short") or N[j]["title"])}</a>')
     parts.append(f'<span>{m(N[i].get("short") or N[i]["title"])}</span>')
@@ -87,7 +87,7 @@ def page(i):
 groups = collections.OrderedDict()
 for i in order:
     if N[i]['type'] == 'recipe': groups.setdefault(N[i].get('tag') or 'Other', []).append(i)
-idx = ['<section class="page" id="index"><div class="crumbs"><a href="#start">→ Start the tree</a></div><h1 class="q">All question types</h1>',
+idx = ['<section class="page" id="index"><div class="crumbs"><a href="#start">← Back to the topics</a></div><h1 class="q">All question types (A–Z list)</h1>',
        '<p class="help">Click any line to jump to it. Or Cmd+F a word from the exam question.</p>']
 for g, ids in groups.items():
     idx.append(f'<h2>{m(g)}</h2><div class="idx">' + ''.join(f'<a href="#{i}"><b>{m(N[i]["title"])}</b><span>{" · ".join(m(x) for x in N[i].get("spot") or [])}</span></a>' for i in ids) + '</div>')
@@ -103,6 +103,7 @@ css = '''
 body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color:#1a1a1a; font-size: 14.5pt; line-height: 1.5; }
 a { color:#1f4e79; text-decoration:none; }
 .page, .cover { page-break-before: always; }
+#start { page-break-before: avoid; }
 .cover { text-align:center; padding-top: 70mm; page-break-before: avoid; }
 .cover h1 { font-family: Georgia, serif; font-size: 34pt; color:#1f4e79; line-height:1.2; }
 .cover p { font-size: 15pt; max-width: 150mm; margin: 14px auto; }
@@ -139,7 +140,7 @@ figcaption { font-size: 11pt; color:#5b6572; }
 .opt .desc { margin: 4px 0 2px; font-size: 13pt; color:#3d4651; line-height: 1.4; } #start .desc { font-size: 11.5pt; margin: 1px 0 1px; line-height: 1.3; }
 sup, sub { font-size: .7em; } code { font-size: .9em; }
 '''
-doc = f'<!doctype html><html><head><meta charset="utf-8"><title>Applied Micro — Exam Question Solver</title><style>{css}</style></head><body>{cover}{"".join(idx)}{"".join(page(i) for i in order)}</body></html>'
+doc = f'<!doctype html><html><head><meta charset="utf-8"><title>Applied Micro — Exam Question Solver</title><style>{css}</style></head><body>{"".join(page(i) for i in order)}{"".join(idx)}</body></html>'
 hp = os.path.join(HERE, '_solver.html'); open(hp, 'w').write(doc)
 pdf = os.path.join(HERE, 'Exam-Question-Solver.pdf')
 subprocess.run(['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '--headless=new', '--disable-gpu', '--no-pdf-header-footer',
