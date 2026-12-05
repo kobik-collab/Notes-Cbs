@@ -6,105 +6,60 @@
    "type": "choice",
    "title": "What is the question about?",
    "short": "Start",
-   "help": "Look at what the question **gives** you. That tells you the topic.",
+   "help": "Look at what the question **gives** you. Pick the closest one.",
    "options": [
     {
-     "label": "Consumer choice",
-     "cue": "You get a utility function U(x, y) and a budget / prices",
-     "to": "cc"
+     "label": "People choosing",
+     "cue": "U(x, y) = … with a budget M · or a lottery: probabilities, √Y, Y², \"risk averse\"",
+     "to": "people"
     },
     {
-     "label": "Firm costs & perfect competition",
-     "cue": "You get TC = … and words like \"perfectly competitive\", \"short run\", \"long run\", \"how many firms\"",
-     "to": "pc"
+     "label": "Firms & markets",
+     "cue": "TC = … · demand / supply curves · \"monopoly\" · a tax or subsidy · pollution",
+     "to": "firms"
     },
     {
-     "label": "Monopoly",
-     "cue": "One firm sets the price: \"monopoly\", \"monopolist\", \"price discriminate\", \"price cap\"",
-     "to": "mono"
+     "label": "Games & strategy",
+     "cue": "a payoff table with two players · \"Nash\" · \"moves first\"",
+     "to": "games"
     },
     {
-     "label": "Supply & demand market",
-     "cue": "You get a demand curve AND a supply curve (equilibrium, elasticity, tax, subsidy)",
-     "to": "sd"
-    },
-    {
-     "label": "Externalities & fixing them",
-     "cue": "MC_E, MB_E, pollution, smoke, \"socially optimal\", permits, private agreement",
-     "to": "ext"
-    },
-    {
-     "label": "Game theory",
-     "cue": "A payoff matrix with two players",
-     "to": "game"
-    },
-    {
-     "label": "Risk & expected utility",
-     "cue": "A lottery / gamble, probabilities, U(Y) = √Y or Y², \"risk averse\", \"insurance\"",
-     "to": "risk"
-    },
-    {
-     "label": "Experiments & explain-in-words questions",
-     "cue": "\"In class we played…\", \"use your economic intuition\", no numbers to compute",
+     "label": "Explain in words",
+     "cue": "\"In class we played…\" · \"use your economic intuition\" · no numbers",
      "to": "disc"
     },
     {
-     "label": "None of these fit",
-     "cue": "A new kind of question you haven't seen",
+     "label": "Something else",
+     "cue": "old topics (oligopoly, preference rules) · a type you've never seen",
      "to": "edge"
     }
    ]
   },
   "cc": {
    "type": "choice",
-   "title": "Consumer choice: what does the utility function look like?",
-   "short": "Consumer choice",
-   "help": "The **shape** of U decides the method. Find U in the question and match it below.",
+   "title": "Goods to buy: what do they ask you to find?",
+   "short": "Buying goods",
+   "help": null,
    "options": [
     {
-     "label": "U = x^{a} · y^{b}  (multiplied, with powers)",
-     "cue": "Cobb-Douglas. e.g. U = x^{1/4}·y^{3/4}, U = x^{0.5}·y^{0.5}",
-     "to": "cc-cd"
+     "label": "The best bundle",
+     "cue": "\"Find the optimal consumption of x and y\"",
+     "to": "cc-best"
     },
     {
-     "label": "U = a·x + b·y  (added, no powers)",
-     "cue": "Perfect substitutes. e.g. U = 4x + 2y, U = x + 3y",
-     "to": "cc-subs"
+     "label": "MU, MRS, or checking a bundle",
+     "cue": "\"Calculate the marginal utility\" · \"Is x = 12, y = 4 optimal?\"",
+     "to": "cc-margin"
     },
     {
-     "label": "U = min{a·x, b·y}",
-     "cue": "Perfect complements. e.g. U = min{x, 4y}",
-     "to": "cc-comp"
+     "label": "Something about prices or income",
+     "cue": "\"What price makes him switch?\" · \"find p_x and p_y\" · \"as a function of M\"",
+     "to": "cc-prices"
     },
     {
-     "label": "They ask for MU or MRS",
-     "cue": "\"Calculate the marginal utility\", \"derive the MRS\"",
-     "to": "cc-mu"
-    },
-    {
-     "label": "They give you a bundle: \"is it optimal?\"",
-     "cue": "\"Martin is considering x = 12 and y = 4…\"",
-     "to": "cc-check"
-    },
-    {
-     "label": "\"What price makes them switch?\"",
-     "cue": "\"minimum price that would push Jacob to only consume x\"",
-     "to": "cc-switch"
-    },
-    {
-     "label": "Demand as a formula of M or prices",
-     "cue": "\"as a function of her budget M\", \"derive the demand curve\"",
-     "to": "cc-demandfn"
-    },
-    {
-     "label": "Find the prices that make a bundle optimal",
-     "cue": "\"government wants him to consume exactly x = 40, y = 5. Find p_x, p_y\"",
-     "to": "cc-inverse"
-    },
-    {
-     "label": "Income & substitution effect (graph)",
-     "cue": "\"explain with a graph the income and substitution effect\"",
-     "to": "cc-incsub"
+     "label": "A graph or a theory question",
+     "cue": "\"income and substitution effect\" · \"which property of preferences is violated\"",
+     "to": "cc-theory"
     }
    ]
   },
@@ -559,39 +514,24 @@
   },
   "pc": {
    "type": "choice",
-   "title": "Firm costs & perfect competition: what are they asking?",
+   "title": "Many small firms: what's the time frame?",
    "short": "Perfect competition",
    "help": null,
    "options": [
     {
-     "label": "Cost functions from TC",
-     "cue": "\"What is AC, FC, VC, AVC, MC?\"",
-     "to": "pc-costs"
+     "label": "Just the costs (no price yet)",
+     "cue": "\"What are AC, FC, VC, AVC, MC?\" · production function K, L · supply curve",
+     "to": "pc-costgroup"
     },
     {
-     "label": "Short run: how much to produce, profit, shut down?",
-     "cue": "\"price in the short run is …\", \"produce or shut down\"",
-     "to": "pc-sr"
+     "label": "Short run (a price is given)",
+     "cue": "\"the price in the short run is 10\" · produce or shut down · how many firms now",
+     "to": "pc-srgroup"
     },
     {
-     "label": "How many firms?",
-     "cue": "Market demand given + you know each firm's q",
-     "to": "pc-nfirms"
-    },
-    {
-     "label": "Long run equilibrium",
-     "cue": "\"long run\", \"more or less firms\", \"long-run price\"",
+     "label": "Long run",
+     "cue": "\"in the long run\" · \"more or fewer firms\" · long-run price",
      "to": "pc-lr"
-    },
-    {
-     "label": "Firm supply curve from TC",
-     "cue": "\"derive the supply curve of the firm\", cubic TC, \"minimum of MC\"",
-     "to": "pc-supply"
-    },
-    {
-     "label": "Production function (K, L)",
-     "cue": "Q = K^{a}·L^{b}, MRTS, returns to scale, cheapest inputs, supply from production",
-     "to": "pc-production"
     }
    ]
   },
@@ -834,59 +774,24 @@
   },
   "mono": {
    "type": "choice",
-   "title": "Monopoly: what are they asking?",
+   "title": "One seller: how many markets?",
    "short": "Monopoly",
-   "help": "Monopoly = **one** seller. It does **not** use p = MC. It uses **MR = MC** and then reads the price off the demand curve.",
+   "help": "A monopolist uses **MR = MC**, then reads the price off **demand**.",
    "options": [
     {
-     "label": "Basic: quantity, price, profit",
-     "cue": "Demand + TC given, \"find optimal quantity and price\"",
-     "to": "mono-basic"
+     "label": "One market",
+     "cue": "one demand curve + TC",
+     "to": "mono-one"
     },
     {
-     "label": "Two markets: price discrimination",
-     "cue": "Two demand curves (e.g. Rural & Urban), \"can price discriminate\"",
-     "to": "mono-pd"
+     "label": "Two markets / two groups",
+     "cue": "Rural & Urban · Denmark & Sweden · two demand curves",
+     "to": "mono-two"
     },
     {
-     "label": "Two markets, but ONE price for both",
-     "cue": "\"not able to price discriminate\"",
-     "to": "mono-uniform"
-    },
-    {
-     "label": "Consumer surplus, producer surplus, deadweight loss",
-     "cue": "\"CS, PS, DWL from the market being monopolistic\"",
-     "to": "mono-welfare"
-    },
-    {
-     "label": "Price cap",
-     "cue": "\"cannot charge more than …\", \"price ceiling\"",
-     "to": "mono-cap"
-    },
-    {
-     "label": "Subsidy so it produces the competitive amount",
-     "cue": "\"subsidize the monopolist… as much as a perfectly competitive market\"",
-     "to": "mono-subsidy"
-    },
-    {
-     "label": "Elasticity: which market is more inelastic?",
-     "cue": "\"slope of the demand curve\", \"more inelastic\"",
-     "to": "mono-elast"
-    },
-    {
-     "label": "Cost functions from TC",
-     "cue": "\"AC, MC, AVC, FC of the company\"",
-     "to": "pc-costs"
-    },
-    {
-     "label": "Tax on a monopolist",
-     "cue": "\"tax of … per unit\" + \"monopolist\"",
-     "to": "mono-tax"
-    },
-    {
-     "label": "Markup, Lerner index, market power",
-     "cue": "\"price markup\", \"a lot of or little market power\"",
-     "to": "mono-lerner"
+     "label": "The government steps in",
+     "cue": "a price cap · a tax · a subsidy to the monopolist",
+     "to": "mono-gov"
     }
    ]
   },
@@ -1266,64 +1171,6 @@
    "fig": null,
    "figCaption": null
   },
-  "sd": {
-   "type": "choice",
-   "title": "Supply & demand market: what are they asking?",
-   "short": "Supply & demand",
-   "help": null,
-   "options": [
-    {
-     "label": "Equilibrium price and quantity",
-     "cue": "\"What is the equilibrium price and quantity?\"",
-     "to": "sd-eq"
-    },
-    {
-     "label": "Two groups → one market demand",
-     "cue": "two demand curves, \"aggregate / market demand\", \"is it linear?\"",
-     "to": "sd-aggregate"
-    },
-    {
-     "label": "Elasticity",
-     "cue": "\"elasticity of demand / supply at the equilibrium\"",
-     "to": "sd-elast"
-    },
-    {
-     "label": "A tax",
-     "cue": "\"tax on consumers / producers\", τ = …, t = …",
-     "to": "sd-tax"
-    },
-    {
-     "label": "A subsidy",
-     "cue": "\"per-unit subsidy s = …\"",
-     "to": "sd-subsidy"
-    },
-    {
-     "label": "CS, PS, DWL after a tax/subsidy",
-     "cue": "\"how much consumer surplus do consumers lose\", \"deadweight loss\"",
-     "to": "sd-welfare"
-    },
-    {
-     "label": "Who pays the tax? (explain)",
-     "cue": "Tax on consumers vs producers, \"which consumers pay the larger share\"",
-     "to": "sd-incidence"
-    },
-    {
-     "label": "% of the tax paid by consumers",
-     "cue": "\"what percentage of the tax is paid by consumers\", \"tax burden\"",
-     "to": "sd-share"
-    },
-    {
-     "label": "Which market should be taxed?",
-     "cue": "two markets, \"maximise revenue\", \"smallest loss of CS\"",
-     "to": "sd-whichmarket"
-    },
-    {
-     "label": "Price ceiling or floor",
-     "cue": "\"maximum price\", \"price ceiling\", \"minimum price\"",
-     "to": "sd-ceiling"
-    }
-   ]
-  },
   "sd-eq": {
    "type": "recipe",
    "tag": "Supply & demand",
@@ -1671,34 +1518,29 @@
   },
   "ext": {
    "type": "choice",
-   "title": "Externalities: what kind?",
+   "title": "Side effects: is there a number for the effect?",
    "short": "Externalities",
    "help": null,
    "options": [
     {
-     "label": "Negative externality with a number (MC_E = …)",
-     "cue": "pollution, sugar, damage per unit",
+     "label": "Yes — a harm per unit (MC_E = …)",
+     "cue": "pollution, sugar, \"damage of 480 per unit\"",
      "to": "ext-neg"
     },
     {
-     "label": "Positive externality with a number (MB_E = …)",
-     "cue": "vaccines, education, benefit to others",
+     "label": "Yes — a benefit per unit (MB_E = …)",
+     "cue": "vaccines, \"benefit to others of 40\"",
      "to": "ext-pos"
     },
     {
-     "label": "Two people, private agreement (Coase)",
-     "cue": "\"Greg smokes at the window\", \"gains from trade\", \"private agreement\"",
+     "label": "Two people can make a deal",
+     "cue": "\"Greg smokes at the window\" · payoff table · \"private agreement\"",
      "to": "ext-coase"
     },
     {
-     "label": "Permits / quotas",
-     "cue": "\"laundry permits\", \"how many permits\", \"allocation\"",
-     "to": "ext-permits"
-    },
-    {
-     "label": "Explain in words (no numbers)",
-     "cue": "\"effect of a negative externality on price and quantity\", \"tools the government could use\"",
-     "to": "ext-words"
+     "label": "No numbers",
+     "cue": "\"permits\" · \"explain the effect\" · \"tools the government could use\"",
+     "to": "ext-nonum"
     }
    ]
   },
@@ -1933,44 +1775,29 @@
   },
   "game": {
    "type": "choice",
-   "title": "Game theory: what are they asking?",
-   "short": "Game theory",
+   "title": "A table: what do they ask?",
+   "short": "Game table",
    "help": null,
    "options": [
     {
-     "label": "Pure-strategy Nash equilibria",
-     "cue": "\"Are there any Nash equilibria in pure strategies?\"",
-     "to": "g-pure"
+     "label": "Find the equilibria",
+     "cue": "\"Nash equilibria in pure strategies\" · \"mixed strategy\"",
+     "to": "game-eq"
     },
     {
-     "label": "Dominated strategies / iterated elimination",
-     "cue": "\"strictly dominated\", \"iterated elimination\"",
+     "label": "Remove dominated strategies",
+     "cue": "\"strictly dominated\" · \"iterated elimination\"",
      "to": "g-ide"
     },
     {
-     "label": "Mixed-strategy equilibrium",
-     "cue": "\"Find the mixed strategy Nash equilibrium\", penalty kicks",
-     "to": "g-mixed"
-    },
-    {
-     "label": "Best response to a given mix",
-     "cue": "\"Camilla plays 50-50 and Ralf knows\"",
+     "label": "Best reply to a given mix",
+     "cue": "\"plays 50-50 and he knows it\"",
      "to": "g-br"
     },
     {
-     "label": "Change the payoffs (surplus, transfers, promises)",
-     "cue": "\"payoff equal to the total surplus\", \"commit to transfer\"",
+     "label": "Change the payoffs",
+     "cue": "\"payoff = total surplus\" · \"commit to transfer\"",
      "to": "g-change"
-    },
-    {
-     "label": "Repeated game (prisoner's dilemma)",
-     "cue": "\"played 7 times\", \"can cooperation be sustained?\"",
-     "to": "g-repeated"
-    },
-    {
-     "label": "Someone moves first (game tree)",
-     "cue": "\"moves first\", \"sequential\", \"credible\"",
-     "to": "g-sequential"
     }
    ]
   },
@@ -2248,54 +2075,24 @@
   },
   "disc": {
    "type": "choice",
-   "title": "Experiments & explain-in-words questions",
+   "title": "Explain in words: what is it about?",
    "short": "Explain in words",
    "help": null,
    "options": [
     {
-     "label": "How to write any \"explain\" answer",
-     "cue": "\"use your economic intuition\", \"motivate your answer\"",
+     "label": "A game we played in class",
+     "cue": "ultimatum · public goods · trading pit · cab drivers · prisoner's dilemma",
+     "to": "disc-exp"
+    },
+    {
+     "label": "A concept or a policy",
+     "cue": "elasticity · externalities · competition assumptions · pros & cons",
+     "to": "disc-concept"
+    },
+    {
+     "label": "How to write any explain answer",
+     "cue": "the 4-line formula",
      "to": "d-howto"
-    },
-    {
-     "label": "Ultimatum game",
-     "cue": "proposer / receiver split 100 dkk",
-     "to": "d-ultimatum"
-    },
-    {
-     "label": "Public goods game",
-     "cue": "contribute to a group pot, contributions fall over rounds",
-     "to": "d-public"
-    },
-    {
-     "label": "Trading pit / market experiment",
-     "cue": "buyers & sellers with max/min willingness, predicted price",
-     "to": "d-pit"
-    },
-    {
-     "label": "Elasticity intuition (policy, habits)",
-     "cue": "\"which parent faces a higher cost\", \"sin taxes\"",
-     "to": "d-elast"
-    },
-    {
-     "label": "Pros & cons (location, policy)",
-     "cue": "\"arguments in favor and against\"",
-     "to": "d-proscons"
-    },
-    {
-     "label": "Free entry experiment (cab drivers)",
-     "cue": "\"how many drivers entered\", rounds of entry",
-     "to": "d-entry"
-    },
-    {
-     "label": "Perfect-competition assumptions",
-     "cue": "\"state the assumptions\", \"which assumption would you relax\"",
-     "to": "d-assumptions"
-    },
-    {
-     "label": "Repeated prisoner's dilemma experiment",
-     "cue": "\"played 4 rounds with a fixed partner\"",
-     "to": "g-repeated"
     }
    ]
   },
@@ -2559,38 +2356,23 @@
   },
   "edge": {
    "type": "choice",
-   "title": "Doesn't fit? Pick the closest",
-   "short": "Other / new",
-   "help": "Older papers (2011–2013) had a few topics that haven't come back since. And some variants are **likely** but haven't shown up yet. They're all here.",
+   "title": "Something else: closest match?",
+   "short": "Something else",
+   "help": "Older papers (2011–2013) had a few topics that haven't come back. Some variants are **likely** but haven't shown up yet.",
    "options": [
     {
-     "label": "Two or more firms competing (oligopoly)",
-     "cue": "Cournot, Stackelberg, Bertrand, \"duopoly\", \"leader/follower\" — only 2011–2013",
-     "to": "olig"
+     "label": "Old topics",
+     "cue": "oligopoly · preference rules · income & substitution graph",
+     "to": "edge-old"
     },
     {
-     "label": "Production with K and L",
-     "cue": "Q = K^{a}·L^{b}, \"MRTS\", \"returns to scale\", \"cost-minimising inputs\"",
-     "to": "pc-production"
+     "label": "Likely but not seen yet",
+     "cue": "game trees · price floors · permits with numbers",
+     "to": "edge-likely"
     },
     {
-     "label": "A game drawn as a tree (who moves first)",
-     "cue": "\"moves first\", \"sequential\", \"backward induction\", \"credible threat\"",
-     "to": "g-sequential"
-    },
-    {
-     "label": "Preference rules (old)",
-     "cue": "\"which property of preferences is violated?\", \"monotonicity\", \"transitivity\"",
-     "to": "cc-axioms"
-    },
-    {
-     "label": "Price floor / ceiling in a normal market",
-     "cue": "\"price ceiling\", \"maximum price\", \"minimum price\"",
-     "to": "sd-ceiling"
-    },
-    {
-     "label": "Still nothing fits",
-     "cue": "Use the general attack plan",
+     "label": "Nothing fits",
+     "cue": "use the general attack plan",
      "to": "edge-plan"
     }
    ]
@@ -3410,33 +3192,28 @@
   },
   "risk": {
    "type": "choice",
-   "title": "Risk & expected utility: what are they asking?",
+   "title": "A risky gamble: what do they ask?",
    "short": "Risk",
    "help": "**EV** = average money. **EU** = average happiness. **CE** = sure money that feels as good as the gamble.",
    "options": [
     {
-     "label": "Risk averse, neutral or loving?",
-     "cue": "\"what is his attitude towards risk?\", U = √Y, Y², Y^{r}",
+     "label": "What kind of person is this?",
+     "cue": "\"attitude towards risk\" · risk averse / neutral / loving",
      "to": "r-attitude"
     },
     {
-     "label": "Expected value & expected utility",
-     "cue": "\"calculate EV, EU and U(EV)\"",
-     "to": "r-eu"
+     "label": "What is the gamble worth?",
+     "cue": "EV, EU, certainty equivalent, risk premium, buy or sell it",
+     "to": "risk-value"
     },
     {
-     "label": "Certainty equivalent, risk premium, offer to buy/sell",
-     "cue": "\"how much is she willing to pay\", \"minimum price to sell\", \"risk premium\"",
-     "to": "r-ce"
-    },
-    {
-     "label": "Insurance / protection / pay to avoid a risk",
-     "cue": "\"maximum willingness to pay for insurance / the pass\"",
+     "label": "Paying to avoid a risk",
+     "cue": "insurance · a protection · \"maximum willingness to pay\"",
      "to": "r-insurance"
     },
     {
-     "label": "Moving money from rich to poor",
-     "cue": "\"does total utility rise if 1 kr moves from Linda to Mark?\"",
+     "label": "Moving money between two people",
+     "cue": "\"does total utility rise if 1 kr moves…\"",
      "to": "r-redis"
     }
    ]
@@ -3725,6 +3502,579 @@
    "next": [],
    "fig": null,
    "figCaption": null
+  },
+  "people": {
+   "type": "choice",
+   "title": "What are they choosing?",
+   "short": "People choosing",
+   "help": null,
+   "options": [
+    {
+     "label": "Goods to buy",
+     "cue": "U(x, y) = … and a budget / prices",
+     "to": "cc"
+    },
+    {
+     "label": "A risky gamble",
+     "cue": "probabilities, a lottery, insurance, U(Y) = √Y or Y²",
+     "to": "risk"
+    }
+   ]
+  },
+  "cc-best": {
+   "type": "choice",
+   "title": "The best bundle: what does U look like?",
+   "short": "Best bundle",
+   "help": "Find U in the question.",
+   "options": [
+    {
+     "label": "Multiplied with powers: U = x^{a}·y^{b}",
+     "cue": "Cobb-Douglas — e.g. x^{1/4}·y^{3/4}, x²·y, 0.4·ln x + 0.6·ln y",
+     "to": "cc-cd"
+    },
+    {
+     "label": "Added, no powers: U = a·x + b·y",
+     "cue": "Perfect substitutes — e.g. 4x + 2y, x + 3y",
+     "to": "cc-subs"
+    },
+    {
+     "label": "U = min{ … , … }",
+     "cue": "Perfect complements — e.g. min{x, 4y}",
+     "to": "cc-comp"
+    }
+   ]
+  },
+  "cc-margin": {
+   "type": "choice",
+   "title": "MU, MRS, or checking a bundle?",
+   "short": "MU / MRS",
+   "help": null,
+   "options": [
+    {
+     "label": "Find MU or MRS",
+     "cue": "\"Calculate MU_x, MU_y and derive the MRS\" · \"how many bananas would she give up\"",
+     "to": "cc-mu"
+    },
+    {
+     "label": "Is this bundle affordable / optimal?",
+     "cue": "They give you numbers for x and y",
+     "to": "cc-check"
+    }
+   ]
+  },
+  "cc-prices": {
+   "type": "choice",
+   "title": "Prices or income: which one?",
+   "short": "Prices / income",
+   "help": null,
+   "options": [
+    {
+     "label": "The price that makes them switch good",
+     "cue": "Perfect substitutes · \"minimum price … only consume x\"",
+     "to": "cc-switch"
+    },
+    {
+     "label": "The prices that make a given bundle optimal",
+     "cue": "\"wants him to consume exactly x = 40, y = 5\"",
+     "to": "cc-inverse"
+    },
+    {
+     "label": "Demand written with M or p in it",
+     "cue": "\"as a function of M\" · \"derive the demand curve\"",
+     "to": "cc-demandfn"
+    }
+   ]
+  },
+  "cc-theory": {
+   "type": "choice",
+   "title": "Graph or theory: which one?",
+   "short": "Theory",
+   "help": null,
+   "options": [
+    {
+     "label": "Income & substitution effect",
+     "cue": "\"explain with a graph\" a price change",
+     "to": "cc-incsub"
+    },
+    {
+     "label": "Preference rules (old exams)",
+     "cue": "\"which property of preferences is violated?\"",
+     "to": "cc-axioms"
+    }
+   ]
+  },
+  "risk-value": {
+   "type": "choice",
+   "title": "What is the gamble worth: which number?",
+   "short": "Value of a gamble",
+   "help": null,
+   "options": [
+    {
+     "label": "EV, EU and U(EV)",
+     "cue": "\"calculate the expected value and expected utility\"",
+     "to": "r-eu"
+    },
+    {
+     "label": "Certainty equivalent / risk premium / a price for it",
+     "cue": "\"how much would she pay\" · \"minimum price to sell\" · \"accept 230?\"",
+     "to": "r-ce"
+    }
+   ]
+  },
+  "firms": {
+   "type": "choice",
+   "title": "How many sellers are there?",
+   "short": "Firms & markets",
+   "help": "Read the words: \"perfectly competitive\" = many. \"monopoly\" = one. \"duopoly / Cournot\" = a few. Only demand + supply curves, no single firm = the whole market.",
+   "options": [
+    {
+     "label": "Many small firms (price takers)",
+     "cue": "\"perfectly competitive\" + one firm's TC · \"short run\", \"long run\", \"how many firms\"",
+     "to": "pc"
+    },
+    {
+     "label": "One seller (monopoly)",
+     "cue": "\"monopoly\", \"monopolist\", \"price discriminate\"",
+     "to": "mono"
+    },
+    {
+     "label": "A whole market: demand + supply curves",
+     "cue": "equilibrium · elasticity · tax · subsidy · pollution",
+     "to": "mkt"
+    },
+    {
+     "label": "A few firms (old exams)",
+     "cue": "\"Cournot\", \"Stackelberg\", \"Bertrand\", \"duopoly\"",
+     "to": "olig"
+    }
+   ]
+  },
+  "pc-costgroup": {
+   "type": "choice",
+   "title": "Costs: what are you given?",
+   "short": "Costs",
+   "help": null,
+   "options": [
+    {
+     "label": "TC = … and they want the cost formulas",
+     "cue": "TC = q² + 4q + 16 → FC, VC, AC, AVC, MC",
+     "to": "pc-costs"
+    },
+    {
+     "label": "TC = … and they want the supply curve",
+     "cue": "\"derive the firm's supply\" · cubic TC",
+     "to": "pc-supply"
+    },
+    {
+     "label": "Q = K^{a}·L^{b} (inputs)",
+     "cue": "MRTS · returns to scale · cheapest K and L",
+     "to": "pc-production"
+    }
+   ]
+  },
+  "pc-srgroup": {
+   "type": "choice",
+   "title": "Short run: what do they ask?",
+   "short": "Short run",
+   "help": null,
+   "options": [
+    {
+     "label": "How much to make, profit, shut down?",
+     "cue": "\"optimal quantity and profit\" · \"produce or shut down\"",
+     "to": "pc-sr"
+    },
+    {
+     "label": "How many firms are in the market?",
+     "cue": "market demand Q = … is given",
+     "to": "pc-nfirms"
+    }
+   ]
+  },
+  "mono-one": {
+   "type": "choice",
+   "title": "One market: what do they ask?",
+   "short": "One market",
+   "help": null,
+   "options": [
+    {
+     "label": "Quantity, price, profit",
+     "cue": "\"find the optimal quantity and price and the profit\"",
+     "to": "mono-basic"
+    },
+    {
+     "label": "CS, PS, deadweight loss",
+     "cue": "\"consumer surplus\" · \"deadweight loss from the market being monopolistic\"",
+     "to": "mono-welfare"
+    },
+    {
+     "label": "Market power or elasticity",
+     "cue": "\"markup\" · \"Lerner\" · \"which consumers are more inelastic\"",
+     "to": "mono-power"
+    },
+    {
+     "label": "Just the cost formulas",
+     "cue": "\"What is AC, MC, AVC, FC of the company?\"",
+     "to": "pc-costs"
+    }
+   ]
+  },
+  "mono-power": {
+   "type": "choice",
+   "title": "Market power or elasticity?",
+   "short": "Market power",
+   "help": null,
+   "options": [
+    {
+     "label": "Markup / Lerner index",
+     "cue": "\"price markup\" · \"a lot of or little market power\"",
+     "to": "mono-lerner"
+    },
+    {
+     "label": "Slopes / which group is more inelastic",
+     "cue": "\"compute the slope ΔQ/ΔP\" · \"more inelastic\"",
+     "to": "mono-elast"
+    }
+   ]
+  },
+  "mono-two": {
+   "type": "choice",
+   "title": "Two markets: can it charge different prices?",
+   "short": "Two markets",
+   "help": null,
+   "options": [
+    {
+     "label": "Yes — different price in each",
+     "cue": "\"can price discriminate\"",
+     "to": "mono-pd"
+    },
+    {
+     "label": "No — one price for everyone",
+     "cue": "\"not able to price discriminate\"",
+     "to": "mono-uniform"
+    }
+   ]
+  },
+  "mono-gov": {
+   "type": "choice",
+   "title": "The government steps in: with what?",
+   "short": "Government",
+   "help": null,
+   "options": [
+    {
+     "label": "A price cap",
+     "cue": "\"cannot charge more than …\"",
+     "to": "mono-cap"
+    },
+    {
+     "label": "A tax",
+     "cue": "\"tax of … per unit\"",
+     "to": "mono-tax"
+    },
+    {
+     "label": "A subsidy",
+     "cue": "\"subsidize the monopolist… as much as a perfectly competitive market\"",
+     "to": "mono-subsidy"
+    }
+   ]
+  },
+  "mkt": {
+   "type": "choice",
+   "title": "A whole market: is anyone interfering?",
+   "short": "Whole market",
+   "help": null,
+   "options": [
+    {
+     "label": "No — just the market",
+     "cue": "\"find the equilibrium\" · \"elasticity\" · two groups of buyers",
+     "to": "mkt-plain"
+    },
+    {
+     "label": "Yes — the government (tax, subsidy, price rule)",
+     "cue": "τ = … · s = … · \"price ceiling\"",
+     "to": "mkt-gov"
+    },
+    {
+     "label": "Yes — side effects on others (externality)",
+     "cue": "MC_E · MB_E · pollution · smoke · permits",
+     "to": "ext"
+    }
+   ]
+  },
+  "mkt-plain": {
+   "type": "choice",
+   "title": "Just the market: what do they ask?",
+   "short": "No interference",
+   "help": null,
+   "options": [
+    {
+     "label": "Equilibrium price and quantity",
+     "cue": "\"What is the equilibrium price and quantity?\"",
+     "to": "sd-eq"
+    },
+    {
+     "label": "Elasticity",
+     "cue": "\"elasticity of demand / supply at the equilibrium\"",
+     "to": "sd-elast"
+    },
+    {
+     "label": "Two groups → one demand",
+     "cue": "two demand curves · \"market / aggregate demand\"",
+     "to": "sd-aggregate"
+    }
+   ]
+  },
+  "mkt-gov": {
+   "type": "choice",
+   "title": "The government: which tool?",
+   "short": "Government tool",
+   "help": null,
+   "options": [
+    {
+     "label": "A tax",
+     "cue": "\"tax on consumers / producers\", τ = …",
+     "to": "mkt-tax"
+    },
+    {
+     "label": "A subsidy",
+     "cue": "\"per-unit subsidy s = …\"",
+     "to": "sd-subsidy"
+    },
+    {
+     "label": "A maximum or minimum price",
+     "cue": "\"price ceiling\" · \"price floor\"",
+     "to": "sd-ceiling"
+    }
+   ]
+  },
+  "mkt-tax": {
+   "type": "choice",
+   "title": "A tax: what do they ask?",
+   "short": "Tax",
+   "help": null,
+   "options": [
+    {
+     "label": "New prices and quantity",
+     "cue": "\"quantity, the price consumers pay and producers pocket\"",
+     "to": "sd-tax"
+    },
+    {
+     "label": "CS lost / deadweight loss",
+     "cue": "\"how much consumer surplus is lost\" · \"DWL\"",
+     "to": "sd-welfare"
+    },
+    {
+     "label": "Who pays the tax?",
+     "cue": "\"what % is paid by consumers\" · \"which consumers pay the larger share\"",
+     "to": "mkt-taxwho"
+    },
+    {
+     "label": "Which market should be taxed?",
+     "cue": "two markets · \"maximise revenue\" · \"smallest loss\"",
+     "to": "sd-whichmarket"
+    }
+   ]
+  },
+  "mkt-taxwho": {
+   "type": "choice",
+   "title": "Who pays: with numbers or in words?",
+   "short": "Who pays",
+   "help": null,
+   "options": [
+    {
+     "label": "With numbers (%)",
+     "cue": "\"what percentage of the tax is paid by consumers\"",
+     "to": "sd-share"
+    },
+    {
+     "label": "In words (assumptions)",
+     "cue": "tax on consumers in A vs producers in B · \"state the assumptions\"",
+     "to": "sd-incidence"
+    }
+   ]
+  },
+  "ext-nonum": {
+   "type": "choice",
+   "title": "No numbers: permits or explain?",
+   "short": "No numbers",
+   "help": null,
+   "options": [
+    {
+     "label": "Permits / quotas",
+     "cue": "\"how many permits\" · \"how to allocate them\"",
+     "to": "ext-permits"
+    },
+    {
+     "label": "Explain the effect and the fixes",
+     "cue": "\"effect on price and quantity\" · \"two tools\" · \"trade-offs\"",
+     "to": "ext-words"
+    }
+   ]
+  },
+  "games": {
+   "type": "choice",
+   "title": "How do the players move?",
+   "short": "Games",
+   "help": null,
+   "options": [
+    {
+     "label": "At the same time (a table)",
+     "cue": "a payoff matrix, \"simultaneously\"",
+     "to": "game"
+    },
+    {
+     "label": "One after the other (a tree)",
+     "cue": "\"moves first\", \"observes\", \"credible\"",
+     "to": "g-sequential"
+    },
+    {
+     "label": "The same game many times",
+     "cue": "\"played 7 times\", \"cooperation sustained?\"",
+     "to": "g-repeated"
+    }
+   ]
+  },
+  "game-eq": {
+   "type": "choice",
+   "title": "Equilibria: pure or mixed?",
+   "short": "Equilibria",
+   "help": "Always start with pure. If there are none, or they ask for mixed, go to mixed.",
+   "options": [
+    {
+     "label": "Pure strategies",
+     "cue": "\"Are there any Nash equilibria in pure strategies?\"",
+     "to": "g-pure"
+    },
+    {
+     "label": "Mixed strategies",
+     "cue": "\"Find the mixed strategy Nash equilibrium\" · penalty kicks",
+     "to": "g-mixed"
+    }
+   ]
+  },
+  "disc-exp": {
+   "type": "choice",
+   "title": "Which class game?",
+   "short": "Class game",
+   "help": null,
+   "options": [
+    {
+     "label": "Ultimatum game",
+     "cue": "proposer / receiver split 100 dkk",
+     "to": "d-ultimatum"
+    },
+    {
+     "label": "Public goods game",
+     "cue": "put money in a group pot · contributions fall",
+     "to": "d-public"
+    },
+    {
+     "label": "A market game",
+     "cue": "trading pit (buyers & sellers) · cab drivers entering",
+     "to": "disc-market"
+    },
+    {
+     "label": "Prisoner's dilemma over rounds",
+     "cue": "\"played 4 rounds with a fixed partner\"",
+     "to": "g-repeated"
+    }
+   ]
+  },
+  "disc-market": {
+   "type": "choice",
+   "title": "Which market game?",
+   "short": "Market game",
+   "help": null,
+   "options": [
+    {
+     "label": "Trading pit",
+     "cue": "buyers and sellers with secret max / min prices",
+     "to": "d-pit"
+    },
+    {
+     "label": "Cab drivers / entry",
+     "cue": "rounds where players choose to enter",
+     "to": "d-entry"
+    }
+   ]
+  },
+  "disc-concept": {
+   "type": "choice",
+   "title": "Which concept?",
+   "short": "Concept",
+   "help": null,
+   "options": [
+    {
+     "label": "Elasticity",
+     "cue": "\"which parent faces a higher cost\" · sin taxes · habits",
+     "to": "d-elast"
+    },
+    {
+     "label": "Externalities",
+     "cue": "\"effect on price and quantity\" · \"tools\"",
+     "to": "ext-words"
+    },
+    {
+     "label": "Perfect competition assumptions",
+     "cue": "\"state the assumptions\" · \"which assumption to relax\"",
+     "to": "d-assumptions"
+    },
+    {
+     "label": "Pros & cons",
+     "cue": "\"two arguments in favor and two against\"",
+     "to": "d-proscons"
+    }
+   ]
+  },
+  "edge-old": {
+   "type": "choice",
+   "title": "Old topics: which?",
+   "short": "Old topics",
+   "help": null,
+   "options": [
+    {
+     "label": "A few firms competing",
+     "cue": "Cournot · Stackelberg · Bertrand",
+     "to": "olig"
+    },
+    {
+     "label": "Preference rules",
+     "cue": "\"which property is violated?\"",
+     "to": "cc-axioms"
+    },
+    {
+     "label": "Income & substitution graph",
+     "cue": "\"explain with a graph\"",
+     "to": "cc-incsub"
+    }
+   ]
+  },
+  "edge-likely": {
+   "type": "choice",
+   "title": "Likely but not seen yet: which?",
+   "short": "Likely",
+   "help": null,
+   "options": [
+    {
+     "label": "A game tree (someone moves first)",
+     "cue": "backward induction · credible threats",
+     "to": "g-sequential"
+    },
+    {
+     "label": "Price ceiling or floor",
+     "cue": "\"maximum / minimum price\"",
+     "to": "sd-ceiling"
+    },
+    {
+     "label": "Permits with numbers",
+     "cue": "two people with different cutting costs",
+     "to": "ext-permits"
+    },
+    {
+     "label": "Elasticity & revenue",
+     "cue": "\"should the firm raise its price?\"",
+     "to": "sd-elast"
+    }
+   ]
   }
  }
 }

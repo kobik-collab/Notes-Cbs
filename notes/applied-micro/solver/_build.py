@@ -1035,6 +1035,213 @@ recipe("d-assumptions", "Explain in words", "Perfect competition assumptions", s
 
 N["edge-plan"]["next"] = [dict(label="Back to the start", to="start")]
 
+
+# ============================================================ TREE v2 — few options per page, more levels
+# (choice() overwrites the old menus; unreachable old menus are dropped below)
+choice("start", "What is the question about?", short="Start", help=
+"Look at what the question **gives** you. Pick the closest one.", options=[
+ ("People choosing", "U(x, y) = … with a budget M · or a lottery: probabilities, √Y, Y², \"risk averse\"", "people"),
+ ("Firms & markets", "TC = … · demand / supply curves · \"monopoly\" · a tax or subsidy · pollution", "firms"),
+ ("Games & strategy", "a payoff table with two players · \"Nash\" · \"moves first\"", "games"),
+ ("Explain in words", "\"In class we played…\" · \"use your economic intuition\" · no numbers", "disc"),
+ ("Something else", "old topics (oligopoly, preference rules) · a type you've never seen", "edge"),
+])
+
+# ---------------- PEOPLE
+choice("people", "What are they choosing?", short="People choosing", options=[
+ ("Goods to buy", "U(x, y) = … and a budget / prices", "cc"),
+ ("A risky gamble", "probabilities, a lottery, insurance, U(Y) = √Y or Y²", "risk"),
+])
+choice("cc", "Goods to buy: what do they ask you to find?", short="Buying goods", options=[
+ ("The best bundle", "\"Find the optimal consumption of x and y\"", "cc-best"),
+ ("MU, MRS, or checking a bundle", "\"Calculate the marginal utility\" · \"Is x = 12, y = 4 optimal?\"", "cc-margin"),
+ ("Something about prices or income", "\"What price makes him switch?\" · \"find p_x and p_y\" · \"as a function of M\"", "cc-prices"),
+ ("A graph or a theory question", "\"income and substitution effect\" · \"which property of preferences is violated\"", "cc-theory"),
+])
+choice("cc-best", "The best bundle: what does U look like?", short="Best bundle", help="Find U in the question.", options=[
+ ("Multiplied with powers: U = x^{a}·y^{b}", "Cobb-Douglas — e.g. x^{1/4}·y^{3/4}, x²·y, 0.4·ln x + 0.6·ln y", "cc-cd"),
+ ("Added, no powers: U = a·x + b·y", "Perfect substitutes — e.g. 4x + 2y, x + 3y", "cc-subs"),
+ ("U = min{ … , … }", "Perfect complements — e.g. min{x, 4y}", "cc-comp"),
+])
+choice("cc-margin", "MU, MRS, or checking a bundle?", short="MU / MRS", options=[
+ ("Find MU or MRS", "\"Calculate MU_x, MU_y and derive the MRS\" · \"how many bananas would she give up\"", "cc-mu"),
+ ("Is this bundle affordable / optimal?", "They give you numbers for x and y", "cc-check"),
+])
+choice("cc-prices", "Prices or income: which one?", short="Prices / income", options=[
+ ("The price that makes them switch good", "Perfect substitutes · \"minimum price … only consume x\"", "cc-switch"),
+ ("The prices that make a given bundle optimal", "\"wants him to consume exactly x = 40, y = 5\"", "cc-inverse"),
+ ("Demand written with M or p in it", "\"as a function of M\" · \"derive the demand curve\"", "cc-demandfn"),
+])
+choice("cc-theory", "Graph or theory: which one?", short="Theory", options=[
+ ("Income & substitution effect", "\"explain with a graph\" a price change", "cc-incsub"),
+ ("Preference rules (old exams)", "\"which property of preferences is violated?\"", "cc-axioms"),
+])
+choice("risk", "A risky gamble: what do they ask?", short="Risk", help=
+"**EV** = average money. **EU** = average happiness. **CE** = sure money that feels as good as the gamble.", options=[
+ ("What kind of person is this?", "\"attitude towards risk\" · risk averse / neutral / loving", "r-attitude"),
+ ("What is the gamble worth?", "EV, EU, certainty equivalent, risk premium, buy or sell it", "risk-value"),
+ ("Paying to avoid a risk", "insurance · a protection · \"maximum willingness to pay\"", "r-insurance"),
+ ("Moving money between two people", "\"does total utility rise if 1 kr moves…\"", "r-redis"),
+])
+choice("risk-value", "What is the gamble worth: which number?", short="Value of a gamble", options=[
+ ("EV, EU and U(EV)", "\"calculate the expected value and expected utility\"", "r-eu"),
+ ("Certainty equivalent / risk premium / a price for it", "\"how much would she pay\" · \"minimum price to sell\" · \"accept 230?\"", "r-ce"),
+])
+
+# ---------------- FIRMS & MARKETS
+choice("firms", "How many sellers are there?", short="Firms & markets", help=
+"Read the words: \"perfectly competitive\" = many. \"monopoly\" = one. \"duopoly / Cournot\" = a few. Only demand + supply curves, no single firm = the whole market.", options=[
+ ("Many small firms (price takers)", "\"perfectly competitive\" + one firm's TC · \"short run\", \"long run\", \"how many firms\"", "pc"),
+ ("One seller (monopoly)", "\"monopoly\", \"monopolist\", \"price discriminate\"", "mono"),
+ ("A whole market: demand + supply curves", "equilibrium · elasticity · tax · subsidy · pollution", "mkt"),
+ ("A few firms (old exams)", "\"Cournot\", \"Stackelberg\", \"Bertrand\", \"duopoly\"", "olig"),
+])
+choice("pc", "Many small firms: what's the time frame?", short="Perfect competition", options=[
+ ("Just the costs (no price yet)", "\"What are AC, FC, VC, AVC, MC?\" · production function K, L · supply curve", "pc-costgroup"),
+ ("Short run (a price is given)", "\"the price in the short run is 10\" · produce or shut down · how many firms now", "pc-srgroup"),
+ ("Long run", "\"in the long run\" · \"more or fewer firms\" · long-run price", "pc-lr"),
+])
+choice("pc-costgroup", "Costs: what are you given?", short="Costs", options=[
+ ("TC = … and they want the cost formulas", "TC = q² + 4q + 16 → FC, VC, AC, AVC, MC", "pc-costs"),
+ ("TC = … and they want the supply curve", "\"derive the firm's supply\" · cubic TC", "pc-supply"),
+ ("Q = K^{a}·L^{b} (inputs)", "MRTS · returns to scale · cheapest K and L", "pc-production"),
+])
+choice("pc-srgroup", "Short run: what do they ask?", short="Short run", options=[
+ ("How much to make, profit, shut down?", "\"optimal quantity and profit\" · \"produce or shut down\"", "pc-sr"),
+ ("How many firms are in the market?", "market demand Q = … is given", "pc-nfirms"),
+])
+choice("mono", "One seller: how many markets?", short="Monopoly", help=
+"A monopolist uses **MR = MC**, then reads the price off **demand**.", options=[
+ ("One market", "one demand curve + TC", "mono-one"),
+ ("Two markets / two groups", "Rural & Urban · Denmark & Sweden · two demand curves", "mono-two"),
+ ("The government steps in", "a price cap · a tax · a subsidy to the monopolist", "mono-gov"),
+])
+choice("mono-one", "One market: what do they ask?", short="One market", options=[
+ ("Quantity, price, profit", "\"find the optimal quantity and price and the profit\"", "mono-basic"),
+ ("CS, PS, deadweight loss", "\"consumer surplus\" · \"deadweight loss from the market being monopolistic\"", "mono-welfare"),
+ ("Market power or elasticity", "\"markup\" · \"Lerner\" · \"which consumers are more inelastic\"", "mono-power"),
+ ("Just the cost formulas", "\"What is AC, MC, AVC, FC of the company?\"", "pc-costs"),
+])
+choice("mono-power", "Market power or elasticity?", short="Market power", options=[
+ ("Markup / Lerner index", "\"price markup\" · \"a lot of or little market power\"", "mono-lerner"),
+ ("Slopes / which group is more inelastic", "\"compute the slope ΔQ/ΔP\" · \"more inelastic\"", "mono-elast"),
+])
+choice("mono-two", "Two markets: can it charge different prices?", short="Two markets", options=[
+ ("Yes — different price in each", "\"can price discriminate\"", "mono-pd"),
+ ("No — one price for everyone", "\"not able to price discriminate\"", "mono-uniform"),
+])
+choice("mono-gov", "The government steps in: with what?", short="Government", options=[
+ ("A price cap", "\"cannot charge more than …\"", "mono-cap"),
+ ("A tax", "\"tax of … per unit\"", "mono-tax"),
+ ("A subsidy", "\"subsidize the monopolist… as much as a perfectly competitive market\"", "mono-subsidy"),
+])
+choice("mkt", "A whole market: is anyone interfering?", short="Whole market", options=[
+ ("No — just the market", "\"find the equilibrium\" · \"elasticity\" · two groups of buyers", "mkt-plain"),
+ ("Yes — the government (tax, subsidy, price rule)", "τ = … · s = … · \"price ceiling\"", "mkt-gov"),
+ ("Yes — side effects on others (externality)", "MC_E · MB_E · pollution · smoke · permits", "ext"),
+])
+choice("mkt-plain", "Just the market: what do they ask?", short="No interference", options=[
+ ("Equilibrium price and quantity", "\"What is the equilibrium price and quantity?\"", "sd-eq"),
+ ("Elasticity", "\"elasticity of demand / supply at the equilibrium\"", "sd-elast"),
+ ("Two groups → one demand", "two demand curves · \"market / aggregate demand\"", "sd-aggregate"),
+])
+choice("mkt-gov", "The government: which tool?", short="Government tool", options=[
+ ("A tax", "\"tax on consumers / producers\", τ = …", "mkt-tax"),
+ ("A subsidy", "\"per-unit subsidy s = …\"", "sd-subsidy"),
+ ("A maximum or minimum price", "\"price ceiling\" · \"price floor\"", "sd-ceiling"),
+])
+choice("mkt-tax", "A tax: what do they ask?", short="Tax", options=[
+ ("New prices and quantity", "\"quantity, the price consumers pay and producers pocket\"", "sd-tax"),
+ ("CS lost / deadweight loss", "\"how much consumer surplus is lost\" · \"DWL\"", "sd-welfare"),
+ ("Who pays the tax?", "\"what % is paid by consumers\" · \"which consumers pay the larger share\"", "mkt-taxwho"),
+ ("Which market should be taxed?", "two markets · \"maximise revenue\" · \"smallest loss\"", "sd-whichmarket"),
+])
+choice("mkt-taxwho", "Who pays: with numbers or in words?", short="Who pays", options=[
+ ("With numbers (%)", "\"what percentage of the tax is paid by consumers\"", "sd-share"),
+ ("In words (assumptions)", "tax on consumers in A vs producers in B · \"state the assumptions\"", "sd-incidence"),
+])
+choice("ext", "Side effects: is there a number for the effect?", short="Externalities", options=[
+ ("Yes — a harm per unit (MC_E = …)", "pollution, sugar, \"damage of 480 per unit\"", "ext-neg"),
+ ("Yes — a benefit per unit (MB_E = …)", "vaccines, \"benefit to others of 40\"", "ext-pos"),
+ ("Two people can make a deal", "\"Greg smokes at the window\" · payoff table · \"private agreement\"", "ext-coase"),
+ ("No numbers", "\"permits\" · \"explain the effect\" · \"tools the government could use\"", "ext-nonum"),
+])
+choice("ext-nonum", "No numbers: permits or explain?", short="No numbers", options=[
+ ("Permits / quotas", "\"how many permits\" · \"how to allocate them\"", "ext-permits"),
+ ("Explain the effect and the fixes", "\"effect on price and quantity\" · \"two tools\" · \"trade-offs\"", "ext-words"),
+])
+
+# ---------------- GAMES
+choice("games", "How do the players move?", short="Games", options=[
+ ("At the same time (a table)", "a payoff matrix, \"simultaneously\"", "game"),
+ ("One after the other (a tree)", "\"moves first\", \"observes\", \"credible\"", "g-sequential"),
+ ("The same game many times", "\"played 7 times\", \"cooperation sustained?\"", "g-repeated"),
+])
+choice("game", "A table: what do they ask?", short="Game table", options=[
+ ("Find the equilibria", "\"Nash equilibria in pure strategies\" · \"mixed strategy\"", "game-eq"),
+ ("Remove dominated strategies", "\"strictly dominated\" · \"iterated elimination\"", "g-ide"),
+ ("Best reply to a given mix", "\"plays 50-50 and he knows it\"", "g-br"),
+ ("Change the payoffs", "\"payoff = total surplus\" · \"commit to transfer\"", "g-change"),
+])
+choice("game-eq", "Equilibria: pure or mixed?", short="Equilibria", help="Always start with pure. If there are none, or they ask for mixed, go to mixed.", options=[
+ ("Pure strategies", "\"Are there any Nash equilibria in pure strategies?\"", "g-pure"),
+ ("Mixed strategies", "\"Find the mixed strategy Nash equilibrium\" · penalty kicks", "g-mixed"),
+])
+
+# ---------------- EXPLAIN IN WORDS
+choice("disc", "Explain in words: what is it about?", short="Explain in words", options=[
+ ("A game we played in class", "ultimatum · public goods · trading pit · cab drivers · prisoner's dilemma", "disc-exp"),
+ ("A concept or a policy", "elasticity · externalities · competition assumptions · pros & cons", "disc-concept"),
+ ("How to write any explain answer", "the 4-line formula", "d-howto"),
+])
+choice("disc-exp", "Which class game?", short="Class game", options=[
+ ("Ultimatum game", "proposer / receiver split 100 dkk", "d-ultimatum"),
+ ("Public goods game", "put money in a group pot · contributions fall", "d-public"),
+ ("A market game", "trading pit (buyers & sellers) · cab drivers entering", "disc-market"),
+ ("Prisoner's dilemma over rounds", "\"played 4 rounds with a fixed partner\"", "g-repeated"),
+])
+choice("disc-market", "Which market game?", short="Market game", options=[
+ ("Trading pit", "buyers and sellers with secret max / min prices", "d-pit"),
+ ("Cab drivers / entry", "rounds where players choose to enter", "d-entry"),
+])
+choice("disc-concept", "Which concept?", short="Concept", options=[
+ ("Elasticity", "\"which parent faces a higher cost\" · sin taxes · habits", "d-elast"),
+ ("Externalities", "\"effect on price and quantity\" · \"tools\"", "ext-words"),
+ ("Perfect competition assumptions", "\"state the assumptions\" · \"which assumption to relax\"", "d-assumptions"),
+ ("Pros & cons", "\"two arguments in favor and two against\"", "d-proscons"),
+])
+
+# ---------------- SOMETHING ELSE
+choice("edge", "Something else: closest match?", short="Something else", help=
+"Older papers (2011–2013) had a few topics that haven't come back. Some variants are **likely** but haven't shown up yet.", options=[
+ ("Old topics", "oligopoly · preference rules · income & substitution graph", "edge-old"),
+ ("Likely but not seen yet", "game trees · price floors · permits with numbers", "edge-likely"),
+ ("Nothing fits", "use the general attack plan", "edge-plan"),
+])
+choice("edge-old", "Old topics: which?", short="Old topics", options=[
+ ("A few firms competing", "Cournot · Stackelberg · Bertrand", "olig"),
+ ("Preference rules", "\"which property is violated?\"", "cc-axioms"),
+ ("Income & substitution graph", "\"explain with a graph\"", "cc-incsub"),
+])
+choice("edge-likely", "Likely but not seen yet: which?", short="Likely", options=[
+ ("A game tree (someone moves first)", "backward induction · credible threats", "g-sequential"),
+ ("Price ceiling or floor", "\"maximum / minimum price\"", "sd-ceiling"),
+ ("Permits with numbers", "two people with different cutting costs", "ext-permits"),
+ ("Elasticity & revenue", "\"should the firm raise its price?\"", "sd-elast"),
+])
+
+# drop menus that are no longer reachable
+import collections as _c
+_seen = {"start"}; _q = _c.deque(["start"])
+while _q:
+    _i = _q.popleft()
+    for _o in (N[_i].get("options") or []) + (N[_i].get("next") or []):
+        if _o["to"] in N and _o["to"] not in _seen: _seen.add(_o["to"]); _q.append(_o["to"])
+for _k in [k for k in N if k not in _seen]:
+    print("dropping unreachable:", _k, N[_k]["type"]); del N[_k]
+_maxopt = max(len(n.get("options") or []) for n in N.values())
+print("max options on a page:", _maxopt)
+
 out = dict(title="Exam question solver", start="start", nodes=N)
 p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "solver.json")
 json.dump(out, open(p, "w"), ensure_ascii=False, indent=1)
