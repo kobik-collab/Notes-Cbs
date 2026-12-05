@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:13:32.467Z",
+  "generatedAt": "2026-12-05T11:30:59.367Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -153,7 +153,12 @@
           "count": 69
         }
       ],
-      "hasExercises": true
+      "hasExercises": true,
+      "solver": {
+        "json": "solver/applied-micro/solver.json",
+        "title": "Exam question solver",
+        "count": 39
+      }
     },
     {
       "slug": "applied-micro-exams",

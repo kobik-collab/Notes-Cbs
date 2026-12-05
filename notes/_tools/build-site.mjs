@@ -28,6 +28,7 @@ const DOCS = path.join(ROOT, 'docs');
 const PDF_OUT = path.join(DOCS, 'pdfs');
 const FLASH_OUT = path.join(DOCS, 'flashcards');
 const EX_OUT = path.join(DOCS, 'exercises');
+const SOLVER_OUT = path.join(DOCS, 'solver');
 const MAP_OUT = path.join(DOCS, 'mindmaps');
 
 const NO_PDF = process.argv.includes('--no-pdf');
@@ -258,6 +259,32 @@ for (const slug of subjects) {
     if (maps.length) {
       maps.sort((a, b) => a.order - b.order);
       subj.maps = maps;
+    }
+  }
+
+  // ---- exam-question solver: notes/<subject>/solver/solver.json -------------------
+  // A click-through decision tree ("what is the question about?" → type → recipe).
+  // Figures referenced by recipe nodes ("fig": "x.png") are copied from figures/.
+  const solverSrc = path.join(dir, 'solver', 'solver.json');
+  if (fs.existsSync(solverSrc)) {
+    let data = null;
+    try { data = JSON.parse(fs.readFileSync(solverSrc, 'utf8')); }
+    catch (e) { log(`  ! skipped ${slug}/solver: invalid JSON (${e.message})`); }
+    if (data) {
+      const outDir = path.join(SOLVER_OUT, slug);
+      ensureDir(path.join(outDir, 'fig'));
+      const dest = path.join(outDir, 'solver.json');
+      fs.copyFileSync(solverSrc, dest);
+      const nodes = Object.values(data.nodes || {});
+      for (const n of nodes) {
+        if (!n.fig) continue;
+        const figSrc = [path.join(dir, 'solver', 'fig', n.fig), path.join(dir, 'figures', n.fig)].find((p) => fs.existsSync(p));
+        if (figSrc) fs.copyFileSync(figSrc, path.join(outDir, 'fig', n.fig));
+        else log(`  ! solver figure missing: ${n.fig}`);
+      }
+      const count = nodes.filter((n) => n.type === 'recipe').length;
+      subj.solver = { json: rel(dest), title: data.title || 'Exam question solver', count };
+      log(`  ✓ ${slug}/solver — ${count} question types`);
     }
   }
 

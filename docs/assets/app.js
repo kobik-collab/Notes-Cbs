@@ -88,6 +88,10 @@ function route() {
     window.scrollTo(0, 0);
     return;
   }
+  if (seg[1] === 'solve' && subject.solver) {
+    renderSolver(subject, seg.slice(2));
+    return;
+  }
   if (seg[1] === 'quiz') {
     const part = (subject.parts || []).find((p) => p.slug === seg[2] && p.exercises);
     const bank = (subject.exerciseBanks || []).find((b) => b.slug === seg[2]);
@@ -111,6 +115,7 @@ function renderHome() {
         <h2>${esc(s.name)}</h2>
         ${s.note ? `<span class="badge">${esc(s.note)}</span>` : ''}
         ${s.hasFlashcards ? '<span class="badge badge-cards">◧ Flashcards</span>' : ''}
+        ${s.solver ? '<span class="badge badge-solver">➜ Exam solver</span>' : ''}
         ${s.hasExercises ? '<span class="badge badge-quiz">✎ Exercises</span>' : ''}
         ${s.maps && s.maps.length ? '<span class="badge badge-map">◉ Concept maps</span>' : ''}
         <div class="sc-meta">${esc(meta)}</div>
@@ -172,8 +177,18 @@ function renderSubject(subject, partSlug) {
       </span>
     </a>`;
 
+  const solverHtml = subject.solver ? `
+    <a class="doc-item solver-item" href="#/${encodeURIComponent(subject.slug)}/solve">
+      <span class="doc-icon solver-icon">➜</span>
+      <span class="doc-text">
+        <span class="doc-title">${esc(subject.solver.title)}</span>
+        <span class="doc-sub">${subject.solver.count} question types · click through: what is it → how to solve</span>
+      </span>
+    </a>` : '';
+
   const listHtml = `
     <div class="doc-list">
+      ${solverHtml ? `<div class="doc-group-label">Exam question solver</div>${solverHtml}` : ''}
       ${maps.length ? `<div class="doc-group-label">Concept maps</div>${maps.map(mapHtml).join('')}` : ''}
       ${banks.length ? `<div class="doc-group-label">Assignment bank</div>${banks.map(bankHtml).join('')}` : ''}
       ${fullItems.length ? `<div class="doc-group-label">Complete notes</div>${fullItems.map(itemHtml).join('')}` : ''}
@@ -318,6 +333,157 @@ function drawQuiz() {
   const on = (id, fn) => { const el = document.getElementById(id); if (el) el.addEventListener('click', fn); };
   app.querySelectorAll('.quiz-opt').forEach((b) => b.addEventListener('click', () => pickQuizOption(Number(b.dataset.opt))));
   on('qz-next', nextQuizQ); on('qz-skip', nextQuizQ); on('qz-prev', prevQuizQ); on('qz-restart', restartQuiz);
+}
+
+// ---- exam-question solver (click-through decision tree) ---------------------
+// Route: #/<subject>/solve/<id>/<id>/...  — the path of node ids is the breadcrumb.
+// Node types: "choice" (a question with option cards) and "recipe" (how to solve).
+const SOLVER_CACHE = {};
+
+async function loadSolver(subject) {
+  if (SOLVER_CACHE[subject.slug]) return SOLVER_CACHE[subject.slug];
+  const res = await fetch(subject.solver.json, { cache: 'no-cache' });
+  const data = await res.json();
+  // canonical path to every node (BFS from start) for cross-links
+  const paths = { [data.start]: [data.start] };
+  const queue = [data.start];
+  while (queue.length) {
+    const id = queue.shift();
+    const n = data.nodes[id];
+    (n && n.options || []).forEach((o) => {
+      if (data.nodes[o.to] && !paths[o.to]) { paths[o.to] = [...paths[id], o.to]; queue.push(o.to); }
+    });
+  }
+  data._paths = paths;
+  data._base = subject.solver.json.replace(/solver\.json$/, '');
+  SOLVER_CACHE[subject.slug] = data;
+  return data;
+}
+
+// Solver text block: paragraphs with math, plus |-tables (payoff matrices).
+function svBlock(s) {
+  return String(s == null ? '' : s).trim().split(/\n{2,}/).map((p) => {
+    const lines = p.split('\n');
+    if (lines.length >= 2 && lines.every((l) => l.trim().startsWith('|'))) {
+      const rows = lines.filter((l) => !/^\s*\|[\s:|-]+\|\s*$/.test(l))
+        .map((l) => l.trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim()));
+      const [head, ...body] = rows;
+      return `<table class="sv-table"><thead><tr>${head.map((c) => `<th>${mathInline(c)}</th>`).join('')}</tr></thead><tbody>${
+        body.map((r) => `<tr>${r.map((c, i) => i === 0 ? `<th>${mathInline(c)}</th>` : `<td>${mathInline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+    }
+    return `<p>${mathInline(p).replace(/\n/g, '<br>')}</p>`;
+  }).join('');
+}
+
+async function renderSolver(subject, ids) {
+  app.innerHTML = '<div class="loading">Loading…</div>';
+  let data;
+  try { data = await loadSolver(subject); }
+  catch (e) { app.innerHTML = `<div class="loading">Could not load the solver. <a href="#/${esc(subject.slug)}">Back</a></div>`; return; }
+  const N = data.nodes;
+  const root = `#/${encodeURIComponent(subject.slug)}/solve`;
+  const href = (path) => `${root}/${path.map(encodeURIComponent).join('/')}`;
+  const M = (s) => mathInline(s);
+
+  if (ids[0] === '_all') { drawSolverIndex(subject, data, href, root); window.scrollTo(0, 0); return; }
+  let path = ids.length ? ids.filter((id) => N[id]) : [data.start];
+  if (!path.length || path.length !== ids.length && ids.length) path = data._paths[ids[ids.length - 1]] || [data.start];
+  const id = path[path.length - 1];
+  const node = N[id];
+
+  const crumbs = path.map((pid, i) => {
+    const t = esc(N[pid].short || N[pid].title);
+    return i === path.length - 1 ? `<span>${t}</span>` : `<a href="${href(path.slice(0, i + 1))}">${t}</a>`;
+  }).join(' <span class="sv-sep">›</span> ');
+  const up = path.length > 1 ? href(path.slice(0, -1)) : `#/${encodeURIComponent(subject.slug)}`;
+  const linkTo = (to) => (node.options || []).some((o) => o.to === to) ? href([...path, to]) : href(data._paths[to] || [to]);
+
+  let body = '';
+  if (node.type === 'choice') {
+    const opts = (node.options || []).map((o) => `
+      <a class="sv-opt" href="${linkTo(o.to)}">
+        <span class="sv-opt-main">
+          <span class="sv-opt-label">${M(o.label)}</span>
+          ${o.cue ? `<span class="sv-opt-cue">${M(o.cue)}</span>` : ''}
+        </span>
+        <span class="sv-opt-arrow">→</span>
+      </a>`).join('');
+    body = `
+      <h1 class="sv-q">${M(node.title)}</h1>
+      ${node.help ? `<div class="sv-help">${svBlock(node.help)}</div>` : ''}
+      <div class="sv-opts">${opts}</div>
+      ${id === data.start ? `<a class="sv-all" href="${root}/_all">☰ See every question type on one page (good for Cmd+F)</a>` : ''}`;
+  } else {
+    const box = (cls, label, inner) => inner ? `<section class="sv-box ${cls}"><div class="sv-box-label">${label}</div>${inner}</section>` : '';
+    const list = (arr) => arr && arr.length ? `<ul class="sv-list">${arr.map((x) => `<li>${M(x)}</li>`).join('')}</ul>` : '';
+    const steps = (node.steps || []).map((s, i) => `
+      <li class="sv-step">
+        <span class="sv-step-n">${i + 1}</span>
+        <div class="sv-step-body">
+          <div class="sv-step-t">${M(s.t)}</div>
+          ${(s.m || []).length ? `<div class="sv-math">${s.m.map((l) => `<div>${M(l)}</div>`).join('')}</div>` : ''}
+        </div>
+      </li>`).join('');
+    const ex = (node.examples || (node.example ? [node.example] : [])).map((e) => `
+      <div class="sv-ex">
+        <div class="sv-ex-src">${esc(e.src || 'Exam example')}</div>
+        <div class="sv-ex-q">${svBlock(e.q)}</div>
+        <details class="sv-ex-sol">
+          <summary>Try it first — then click to see the solution</summary>
+          <div class="sv-math">${(e.lines || []).map((l) => `<div>${M(l)}</div>`).join('')}</div>
+          ${e.ans ? `<div class="sv-ans">✅ ${M(e.ans)}</div>` : ''}
+        </details>
+      </div>`).join('');
+    const fig = node.fig ? `<figure class="sv-fig"><img src="${esc(data._base + 'fig/' + node.fig)}" alt="${esc(node.figCaption || '')}">${node.figCaption ? `<figcaption>${M(node.figCaption)}</figcaption>` : ''}</figure>` : '';
+    const next = (node.next || []).filter((x) => N[x.to]).map((x) => `<a class="sv-next" href="${linkTo(x.to)}">${M(x.label)} →</a>`).join('');
+    body = `
+      ${node.tag ? `<div class="sv-tag">${esc(node.tag)}</div>` : ''}
+      <h1 class="sv-title">${M(node.title)}</h1>
+      ${box('sv-spot', '👀 How you spot it', list(node.spot))}
+      ${box('sv-goal', '🎯 What you are looking for', node.goal ? `<p>${M(node.goal)}</p>` : '')}
+      ${steps ? `<section class="sv-box sv-steps-box"><div class="sv-box-label">🪜 Steps</div><ol class="sv-steps">${steps}</ol></section>` : ''}
+      ${fig}
+      ${box('sv-trap', '⚠️ Watch out', list(node.traps))}
+      ${ex ? `<section class="sv-box sv-ex-box"><div class="sv-box-label">📝 From past exams</div>${ex}</section>` : ''}
+      ${next ? `<section class="sv-box sv-next-box"><div class="sv-box-label">🔗 Related</div><div class="sv-nexts">${next}</div></section>` : ''}`;
+  }
+
+  app.innerHTML = `
+    <div class="solver">
+      <div class="sv-head">
+        <a class="backbtn" href="${up}">← Back</a>
+        <div class="crumbs"><a href="#/${encodeURIComponent(subject.slug)}">${esc(subject.name)}</a> <span class="sv-sep">›</span> ${crumbs}</div>
+      </div>
+      ${body}
+    </div>`;
+  window.scrollTo(0, 0);
+}
+
+function drawSolverIndex(subject, data, href, root) {
+  const N = data.nodes;
+  const groups = {};
+  Object.entries(N).filter(([, n]) => n.type === 'recipe').forEach(([id, n]) => {
+    (groups[n.tag || 'Other'] ||= []).push([id, n]);
+  });
+  const html = Object.entries(groups).map(([tag, items]) => `
+    <section class="sv-idx-group">
+      <h2>${esc(tag)}</h2>
+      ${items.map(([id, n]) => `
+        <a class="sv-idx-item" href="${href(data._paths[id] || [id])}">
+          <span class="sv-idx-title">${mathInline(n.title)}</span>
+          ${(n.spot || []).length ? `<span class="sv-idx-spot">👀 ${n.spot.map(mathInline).join(' · ')}</span>` : ''}
+        </a>`).join('')}
+    </section>`).join('');
+  app.innerHTML = `
+    <div class="solver">
+      <div class="sv-head">
+        <a class="backbtn" href="${root}">← Back</a>
+        <div class="crumbs"><a href="#/${encodeURIComponent(subject.slug)}">${esc(subject.name)}</a> <span class="sv-sep">›</span> <a href="${root}">Solver</a> <span class="sv-sep">›</span> <span>All question types</span></div>
+      </div>
+      <h1 class="sv-q">Every question type</h1>
+      <div class="sv-help"><p>Press <strong>Cmd+F</strong> and type a word from the exam question (e.g. "budget", "price cap", "min{", "TC").</p></div>
+      ${html}
+    </div>`;
 }
 
 // ---- flashcards -------------------------------------------------------------

@@ -1,0 +1,2301 @@
+{
+ "title": "Exam question solver",
+ "start": "start",
+ "nodes": {
+  "start": {
+   "type": "choice",
+   "title": "What is the question about?",
+   "short": "Start",
+   "help": "Look at what the question **gives** you. That tells you the topic.",
+   "options": [
+    {
+     "label": "Consumer choice",
+     "cue": "You get a utility function U(x, y) and a budget / prices",
+     "to": "cc"
+    },
+    {
+     "label": "Firm costs & perfect competition",
+     "cue": "You get TC = … and words like \"perfectly competitive\", \"short run\", \"long run\", \"how many firms\"",
+     "to": "pc"
+    },
+    {
+     "label": "Monopoly",
+     "cue": "One firm sets the price: \"monopoly\", \"monopolist\", \"price discriminate\", \"price cap\"",
+     "to": "mono"
+    },
+    {
+     "label": "Supply & demand market",
+     "cue": "You get a demand curve AND a supply curve (equilibrium, elasticity, tax, subsidy)",
+     "to": "sd"
+    },
+    {
+     "label": "Externalities & fixing them",
+     "cue": "MC_E, MB_E, pollution, smoke, \"socially optimal\", permits, private agreement",
+     "to": "ext"
+    },
+    {
+     "label": "Game theory",
+     "cue": "A payoff matrix with two players",
+     "to": "game"
+    },
+    {
+     "label": "Experiments & explain-in-words questions",
+     "cue": "\"In class we played…\", \"use your economic intuition\", no numbers to compute",
+     "to": "disc"
+    },
+    {
+     "label": "None of these fit",
+     "cue": "A new kind of question you haven't seen",
+     "to": "edge"
+    }
+   ]
+  },
+  "cc": {
+   "type": "choice",
+   "title": "Consumer choice: what does the utility function look like?",
+   "short": "Consumer choice",
+   "help": "The **shape** of U decides the method. Find U in the question and match it below.",
+   "options": [
+    {
+     "label": "U = x^{a} · y^{b}  (multiplied, with powers)",
+     "cue": "Cobb-Douglas. e.g. U = x^{1/4}·y^{3/4}, U = x^{0.5}·y^{0.5}",
+     "to": "cc-cd"
+    },
+    {
+     "label": "U = a·x + b·y  (added, no powers)",
+     "cue": "Perfect substitutes. e.g. U = 4x + 2y, U = x + 3y",
+     "to": "cc-subs"
+    },
+    {
+     "label": "U = min{a·x, b·y}",
+     "cue": "Perfect complements. e.g. U = min{x, 4y}",
+     "to": "cc-comp"
+    },
+    {
+     "label": "They ask for MU or MRS",
+     "cue": "\"Calculate the marginal utility\", \"derive the MRS\"",
+     "to": "cc-mu"
+    },
+    {
+     "label": "They give you a bundle: \"is it optimal?\"",
+     "cue": "\"Martin is considering x = 12 and y = 4…\"",
+     "to": "cc-check"
+    },
+    {
+     "label": "\"What price makes them switch?\"",
+     "cue": "\"minimum price that would push Jacob to only consume x\"",
+     "to": "cc-switch"
+    }
+   ]
+  },
+  "cc-cd": {
+   "type": "recipe",
+   "tag": "Consumer choice",
+   "title": "Optimal bundle with Cobb-Douglas: U = x^{a} · y^{b}",
+   "short": "Cobb-Douglas",
+   "spot": [
+    "U has x and y **multiplied**, each with a power: U = x^{a}·y^{b}",
+    "You get a budget M (or I) and prices p_x, p_y"
+   ],
+   "goal": "How much x and y the person buys (x*, y*).",
+   "steps": [
+    {
+     "t": "The shortcut: the powers tell you the **share of money** spent on each good.",
+     "m": [
+      "share on x = a / (a + b)",
+      "share on y = b / (a + b)"
+     ]
+    },
+    {
+     "t": "Money on each good = share × budget. Then divide by the price.",
+     "m": [
+      "x* = [a/(a+b)] · M / p_x",
+      "y* = [b/(a+b)] · M / p_y"
+     ]
+    },
+    {
+     "t": "Check: p_x·x* + p_y·y* = M. If yes, you're done.",
+     "m": []
+    },
+    {
+     "t": "If they want you to **show the method**: set MRS = p_x / p_y, solve for y in terms of x, put it in the budget.",
+     "m": [
+      "MRS = MU_x / MU_y = (a·y) / (b·x)",
+      "(a·y)/(b·x) = p_x/p_y  →  y = (b/a)·(p_x/p_y)·x  →  into budget"
+     ]
+    }
+   ],
+   "traps": [
+    "If a + b = 1 the shares are just a and b. If not (e.g. U = x²y), divide by a + b.",
+    "A price change of y does **not** change x* (only y* moves). That's a Cobb-Douglas special feature — say it if asked.",
+    "Write the share as a fraction, then divide by the **price** of that good, not the other one."
+   ],
+   "examples": [
+    {
+     "src": "Retake 2025/26 · Q1 A",
+     "q": "U = x^{1/4} · y^{3/4}, budget M = 80, p_x = 4, p_y = 2. Find the optimal bundle.",
+     "lines": [
+      "Shares: x gets 1/4, y gets 3/4 (they add to 1)",
+      "Money on x = ¼ · 80 = 20  →  x* = 20 / 4 = 5",
+      "Money on y = ¾ · 80 = 60  →  y* = 60 / 2 = 30",
+      "Check: 4·5 + 2·30 = 20 + 60 = 80 ✓"
+     ],
+     "ans": "x* = 5, y* = 30"
+    },
+    {
+     "src": "Retake 2025/26 · Q1 B",
+     "q": "Same Anna, but now p_y = 4.",
+     "lines": [
+      "Money on x is still 20  →  x* = 20 / 4 = 5 (unchanged)",
+      "Money on y is still 60  →  y* = 60 / 4 = 15"
+     ],
+     "ans": "x* = 5, y* = 15"
+    },
+    {
+     "src": "Retake 2024/25 · Q2 C",
+     "q": "U = x^{0.75} · y^{0.25}, budget 1200, p_x = 60, p_y = 30. Find the optimal bundle.",
+     "lines": [
+      "x* = 0.75 · 1200 / 60 = 900 / 60 = 15",
+      "y* = 0.25 · 1200 / 30 = 300 / 30 = 10"
+     ],
+     "ans": "x* = 15, y* = 10"
+    }
+   ],
+   "next": [
+    {
+     "label": "Derive MU and MRS",
+     "to": "cc-mu"
+    },
+    {
+     "label": "Is a given bundle optimal?",
+     "to": "cc-check"
+    }
+   ],
+   "fig": "l4-utility-max.png",
+   "figCaption": "The optimum is where the indifference curve just touches the budget line (MRS = price ratio)."
+  },
+  "cc-subs": {
+   "type": "recipe",
+   "tag": "Consumer choice",
+   "title": "Optimal bundle with perfect substitutes: U = a·x + b·y",
+   "short": "Perfect substitutes",
+   "spot": [
+    "U has x and y **added**, no powers: U = 4x + 2y, U = x + 3y"
+   ],
+   "goal": "Which good they buy (usually only one!) and how much.",
+   "steps": [
+    {
+     "t": "Find the **bang per buck** of each good = MU / price. Here MU is just the number in front.",
+     "m": [
+      "x: a / p_x",
+      "y: b / p_y"
+     ]
+    },
+    {
+     "t": "The good with the **bigger** bang per buck wins. Spend **all** the money on it.",
+     "m": [
+      "winner = M / its price,  loser = 0"
+     ]
+    },
+    {
+     "t": "If they are **equal**: any bundle on the budget line is optimal. Say that.",
+     "m": []
+    }
+   ],
+   "traps": [
+    "Do **not** use the Cobb-Douglas share trick or MRS = price ratio here — you get a corner (one good = 0).",
+    "A price rise of the winning good can cut its quantity without making them switch. Say both: \"buys less x, still no y\".",
+    "Tie (equal bang per buck) → \"indifferent, any point on the budget line\" — don't pick one number."
+   ],
+   "examples": [
+    {
+     "src": "Retake 2025/26 · Q1 C",
+     "q": "Jacob: U = x + 3y, M = 80, p_x = 4, p_y = 2. Find the optimal bundle.",
+     "lines": [
+      "x: 1 / 4 = 0.25",
+      "y: 3 / 2 = 1.5  →  y wins",
+      "y* = 80 / 2 = 40, x* = 0"
+     ],
+     "ans": "x* = 0, y* = 40"
+    },
+    {
+     "src": "Retake 2025/26 · Q1 D",
+     "q": "Same Jacob, p_y rises to 4.",
+     "lines": [
+      "x: 1/4 = 0.25",
+      "y: 3/4 = 0.75  →  y still wins",
+      "y* = 80 / 4 = 20, x* = 0"
+     ],
+     "ans": "x* = 0, y* = 20 — the price rise did not make him buy any vegetables"
+    },
+    {
+     "src": "Regular 2024/25 · Q1 A–B",
+     "q": "Anna: U = 4x + 2y, budget 100. (A) p_x = 1, p_y = 1. (B) p_x = 1.5.",
+     "lines": [
+      "A: x: 4/1 = 4, y: 2/1 = 2 → x wins → x* = 100, y* = 0",
+      "B: x: 4/1.5 ≈ 2.67, y: 2 → x still wins → x* = 100/1.5 ≈ 66.67, y* = 0"
+     ],
+     "ans": "A: (100, 0). B: (66.67, 0) — less junk food, but still no healthy food"
+    }
+   ],
+   "next": [
+    {
+     "label": "\"What price makes them switch?\"",
+     "to": "cc-switch"
+    }
+   ],
+   "fig": "l4-preference-types.png",
+   "figCaption": "Substitutes = straight indifference curves → you end up in a corner."
+  },
+  "cc-comp": {
+   "type": "recipe",
+   "tag": "Consumer choice",
+   "title": "Optimal bundle with perfect complements: U = min{a·x, b·y}",
+   "short": "Perfect complements",
+   "spot": [
+    "U = min{ … , … }"
+   ],
+   "goal": "The bundle where they buy the goods in a fixed ratio.",
+   "steps": [
+    {
+     "t": "Set the two parts inside min equal. That is the ratio they always buy in.",
+     "m": [
+      "a·x = b·y"
+     ]
+    },
+    {
+     "t": "Put that ratio into the budget and solve.",
+     "m": [
+      "p_x·x + p_y·y = M"
+     ]
+    }
+   ],
+   "traps": [
+    "Raising the price of one good makes them buy **less of both** — they move together.",
+    "So taxing one good can never raise consumption of its complement."
+   ],
+   "examples": [
+    {
+     "src": "Regular 2024/25 · Q1 D",
+     "q": "Mark: U = min{x, 4y}, budget 100. p_x goes from 1 to 1.5 (p_y = 1). Does junk food (x) fall? Does healthy food (y) rise?",
+     "lines": [
+      "Ratio: x = 4y",
+      "Before: 4y + y = 100 → y = 20, x = 80",
+      "After: 1.5·(4y) + y = 100 → 7y = 100 → y ≈ 14.29, x ≈ 57.14"
+     ],
+     "ans": "Junk food falls (80 → 57), but healthy food **also** falls (20 → 14) — the policy fails on healthy food"
+    }
+   ],
+   "next": [
+    {
+     "label": "Perfect substitutes instead",
+     "to": "cc-subs"
+    }
+   ],
+   "fig": null,
+   "figCaption": null
+  },
+  "cc-mu": {
+   "type": "recipe",
+   "tag": "Consumer choice",
+   "title": "Find MU_x, MU_y and the MRS",
+   "short": "MU & MRS",
+   "spot": [
+    "\"Calculate the marginal utility\"",
+    "\"derive the MRS showing all steps\""
+   ],
+   "goal": "MU_x, MU_y (formulas) and MRS = MU_x / MU_y.",
+   "steps": [
+    {
+     "t": "MU_x: take the derivative of U with respect to x. Treat y like a number.",
+     "m": [
+      "power rule: x^{a} → a·x^{a−1}"
+     ]
+    },
+    {
+     "t": "MU_y: same, with respect to y.",
+     "m": []
+    },
+    {
+     "t": "MRS = MU_x / MU_y. Cancel what you can.",
+     "m": [
+      "for U = x^{a}·y^{b}:  MRS = (a·y) / (b·x)"
+     ]
+    },
+    {
+     "t": "Say what it means: MU_x = extra happiness from one more x. MRS = how many y they'd give up for one more x.",
+     "m": []
+    }
+   ],
+   "traps": [
+    "Negative powers are fine: x^{−0.25} = 1 / x^{0.25}.",
+    "MU falls as you get more of the good (diminishing MU). They often ask you to explain this with two numbers."
+   ],
+   "examples": [
+    {
+     "src": "Retake 2024/25 · Q2 A",
+     "q": "U = x^{0.75} · y^{0.25}. Find MU_x, MU_y and the MRS.",
+     "lines": [
+      "MU_x = 0.75 · x^{−0.25} · y^{0.25}",
+      "MU_y = 0.25 · x^{0.75} · y^{−0.75}",
+      "MRS = MU_x / MU_y = (0.75 · y) / (0.25 · x) = 3y / x"
+     ],
+     "ans": "MRS = 3y / x"
+    },
+    {
+     "src": "Regular 2024/25 · Q1 E",
+     "q": "U = x^{0.5}·y^{0.5}. Amalia has x = 25, Lone has x = 64, both y = 1. MU_x for each?",
+     "lines": [
+      "MU_x = 0.5 · x^{−0.5} · y^{0.5} = 0.5 · √y / √x",
+      "Amalia: 0.5 · 1 / 5 = 0.10",
+      "Lone: 0.5 · 1 / 8 = 0.0625"
+     ],
+     "ans": "0.10 vs 0.0625 — Lone already has more x, so one more unit adds less (diminishing MU)"
+    }
+   ],
+   "next": [
+    {
+     "label": "Is a given bundle optimal?",
+     "to": "cc-check"
+    },
+    {
+     "label": "Cobb-Douglas optimal bundle",
+     "to": "cc-cd"
+    }
+   ],
+   "fig": null,
+   "figCaption": null
+  },
+  "cc-check": {
+   "type": "recipe",
+   "tag": "Consumer choice",
+   "title": "Is this bundle optimal?",
+   "short": "Check a bundle",
+   "spot": [
+    "They give you a bundle (x = …, y = …) and ask if it's affordable / optimal"
+   ],
+   "goal": "Two checks: (1) does it cost exactly the budget? (2) does MRS = p_x / p_y?",
+   "steps": [
+    {
+     "t": "Cost of the bundle = p_x·x + p_y·y. Compare with M.",
+     "m": [
+      "< M: money left over (not optimal)",
+      "> M: can't afford it",
+      "= M: on the budget line"
+     ]
+    },
+    {
+     "t": "Compute MRS at that bundle and compare with p_x / p_y.",
+     "m": [
+      "MRS = p_x / p_y → optimal",
+      "MRS < p_x / p_y → x is too expensive for what it gives → buy less x, more y",
+      "MRS > p_x / p_y → buy more x, less y"
+     ]
+    },
+    {
+     "t": "Give the real optimum if you can (Cobb-Douglas shortcut).",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Retake 2024/25 · Q2 B",
+     "q": "U = x^{0.75}·y^{0.25}, budget 1200, p_x = 90, p_y = 30. Is x = 12, y = 4 optimal?",
+     "lines": [
+      "Cost: 90·12 + 30·4 = 1080 + 120 = 1200 → exactly the budget",
+      "MRS = 3y / x = 3·4 / 12 = 1",
+      "p_x / p_y = 90 / 30 = 3",
+      "1 < 3 → not optimal: buy less x, more y",
+      "Real optimum: x* = 0.75·1200/90 = 10, y* = 0.25·1200/30 = 10"
+     ],
+     "ans": "Affordable (costs exactly 1200), but not optimal. Optimum is (10, 10)"
+    }
+   ],
+   "next": [
+    {
+     "label": "Derive MU and MRS",
+     "to": "cc-mu"
+    }
+   ],
+   "fig": null,
+   "figCaption": null
+  },
+  "cc-switch": {
+   "type": "recipe",
+   "tag": "Consumer choice",
+   "title": "\"What price makes them switch good?\" (substitutes)",
+   "short": "Switch price",
+   "spot": [
+    "Perfect substitutes (U = a·x + b·y)",
+    "\"minimum price of y that would push them to only consume x\""
+   ],
+   "goal": "The price where the other good's bang per buck becomes bigger.",
+   "steps": [
+    {
+     "t": "Write: they switch to x when x's bang per buck beats y's.",
+     "m": [
+      "a / p_x > b / p_y"
+     ]
+    },
+    {
+     "t": "Put in the numbers you know and solve for the unknown price.",
+     "m": []
+    },
+    {
+     "t": "At exact equality they are indifferent. If they ask for \"only x\" in integers, go one step past the tie.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Retake 2025/26 · Q1 E",
+     "q": "Jacob: U = x + 3y, p_x = 4. Smallest integer p_y that makes him buy only x?",
+     "lines": [
+      "Only x when 1/4 > 3/p_y",
+      "→ p_y > 12",
+      "At p_y = 12 it's a tie (indifferent)"
+     ],
+     "ans": "p_y = 13"
+    }
+   ],
+   "next": [
+    {
+     "label": "Perfect substitutes",
+     "to": "cc-subs"
+    }
+   ],
+   "fig": null,
+   "figCaption": null
+  },
+  "pc": {
+   "type": "choice",
+   "title": "Firm costs & perfect competition: what are they asking?",
+   "short": "Perfect competition",
+   "help": null,
+   "options": [
+    {
+     "label": "Cost functions from TC",
+     "cue": "\"What is AC, FC, VC, AVC, MC?\"",
+     "to": "pc-costs"
+    },
+    {
+     "label": "Short run: how much to produce, profit, shut down?",
+     "cue": "\"price in the short run is …\", \"produce or shut down\"",
+     "to": "pc-sr"
+    },
+    {
+     "label": "How many firms?",
+     "cue": "Market demand given + you know each firm's q",
+     "to": "pc-nfirms"
+    },
+    {
+     "label": "Long run equilibrium",
+     "cue": "\"long run\", \"more or less firms\", \"long-run price\"",
+     "to": "pc-lr"
+    }
+   ]
+  },
+  "pc-costs": {
+   "type": "recipe",
+   "tag": "Firm costs",
+   "title": "Get FC, VC, AC, AVC, MC from TC",
+   "short": "Cost functions",
+   "spot": [
+    "TC = … is given (e.g. TC = q² + 4q + 16, TC = 10Q)"
+   ],
+   "goal": "Five formulas.",
+   "steps": [
+    {
+     "t": "**FC** = the part of TC with no q in it.",
+     "m": [
+      "TC = q² + 4q + 16 → FC = 16"
+     ]
+    },
+    {
+     "t": "**VC** = the rest (everything with q).",
+     "m": [
+      "VC = q² + 4q"
+     ]
+    },
+    {
+     "t": "**AC** = TC / q.  **AVC** = VC / q.",
+     "m": [
+      "AC = q + 4 + 16/q",
+      "AVC = q + 4"
+     ]
+    },
+    {
+     "t": "**MC** = derivative of TC.",
+     "m": [
+      "MC = 2q + 4"
+     ]
+    }
+   ],
+   "traps": [
+    "If there's no number alone in TC (e.g. TC = 10Q), FC = 0 and AC = AVC = MC.",
+    "MC comes from TC, not from AC."
+   ],
+   "examples": [
+    {
+     "src": "Retake 2025/26 · Q2 A",
+     "q": "TC = q² + 4q + 16. Find AC, FC, VC, AVC, MC.",
+     "lines": [
+      "FC = 16",
+      "VC = q² + 4q",
+      "AC = q + 4 + 16/q",
+      "AVC = q + 4",
+      "MC = 2q + 4"
+     ],
+     "ans": null
+    },
+    {
+     "src": "Retake 2024/25 · Q1 A",
+     "q": "Monopolist Starfly: TC = 10Q. Find AC, MC, AVC, FC.",
+     "lines": [
+      "FC = 0",
+      "AC = AVC = 10Q/Q = 10",
+      "MC = 10"
+     ],
+     "ans": "AC = MC = AVC = 10, FC = 0"
+    }
+   ],
+   "next": [
+    {
+     "label": "Short run: produce or shut down?",
+     "to": "pc-sr"
+    }
+   ],
+   "fig": "l6-cost-curves.png",
+   "figCaption": "MC cuts AVC and AC at their lowest points."
+  },
+  "pc-sr": {
+   "type": "recipe",
+   "tag": "Perfect competition",
+   "title": "Short run: quantity, profit, produce or shut down?",
+   "short": "Short run",
+   "spot": [
+    "\"perfectly competitive\" + a price (\"p_SR = 10\")",
+    "TC given"
+   ],
+   "goal": "q*, profit, and whether the firm keeps producing.",
+   "steps": [
+    {
+     "t": "Price taker → set **p = MC** and solve for q.",
+     "m": [
+      "p = MC → q*"
+     ]
+    },
+    {
+     "t": "Profit = p·q − TC(q).",
+     "m": [
+      "π = p·q* − TC(q*)"
+     ]
+    },
+    {
+     "t": "Shut down only if **p < min AVC**. Losing money is OK in the short run if price covers AVC (you lose less than FC).",
+     "m": []
+    }
+   ],
+   "traps": [
+    "A negative profit does **not** mean shut down. Compare p with min AVC.",
+    "Min AVC: if AVC = q + 4, its lowest value is 4 (at q = 0)."
+   ],
+   "examples": [
+    {
+     "src": "Retake 2025/26 · Q2 B",
+     "q": "TC = q² + 4q + 16, short-run price p = 10. Find q, profit. Produce or shut down?",
+     "lines": [
+      "p = MC: 10 = 2q + 4 → q = 3",
+      "π = 10·3 − (9 + 12 + 16) = 30 − 37 = −7",
+      "min AVC = 4 < 10 → keep producing (loses 7, would lose 16 if shut)"
+     ],
+     "ans": "q = 3, profit = −7, keep producing"
+    }
+   ],
+   "next": [
+    {
+     "label": "How many firms?",
+     "to": "pc-nfirms"
+    },
+    {
+     "label": "Long run",
+     "to": "pc-lr"
+    }
+   ],
+   "fig": "l6-profit-max.png",
+   "figCaption": null
+  },
+  "pc-nfirms": {
+   "type": "recipe",
+   "tag": "Perfect competition",
+   "title": "How many firms are in the market?",
+   "short": "Number of firms",
+   "spot": [
+    "Market demand Q = … is given",
+    "You know the price and each firm's q"
+   ],
+   "goal": "n = market quantity ÷ quantity per firm.",
+   "steps": [
+    {
+     "t": "Put the price into market demand → total Q.",
+     "m": []
+    },
+    {
+     "t": "Divide by one firm's q.",
+     "m": [
+      "n = Q / q"
+     ]
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Retake 2025/26 · Q2 C",
+     "q": "Demand Q = 40 − p, p = 10, each firm makes q = 3.",
+     "lines": [
+      "Q = 40 − 10 = 30",
+      "n = 30 / 3 = 10"
+     ],
+     "ans": "10 firms"
+    }
+   ],
+   "next": [
+    {
+     "label": "Long run",
+     "to": "pc-lr"
+    }
+   ],
+   "fig": null,
+   "figCaption": null
+  },
+  "pc-lr": {
+   "type": "recipe",
+   "tag": "Perfect competition",
+   "title": "Long run: price, firm size, number of firms",
+   "short": "Long run",
+   "spot": [
+    "\"long run\"",
+    "\"will there be more or fewer firms?\""
+   ],
+   "goal": "Long-run price = **min AC**, profit = 0.",
+   "steps": [
+    {
+     "t": "Direction: short-run profit > 0 → firms **enter**. Profit < 0 → firms **leave**.",
+     "m": []
+    },
+    {
+     "t": "Find min AC: set **MC = AC** (or dAC/dq = 0) and solve for q.",
+     "m": [
+      "MC = AC → q_LR"
+     ]
+    },
+    {
+     "t": "Long-run price = AC at that q.",
+     "m": []
+    },
+    {
+     "t": "Total Q from market demand at that price. n = Q / q_LR. Profit = 0 (check it).",
+     "m": []
+    }
+   ],
+   "traps": [
+    "Don't keep the short-run number of firms — it changes.",
+    "If TC has no FC and constant MC, min AC = MC."
+   ],
+   "examples": [
+    {
+     "src": "Retake 2025/26 · Q2 D–E",
+     "q": "TC = q² + 4q + 16, demand Q = 40 − p. Long run?",
+     "lines": [
+      "Short run profit was −7 → firms leave",
+      "MC = AC: 2q + 4 = q + 4 + 16/q → q = 16/q → q = 4",
+      "p = AC(4) = 4 + 4 + 4 = 12",
+      "Q = 40 − 12 = 28 → n = 28 / 4 = 7",
+      "π = 12·4 − (16 + 16 + 16) = 0 ✓"
+     ],
+     "ans": "p = 12, q = 4, 7 firms, profit 0"
+    }
+   ],
+   "next": [],
+   "fig": "l7-lr-equilibrium.png",
+   "figCaption": null
+  },
+  "mono": {
+   "type": "choice",
+   "title": "Monopoly: what are they asking?",
+   "short": "Monopoly",
+   "help": "Monopoly = **one** seller. It does **not** use p = MC. It uses **MR = MC** and then reads the price off the demand curve.",
+   "options": [
+    {
+     "label": "Basic: quantity, price, profit",
+     "cue": "Demand + TC given, \"find optimal quantity and price\"",
+     "to": "mono-basic"
+    },
+    {
+     "label": "Two markets: price discrimination",
+     "cue": "Two demand curves (e.g. Rural & Urban), \"can price discriminate\"",
+     "to": "mono-pd"
+    },
+    {
+     "label": "Consumer surplus, producer surplus, deadweight loss",
+     "cue": "\"CS, PS, DWL from the market being monopolistic\"",
+     "to": "mono-welfare"
+    },
+    {
+     "label": "Price cap",
+     "cue": "\"cannot charge more than …\", \"price ceiling\"",
+     "to": "mono-cap"
+    },
+    {
+     "label": "Subsidy so it produces the competitive amount",
+     "cue": "\"subsidize the monopolist… as much as a perfectly competitive market\"",
+     "to": "mono-subsidy"
+    },
+    {
+     "label": "Elasticity: which market is more inelastic?",
+     "cue": "\"slope of the demand curve\", \"more inelastic\"",
+     "to": "mono-elast"
+    },
+    {
+     "label": "Cost functions from TC",
+     "cue": "\"AC, MC, AVC, FC of the company\"",
+     "to": "pc-costs"
+    }
+   ]
+  },
+  "mono-basic": {
+   "type": "recipe",
+   "tag": "Monopoly",
+   "title": "Monopoly: quantity, price, profit (MR = MC)",
+   "short": "MR = MC",
+   "spot": [
+    "\"monopoly\" / \"monopolist\"",
+    "Inverse demand p = a − b·Q and TC given",
+    "**No supply curve?** Fine — the monopolist's MC comes from TC"
+   ],
+   "goal": "Q*, P*, profit.",
+   "steps": [
+    {
+     "t": "MR: same start as demand, **double** the slope.",
+     "m": [
+      "p = a − b·Q  →  MR = a − 2b·Q"
+     ]
+    },
+    {
+     "t": "MC = derivative of TC.",
+     "m": [
+      "TC = 14Q → MC = 14"
+     ]
+    },
+    {
+     "t": "Set MR = MC, solve for Q*.",
+     "m": []
+    },
+    {
+     "t": "Put Q* into **demand** (not MR!) to get P*.",
+     "m": []
+    },
+    {
+     "t": "Profit = P*·Q* − TC(Q*).",
+     "m": []
+    }
+   ],
+   "traps": [
+    "P = MC is the **competition** rule. Monopoly uses MR = MC.",
+    "Read the price from the **demand** curve, never from MR.",
+    "If demand is given as Q = … (direct), flip it to p = … first."
+   ],
+   "examples": [
+    {
+     "src": "Retake 2024/25 · Q1 B",
+     "q": "Starfly: p = 100 − Q, TC = 10Q.",
+     "lines": [
+      "MR = 100 − 2Q, MC = 10",
+      "100 − 2Q = 10 → Q* = 45",
+      "P* = 100 − 45 = 55",
+      "π = 55·45 − 10·45 = 2475 − 450 = 2025"
+     ],
+     "ans": "Q* = 45, P* = 55, profit = 2025"
+    },
+    {
+     "src": "Regular 2025/26 · Q1 B (Rural market)",
+     "q": "P_R = 22 − 2Q_R, TC_R = 14Q_R.",
+     "lines": [
+      "MR = 22 − 4Q, MC = 14",
+      "22 − 4Q = 14 → Q = 2",
+      "P = 22 − 2·2 = 18",
+      "π = 18·2 − 14·2 = 36 − 28 = 8"
+     ],
+     "ans": "Q = 2, P = 18, profit = 8"
+    }
+   ],
+   "next": [
+    {
+     "label": "Two markets (price discrimination)",
+     "to": "mono-pd"
+    },
+    {
+     "label": "CS, PS, DWL",
+     "to": "mono-welfare"
+    }
+   ],
+   "fig": "l10-monopoly.png",
+   "figCaption": "Q where MR meets MC, then go UP to the demand curve for the price."
+  },
+  "mono-pd": {
+   "type": "recipe",
+   "tag": "Monopoly",
+   "title": "Price discrimination across two markets",
+   "short": "Two markets",
+   "spot": [
+    "Two demand curves (two groups/markets) and \"the monopolist can price discriminate\""
+   ],
+   "goal": "Q, P, profit in **each** market.",
+   "steps": [
+    {
+     "t": "Treat each market as its **own** monopoly.",
+     "m": []
+    },
+    {
+     "t": "In each: MR = MC → Q, then demand → P, then profit.",
+     "m": [
+      "market 1: MR_1 = MC_1",
+      "market 2: MR_2 = MC_2"
+     ]
+    },
+    {
+     "t": "Total profit = sum of the two (if asked).",
+     "m": []
+    },
+    {
+     "t": "Sanity check: the **more inelastic** market gets the **higher** price (when MC is the same).",
+     "m": []
+    }
+   ],
+   "traps": [
+    "Don't add the demand curves together — that's for one uniform price.",
+    "Each market can have its own MC (different TC)."
+   ],
+   "examples": [
+    {
+     "src": "Regular 2025/26 · Q1 B",
+     "q": "Rural: P_R = 22 − 2Q_R, TC_R = 14Q_R. Urban: P_U = 20 − Q_U, TC_U = 4Q_U.",
+     "lines": [
+      "Rural: 22 − 4Q = 14 → Q = 2, P = 18, π = 36 − 28 = 8",
+      "Urban: 20 − 2Q = 4 → Q = 8, P = 12, π = 96 − 32 = 64"
+     ],
+     "ans": "Rural (2, 18, 8) · Urban (8, 12, 64)"
+    }
+   ],
+   "next": [
+    {
+     "label": "CS, PS, DWL",
+     "to": "mono-welfare"
+    },
+    {
+     "label": "Price cap",
+     "to": "mono-cap"
+    }
+   ],
+   "fig": "l11-price-discrimination.png",
+   "figCaption": null
+  },
+  "mono-welfare": {
+   "type": "recipe",
+   "tag": "Monopoly",
+   "title": "Monopoly: CS, PS, DWL",
+   "short": "CS / PS / DWL",
+   "spot": [
+    "\"consumer surplus\", \"producer surplus\", \"deadweight loss\" after a monopoly question"
+   ],
+   "goal": "Three areas on the graph.",
+   "steps": [
+    {
+     "t": "**CS** = triangle under demand, above P*.",
+     "m": [
+      "CS = ½ · (top of demand − P*) · Q*"
+     ]
+    },
+    {
+     "t": "**PS** = area above MC, below P*. With flat MC it's a rectangle (= profit if no FC).",
+     "m": [
+      "PS = (P* − MC) · Q*"
+     ]
+    },
+    {
+     "t": "**DWL**: first find the competitive Q (where demand = MC).",
+     "m": [
+      "P = MC → Q_c"
+     ]
+    },
+    {
+     "t": "DWL = triangle between Q* and Q_c.",
+     "m": [
+      "DWL = ½ · (P* − MC) · (Q_c − Q*)"
+     ]
+    }
+   ],
+   "traps": [
+    "\"Top of demand\" = price where Q = 0 (the number alone in p = a − bQ).",
+    "Government revenue = 0 unless there's a tax."
+   ],
+   "examples": [
+    {
+     "src": "Retake 2024/25 · Q1 C",
+     "q": "Starfly: p = 100 − Q, MC = 10, Q* = 45, P* = 55.",
+     "lines": [
+      "CS = ½ · (100 − 55) · 45 = 1012.5",
+      "PS = (55 − 10) · 45 = 2025",
+      "Competitive: 100 − Q = 10 → Q_c = 90",
+      "DWL = ½ · (55 − 10) · (90 − 45) = 1012.5"
+     ],
+     "ans": "CS = 1012.5, PS = 2025, Gov = 0, DWL = 1012.5"
+    },
+    {
+     "src": "Regular 2025/26 · Q1 C",
+     "q": "Rural (Q = 2, P = 18, MC = 14, top = 22). Urban (Q = 8, P = 12, MC = 4, top = 20).",
+     "lines": [
+      "Rural: CS = ½·(22 − 18)·2 = 4, PS = (18 − 14)·2 = 8",
+      "Urban: CS = ½·(20 − 12)·8 = 32, PS = (12 − 4)·8 = 64"
+     ],
+     "ans": "Rural CS 4, PS 8 · Urban CS 32, PS 64"
+    }
+   ],
+   "next": [],
+   "fig": "l8-deadweight.png",
+   "figCaption": null
+  },
+  "mono-cap": {
+   "type": "recipe",
+   "tag": "Monopoly",
+   "title": "Price cap on a monopolist",
+   "short": "Price cap",
+   "spot": [
+    "\"price cap\", \"cannot charge more than …\""
+   ],
+   "goal": "What the monopolist does under the cap, and what happens to CS.",
+   "steps": [
+    {
+     "t": "Under the cap, demand becomes **flat** at the cap. For those units, MR = the cap.",
+     "m": []
+    },
+    {
+     "t": "**Cap below MC** → each unit loses money → it sells **nothing** → CS = 0.",
+     "m": []
+    },
+    {
+     "t": "**Cap between MC and old price** → it sells the Q from demand at the cap → more Q, more CS.",
+     "m": []
+    },
+    {
+     "t": "**Best cap for consumers = MC** (the competitive price). Q from demand at p = MC.",
+     "m": []
+    }
+   ],
+   "traps": [
+    "Always ask: how does the monopolist **react**? A cap that looks generous can kill the market."
+   ],
+   "examples": [
+    {
+     "src": "Regular 2025/26 · Q1 D–E",
+     "q": "Rural: P = 22 − 2Q, MC = 14, now P = 18. Cap rural price at the urban price (12). Good idea? Best cap?",
+     "lines": [
+      "12 < MC 14 → loses 2 per unit → sells nothing → CS goes from 4 to 0 ✗",
+      "Best cap = MC = 14: 14 = 22 − 2Q → Q = 4",
+      "CS = ½ · (22 − 14) · 4 = 16"
+     ],
+     "ans": "Cap at 12 backfires (CS = 0). Best cap is 14 → CS = 16"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "mono-subsidy": {
+   "type": "recipe",
+   "tag": "Monopoly",
+   "title": "Subsidy that makes a monopolist produce the competitive Q",
+   "short": "Subsidy to monopolist",
+   "spot": [
+    "\"subsidize the monopolist\", \"produce as much as a perfectly competitive market\""
+   ],
+   "goal": "The per-unit subsidy s, its cost, and the welfare effect.",
+   "steps": [
+    {
+     "t": "Find the competitive Q_c (demand = MC).",
+     "m": []
+    },
+    {
+     "t": "With a subsidy the firm gets p + s per unit, so it sets **MR + s = MC**. Put in Q_c, solve for s.",
+     "m": [
+      "MR(Q_c) + s = MC"
+     ]
+    },
+    {
+     "t": "Cost to government = s · Q_c.",
+     "m": []
+    },
+    {
+     "t": "Welfare = CS + PS − subsidy cost. Compare with no subsidy.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Retake 2024/25 · Q1 D–E",
+     "q": "Starfly: p = 100 − Q, MC = 10.",
+     "lines": [
+      "Q_c: 100 − Q = 10 → Q_c = 90",
+      "MR + s = MC: (100 − 2·90) + s = 10 → s = 90",
+      "Cost = 90 · 90 = 8100; price paid = 100 − 90 = 10",
+      "With subsidy: CS = ½·90·90 = 4050, PS = (10 + 90 − 10)·90 = 8100, minus 8100 → W = 4050",
+      "Without: CS + PS = 1012.5 + 2025 = 3037.5"
+     ],
+     "ans": "s = 90, costs 8100. Welfare rises by 1012.5 (the old DWL) — so yes, if the goal is total welfare"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "mono-elast": {
+   "type": "recipe",
+   "tag": "Monopoly",
+   "title": "Slopes & which market is more inelastic",
+   "short": "Which is inelastic?",
+   "spot": [
+    "\"compute the slope of the demand curve (ΔQ/ΔP)\"",
+    "\"which consumers are more inelastic?\""
+   ],
+   "goal": "The slopes, then a comparison of elasticity.",
+   "steps": [
+    {
+     "t": "Flip each demand to Q = … and read the slope ΔQ/ΔP.",
+     "m": [
+      "P = 22 − 2Q → Q = 11 − P/2 → slope −½"
+     ]
+    },
+    {
+     "t": "Elasticity = slope · P/Q. Slope alone is **not** elasticity.",
+     "m": []
+    },
+    {
+     "t": "Compare at the **same price** P (or at each market's chosen price). Smaller |ε| = more inelastic.",
+     "m": []
+    }
+   ],
+   "traps": [
+    "\"Steeper\" depends on the axis. Use the elasticity formula, not the look of the graph.",
+    "Elastic = buyers react a lot (|ε| > 1). Inelastic = they barely react (|ε| < 1)."
+   ],
+   "examples": [
+    {
+     "src": "Regular 2025/26 · Q1 A",
+     "q": "Rural: P = 22 − 2Q. Urban: P = 20 − Q.",
+     "lines": [
+      "Rural: Q = 11 − P/2 → slope −½",
+      "Urban: Q = 20 − P → slope −1",
+      "At the same P: |ε_R| = P/(22 − P), |ε_U| = P/(20 − P)",
+      "22 − P > 20 − P → |ε_R| smaller"
+     ],
+     "ans": "Rural consumers are more inelastic (e.g. fewer other things to do)"
+    }
+   ],
+   "next": [
+    {
+     "label": "Elasticity in a normal market",
+     "to": "sd-elast"
+    }
+   ],
+   "fig": null,
+   "figCaption": null
+  },
+  "sd": {
+   "type": "choice",
+   "title": "Supply & demand market: what are they asking?",
+   "short": "Supply & demand",
+   "help": null,
+   "options": [
+    {
+     "label": "Equilibrium price and quantity",
+     "cue": "\"What is the equilibrium price and quantity?\"",
+     "to": "sd-eq"
+    },
+    {
+     "label": "Elasticity",
+     "cue": "\"elasticity of demand / supply at the equilibrium\"",
+     "to": "sd-elast"
+    },
+    {
+     "label": "A tax",
+     "cue": "\"tax on consumers / producers\", τ = …, t = …",
+     "to": "sd-tax"
+    },
+    {
+     "label": "A subsidy",
+     "cue": "\"per-unit subsidy s = …\"",
+     "to": "sd-subsidy"
+    },
+    {
+     "label": "CS, PS, DWL after a tax/subsidy",
+     "cue": "\"how much consumer surplus do consumers lose\", \"deadweight loss\"",
+     "to": "sd-welfare"
+    },
+    {
+     "label": "Who pays the tax? (explain)",
+     "cue": "Tax on consumers vs producers, \"which consumers pay the larger share\"",
+     "to": "sd-incidence"
+    }
+   ]
+  },
+  "sd-eq": {
+   "type": "recipe",
+   "tag": "Supply & demand",
+   "title": "Market equilibrium",
+   "short": "Equilibrium",
+   "spot": [
+    "A demand and a supply curve"
+   ],
+   "goal": "P* and Q*.",
+   "steps": [
+    {
+     "t": "Make both curves the **same form**: both p = … or both Q = …",
+     "m": []
+    },
+    {
+     "t": "Set them equal, solve.",
+     "m": []
+    },
+    {
+     "t": "Put the answer back into either curve.",
+     "m": []
+    }
+   ],
+   "traps": [
+    "Direct (Q = …) vs inverse (p = …). Mixing them is the #1 mistake.",
+    "Fractions like Q = 20 − ½P: just solve; or multiply by 2 first."
+   ],
+   "examples": [
+    {
+     "src": "Regular 2025/26 · Q2 A",
+     "q": "Demand Q = 20 − ½P, supply Q = ½P − 2.",
+     "lines": [
+      "20 − ½P = ½P − 2",
+      "22 = P",
+      "Q = 20 − 11 = 9"
+     ],
+     "ans": "P* = 22, Q* = 9"
+    },
+    {
+     "src": "Regular 2024/25 · Q2 A",
+     "q": "Inverse demand p = 200 − 2Q, inverse supply p = 2Q.",
+     "lines": [
+      "200 − 2Q = 2Q → Q = 50",
+      "p = 2·50 = 100"
+     ],
+     "ans": "Q* = 50, p* = 100"
+    }
+   ],
+   "next": [
+    {
+     "label": "Elasticity at the equilibrium",
+     "to": "sd-elast"
+    },
+    {
+     "label": "Add a tax",
+     "to": "sd-tax"
+    }
+   ],
+   "fig": "l2-equilibrium.png",
+   "figCaption": null
+  },
+  "sd-elast": {
+   "type": "recipe",
+   "tag": "Elasticity",
+   "title": "Elasticity at a point",
+   "short": "Elasticity",
+   "spot": [
+    "\"elasticity of demand/supply at the equilibrium\"",
+    "a point (P, Q) on a curve"
+   ],
+   "goal": "ε = (ΔQ/ΔP) · (P/Q).",
+   "steps": [
+    {
+     "t": "Write the curve as Q = … and read ΔQ/ΔP (the number in front of P).",
+     "m": [
+      "p = 200 − 2Q → Q = 100 − ½p → ΔQ/ΔP = −½"
+     ]
+    },
+    {
+     "t": "Multiply by P/Q at the point.",
+     "m": [
+      "ε = (ΔQ/ΔP) · P / Q"
+     ]
+    },
+    {
+     "t": "Name it: |ε| > 1 elastic, |ε| < 1 inelastic, |ε| = 1 unit elastic.",
+     "m": []
+    }
+   ],
+   "traps": [
+    "If you use the slope of p = … (ΔP/ΔQ) you get it upside down. Flip first.",
+    "Smaller |ε| = more inelastic."
+   ],
+   "examples": [
+    {
+     "src": "Regular 2024/25 · Q2 A",
+     "q": "p = 200 − 2Q (demand), p = 2Q (supply), equilibrium Q = 50, p = 100.",
+     "lines": [
+      "Demand: ΔQ/ΔP = −½ → ε_D = −½ · 100/50 = −1",
+      "Supply: Q = p/2 → ΔQ/ΔP = ½ → ε_S = ½ · 100/50 = 1"
+     ],
+     "ans": "ε_D = −1 (unit elastic), ε_S = 1"
+    }
+   ],
+   "next": [
+    {
+     "label": "Which market is more inelastic?",
+     "to": "mono-elast"
+    }
+   ],
+   "fig": null,
+   "figCaption": null
+  },
+  "sd-tax": {
+   "type": "recipe",
+   "tag": "Taxes",
+   "title": "A per-unit tax",
+   "short": "Tax",
+   "spot": [
+    "\"tax τ = …\" / \"t = …\" on consumers or producers"
+   ],
+   "goal": "New Q, price buyers pay (p_b), price sellers keep (p_s).",
+   "steps": [
+    {
+     "t": "The trick: **p_b = p_s + t**. Who is taxed doesn't matter for the answer.",
+     "m": []
+    },
+    {
+     "t": "Demand uses p_b, supply uses p_s. Put p_b = p_s + t into demand, set = supply.",
+     "m": [
+      "demand(p_s + t) = supply(p_s)"
+     ]
+    },
+    {
+     "t": "Solve for p_s. Then p_b = p_s + t. Then Q.",
+     "m": []
+    },
+    {
+     "t": "Tax revenue = t · Q.",
+     "m": []
+    }
+   ],
+   "traps": [
+    "Don't shift both curves. Use the one equation p_b = p_s + t.",
+    "Check: the two prices must differ by exactly t."
+   ],
+   "examples": [
+    {
+     "src": "Regular 2025/26 · Q2 B",
+     "q": "Demand Q = 20 − ½P, supply Q = ½P − 2, tax τ = 8 on consumers.",
+     "lines": [
+      "20 − ½(p_s + 8) = ½p_s − 2",
+      "20 − ½p_s − 4 = ½p_s − 2",
+      "18 = p_s",
+      "p_b = 18 + 8 = 26, Q = ½·18 − 2 = 7"
+     ],
+     "ans": "Q = 7, consumers pay 26, producers keep 18"
+    },
+    {
+     "src": "Lecture 3 example",
+     "q": "Q_D = 23 − p_b, Q_S = −1 + p_s/2, t = 3.",
+     "lines": [
+      "23 − (p_s + 3) = −1 + p_s/2",
+      "21 = 1.5p_s → p_s = 14",
+      "p_b = 17, Q = 6",
+      "Revenue = 3·6 = 18"
+     ],
+     "ans": "p_s = 14, p_b = 17, Q = 6"
+    }
+   ],
+   "next": [
+    {
+     "label": "CS lost and DWL",
+     "to": "sd-welfare"
+    },
+    {
+     "label": "Who pays the tax?",
+     "to": "sd-incidence"
+    }
+   ],
+   "fig": "l3-tax-equivalence.png",
+   "figCaption": "Taxing firms or consumers gives the same result."
+  },
+  "sd-subsidy": {
+   "type": "recipe",
+   "tag": "Subsidies",
+   "title": "A per-unit subsidy",
+   "short": "Subsidy",
+   "spot": [
+    "\"per-unit subsidy s = …\""
+   ],
+   "goal": "New Q, price consumers pay, price producers pocket, cost to government.",
+   "steps": [
+    {
+     "t": "The trick: **p_s = p_b + s** (sellers get more than buyers pay).",
+     "m": []
+    },
+    {
+     "t": "Put it in, set demand = supply, solve.",
+     "m": [
+      "inverse curves: demand(Q) = supply(Q) − s"
+     ]
+    },
+    {
+     "t": "Government cost = s · Q.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Regular 2024/25 · Q2 B",
+     "q": "p = 200 − 2Q (demand), p = 2Q (supply), s = 60.",
+     "lines": [
+      "200 − 2Q = 2Q − 60 → 260 = 4Q → Q = 65",
+      "consumers pay 200 − 130 = 70, producers get 70 + 60 = 130",
+      "cost = 60 · 65 = 3900"
+     ],
+     "ans": "Q = 65, pay 70, pocket 130, cost 3900"
+    }
+   ],
+   "next": [
+    {
+     "label": "Optimal (Pigouvian) subsidy",
+     "to": "ext-pos"
+    }
+   ],
+   "fig": null,
+   "figCaption": null
+  },
+  "sd-welfare": {
+   "type": "recipe",
+   "tag": "Taxes",
+   "title": "CS lost and deadweight loss from a tax",
+   "short": "Tax CS & DWL",
+   "spot": [
+    "\"how much consumer surplus do consumers lose\"",
+    "\"deadweight loss\""
+   ],
+   "goal": "CS before − CS after, and the DWL triangle.",
+   "steps": [
+    {
+     "t": "Find the top of demand (price where Q = 0).",
+     "m": []
+    },
+    {
+     "t": "CS = ½ · (top − price) · Q. Do it before and after the tax.",
+     "m": [
+      "CS lost = CS before − CS after"
+     ]
+    },
+    {
+     "t": "DWL = ½ · t · (Q before − Q after).",
+     "m": []
+    }
+   ],
+   "traps": [
+    "After the tax, use the price **buyers pay** (p_b) for CS.",
+    "More elastic demand → Q falls more → **bigger** DWL."
+   ],
+   "examples": [
+    {
+     "src": "Regular 2025/26 · Q2 C",
+     "q": "Demand Q = 20 − ½P (top = 40). Before: P = 22, Q = 9. After τ = 8: p_b = 26, Q = 7.",
+     "lines": [
+      "CS before = ½·(40 − 22)·9 = 81",
+      "CS after = ½·(40 − 26)·7 = 49",
+      "CS lost = 32",
+      "DWL = ½·8·(9 − 7) = 8"
+     ],
+     "ans": "CS lost = 32, DWL = 8. More elastic consumers → bigger DWL"
+    }
+   ],
+   "next": [],
+   "fig": "l8-deadweight.png",
+   "figCaption": null
+  },
+  "sd-incidence": {
+   "type": "recipe",
+   "tag": "Taxes",
+   "title": "Who really pays a tax? (explain)",
+   "short": "Tax incidence",
+   "spot": [
+    "Same market, tax on consumers in one country and on producers in another",
+    "\"which consumers pay the larger share\""
+   ],
+   "goal": "An explanation, not a number.",
+   "steps": [
+    {
+     "t": "Under perfect competition: **it doesn't matter who is legally taxed**. Same prices, same Q.",
+     "m": []
+    },
+    {
+     "t": "List the assumptions: many buyers & sellers (price takers), same good, full information, no transaction costs, free entry/exit.",
+     "m": []
+    },
+    {
+     "t": "Who pays more: the **more inelastic** side (it can't escape).",
+     "m": [
+      "consumer share = ε_S / (ε_S + |ε_D|)"
+     ]
+    },
+    {
+     "t": "To break the equivalence: relax an assumption, e.g. consumers don't notice a tax hidden in the price (not full information / salience), or there are transaction costs.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [],
+   "next": [],
+   "fig": "l3-tax-incidence-ped.png",
+   "figCaption": null
+  },
+  "ext": {
+   "type": "choice",
+   "title": "Externalities: what kind?",
+   "short": "Externalities",
+   "help": null,
+   "options": [
+    {
+     "label": "Negative externality with a number (MC_E = …)",
+     "cue": "pollution, sugar, damage per unit",
+     "to": "ext-neg"
+    },
+    {
+     "label": "Positive externality with a number (MB_E = …)",
+     "cue": "vaccines, education, benefit to others",
+     "to": "ext-pos"
+    },
+    {
+     "label": "Two people, private agreement (Coase)",
+     "cue": "\"Greg smokes at the window\", \"gains from trade\", \"private agreement\"",
+     "to": "ext-coase"
+    },
+    {
+     "label": "Permits / quotas",
+     "cue": "\"laundry permits\", \"how many permits\", \"allocation\"",
+     "to": "ext-permits"
+    },
+    {
+     "label": "Explain in words (no numbers)",
+     "cue": "\"effect of a negative externality on price and quantity\", \"tools the government could use\"",
+     "to": "ext-words"
+    }
+   ]
+  },
+  "ext-neg": {
+   "type": "recipe",
+   "tag": "Externalities",
+   "title": "Negative externality: social optimum & Pigouvian tax",
+   "short": "Negative externality",
+   "spot": [
+    "MC_E = … (damage per unit)",
+    "\"tax to correct the externality\""
+   ],
+   "goal": "Social optimum Q and the right tax.",
+   "steps": [
+    {
+     "t": "Social cost = private supply + MC_E. (Or: demand − MC_E if buyers cause it.)",
+     "m": [
+      "p = MC + MC_E"
+     ]
+    },
+    {
+     "t": "Social optimum: demand = social cost → Q_social.",
+     "m": []
+    },
+    {
+     "t": "Optimal tax t = MC_E. It gives exactly Q_social.",
+     "m": []
+    },
+    {
+     "t": "If they compare with a monopoly: solve MR = MC and compare Q.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Regular 2024/25 · Q2 D",
+     "q": "Sugary drinks: p = 1200 − 4Q, supply p = 2Q, MC_E = 480. Tax τ = 480 vs turning it into a monopoly. Which gives less output?",
+     "lines": [
+      "Tax: (1200 − 4Q) − 480 = 2Q → 720 = 6Q → Q = 120",
+      "Monopoly: MR = 1200 − 8Q = 2Q → Q = 120"
+     ],
+     "ans": "Both give Q = 120 — the same"
+    }
+   ],
+   "next": [
+    {
+     "label": "Positive externality",
+     "to": "ext-pos"
+    }
+   ],
+   "fig": null,
+   "figCaption": null
+  },
+  "ext-pos": {
+   "type": "recipe",
+   "tag": "Externalities",
+   "title": "Positive externality: optimal subsidy",
+   "short": "Positive externality",
+   "spot": [
+    "MB_E = … (benefit to others per unit)",
+    "\"if citizens internalized\", \"optimal subsidy\""
+   ],
+   "goal": "Social optimum Q, and whether a given subsidy was too high/low.",
+   "steps": [
+    {
+     "t": "Social demand = private demand + MB_E.",
+     "m": [
+      "p = (demand) + MB_E"
+     ]
+    },
+    {
+     "t": "Set = supply → Q_social.",
+     "m": []
+    },
+    {
+     "t": "Optimal subsidy s = MB_E. Compare with the subsidy they used: bigger Q than Q_social → too high.",
+     "m": []
+    },
+    {
+     "t": "Spending difference = (old s · old Q) − (MB_E · Q_social).",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Regular 2024/25 · Q2 C",
+     "q": "p = 200 − 2Q, supply p = 2Q, MB_E = 40. Earlier subsidy s = 60 gave Q = 65.",
+     "lines": [
+      "240 − 2Q = 2Q → Q = 60, price = 120",
+      "65 > 60 → s = 60 was too high; optimal s = 40",
+      "Spending: 60·65 = 3900 vs 40·60 = 2400 → 1500 less"
+     ],
+     "ans": "Q* = 60, p = 120; subsidy too high; would spend 1500 less"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "ext-coase": {
+   "type": "recipe",
+   "tag": "Externalities",
+   "title": "Coase: two people can make a deal",
+   "short": "Coase bargaining",
+   "spot": [
+    "Two people, a payoff table for doing / not doing something",
+    "\"gains from trade\", \"private agreement\", \"no transaction costs\""
+   ],
+   "goal": "The socially best action, what happens without a deal, and the deal.",
+   "steps": [
+    {
+     "t": "Social best = the action with the **highest total** payoff (add both).",
+     "m": []
+    },
+    {
+     "t": "Without a deal: the person with the right does what's best **for them**.",
+     "m": []
+    },
+    {
+     "t": "Gains from trade = how much the other side gains − how much the actor loses. If positive → a deal exists.",
+     "m": []
+    },
+    {
+     "t": "Deal: pay them **between** their loss and your gain. With no transaction costs you reach the social best (Coase).",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Retake 2024/25 · Q3 D–E",
+     "q": "| | Greg | You |\n|---|---|---|\n| Greg smokes | 14 | 1 |\n| Greg doesn't | 8 | 10 |",
+     "lines": [
+      "Total: smoke 15, not smoke 18 → not smoking is socially best",
+      "Alone, Greg smokes (14 > 8)",
+      "Greg loses 6 by stopping, you gain 9 → pay him between 6 and 9"
+     ],
+     "ans": "Pay Greg 6–9 to smoke downstairs → both better off, social optimum reached"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "ext-permits": {
+   "type": "recipe",
+   "tag": "Externalities",
+   "title": "Permits and how to hand them out",
+   "short": "Permits",
+   "spot": [
+    "\"permits\", \"how many permits to issue\", \"allocation\""
+   ],
+   "goal": "An explanation: total amount, who gets them, why trading helps.",
+   "steps": [
+    {
+     "t": "Total permits = the target (e.g. the water limit ÷ water per cycle).",
+     "m": []
+    },
+    {
+     "t": "A rule to hand them out: e.g. per person in the unit, or past use.",
+     "m": []
+    },
+    {
+     "t": "A fixed handout is usually **not** cheapest: people value the last cycle differently.",
+     "m": []
+    },
+    {
+     "t": "Fix: let people **trade** permits. Those who value them most buy them → same total, lower total cost.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "ext-words": {
+   "type": "recipe",
+   "tag": "Externalities",
+   "title": "Explain an externality in words",
+   "short": "Externality in words",
+   "spot": [
+    "\"Using your intuition, explain…\" about pollution / flights / smoke"
+   ],
+   "goal": "3 short points.",
+   "steps": [
+    {
+     "t": "Effect: negative externality → market Q **too high**, price **too low** vs. the social optimum. (Positive → Q too low.)",
+     "m": []
+    },
+    {
+     "t": "Tools: tax (Pigouvian), quota/cap, tradable permits, regulation, information campaigns.",
+     "m": []
+    },
+    {
+     "t": "Trade-off: cutting Q removes the external damage, but also removes some consumer + producer surplus. Act only while the damage avoided is bigger.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "game": {
+   "type": "choice",
+   "title": "Game theory: what are they asking?",
+   "short": "Game theory",
+   "help": null,
+   "options": [
+    {
+     "label": "Pure-strategy Nash equilibria",
+     "cue": "\"Are there any Nash equilibria in pure strategies?\"",
+     "to": "g-pure"
+    },
+    {
+     "label": "Dominated strategies / iterated elimination",
+     "cue": "\"strictly dominated\", \"iterated elimination\"",
+     "to": "g-ide"
+    },
+    {
+     "label": "Mixed-strategy equilibrium",
+     "cue": "\"Find the mixed strategy Nash equilibrium\", penalty kicks",
+     "to": "g-mixed"
+    },
+    {
+     "label": "Best response to a given mix",
+     "cue": "\"Camilla plays 50-50 and Ralf knows\"",
+     "to": "g-br"
+    },
+    {
+     "label": "Change the payoffs (surplus, transfers, promises)",
+     "cue": "\"payoff equal to the total surplus\", \"commit to transfer\"",
+     "to": "g-change"
+    }
+   ]
+  },
+  "g-pure": {
+   "type": "recipe",
+   "tag": "Game theory",
+   "title": "Pure-strategy Nash equilibria",
+   "short": "Pure NE",
+   "spot": [
+    "A payoff matrix",
+    "\"Nash equilibria in pure strategies\""
+   ],
+   "goal": "Every cell where nobody wants to switch.",
+   "steps": [
+    {
+     "t": "Row player: in each **column**, underline the biggest **first** number.",
+     "m": []
+    },
+    {
+     "t": "Column player: in each **row**, underline the biggest **second** number.",
+     "m": []
+    },
+    {
+     "t": "A cell with **both** numbers underlined = Nash equilibrium. Ties: underline both.",
+     "m": []
+    },
+    {
+     "t": "None found? Say \"no pure NE\" and go to mixed.",
+     "m": []
+    }
+   ],
+   "traps": [
+    "First number = row player, second = column player. Check the question says so.",
+    "There can be 0, 1 or several."
+   ],
+   "examples": [
+    {
+     "src": "Retake 2025/26 · Q3 A",
+     "q": "Ron (rows) vs Chris (columns):\n\n| | Left | Right |\n|---|---|---|\n| Up | 9, 9 | 0, 7 |\n| Down | 7, 0 | 8, 8 |",
+     "lines": [
+      "Ron: Left → Up (9 > 7), Right → Down (8 > 0)",
+      "Chris: Up → Left (9 > 7), Down → Right (8 > 0)"
+     ],
+     "ans": "(Up, Left) and (Down, Right)"
+    },
+    {
+     "src": "Regular 2025/26 · Q3 A",
+     "q": "Rita (rows) vs Carl (columns):\n\n| | A | B | C | D |\n|---|---|---|---|---|\n| X | 2, 2 | 2, 4 | 3, 4 | 1, 2 |\n| Y | 0, 2 | 3, 4 | 2, 4 | 2, 0 |\n| Z | 4, 1 | 0, 5 | 0, 2 | 2, 0 |\n| Q | 1, 5 | 1, 4 | 0, 0 | 4, 2 |",
+     "lines": [
+      "Rita's best per column: A → Z, B → Y, C → X, D → Q",
+      "Carl's best per row: X → B, C · Y → B, C · Z → B · Q → A",
+      "Both underlined: (Y, B) and (X, C)"
+     ],
+     "ans": "(Y, B) and (X, C), both pay (3, 4)"
+    },
+    {
+     "src": "Retake 2024/25 · Q3 A",
+     "q": "Ralf (rows) vs Camilla (columns):\n\n| | Left | Right |\n|---|---|---|\n| Up | 4, 1 | 2, 4 |\n| Down | 2, 4 | 3, 2 |",
+     "lines": [
+      "Ralf: Left → Up, Right → Down",
+      "Camilla: Up → Right, Down → Left",
+      "No cell has both"
+     ],
+     "ans": "No pure NE → go to mixed"
+    }
+   ],
+   "next": [
+    {
+     "label": "Mixed equilibrium",
+     "to": "g-mixed"
+    },
+    {
+     "label": "Iterated elimination",
+     "to": "g-ide"
+    }
+   ],
+   "fig": null,
+   "figCaption": null
+  },
+  "g-ide": {
+   "type": "recipe",
+   "tag": "Game theory",
+   "title": "Dominated strategies & iterated elimination",
+   "short": "Iterated elimination",
+   "spot": [
+    "\"strictly dominated\"",
+    "\"iterated elimination of dominated strategies\""
+   ],
+   "goal": "The actions that survive.",
+   "steps": [
+    {
+     "t": "A strategy is **strictly dominated** if another one is **better in every** column (or row). Remove it.",
+     "m": []
+    },
+    {
+     "t": "Look at the smaller matrix. Something new may now be dominated. Remove it.",
+     "m": []
+    },
+    {
+     "t": "Repeat until nothing is dominated. What's left is the answer.",
+     "m": []
+    }
+   ],
+   "traps": [
+    "\"Strictly\" = better in **every** case. Equal in one case = not strict.",
+    "Check the row player's payoffs with the first number, the column player's with the second."
+   ],
+   "examples": [
+    {
+     "src": "Regular 2025/26 · Q3 B",
+     "q": "Rita (rows) vs Carl (columns):\n\n| | A | B | C | D |\n|---|---|---|---|---|\n| X | 2, 2 | 2, 4 | 3, 4 | 1, 2 |\n| Y | 0, 2 | 3, 4 | 2, 4 | 2, 0 |\n| Z | 4, 1 | 0, 5 | 0, 2 | 2, 0 |\n| Q | 1, 5 | 1, 4 | 0, 0 | 4, 2 |",
+     "lines": [
+      "Carl: D (2,0,0,2) < B (4,4,5,4) everywhere → remove D",
+      "Rita: Q (1,1,0) < X (2,2,3) → remove Q",
+      "Carl: A (2,2,1) < B (4,4,5) → remove A",
+      "Rita: Z (0,0) < X (2,3) → remove Z",
+      "Left: Rita X, Y · Carl B, C. Nothing more is strictly dominated"
+     ],
+     "ans": "{X, Y} for Rita and {B, C} for Carl"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "g-mixed": {
+   "type": "recipe",
+   "tag": "Game theory",
+   "title": "Mixed-strategy Nash equilibrium",
+   "short": "Mixed NE",
+   "spot": [
+    "\"mixed strategy Nash equilibrium\"",
+    "No pure NE, or penalty-kick style questions"
+   ],
+   "goal": "The probability each player puts on each action.",
+   "steps": [
+    {
+     "t": "Let the column player play Left with q. Make the **row player indifferent**: his payoff from Up = from Down.",
+     "m": [
+      "Up: q·a + (1 − q)·b = Down: q·c + (1 − q)·d → solve q"
+     ]
+    },
+    {
+     "t": "Let the row player play Up with p. Make the **column player indifferent**.",
+     "m": [
+      "Left = Right → solve p"
+     ]
+    },
+    {
+     "t": "Answer: row plays Up with p, column plays Left with q.",
+     "m": []
+    }
+   ],
+   "traps": [
+    "Each player's mix is set by the **other** player's payoffs. That feels backwards — it's right.",
+    "Penalty kicks: if the kicker likes scoring left more, the keeper must jump left **more** often to keep him indifferent."
+   ],
+   "examples": [
+    {
+     "src": "Retake 2024/25 · Q3 B",
+     "q": "Ralf (rows) vs Camilla (columns):\n\n| | Left | Right |\n|---|---|---|\n| Up | 4, 1 | 2, 4 |\n| Down | 2, 4 | 3, 2 |",
+     "lines": [
+      "Camilla plays Left with q: Ralf Up = 4q + 2(1 − q), Down = 2q + 3(1 − q)",
+      "2 + 2q = 3 − q → q = 1/3",
+      "Ralf plays Up with p: Camilla Left = p + 4(1 − p), Right = 4p + 2(1 − p)",
+      "4 − 3p = 2 + 2p → p = 2/5"
+     ],
+     "ans": "Ralf: Up 2/5, Down 3/5 · Camilla: Left 1/3, Right 2/3"
+    },
+    {
+     "src": "Retake 2025/26 · Q3 B",
+     "q": "Ron (rows) vs Chris (columns):\n\n| | Left | Right |\n|---|---|---|\n| Up | 9, 9 | 0, 7 |\n| Down | 7, 0 | 8, 8 |",
+     "lines": [
+      "Ron indifferent: 9q = 7q + 8(1 − q) → 9q = 8 − q → q = 0.8",
+      "Chris indifferent: 9p = 7p + 8(1 − p) → p = 0.8"
+     ],
+     "ans": "Up 0.8, Left 0.8"
+    }
+   ],
+   "next": [
+    {
+     "label": "Best response to a given mix",
+     "to": "g-br"
+    }
+   ],
+   "fig": null,
+   "figCaption": null
+  },
+  "g-br": {
+   "type": "recipe",
+   "tag": "Game theory",
+   "title": "Best response to a known mix",
+   "short": "Best response to a mix",
+   "spot": [
+    "\"If X plays 50-50 and Y knows it…\""
+   ],
+   "goal": "Which action is best, and why it isn't an equilibrium.",
+   "steps": [
+    {
+     "t": "Expected payoff of each action = probability · payoff, summed.",
+     "m": []
+    },
+    {
+     "t": "Pick the bigger one.",
+     "m": []
+    },
+    {
+     "t": "Not an equilibrium: the other player would then switch to beat that action — so 50-50 isn't stable unless it makes the opponent indifferent.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Retake 2024/25 · Q3 C",
+     "q": "Camilla plays Left/Right 50-50 and Ralf knows it.\n\n| | Left | Right |\n|---|---|---|\n| Up | 4, 1 | 2, 4 |\n| Down | 2, 4 | 3, 2 |",
+     "lines": [
+      "Up: 0.5·4 + 0.5·2 = 3",
+      "Down: 0.5·2 + 0.5·3 = 2.5",
+      "Ralf plays Up",
+      "Then Camilla prefers Right (4 > 1) → she'd leave 50-50"
+     ],
+     "ans": "Up. Not an equilibrium: Camilla would switch to Right"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "g-change": {
+   "type": "recipe",
+   "tag": "Game theory",
+   "title": "Changing the payoffs: surplus, transfers, promises",
+   "short": "Change the game",
+   "spot": [
+    "\"payoff equal to the total surplus\"",
+    "\"commit to transfer\", \"promise\""
+   ],
+   "goal": "Write the new matrix, find the new NE.",
+   "steps": [
+    {
+     "t": "Build the new matrix cell by cell (e.g. each payoff = sum of both, or add/subtract the transfer).",
+     "m": []
+    },
+    {
+     "t": "Find the NE again with underlining.",
+     "m": []
+    },
+    {
+     "t": "\"Only NE?\" → check that no other cell is also an NE.",
+     "m": []
+    },
+    {
+     "t": "Transfers: pay the other just a bit more than their best alternative to make your favourite cell their best reply.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Regular 2024/25 · Q3 B–C",
+     "q": "Robin/Cecilia. Surplus: HH 100, HL 25, LH 25, LL 40, (Out,H) 200, (Out,L) 20.",
+     "lines": [
+      "New NE: (Out, High) = 200 and (Low, Low) = 40 → two NE, so the plan fails",
+      "Cecilia promises Robin 51 if he stays out → Out beats High (50) for Robin → unique NE (Out, High)"
+     ],
+     "ans": "Government fails (2 NE). Cecilia's transfer of ~51 makes (Out, High) the only NE"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "disc": {
+   "type": "choice",
+   "title": "Experiments & explain-in-words questions",
+   "short": "Explain in words",
+   "help": null,
+   "options": [
+    {
+     "label": "How to write any \"explain\" answer",
+     "cue": "\"use your economic intuition\", \"motivate your answer\"",
+     "to": "d-howto"
+    },
+    {
+     "label": "Ultimatum game",
+     "cue": "proposer / receiver split 100 dkk",
+     "to": "d-ultimatum"
+    },
+    {
+     "label": "Public goods game",
+     "cue": "contribute to a group pot, contributions fall over rounds",
+     "to": "d-public"
+    },
+    {
+     "label": "Trading pit / market experiment",
+     "cue": "buyers & sellers with max/min willingness, predicted price",
+     "to": "d-pit"
+    },
+    {
+     "label": "Elasticity intuition (policy, habits)",
+     "cue": "\"which parent faces a higher cost\", \"sin taxes\"",
+     "to": "d-elast"
+    },
+    {
+     "label": "Pros & cons (location, policy)",
+     "cue": "\"arguments in favor and against\"",
+     "to": "d-proscons"
+    }
+   ]
+  },
+  "d-howto": {
+   "type": "recipe",
+   "tag": "Explain in words",
+   "title": "How to write an \"explain\" answer",
+   "short": "Explain answers",
+   "spot": [
+    "\"use your economic intuition\", \"explain why or why not\", \"motivate\""
+   ],
+   "goal": "3–5 short sentences with one concept named.",
+   "steps": [
+    {
+     "t": "**Answer first** in one line (yes/no, bigger/smaller).",
+     "m": []
+    },
+    {
+     "t": "**Name the concept** (elasticity, externality, Nash equilibrium, social preferences, MR = MC…).",
+     "m": []
+    },
+    {
+     "t": "**Mechanism**: \"because … so …\".",
+     "m": []
+    },
+    {
+     "t": "**Example or number** from the question if there is one.",
+     "m": []
+    },
+    {
+     "t": "If asked \"what assumptions\": say what must be true for your story (e.g. people care about fairness).",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "d-ultimatum": {
+   "type": "recipe",
+   "tag": "Explain in words",
+   "title": "Ultimatum game",
+   "short": "Ultimatum game",
+   "spot": [
+    "proposer offers a split, receiver accepts or rejects (both get 0)"
+   ],
+   "goal": "Theory vs what people actually do, and how a twist changes it.",
+   "steps": [
+    {
+     "t": "**Theory (selfish)**: receiver accepts anything > 0 → proposer offers the smallest amount (1).",
+     "m": []
+    },
+    {
+     "t": "**Data**: offers around 40–50%, low offers often rejected. Explained by **social preferences**: fairness, inequity aversion, reciprocity (punishing unfair offers).",
+     "m": []
+    },
+    {
+     "t": "**Twist: computer sometimes offers 0** → a 0 may not be the proposer's fault → receivers punish less → proposers can offer less.",
+     "m": []
+    },
+    {
+     "t": "**Twist: receiver can send a message** → cheap talk, NE unchanged; in practice proposers may offer more (fear of blame, guilt).",
+     "m": []
+    },
+    {
+     "t": "**Twist: roles by ability test** → proposers feel they **earned** it (entitlement) → lower offers, and receivers accept more. NE unchanged.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "d-public": {
+   "type": "recipe",
+   "tag": "Explain in words",
+   "title": "Public goods game",
+   "short": "Public goods game",
+   "spot": [
+    "contribute to a group pot that is multiplied and shared",
+    "contributions fall over rounds"
+   ],
+   "goal": "Why contributions fall and how to raise them.",
+   "steps": [
+    {
+     "t": "Theory: each euro you give returns less than a euro to you → **free-ride**, contribute 0 (NE).",
+     "m": []
+    },
+    {
+     "t": "Data: people start around half, then fall — conditional cooperators get disappointed by free-riders.",
+     "m": []
+    },
+    {
+     "t": "Fixes + counterarguments:",
+     "m": [
+      "• **Punishment** → but it's costly and can cause revenge",
+      "• **Communication / pledges** → but talk is cheap",
+      "• **Smaller groups / repeated with same people** → but last round still collapses"
+     ]
+    }
+   ],
+   "traps": [],
+   "examples": [],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "d-pit": {
+   "type": "recipe",
+   "tag": "Explain in words",
+   "title": "Trading pit game (market experiment)",
+   "short": "Trading pit",
+   "spot": [
+    "buyers & sellers with private max/min prices, predicted equilibrium price"
+   ],
+   "goal": "Explain the result, or a rule change.",
+   "steps": [
+    {
+     "t": "Prediction: price and Q where demand = supply. Real trades usually end near it.",
+     "m": []
+    },
+    {
+     "t": "Add a negative externality → want fewer trades: e.g. charge buyers a fee per unit.",
+     "m": []
+    },
+    {
+     "t": "Who reacts: the **marginal** buyers (max willingness just above the price) drop out first. High-value buyers still trade.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "d-elast": {
+   "type": "recipe",
+   "tag": "Explain in words",
+   "title": "Elasticity intuition questions",
+   "short": "Elasticity intuition",
+   "spot": [
+    "\"using the concept of the elasticity of demand\"",
+    "habits, addiction, policy"
+   ],
+   "goal": "Say which side is more/less elastic and why it matters.",
+   "steps": [
+    {
+     "t": "More substitutes / less habit → **more elastic** → easy to reduce use.",
+     "m": []
+    },
+    {
+     "t": "Habit / addiction / few alternatives → **inelastic** → reducing use is costly (lots of conflict for a small drop).",
+     "m": []
+    },
+    {
+     "t": "Policy: build alternatives early, keep demand elastic (rules, other activities) so later limits are cheap.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "d-proscons": {
+   "type": "recipe",
+   "tag": "Explain in words",
+   "title": "Pros & cons questions",
+   "short": "Pros & cons",
+   "spot": [
+    "\"provide at least two in favor and two against\""
+   ],
+   "goal": "Two economic arguments each way.",
+   "steps": [
+    {
+     "t": "Use course words: demand / market size, costs (rent, wages), competition, market power, agglomeration (suppliers, workers, reputation).",
+     "m": []
+    },
+    {
+     "t": "One line each: argument → why it raises/lowers profit.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Regular 2024/25 · Q3 E",
+     "q": "Open a restaurant in Copenhagen or a smaller city?",
+     "lines": [
+      "For: bigger demand (more people, tourists)",
+      "For: agglomeration (workers, suppliers, reputation)",
+      "Against: higher rent & wages",
+      "Against: more competition → less market power"
+     ],
+     "ans": null
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "edge": {
+   "type": "recipe",
+   "tag": "New question type",
+   "title": "None of these fit — how to attack it",
+   "short": "New type",
+   "spot": [
+    "A question you haven't seen before"
+   ],
+   "goal": "Turn it into one you know.",
+   "steps": [
+    {
+     "t": "List what you're **given**: a utility? a TC? a demand? a matrix? Each one points to a topic above.",
+     "m": []
+    },
+    {
+     "t": "List what they **want**: a quantity, a price, a surplus, a probability, an explanation.",
+     "m": []
+    },
+    {
+     "t": "Ask: who decides? A consumer (maximise U), a price-taking firm (p = MC), a monopolist (MR = MC), players (best responses).",
+     "m": []
+    },
+    {
+     "t": "No supply curve but TC given? MC from TC **is** the supply (competition) or the cost side (monopoly).",
+     "m": []
+    },
+    {
+     "t": "Direct demand (Q = …) when you need inverse? Flip it.",
+     "m": []
+    },
+    {
+     "t": "Still stuck: draw the graph. Label curves and the point they ask about.",
+     "m": []
+    },
+    {
+     "t": "Write the method in words even if the numbers fail — that still earns points.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [],
+   "next": [
+    {
+     "label": "Back to the start",
+     "to": "start"
+    }
+   ],
+   "fig": null,
+   "figCaption": null
+  }
+ }
+}
