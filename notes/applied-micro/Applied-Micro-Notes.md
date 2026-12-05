@@ -195,11 +195,11 @@ Each: *the example* → *the concept it teaches.*
 **The red thread.** For *every* question ask the one diagnostic that trips people up: **is this a *movement ALONG* a curve (only the good's *own price* changed) or a *SHIFT of* the whole curve (something *else* changed — income, other prices, costs, tastes, tech)?** Own price → slide along. Anything else → the curve moves. Get that right and the rest is algebra.
 
 ### Key concepts / "modes" to use
-- **Demand function** `Q_D = D(p, pₛ, p_c, Y, τ)` → its 2-D **demand curve**; **inverse demand** (p as a function of q).
-- **Supply function** `Q_S = S(p, p_o)` → **supply curve**; **inverse supply**.
+- **Demand function** Q<sub>D</sub> = D(p, pₛ, p<sub>c</sub>, Y, τ) → its 2-D **demand curve**; **inverse demand** (p as a function of q).
+- **Supply function** Q<sub>S</sub> = S(p, p<sub>o</sub>) → **supply curve**; **inverse supply**.
 - **Movement along vs shift** of a curve (the core distinction); **shifters** of each curve.
 - **Substitutes / complements**; **normal / inferior** goods; **Giffen** good (the rare exception).
-- **Market equilibrium** `Q_D = Q_S` → solve for **p\*, q\***; **excess demand (shortage)** / **excess supply (surplus)**.
+- **Market equilibrium** Q<sub>D</sub> = Q<sub>S</sub> → solve for **p\*, q\***; **excess demand (shortage)** / **excess supply (surplus)**.
 - **Comparative statics** (shifts) & how the **slope** of the other curve sizes the effect.
 - **Price ceiling / floor**; **perfect competition** assumptions; **Marshall's scissors**.
 
@@ -210,23 +210,23 @@ Each: *the example* → *the concept it teaches.*
 
 ***Core:*** demand answers *"how much do buyers want at each price?"* The **law of demand:** all else equal, **lower price → higher quantity demanded** (the curve slopes **down**).
 - *In plain terms — why it slopes down:* two reasons. **① Scarcity** — you don't have infinite money, so a lower price lets you afford more. **② Diminishing marginal utility** — the *first* slice of pizza is worth a lot to you; the 30th almost nothing, so you'll only buy more if it's cheaper.
-- **The demand function** describes quantity demanded `Q_D` as a function of price **and everything else**:
+- **The demand function** describes quantity demanded Q<sub>D</sub> as a function of price **and everything else**:
 
-<div class="formula"><span class="flabel">Demand function</span>Q_D = D( p , pₛ , p_c , Y , τ )</div>
+<div class="formula"><span class="flabel">Demand function</span>Q<sub>D</sub> = D( p , pₛ , p<sub>c</sub> , Y , τ )</div>
 
-*Reads:* how much buyers want depends on the good's own price **and** a handful of other factors. — **Q_D** = quantity demanded (what we're solving for) · **D( · )** = "is a function of" · **p** = the good's **own price** · **pₛ** = price of a **substitute** · **p_c** = price of a **complement** · **Y** = consumers' **income** · **τ** = **taxes**.
+*Reads:* how much buyers want depends on the good's own price **and** a handful of other factors. — **Q<sub>D</sub>** = quantity demanded (what we're solving for) · **D( · )** = "is a function of" · **p** = the good's **own price** · **pₛ** = price of a **substitute** · **p<sub>c</sub>** = price of a **complement** · **Y** = consumers' **income** · **τ** = **taxes**.
 
-- **How the 2-D curve appears — "flush" the other variables into a constant.** A demand *curve* plots `Q_D` against **own price only**, so you **fix** everything else at set numbers; they collapse into the intercept. The book's worked reduction — start from a specific form and plug in temperature T=20°, substitute price pᵣ=2, income I=5:
+- **How the 2-D curve appears — "flush" the other variables into a constant.** A demand *curve* plots Q<sub>D</sub> against **own price only**, so you **fix** everything else at set numbers; they collapse into the intercept. The book's worked reduction — start from a specific form and plug in temperature T=20°, substitute price pᵣ=2, income I=5:
 
-<div class="formula"><span class="flabel">Collapsing to a linear demand curve</span>Q_D = 1 − p + 0.25·T + 0.75·pᵣ + 0.5·I = 1 − p + <strong>5 + 1.5 + 2.5</strong> = <strong>10 − p</strong>   (intercept a = 10 bundles all the non-price factors)</div>
+<div class="formula"><span class="flabel">Collapsing to a linear demand curve</span>Q<sub>D</sub> = 1 − p + 0.25·T + 0.75·pᵣ + 0.5·I = 1 − p + <strong>5 + 1.5 + 2.5</strong> = <strong>10 − p</strong>   (intercept a = 10 bundles all the non-price factors)</div>
 
-*Reads:* plug fixed numbers into every non-price factor and they merge into one constant. — **T** = temperature (=20) · **pᵣ** = price of raspberries (=2) · **I** = income (=5); the **coefficients** (0.25, 0.75, 0.5) say how strongly each shifts demand · adding the constant pieces (1 + 5 + 1.5 + 2.5) gives the **intercept a = 10**, so only **p** is left as a variable → **Q_D = 10 − p**.
+*Reads:* plug fixed numbers into every non-price factor and they merge into one constant. — **T** = temperature (=20) · **pᵣ** = price of raspberries (=2) · **I** = income (=5); the **coefficients** (0.25, 0.75, 0.5) say how strongly each shifts demand · adding the constant pieces (1 + 5 + 1.5 + 2.5) gives the **intercept a = 10**, so only **p** is left as a variable → **Q<sub>D</sub> = 10 − p**.
 
-<div class="formula"><span class="flabel">Linear demand & its inverse (for graphing)</span>Q_D = a − b·p   →   e.g. <strong>Q_D = 10 − p</strong>  (a = 10, b = 1).  Solve for p ⟹ <strong>inverse demand:  p = 10 − Q_D</strong>   ·  <em>(deck's version: Q_D = 20 − 2p ⟹ p = 10 − ½·Q_D)</em></div>
+<div class="formula"><span class="flabel">Linear demand & its inverse (for graphing)</span>Q<sub>D</sub> = a − b·p   →   e.g. <strong>Q<sub>D</sub> = 10 − p</strong>  (a = 10, b = 1).  Solve for p ⟹ <strong>inverse demand:  p = 10 − Q<sub>D</sub></strong>   ·  <em>(deck's version: Q<sub>D</sub> = 20 − 2p ⟹ p = 10 − ½·Q<sub>D</sub>)</em></div>
 
 *Reads:* a straight-line demand — quantity falls as price rises. — **a** = the **intercept** (quantity demanded if price were 0; it bundles income, other prices, tastes — *shift it and the whole curve moves*) · **b** = the **slope** (how many units demand drops per +1 in price) · **p** = price. The **inverse** just rearranges it to put **p** alone on the left, because graphs put price on the vertical axis.
 
-*Check:* p = 7 → Q_D = 3; p = 6 → Q_D = 4. **a** = the intercept (shift it and the whole curve moves); **b** = how many units demand falls per +1 in price.
+*Check:* p = 7 → Q<sub>D</sub> = 3; p = 6 → Q<sub>D</sub> = 4. **a** = the intercept (shift it and the whole curve moves); **b** = how many units demand falls per +1 in price.
 
 ![Textbook Fig 2.2 — a downward-sloping demand curve "Q = 10 − p": price (euros) on the vertical axis, litres of strawberries on the horizontal; at p=7, q=3; p=8, q=2](figures/l2-demand-curve.png)
 
@@ -263,7 +263,7 @@ Each: *the example* → *the concept it teaches.*
 
 *Reads:* market demand = every individual's demand added up **at each price**. — **Q(p)** = total quantity the whole market wants at price p · **q₁, q₂, …** = the quantities buyer 1, buyer 2, … each want at *that same* price · **D₁(p), D₂(p)** = each buyer's own demand function. (It's a **horizontal** sum — fix the price, add the quantities.)
 
-  *Deck example:* Mike's inverse demand p = 100 − 2q_M, Linda's p = 100 − ½q_L → invert each to q(p), then add: at each price, total q = q_M + q_L. *(Watch for a **kink** where one buyer drops out at high prices.)*
+  *Deck example:* Mike's inverse demand p = 100 − 2q<sub>M</sub>, Linda's p = 100 − ½q<sub>L</sub> → invert each to q(p), then add: at each price, total q = q<sub>M</sub> + q<sub>L</sub>. *(Watch for a **kink** where one buyer drops out at high prices.)*
 - **The T-shirt trap (don't confuse products):** seeing pricey Gucci shirts outsell cheap generics is **not** an upward-sloping demand curve — those are **different goods**. A demand curve compares a good **to itself** (Gucci cutting *its own* price sells *more*). Real upward-sloping demand = the very rare **Giffen good** (Irish-famine potatoes; poor Chinese rice households — Jensen & Miller 2008).
 
 <a id="micro2-supply"></a>
@@ -273,11 +273,11 @@ Each: *the example* → *the concept it teaches.*
 - *In plain terms — why upward:* a higher price (i) makes it worth producing more even as costs rise, and (ii) draws in higher-cost producers who couldn't profit at the low price.
 - **The supply function** (quantity supplied depends on price and input/other factors):
 
-<div class="formula"><span class="flabel">Supply function & its inverse</span>Q_S = S( p , p_o )   ·   linear example: <strong>Q_S = −2 + p</strong>  ⟹  inverse supply <strong>p = 2 + Q_S</strong></div>
+<div class="formula"><span class="flabel">Supply function & its inverse</span>Q<sub>S</sub> = S( p , p<sub>o</sub> )   ·   linear example: <strong>Q<sub>S</sub> = −2 + p</strong>  ⟹  inverse supply <strong>p = 2 + Q<sub>S</sub></strong></div>
 
-*Reads:* how much firms bring to market depends on the price they get and their costs. — **Q_S** = quantity supplied · **S( · )** = "is a function of" · **p** = the good's **price** · **p_o** = price of **inputs** (wages, materials — higher costs shift supply in). In the example the **"−2"** is the price-intercept read backwards: **price must exceed 2 before any is supplied** (at p = 2, Q_S = 0).
+*Reads:* how much firms bring to market depends on the price they get and their costs. — **Q<sub>S</sub>** = quantity supplied · **S( · )** = "is a function of" · **p** = the good's **price** · **p<sub>o</sub>** = price of **inputs** (wages, materials — higher costs shift supply in). In the example the **"−2"** is the price-intercept read backwards: **price must exceed 2 before any is supplied** (at p = 2, Q<sub>S</sub> = 0).
 
-- **Why the "−2" (a negative intercept that isn't weird):** read it in **inverse** form — **price must clear €2 before *any* is supplied** (at p = 2, Q_S = 0). *Check:* p = 3 → Q_S = 1; p = 4 → Q_S = 2.
+- **Why the "−2" (a negative intercept that isn't weird):** read it in **inverse** form — **price must clear €2 before *any* is supplied** (at p = 2, Q<sub>S</sub> = 0). *Check:* p = 3 → Q<sub>S</sub> = 1; p = 4 → Q<sub>S</sub> = 2.
 
 ![Textbook Fig 2.9 — an upward-sloping supply curve "p = 2 + Q": nothing is supplied until price exceeds €2, then quantity rises with price](figures/l2-supply-curve.png)
 
@@ -287,34 +287,34 @@ Each: *the example* → *the concept it teaches.*
 
 ![Deck figure — aggregate supply as a horizontal sum: Supply of firm A + Supply of firm B = Market Supply (A+B); at price P, market quantity = Q_A + Q_B](figures/l2-aggregate-supply.png)
 
-**How to read it (aggregate supply).** At any price **P**, read each firm's quantity off its own curve (Q_A, Q_B) and **add them across** — the market curve is the sum, so it's **flatter** (more responsive) than any single firm's.
+**How to read it (aggregate supply).** At any price **P**, read each firm's quantity off its own curve (Q<sub>A</sub>, Q<sub>B</sub>) and **add them across** — the market curve is the sum, so it's **flatter** (more responsive) than any single firm's.
 
 <a id="micro2-equilibrium"></a>
 #### ★ 2.3 Market equilibrium — solving for p\* and q\*
 
-***Core:*** equilibrium = the **one price where quantity demanded = quantity supplied** (`Q_D = Q_S`), the **market-clearing** price — no shortage, no glut, nobody wants to move. **This is the calculation to master.**
+***Core:*** equilibrium = the **one price where quantity demanded = quantity supplied** (Q<sub>D</sub> = Q<sub>S</sub>), the **market-clearing** price — no shortage, no glut, nobody wants to move. **This is the calculation to master.**
 - **The recipe (memorise these three steps):**
 
-<div class="formula"><span class="flabel">Step 1 — set demand = supply</span>Q_D = Q_S   ⟹   10 − p = −2 + p</div>
+<div class="formula"><span class="flabel">Step 1 — set demand = supply</span>Q<sub>D</sub> = Q<sub>S</sub>   ⟹   10 − p = −2 + p</div>
 
 <div class="formula"><span class="flabel">Step 2 — solve for the equilibrium price p*</span>10 + 2 = p + p   ⟹   12 = 2p   ⟹   <strong>p* = 6</strong></div>
 
-<div class="formula"><span class="flabel">Step 3 — put p* back into EITHER curve for q*</span>Q* = 10 − 6 = <strong>4</strong>   (check: Q_S = −2 + 6 = 4 ✓)   ⟹   <strong>equilibrium (p*, q*) = (6, 4)</strong></div>
+<div class="formula"><span class="flabel">Step 3 — put p* back into EITHER curve for q*</span>Q* = 10 − 6 = <strong>4</strong>   (check: Q<sub>S</sub> = −2 + 6 = 4 ✓)   ⟹   <strong>equilibrium (p*, q*) = (6, 4)</strong></div>
 
-*Reads:* find the price where the two plans agree, then the quantity that trades there. — **Q_D** = quantity demanded · **Q_S** = quantity supplied · setting **Q_D = Q_S** solves for **p\*** = the market-clearing **price**; substituting p\* back into either curve gives **q\*** = the **quantity** traded. The star (**\***) just marks "equilibrium value." (Both curves must give the *same* q\* — that's the ✓ check.)
+*Reads:* find the price where the two plans agree, then the quantity that trades there. — **Q<sub>D</sub>** = quantity demanded · **Q<sub>S</sub>** = quantity supplied · setting **Q<sub>D</sub> = Q<sub>S</sub>** solves for **p\*** = the market-clearing **price**; substituting p\* back into either curve gives **q\*** = the **quantity** traded. The star (**\***) just marks "equilibrium value." (Both curves must give the *same* q\* — that's the ✓ check.)
 
 ![Textbook Fig 2.11 — market equilibrium: the downward demand curve and upward supply curve cross at p\*=6, q\*=4](figures/l2-equilibrium.png)
 
 **How to read it (equilibrium).** The **crossing point** is the only place the two plans agree — buyers want exactly what sellers offer (4 litres at €6). Everywhere else, one side is frustrated and price gets pushed toward the cross.
 - **Off-equilibrium: excess demand & excess supply** (this is also *exactly* how you handle price controls below):
 
-<div class="formula"><span class="flabel">Excess demand (SHORTAGE) — price below p*</span>at p = 4:  Q_D = 10−4 = <strong>6</strong>,  Q_S = −2+4 = <strong>2</strong>  ⟹  shortage = Q_D − Q_S = <strong>4</strong>  → upward pressure on price</div>
+<div class="formula"><span class="flabel">Excess demand (SHORTAGE) — price below p*</span>at p = 4:  Q<sub>D</sub> = 10−4 = <strong>6</strong>,  Q<sub>S</sub> = −2+4 = <strong>2</strong>  ⟹  shortage = Q<sub>D</sub> − Q<sub>S</sub> = <strong>4</strong>  → upward pressure on price</div>
 
-*Reads:* below equilibrium, buyers want more than sellers will supply. — plug the low price (**p = 4**) into **both** curves → **Q_D = 6** wanted, **Q_S = 2** offered; the gap **Q_D − Q_S = 4** is the **shortage**, which pushes the price **up** toward p\*.
+*Reads:* below equilibrium, buyers want more than sellers will supply. — plug the low price (**p = 4**) into **both** curves → **Q<sub>D</sub> = 6** wanted, **Q<sub>S</sub> = 2** offered; the gap **Q<sub>D</sub> − Q<sub>S</sub> = 4** is the **shortage**, which pushes the price **up** toward p\*.
 
-<div class="formula"><span class="flabel">Excess supply (SURPLUS) — price above p*</span>at p = 8:  Q_D = 10−8 = <strong>2</strong>,  Q_S = −2+8 = <strong>6</strong>  ⟹  surplus = Q_S − Q_D = <strong>4</strong>  → downward pressure on price</div>
+<div class="formula"><span class="flabel">Excess supply (SURPLUS) — price above p*</span>at p = 8:  Q<sub>D</sub> = 10−8 = <strong>2</strong>,  Q<sub>S</sub> = −2+8 = <strong>6</strong>  ⟹  surplus = Q<sub>S</sub> − Q<sub>D</sub> = <strong>4</strong>  → downward pressure on price</div>
 
-*Reads:* above equilibrium, sellers offer more than buyers want. — plug the high price (**p = 8**) into **both** curves → **Q_S = 6** offered, **Q_D = 2** wanted; the gap **Q_S − Q_D = 4** is the **surplus**, which pushes the price **down** toward p\*.
+*Reads:* above equilibrium, sellers offer more than buyers want. — plug the high price (**p = 8**) into **both** curves → **Q<sub>S</sub> = 6** offered, **Q<sub>D</sub> = 2** wanted; the gap **Q<sub>S</sub> − Q<sub>D</sub> = 4** is the **surplus**, which pushes the price **down** toward p\*.
 
 ![Textbook Fig 2.12 — a price below equilibrium (p=4): quantity demanded (6) exceeds quantity supplied (2), an excess demand of 4, creating upward pressure on price](figures/l2-excess-demand.png)
 
@@ -345,8 +345,8 @@ Each: *the example* → *the concept it teaches.*
 #### Price ceilings & floors — when the government fixes the price (deck)
 
 ***Core:*** a **binding price control** stops the market clearing, and you find the resulting gap with the **exact excess-demand/supply calculation above** — just set p to the controlled price.
-- **Price ceiling** = a legal **maximum** (e.g. **rent control**). To bind it must be **below p\***, so **Q_D > Q_S → a shortage** (queues, waiting lists, black-market resale). *Compute:* plug the capped p into both curves; shortage = Q_D − Q_S.
-- **Price floor** = a legal **minimum** (e.g. the **minimum wage** in the labour market). To bind it must be **above p\***, so **Q_S > Q_D → a surplus** (unsold goods; in the labour market, **unemployment** — more people want to work than firms will hire). *Compute:* surplus = Q_S − Q_D.
+- **Price ceiling** = a legal **maximum** (e.g. **rent control**). To bind it must be **below p\***, so **Q<sub>D</sub> > Q<sub>S</sub> → a shortage** (queues, waiting lists, black-market resale). *Compute:* plug the capped p into both curves; shortage = Q<sub>D</sub> − Q<sub>S</sub>.
+- **Price floor** = a legal **minimum** (e.g. the **minimum wage** in the labour market). To bind it must be **above p\***, so **Q<sub>S</sub> > Q<sub>D</sub> → a surplus** (unsold goods; in the labour market, **unemployment** — more people want to work than firms will hire). *Compute:* surplus = Q<sub>S</sub> − Q<sub>D</sub>.
 - **The trade-offs (positive, not normative):** *ceilings* — **pro:** keep essentials affordable for the less-well-off; **con:** shortages, quality decline, and markets "find a way around" (rent control can even be **regressive**; Venezuela's caps produced empty shelves). *floors* — **pro:** a living wage; **con:** firms substitute **capital for labour** (self-checkout at Føtex), cut hours, or make jobs temporary. *"Good economics generates **positive** statements — evidence on costs and benefits — to inform the **normative** political choice."*
 
 #### Is the model realistic? — perfect competition (deck)
@@ -356,7 +356,7 @@ Each: *the example* → *the concept it teaches.*
 
 ### Cases & examples
 Each: *the example → the concept it teaches.*
-- <a id="case-strawberries"></a>**Strawberries (the running example)** → the whole toolkit: `Q_D = 10 − p`, `Q_S = −2 + p`, equilibrium **(6, 4)**, and the €4/€8 shortage/surplus.
+- <a id="case-strawberries"></a>**Strawberries (the running example)** → the whole toolkit: Q<sub>D</sub> = 10 − p, Q<sub>S</sub> = −2 + p, equilibrium **(6, 4)**, and the €4/€8 shortage/surplus.
 - **Diamond–water paradox** → price is set by **supply *and* demand** (Marshall's scissors), not usefulness — water's cheap because it's abundant.
 - **Palladium** (tighter emission rules → catalytic-converter demand ↑; S. African mine disruptions → supply ↓) → **comparative statics** with one and two curves moving.
 - **2008 world rice spike & Haiti riots** (India's export ban cut supply; panic stockpiling shifted demand out) → a real **double shift**; prices later fell as stockpiles released + the financial crisis hit demand.
@@ -369,17 +369,17 @@ Each: *the example → the concept it teaches.*
 ### Formula sheet — quick reference
 | Object | Formula | Note |
 |---|---|---|
-| Demand function | Q_D = D(p, pₛ, p_c, Y, τ) | many variables; curve fixes all but p |
-| Linear demand / inverse | Q_D = a − b·p  /  p = (a − Q_D)/b | a = intercept (shifters), b = slope |
-| Supply function / inverse | Q_S = −2 + p  /  p = 2 + Q_S | negative intercept = min price to supply |
+| Demand function | Q<sub>D</sub> = D(p, pₛ, p<sub>c</sub>, Y, τ) | many variables; curve fixes all but p |
+| Linear demand / inverse | Q<sub>D</sub> = a − b·p  /  p = (a − Q<sub>D</sub>)/b | a = intercept (shifters), b = slope |
+| Supply function / inverse | Q<sub>S</sub> = −2 + p  /  p = 2 + Q<sub>S</sub> | negative intercept = min price to supply |
 | Aggregate (market) | Q(p) = Σ Dᵢ(p) ; Σ Sᵢ(p) | **horizontal** sum (add quantities) |
-| **Equilibrium** | **set Q_D = Q_S → p\*, then q\*** | the market-clearing point |
-| Excess demand (shortage) | Q_D − Q_S at p < p\* | → upward price pressure; price ceiling |
-| Excess supply (surplus) | Q_S − Q_D at p > p\* | → downward pressure; price floor |
+| **Equilibrium** | **set Q<sub>D</sub> = Q<sub>S</sub> → p\*, then q\*** | the market-clearing point |
+| Excess demand (shortage) | Q<sub>D</sub> − Q<sub>S</sub> at p < p\* | → upward price pressure; price ceiling |
+| Excess supply (surplus) | Q<sub>S</sub> − Q<sub>D</sub> at p > p\* | → downward pressure; price floor |
 
 ### Exam pointers
 - **Solve a market from scratch:** given a linear demand and supply, **set them equal**, get **p\***, back-substitute for **q\*** — the strawberry case (p\*=6, q\*=4) is the model answer.
-- **Compute a shortage/surplus:** plug a below- or above-equilibrium price into *both* curves and take the gap (**Q_D − Q_S** or **Q_S − Q_D**) — and know a **ceiling→shortage**, **floor→surplus**.
+- **Compute a shortage/surplus:** plug a below- or above-equilibrium price into *both* curves and take the gap (**Q<sub>D</sub> − Q<sub>S</sub>** or **Q<sub>S</sub> − Q<sub>D</sub>**) — and know a **ceiling→shortage**, **floor→surplus**.
 - **Diagnose movement vs shift**, and for a shock say **which curve moves, which way**, and the effect on p\* & q\* (incl. the **ambiguous-quantity** double-shift and the **slope** point).
 - Explain **why demand slopes down** (scarcity + diminishing marginal utility) and **Marshall's scissors** / the diamond–water paradox.
 - Name the **perfect-competition** assumptions and why the model is still "useful though wrong."
@@ -394,7 +394,7 @@ Each: *the example → the concept it teaches.*
 - **Marshall's scissors:** asking whether demand or supply sets the price is like asking **which blade of the scissors** does the cutting — both do.
 - The **diamond–water paradox** is only a paradox if you forget supply: water is life-or-death yet cheap **because it's abundant**.
 - **Giffen goods** really exist: when their staple got dearer, poor Chinese rice households bought **more** rice, not less (Jensen & Miller 2008) — they could no longer afford anything else.
-- A negative supply intercept (**Q_S = −2 + p**) isn't a mistake — it just means **price must top €2 before anyone supplies a drop.**
+- A negative supply intercept (**Q<sub>S</sub> = −2 + p**) isn't a mistake — it just means **price must top €2 before anyone supplies a drop.**
 - **Vernon Smith** won a Nobel (2002) for showing that real people in a lab **converge on the equilibrium price** startlingly fast — the "Walrasian auctioneer" made flesh.
 - Rent control's dirty secret: it can be **regressive** and spawn black-market "key money" — a "tale of good intentions" (cf. Venezuela's empty shelves).
 - Minimum wage as a price floor nudges firms toward **capital over labour** — the **self-checkout at Føtex** is a supply-and-demand diagram in the wild.
@@ -414,13 +414,13 @@ Each: *the example → the concept it teaches.*
 
 ### Key concepts / "modes" to use
 - **Elasticity** — the **% change in one variable ÷ % change in another** (a unit-free number).
-- **Price elasticity of demand (E_D)** — % change in quantity demanded ÷ % change in own price (**negative**).
+- **Price elasticity of demand (E<sub>D</sub>)** — % change in quantity demanded ÷ % change in own price (**negative**).
 - **Elastic / inelastic / unit-elastic** — |E| > 1 / |E| < 1 / |E| = 1.
-- **Point-elasticity trick** — `E_D = (dQ/dp)·(p/Q)`; on a linear curve elasticity **changes along the curve** (constant-elastic curves don't).
+- **Point-elasticity trick** — E<sub>D</sub> = (dQ/dp)·(p/Q); on a linear curve elasticity **changes along the curve** (constant-elastic curves don't).
 - **Cross-price elasticity** — substitutes (+) vs complements (−).
 - **Income elasticity** — normal (+) vs inferior (−); **Engel curves / Engel's law**.
 - **Supply elasticity** — % change in quantity supplied ÷ % change in price (positive).
-- **Tax wedge & tax incidence** — `p_b = p_s + t`; who bears the burden depends on **relative elasticities**; **legal ≠ economic** incidence; unit vs ad-valorem tax; **deadweight loss**.
+- **Tax wedge & tax incidence** — p<sub>b</sub> = p<sub>s</sub> + t; who bears the burden depends on **relative elasticities**; **legal ≠ economic** incidence; unit vs ad-valorem tax; **deadweight loss**.
 
 ### Section-by-section main points
 
@@ -446,23 +446,23 @@ Each: *the example → the concept it teaches.*
 
 <div class="formula"><span class="flabel">Price elasticity of demand</span><em>E<sub>D</sub></em> = ( Δ<em>Q</em>/<em>Q</em> × 100 ) ÷ ( Δ<em>p</em>/<em>p</em> × 100 ) = <strong>%ΔQ ÷ %Δp</strong></div>
 
-*Reads:* **how responsive quantity demanded is to a price change** — "a **1% rise in price** *p* leads to an **E_D % change in quantity** *q*." — **Δ*Q*/*Q*×100** = the **percentage change in quantity demanded** · **Δ*p*/*p*×100** = the **percentage change in price** · **E_D** = the ratio (a **unit-free** number, **negative** for a normal good). The ×100s cancel, so it's just **%ΔQ over %Δp**.
+*Reads:* **how responsive quantity demanded is to a price change** — "a **1% rise in price** *p* leads to an **E<sub>D</sub> % change in quantity** *q*." — **Δ*Q*/*Q*×100** = the **percentage change in quantity demanded** · **Δ*p*/*p*×100** = the **percentage change in price** · **E<sub>D</sub>** = the ratio (a **unit-free** number, **negative** for a normal good). The ×100s cancel, so it's just **%ΔQ over %Δp**.
 
 - **Why unit-free matters (the point of the whole concept):** raw slopes aren't comparable — "1,000 tons less rice" means something different in **Vietnam** vs **Bhutan**, and depends on the currency. A **percentage** measure is **comparable across markets, currencies and time.**
-- **Why negative:** demand curves slope **down**, so Δ*Q* and Δ*p* have opposite signs → the ratio is negative. *(When people say a "higher" elasticity they usually mean a bigger **absolute value** |E_D|.)*
-- **Worked example:** a café raises its coffee price **10%** and sells **8% fewer** cups → `E_D = −8% ÷ +10% = −0.8`. Since |−0.8| < 1, demand is **inelastic** — revenue actually *rises* (price up 10%, quantity down only 8%). *(Full step-by-step computations are in the next section.)*
+- **Why negative:** demand curves slope **down**, so Δ*Q* and Δ*p* have opposite signs → the ratio is negative. *(When people say a "higher" elasticity they usually mean a bigger **absolute value** |E<sub>D</sub>|.)*
+- **Worked example:** a café raises its coffee price **10%** and sells **8% fewer** cups → E<sub>D</sub> = −8% ÷ +10% = −0.8. Since |−0.8| < 1, demand is **inelastic** — revenue actually *rises* (price up 10%, quantity down only 8%). *(Full step-by-step computations are in the next section.)*
 
 <a id="micro3-computing"></a>
 #### Computing elasticity — and the point-elasticity trick
 
-***Core:*** plug the two percentage changes into the formula. **On a linear demand curve the elasticity is *not* constant** — it depends on *where* you evaluate it, via `E_D = (dQ/dp)·(p/Q)`.
+***Core:*** plug the two percentage changes into the formula. **On a linear demand curve the elasticity is *not* constant** — it depends on *where* you evaluate it, via E<sub>D</sub> = (dQ/dp)·(p/Q).
 - **Simple example (textbook Table 6.2):** quantity falls **6 → 4** while price rises **1 → 2**. Then
 
 <div class="formula"><span class="flabel">Worked — simple example</span><em>E<sub>D</sub></em> = ( (4−6)/6 ) ÷ ( (2−1)/1 ) = ( −2/6 ) ÷ ( 1 ) = <strong>−1/3</strong></div>
 
 *Reads:* a demand that is **inelastic** — **(4−6)/6 = −0.33** = the **% fall in quantity** (−33%) · **(2−1)/1 = 1** = the **% rise in price** (+100%) · **−1/3** = quantity falls **only ⅓ as fast** as price rises → **inelastic** demand.
 
-- **A policy-style example (soda, Allcott et al. 2019):** own-price elasticity of sugary soda ≈ **−1.37.** *If price rises 5%*, quantity changes by `E_D × 5% = −1.37 × 5 = −6.85%` (a ~7% fall). *To cut demand 15%*, price must rise `−15 ÷ −1.37 ≈ 11%`. → *this is exactly the sum a policymaker designing a **soda tax** needs.*
+- **A policy-style example (soda, Allcott et al. 2019):** own-price elasticity of sugary soda ≈ **−1.37.** *If price rises 5%*, quantity changes by E<sub>D</sub> × 5% = −1.37 × 5 = −6.85% (a ~7% fall). *To cut demand 15%*, price must rise `−15 ÷ −1.37 ≈ 11%`. → *this is exactly the sum a policymaker designing a **soda tax** needs.*
 - **The point-elasticity trick (linear demand):** rewrite the formula as
 
 <div class="formula"><span class="flabel">Point elasticity</span><em>E<sub>D</sub></em> = (Δ<em>Q</em>/Δ<em>p</em>) · (<em>p</em>/<em>Q</em>) = (d<em>Q</em>/d<em>p</em>) · (<em>p</em>/<em>Q</em>)</div>
@@ -470,11 +470,11 @@ Each: *the example → the concept it teaches.*
 *Reads:* elasticity = **slope of the demand function × the price-to-quantity ratio at your chosen point** — **dQ/dp** = the **slope** (how many units Q changes per €1 of price; constant for a straight line) · **p/Q** = the **price-to-quantity ratio** where you evaluate it (this is what varies along the curve).
 
 - **Worked (Q = 10 − 2p):** here `dQ/dp = −2` (always). But the **elasticity varies**:
-  - at **p = 2.5** (so Q = 5): `E_D = −2 × 2.5/5 = −1` (**unit elastic**).
-  - at **p = 4** (so Q = 2): `E_D = −2 × (p/Q) = −2 × 4/2 = −4` → **elastic.** *(⚠ The textbook misprints this as `−2 × 2/2 = −2` — it accidentally puts Q=2 in the numerator instead of p=4; the correct p/Q is **4/2 = 2**, so **E_D = −4**.)*
+  - at **p = 2.5** (so Q = 5): E<sub>D</sub> = −2 × 2.5/5 = −1 (**unit elastic**).
+  - at **p = 4** (so Q = 2): E<sub>D</sub> = −2 × (p/Q) = −2 × 4/2 = −4 → **elastic.** *(⚠ The textbook misprints this as `−2 × 2/2 = −2` — it accidentally puts Q=2 in the numerator instead of p=4; the correct p/Q is **4/2 = 2**, so **E<sub>D</sub> = −4**.)*
   - **The pattern:** **demand is more elastic at higher prices** — at p=2.5 it's unit-elastic (−1), at p=4 it's elastic (−4). A fixed unit change is a bigger *percentage* change when Q is small and p is large.
-- **Constant-elasticity demand (contrast):** the form `Q = a·p^ϵ` has the **same** elasticity **ϵ** at *every* price (used in empirical estimation via `ln Q = ln a + ϵ·ln p + error`). *So: **linear → elasticity changes along the curve; constant-elastic → it doesn't.***
-  - **Worked example:** with `Q = 100·p^(−1.2)`, the elasticity is **−1.2** whether you evaluate at **p = €1** (Q = 100), **p = €5** (Q ≈ 15), or **p = €50** — it never changes. *(Contrast the linear `Q = 10 − 2p` above, where it swung from −1 to −4.)*
+- **Constant-elasticity demand (contrast):** the form Q = a·p<sup>ϵ</sup> has the **same** elasticity **ϵ** at *every* price (used in empirical estimation via `ln Q = ln a + ϵ·ln p + error`). *So: **linear → elasticity changes along the curve; constant-elastic → it doesn't.***
+  - **Worked example:** with Q = 100·p<sup>−1.2</sup>, the elasticity is **−1.2** whether you evaluate at **p = €1** (Q = 100), **p = €5** (Q ≈ 15), or **p = €50** — it never changes. *(Contrast the linear `Q = 10 − 2p` above, where it swung from −1 to −4.)*
 
 <a id="micro3-naming"></a>
 #### Elastic, inelastic, unit-elastic — and why it matters
@@ -487,11 +487,11 @@ Each: *the example → the concept it teaches.*
 <strong>The number:</strong> <strong>|E| bigger than 1 = elastic.</strong> <strong>|E| smaller than 1 = inelastic.</strong> So the <strong>smaller the number, the more inelastic.</strong><br>
 <strong>Memory trick:</strong> <strong>IN</strong>elastic = <strong>IN</strong>sensitive (quantity barely moves).</div>
 
-| Name | Level (of E_D) | Meaning | Curve looks… |
+| Name | Level (of E<sub>D</sub>) | Meaning | Curve looks… |
 |---|---|---|---|
-| **Inelastic** | −1 < E_D < 0 (\|E\| < 1) | %ΔQ **smaller** than %Δp | relatively **steep** |
-| **Unit elastic** | E_D = −1 | %ΔQ **equals** %Δp | — |
-| **Elastic** | E_D < −1 (\|E\| > 1) | %ΔQ **bigger** than %Δp | relatively **flat** |
+| **Inelastic** | −1 < E<sub>D</sub> < 0 (\|E\| < 1) | %ΔQ **smaller** than %Δp | relatively **steep** |
+| **Unit elastic** | E<sub>D</sub> = −1 | %ΔQ **equals** %Δp | — |
+| **Elastic** | E<sub>D</sub> < −1 (\|E\| > 1) | %ΔQ **bigger** than %Δp | relatively **flat** |
 
 - **Why it matters (the punchline):** with **inelastic** demand, **supply shocks translate into big *price* changes** (little quantity response) — critical for e.g. **cocoa** growers in Ghana/Côte d'Ivoire (world cocoa elasticity ≈ −0.19 to −0.96; policy point estimate −0.34). With **elastic** demand, shocks translate into **quantity** changes.
 - **What makes demand elastic — substitutes.** The single biggest driver is **availability of close substitutes**: pharmaceuticals with few substitutes are **inelastic** (people pay whatever for a needed medicine); goods with many substitutes are **elastic**.
@@ -504,14 +504,14 @@ Each: *the example → the concept it teaches.*
 
 <div class="formula"><span class="flabel">Cross-price elasticity</span><em>E<sub>cross</sub></em> = %Δ<em>Q<sub>A</sub></em> ÷ %Δ<em>p<sub>B</sub></em> &nbsp;&nbsp;→&nbsp;&nbsp; <strong>&gt; 0 = substitutes</strong> · <strong>&lt; 0 = complements</strong> · <strong>≈ 0 = unrelated</strong></div>
 
-*Reads:* how the quantity of **A** responds to a price change in **B** — **%ΔQ_A** = percentage change in demand for good A · **%Δp_B** = percentage change in the price of good B · **E_cross** = the ratio (**can be + or −**, unlike own-price which is always −).
+*Reads:* how the quantity of **A** responds to a price change in **B** — **%ΔQ<sub>A</sub>** = percentage change in demand for good A · **%Δp<sub>B</sub>** = percentage change in the price of good B · **E<sub>cross</sub>** = the ratio (**can be + or −**, unlike own-price which is always −).
 
 - **The sign = the *relationship*:**
   - **Positive → substitutes.** B gets dearer → buyers switch *to* A → A's demand **rises** (butter ↑ → margarine demand ↑; Heineken ↑ → Carlsberg ↑).
   - **Negative → complements.** B gets dearer → buyers use less B *and* less of its partner A → A's demand **falls** (petrol ↑ → big-car demand ↓; smartphones ↑ → phone-case demand ↓).
   - **≈ 0 → unrelated** goods (the price of bread barely touches demand for haircuts).
-- **The size = the *strength*:** the larger the **absolute value** |E_cross|, the **closer** the substitutes (or the stronger the complementarity). Two brands of the *same* soda have a **big** positive cross-price elasticity; soda and bottled water a **small** one; soda and umbrellas ≈ 0.
-- **Worked example:** **Danish** spirits get **10% dearer** → Swedish demand for spirits changes by `E_cross × 10% = +0.3 × 10 = +3%` (Swedes buy **more at home** instead of driving to Denmark) → **positive → substitutes** ([Asplund 2007](#case-sweden-alcohol)). *Flip it: if smartphones get **10% dearer** and phone-case demand falls **6%**, `E_cross = −6 ÷ 10 = −0.6` → **negative → complements**.*
+- **The size = the *strength*:** the larger the **absolute value** |E<sub>cross</sub>|, the **closer** the substitutes (or the stronger the complementarity). Two brands of the *same* soda have a **big** positive cross-price elasticity; soda and bottled water a **small** one; soda and umbrellas ≈ 0.
+- **Worked example:** **Danish** spirits get **10% dearer** → Swedish demand for spirits changes by E<sub>cross</sub> × 10% = +0.3 × 10 = +3% (Swedes buy **more at home** instead of driving to Denmark) → **positive → substitutes** ([Asplund 2007](#case-sweden-alcohol)). *Flip it: if smartphones get **10% dearer** and phone-case demand falls **6%**, E<sub>cross</sub> = −6 ÷ 10 = −0.6 → **negative → complements**.*
 - **★ Its killer application — defining markets & judging mergers.** This is *the* reason cross-price elasticity matters in practice. Competition authorities use it to decide **whether two products are in the same market**: a **high positive** cross-price elasticity means A and B are **close substitutes**, so a firm selling both has real market power (a merger between them removes a competitor). This is the logic of the **SSNIP / "hypothetical monopolist" test** — *would a **S**mall but **S**ignificant **N**on-transitory **I**ncrease in **P**rice (say 5%) be profitable, or would enough buyers flee to substitutes to make it a loss?* If they flee, the substitute is in the same market.
 - **Asymmetry (watch out):** cross-price elasticity is **not symmetric** — A's response to B's price ≠ B's response to A's price. A cheap **complement** (phone case) reacts strongly to the price of the expensive main good (phone), but the phone barely reacts to the case's price.
 - **Real numbers (Asplund et al. 2007):** Swedish **spirits +0.3**, **beer +0.5**, **wine +0.2** with respect to their **Danish** prices — all **positive**, i.e. all **substitutes** for cross-border shopping (beer the closest). *(Deck aside: cigarettes & alcohol ≈ −1 — strong **complements**, Krauss et al. 2014.)*
@@ -524,7 +524,7 @@ Each: *the example → the concept it teaches.*
 <div class="formula"><span class="flabel">Income elasticity</span><em>E<sub>income</sub></em> = %Δ<em>Q</em> ÷ %Δ<em>I</em> &nbsp;&nbsp;→&nbsp;&nbsp; <strong>&gt; 0 = normal good</strong> · <strong>&lt; 0 = inferior good</strong></div>
 
 *Reads:* how quantity demanded responds to an income change — **%ΔQ** = percentage change in quantity · **%ΔI** = percentage change in income · **sign**: **positive → normal** (demand rises with income), **negative → inferior** (demand falls as income rises — e.g. instant noodles, store-brand goods).
-- **Worked example:** a household's **income rises 10%** and its spirits purchases rise **14%** → `E_income = +14 ÷ +10 = +1.4` → **normal** *and* **income-elastic** (a "luxury," >1) ([Asplund 2007](#case-sweden-alcohol)). *Flip it: income **+10%** but instant-noodle demand **−5%** → `E_income = −5 ÷ 10 = −0.5` → **inferior**.*
+- **Worked example:** a household's **income rises 10%** and its spirits purchases rise **14%** → E<sub>income</sub> = +14 ÷ +10 = +1.4 → **normal** *and* **income-elastic** (a "luxury," >1) ([Asplund 2007](#case-sweden-alcohol)). *Flip it: income **+10%** but instant-noodle demand **−5%** → E<sub>income</sub> = −5 ÷ 10 = −0.5 → **inferior**.*
 - **Nuance:** a good can be **normal at low incomes and inferior at higher** ones (hostels for a student: more nights as income rises, then switch to hotels). Tastes vary by person.
 - **Uses:** long-term **projections** (healthcare, appliances in low-income countries) and predicting the **business cycle** (pharma is income-insensitive → "**defensive stock**").
 - **Engel curves / Engel's law (Ernst Engel, 1800s Prussian statistician):** plot demand (vertical) against income (horizontal) — **positive slope for normal goods, negative for inferior.** **Engel's law:** the **share of income spent on food *falls* as income rises** → the income elasticity of food is **less than 1.**
@@ -536,8 +536,8 @@ Each: *the example → the concept it teaches.*
 
 <div class="formula"><span class="flabel">Price elasticity of supply</span><em>E<sub>S</sub></em> = %Δ<em>Q<sub>S</sub></em> ÷ %Δ<em>p</em> &nbsp;&nbsp;(<strong>positive</strong>)</div>
 
-*Reads:* how responsive quantity supplied is to a price change — **%ΔQ_S** = percentage change in quantity supplied · **%Δp** = percentage change in price · **E_S** = the ratio (**positive**: higher price → more supplied). A **steep** supply curve is **inelastic** (hard to expand output quickly); a **flat** one is **elastic**.
-- **Worked example:** the market price of new flats rises **20%**, but the quantity of new flats supplied rises only **4%** this year → `E_S = +4 ÷ +20 = +0.2` → **inelastic** supply (you can't build quickly). Give it several years and builders respond more → supply becomes **more elastic**.
+*Reads:* how responsive quantity supplied is to a price change — **%ΔQ<sub>S</sub>** = percentage change in quantity supplied · **%Δp** = percentage change in price · **E<sub>S</sub>** = the ratio (**positive**: higher price → more supplied). A **steep** supply curve is **inelastic** (hard to expand output quickly); a **flat** one is **elastic**.
+- **Worked example:** the market price of new flats rises **20%**, but the quantity of new flats supplied rises only **4%** this year → E<sub>S</sub> = +4 ÷ +20 = +0.2 → **inelastic** supply (you can't build quickly). Give it several years and builders respond more → supply becomes **more elastic**.
 
 <a id="micro3-time"></a>
 #### Elasticity over time — short run vs long run
@@ -549,7 +549,7 @@ Each: *the example → the concept it teaches.*
 <a id="micro3-taxes"></a>
 #### ★ Taxes on goods & services — the wedge, incidence & equivalence (deck; textbook §7.5)
 
-***Core:*** a tax **drives a wedge** between the price **buyers pay** (`p_b`) and the price **sellers receive** (`p_s`): **`p_b = p_s + t`.** It raises the buyer price, lowers the seller price, cuts the quantity traded, and creates a **deadweight loss.** The split of the burden — **tax incidence** — depends on the **relative elasticities**, and (under perfect competition) **not** on who is legally taxed.
+***Core:*** a tax **drives a wedge** between the price **buyers pay** (p<sub>b</sub>) and the price **sellers receive** (p<sub>s</sub>): **p<sub>b</sub> = p<sub>s</sub> + t.** It raises the buyer price, lowers the seller price, cuts the quantity traded, and creates a **deadweight loss.** The split of the burden — **tax incidence** — depends on the **relative elasticities**, and (under perfect competition) **not** on who is legally taxed.
 - **Two types of tax (deck):**
   - **Unit (specific) tax** — a fixed **amount *t* per unit** (per litre of petrol, per cigarette).
   - **Ad valorem tax** ("sales tax"/VAT) — a **fraction α of the price/spend** (government keeps a share of each euro spent).
@@ -587,9 +587,9 @@ p<sub>b</sub> = 14 + 3 = **17** · Q = 23 − 17 = **6**
 - **Policy take-aways:** (1) **"sin taxes"** on inelastic goods (cigarettes, alcohol) fall mostly on **consumers** and raise a lot of revenue with **little DWL** (quantity barely moves) — which is *why* governments like them, and why they can be **regressive** (hit the poor). (2) We **prefer taxes on inelastic bases** — they distort choices least.
 - **Putting a number on the split — the pass-through formula.** The diagrams say *which* side pays more; this formula says *how much*. Each side's share of the tax is the **other side's** elasticity over the total:
 <div class="formula"><span class="flabel">Tax incidence (pass-through)</span>consumer share = <em>E<sub>S</sub></em> ÷ ( <em>E<sub>S</sub></em> + |<em>E<sub>D</sub></em>| ) &nbsp;·&nbsp; producer share = |<em>E<sub>D</sub></em>| ÷ ( <em>E<sub>S</sub></em> + |<em>E<sub>D</sub></em>| )</div>
-  - **Read it as "the other side's elasticity on top":** the **consumer** share carries **E_S** (supply's elasticity); the **producer** share carries **|E_D|** (demand's elasticity). Same denominator; the two shares **add to 1** (they split the whole tax — a handy check).
-  - **Why the *other* side's elasticity?** A side pays a big share when it **can't escape** — i.e. when it's inelastic *and the other side is elastic*. If supply is very elastic (big E_S), sellers walk away rather than absorb the tax, so it lands on **consumers** → E_S on top of the consumer share. This is the same "inelastic side bears more" rule from the diagrams, now as an equation. *(Worked in [practice problem 11](#micro3-practice).)*
-- **Subsidies are the mirror image:** `p_s = p_b + s` — a subsidy lowers the buyer price, raises the seller price, **expands** quantity above the efficient level, and also creates a **deadweight loss** (units produced that cost more than consumers value them). Its incidence, too, depends on elasticities (inelastic demand — e.g. emergency care, primary education — → small DWL).
+  - **Read it as "the other side's elasticity on top":** the **consumer** share carries **E<sub>S</sub>** (supply's elasticity); the **producer** share carries **|E<sub>D</sub>|** (demand's elasticity). Same denominator; the two shares **add to 1** (they split the whole tax — a handy check).
+  - **Why the *other* side's elasticity?** A side pays a big share when it **can't escape** — i.e. when it's inelastic *and the other side is elastic*. If supply is very elastic (big E<sub>S</sub>), sellers walk away rather than absorb the tax, so it lands on **consumers** → E<sub>S</sub> on top of the consumer share. This is the same "inelastic side bears more" rule from the diagrams, now as an equation. *(Worked in [practice problem 11](#micro3-practice).)*
+- **Subsidies are the mirror image:** p<sub>s</sub> = p<sub>b</sub> + s — a subsidy lowers the buyer price, raises the seller price, **expands** quantity above the efficient level, and also creates a **deadweight loss** (units produced that cost more than consumers value them). Its incidence, too, depends on elasticities (inelastic demand — e.g. emergency care, primary education — → small DWL).
   - **Worked example (subsidy s = €3), fully:** same market (Q<sub>D</sub> = 23 − p<sub>b</sub>, Q<sub>S</sub> = −1 + p<sub>s</sub>/2), but a subsidy flips the wedge so **sellers receive €3 more than buyers pay: p<sub>s</sub> = p<sub>b</sub> + 3.**
     - **Step 1 — substitute** p<sub>s</sub> = p<sub>b</sub> + 3 into supply and set Q<sub>D</sub> = Q<sub>S</sub>:
       23 − p<sub>b</sub> = −1 + (p<sub>b</sub> + 3)/2 = −1 + p<sub>b</sub>/2 + 1.5 = 0.5 + p<sub>b</sub>/2.
@@ -608,25 +608,25 @@ p<sub>b</sub> = 14 + 3 = **17** · Q = 23 − 17 = **6**
 ### Formula sheet — quick reference
 | Quantity | Formula | Sign / meaning |
 |---|---|---|
-| **Price elasticity of demand** | `E_D = %ΔQ_D ÷ %Δp` | **negative**; \|E\|>1 elastic, \|E\|<1 inelastic |
-| **Point elasticity (linear)** | `E_D = (dQ/dp)·(p/Q)` | varies along the curve; more elastic at higher p |
-| **Constant-elastic demand** | `Q = a·p^ϵ` → `ln Q = ln a + ϵ ln p` | elasticity = **ϵ** everywhere |
-| **Cross-price elasticity** | `E_cross = %ΔQ_A ÷ %Δp_B` | **+ substitutes**, **− complements** |
-| **Income elasticity** | `E_income = %ΔQ ÷ %ΔI` | **+ normal**, **− inferior**; food < 1 (Engel) |
-| **Supply elasticity** | `E_S = %ΔQ_S ÷ %Δp` | **positive** |
-| **Tax wedge** | `p_b = p_s + t` | buyers pay more, sellers get less; DWL |
-| **Tax revenue** | `t × Q_taxed` | rectangle; rest of loss = deadweight loss |
-| **Subsidy wedge** | `p_s = p_b + s` | expands Q above efficient; also a DWL |
+| **Price elasticity of demand** | E<sub>D</sub> = %ΔQ<sub>D</sub> ÷ %Δp | **negative**; \|E\|>1 elastic, \|E\|<1 inelastic |
+| **Point elasticity (linear)** | E<sub>D</sub> = (dQ/dp)·(p/Q) | varies along the curve; more elastic at higher p |
+| **Constant-elastic demand** | Q = a·p<sup>ϵ</sup> → `ln Q = ln a + ϵ ln p` | elasticity = **ϵ** everywhere |
+| **Cross-price elasticity** | E<sub>cross</sub> = %ΔQ<sub>A</sub> ÷ %Δp<sub>B</sub> | **+ substitutes**, **− complements** |
+| **Income elasticity** | E<sub>income</sub> = %ΔQ ÷ %ΔI | **+ normal**, **− inferior**; food < 1 (Engel) |
+| **Supply elasticity** | E<sub>S</sub> = %ΔQ<sub>S</sub> ÷ %Δp | **positive** |
+| **Tax wedge** | p<sub>b</sub> = p<sub>s</sub> + t | buyers pay more, sellers get less; DWL |
+| **Tax revenue** | t × Q<sub>taxed</sub> | rectangle; rest of loss = deadweight loss |
+| **Subsidy wedge** | p<sub>s</sub> = p<sub>b</sub> + s | expands Q above efficient; also a DWL |
 
 ### Exam pointers
 - **Compute an elasticity** from two (p, Q) points and **name** it (elastic/inelastic/unit) — the **[−1/3 example](#micro3-computing)**.
-- Use the **[point-elasticity trick](#micro3-computing)** `E_D=(dQ/dp)(p/Q)` on a **linear demand** and show elasticity **changes along the curve** (more elastic at higher price).
+- Use the **[point-elasticity trick](#micro3-computing)** E<sub>D</sub>=(dQ/dp)(p/Q) on a **linear demand** and show elasticity **changes along the curve** (more elastic at higher price).
 - Give the **sign rules** for **[cross-price](#micro3-cross)** (substitutes/complements) and **[income](#micro3-income)** (normal/inferior) elasticities, with an example each.
-- **Solve a unit-tax** market (`p_b = p_s + t`) for `p_b, p_s, Q`, compute **revenue** and **deadweight loss** — the **[t=€3 example](#micro3-taxes)**.
+- **Solve a unit-tax** market (p<sub>b</sub> = p<sub>s</sub> + t) for p<sub>b</sub>, p<sub>s</sub>, Q, compute **revenue** and **deadweight loss** — the **[t=€3 example](#micro3-taxes)**.
 - State and **explain** the two big tax results: **legal ≠ economic incidence** (doesn't matter who's taxed) and **incidence depends on relative elasticities** ([inelastic side pays more](#micro3-taxes)); use the **[sin-tax](#case-soda-tax)** application.
 - Explain **why elasticity is unit-free** and why demand is **more elastic in the [long run](#micro3-time)** and for **[narrower product categories](#case-beer-aggregation)**.
 
-**Bridge.** Lecture 3 turns the [Chapter 2 model](#lecture-2-micro) from *qualitative* ("the curve shifts left") into *quantitative* ("by how much, and split how between price and quantity"). Elasticity is also the hinge to later chapters: **firm pricing** (a monopolist's markup depends on E_D), **tax policy & deadweight loss** (Ch. 7), and **who gains from trade.**
+**Bridge.** Lecture 3 turns the [Chapter 2 model](#lecture-2-micro) from *qualitative* ("the curve shifts left") into *quantitative* ("by how much, and split how between price and quantity"). Elasticity is also the hinge to later chapters: **firm pricing** (a monopolist's markup depends on E<sub>D</sub>), **tax policy & deadweight loss** (Ch. 7), and **who gains from trade.**
 
 <a id="micro3-practice"></a>
 ## ★ Practice problems — the whole chapter (with worked solutions)
@@ -637,18 +637,18 @@ p<sub>b</sub> = 14 + 3 = **17** · Q = 23 − 17 = **6**
 
 | Skill | Formula | Problem |
 |---|---|---|
-| Own-price elasticity from two points + name it | `E_D = %ΔQ ÷ %Δp` | **1** |
-| Predict %ΔQ from %Δp (and reverse) | `%ΔQ = E_D · %Δp` | **2** |
-| Point elasticity on a linear curve (+ find the unit-elastic point) | `E_D = (dQ/dp)·(p/Q)` | **3** |
+| Own-price elasticity from two points + name it | E<sub>D</sub> = %ΔQ ÷ %Δp | **1** |
+| Predict %ΔQ from %Δp (and reverse) | %ΔQ = E<sub>D</sub> · %Δp | **2** |
+| Point elasticity on a linear curve (+ find the unit-elastic point) | E<sub>D</sub> = (dQ/dp)·(p/Q) | **3** |
 | Elasticity → total revenue (raise or cut price?) | `TR = p·Q` | **4** |
-| Constant-elastic demand | `Q = a·p^ϵ` | **5** |
-| Cross-price elasticity + classify | `E_cross = %ΔQ_A ÷ %Δp_B` | **6** |
-| Income elasticity + classify | `E_income = %ΔQ ÷ %ΔI` | **7** |
-| Supply elasticity | `E_S = %ΔQ_S ÷ %Δp` | **8** |
-| Unit tax: solve `p_b, p_s, Q`, revenue, DWL, incidence | `p_b = p_s + t` | **9** |
-| Subsidy: solve `p_b, p_s, Q`, cost, DWL | `p_s = p_b + s` | **10** |
-| Incidence from elasticities (pass-through) | `consumer share = E_S ÷ (E_S + \|E_D\|)` · `producer share = \|E_D\| ÷ (E_S + \|E_D\|)` | **11** |
-| Equilibrium + a price control *(Ch. 2 recap)* | set `Q_D = Q_S` | **12** |
+| Constant-elastic demand | Q = a·p<sup>ϵ</sup> | **5** |
+| Cross-price elasticity + classify | E<sub>cross</sub> = %ΔQ<sub>A</sub> ÷ %Δp<sub>B</sub> | **6** |
+| Income elasticity + classify | E<sub>income</sub> = %ΔQ ÷ %ΔI | **7** |
+| Supply elasticity | E<sub>S</sub> = %ΔQ<sub>S</sub> ÷ %Δp | **8** |
+| Unit tax: solve p<sub>b</sub>, p<sub>s</sub>, Q, revenue, DWL, incidence | p<sub>b</sub> = p<sub>s</sub> + t | **9** |
+| Subsidy: solve p<sub>b</sub>, p<sub>s</sub>, Q, cost, DWL | p<sub>s</sub> = p<sub>b</sub> + s | **10** |
+| Incidence from elasticities (pass-through) | consumer share = E<sub>S</sub> ÷ (E<sub>S</sub> + \|E<sub>D</sub>\|) · producer share = \|E<sub>D</sub>\| ÷ (E<sub>S</sub> + \|E<sub>D</sub>\|) | **11** |
+| Equilibrium + a price control *(Ch. 2 recap)* | set Q<sub>D</sub> = Q<sub>S</sub> | **12** |
 
 ### Problems
 
@@ -656,25 +656,25 @@ p<sub>b</sub> = 14 + 3 = **17** · Q = 23 − 17 = **6**
 
 **2.** (a) The own-price elasticity of petrol is **−0.3**. If the price rises **10%**, by how much does quantity demanded change? (b) A cinema wants ticket sales to rise **9%**; demand elasticity is **−1.5**. What price change is needed?
 
-**3.** Demand is `Q = 120 − 4p`. (a) Find E_D at **p = 10**. (b) Find E_D at **p = 20**. (c) At what price is demand **unit-elastic**?
+**3.** Demand is `Q = 120 − 4p`. (a) Find E<sub>D</sub> at **p = 10**. (b) Find E<sub>D</sub> at **p = 20**. (c) At what price is demand **unit-elastic**?
 
 **4.** Using the same demand `Q = 120 − 4p`: at **p = 10** and at **p = 20**, should the firm **raise or cut** price to increase **total revenue**? At what price is revenue **maximised**?
 
-**5.** Demand is `Q = 500·p^(−2)`. (a) What is the elasticity of demand? (b) Find quantity at **p = 5** and **p = 10**. (c) If price rises **1%** from €5, roughly what is %ΔQ?
+**5.** Demand is Q = 500·p<sup>−2</sup>. (a) What is the elasticity of demand? (b) Find quantity at **p = 5** and **p = 10**. (c) If price rises **1%** from €5, roughly what is %ΔQ?
 
-**6.** Classify each pair as substitutes, complements, or unrelated, and give E_cross: (a) price of **tea +8%** → demand for **coffee +4%**; (b) price of **printers +10%** → demand for **ink +6% fall**; (c) price of **umbrellas +10%** → demand for **coffee 0%**.
+**6.** Classify each pair as substitutes, complements, or unrelated, and give E<sub>cross</sub>: (a) price of **tea +8%** → demand for **coffee +4%**; (b) price of **printers +10%** → demand for **ink +6% fall**; (c) price of **umbrellas +10%** → demand for **coffee 0%**.
 
-**7.** Classify the good and give E_income: (a) income **+5%** → **restaurant meals +15%**; (b) income **+10%** → **bus tickets −4%**; (c) income **+8%** → **bread +2%**.
+**7.** Classify the good and give E<sub>income</sub>: (a) income **+5%** → **restaurant meals +15%**; (b) income **+10%** → **bus tickets −4%**; (c) income **+8%** → **bread +2%**.
 
 **8.** When the price rises from **€8 → €10**, quantity supplied rises from **60 → 69**. Find the price elasticity of supply and classify it.
 
-**9.** A market has `Q_D = 100 − 4p` and `Q_S = −20 + 2p`. (a) Find the pre-tax equilibrium. (b) A **unit tax t = €6** is imposed. Solve for **p_b, p_s, and Q**. (c) Find **tax revenue** and the **deadweight loss**. (d) How is the burden split between buyers and sellers, and **why**?
+**9.** A market has Q<sub>D</sub> = 100 − 4p and Q<sub>S</sub> = −20 + 2p. (a) Find the pre-tax equilibrium. (b) A **unit tax t = €6** is imposed. Solve for **p<sub>b</sub>, p<sub>s</sub>, and Q**. (c) Find **tax revenue** and the **deadweight loss**. (d) How is the burden split between buyers and sellers, and **why**?
 
-**10.** Same market (`Q_D = 100 − 4p`, `Q_S = −20 + 2p`). Now the government pays a **subsidy s = €6** per unit. Solve for **p_b, p_s, Q**, the **cost to government**, and the **deadweight loss**.
+**10.** Same market (Q<sub>D</sub> = 100 − 4p, Q<sub>S</sub> = −20 + 2p). Now the government pays a **subsidy s = €6** per unit. Solve for **p<sub>b</sub>, p<sub>s</sub>, Q**, the **cost to government**, and the **deadweight loss**.
 
-**11.** At the pre-tax equilibrium of problem 9, the elasticities are **E_D = −4** and **E_S = +2**. Use the pass-through formula to find the **share of the tax borne by consumers vs producers**, and check it against your answer to 9(d).
+**11.** At the pre-tax equilibrium of problem 9, the elasticities are **E<sub>D</sub> = −4** and **E<sub>S</sub> = +2**. Use the pass-through formula to find the **share of the tax borne by consumers vs producers**, and check it against your answer to 9(d).
 
-**12.** *(Ch. 2 recap.)* `Q_D = 80 − 2p`, `Q_S = −10 + p`. (a) Find equilibrium **p\*** and **q\***. (b) The government sets a **price ceiling at €25**. Compute the resulting **shortage**.
+**12.** *(Ch. 2 recap.)* Q<sub>D</sub> = 80 − 2p, Q<sub>S</sub> = −10 + p. (a) Find equilibrium **p\*** and **q\***. (b) The government sets a **price ceiling at €25**. Compute the resulting **shortage**.
 
 ---
 
@@ -684,11 +684,11 @@ p<sub>b</sub> = 14 + 3 = **17** · Q = 23 − 17 = **6**
 <div class="formula"><em>E<sub>D</sub></em> = −20% ÷ +25% = <strong>−0.8</strong></div>
 |−0.8| < 1 → **inelastic** (quantity moves less than price). *(Note: revenue actually rises — see problem 4's logic.)*
 
-**2.** (a) `%ΔQ = E_D · %Δp = −0.3 × 10% =` **−3%** (quantity falls 3%). (b) rearrange: `%Δp = %ΔQ ÷ E_D = 9% ÷ (−1.5) =` **−6%** → the cinema must **cut** price 6%.
+**2.** (a) %ΔQ = E<sub>D</sub> · %Δp = −0.3 × 10% = **−3%** (quantity falls 3%). (b) rearrange: %Δp = %ΔQ ÷ E<sub>D</sub> = 9% ÷ (−1.5) = **−6%** → the cinema must **cut** price 6%.
 
-**3.** Slope `dQ/dp = −4` (constant). Use `E_D = (dQ/dp)·(p/Q)`.
-- (a) p = 10 → Q = 120 − 40 = 80 → `E_D = −4 × 10/80 =` **−0.5** (inelastic).
-- (b) p = 20 → Q = 120 − 80 = 40 → `E_D = −4 × 20/40 =` **−2** (elastic).
+**3.** Slope `dQ/dp = −4` (constant). Use E<sub>D</sub> = (dQ/dp)·(p/Q).
+- (a) p = 10 → Q = 120 − 40 = 80 → E<sub>D</sub> = −4 × 10/80 = **−0.5** (inelastic).
+- (b) p = 20 → Q = 120 − 80 = 40 → E<sub>D</sub> = −4 × 20/40 = **−2** (elastic).
 - (c) unit-elastic: set `−4·(p/Q) = −1` → `Q = 4p` → `120 − 4p = 4p` → `8p = 120` → **p = 15** (Q = 60). *(On any straight-line demand, the unit-elastic point is the **midpoint**.)*
 
 **4.** Revenue `TR = p·Q`.
@@ -696,29 +696,29 @@ p<sub>b</sub> = 14 + 3 = **17** · Q = 23 − 17 = **6**
 - At **p = 20** (elastic, |E|>1): cutting price **raises** revenue. Check: p=20 → TR = 800; p=19 → Q = 44, TR = **836**. → **cut price.**
 - **Revenue is maximised at the unit-elastic point** p = 15: TR = 15 × 60 = **900**. *(Rule: |E|<1 → raise price; |E|>1 → cut price; max TR where |E| = 1.)*
 
-**5.** (a) For `Q = a·p^ϵ`, the elasticity **is the exponent**: `E_D =` **−2** (constant at every price). (b) p = 5 → Q = 500/25 = **20**; p = 10 → Q = 500/100 = **5**. (c) `%ΔQ ≈ E_D · %Δp = −2 × 1% =` **−2%**.
+**5.** (a) For Q = a·p<sup>ϵ</sup>, the elasticity **is the exponent**: E<sub>D</sub> = **−2** (constant at every price). (b) p = 5 → Q = 500/25 = **20**; p = 10 → Q = 500/100 = **5**. (c) %ΔQ ≈ E<sub>D</sub> · %Δp = −2 × 1% = **−2%**.
 
-**6.** `E_cross = %ΔQ_A ÷ %Δp_B`. (a) `+4 ÷ +8 =` **+0.5 → substitutes** (tea dearer → more coffee). (b) `−6 ÷ +10 =` **−0.6 → complements** (printers dearer → less ink). (c) `0 ÷ +10 =` **0 → unrelated.**
+**6.** E<sub>cross</sub> = %ΔQ<sub>A</sub> ÷ %Δp<sub>B</sub>. (a) `+4 ÷ +8 =` **+0.5 → substitutes** (tea dearer → more coffee). (b) `−6 ÷ +10 =` **−0.6 → complements** (printers dearer → less ink). (c) `0 ÷ +10 =` **0 → unrelated.**
 
-**7.** `E_income = %ΔQ ÷ %ΔI`. (a) `+15 ÷ +5 =` **+3 → normal, and a luxury** (E>1). (b) `−4 ÷ +10 =` **−0.4 → inferior.** (c) `+2 ÷ +8 =` **+0.25 → normal necessity** (0<E<1; cf. Engel's law for food).
+**7.** E<sub>income</sub> = %ΔQ ÷ %ΔI. (a) `+15 ÷ +5 =` **+3 → normal, and a luxury** (E>1). (b) `−4 ÷ +10 =` **−0.4 → inferior.** (c) `+2 ÷ +8 =` **+0.25 → normal necessity** (0<E<1; cf. Engel's law for food).
 
-**8.** %ΔQ_S = (69−60)/60 = **+15%**; %Δp = (10−8)/8 = **+25%**.
+**8.** %ΔQ<sub>S</sub> = (69−60)/60 = **+15%**; %Δp = (10−8)/8 = **+25%**.
 <div class="formula"><em>E<sub>S</sub></em> = +15% ÷ +25% = <strong>+0.6</strong></div>
-0 < E_S < 1 → **inelastic supply** (output hard to expand quickly).
+0 < E<sub>S</sub> < 1 → **inelastic supply** (output hard to expand quickly).
 
-**9.** (a) **Pre-tax:** set `Q_D = Q_S`: `100 − 4p = −20 + 2p` → `120 = 6p` → **p\* = 20, Q\* = 20**.
-- (b) **With t = 6**, use `p_b = p_s + 6`, `Q_D = 100 − 4p_b`, `Q_S = −20 + 2p_s`. Set equal:
-`100 − 4(p_s + 6) = −20 + 2p_s` → `76 − 4p_s = −20 + 2p_s` → `96 = 6p_s` → **p_s = 16**, **p_b = 22**, **Q = 100 − 4(22) = 12**. *(check Q_S = −20 + 32 = 12 ✓)*
-- (c) **Tax revenue** = `t × Q = 6 × 12 =` **€72**. **DWL** = `½ × t × (Q\* − Q_tax) = ½ × 6 × (20 − 12) =` **€24**.
-- (d) Buyers bear `p_b − p\* = 22 − 20 =` **€2**; sellers bear `p\* − p_s = 20 − 16 =` **€4** (they sum to t = 6). **Sellers bear more because supply is the *more inelastic* side** (slope 2 vs demand's 4 → demand is more elastic, so it escapes more of the tax onto quantity).
+**9.** (a) **Pre-tax:** set Q<sub>D</sub> = Q<sub>S</sub>: `100 − 4p = −20 + 2p` → `120 = 6p` → **p\* = 20, Q\* = 20**.
+- (b) **With t = 6**, use p<sub>b</sub> = p<sub>s</sub> + 6, Q<sub>D</sub> = 100 − 4p<sub>b</sub>, Q<sub>S</sub> = −20 + 2p<sub>s</sub>. Set equal:
+100 − 4(p<sub>s</sub> + 6) = −20 + 2p<sub>s</sub> → 76 − 4p<sub>s</sub> = −20 + 2p<sub>s</sub> → 96 = 6p<sub>s</sub> → **p<sub>s</sub> = 16**, **p<sub>b</sub> = 22**, **Q = 100 − 4(22) = 12**. *(check Q<sub>S</sub> = −20 + 32 = 12 ✓)*
+- (c) **Tax revenue** = `t × Q = 6 × 12 =` **€72**. **DWL** = ½ × t × (Q\&#42; − Q<sub>tax</sub>) = ½ × 6 × (20 − 12) = **€24**.
+- (d) Buyers bear p<sub>b</sub> − p\&#42; = 22 − 20 = **€2**; sellers bear p\&#42; − p<sub>s</sub> = 20 − 16 = **€4** (they sum to t = 6). **Sellers bear more because supply is the *more inelastic* side** (slope 2 vs demand's 4 → demand is more elastic, so it escapes more of the tax onto quantity).
 
-**10.** **With s = 6**, use `p_s = p_b + 6`: `100 − 4p_b = −20 + 2(p_b + 6)` → `100 − 4p_b = −8 + 2p_b` → `108 = 6p_b` → **p_b = 18**, **p_s = 24**, **Q = 100 − 4(18) = 28**. *(check Q_S = −20 + 48 = 28 ✓)* — buyers pay **less** (18<20), sellers get **more** (24>20), and **Q rises** (20→28). **Cost to government** = `s × Q = 6 × 28 =` **€168**. **DWL** = `½ × s × (Q_sub − Q\*) = ½ × 6 × (28 − 20) =` **€24** (over-production: units that cost more than they're worth).
+**10.** **With s = 6**, use p<sub>s</sub> = p<sub>b</sub> + 6: 100 − 4p<sub>b</sub> = −20 + 2(p<sub>b</sub> + 6) → 100 − 4p<sub>b</sub> = −8 + 2p<sub>b</sub> → 108 = 6p<sub>b</sub> → **p<sub>b</sub> = 18**, **p<sub>s</sub> = 24**, **Q = 100 − 4(18) = 28**. *(check Q<sub>S</sub> = −20 + 48 = 28 ✓)* — buyers pay **less** (18<20), sellers get **more** (24>20), and **Q rises** (20→28). **Cost to government** = `s × Q = 6 × 28 =` **€168**. **DWL** = ½ × s × (Q<sub>sub</sub> − Q\&#42;) = ½ × 6 × (28 − 20) = **€24** (over-production: units that cost more than they're worth).
 
 **11.** Pass-through shares:
 <div class="formula"><span class="flabel">Incidence from elasticities</span>consumer share = <em>E<sub>S</sub></em> ÷ ( <em>E<sub>S</sub></em> + |<em>E<sub>D</sub></em>| ) &nbsp;·&nbsp; producer share = |<em>E<sub>D</sub></em>| ÷ ( <em>E<sub>S</sub></em> + |<em>E<sub>D</sub></em>| )</div>
-With E_S = 2 and |E_D| = 4: **consumer share = 2 ÷ (2+4) = 1/3**, **producer share = 4 ÷ 6 = 2/3.** Of the €6 tax that's **€2 on buyers, €4 on sellers** — exactly matching 9(d). ✔ *(Rule: the **more inelastic** side pays the bigger share.)*
+With E<sub>S</sub> = 2 and |E<sub>D</sub>| = 4: **consumer share = 2 ÷ (2+4) = 1/3**, **producer share = 4 ÷ 6 = 2/3.** Of the €6 tax that's **€2 on buyers, €4 on sellers** — exactly matching 9(d). ✔ *(Rule: the **more inelastic** side pays the bigger share.)*
 
-**12.** (a) `80 − 2p = −10 + p` → `90 = 3p` → **p\* = 30, q\* = 20**. (b) At the ceiling **p = 25**: `Q_D = 80 − 50 = 30`, `Q_S = −10 + 25 = 15` → **shortage = Q_D − Q_S = 30 − 15 = 15 units.**
+**12.** (a) `80 − 2p = −10 + p` → `90 = 3p` → **p\* = 30, q\* = 20**. (b) At the ceiling **p = 25**: Q<sub>D</sub> = 80 − 50 = 30, Q<sub>S</sub> = −10 + 25 = 15 → **shortage = Q<sub>D</sub> − Q<sub>S</sub> = 30 − 15 = 15 units.**
 
 ---
 
@@ -755,10 +755,10 @@ With E_S = 2 and |E_D| = 4: **consumer share = 2 ÷ (2+4) = 1/3**, **producer sh
 - **Utility function** `U(F,E)` — assigns a number to each bundle so that **higher = preferred**. **Ordinal**, not cardinal (only the *ranking* means anything).
 - **Marginal utility (MU)** — extra utility from one more unit of a good, holding the other fixed = the **partial derivative**; typically **diminishing**.
 - **Indifference curve** — all bundles giving the *same* utility; **5 properties**; three shapes (**perfect substitutes**, **imperfect substitutes**, **perfect complements**).
-- **Marginal rate of substitution (MRS)** — slope of the indifference curve = **MU_F / MU_E** = how much E you'll give up for one more F at equal utility.
-- **Budget constraint / line** — `I = p_F·F + p_E·E`; the **opportunity set** is everything on or under it.
-- **Marginal rate of transformation (MRT)** — slope of the budget line = **p_F / p_E** = how the *market* lets you swap the goods.
-- **Consumer optimum** — highest indifference curve tangent to the budget line: **MRS = MRT**, i.e. `MU_F/MU_E = p_F/p_E` (equivalently, equal marginal utility *per euro*: `MU_F/p_F = MU_E/p_E`).
+- **Marginal rate of substitution (MRS)** — slope of the indifference curve = **MU<sub>F</sub> / MU<sub>E</sub>** = how much E you'll give up for one more F at equal utility.
+- **Budget constraint / line** — I = p<sub>F</sub>·F + p<sub>E</sub>·E; the **opportunity set** is everything on or under it.
+- **Marginal rate of transformation (MRT)** — slope of the budget line = **p<sub>F</sub> / p<sub>E</sub>** = how the *market* lets you swap the goods.
+- **Consumer optimum** — highest indifference curve tangent to the budget line: **MRS = MRT**, i.e. MU<sub>F</sub>/MU<sub>E</sub> = p<sub>F</sub>/p<sub>E</sub> (equivalently, equal marginal utility *per euro*: MU<sub>F</sub>/p<sub>F</sub> = MU<sub>E</sub>/p<sub>E</sub>).
 - **Interior vs corner solution** — tangency inside the axes vs "spend everything on one good" (perfect substitutes).
 - **Behavioral economics** — systematic deviations: **social preferences**, **lack of self-control**, **cognitive biases** (loss aversion, endowment effect, framing, overconfidence).
 
@@ -803,7 +803,7 @@ With E_S = 2 and |E_D| = 4: **consumer share = 2 ÷ (2+4) = 1/3**, **producer sh
 - **Ordinal, not cardinal (the crucial caveat):** only the **ranking** matters, **not** the size of the gap. `U = 8` vs `U = 4` means the first is **preferred** — it does **not** mean "twice as good." *(Deck: "9 > 1, but do '1' and '9' mean something meaningful?" — no. Utility is unobservable.)*
 - **General vs specific form:** general `U = U(F,E)`; a specific example the textbook uses is `U = √(EF)`. **Worked:** at **E=2, F=8**, `U = √(2·8) = √16 = 4`. Bundles with the **same** product `E·F = 16` (e.g. E=4,F=4 or E=8,F=2) sit on the **same** indifference curve; `E=5,F=5` gives `U = 5` → a **higher** curve.
 - **Common functional forms (deck slide 12):**
-  - **Cobb-Douglas:** `U = F^a · E^b` — the workhorse; convex, imperfect substitutes.
+  - **Cobb-Douglas:** U = F<sup>a</sup> · E<sup>b</sup> — the workhorse; convex, imperfect substitutes.
   - **Perfect substitutes:** `U = a·F + b·E` — straight-line indifference curves.
   - *(Perfect complements: `U = min(F, E)` — L-shaped.)*
 
@@ -820,7 +820,7 @@ With E_S = 2 and |E_D| = 4: **consumer share = 2 ÷ (2+4) = 1/3**, **producer sh
   - **Bob:** each apple adds the **same** utility → **constant** MU (linear U).
   - **Linda:** each apple adds a bit **more** → **increasing** MU (convex U). *(unusual)*
   - **Mike:** each apple adds a bit **less** → **diminishing** MU (concave U). *(the normal case)*
-- **Worked example (`U = √(EF) = E^{0.5}F^{0.5}`):** `MU_F = ∂U/∂F = 0.5·E^{0.5}·F^{-0.5} = 0.5·√(E/F)`. At **E=2, F=8**: `MU_F = 0.5·√(2/8) = 0.5·0.5 = 0.25`. As **F rises** (holding E), `√(E/F)` falls → **MU_F falls** → diminishing marginal utility. ✓
+- **Worked example (U = √(EF) = E<sup>0.5</sup>F<sup>0.5</sup>):** MU<sub>F</sub> = ∂U/∂F = 0.5·E<sup>0.5</sup>·F<sup>-0.5</sup> = 0.5·√(E/F). At **E=2, F=8**: MU<sub>F</sub> = 0.5·√(2/8) = 0.5·0.5 = 0.25. As **F rises** (holding E), `√(E/F)` falls → **MU<sub>F</sub> falls** → diminishing marginal utility. ✓
 - **Why it matters:** diminishing MU is *why* indifference curves are **bowed toward the origin** (convex) and *why* the **MRS falls** as you move down a curve — the next two ideas.
 
 <a id="micro4-indiff"></a>
@@ -856,9 +856,9 @@ With E_S = 2 and |E_D| = 4: **consumer share = 2 ÷ (2+4) = 1/3**, **producer sh
 
 <div class="formula"><span class="flabel">Marginal rate of substitution</span><em>MRS</em> = −d<em>E</em>/d<em>F</em> = <em>MU<sub>F</sub></em> / <em>MU<sub>E</sub></em> &nbsp;&nbsp;<span style="color:#6b7280">(good on the x-axis over good on the y-axis)</span></div>
 
-*Reads:* **how much E you'll trade for one more F and stay on the same curve** — derive it by **totally differentiating** `U` and setting `dU = 0`: `0 = MU_F·dF + MU_E·dE` → `−dE/dF = MU_F/MU_E`. **MU_F** = marginal utility of the x-axis good (Food) · **MU_E** = marginal utility of the y-axis good (Entertainment) · the ratio = the curve's steepness at that point.
-- **Diminishing MRS (why the curve bows):** as you move **down-right** along the curve (more F, less E), `MU_F` **falls** and `MU_E` **rises**, so the ratio `MU_F/MU_E` **shrinks** — the curve **flattens.** *"When I have relatively less pizza I'll give up more burritos for a slice than when I already have lots of pizza."*
-- **Worked example (`U = √(EF)`):** `MU_F = 0.5√(E/F)`, `MU_E = 0.5√(F/E)`, so `MRS = MU_F/MU_E = (0.5√(E/F))/(0.5√(F/E)) = E/F`. At bundle **E=2, F=8**: `MRS = 2/8 = 0.25` → she'll give up only **0.25 units of E** for one more F (she already has lots of F). At **E=8, F=2**: `MRS = 8/2 = 4` → now she'll give up **4 units of E** for one more F. *Same curve, opposite ends → diminishing MRS.* ✓
+*Reads:* **how much E you'll trade for one more F and stay on the same curve** — derive it by **totally differentiating** `U` and setting `dU = 0`: 0 = MU<sub>F</sub>·dF + MU<sub>E</sub>·dE → −dE/dF = MU<sub>F</sub>/MU<sub>E</sub>. **MU<sub>F</sub>** = marginal utility of the x-axis good (Food) · **MU<sub>E</sub>** = marginal utility of the y-axis good (Entertainment) · the ratio = the curve's steepness at that point.
+- **Diminishing MRS (why the curve bows):** as you move **down-right** along the curve (more F, less E), MU<sub>F</sub> **falls** and MU<sub>E</sub> **rises**, so the ratio MU<sub>F</sub>/MU<sub>E</sub> **shrinks** — the curve **flattens.** *"When I have relatively less pizza I'll give up more burritos for a slice than when I already have lots of pizza."*
+- **Worked example (`U = √(EF)`):** MU<sub>F</sub> = 0.5√(E/F), MU<sub>E</sub> = 0.5√(F/E), so MRS = MU<sub>F</sub>/MU<sub>E</sub> = (0.5√(E/F))/(0.5√(F/E)) = E/F. At bundle **E=2, F=8**: `MRS = 2/8 = 0.25` → she'll give up only **0.25 units of E** for one more F (she already has lots of F). At **E=8, F=2**: `MRS = 8/2 = 4` → now she'll give up **4 units of E** for one more F. *Same curve, opposite ends → diminishing MRS.* ✓
 
 <a id="micro4-budget"></a>
 #### §5.3 Budget constraint & the MRT (deck slides 21–22)
@@ -867,24 +867,24 @@ With E_S = 2 and |E_D| = 4: **consumer share = 2 ÷ (2+4) = 1/3**, **producer sh
 
 <div class="formula"><span class="flabel">Budget constraint & line</span><em>I</em> = <em>p<sub>F</sub></em>·<em>F</em> + <em>p<sub>E</sub></em>·<em>E</em> &nbsp;&nbsp;⟹&nbsp;&nbsp; <em>E</em> = <em>I</em>/<em>p<sub>E</sub></em> − (<em>p<sub>F</sub></em>/<em>p<sub>E</sub></em>)·<em>F</em></div>
 
-*Reads:* **income = spending on Food + spending on Entertainment**; rearranged for graphing, **E-intercept = I/p_E** (all income on E), **slope = −p_F/p_E**, **F-intercept = I/p_F** (all income on F).
+*Reads:* **income = spending on Food + spending on Entertainment**; rearranged for graphing, **E-intercept = I/p<sub>E</sub>** (all income on E), **slope = −p<sub>F</sub>/p<sub>E</sub>**, **F-intercept = I/p<sub>F</sub>** (all income on F).
 
 ![A budget line for I=22, p_F=3, p_E=2: E-intercept at 11, F-intercept at 7.33, slope −3/2, with two affordable bundles (4,5) and (6,2) marked on the line. A red dashed line shows the pivot inward when p_F rises to 4.4 (steeper), keeping the E-intercept fixed.](figures/l4-budget-constraint.png)
 
-- **Worked example (deck: I=22, p_F=3, p_E=2):** E-intercept `= 22/2 = 11`; slope `= −3/2`; F-intercept `= 22/3 ≈ 7.33`. Bundle **(F=4, E=5)** is affordable: `3·4 + 2·5 = 22` ✓. So is **(F=6, E=2)**: `3·6 + 2·2 = 22` ✓.
+- **Worked example (deck: I=22, p<sub>F</sub>=3, p<sub>E</sub>=2):** E-intercept `= 22/2 = 11`; slope `= −3/2`; F-intercept `= 22/3 ≈ 7.33`. Bundle **(F=4, E=5)** is affordable: `3·4 + 2·5 = 22` ✓. So is **(F=6, E=2)**: `3·6 + 2·2 = 22` ✓.
 - **MRT — marginal rate of transformation** = the **slope of the budget line** = how the **market** lets you swap goods:
 
 <div class="formula"><span class="flabel">Marginal rate of transformation</span><em>MRT</em> = <em>p<sub>F</sub></em> / <em>p<sub>E</sub></em> &nbsp;&nbsp;<span style="color:#6b7280">(the relative price = the market "exchange rate" between the goods)</span></div>
 
-*Reads:* **give up one F, the market gives you p_F/p_E units of E.** With p_F=3, p_E=2, `MRT = 1.5`: one less Food frees €3, which buys **1.5** Entertainment. *(MRS = what you're **willing** to trade; MRT = what the market **lets** you trade.)*
+*Reads:* **give up one F, the market gives you p<sub>F</sub>/p<sub>E</sub> units of E.** With p<sub>F</sub>=3, p<sub>E</sub>=2, `MRT = 1.5`: one less Food frees €3, which buys **1.5** Entertainment. *(MRS = what you're **willing** to trade; MRT = what the market **lets** you trade.)*
 - **Comparative statics of the line (deck):**
   - **Income change** → **parallel shift** (slope unchanged; both intercepts move).
-  - **Price change** → **pivot** (steepness changes). A **higher p_F** ⇒ **steeper**, pivoting **inward** around the E-intercept (see red dashed line); a **lower p_F** ⇒ flatter.
+  - **Price change** → **pivot** (steepness changes). A **higher p<sub>F</sub>** ⇒ **steeper**, pivoting **inward** around the E-intercept (see red dashed line); a **lower p<sub>F</sub>** ⇒ flatter.
 
 <a id="micro4-optimum"></a>
 #### ★ §5.4 The optimum: maximize utility subject to the budget (deck slide 23)
 
-***Core:*** the consumer solves **`max U(F,E) subject to p_F·F + p_E·E ≤ I`.** Graphically: find the **highest indifference curve** that still touches the budget line — that's the **tangency point.** At the tangency, the slope of the indifference curve (**MRS**) equals the slope of the budget line (**MRT**).
+***Core:*** the consumer solves **max U(F,E) subject to p<sub>F</sub>·F + p<sub>E</sub>·E ≤ I.** Graphically: find the **highest indifference curve** that still touches the budget line — that's the **tangency point.** At the tangency, the slope of the indifference curve (**MRS**) equals the slope of the budget line (**MRT**).
 
 <div class="formula"><span class="flabel">Consumer optimum (tangency)</span><em>MRS</em> = <em>MRT</em> &nbsp;&nbsp;⟺&nbsp;&nbsp; <em>MU<sub>F</sub></em>/<em>MU<sub>E</sub></em> = <em>p<sub>F</sub></em>/<em>p<sub>E</sub></em> &nbsp;&nbsp;⟺&nbsp;&nbsp; <em>MU<sub>F</sub></em>/<em>p<sub>F</sub></em> = <em>MU<sub>E</sub></em>/<em>p<sub>E</sub></em></div>
 
@@ -893,8 +893,8 @@ With E_S = 2 and |E_D| = 4: **consumer share = 2 ÷ (2+4) = 1/3**, **producer sh
 ![Utility maximization: the blue budget line I=22, p_F=3, p_E=2, with three convex indifference curves. The lowest (green) crosses the budget line at point A (affordable but not optimal); the middle (black) is tangent to the budget line at the red optimum (E*≈5.5, F*≈3.67) where MRS = p_F/p_E; the highest (grey dotted) is out of reach.](figures/l4-utility-max.png)
 
 **How to read it (utility maximization).** Point **A** is *affordable* (on the budget line) but **not optimal**: the curve through A is steeper than the line (MRS > MRT), so she values Food more than the market charges → she should **buy more Food, less Entertainment**, sliding down to the tangency. The **red optimum** is the best reachable bundle; the dotted curve U₃ would be better but her income can't reach it.
-- **Why A isn't optimal (the deck's logic):** at A, `MU_F/MU_E > p_F/p_E` — food is "cheap relative to how much you value it." Reallocate toward food until the two ratios are equal.
-- **Worked example (`U = √(EF)`, I=22, p_F=3, p_E=2):** MRS `= E/F`. Set `MRS = MRT`: `E/F = 3/2` → `E = 1.5F`. Plug into the budget `3F + 2E = 22`: `3F + 2(1.5F) = 22` → `6F = 22` → **F\* = 3.67, E\* = 5.5.** *(Check: `3·3.67 + 2·5.5 = 11 + 11 = 22` ✓ — matches the red dot in the figure.)*
+- **Why A isn't optimal (the deck's logic):** at A, MU<sub>F</sub>/MU<sub>E</sub> &gt; p<sub>F</sub>/p<sub>E</sub> — food is "cheap relative to how much you value it." Reallocate toward food until the two ratios are equal.
+- **Worked example (`U = √(EF)`, I=22, p<sub>F</sub>=3, p<sub>E</sub>=2):** MRS `= E/F`. Set `MRS = MRT`: `E/F = 3/2` → `E = 1.5F`. Plug into the budget `3F + 2E = 22`: `3F + 2(1.5F) = 22` → `6F = 22` → **F\* = 3.67, E\* = 5.5.** *(Check: `3·3.67 + 2·5.5 = 11 + 11 = 22` ✓ — matches the red dot in the figure.)*
 
 <a id="micro4-comparative"></a>
 #### Comparative statics · interior vs corner · the Cobb-Douglas shortcut (deck slide 24, §5.7)
@@ -902,15 +902,15 @@ With E_S = 2 and |E_D| = 4: **consumer share = 2 ÷ (2+4) = 1/3**, **producer sh
 ***Core:*** once you can find the optimum, you can ask **how it moves** when a price or income changes — and that movement, traced out, **is the demand curve** (Ch. 6). Watch for **corner solutions.**
 - **Interior vs corner solution (deck):**
   - **Interior solution** — the tangency lies **strictly inside** the axes (buy *some* of both goods). Requires **convex** (imperfect-substitute) preferences.
-  - **Corner solution** — the optimum is **on an axis** (buy *only one* good). Happens with **perfect substitutes**: if `MRS ≠ MRT` everywhere, you spend **everything** on whichever good gives more **utility per euro** (`MU/p`). *Example: if `U = 2F + E` and `p_F = p_E`, Food gives twice the bang per euro → buy only Food.*
+  - **Corner solution** — the optimum is **on an axis** (buy *only one* good). Happens with **perfect substitutes**: if `MRS ≠ MRT` everywhere, you spend **everything** on whichever good gives more **utility per euro** (`MU/p`). *Example: if `U = 2F + E` and p<sub>F</sub> = p<sub>E</sub>, Food gives twice the bang per euro → buy only Food.*
   - **Perfect complements** — always a corner-of-the-L: buy the goods in their **fixed ratio** regardless of the price ratio (solve the ratio + the budget line together).
-- **The Cobb-Douglas shortcut (worth memorising for exams):** for `U = F^a · E^b`, the tangency condition solves in closed form — the consumer **spends a *constant share* of income on each good**:
+- **The Cobb-Douglas shortcut (worth memorising for exams):** for U = F<sup>a</sup> · E<sup>b</sup>, the tangency condition solves in closed form — the consumer **spends a *constant share* of income on each good**:
 
-<div class="formula"><span class="flabel">Cobb-Douglas optimal demands</span><em>F\*</em> = [ <em>a</em>/(<em>a+b</em>) ] · <em>I</em>/<em>p<sub>F</sub></em> &nbsp;&nbsp;·&nbsp;&nbsp; <em>E\*</em> = [ <em>b</em>/(<em>a+b</em>) ] · <em>I</em>/<em>p<sub>E</sub></em></div>
+<div class="formula"><span class="flabel">Cobb-Douglas optimal demands</span><em>F*</em> = [ <em>a</em>/(<em>a+b</em>) ] · <em>I</em>/<em>p<sub>F</sub></em> &nbsp;&nbsp;·&nbsp;&nbsp; <em>E*</em> = [ <em>b</em>/(<em>a+b</em>) ] · <em>I</em>/<em>p<sub>E</sub></em></div>
 
-*Reads:* **spend the fraction a/(a+b) of income on Food and b/(a+b) on Entertainment**, then divide by each price to get quantities. The **exponents are the expenditure shares.** **Worked (`U = F^{0.5}E^{0.5}`, so a=b=0.5, I=22, p_F=3, p_E=2):** `F* = 0.5·22/3 = 3.67`, `E* = 0.5·22/2 = 5.5` — same answer as the tangency method above, in one line. *(Notice each good's demand **doesn't depend on the other good's price** — a special Cobb-Douglas feature.)*
-- **The appendix method (§5.7) — Lagrange:** for a general `U`, combine objective + constraint into `ℒ = U(F,E) + λ(I − p_F F − p_E E)`, set the three partials to zero, and the first two give back **`MU_F/MU_E = p_F/p_E`** — the same tangency condition. `λ` = the **marginal utility of income** ("how much extra utility one more euro of income buys"). *You won't need Lagrange for the exam, but know that it reproduces MRS = MRT.*
-- **The payoff (Ch. 6 foreshadow):** change `p_F`, re-solve the optimum, and record the new `F*` — repeat, and the `(p_F, F*)` pairs **trace out the demand curve.** *This is why we built all this machinery: choice → demand.*
+*Reads:* **spend the fraction a/(a+b) of income on Food and b/(a+b) on Entertainment**, then divide by each price to get quantities. The **exponents are the expenditure shares.** **Worked (U = F<sup>0.5</sup>E<sup>0.5</sup>, so a=b=0.5, I=22, p<sub>F</sub>=3, p<sub>E</sub>=2):** `F* = 0.5·22/3 = 3.67`, `E* = 0.5·22/2 = 5.5` — same answer as the tangency method above, in one line. *(Notice each good's demand **doesn't depend on the other good's price** — a special Cobb-Douglas feature.)*
+- **The appendix method (§5.7) — Lagrange:** for a general `U`, combine objective + constraint into ℒ = U(F,E) + λ(I − p<sub>F</sub> F − p<sub>E</sub> E), set the three partials to zero, and the first two give back **MU<sub>F</sub>/MU<sub>E</sub> = p<sub>F</sub>/p<sub>E</sub>** — the same tangency condition. `λ` = the **marginal utility of income** ("how much extra utility one more euro of income buys"). *You won't need Lagrange for the exam, but know that it reproduces MRS = MRT.*
+- **The payoff (Ch. 6 foreshadow):** change p<sub>F</sub>, re-solve the optimum, and record the new `F*` — repeat, and the (p<sub>F</sub>, F&#42;) pairs **trace out the demand curve.** *This is why we built all this machinery: choice → demand.*
 
 ![Two stacked panels showing how a demand curve is built from consumer choice. Top: as the good's price falls (3 → 1.5 → 1) the budget line pivots outward and the optimum moves e₁ → e₂ → e₃, buying more of the good (q = 2, 4, 6). Bottom: reading each optimum down as a (quantity, price) point — a, b, c — and joining them traces the downward-sloping demand curve D.](figures/l4-derive-demand.png)
 
@@ -950,12 +950,12 @@ With E_S = 2 and |E_D| = 4: **consumer share = 2 ÷ (2+4) = 1/3**, **producer sh
 | Concept | Formula | In words |
 |---|---|---|
 | **Utility represents preferences** | `a ≻ b ⟺ U(a) > U(b)` | numbers rank bundles (**ordinal**) |
-| **Marginal utility** | `MU_F = ∂U/∂F` | extra utility per extra unit; usually **diminishing** |
-| **MRS (slope of indifference curve)** | `MRS = MU_F / MU_E` | how much E you'll trade for one more F, same utility |
-| **Budget line** | `I = p_F·F + p_E·E` → `E = I/p_E − (p_F/p_E)F` | what you can afford; slope `−p_F/p_E` |
-| **MRT (slope of budget line)** | `MRT = p_F / p_E` | how the **market** lets you trade F for E |
-| **Consumer optimum** | `MRS = MRT` ⟺ `MU_F/MU_E = p_F/p_E` ⟺ `MU_F/p_F = MU_E/p_E` | tangency = equal MU per euro |
-| **Cobb-Douglas demands** (`U=F^a E^b`) | `F* = a/(a+b) · I/p_F`,  `E* = b/(a+b) · I/p_E` | spend constant income shares |
+| **Marginal utility** | MU<sub>F</sub> = ∂U/∂F | extra utility per extra unit; usually **diminishing** |
+| **MRS (slope of indifference curve)** | MRS = MU<sub>F</sub> / MU<sub>E</sub> | how much E you'll trade for one more F, same utility |
+| **Budget line** | I = p<sub>F</sub>·F + p<sub>E</sub>·E → E = I/p<sub>E</sub> − (p<sub>F</sub>/p<sub>E</sub>)F | what you can afford; slope −p<sub>F</sub>/p<sub>E</sub> |
+| **MRT (slope of budget line)** | MRT = p<sub>F</sub> / p<sub>E</sub> | how the **market** lets you trade F for E |
+| **Consumer optimum** | `MRS = MRT` ⟺ MU<sub>F</sub>/MU<sub>E</sub> = p<sub>F</sub>/p<sub>E</sub> ⟺ MU<sub>F</sub>/p<sub>F</sub> = MU<sub>E</sub>/p<sub>E</sub> | tangency = equal MU per euro |
+| **Cobb-Douglas demands** (U=F<sup>a</sup> E<sup>b</sup>) | F&#42; = a/(a+b) · I/p<sub>F</sub>,  E&#42; = b/(a+b) · I/p<sub>E</sub> | spend constant income shares |
 
 ### Key terms
 
@@ -968,20 +968,20 @@ With E_S = 2 and |E_D| = 4: **consumer share = 2 ÷ (2+4) = 1/3**, **producer sh
 | **Utility function** | numbers on bundles preserving the ranking (**ordinal**) |
 | **Marginal utility (MU)** | ∂U/∂(good); extra utility from one more unit |
 | **Indifference curve** | all bundles of equal utility |
-| **MRS** | slope of indifference curve = MU_F/MU_E |
-| **Budget constraint / line** | `I = p_F F + p_E E`; the opportunity set |
-| **MRT** | slope of budget line = p_F/p_E |
+| **MRS** | slope of indifference curve = MU<sub>F</sub>/MU<sub>E</sub> |
+| **Budget constraint / line** | I = p<sub>F</sub> F + p<sub>E</sub> E; the opportunity set |
+| **MRT** | slope of budget line = p<sub>F</sub>/p<sub>E</sub> |
 | **Consumer optimum** | highest reachable curve tangent to the budget line |
 | **Interior / corner solution** | some of both goods / all of one good |
 | **Behavioral economics** | systematic deviations from the rational model |
 | **Loss aversion / endowment effect** | losses hurt more than equal gains; owning raises valuation |
 
 ### Exam pointers
-- **Draw the machine, then solve it.** For "find the optimal bundle": (1) write `MRS = MU_F/MU_E`, (2) set `MRS = p_F/p_E`, (3) combine with the **budget line** `I = p_F F + p_E E`, (4) solve the two equations. *Two equations, two unknowns — always.*
-- **Cobb-Douglas → use the shortcut.** If `U = F^a E^b`, jump straight to `F* = a/(a+b)·I/p_F`. Saves time; derive it once so you trust it.
-- **Check the second good.** After finding one quantity, plug back into the budget line for the other, and **verify it satisfies the constraint** (`p_F F* + p_E E* = I`).
-- **MRS = MU of the x-axis good over MU of the y-axis good.** Getting the ratio upside-down is the #1 error. If Food is on the x-axis, `MRS = MU_F/MU_E` and the tangency is `MU_F/MU_E = p_F/p_E`.
-- **Corner solutions:** perfect substitutes → compare `MU_F/p_F` vs `MU_E/p_E` and spend everything on the winner. Perfect complements → ignore the price ratio, use the **fixed ratio + budget line.**
+- **Draw the machine, then solve it.** For "find the optimal bundle": (1) write MRS = MU<sub>F</sub>/MU<sub>E</sub>, (2) set MRS = p<sub>F</sub>/p<sub>E</sub>, (3) combine with the **budget line** I = p<sub>F</sub> F + p<sub>E</sub> E, (4) solve the two equations. *Two equations, two unknowns — always.*
+- **Cobb-Douglas → use the shortcut.** If U = F<sup>a</sup> E<sup>b</sup>, jump straight to F&#42; = a/(a+b)·I/p<sub>F</sub>. Saves time; derive it once so you trust it.
+- **Check the second good.** After finding one quantity, plug back into the budget line for the other, and **verify it satisfies the constraint** (p<sub>F</sub> F&#42; + p<sub>E</sub> E&#42; = I).
+- **MRS = MU of the x-axis good over MU of the y-axis good.** Getting the ratio upside-down is the #1 error. If Food is on the x-axis, MRS = MU<sub>F</sub>/MU<sub>E</sub> and the tangency is MU<sub>F</sub>/MU<sub>E</sub> = p<sub>F</sub>/p<sub>E</sub>.
+- **Corner solutions:** perfect substitutes → compare MU<sub>F</sub>/p<sub>F</sub> vs MU<sub>E</sub>/p<sub>E</sub> and spend everything on the winner. Perfect complements → ignore the price ratio, use the **fixed ratio + budget line.**
 - **Comparative statics language:** income change = **parallel shift**; own-price change = **pivot**. Re-solving the optimum after a price change is how you **derive a demand curve** (Ch. 6).
 - **Ordinal, not cardinal:** never say "twice as happy." Utility numbers only **rank.**
 - **Behavioral:** be able to name the bias from a scenario (endowment effect, loss aversion, framing, self-control, overconfidence) and say it's a **systematic** (not random) deviation.
@@ -999,23 +999,23 @@ With E_S = 2 and |E_D| = 4: **consumer share = 2 ÷ (2+4) = 1/3**, **producer sh
 
 **3.** `U = √(EF)`. (a) Find the utility of **(E 2, F 8)**, **(E 4, F 4)**, **(E 8, F 2)**, **(E 5, F 5)**. (b) Which lie on the **same** indifference curve? (c) Rank all four bundles.
 
-**4.** `U = F^{0.5} E^{0.5}`. (a) Derive `MU_F` and `MU_E`. (b) Evaluate both at **(F 4, E 9)**. (c) Does `MU_F` rise or fall as F increases (E fixed)? Name the principle.
+**4.** U = F<sup>0.5</sup> E<sup>0.5</sup>. (a) Derive MU<sub>F</sub> and MU<sub>E</sub>. (b) Evaluate both at **(F 4, E 9)**. (c) Does MU<sub>F</sub> rise or fall as F increases (E fixed)? Name the principle.
 
 **5.** For `U = √(EF)`, show that **MRS = E/F**. Then compute the MRS at **(E 2, F 8)** and at **(E 8, F 2)** and interpret the difference in one sentence.
 
-**6.** Income **I = 40**, `p_F = 4`, `p_E = 2`. (a) Write the budget line as `E = …`. (b) Give both intercepts and the slope. (c) Is **(F 6, E 8)** affordable? (d) What is the **MRT**, and what does it mean?
+**6.** Income **I = 40**, p<sub>F</sub> = 4, p<sub>E</sub> = 2. (a) Write the budget line as `E = …`. (b) Give both intercepts and the slope. (c) Is **(F 6, E 8)** affordable? (d) What is the **MRT**, and what does it mean?
 
-**7.** Same as 6 (`I = 40`, `p_F = 4`, `p_E = 2`). (a) The government gives a **€20 income top-up**. What happens to the budget line? (b) Instead, `p_F` **falls to 2**. What happens? (c) Sketch the difference in words (shift vs pivot).
+**7.** Same as 6 (`I = 40`, p<sub>F</sub> = 4, p<sub>E</sub> = 2). (a) The government gives a **€20 income top-up**. What happens to the budget line? (b) Instead, p<sub>F</sub> **falls to 2**. What happens? (c) Sketch the difference in words (shift vs pivot).
 
-**8.** `U = √(EF)`, **I = 40**, `p_F = 4`, `p_E = 2`. Find the **optimal bundle** using `MRS = MRT` + the budget line. Verify it satisfies the constraint.
+**8.** `U = √(EF)`, **I = 40**, p<sub>F</sub> = 4, p<sub>E</sub> = 2. Find the **optimal bundle** using `MRS = MRT` + the budget line. Verify it satisfies the constraint.
 
-**9.** `U = F^{0.25} E^{0.75}` (Cobb-Douglas), **I = 60**, `p_F = 3`, `p_E = 6`. Use the **expenditure-share shortcut** to find `F*` and `E*`. What share of income goes to each good?
+**9.** U = F<sup>0.25</sup> E<sup>0.75</sup> (Cobb-Douglas), **I = 60**, p<sub>F</sub> = 3, p<sub>E</sub> = 6. Use the **expenditure-share shortcut** to find `F*` and `E*`. What share of income goes to each good?
 
-**10.** *(Perfect substitutes.)* `U = 2F + E`, **I = 24**, `p_F = 3`, `p_E = 2`. (a) Compute `MU_F/p_F` and `MU_E/p_E`. (b) What is the optimal bundle, and why is it a **corner solution**?
+**10.** *(Perfect substitutes.)* `U = 2F + E`, **I = 24**, p<sub>F</sub> = 3, p<sub>E</sub> = 2. (a) Compute MU<sub>F</sub>/p<sub>F</sub> and MU<sub>E</sub>/p<sub>E</sub>. (b) What is the optimal bundle, and why is it a **corner solution**?
 
-**11.** *(Perfect complements.)* `U = min(F, E)`, **I = 30**, `p_F = 2`, `p_E = 3`. Find the optimal bundle. *(Hint: the optimum sits at the corner where `F = E`; combine with the budget line.)*
+**11.** *(Perfect complements.)* `U = min(F, E)`, **I = 30**, p<sub>F</sub> = 2, p<sub>E</sub> = 3. Find the optimal bundle. *(Hint: the optimum sits at the corner where `F = E`; combine with the budget line.)*
 
-**12.** *(Comparative statics.)* Start from problem 8's optimum (`U = √(EF)`, I=40, p_F=4, p_E=2). Now `p_F` **falls to €2**. (a) Find the new optimum. (b) Did the quantity of Food rise or fall? (c) You now have **two `(p_F, F*)` points** — what curve are you tracing out?
+**12.** *(Comparative statics.)* Start from problem 8's optimum (`U = √(EF)`, I=40, p<sub>F</sub>=4, p<sub>E</sub>=2). Now p<sub>F</sub> **falls to €2**. (a) Find the new optimum. (b) Did the quantity of Food rise or fall? (c) You now have **two (p<sub>F</sub>, F&#42;) points** — what curve are you tracing out?
 
 **13.** *(Behavioral.)* Name the bias in each: (a) You keep a concert ticket you'd never pay today's resale price for. (b) "1 in 3 patients survive" feels better than "2 in 3 die." (c) You put your alarm clock across the room so you can't hit snooze. (d) 80% of new founders rate their success odds ≥ 7/10.
 
@@ -1029,23 +1029,23 @@ With E_S = 2 and |E_D| = 4: **consumer share = 2 ÷ (2+4) = 1/3**, **producer sh
 
 **3.** (a) `U = √(EF)`: (E2,F8) → `√16 = 4`; (E4,F4) → `√16 = 4`; (E8,F2) → `√16 = 4`; (E5,F5) → `√25 = 5`. (b) The **first three** (all `E·F = 16`) lie on the **same** indifference curve (U=4). (c) **(E5,F5) ≻ {the other three, which are indifferent to each other}** — i.e. `(5,5) ≻ (2,8) ∼ (4,4) ∼ (8,2)`.
 
-**4.** (a) `MU_F = ∂U/∂F = 0.5 F^{-0.5} E^{0.5} = 0.5√(E/F)`; `MU_E = 0.5 F^{0.5} E^{-0.5} = 0.5√(F/E)`. (b) At (F4,E9): `MU_F = 0.5√(9/4) = 0.5·1.5 = 0.75`; `MU_E = 0.5√(4/9) = 0.5·0.667 = 0.333`. (c) As **F rises**, `√(E/F)` falls → `MU_F` **falls** = **diminishing marginal utility.**
+**4.** (a) MU<sub>F</sub> = ∂U/∂F = 0.5 F<sup>-0.5</sup> E<sup>0.5</sup> = 0.5√(E/F); MU<sub>E</sub> = 0.5 F<sup>0.5</sup> E<sup>-0.5</sup> = 0.5√(F/E). (b) At (F4,E9): MU<sub>F</sub> = 0.5√(9/4) = 0.5·1.5 = 0.75; MU<sub>E</sub> = 0.5√(4/9) = 0.5·0.667 = 0.333. (c) As **F rises**, `√(E/F)` falls → MU<sub>F</sub> **falls** = **diminishing marginal utility.**
 
-**5.** `MRS = MU_F/MU_E = [0.5√(E/F)] / [0.5√(F/E)] = √(E/F)·√(E/F) = E/F`. At **(E2,F8):** `MRS = 2/8 = 0.25`; at **(E8,F2):** `MRS = 8/2 = 4`. **Interpretation:** with lots of F she'll give up only 0.25 E for one more F; with little F she'll give up 4 E — the MRS **falls** as F rises (diminishing MRS / convex curve).
+**5.** MRS = MU<sub>F</sub>/MU<sub>E</sub> = [0.5√(E/F)] / [0.5√(F/E)] = √(E/F)·√(E/F) = E/F. At **(E2,F8):** `MRS = 2/8 = 0.25`; at **(E8,F2):** `MRS = 8/2 = 4`. **Interpretation:** with lots of F she'll give up only 0.25 E for one more F; with little F she'll give up 4 E — the MRS **falls** as F rises (diminishing MRS / convex curve).
 
-**6.** (a) `40 = 4F + 2E` → **`E = 20 − 2F`.** (b) **E-intercept = 20**, **F-intercept = 10**, **slope = −2**. (c) (F6,E8): `4·6 + 2·8 = 24 + 16 = 40` → **exactly affordable** (on the line). (d) **MRT = p_F/p_E = 4/2 = 2** → giving up **1 Food** frees €4, which buys **2 Entertainment.**
+**6.** (a) `40 = 4F + 2E` → **`E = 20 − 2F`.** (b) **E-intercept = 20**, **F-intercept = 10**, **slope = −2**. (c) (F6,E8): `4·6 + 2·8 = 24 + 16 = 40` → **exactly affordable** (on the line). (d) **MRT = p<sub>F</sub>/p<sub>E</sub> = 4/2 = 2** → giving up **1 Food** frees €4, which buys **2 Entertainment.**
 
-**7.** (a) **Income +€20** (`I = 60`): **parallel outward shift** — new intercepts E `= 60/2 = 30`, F `= 60/4 = 15`; **slope unchanged (−2).** (b) **`p_F` falls to 2:** budget **pivots** — E-intercept **unchanged at 20**, F-intercept rises to `40/2 = 20`, slope flattens to `−p_F/p_E = −1`. (c) Income change = **parallel shift** (same slope, more of everything); own-price change = **pivot** (one intercept fixed, slope changes).
+**7.** (a) **Income +€20** (`I = 60`): **parallel outward shift** — new intercepts E `= 60/2 = 30`, F `= 60/4 = 15`; **slope unchanged (−2).** (b) **p<sub>F</sub> falls to 2:** budget **pivots** — E-intercept **unchanged at 20**, F-intercept rises to `40/2 = 20`, slope flattens to −p<sub>F</sub>/p<sub>E</sub> = −1. (c) Income change = **parallel shift** (same slope, more of everything); own-price change = **pivot** (one intercept fixed, slope changes).
 
 **8.** `MRS = E/F` (from problem 5). Set `MRS = MRT`: `E/F = 4/2 = 2` → **`E = 2F`.** Budget: `4F + 2E = 40` → `4F + 2(2F) = 40` → `8F = 40` → **F\* = 5, E\* = 10.** *(Check: `4·5 + 2·10 = 20 + 20 = 40` ✓.)*
 
-**9.** Shortcut for `U = F^{0.25}E^{0.75}` (a=0.25, b=0.75, a+b=1): `F* = 0.25 · 60/3 = 0.25·20 = **5**`; `E* = 0.75 · 60/6 = 0.75·10 = **7.5**`. **Shares:** **25%** of income (€15) on Food, **75%** (€45) on Entertainment. *(Check: `3·5 + 6·7.5 = 15 + 45 = 60` ✓.)*
+**9.** Shortcut for U = F<sup>0.25</sup>E<sup>0.75</sup> (a=0.25, b=0.75, a+b=1): `F* = 0.25 · 60/3 = 0.25·20 = **5**`; `E* = 0.75 · 60/6 = 0.75·10 = **7.5**`. **Shares:** **25%** of income (€15) on Food, **75%** (€45) on Entertainment. *(Check: `3·5 + 6·7.5 = 15 + 45 = 60` ✓.)*
 
-**10.** `U = 2F + E`: `MU_F = 2`, `MU_E = 1`. (a) **`MU_F/p_F = 2/3 ≈ 0.67`**; **`MU_E/p_E = 1/2 = 0.5`.** (b) Food gives **more utility per euro** (0.67 > 0.5) and the rate is **constant** (perfect substitutes), so spend **everything on Food**: `F* = I/p_F = 24/3 = **8**, E* = 0`. **Corner solution** because `MU_F/p_F ≠ MU_E/p_E` *everywhere* — there's no interior tangency; the highest indifference (straight) line touches the budget line **on the F-axis.**
+**10.** `U = 2F + E`: MU<sub>F</sub> = 2, MU<sub>E</sub> = 1. (a) **MU<sub>F</sub>/p<sub>F</sub> = 2/3 ≈ 0.67**; **MU<sub>E</sub>/p<sub>E</sub> = 1/2 = 0.5.** (b) Food gives **more utility per euro** (0.67 > 0.5) and the rate is **constant** (perfect substitutes), so spend **everything on Food**: F&#42; = I/p<sub>F</sub> = 24/3 = &#42;&#42;8&#42;&#42;, E&#42; = 0. **Corner solution** because MU<sub>F</sub>/p<sub>F</sub> ≠ MU<sub>E</sub>/p<sub>E</sub> *everywhere* — there's no interior tangency; the highest indifference (straight) line touches the budget line **on the F-axis.**
 
 **11.** `U = min(F,E)`: no point in having more of one than the other, so the optimum has **`F = E`.** Budget: `2F + 3E = 30` with `E = F` → `2F + 3F = 30` → `5F = 30` → **F\* = E\* = 6.** *(Check: `2·6 + 3·6 = 12 + 18 = 30` ✓.)* *(Note: the price ratio is irrelevant to the ratio of goods — only to how much of the fixed bundle you can afford.)*
 
-**12.** Now `p_F = 2`, `p_E = 2`, I = 40. `MRS = E/F = p_F/p_E = 2/2 = 1` → **`E = F`.** Budget: `2F + 2E = 40` with `E = F` → `4F = 40` → **F\* = 10, E\* = 10.** (b) Food **rose from 5 to 10** as its price fell 4→2 (a downward-sloping demand response). (c) The two points **(p_F=4, F=5)** and **(p_F=2, F=10)** are two points on the consumer's **demand curve for Food.**
+**12.** Now p<sub>F</sub> = 2, p<sub>E</sub> = 2, I = 40. MRS = E/F = p<sub>F</sub>/p<sub>E</sub> = 2/2 = 1 → **`E = F`.** Budget: `2F + 2E = 40` with `E = F` → `4F = 40` → **F\* = 10, E\* = 10.** (b) Food **rose from 5 to 10** as its price fell 4→2 (a downward-sloping demand response). (c) The two points **(p<sub>F</sub>=4, F=5)** and **(p<sub>F</sub>=2, F=10)** are two points on the consumer's **demand curve for Food.**
 
 **13.** (a) **Endowment effect / sunk-cost + status-quo bias** (you value it more because you own it). (b) **Framing effect** (same facts, "survive" vs "die"). (c) **Lack of self-control** — a commitment device (planner constrains the future doer). (d) **Overconfidence.**
 
@@ -1058,8 +1058,8 @@ With E_S = 2 and |E_D| = 4: **consumer share = 2 ÷ (2+4) = 1/3**, **producer sh
 
 - **"More is better" has a loophole:** economists just **redefine bads as the absence of the bad** — you don't demand pollution, you demand *clean air.* A neat trick that keeps monotonicity intact.
 - **Utility is unobservable — so numbers lie.** `U = 8` is not "twice as good" as `U = 4`; utility is purely **ordinal.** Early economists agonised over this; the modern answer is "we only ever need the ranking."
-- **The bang-for-your-buck rule is the whole optimum.** `MU_F/p_F = MU_E/p_E` — at the best bundle, the **last euro** spent on each good buys the **same** extra utility. If it didn't, you'd move money to the better-value good. That's *all* tangency means.
-- **Cobb-Douglas people are creatures of habit:** with `U = F^a E^b` you always spend the **same share** of income on each good — no matter how rich you get or how prices move. That's why it's the field's favourite functional form.
+- **The bang-for-your-buck rule is the whole optimum.** MU<sub>F</sub>/p<sub>F</sub> = MU<sub>E</sub>/p<sub>E</sub> — at the best bundle, the **last euro** spent on each good buys the **same** extra utility. If it didn't, you'd move money to the better-value good. That's *all* tangency means.
+- **Cobb-Douglas people are creatures of habit:** with U = F<sup>a</sup> E<sup>b</sup> you always spend the **same share** of income on each good — no matter how rich you get or how prices move. That's why it's the field's favourite functional form.
 - **Left shoes are worthless alone.** Perfect complements (L-shaped curves) are why a single earring, one glove, or a lone right shoe adds **zero** utility — you need the matching unit.
 - **The ultimatum game breaks "Homo economicus."** Offered a lopsided split, people **pay real money to punish unfairness** — and this holds from Pittsburgh to Papua New Guinea. Fairness is not a Western quirk.
 - **You'd sell your coffee mug for far more than you'd pay for it.** The **endowment effect**: Cornell students valued a randomly-given mug **2–4× higher** than students who didn't get one. Ownership rewires valuation.
@@ -1111,7 +1111,7 @@ With E_S = 2 and |E_D| = 4: **consumer share = 2 ÷ (2+4) = 1/3**, **producer sh
 
 ***Core:*** the general tool for constrained optimization (met in [L4's appendix](#micro4-comparative)). Build a function that bolts the constraint onto the objective with a multiplier **λ**.
 
-$$\mathcal{L} = U(q_1,q_2) + \lambda\,(Y - p_1 q_1 - p_2 q_2)$$
+$$\mathcal{L} = U(q<sub>1</sub>,q<sub>2</sub>) + \lambda\,(Y - p<sub>1</sub> q<sub>1</sub> - p<sub>2</sub> q<sub>2</sub>)$$
 
 - **First-order conditions** (set each partial derivative to 0):
   - `∂𝓛/∂q₁ = MU₁ − λp₁ = 0`
@@ -1126,7 +1126,7 @@ $$\mathcal{L} = U(q_1,q_2) + \lambda\,(Y - p_1 q_1 - p_2 q_2)$$
 
 ***Core:*** utility maximization has a **mirror image.** Instead of *"maximise utility for a given budget,"* ask *"**minimise the spending** needed to reach a given utility `Ū`."* Same tangency, approached from the other side.
 
-$$\min\; p_1 q_1 + p_2 q_2 \quad \text{subject to}\quad U(q_1,q_2) = \bar U$$
+$$\min\; p<sub>1</sub> q<sub>1</sub> + p<sub>2</sub> q<sub>2</sub> \quad \text{subject to}\quad U(q<sub>1</sub>,q<sub>2</sub>) = \bar U$$
 
 - **The solution is the *expenditure function* `E(p₁, p₂, Ū)`** — the **least money** needed to achieve utility `Ū` at prices `(p₁, p₂)`.
 - **It gives the *Hicksian* (compensated) demands** — quantities as functions of prices holding **utility** constant (rather than income). *This is exactly the object the **substitution effect** uses below* — it asks how you'd re-shop if you had to stay on the **same indifference curve** but faced new relative prices.
@@ -1303,7 +1303,7 @@ $$\textbf{Total effect} \;=\; \textbf{substitution effect} \;+\; \textbf{income 
 
   **Q = f(K, L).**
 
-  The lecture's running form is **Cobb-Douglas**, e.g. **Q = √(KL) = K^½ L^½.** It can also be written as a **table** (output for each K-row × L-column).
+  The lecture's running form is **Cobb-Douglas**, e.g. **Q = √(KL) = K<sup>½</sup> L<sup>½</sup>.** It can also be written as a **table** (output for each K-row × L-column).
 
 <a id="micro6-timing"></a>
 ## Short run vs long run (timing matters)
@@ -1344,7 +1344,7 @@ $$\textbf{Total effect} \;=\; \textbf{substitution effect} \;+\; \textbf{income 
 | **Increasing returns (IRS)** | output **more than doubles** | f(αK, αL) > α·f(K,L) | specialisation; one big plant beats two small |
 | **Decreasing returns (DRS)** | output **less than doubles** | f(αK, αL) < α·f(K,L) | coordination gets harder as the firm grows |
 
-- **Worked checks:** **Q = √(KL)** → f(αK,αL) = (αK)^½(αL)^½ = **α·√(KL)** → **CRS.** **Q = K²L²** → (αK)²(αL)² = **α⁴·K²L²** → **IRS.**
+- **Worked checks:** **Q = √(KL)** → f(αK,αL) = (αK)<sup>½</sup>(αL)<sup>½</sup> = **α·√(KL)** → **CRS.** **Q = K²L²** → (αK)²(αL)² = **α⁴·K²L²** → **IRS.**
 - **Cobb-Douglas shortcut:** **sum the exponents.** Sum **= 1 → CRS; > 1 → IRS; < 1 → DRS.**
 - *(Don't confuse with **economies of scale**, a **cost** idea: falling **long-run ATC** as output grows — linked to IRS but not identical.)*
 
@@ -1447,7 +1447,7 @@ $$\textbf{Total effect} \;=\; \textbf{substitution effect} \;+\; \textbf{income 
 ### Formula sheet
 | Concept | Formula |
 |---|---|
-| Production function | Q = f(K, L); Cobb-Douglas Q = K^a L^b |
+| Production function | Q = f(K, L); Cobb-Douglas Q = K<sup>a</sup> L<sup>b</sup> |
 | Marginal product of labour | MP<sub>L</sub> = ∂Q/∂L (for Q = √(KL): ½√(K/L)) |
 | Returns to scale | f(αK, αL) = α·f ⇒ CRS; > α·f ⇒ IRS; < α·f ⇒ DRS (Cobb-Douglas: a + b vs 1) |
 | Total / average costs | TC = VC + FC; ATC = TC/Q; AVC = VC/Q; AFC = FC/Q |
@@ -1475,7 +1475,7 @@ $$\textbf{Total effect} \;=\; \textbf{substitution effect} \;+\; \textbf{income 
 > **Solution.** Free entry drives price to **min ATC.** Minimise ATC = 2q + 50 + 50/q: dATC/dq = 2 − 50/q² = 0 → q² = 25 → **q\* = 5**, giving **min ATC = 2(5) + 50 + 50/5 = 70.** So the **LR price = 70.** Market quantity from demand: Q = 210 − 70 = **140.** Number of firms **n = Q / q\* = 140 / 5 = 28.** Each firm's profit **π = (p − ATC)·q = (70 − 70)·5 = 0** — zero economic profit, as required. *(Entry has pushed the price down from 100 to 70 and wiped out the short-run profit.)*
 
 **Problem 3 — returns to scale & cost minimisation.**
-*(a)* Does **Q = K^(1/3) L^(1/2)** show increasing, constant or decreasing returns to scale?
+*(a)* Does **Q = K<sup>1/3</sup> L<sup>1/2</sup>** show increasing, constant or decreasing returns to scale?
 *(b)* A firm produces with **Q = √(KL)**, wage **w = 4**, rental rate **r = 1.** In what proportion should it use L and K?
 
 > **Solution.** **(a)** Sum of exponents = 1/3 + 1/2 = **5/6 < 1 → decreasing returns to scale.**
@@ -1894,7 +1894,7 @@ The firm's own (**residual**) demand elasticity depends on the market elasticity
 
 - **The problem = the consumer's, mirror-imaged.** Objective = the **production function Q(L, K)** (like utility U); constraint = the **isocost** **C = wL + rK** (like the budget), where **w** = wage, **r** = rental rate of capital.
 - **Isoquant** = all (L, K) giving the **same output** (the firm's indifference curve). **Isocost** = all (L, K) costing the **same** total (the firm's budget line); its slope is **−w/r**.
-- **MRTS** (marginal rate of technical substitution) = slope of the isoquant = how much K one extra L replaces at constant output = **MP_L / MP_K**.
+- **MRTS** (marginal rate of technical substitution) = slope of the isoquant = how much K one extra L replaces at constant output = **MP<sub>L</sub> / MP<sub>K</sub>**.
 - **Three equivalent cost-minimisation rules:**
   1. **Lowest-isocost rule** — pick where the **lowest** isocost line just **touches** the target isoquant.
   2. **Tangency rule** — pick where the isoquant is **tangent** to the isocost: **MRTS = w/r**.
@@ -1920,8 +1920,8 @@ The firm's own (**residual**) demand elasticity depends on the market elasticity
 | PS vs profit | PS = profit + FC (⇒ PS = profit if F = 0) | they coincide in the long run |
 | Social welfare | **W = CS + PS** | total surplus; max at competitive eq. |
 | Deadweight loss | lost (CS + PS) from a distortion | surplus no one captures |
-| Cost-min (tangency) | MRTS = MP_L/MP_K = **w/r** | isoquant tangent to isocost |
-| Cost-min (last-dollar) | **MP_L/w = MP_K/r** | equal marginal product per dollar |
+| Cost-min (tangency) | MRTS = MP<sub>L</sub>/MP<sub>K</sub> = **w/r** | isoquant tangent to isocost |
+| Cost-min (last-dollar) | **MP<sub>L</sub>/w = MP<sub>K</sub>/r** | equal marginal product per dollar |
 | Cost-min (Lagrangian) | ℒ = wL + rK + λ(q̄ − Q(L,K)) | λ = marginal cost |
 
 ---
@@ -2442,13 +2442,13 @@ Ronaldo (a proud left-footer) loves scoring, and **loves scoring to the left eve
 <a id="prac-p1"></a>
 ## Problem 1 — Consumer choice
 
-Unless stated, income **I = 120**, prices **pₓ = 2, p_y = 3.**
+Unless stated, income **I = 120**, prices **pₓ = 2, p<sub>y</sub> = 3.**
 
-**A.** Nora's utility is **U(x,y) = x^{0.4}·y^{0.6}**. Derive her **MRS**, then find her optimal bundle (x\*, y\*).
-**B.** The government wants to move Nora to exactly **x\* = 30, y\* = 10** (same income I = 120) by **changing the two prices**. Find prices pₓ, p_y that make that bundle her optimum.
-**C.** Oliver has **U(x,y) = 2x + y** (same I, pₓ = 2, p_y = 3). Find his optimal bundle. Explain using the "utility-per-krone" logic.
+**A.** Nora's utility is **U(x,y) = x<sup>0.4</sup>·y<sup>0.6</sup>**. Derive her **MRS**, then find her optimal bundle (x\*, y\*).
+**B.** The government wants to move Nora to exactly **x\* = 30, y\* = 10** (same income I = 120) by **changing the two prices**. Find prices pₓ, p<sub>y</sub> that make that bundle her optimum.
+**C.** Oliver has **U(x,y) = 2x + y** (same I, pₓ = 2, p<sub>y</sub> = 3). Find his optimal bundle. Explain using the "utility-per-krone" logic.
 **D.** Petra has **U(x,y) = min{x, 2y}** (same I, prices). Find her optimal bundle and her utility.
-**E.** For **U = x^{0.5}·y^{0.5}**, derive **MUₓ**. Compute MUₓ at (x = 16, y = 1) and at (x = 4, y = 1). Explain why they differ.
+**E.** For **U = x<sup>0.5</sup>·y<sup>0.5</sup>**, derive **MUₓ**. Compute MUₓ at (x = 16, y = 1) and at (x = 4, y = 1). Explain why they differ.
 
 ---
 
@@ -2529,11 +2529,11 @@ Find the **mixed-strategy Nash equilibrium** and each player's expected payoff.
 ## ★ Worked solutions
 
 ### Solution 1 — Consumer choice
-**A.** Cobb-Douglas **U = x^{0.4}y^{0.6}.** MUₓ = 0.4·x^{−0.6}y^{0.6}, MU_y = 0.6·x^{0.4}y^{−0.4}, so **MRS = MUₓ/MU_y = (0.4/0.6)·(y/x) = (2/3)(y/x).** Optimum: MRS = pₓ/p_y = 2/3 ⇒ (2/3)(y/x) = 2/3 ⇒ **y = x.** Budget 2x + 3y = 120 with y = x ⇒ 5x = 120 ⇒ **x\* = 24, y\* = 24.** *(Shortcut: Cobb-Douglas spends share 0.4 on x: pₓx = 0.4·120 = 48 ⇒ x = 24.)*
-**B.** Use the share rule in reverse: **pₓ·x\* = 0.4·I** ⇒ pₓ·30 = 48 ⇒ **pₓ = 1.6**; **p_y·y\* = 0.6·I** ⇒ p_y·10 = 72 ⇒ **p_y = 7.2.** *(Check: 1.6·30 + 7.2·10 = 48 + 72 = 120 ✓.)*
-**C.** Perfect substitutes **U = 2x + y**, so **MRS = 2** (constant). Utility per krone: good x = MUₓ/pₓ = 2/2 = **1**; good y = MU_y/p_y = 1/3. Since x gives more utility per krone, **spend everything on x**: **x\* = I/pₓ = 60, y\* = 0** (corner solution).
+**A.** Cobb-Douglas **U = x<sup>0.4</sup>y<sup>0.6</sup>.** MUₓ = 0.4·x<sup>−0.6</sup>y<sup>0.6</sup>, MU<sub>y</sub> = 0.6·x<sup>0.4</sup>y<sup>−0.4</sup>, so **MRS = MUₓ/MU<sub>y</sub> = (0.4/0.6)·(y/x) = (2/3)(y/x).** Optimum: MRS = pₓ/p<sub>y</sub> = 2/3 ⇒ (2/3)(y/x) = 2/3 ⇒ **y = x.** Budget 2x + 3y = 120 with y = x ⇒ 5x = 120 ⇒ **x\* = 24, y\* = 24.** *(Shortcut: Cobb-Douglas spends share 0.4 on x: pₓx = 0.4·120 = 48 ⇒ x = 24.)*
+**B.** Use the share rule in reverse: **pₓ·x\* = 0.4·I** ⇒ pₓ·30 = 48 ⇒ **pₓ = 1.6**; **p<sub>y</sub>·y\* = 0.6·I** ⇒ p<sub>y</sub>·10 = 72 ⇒ **p<sub>y</sub> = 7.2.** *(Check: 1.6·30 + 7.2·10 = 48 + 72 = 120 ✓.)*
+**C.** Perfect substitutes **U = 2x + y**, so **MRS = 2** (constant). Utility per krone: good x = MUₓ/pₓ = 2/2 = **1**; good y = MU<sub>y</sub>/p<sub>y</sub> = 1/3. Since x gives more utility per krone, **spend everything on x**: **x\* = I/pₓ = 60, y\* = 0** (corner solution).
 **D.** Leontief **U = min{x, 2y}**: no waste ⇒ **x = 2y.** Budget 2x + 3y = 120 with x = 2y ⇒ 4y + 3y = 120 ⇒ **y\* = 120/7 ≈ 17.1, x\* = 240/7 ≈ 34.3.** Utility = min{x, 2y} = **x ≈ 34.3.**
-**E.** **MUₓ = 0.5·x^{−0.5}y^{0.5} = 0.5·√(y/x).** At (16,1): 0.5·√(1/16) = 0.5·0.25 = **0.125.** At (4,1): 0.5·√(1/4) = 0.5·0.5 = **0.25.** The person with **less x** has the **higher MUₓ** — **diminishing marginal utility** (each extra unit of x is worth less the more x you already have).
+**E.** **MUₓ = 0.5·x<sup>−0.5</sup>y<sup>0.5</sup> = 0.5·√(y/x).** At (16,1): 0.5·√(1/16) = 0.5·0.25 = **0.125.** At (4,1): 0.5·√(1/4) = 0.5·0.5 = **0.25.** The person with **less x** has the **higher MUₓ** — **diminishing marginal utility** (each extra unit of x is worth less the more x you already have).
 
 ### Solution 2 — Markets, taxes & externalities
 **A.** 120 − 2Q = 20 + 2Q ⇒ 100 = 4Q ⇒ **Q\* = 25, p\* = 70.** Demand Q = 60 − p/2 ⇒ dQ/dp = −½, so **ε_D = −½·(70/25) = −1.4.** Supply Q = (p−20)/2 ⇒ dQ/dp = ½, so **ε_S = ½·(70/25) = 1.4.**

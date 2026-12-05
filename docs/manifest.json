@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:24:50.907Z",
+  "generatedAt": "2026-12-05T11:13:32.467Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -7,14 +7,14 @@
       "full": {
         "title": "Applied Microeconomics — Full notes",
         "pdf": "pdfs/applied-micro/Applied-Micro-Notes.pdf",
-        "sizeKB": 15530
+        "sizeKB": 15625
       },
       "parts": [
         {
           "slug": "lecture-1",
           "title": "Lecture 1: Principles of Economics (Chapter 1)",
           "pdf": "pdfs/applied-micro/lecture-1.pdf",
-          "sizeKB": 9167,
+          "sizeKB": 9168,
           "section": null,
           "exercises": {
             "json": "exercises/applied-micro/lecture-1.json",
@@ -25,7 +25,7 @@
           "slug": "lecture-2",
           "title": "Lecture 2: Supply and Demand (Chapter 2)",
           "pdf": "pdfs/applied-micro/lecture-2.pdf",
-          "sizeKB": 1230,
+          "sizeKB": 1268,
           "section": null,
           "exercises": {
             "json": "exercises/applied-micro/lecture-2.json",
@@ -36,7 +36,7 @@
           "slug": "lecture-3",
           "title": "Lecture 3: Elasticities & Taxes — the Supply & Demand model II (Ch. 2 recap · §6.4)",
           "pdf": "pdfs/applied-micro/lecture-3.pdf",
-          "sizeKB": 1439,
+          "sizeKB": 1457,
           "section": null,
           "exercises": {
             "json": "exercises/applied-micro/lecture-3.json",
@@ -47,7 +47,7 @@
           "slug": "lecture-4",
           "title": "Lecture 4: Consumer Choice (Chapter 5)",
           "pdf": "pdfs/applied-micro/lecture-4.pdf",
-          "sizeKB": 1171,
+          "sizeKB": 1190,
           "section": null,
           "exercises": {
             "json": "exercises/applied-micro/lecture-4.json",
@@ -58,7 +58,7 @@
           "slug": "lecture-5",
           "title": "Lecture 5: Applying Consumer Theory (Chapter 5 · §6.5)",
           "pdf": "pdfs/applied-micro/lecture-5.pdf",
-          "sizeKB": 1209,
+          "sizeKB": 1223,
           "section": null,
           "exercises": {
             "json": "exercises/applied-micro/lecture-5.json",
@@ -69,7 +69,7 @@
           "slug": "lecture-6",
           "title": "Lecture 6: Firms and Production (Chapters 3–4)",
           "pdf": "pdfs/applied-micro/lecture-6.pdf",
-          "sizeKB": 806,
+          "sizeKB": 812,
           "section": null,
           "exercises": {
             "json": "exercises/applied-micro/lecture-6.json",
@@ -91,7 +91,7 @@
           "slug": "lecture-8",
           "title": "Lecture 8/9: The Benefits of Competition & How to Produce (Chapters 7 · 3.5)",
           "pdf": "pdfs/applied-micro/lecture-8.pdf",
-          "sizeKB": 470,
+          "sizeKB": 480,
           "section": null,
           "exercises": {
             "json": "exercises/applied-micro/lecture-8.json",
@@ -135,7 +135,7 @@
           "slug": "exam-style-practice-problems-with-full-solutions",
           "title": "★ Exam-Style Practice Problems (with full solutions)",
           "pdf": "pdfs/applied-micro/exam-style-practice-problems-with-full-solutions.pdf",
-          "sizeKB": 277,
+          "sizeKB": 293,
           "section": null
         }
       ],
