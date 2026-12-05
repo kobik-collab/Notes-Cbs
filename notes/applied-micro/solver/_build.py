@@ -2756,6 +2756,16 @@ for k, n in N.items():
         b = _best(o["to"])
         if b >= 0: o["stars"] = b
 
+
+# ============================================================ "probably not on the exam" note (risk)
+RISK_NOTE = "Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026)."
+for k, n in N.items():
+    if n["type"] == "recipe" and (n.get("tag") == "Risk" or k == "def-risk"):
+        n["note"] = RISK_NOTE
+N["risk"]["help"] = "⚠️ " + RISK_NOTE + "\n\n" + (N["risk"].get("help") or "")
+for o in N["start"]["options"]:
+    if o["to"] == "risk": o["note"] = "Will probably not be on the exam"
+
 # ============================================================ GLOSSARY: explain each term the first time it is used on a page
 # Rendered as a small grey "(= …)" after the term. Marker syntax: ⟨= gloss⟩ (both renderers turn it into a span).
 GLOSS = [

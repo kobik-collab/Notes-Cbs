@@ -566,3 +566,4 @@ main {
 .sv-opt .sv-stars { float: right; margin-top: -30px; }
 .sv-opt-top { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; }
 .sv-opt .sv-stars { float: none; margin-top: 0; flex: 0 0 auto; }
+.sv-note { color: #b4541a; font-weight: 600; font-size: 16px; margin: -14px 0 22px; } .sv-opt .sv-note { margin: 4px 0 0; }

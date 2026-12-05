@@ -18,7 +18,8 @@
      "label": "Risk & expected utility",
      "cue": "A person faces a gamble with chances. You see probabilities (20% / 80%), U(Y) like √Y or Y², and words like lottery, insurance, risk averse ⟨= dislikes risk⟩.",
      "to": "risk",
-     "stars": 4
+     "stars": 4,
+     "note": "Will probably not be on the exam"
     },
     {
      "label": "Firm costs & perfect competition",
@@ -5049,7 +5050,7 @@
    "type": "choice",
    "title": "Risk: which kind of question?",
    "short": "Risk",
-   "help": "**EV** = average money. **EU** = average happiness. **CE** = sure money that feels as good as the gamble.",
+   "help": "⚠️ Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026).\n\n**EV** = average money. **EU** = average happiness. **CE** = sure money that feels as good as the gamble.",
    "options": [
     {
      "label": "Risk averse, neutral or loving?",
@@ -5118,7 +5119,8 @@
     "recent": 2,
     "old": 2,
     "stars": 2
-   }
+   },
+   "note": "Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026)."
   },
   "r-eu": {
    "type": "recipe",
@@ -5191,7 +5193,8 @@
     "recent": 4,
     "old": 2,
     "stars": 3
-   }
+   },
+   "note": "Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026)."
   },
   "r-ce": {
    "type": "recipe",
@@ -5286,7 +5289,8 @@
     "recent": 7,
     "old": 0,
     "stars": 4
-   }
+   },
+   "note": "Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026)."
   },
   "r-insurance": {
    "type": "recipe",
@@ -5353,7 +5357,8 @@
     "recent": 1,
     "old": 3,
     "stars": 1
-   }
+   },
+   "note": "Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026)."
   },
   "r-redis": {
    "type": "recipe",
@@ -5410,7 +5415,8 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "note": "Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026)."
   },
   "d-entry": {
    "type": "recipe",
@@ -9221,7 +9227,8 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "1. **Expected value** = the probability-weighted average of the money outcomes.\n2. **Expected utility** = the probability-weighted average of the utility of each outcome.\n3. A person is **risk averse** if EU < U(EV) (concave U, e.g. √Y), **risk neutral** if EU = U(EV) (linear U), **risk loving** if EU > U(EV) (convex U, e.g. Y²).\n4. The **certainty equivalent** is the sure amount with the same utility as the gamble: U(CE) = EU.\n5. The **risk premium** RP = EV − CE is what a person would give up to avoid the risk (positive if risk averse, negative if risk loving)."
+   "write": "1. **Expected value** = the probability-weighted average of the money outcomes.\n2. **Expected utility** = the probability-weighted average of the utility of each outcome.\n3. A person is **risk averse** if EU < U(EV) (concave U, e.g. √Y), **risk neutral** if EU = U(EV) (linear U), **risk loving** if EU > U(EV) (convex U, e.g. Y²).\n4. The **certainty equivalent** is the sure amount with the same utility as the gamble: U(CE) = EU.\n5. The **risk premium** RP = EV − CE is what a person would give up to avoid the risk (positive if risk averse, negative if risk loving).",
+   "note": "Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026)."
   },
   "cc-words": {
    "type": "choice",

@@ -85,12 +85,14 @@ def page(i):
         for o in n['options']:
             stars = f' <span class="stars s{o["stars"]}">{starstr(o["stars"])}</span>' if o.get('stars') is not None else ''
             h.append(f'<div class="opt"><div class="top"><a class="lab" href="#{o["to"]}">{m(o["label"])} <span class="arr">→</span></a>{stars}</div>'
+                     + (f'<p class="note">⚠️ {m(o["note"])}</p>' if o.get("note") else '')
                      + (f'<p class="desc">{m(o.get("cue"))}</p>' if o.get("cue") else '')
                      + '</div>')
     else:
         if n.get('tag'): h.append(f'<div class="tag">{m(n["tag"])}</div>')
         h.append(f'<h1>{m(n["title"])}</h1>')
         h.append(freqline(n.get('freq')))
+        if n.get('note'): h.append(f'<div class="note">⚠️ {m(n["note"])}</div>')
         if n.get('spot'): h.append('<div class="box spot"><div class="bl">How you spot it</div><ul>' + ''.join(f'<li>{m(x)}</li>' for x in n['spot']) + '</ul></div>')
         if n.get('goal'): h.append(f'<div class="box goal"><div class="bl">What you are looking for</div><p>{m(n["goal"])}</p></div>')
         if n.get('figBefore') and os.path.exists(os.path.join(HERE, 'fig', n['figBefore'])):
@@ -178,6 +180,7 @@ em { color:#5b6572; }
 .gl { font-weight: normal; font-style: normal; color:#7a8591; font-size: .82em; }
 .freq { font-size: 11.5pt; color:#5b6572; margin: -6px 0 12px; } .stars { color:#e0a800; letter-spacing: 1px; font-size: 13pt; } .stars.s0 { color:#c9d3df; }
 .opt .top { display:flex; justify-content:space-between; align-items:baseline; gap: 12px; } .opt .stars { flex: 0 0 auto; font-size: 13pt; }
+.note { color:#b4541a; font-weight: 600; font-size: 11.5pt; margin: -6px 0 12px; } .opt .note { margin: 2px 0 0; font-size: 11pt; }
 sup, sub { font-size: .7em; } code { font-size: .9em; }
 '''
 doc = f'<!doctype html><html><head><meta charset="utf-8"><title>Applied Micro — Exam Question Solver</title><style>{css}</style></head><body>{"".join(page(i) for i in order)}{"".join(idx)}</body></html>'
