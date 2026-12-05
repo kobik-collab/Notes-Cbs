@@ -1242,6 +1242,77 @@ for _k in [k for k in N if k not in _seen]:
 _maxopt = max(len(n.get("options") or []) for n in N.values())
 print("max options on a page:", _maxopt)
 
+
+# ============================================================ TREE v3 — start = real topics; examples shown under each link
+choice("start", "Which topic is the question about?", short="Start", help=
+"Click the topic. The lines under each topic are the kinds of questions it has.", options=[
+ ("Consumer choice", "", "cc"),
+ ("Risk & expected utility", "", "risk"),
+ ("Firm costs & perfect competition", "", "pc"),
+ ("Monopoly & price discrimination", "", "mono"),
+ ("Supply & demand, taxes & subsidies", "", "sd-topic"),
+ ("Externalities", "", "ext"),
+ ("Game theory", "", "game-topic"),
+ ("Experiments & explain-in-words", "", "disc"),
+ ("Other / old / never-seen types", "", "edge"),
+])
+choice("sd-topic", "Supply & demand, taxes & subsidies: which kind of question?", short="Supply & demand", options=[
+ ("Equilibrium price and quantity", "", "sd-eq"),
+ ("Elasticity", "", "sd-elast"),
+ ("Two groups → one market demand", "", "sd-aggregate"),
+ ("A tax", "", "mkt-tax"),
+ ("A subsidy", "", "sd-subsidy"),
+ ("A price ceiling or floor", "", "sd-ceiling"),
+])
+choice("game-topic", "Game theory: which kind of question?", short="Game theory", options=[
+ ("Nash equilibrium in pure strategies", "", "g-pure"),
+ ("Mixed-strategy equilibrium", "", "g-mixed"),
+ ("Dominated strategies / iterated elimination", "", "g-ide"),
+ ("Best reply to a given mix (e.g. 50-50)", "", "g-br"),
+ ("Change the payoffs (surplus, transfers)", "", "g-change"),
+ ("Someone moves first (game tree)", "", "g-sequential"),
+ ("The same game played many times", "", "g-repeated"),
+])
+# topic pages: plain titles, examples come from the level below
+for _id in ["cc","risk","pc","mono","ext","disc","edge"]:
+    N[_id]["title"] = N[_id]["short"] + ": which kind of question?"
+N["edge"]["short"] = "Other"; N["edge"]["title"] = "Other / old / never-seen types: which kind?"
+N["pc"]["short"] = "Perfect competition"; N["mono"]["short"] = "Monopoly"
+_seen = {"start"}; _q = _c.deque(["start"])
+while _q:
+    _i = _q.popleft()
+    for _o in (N[_i].get("options") or []) + (N[_i].get("next") or []):
+        if _o["to"] in N and _o["to"] not in _seen: _seen.add(_o["to"]); _q.append(_o["to"])
+for _k in [k for k in N if k not in _seen]:
+    print("dropping unreachable:", _k); del N[_k]
+
+
+# clearer stand-alone labels (they're also shown as examples one level up)
+_relabel = {
+ ("ext","ext-neg"): "A harm per unit is given (MC_E = …)",
+ ("ext","ext-pos"): "A benefit per unit is given (MB_E = …)",
+ ("ext","ext-coase"): "Two people can make a deal (Coase)",
+ ("ext","ext-nonum"): "No numbers: permits, or explain the effect",
+ ("mono-two","mono-pd"): "Price discrimination (a different price in each)",
+ ("mono-two","mono-uniform"): "One price for both markets",
+ ("pc","pc-costgroup"): "Cost formulas from TC (no price yet)",
+ ("pc","pc-srgroup"): "Short run: a price is given",
+ ("pc","pc-lr"): "Long run: price, firm size, number of firms",
+ ("risk","r-attitude"): "Risk averse, neutral or loving?",
+ ("risk","risk-value"): "Value of a gamble (EV, EU, CE, risk premium)",
+ ("risk","r-insurance"): "Paying to avoid a risk (insurance)",
+ ("risk","r-redis"): "Moving money between two people",
+ ("ext-nonum","ext-permits"): "Permits / quotas",
+ ("ext-nonum","ext-words"): "Explain the effect and the fixes",
+ ("mono","mono-one"): "One market",
+ ("mono","mono-two"): "Two markets (e.g. Rural & Urban)",
+ ("mono","mono-gov"): "The government steps in (cap, tax, subsidy)",
+ ("edge","edge-plan"): "Nothing fits: general attack plan",
+}
+for (_n, _t), _l in _relabel.items():
+    for _o in N[_n]["options"]:
+        if _o["to"] == _t: _o["label"] = _l
+
 out = dict(title="Exam question solver", start="start", nodes=N)
 p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "solver.json")
 json.dump(out, open(p, "w"), ensure_ascii=False, indent=1)

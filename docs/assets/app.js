@@ -403,14 +403,15 @@ async function renderSolver(subject, ids) {
 
   let body = '';
   if (node.type === 'choice') {
-    const opts = (node.options || []).map((o) => `
-      <a class="sv-opt" href="${linkTo(o.to)}">
-        <span class="sv-opt-main">
-          <span class="sv-opt-label">${M(o.label)}</span>
-          ${o.cue ? `<span class="sv-opt-cue">${M(o.cue)}</span>` : ''}
-        </span>
-        <span class="sv-opt-arrow">→</span>
-      </a>`).join('');
+    const examplesOf = (t) => { const c = N[t]; if (!c) return []; return c.type === 'choice' ? c.options.map((x) => x.label) : (c.spot || []).slice(0, 3); };
+    const opts = (node.options || []).map((o) => {
+      const ex = examplesOf(o.to);
+      return `
+      <div class="sv-opt">
+        <a class="sv-opt-label" href="${linkTo(o.to)}">${M(o.label)} <span class="sv-opt-arrow">→</span></a>
+        ${ex.length ? `<ul class="sv-opt-ex">${ex.map((x) => `<li>${M(x)}</li>`).join('')}</ul>` : ''}
+      </div>`;
+    }).join('');
     body = `
       <h1 class="sv-q">${M(node.title)}</h1>
       ${node.help ? `<div class="sv-help">${svBlock(node.help)}</div>` : ''}

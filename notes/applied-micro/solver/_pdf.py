@@ -43,6 +43,11 @@ def block(s):
             out.append('<p>' + '<br>'.join(m(l) for l in lines) + '</p>')
     return ''.join(out)
 
+def examples_of(t):
+    n = N[t]
+    if n['type'] == 'choice': return [o['label'] for o in n['options']]
+    return list(n.get('spot') or [])[:3]
+
 def crumbs(i):
     p = paths.get(i, [START, i])
     parts = [f'<a href="#index">☰ Index</a>']
@@ -57,8 +62,9 @@ def page(i):
         h.append(f'<h1 class="q">{m(n["title"])}</h1>')
         if n.get('help'): h.append(f'<div class="help">{block(n["help"])}</div>')
         for o in n['options']:
-            h.append(f'<a class="opt" href="#{o["to"]}"><span class="lab">{m(o["label"])}</span>'
-                     f'<span class="cue">{m(o.get("cue"))}</span><span class="arr">→</span></a>')
+            h.append(f'<div class="opt"><a class="lab" href="#{o["to"]}">{m(o["label"])} <span class="arr">→</span></a>'
+                     + (f'<ul class="exs">' + ''.join(f'<li>{m(x)}</li>' for x in examples_of(o["to"])) + '</ul>' if examples_of(o["to"]) else '')
+                     + '</div>')
     else:
         if n.get('tag'): h.append(f'<div class="tag">{m(n["tag"])}</div>')
         h.append(f'<h1>{m(n["title"])}</h1>')
@@ -107,9 +113,10 @@ h1 { font-family: Georgia, serif; font-size: 22pt; margin: 6px 0 14px; line-heig
 h1.q { color:#1f4e79; font-size: 27pt; margin-bottom: 18px; }
 h2 { font-family: Georgia, serif; color:#1f4e79; font-size: 16pt; margin: 18px 0 6px; }
 .help { color:#5b6572; } .help p { margin: 0 0 8px; }
-.opt { display:flex; align-items:center; gap: 14px; border: 2.5px solid #c9d3df; border-radius: 14px; padding: 20px 20px; margin: 0 0 18px; background:#fbfcfe; page-break-inside: avoid; color:#1a1a1a; }
-.opt .lab { font-weight: 700; color:#1f4e79; font-size: 18pt; flex: 0 0 40%; line-height:1.25; }
-.opt .cue { flex: 1; font-size: 13.5pt; color:#5b6572; } .opt .arr { font-size: 24pt; color:#2c6aa8; }
+.opt { display:block; border: 2.5px solid #c9d3df; border-radius: 14px; padding: 14px 20px 12px; margin: 0 0 14px; background:#fbfcfe; page-break-inside: avoid; color:#1a1a1a; }
+.opt .lab { display:block; font-weight: 700; color:#1f4e79; font-size: 18pt; line-height:1.25; }
+.opt .exs { margin: 6px 0 0; padding-left: 20px; columns: 2; column-gap: 24px; font-size: 12.5pt; color:#3d4651; } .opt .exs li { margin: 0 0 3px; break-inside: avoid; }
+.opt .arr { font-size: 18pt; color:#2c6aa8; }
 .tag { display:inline-block; background:#eaf1f8; color:#1f4e79; font-weight:700; font-size:10pt; letter-spacing:.5px; text-transform:uppercase; padding: 2px 10px; border-radius: 12px; }
 .box { border: 1px solid #dfe4ea; border-left: 5px solid #c9d3df; border-radius: 8px; padding: 8px 14px; margin: 0 0 12px; page-break-inside: avoid; }
 .bl { font-size: 10pt; font-weight: 800; letter-spacing:.5px; text-transform: uppercase; color:#5b6572; margin-bottom: 4px; }
@@ -127,6 +134,8 @@ figcaption { font-size: 11pt; color:#5b6572; }
 .related { font-size: 12pt; margin-top: 8px; }
 .idx a { display:block; padding: 4px 0; border-bottom: 1px dotted #dfe4ea; page-break-inside: avoid; color:#1a1a1a; }
 .idx b { color:#1f4e79; font-size: 13pt; } .idx span { display:block; font-size: 10.5pt; color:#5b6572; }
+#start h1.q { font-size: 22pt; margin: 2px 0 6px; } #start .help { font-size: 12pt; margin-bottom: 6px; }
+#start .crumbs { margin-bottom: 6px; } #start .opt { padding: 5px 14px 3px; margin: 0 0 6px; border-width: 2px; } #start .lab { font-size: 14pt; } #start .exs { font-size: 10pt; margin-top: 1px; line-height: 1.3; } #start .exs li { margin: 0; }
 sup, sub { font-size: .7em; } code { font-size: .9em; }
 '''
 doc = f'<!doctype html><html><head><meta charset="utf-8"><title>Applied Micro — Exam Question Solver</title><style>{css}</style></head><body>{cover}{"".join(idx)}{"".join(page(i) for i in order)}</body></html>'

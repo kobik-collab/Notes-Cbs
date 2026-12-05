@@ -542,3 +542,12 @@ main {
 .sv-table th, .sv-table td { border: 1.5px solid #c9d3df; padding: 8px 18px; text-align: center; }
 .sv-table thead th { background: var(--accent-soft); color: var(--accent); }
 .sv-table tbody th { background: #f5f8fc; color: var(--accent); }
+/* solver v3: link only on the title, examples underneath are plain text */
+.sv-opt { display:block; padding: 18px 24px 14px; }
+.sv-opt:hover { transform:none; background: var(--panel); border-color: var(--rule); }
+.sv-opt-label { display:block; font-size: 22px; font-weight: 700; color: var(--accent); }
+.sv-opt-label:hover { color: var(--accent-2); text-decoration: underline; }
+.sv-opt-arrow { font-size: 22px; }
+.sv-opt-ex { margin: 8px 0 0; padding-left: 22px; columns: 2; column-gap: 28px; font-size: 16px; color: #3d4651; }
+.sv-opt-ex li { margin: 0 0 4px; break-inside: avoid; }
+@media (max-width: 640px) { .sv-opt-ex { columns: 1; } }
