@@ -133,6 +133,7 @@ function renderHome() {
 
 function docList(subject) {
   const docs = [];
+  if (subject.solver && subject.solver.doc) docs.push({ ...subject.solver.doc, full: false, solverDoc: true, label: 'Exam solver' });
   if (subject.full) docs.push({ ...subject.full, slug: 'full', full: true, label: 'Full document' });
   subject.parts.forEach((p) => docs.push({ ...p, full: false, label: 'Lecture' }));
   (subject.extras || []).forEach((e) => docs.push({ ...e, full: false, extra: true, label: 'Exam case bank' }));
@@ -145,15 +146,16 @@ function renderSubject(subject, partSlug) {
 
   const fullItems = docs.filter((d) => d.full);
   const extraItems = docs.filter((d) => d.extra);
-  const partItems = docs.filter((d) => !d.full && !d.extra);
+  const solverItems = docs.filter((d) => d.solverDoc);
+  const partItems = docs.filter((d) => !d.full && !d.extra && !d.solverDoc);
 
   const itemHtml = (d) => `
-    <button class="doc-item ${d.full ? 'full' : ''} ${selected && d.slug === selected.slug ? 'active' : ''}"
+    <button class="doc-item ${d.full ? 'full' : ''} ${d.solverDoc ? 'solver-item' : ''} ${selected && d.slug === selected.slug ? 'active' : ''}"
             data-slug="${esc(d.slug)}">
-      <span class="doc-icon">${(d.section && sectionIcons[d.section]) || fileIcon}</span>
+      <span class="doc-icon${d.solverDoc ? ' solver-icon' : ''}">${d.solverDoc ? '➜' : ((d.section && sectionIcons[d.section]) || fileIcon)}</span>
       <span class="doc-text">
         <span class="doc-title">${esc(d.full ? subject.name + ' — Full notes' : d.title)}</span>
-        <span class="doc-sub">${fmtSize(d.sizeKB)} · PDF${d.flashcards ? ` · ◧ ${d.flashcards.count} cards` : ''}${d.exercises ? ` · ✎ ${d.exercises.count} exercises` : ''}</span>
+        <span class="doc-sub">${fmtSize(d.sizeKB)} · PDF${d.solverDoc ? ' · clickable links · bring to the exam' : ''}${d.flashcards ? ` · ◧ ${d.flashcards.count} cards` : ''}${d.exercises ? ` · ✎ ${d.exercises.count} exercises` : ''}</span>
       </span>
     </button>`;
 
@@ -178,11 +180,12 @@ function renderSubject(subject, partSlug) {
     </a>`;
 
   const solverHtml = subject.solver ? `
-    <a class="doc-item solver-item" href="#/${encodeURIComponent(subject.slug)}/solve">
+    ${solverItems.map(itemHtml).join('')}
+    <a class="doc-item solver-item solver-web" href="#/${encodeURIComponent(subject.slug)}/solve">
       <span class="doc-icon solver-icon">➜</span>
       <span class="doc-text">
-        <span class="doc-title">${esc(subject.solver.title)}</span>
-        <span class="doc-sub">${subject.solver.count} question types · click through: what is it → how to solve</span>
+        <span class="doc-title">Web version (same content)</span>
+        <span class="doc-sub">${subject.solver.count} question types · click-through in the browser</span>
       </span>
     </a>` : '';
 

@@ -81,6 +81,7 @@ function renderPdf(mdPath, title) {
   return mdPath.replace(/\.md$/, '.pdf');
 }
 
+function outDir_pdf(slug) { const d = path.join(PDF_OUT, slug); fs.mkdirSync(d, { recursive: true }); return d; }
 function ensureDir(d) { fs.mkdirSync(d, { recursive: true }); }
 function rel(p) { return path.relative(DOCS, p).split(path.sep).join('/'); }
 
@@ -284,6 +285,13 @@ for (const slug of subjects) {
       }
       const count = nodes.filter((n) => n.type === 'recipe').length;
       subj.solver = { json: rel(dest), title: data.title || 'Exam question solver', count };
+      // printable/offline version (clickable PDF made by solver/_pdf.py)
+      const solverPdf = path.join(dir, 'solver', 'Exam-Question-Solver.pdf');
+      if (fs.existsSync(solverPdf)) {
+        const pdfDest = path.join(outDir_pdf(slug), 'exam-question-solver.pdf');
+        fs.copyFileSync(solverPdf, pdfDest);
+        subj.solver.doc = { slug: 'exam-question-solver', title: 'Exam Question Solver (PDF)', pdf: rel(pdfDest), sizeKB: kb(pdfDest) };
+      }
       log(`  ✓ ${slug}/solver — ${count} question types`);
     }
   }
