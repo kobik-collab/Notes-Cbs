@@ -1245,7 +1245,7 @@ print("max options on a page:", _maxopt)
 
 # ============================================================ TREE v3 — start = real topics; examples shown under each link
 choice("start", "Which topic is the question about?", short="Start", help=
-"Click the topic. The lines under each topic are the kinds of questions it has.", options=[
+"Read the short description under each topic, then click the one that matches your question.", options=[
  ("Consumer choice", "", "cc"),
  ("Risk & expected utility", "", "risk"),
  ("Firm costs & perfect competition", "", "pc"),
@@ -1312,6 +1312,38 @@ _relabel = {
 for (_n, _t), _l in _relabel.items():
     for _o in N[_n]["options"]:
         if _o["to"] == _t: _o["label"] = _l
+
+
+# descriptions under each link (what it is + how you recognise it) — plain text, not links
+_desc = {
+ ("start","cc"): "A person splits a budget between two goods to be as happy as possible. You see a utility function U(x, y), a budget M and prices p_x, p_y.",
+ ("start","risk"): "A person faces a gamble with chances. You see probabilities (20% / 80%), U(Y) like √Y or Y², and words like lottery, insurance, risk averse.",
+ ("start","pc"): "Many small firms that just take the market price. You see TC = … for one firm, a price, and \"short run\", \"long run\" or \"how many firms\".",
+ ("start","mono"): "One firm sets the price itself. You see \"monopoly\" or \"monopolist\", a demand curve and TC — sometimes two markets or a price cap.",
+ ("start","sd-topic"): "A whole market with a demand curve and a supply curve. You find where they meet; then the government may add a tax, a subsidy or a price limit.",
+ ("start","ext"): "Buying or producing hurts or helps people outside the deal. You see MC_E or MB_E, pollution, smoke, vaccines, \"socially optimal\", permits.",
+ ("start","game-topic"): "Two players choose actions and each payoff depends on both. You see a payoff table (matrix) or someone moving first.",
+ ("start","disc"): "No calculation — explain with economic intuition. You see \"In class we played…\", \"use your intuition\", \"motivate your answer\".",
+ ("start","edge"): "Topics from the old exams (oligopoly, preference rules) and question types that haven't shown up yet but could.",
+ ("sd-topic","sd-eq"): "Where demand meets supply. Watch out for Q = … vs p = … forms.",
+ ("sd-topic","sd-elast"): "How strongly quantity reacts to price at one point: ε = (ΔQ/ΔP)·P/Q.",
+ ("sd-topic","sd-aggregate"): "Two buyer groups added into one market demand — it usually has a kink.",
+ ("sd-topic","mkt-tax"): "A per-unit tax τ or t: new prices, quantity, revenue, CS lost, DWL, who pays.",
+ ("sd-topic","sd-subsidy"): "The government pays s per unit: buyers pay less, sellers get more.",
+ ("sd-topic","sd-ceiling"): "A maximum price (ceiling) or minimum price (floor): shortage or surplus.",
+ ("game-topic","g-pure"): "Find the cells where nobody wants to switch. Always do this first.",
+ ("game-topic","g-mixed"): "Players randomise; each one's mix makes the other indifferent.",
+ ("game-topic","g-ide"): "Cross out actions that are always worse, again and again.",
+ ("game-topic","g-br"): "One player's mix is known (e.g. 50-50): what does the other do?",
+ ("game-topic","g-change"): "Payoffs are rewritten (total surplus, transfers, promises): find the new equilibrium.",
+ ("game-topic","g-sequential"): "One player moves first, the other sees it. Solve from the end.",
+ ("game-topic","g-repeated"): "The same game is played several rounds. Can they keep cooperating?",
+}
+for (_n, _t), _d in _desc.items():
+    for _o in N[_n]["options"]:
+        if _o["to"] == _t: _o["cue"] = _d
+_missing = [(k, o["to"]) for k, n in N.items() if n["type"] == "choice" for o in n["options"] if not o.get("cue")]
+print("options without a description:", _missing)
 
 out = dict(title="Exam question solver", start="start", nodes=N)
 p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "solver.json")

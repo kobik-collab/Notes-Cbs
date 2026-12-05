@@ -6,51 +6,51 @@
    "type": "choice",
    "title": "Which topic is the question about?",
    "short": "Start",
-   "help": "Click the topic. The lines under each topic are the kinds of questions it has.",
+   "help": "Read the short description under each topic, then click the one that matches your question.",
    "options": [
     {
      "label": "Consumer choice",
-     "cue": "",
+     "cue": "A person splits a budget between two goods to be as happy as possible. You see a utility function U(x, y), a budget M and prices p_x, p_y.",
      "to": "cc"
     },
     {
      "label": "Risk & expected utility",
-     "cue": "",
+     "cue": "A person faces a gamble with chances. You see probabilities (20% / 80%), U(Y) like √Y or Y², and words like lottery, insurance, risk averse.",
      "to": "risk"
     },
     {
      "label": "Firm costs & perfect competition",
-     "cue": "",
+     "cue": "Many small firms that just take the market price. You see TC = … for one firm, a price, and \"short run\", \"long run\" or \"how many firms\".",
      "to": "pc"
     },
     {
      "label": "Monopoly & price discrimination",
-     "cue": "",
+     "cue": "One firm sets the price itself. You see \"monopoly\" or \"monopolist\", a demand curve and TC — sometimes two markets or a price cap.",
      "to": "mono"
     },
     {
      "label": "Supply & demand, taxes & subsidies",
-     "cue": "",
+     "cue": "A whole market with a demand curve and a supply curve. You find where they meet; then the government may add a tax, a subsidy or a price limit.",
      "to": "sd-topic"
     },
     {
      "label": "Externalities",
-     "cue": "",
+     "cue": "Buying or producing hurts or helps people outside the deal. You see MC_E or MB_E, pollution, smoke, vaccines, \"socially optimal\", permits.",
      "to": "ext"
     },
     {
      "label": "Game theory",
-     "cue": "",
+     "cue": "Two players choose actions and each payoff depends on both. You see a payoff table (matrix) or someone moving first.",
      "to": "game-topic"
     },
     {
      "label": "Experiments & explain-in-words",
-     "cue": "",
+     "cue": "No calculation — explain with economic intuition. You see \"In class we played…\", \"use your intuition\", \"motivate your answer\".",
      "to": "disc"
     },
     {
      "label": "Other / old / never-seen types",
-     "cue": "",
+     "cue": "Topics from the old exams (oligopoly, preference rules) and question types that haven't shown up yet but could.",
      "to": "edge"
     }
    ]
@@ -3920,32 +3920,32 @@
    "options": [
     {
      "label": "Equilibrium price and quantity",
-     "cue": "",
+     "cue": "Where demand meets supply. Watch out for Q = … vs p = … forms.",
      "to": "sd-eq"
     },
     {
      "label": "Elasticity",
-     "cue": "",
+     "cue": "How strongly quantity reacts to price at one point: ε = (ΔQ/ΔP)·P/Q.",
      "to": "sd-elast"
     },
     {
      "label": "Two groups → one market demand",
-     "cue": "",
+     "cue": "Two buyer groups added into one market demand — it usually has a kink.",
      "to": "sd-aggregate"
     },
     {
      "label": "A tax",
-     "cue": "",
+     "cue": "A per-unit tax τ or t: new prices, quantity, revenue, CS lost, DWL, who pays.",
      "to": "mkt-tax"
     },
     {
      "label": "A subsidy",
-     "cue": "",
+     "cue": "The government pays s per unit: buyers pay less, sellers get more.",
      "to": "sd-subsidy"
     },
     {
      "label": "A price ceiling or floor",
-     "cue": "",
+     "cue": "A maximum price (ceiling) or minimum price (floor): shortage or surplus.",
      "to": "sd-ceiling"
     }
    ]
@@ -3958,37 +3958,37 @@
    "options": [
     {
      "label": "Nash equilibrium in pure strategies",
-     "cue": "",
+     "cue": "Find the cells where nobody wants to switch. Always do this first.",
      "to": "g-pure"
     },
     {
      "label": "Mixed-strategy equilibrium",
-     "cue": "",
+     "cue": "Players randomise; each one's mix makes the other indifferent.",
      "to": "g-mixed"
     },
     {
      "label": "Dominated strategies / iterated elimination",
-     "cue": "",
+     "cue": "Cross out actions that are always worse, again and again.",
      "to": "g-ide"
     },
     {
      "label": "Best reply to a given mix (e.g. 50-50)",
-     "cue": "",
+     "cue": "One player's mix is known (e.g. 50-50): what does the other do?",
      "to": "g-br"
     },
     {
      "label": "Change the payoffs (surplus, transfers)",
-     "cue": "",
+     "cue": "Payoffs are rewritten (total surplus, transfers, promises): find the new equilibrium.",
      "to": "g-change"
     },
     {
      "label": "Someone moves first (game tree)",
-     "cue": "",
+     "cue": "One player moves first, the other sees it. Solve from the end.",
      "to": "g-sequential"
     },
     {
      "label": "The same game played many times",
-     "cue": "",
+     "cue": "The same game is played several rounds. Can they keep cooperating?",
      "to": "g-repeated"
     }
    ]

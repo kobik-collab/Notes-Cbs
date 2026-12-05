@@ -63,7 +63,7 @@ def page(i):
         if n.get('help'): h.append(f'<div class="help">{block(n["help"])}</div>')
         for o in n['options']:
             h.append(f'<div class="opt"><a class="lab" href="#{o["to"]}">{m(o["label"])} <span class="arr">→</span></a>'
-                     + (f'<ul class="exs">' + ''.join(f'<li>{m(x)}</li>' for x in examples_of(o["to"])) + '</ul>' if examples_of(o["to"]) else '')
+                     + (f'<p class="desc">{m(o.get("cue"))}</p>' if o.get("cue") else '')
                      + '</div>')
     else:
         if n.get('tag'): h.append(f'<div class="tag">{m(n["tag"])}</div>')
@@ -136,6 +136,7 @@ figcaption { font-size: 11pt; color:#5b6572; }
 .idx b { color:#1f4e79; font-size: 13pt; } .idx span { display:block; font-size: 10.5pt; color:#5b6572; }
 #start h1.q { font-size: 22pt; margin: 2px 0 6px; } #start .help { font-size: 12pt; margin-bottom: 6px; }
 #start .crumbs { margin-bottom: 6px; } #start .opt { padding: 5px 14px 3px; margin: 0 0 6px; border-width: 2px; } #start .lab { font-size: 14pt; } #start .exs { font-size: 10pt; margin-top: 1px; line-height: 1.3; } #start .exs li { margin: 0; }
+.opt .desc { margin: 4px 0 2px; font-size: 13pt; color:#3d4651; line-height: 1.4; } #start .desc { font-size: 11.5pt; margin: 1px 0 1px; line-height: 1.3; }
 sup, sub { font-size: .7em; } code { font-size: .9em; }
 '''
 doc = f'<!doctype html><html><head><meta charset="utf-8"><title>Applied Micro — Exam Question Solver</title><style>{css}</style></head><body>{cover}{"".join(idx)}{"".join(page(i) for i in order)}</body></html>'
