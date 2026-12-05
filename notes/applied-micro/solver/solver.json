@@ -2542,13 +2542,21 @@
     {
      "t": "Let the column player play Left with q. Make the **row player indifferent**: Up must pay the same as Down. Use only the row player's numbers (a, b, c, d).",
      "m": [
-      "Up: q·a + (1 − q)·b  =  Down: q·c + (1 − q)·d  → solve q"
+      "Up: q·a + (1 − q)·b  =  Down: q·c + (1 − q)·d",
+      "① multiply out:  qa + b − qb = qc + d − qd",
+      "② q's to the left, numbers to the right:  qa − qb − qc + qd = d − b",
+      "③ take q out:  q·(a − b − c + d) = d − b",
+      "④ divide:  q = (d − b) / (a − b − c + d)"
      ]
     },
     {
      "t": "Let the row player play Up with p. Make the **column player indifferent**: Left must pay the same as Right. Use only the column player's numbers (e, f, g, h).",
      "m": [
-      "Left: p·e + (1 − p)·g  =  Right: p·f + (1 − p)·h  → solve p"
+      "Left: p·e + (1 − p)·g  =  Right: p·f + (1 − p)·h",
+      "① multiply out:  pe + g − pg = pf + h − ph",
+      "② p's to the left, numbers to the right:  pe − pg − pf + ph = h − g",
+      "③ take p out:  p·(e − f − g + h) = h − g",
+      "④ divide:  p = (h − g) / (e − f − g + h)"
      ]
     },
     {
@@ -2560,7 +2568,8 @@
    ],
    "traps": [
     "Each player's mix is set by the **other** player's payoffs. That feels backwards — it's right.",
-    "Penalty kicks: if the kicker likes scoring left more, the keeper must jump left **more** often to keep him indifferent."
+    "Penalty kicks: if the kicker likes scoring left more, the keeper must jump left **more** often to keep him indifferent.",
+    "Easiest in the exam: put the numbers in **first**, then multiply out. You get two short lines like 4 − 3p = 2 + 2p — much easier than the letter formula."
    ],
    "examples": [
     {
@@ -2572,20 +2581,32 @@
        "n": "Read the letters off the Ralf/Camilla table"
       },
       {
-       "s": "E[u_Ralf(Up)] = q·u(Up,L) + (1 − q)·u(Up,R) ;  E[u_Ralf(Down)] = q·u(Down,L) + (1 − q)·u(Down,R)",
-       "n": "Camilla plays Left with q: Ralf Up = 4q + 2(1 − q), Down = 2q + 3(1 − q)"
+       "s": "Up: q·a + (1 − q)·b",
+       "n": "Up = 4q + 2(1 − q) = 4q + 2 − 2q = 2 + 2q"
       },
       {
-       "s": "E[u(Up)] = E[u(Down)] → q",
-       "n": "2 + 2q = 3 − q → q = 1/3"
+       "s": "Down: q·c + (1 − q)·d",
+       "n": "Down = 2q + 3(1 − q) = 2q + 3 − 3q = 3 − q"
       },
       {
-       "s": "E[u_Cam(L)] = p·u(Up,L) + (1 − p)·u(Down,L) ;  E[u_Cam(R)] = p·u(Up,R) + (1 − p)·u(Down,R)",
-       "n": "Ralf plays Up with p: Camilla Left = p + 4(1 − p), Right = 4p + 2(1 − p)"
+       "s": "Up = Down → solve q",
+       "n": "2 + 2q = 3 − q  →  2q + q = 3 − 2  →  3q = 1  →  q = 1/3"
       },
       {
-       "s": "E[u(L)] = E[u(R)] → p",
-       "n": "4 − 3p = 2 + 2p → p = 2/5"
+       "s": "Left: p·e + (1 − p)·g",
+       "n": "Left = 1p + 4(1 − p) = p + 4 − 4p = 4 − 3p"
+      },
+      {
+       "s": "Right: p·f + (1 − p)·h",
+       "n": "Right = 4p + 2(1 − p) = 4p + 2 − 2p = 2 + 2p"
+      },
+      {
+       "s": "Left = Right → solve p",
+       "n": "4 − 3p = 2 + 2p  →  4 − 2 = 2p + 3p  →  2 = 5p  →  p = 2/5"
+      },
+      {
+       "s": "check: q = (d − b)/(a − b − c + d) ,  p = (h − g)/(e − f − g + h)",
+       "n": "q = (3 − 2)/(4 − 2 − 2 + 3) = 1/3 ✓   p = (2 − 4)/(1 − 4 − 4 + 2) = 2/5 ✓"
       }
      ],
      "ans": "Ralf: Up 2/5, Down 3/5 · Camilla: Left 1/3, Right 2/3"
@@ -2595,12 +2616,24 @@
      "q": "Ron (rows) vs Chris (columns):\n\n| | Left | Right |\n|---|---|---|\n| Up | 9, 9 | 0, 7 |\n| Down | 7, 0 | 8, 8 |",
      "lines": [
       {
-       "s": "E[u_Ron(Up)] = E[u_Ron(Down)] → q",
-       "n": "Ron indifferent: 9q = 7q + 8(1 − q) → 9q = 8 − q → q = 0.8"
+       "s": "a = 9, b = 0, c = 7, d = 8  ·  e = 9, f = 7, g = 0, h = 8",
+       "n": "Read the letters off the Ron/Chris table"
       },
       {
-       "s": "E[u_Chris(L)] = E[u_Chris(R)] → p",
-       "n": "Chris indifferent: 9p = 7p + 8(1 − p) → p = 0.8"
+       "s": "Up: q·a + (1 − q)·b  =  Down: q·c + (1 − q)·d",
+       "n": "9q + 0 = 7q + 8(1 − q)  →  9q = 7q + 8 − 8q  →  9q = 8 − q"
+      },
+      {
+       "s": "solve q",
+       "n": "9q + q = 8  →  10q = 8  →  q = 0.8"
+      },
+      {
+       "s": "Left: p·e + (1 − p)·g  =  Right: p·f + (1 − p)·h",
+       "n": "9p + 0 = 7p + 8(1 − p)  →  9p = 8 − p"
+      },
+      {
+       "s": "solve p",
+       "n": "10p = 8  →  p = 0.8"
       }
      ],
      "ans": "Up 0.8, Left 0.8"

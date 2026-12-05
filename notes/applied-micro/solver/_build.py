@@ -1586,6 +1586,39 @@ N["g-mixed"]["steps"][2]["t"] = "Let the row player play Up with p. Make the **c
 # show the letters in the first exam example too
 N["g-mixed"]["examples"][0]["lines"].insert(0, dict(s="a = 4, b = 2, c = 2, d = 3  ·  e = 1, f = 4, g = 4, h = 2", n="Read the letters off the Ralf/Camilla table"))
 
+
+# mixed NE: show HOW to solve for q and p (multiply out → collect → divide)
+N["g-mixed"]["steps"][1]["m"] = [
+ "Up: q·a + (1 − q)·b  =  Down: q·c + (1 − q)·d",
+ "① multiply out:  qa + b − qb = qc + d − qd",
+ "② q's to the left, numbers to the right:  qa − qb − qc + qd = d − b",
+ "③ take q out:  q·(a − b − c + d) = d − b",
+ "④ divide:  q = (d − b) / (a − b − c + d)"]
+N["g-mixed"]["steps"][2]["m"] = [
+ "Left: p·e + (1 − p)·g  =  Right: p·f + (1 − p)·h",
+ "① multiply out:  pe + g − pg = pf + h − ph",
+ "② p's to the left, numbers to the right:  pe − pg − pf + ph = h − g",
+ "③ take p out:  p·(e − f − g + h) = h − g",
+ "④ divide:  p = (h − g) / (e − f − g + h)"]
+N["g-mixed"]["traps"].append("Easiest in the exam: put the numbers in **first**, then multiply out. You get two short lines like 4 − 3p = 2 + 2p — much easier than the letter formula.")
+N["g-mixed"]["examples"][0]["lines"] = [
+ dict(s="a = 4, b = 2, c = 2, d = 3  ·  e = 1, f = 4, g = 4, h = 2", n="Read the letters off the Ralf/Camilla table"),
+ dict(s="Up: q·a + (1 − q)·b", n="Up = 4q + 2(1 − q) = 4q + 2 − 2q = 2 + 2q"),
+ dict(s="Down: q·c + (1 − q)·d", n="Down = 2q + 3(1 − q) = 2q + 3 − 3q = 3 − q"),
+ dict(s="Up = Down → solve q", n="2 + 2q = 3 − q  →  2q + q = 3 − 2  →  3q = 1  →  q = 1/3"),
+ dict(s="Left: p·e + (1 − p)·g", n="Left = 1p + 4(1 − p) = p + 4 − 4p = 4 − 3p"),
+ dict(s="Right: p·f + (1 − p)·h", n="Right = 4p + 2(1 − p) = 4p + 2 − 2p = 2 + 2p"),
+ dict(s="Left = Right → solve p", n="4 − 3p = 2 + 2p  →  4 − 2 = 2p + 3p  →  2 = 5p  →  p = 2/5"),
+ dict(s="check: q = (d − b)/(a − b − c + d) ,  p = (h − g)/(e − f − g + h)", n="q = (3 − 2)/(4 − 2 − 2 + 3) = 1/3 ✓   p = (2 − 4)/(1 − 4 − 4 + 2) = 2/5 ✓"),
+]
+N["g-mixed"]["examples"][1]["lines"] = [
+ dict(s="a = 9, b = 0, c = 7, d = 8  ·  e = 9, f = 7, g = 0, h = 8", n="Read the letters off the Ron/Chris table"),
+ dict(s="Up: q·a + (1 − q)·b  =  Down: q·c + (1 − q)·d", n="9q + 0 = 7q + 8(1 − q)  →  9q = 7q + 8 − 8q  →  9q = 8 − q"),
+ dict(s="solve q", n="9q + q = 8  →  10q = 8  →  q = 0.8"),
+ dict(s="Left: p·e + (1 − p)·g  =  Right: p·f + (1 − p)·h", n="9p + 0 = 7p + 8(1 − p)  →  9p = 8 − p"),
+ dict(s="solve p", n="10p = 8  →  p = 0.8"),
+]
+
 out = dict(title="Exam question solver", start="start", nodes=N)
 p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "solver.json")
 json.dump(out, open(p, "w"), ensure_ascii=False, indent=1)
