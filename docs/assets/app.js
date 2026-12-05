@@ -453,6 +453,7 @@ async function renderSolver(subject, ids) {
   app.innerHTML = `
     <div class="solver">
       <div class="sv-head">
+        <a class="sv-home" href="${root}">⌂ Back to topics</a>
         <a class="backbtn" href="${up}">← Back</a>
         <div class="crumbs"><a href="#/${encodeURIComponent(subject.slug)}">${esc(subject.name)}</a> <span class="sv-sep">›</span> ${crumbs}</div>
       </div>

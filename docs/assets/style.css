@@ -552,3 +552,6 @@ main {
 .sv-opt-ex li { margin: 0 0 4px; break-inside: avoid; }
 @media (max-width: 640px) { .sv-opt-ex { columns: 1; } }
 .sv-opt-desc { margin: 6px 0 0; font-size: 17px; color: #3d4651; line-height: 1.5; }
+.sv-head { position: relative; }
+.sv-home { position: absolute; top: 0; right: 0; background: var(--accent); color: #fff; font-weight: 700; font-size: 15px; padding: 8px 14px; border-radius: 8px; }
+.sv-home:hover { background: var(--accent-2); color: #fff; }
