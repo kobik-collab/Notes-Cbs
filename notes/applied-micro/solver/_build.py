@@ -2621,10 +2621,108 @@ print("recipes with a write-up:", sum(1 for n in N.values() if n["type"] == "rec
 
 
 
+
+# ============================================================ SHORTCUT vs FULL METHOD (separate pages)
+# --- Cobb-Douglas
+N["cc-cd"]["title"] = "Cobb-Douglas — the shortcut (budget shares)"; N["cc-cd"]["short"] = "Cobb-Douglas shortcut"
+N["cc-cd"]["spot"].append("The question **only** asks for the optimal bundle — it does **not** say \"show all steps\", \"derive the MRS\" or \"use the substitution method\"")
+recipe("cc-cd-full", "Consumer choice", "Cobb-Douglas — the full method (MRS = price ratio)", short="Cobb-Douglas full method",
+ spot=["U = x^{a}·y^{b} **and** the question says \"show all steps\", \"derive the MRS\", \"use the tangency condition\" or \"use the substitution method\""],
+ goal="The optimal bundle, with every step of the method shown.",
+ steps=[("Marginal utilities: take the derivative of U for each good.", "MU_x = ∂U/∂x ,  MU_y = ∂U/∂y"),
+        ("MRS: divide them and cancel.", "MRS = MU_x / MU_y = (a·y) / (b·x)"),
+        ("Tangency: at the optimum the MRS equals the price ratio. Solve for y in terms of x.", "MRS = p_x / p_y  →  y = (b/a)·(p_x/p_y)·x"),
+        ("Put that y into the budget and solve for x.", "p_x·x + p_y·y = M  →  x*"),
+        ("Find y* from step 3. Check with the shortcut: you should get the same numbers.", "y* = (b/a)·(p_x/p_y)·x*")],
+ traps=["If they say **\"substitution method\"**: write y = (M − p_x·x)/p_y, put it into U, set dU/dx = 0. Same answer.",
+        "If they say **\"Lagrangian\"**: use the Lagrangian page (λ = MU_x/p_x)."],
+ examples=[("Retake 2025/26 · Q1 A (full method)", "U = x^{1/4}·y^{3/4}, M = 80, p_x = 4, p_y = 2.",
+   [L("MU_x = ∂U/∂x ,  MU_y = ∂U/∂y", "MU_x = ¼·x^{−3/4}·y^{3/4} ,  MU_y = ¾·x^{1/4}·y^{−1/4}"),
+    L("MRS = MU_x / MU_y = (a·y)/(b·x)", "MRS = (¼·y)/(¾·x) = y/(3x)"),
+    L("MRS = p_x / p_y", "y/(3x) = 4/2 = 2  →  y = 6x"),
+    L("p_x·x + p_y·y = M", "4x + 2·6x = 80  →  16x = 80  →  x* = 5"),
+    L("y* = 6x*", "y* = 30")], "x* = 5, y* = 30 (same as the shortcut ✓)"),
+  ("Regular 2023/24 · Q2 A (\"use the substitution method, show the MRS\")", "U = 12·x^{0.2}·y^{0.8}, M = 100, p_x = 1, p_y = 2.",
+   [L("MRS = (a·y)/(b·x)", "MRS = (0.2·y)/(0.8·x) = y/(4x)"),
+    L("MRS = p_x / p_y", "y/(4x) = 1/2  →  y = 2x"),
+    L("p_x·x + p_y·y = M", "x + 2·2x = 100  →  5x = 100  →  x* = 20, y* = 40")], "x* = 20, y* = 40")],
+ next=[("The shortcut instead", "cc-cd"), ("Lagrangian", "cc-lagrange")])
+N["cc-cd-full"]["write"] = """**Find Anna's optimal bundle, showing all steps.**
+
+1. Marginal utilities: MU_x = ¼·x^{−3/4}·y^{3/4} and MU_y = ¾·x^{1/4}·y^{−1/4}.
+2. MRS = MU_x / MU_y = (¼·y)/(¾·x) = y/(3x).
+3. At the optimum the MRS equals the price ratio: y/(3x) = p_x/p_y = 4/2 = 2, so y = 6x.
+4. Put this into the budget 4x + 2y = 80: 4x + 12x = 80, so 16x = 80 and x* = 5.
+5. Then y* = 6·5 = 30. Check: 4·5 + 2·30 = 80 ✓.
+
+**Answer:** Anna buys x* = 5 and y* = 30. At this bundle the MRS equals the price ratio, so it is the optimum."""
+choice("cc-cd-choose", "Cobb-Douglas: shortcut or full method?", short="Cobb-Douglas", help=
+"**Rule:** use the shortcut unless the question tells you to show the method. If it says \"show\", \"derive\", \"tangency\", \"substitution method\" or \"Lagrangian\", use the full method — the shortcut alone won't get full marks.", options=[
+ ("Shortcut (budget shares)", "The question just asks for the optimal bundle. Shares a/(a+b) → done in 3 lines.", "cc-cd"),
+ ("Full method (MRS = price ratio)", "\"Show all steps\", \"derive the MRS\", \"use the substitution method\" → show MU, MRS, tangency, budget.", "cc-cd-full"),
+ ("Lagrangian", "\"Use the Lagrangian\" → set up 𝓛 and its three conditions.", "cc-lagrange"),
+])
+for o in N["cc-best"]["options"]:
+    if o["to"] == "cc-cd": o["to"] = "cc-cd-choose"
+
+# --- Monopoly: MR shortcut vs derive MR from TR
+N["mono-basic"]["title"] = "Monopoly — the shortcut (MR = double the slope)"; N["mono-basic"]["short"] = "MR shortcut"
+recipe("mono-basic-full", "Monopoly", "Monopoly — the full method (MR = dTR/dQ, check it's a maximum)", short="MR full method",
+ spot=["\"monopolist\" **and** the question says \"derive marginal revenue\", \"show the profit function\" or \"show it is a maximum\"",
+       "Demand is **not** a straight line (then the double-slope shortcut doesn't work)"],
+ goal="Q*, P*, profit — with MR derived from total revenue.",
+ steps=[("Write demand as p = P(Q) (flip it if it's Q = …).", "p = P(Q)"),
+        ("Total revenue = price × quantity, as a formula of Q.", "TR(Q) = P(Q)·Q"),
+        ("MR = derivative of TR. MC = derivative of TC.", "MR = dTR/dQ ,  MC = dTC/dQ"),
+        ("Set MR = MC → Q*. Price from demand.", "MR(Q) = MC(Q) → Q* ,  P* = P(Q*)"),
+        ("Profit, and check it's a maximum.", "π = TR − TC ,  π″ = R″ − C″ < 0")],
+ traps=["The double-slope shortcut only works for a **straight-line** demand p = a − bQ."],
+ examples=[(LEC(10) + " (Retake 2008)", "P = 20 − 2Q, TC = 10 + 4Q + 2Q².",
+   [L("TR(Q) = P(Q)·Q", "TR = (20 − 2Q)·Q = 20Q − 2Q²"),
+    L("MR = dTR/dQ ,  MC = dTC/dQ", "MR = 20 − 4Q ,  MC = 4 + 4Q"),
+    L("MR = MC → Q*", "20 − 4Q = 4 + 4Q  →  8Q = 16  →  Q* = 2"),
+    L("P* = P(Q*)", "P* = 20 − 4 = 16"),
+    L("π = TR − TC ,  π″ = R″ − C″", "π = 32 − (10 + 8 + 8) = 6 ;  π″ = −4 − 4 = −8 < 0 ✓")], "Q* = 2, P* = 16, profit 6 — a maximum")],
+ next=[("The shortcut instead", "mono-basic")])
+N["mono-basic-full"]["write"] = """**Find the monopolist's quantity, price and profit, deriving MR.**
+
+1. Total revenue: TR = P·Q = (20 − 2Q)·Q = 20Q − 2Q².
+2. Marginal revenue: MR = dTR/dQ = 20 − 4Q. Marginal cost: MC = dTC/dQ = 4 + 4Q.
+3. Profit is maximised where MR = MC: 20 − 4Q = 4 + 4Q, so Q* = 2.
+4. Price from the demand curve: P* = 20 − 2·2 = 16.
+5. Profit: π = 16·2 − (10 + 4·2 + 2·4) = 32 − 26 = 6.
+6. Second-order check: π″ = −4 − 4 = −8 < 0, so this is a maximum.
+
+**Answer:** Q* = 2, P* = 16 and profit = 6."""
+choice("mono-basic-choose", "Monopoly Q, P, profit: shortcut or full method?", short="MR = MC", help=
+"**Rule:** for a straight-line demand you may use the shortcut (MR has double the slope). Show the full method if the question says \"derive MR\", \"profit function\", \"show it's a maximum\" — or if demand isn't a straight line.", options=[
+ ("Shortcut (MR = double the slope)", "Straight-line demand p = a − bQ and they just want Q, P, profit.", "mono-basic"),
+ ("Full method (TR → MR = dTR/dQ)", "\"Derive MR\", \"write the profit function\", \"second-order condition\", or a curved demand.", "mono-basic-full"),
+])
+for o in N["mono-one"]["options"]:
+    if o["to"] == "mono-basic": o["to"] = "mono-basic-choose"
+
+# --- Cournot: formula shortcut vs best-response functions
+add_step("o-cournot", "**Full method** (if they ask for best-response / reaction functions): write firm 1's profit, take the derivative w.r.t. q_1, solve for q_1(q_2); do the same for firm 2; solve the two together.", "π_1 = (a − b(q_1 + q_2))·q_1 − c·q_1 → ∂π_1/∂q_1 = 0 → q_1(q_2)")
+add_ex("o-cournot", "Regular 2013 · Q4 (full method)", "P = 15 − (q_1 + q_2), TC = 5q each.",
+ [L("MR_1 = MC", "15 − 2q_1 − q_2 = 5  →  q_1 = (10 − q_2)/2"),
+  L("symmetric: q_1 = q_2 = q", "q = (10 − q)/2  →  3q = 10  →  q = 10/3 ≈ 3.33")], "Same as the shortcut: 3.33 each")
+
+
+for k, t in {
+ "g-mixed": "**Shortcut vs full:** the letter formulas q = (d − b)/(a − b − c + d) are only a **check**. In the exam write the indifference equations (Up = Down, Left = Right) — that's what gets the marks.",
+ "sd-share": "**Shortcut vs full:** the formula ε_S/(ε_S + |ε_D|) is a quick check. If you have the curves, compute the prices with and without the tax and show (p_b − P*)/t.",
+ "sd-revenue": "**Shortcut vs full:** \"revenue peaks at the middle of a straight demand\" is a shortcut. To show it: write TR = P·Q, set MR = dTR/dQ = 0.",
+ "pc-lr": "**Shortcut vs full:** MC = AC is the quick way to find min AC. If they ask to show it, set dAC/dq = 0 — same answer.",
+ "cc-demandfn": "**Shortcut vs full:** \"Cobb-Douglas demand has elasticity −1\" is a shortcut. To show it: ε = (∂x*/∂p_x)·p_x/x* and simplify.",
+ "cc-subs": "**Shortcut vs full:** comparing bang per buck **is** the full method here (MRS = price ratio doesn't work for straight indifference curves) — write the two numbers and say which is bigger.",
+}.items():
+    N[k]["traps"].insert(0, t)
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {
- "cc-cd": (9, 3), "cc-subs": (5, 0), "cc-comp": (4, 1), "cc-mu": (4, 3), "cc-check": (1, 1), "cc-switch": (2, 0),
+ "cc-cd": (9, 3), "cc-cd-full": (2, 2), "mono-basic-full": (6, 4), "cc-subs": (5, 0), "cc-comp": (4, 1), "cc-mu": (4, 3), "cc-check": (1, 1), "cc-switch": (2, 0),
  "cc-inverse": (1, 0), "cc-demandfn": (2, 0), "cc-axioms": (0, 2), "cc-incsub": (0, 1), "cc-budget": (2, 0), "cc-indiff": (1, 0),
  "r-attitude": (2, 2), "r-eu": (4, 2), "r-ce": (7, 0), "r-insurance": (1, 3), "r-redis": (1, 0),
  "pc-costs": (4, 0), "pc-sr": (6, 0), "pc-nfirms": (3, 0), "pc-lr": (7, 0), "pc-supply": (1, 0), "pc-production": (3, 1),

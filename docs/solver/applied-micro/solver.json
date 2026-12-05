@@ -116,11 +116,12 @@
   "cc-cd": {
    "type": "recipe",
    "tag": "Consumer choice",
-   "title": "Optimal bundle with Cobb-Douglas: U = x^{a} · y^{b}",
-   "short": "Cobb-Douglas",
+   "title": "Cobb-Douglas — the shortcut (budget shares)",
+   "short": "Cobb-Douglas shortcut",
    "spot": [
     "U has x and y **multiplied**, each with a power: U = x^{a}·y^{b}",
-    "You get a budget M (or I) and prices p_x, p_y"
+    "You get a budget M (or I) and prices p_x, p_y",
+    "The question **only** asks for the optimal bundle — it does **not** say \"show all steps\", \"derive the MRS\" or \"use the substitution method\""
    ],
    "goal": "How much x and y the person buys (x*, y*).",
    "steps": [
@@ -325,10 +326,11 @@
     }
    ],
    "traps": [
+    "**Shortcut vs full:** comparing bang per buck **is** the full method here (MRS = price ratio doesn't work for straight indifference curves ⟨= bundles that make you equally happy⟩) — write the two numbers and say which is bigger.",
     "Do **not** use the Cobb-Douglas ⟨= U = x^a·y^b type utility⟩ share trick or MRS = price ratio here — you get a corner (one good = 0).",
     "A price rise of the winning good can cut its quantity without making them switch. Say both: \"buys less x, still no y\".",
     "Tie (equal bang per buck) → \"indifferent ⟨= both options give the same⟩, any point on the budget line\" — don't pick one number.",
-    "Asked to draw? Budget line hits the axes at M/p_x and M/p_y. Indifference curves ⟨= bundles that make you equally happy⟩ are straight lines."
+    "Asked to draw? Budget line hits the axes at M/p_x and M/p_y. Indifference curves are straight lines."
    ],
    "examples": [
     {
@@ -1165,6 +1167,7 @@
     }
    ],
    "traps": [
+    "**Shortcut vs full:** MC = AC is the quick way to find min AC. If they ask to show it, set dAC/dq = 0 — same answer.",
     "Don't keep the short-run number of firms — it changes.",
     "If TC ⟨= total cost⟩ has no FC ⟨= fixed cost⟩ and constant MC, min AC = MC.",
     "q can be ugly (q = √(65/15) ≈ 2.08) and n can be a fraction (12.5) — that's fine, say \"about\".",
@@ -1294,8 +1297,8 @@
   "mono-basic": {
    "type": "recipe",
    "tag": "Monopoly",
-   "title": "Monopoly: quantity, price, profit (MR = MC)",
-   "short": "MR = MC",
+   "title": "Monopoly — the shortcut (MR = double the slope)",
+   "short": "MR shortcut",
    "spot": [
     "\"monopoly\" / \"monopolist\"",
     "Inverse demand ⟨= written as p = …⟩ p = a − b·Q and TC ⟨= total cost⟩ given",
@@ -3093,6 +3096,7 @@
     }
    ],
    "traps": [
+    "**Shortcut vs full:** the letter formulas q = (d − b)/(a − b − c + d) are only a **check**. In the exam write the indifference equations (Up = Down, Left = Right) — that's what gets the marks.",
     "Each player's mix is set by the **other** player's payoffs. That feels backwards — it's right.",
     "Penalty kicks: if the kicker likes scoring left more, the keeper must jump left **more** often to keep him indifferent.",
     "Easiest in the exam: put the numbers in **first**, then multiply out. You get two short lines like 4 − 3p = 2 + 2p — much easier than the letter formula."
@@ -3724,7 +3728,9 @@
      ]
     }
    ],
-   "traps": [],
+   "traps": [
+    "**Shortcut vs full:** \"Cobb-Douglas demand has elasticity −1\" is a shortcut. To show it: ε = (∂x*/∂p_x)·p_x/x* and simplify."
+   ],
    "examples": [
     {
      "src": "Regular 2019/20 · Q3 C",
@@ -4080,7 +4086,9 @@
      ]
     }
    ],
-   "traps": [],
+   "traps": [
+    "**Shortcut vs full:** the formula ε_S/(ε_S + |ε_D|) is a quick check. If you have the curves, compute the prices with and without the tax and show (p_b − P*)/t."
+   ],
    "examples": [
     {
      "src": "Regular 2020/21 · Q1",
@@ -4890,6 +4898,12 @@
      "m": [
       "q_1 = q_2 = (a − c) / (3b)"
      ]
+    },
+    {
+     "t": "**Full method** (if they ask for best-response / reaction functions): write firm 1's profit, take the derivative w.r.t. q_1, solve for q_1(q_2); do the same for firm 2; solve the two together.",
+     "m": [
+      "π_1 = (a − b(q_1 + q_2))·q_1 − c·q_1 → ∂π_1/∂q_1 = 0 → q_1(q_2)"
+     ]
     }
    ],
    "traps": [],
@@ -4908,6 +4922,21 @@
       }
      ],
      "ans": "Cournot sits between monopoly and competition"
+    },
+    {
+     "src": "Regular 2013 · Q4 (full method)",
+     "q": "P = 15 − (q_1 + q_2), TC = 5q each.",
+     "lines": [
+      {
+       "s": "MR_1 = MC",
+       "n": "15 − 2q_1 − q_2 = 5  →  q_1 = (10 − q_2)/2"
+      },
+      {
+       "s": "symmetric: q_1 = q_2 = q",
+       "n": "q = (10 − q)/2  →  3q = 10  →  q = 10/3 ≈ 3.33"
+      }
+     ],
+     "ans": "Same as the shortcut: 3.33 each"
     }
    ],
    "next": [],
@@ -5463,7 +5492,7 @@
     {
      "label": "Multiplied with powers: U = x^{a}·y^{b}",
      "cue": "Cobb-Douglas — e.g. x^{1/4}·y^{3/4}, x²·y, 0.4·ln x + 0.6·ln y",
-     "to": "cc-cd",
+     "to": "cc-cd-choose",
      "stars": 5
     },
     {
@@ -5649,7 +5678,7 @@
     {
      "label": "Quantity, price, profit",
      "cue": "\"find the optimal quantity and price and the profit\"",
-     "to": "mono-basic",
+     "to": "mono-basic-choose",
      "stars": 4
     },
     {
@@ -6607,6 +6636,7 @@
     }
    ],
    "traps": [
+    "**Shortcut vs full:** \"revenue peaks at the middle of a straight demand\" is a shortcut. To show it: write TR = P·Q, set MR = dTR/dQ = 0.",
     "A monopolist never sits on the inelastic part: it could raise price and earn more."
    ],
    "examples": [
@@ -9396,6 +9426,253 @@
      "cue": "Why real players deviate from Nash predictions.",
      "to": "d-behav",
      "stars": 0
+    }
+   ]
+  },
+  "cc-cd-full": {
+   "type": "recipe",
+   "tag": "Consumer choice",
+   "title": "Cobb-Douglas — the full method (MRS = price ratio)",
+   "short": "Cobb-Douglas full method",
+   "spot": [
+    "U = x^{a}·y^{b} **and** the question says \"show all steps\", \"derive the MRS\", \"use the tangency condition\" or \"use the substitution method\""
+   ],
+   "goal": "The optimal bundle, with every step of the method shown.",
+   "steps": [
+    {
+     "t": "Marginal utilities: take the derivative of U for each good.",
+     "m": [
+      "MU_x = ∂U/∂x ,  MU_y = ∂U/∂y"
+     ]
+    },
+    {
+     "t": "MRS: divide them and cancel.",
+     "m": [
+      "MRS = MU_x / MU_y = (a·y) / (b·x)"
+     ]
+    },
+    {
+     "t": "Tangency: at the optimum the MRS equals the price ratio. Solve for y in terms of x.",
+     "m": [
+      "MRS = p_x / p_y  →  y = (b/a)·(p_x/p_y)·x"
+     ]
+    },
+    {
+     "t": "Put that y into the budget and solve for x.",
+     "m": [
+      "p_x·x + p_y·y = M  →  x*"
+     ]
+    },
+    {
+     "t": "Find y* from step 3. Check with the shortcut: you should get the same numbers.",
+     "m": [
+      "y* = (b/a)·(p_x/p_y)·x*"
+     ]
+    }
+   ],
+   "traps": [
+    "If they say **\"substitution method\"**: write y = (M − p_x·x)/p_y, put it into U, set dU/dx = 0. Same answer.",
+    "If they say **\"Lagrangian ⟨= a way to maximise with a constraint⟩\"**: use the Lagrangian page (λ = MU_x/p_x)."
+   ],
+   "examples": [
+    {
+     "src": "Retake 2025/26 · Q1 A (full method)",
+     "q": "U = x^{1/4}·y^{3/4}, M = 80, p_x = 4, p_y = 2.",
+     "lines": [
+      {
+       "s": "MU_x = ∂U/∂x ,  MU_y = ∂U/∂y",
+       "n": "MU_x = ¼·x^{−3/4}·y^{3/4} ,  MU_y = ¾·x^{1/4}·y^{−1/4}"
+      },
+      {
+       "s": "MRS = MU_x / MU_y = (a·y)/(b·x)",
+       "n": "MRS = (¼·y)/(¾·x) = y/(3x)"
+      },
+      {
+       "s": "MRS = p_x / p_y",
+       "n": "y/(3x) = 4/2 = 2  →  y = 6x"
+      },
+      {
+       "s": "p_x·x + p_y·y = M",
+       "n": "4x + 2·6x = 80  →  16x = 80  →  x* = 5"
+      },
+      {
+       "s": "y* = 6x*",
+       "n": "y* = 30"
+      }
+     ],
+     "ans": "x* = 5, y* = 30 (same as the shortcut ✓)"
+    },
+    {
+     "src": "Regular 2023/24 · Q2 A (\"use the substitution method, show the MRS\")",
+     "q": "U = 12·x^{0.2}·y^{0.8}, M = 100, p_x = 1, p_y = 2.",
+     "lines": [
+      {
+       "s": "MRS = (a·y)/(b·x)",
+       "n": "MRS = (0.2·y)/(0.8·x) = y/(4x)"
+      },
+      {
+       "s": "MRS = p_x / p_y",
+       "n": "y/(4x) = 1/2  →  y = 2x"
+      },
+      {
+       "s": "p_x·x + p_y·y = M",
+       "n": "x + 2·2x = 100  →  5x = 100  →  x* = 20, y* = 40"
+      }
+     ],
+     "ans": "x* = 20, y* = 40"
+    }
+   ],
+   "next": [
+    {
+     "label": "The shortcut instead",
+     "to": "cc-cd"
+    },
+    {
+     "label": "Lagrangian",
+     "to": "cc-lagrange"
+    }
+   ],
+   "fig": null,
+   "figCaption": null,
+   "write": "**Find Anna's optimal bundle, showing all steps.**\n\n1. Marginal utilities: MU_x = ¼·x^{−3/4}·y^{3/4} and MU_y = ¾·x^{1/4}·y^{−1/4}.\n2. MRS = MU_x / MU_y = (¼·y)/(¾·x) = y/(3x).\n3. At the optimum the MRS equals the price ratio: y/(3x) = p_x/p_y = 4/2 = 2, so y = 6x.\n4. Put this into the budget 4x + 2y = 80: 4x + 12x = 80, so 16x = 80 and x* = 5.\n5. Then y* = 6·5 = 30. Check: 4·5 + 2·30 = 80 ✓.\n\n**Answer:** Anna buys x* = 5 and y* = 30. At this bundle the MRS equals the price ratio, so it is the optimum.",
+   "freq": {
+    "recent": 2,
+    "old": 2,
+    "stars": 2
+   }
+  },
+  "cc-cd-choose": {
+   "type": "choice",
+   "title": "Cobb-Douglas: shortcut or full method?",
+   "short": "Cobb-Douglas",
+   "help": "**Rule:** use the shortcut unless the question tells you to show the method. If it says \"show\", \"derive\", \"tangency\", \"substitution method\" or \"Lagrangian ⟨= a way to maximise with a constraint⟩\", use the full method — the shortcut alone won't get full marks.",
+   "options": [
+    {
+     "label": "Shortcut (budget shares)",
+     "cue": "The question just asks for the optimal bundle. Shares a/(a+b) → done in 3 lines.",
+     "to": "cc-cd",
+     "stars": 5
+    },
+    {
+     "label": "Full method (MRS = price ratio)",
+     "cue": "\"Show all steps\", \"derive the MRS\", \"use the substitution method\" → show MU ⟨= marginal utility⟩, MRS ⟨= marginal rate of substitution — how much y you'd give for one more x⟩, tangency, budget.",
+     "to": "cc-cd-full",
+     "stars": 2
+    },
+    {
+     "label": "Lagrangian",
+     "cue": "\"Use the Lagrangian\" → set up 𝓛 and its three conditions.",
+     "to": "cc-lagrange",
+     "stars": 0
+    }
+   ]
+  },
+  "mono-basic-full": {
+   "type": "recipe",
+   "tag": "Monopoly",
+   "title": "Monopoly — the full method (MR = dTR/dQ, check it's a maximum)",
+   "short": "MR full method",
+   "spot": [
+    "\"monopolist\" **and** the question says \"derive marginal revenue ⟨= extra revenue from one more unit⟩\", \"show the profit function\" or \"show it is a maximum\"",
+    "Demand is **not** a straight line (then the double-slope shortcut doesn't work)"
+   ],
+   "goal": "Q*, P*, profit — with MR ⟨= marginal revenue⟩ derived from total revenue.",
+   "steps": [
+    {
+     "t": "Write demand as p = P(Q) (flip it if it's Q = …).",
+     "m": [
+      "p = P(Q)"
+     ]
+    },
+    {
+     "t": "Total revenue = price × quantity, as a formula of Q.",
+     "m": [
+      "TR(Q) = P(Q)·Q"
+     ]
+    },
+    {
+     "t": "MR = derivative of TR. MC = derivative of TC ⟨= total cost⟩.",
+     "m": [
+      "MR = dTR/dQ ,  MC = dTC/dQ"
+     ]
+    },
+    {
+     "t": "Set MR = MC → Q*. Price from demand.",
+     "m": [
+      "MR(Q) = MC(Q) → Q* ,  P* = P(Q*)"
+     ]
+    },
+    {
+     "t": "Profit, and check it's a maximum.",
+     "m": [
+      "π = TR − TC ,  π″ = R″ − C″ < 0"
+     ]
+    }
+   ],
+   "traps": [
+    "The double-slope shortcut only works for a **straight-line** demand p = a − bQ."
+   ],
+   "examples": [
+    {
+     "src": "Lecture 10 example (Retake 2008)",
+     "q": "P = 20 − 2Q, TC = 10 + 4Q + 2Q².",
+     "lines": [
+      {
+       "s": "TR(Q) = P(Q)·Q",
+       "n": "TR = (20 − 2Q)·Q = 20Q − 2Q²"
+      },
+      {
+       "s": "MR = dTR/dQ ,  MC = dTC/dQ",
+       "n": "MR = 20 − 4Q ,  MC = 4 + 4Q"
+      },
+      {
+       "s": "MR = MC → Q*",
+       "n": "20 − 4Q = 4 + 4Q  →  8Q = 16  →  Q* = 2"
+      },
+      {
+       "s": "P* = P(Q*)",
+       "n": "P* = 20 − 4 = 16"
+      },
+      {
+       "s": "π = TR − TC ,  π″ = R″ − C″",
+       "n": "π = 32 − (10 + 8 + 8) = 6 ;  π″ = −4 − 4 = −8 < 0 ✓"
+      }
+     ],
+     "ans": "Q* = 2, P* = 16, profit 6 — a maximum"
+    }
+   ],
+   "next": [
+    {
+     "label": "The shortcut instead",
+     "to": "mono-basic"
+    }
+   ],
+   "fig": null,
+   "figCaption": null,
+   "write": "**Find the monopolist's quantity, price and profit, deriving MR.**\n\n1. Total revenue: TR = P·Q = (20 − 2Q)·Q = 20Q − 2Q².\n2. Marginal revenue: MR = dTR/dQ = 20 − 4Q. Marginal cost: MC = dTC/dQ = 4 + 4Q.\n3. Profit is maximised where MR = MC: 20 − 4Q = 4 + 4Q, so Q* = 2.\n4. Price from the demand curve: P* = 20 − 2·2 = 16.\n5. Profit: π = 16·2 − (10 + 4·2 + 2·4) = 32 − 26 = 6.\n6. Second-order check: π″ = −4 − 4 = −8 < 0, so this is a maximum.\n\n**Answer:** Q* = 2, P* = 16 and profit = 6.",
+   "freq": {
+    "recent": 6,
+    "old": 4,
+    "stars": 4
+   }
+  },
+  "mono-basic-choose": {
+   "type": "choice",
+   "title": "Monopoly Q, P, profit: shortcut or full method?",
+   "short": "MR = MC",
+   "help": "**Rule:** for a straight-line demand you may use the shortcut (MR ⟨= marginal revenue⟩ has double the slope). Show the full method if the question says \"derive MR\", \"profit function\", \"show it's a maximum\" — or if demand isn't a straight line.",
+   "options": [
+    {
+     "label": "Shortcut (MR = double the slope)",
+     "cue": "Straight-line demand p = a − bQ and they just want Q, P, profit.",
+     "to": "mono-basic",
+     "stars": 4
+    },
+    {
+     "label": "Full method (TR → MR = dTR/dQ)",
+     "cue": "\"Derive MR\", \"write the profit function\", \"second-order condition\", or a curved demand.",
+     "to": "mono-basic-full",
+     "stars": 4
     }
    ]
   }
