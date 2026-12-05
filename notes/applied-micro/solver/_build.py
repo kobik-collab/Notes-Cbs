@@ -1619,6 +1619,394 @@ N["g-mixed"]["examples"][1]["lines"] = [
  dict(s="solve p", n="10p = 8  →  p = 0.8"),
 ]
 
+
+# ============================================================ BEYOND PAST EXAMS (from the lectures / course content)
+PR = "Practice (not from an exam)"
+def L(sym, num): return dict(s=sym, n=num)
+
+# ---------------- CONSUMER CHOICE (L4–L5)
+recipe("cc-slutsky", "Consumer choice", "Income & substitution effect with numbers", short="Income & substitution (numbers)",
+ spot=["A price changes and they ask you to split the change into a **substitution effect** and an **income effect**"],
+ goal="Three numbers: total effect = substitution effect + income effect.",
+ steps=[("Old optimum: solve with the old prices.", "x_old, y_old, U_old = U(x_old, y_old)"),
+        ("New optimum: solve with the new prices.", "x_new"),
+        ("**Compensated point**: new prices, but keep the **old utility**. Set MRS = new price ratio and U(x, y) = U_old.", "MRS(x, y) = p_x' / p_y", "U(x, y) = U_old  → x_comp"),
+        ("Split it.", "substitution effect = x_comp − x_old", "income effect = x_new − x_comp", "total = x_new − x_old")],
+ traps=["Substitution effect is **always** opposite to the price change (price ↑ → buy less).",
+        "Income effect: same sign as the substitution effect → **normal** good; opposite → **inferior**."],
+ examples=[(PR, "U = x^{0.5}·y^{0.5}, M = 100, p_y = 1. p_x rises from 1 to 2.",
+   [L("x_old = [a/(a+b)]·M / p_x", "x_old = 0.5·100 / 1 = 50, y_old = 50, U_old = √(50·50) = 50"),
+    L("x_new = [a/(a+b)]·M / p_x'", "x_new = 0.5·100 / 2 = 25"),
+    L("MRS = y/x = p_x'/p_y → y = 2x", "y = 2x"),
+    L("U(x, y) = U_old", "√(x·2x) = 50 → x·√2 = 50 → x_comp ≈ 35.36"),
+    L("SE = x_comp − x_old ,  IE = x_new − x_comp", "SE = 35.36 − 50 = −14.64 ,  IE = 25 − 35.36 = −10.36"),
+    L("total = SE + IE", "−14.64 + (−10.36) = −25 ✓ (50 → 25)")],
+   "Substitution −14.64, income −10.36, total −25. Both negative → normal good")],
+ next=[("The graph version", "cc-incsub"), ("Normal, inferior or Giffen?", "cc-goodtype")])
+
+recipe("cc-goodtype", "Consumer choice", "Normal, inferior or Giffen?", short="Normal / inferior / Giffen",
+ spot=["\"Is x a normal or inferior good?\"", "income changes and the quantity changes", "\"Giffen\""],
+ goal="Name the type of good, with a reason.",
+ steps=[("Income ↑ and quantity ↑ → **normal**. Income ↑ and quantity ↓ → **inferior**.", "ε_I = %ΔQ / %ΔI :  > 0 normal · < 0 inferior · > 1 luxury"),
+        ("Giffen: price ↑ and quantity ↑. Only possible for an inferior good whose income effect beats the substitution effect.", "Giffen: IE > 0 and |IE| > |SE|"),
+        ("Real-world Giffen example: rice for poor households in China (Jensen & Miller 2008).")],
+ traps=["Cobb-Douglas goods are always **normal** (ε_I = 1).", "Giffen ≠ just inferior. Inferior goods still have downward-sloping demand."],
+ examples=[(PR, "Income rises from 100 to 120. Instant noodles go from 10 to 9 packs.",
+   [L("%ΔI = ΔI / I", "%ΔI = 20/100 = +20%"), L("%ΔQ = ΔQ / Q", "%ΔQ = −1/10 = −10%"),
+    L("ε_I = %ΔQ / %ΔI", "ε_I = −10% / 20% = −0.5 < 0")], "Inferior good")])
+
+recipe("cc-labor", "Consumer choice", "Labour supply: work vs leisure", short="Labour supply",
+ spot=["hours of **work** and **leisure**, a **wage** w, \"time endowment\" (e.g. 24 hours)", "\"does a wage rise make her work more or less?\"", "income tax on wages"],
+ goal="Hours of leisure N and work H = T − N, and how they react to the wage.",
+ steps=[("Leisure is a good. Its **price is the wage** (an hour off costs w).", "goods: C (consumption) and N (leisure)"),
+        ("Budget: everything you could earn plus other income V.", "C + w·N = w·T + V"),
+        ("Solve like any bundle. Cobb-Douglas shortcut works with **full income** w·T + V.", "N* = [b/(a+b)]·(w·T + V) / w ,  H* = T − N*"),
+        ("Wage ↑: substitution effect → **less** leisure (work more). Income effect → **more** leisure (work less). Net = which is bigger."),
+        ("Income tax: the take-home wage falls to w·(1 − t). Use that as the wage.", "w_net = w·(1 − t)")],
+ traps=["With Cobb-Douglas and **no** other income (V = 0), hours don't change with the wage — the two effects cancel.",
+        "Backward-bending labour supply: at high wages the income effect can win → work less."],
+ examples=[(PR, "U = C^{0.5}·N^{0.5}, T = 24 hours, other income V = 60. Wage rises from 10 to 20.",
+   [L("C + w·N = w·T + V", "w = 10: full income = 10·24 + 60 = 300"),
+    L("N* = [b/(a+b)]·full income / w", "N* = 0.5·300 / 10 = 15 → H* = 24 − 15 = 9"),
+    L("C + w·N = w·T + V", "w = 20: full income = 20·24 + 60 = 540"),
+    L("N* = [b/(a+b)]·full income / w", "N* = 0.5·540 / 20 = 13.5 → H* = 24 − 13.5 = 10.5")],
+   "Works more (9 → 10.5 hours): the substitution effect wins here")],
+ next=[("Minimum wage (labour market)", "sd-ceiling")], fig="l5-is-labor.png", figCaption="A wage rise split into a substitution effect (work more) and an income effect (work less).")
+
+recipe("cc-lagrange", "Consumer choice", "Show the method: substitution method or Lagrangian", short="Lagrangian",
+ spot=["\"use the substitution method\"", "\"use the Lagrangian\", \"interpret λ\""],
+ goal="The demand functions, with every step shown.",
+ steps=[("**Substitution method**: solve the budget for y, put it into U, take the derivative w.r.t. x, set it to 0.", "y = (M − p_x·x) / p_y", "dU/dx = 0 → x*"),
+        ("**Lagrangian**: add the budget to U with a λ.", "𝓛 = U(x, y) + λ·(M − p_x·x − p_y·y)"),
+        ("Three conditions: derivative w.r.t. x, y and λ all = 0.", "∂𝓛/∂x = MU_x − λ·p_x = 0", "∂𝓛/∂y = MU_y − λ·p_y = 0", "∂𝓛/∂λ = M − p_x·x − p_y·y = 0"),
+        ("Divide the first two → MRS = p_x/p_y. Put into the budget → x*, y*.", "MU_x / MU_y = p_x / p_y"),
+        ("λ = MU_x / p_x = **marginal utility of one more euro** of income.", "λ = MU_x / p_x")],
+ examples=[(PR, "U = x·y, M = 120, p_x = 4, p_y = 2. Use the Lagrangian and interpret λ.",
+   [L("𝓛 = x·y + λ·(120 − 4x − 2y)", "𝓛 = xy + λ(120 − 4x − 2y)"),
+    L("∂𝓛/∂x = MU_x − λp_x = 0 ,  ∂𝓛/∂y = MU_y − λp_y = 0", "y − 4λ = 0 ,  x − 2λ = 0"),
+    L("divide: MU_x / MU_y = p_x / p_y", "y / x = 4 / 2 → y = 2x"),
+    L("p_x·x + p_y·y = M", "4x + 2·2x = 120 → 8x = 120 → x* = 15, y* = 30"),
+    L("λ = MU_x / p_x", "λ = 30 / 4 = 7.5")],
+   "x* = 15, y* = 30, λ = 7.5: one more euro of budget adds about 7.5 utility")])
+
+recipe("cc-expmin", "Consumer choice", "Cheapest way to reach a utility level (expenditure minimisation)", short="Expenditure minimisation",
+ spot=["\"minimum expenditure to reach utility Ū\"", "\"expenditure function\", \"compensated (Hicksian) demand\""],
+ goal="The cheapest bundle that reaches Ū, and its cost E.",
+ steps=[("Same tangency as always.", "MRS = p_x / p_y → y in terms of x"),
+        ("But now the constraint is the **utility level**, not the budget.", "U(x, y) = Ū → x, y"),
+        ("Cost of that bundle.", "E = p_x·x + p_y·y")],
+ examples=[(PR, "U = √(x·y), Ū = 20, p_x = 4, p_y = 1.",
+   [L("MRS = y/x = p_x/p_y", "y/x = 4 → y = 4x"),
+    L("U(x, y) = Ū", "√(x·4x) = 20 → 2x = 20 → x = 10, y = 40"),
+    L("E = p_x·x + p_y·y", "E = 4·10 + 1·40 = 80")], "x = 10, y = 40, minimum spending E = 80")])
+
+# ---------------- SUPPLY & DEMAND (L2–L3, L8/9)
+recipe("sd-shift", "Supply & demand", "A shock: which curve moves, new equilibrium", short="Shifts",
+ spot=["\"income rises\", \"input costs rise\", \"a bad harvest\", \"a new technology\"", "demand or supply with an extra letter (Y, p_other, wage) in it"],
+ goal="Which curve shifts, which way, and the new P and Q.",
+ steps=[("Ask: does it change **buyers'** plans (demand) or **sellers'** costs (supply)?"),
+        ("Which way at a given price? Put the new value into the curve.", "Q_D(p; Y_new) or Q_S(p; cost_new)"),
+        ("Solve the new equilibrium.", "Q_D(p) = Q_S(p) → p_new, Q_new"),
+        ("Two shifts at once: one of P or Q is certain, the other **depends on which shift is bigger**.")],
+ traps=["A shift is not a movement along the curve. Price ↑ and Q ↑ together does not break the law of demand.",
+        "The **slope of the other curve** decides the size: steep supply → mostly price changes; flat supply → mostly quantity."],
+ examples=[(PR, "Q_D = 60 − 2p + 0.1·Y, Q_S = 3p − 10. Income Y goes from 200 to 300.",
+   [L("Q_D(p; Y = 200)", "Q_D = 60 − 2p + 20 = 80 − 2p"),
+    L("Q_D = Q_S", "80 − 2p = 3p − 10 → p = 18, Q = 44"),
+    L("Q_D(p; Y = 300)", "Q_D = 60 − 2p + 30 = 90 − 2p (demand shifts right)"),
+    L("Q_D = Q_S", "90 − 2p = 3p − 10 → p = 20, Q = 50")], "Demand shifts out: price 18 → 20, quantity 44 → 50 (normal good)")],
+ fig="l2-shift-demand-eq.png")
+
+recipe("sd-otherelast", "Elasticity", "Cross-price and income elasticity", short="Cross & income elasticity",
+ spot=["\"cross-price elasticity\", \"substitutes or complements?\"", "\"income elasticity\", \"normal / inferior / luxury\"", "a demand with p_B or Y in it, or % changes"],
+ goal="The number and what its sign means.",
+ steps=[("From % changes: just divide.", "ε_cross = %ΔQ_A / %Δp_B", "ε_I = %ΔQ / %ΔI"),
+        ("From a demand function: number in front of the letter × (that letter / Q).", "ε_cross = (ΔQ_A/Δp_B)·p_B / Q_A", "ε_I = (ΔQ/ΔI)·I / Q"),
+        ("Read the sign.", "ε_cross > 0 substitutes · < 0 complements · ≈ 0 unrelated", "ε_I > 0 normal (> 1 luxury) · < 0 inferior")],
+ traps=["Cross-price elasticity is **not symmetric** (phone → case ≠ case → phone).", "Demand is usually **more elastic in the long run** (time to find substitutes)."],
+ examples=[(PR, "Q_A = 100 − 2p_A + 0.5p_B + 0.1·I, with p_A = 10, p_B = 20, I = 500.",
+   [L("Q_A at the point", "Q_A = 100 − 20 + 10 + 50 = 140"),
+    L("ε_cross = (ΔQ_A/Δp_B)·p_B/Q_A", "ε_cross = 0.5·20/140 ≈ 0.07 > 0"),
+    L("ε_I = (ΔQ/ΔI)·I/Q", "ε_I = 0.1·500/140 ≈ 0.36, between 0 and 1")],
+   "Substitutes (weak). Normal good, a necessity"),
+  ("Lecture 3 example", "Smartphones get 10% dearer and phone-case demand falls 6%.",
+   [L("ε_cross = %ΔQ_A / %Δp_B", "ε_cross = −6% / 10% = −0.6 < 0")], "Complements")])
+
+recipe("sd-revenue", "Elasticity", "Revenue & elasticity: should the price go up?", short="Revenue & elasticity",
+ spot=["\"will raising the price increase revenue?\"", "\"revenue-maximising price\"", "\"where is MR = 0?\""],
+ goal="Whether revenue rises with price, and the revenue-maximising point.",
+ steps=[("Compute ε at the current point.", "ε = (ΔQ/ΔP)·P/Q"),
+        ("|ε| < 1 (inelastic) → raising the price **raises** revenue. |ε| > 1 → it **lowers** revenue."),
+        ("Revenue is highest where MR = 0, which is where |ε| = 1 — the **middle** of a straight demand line.", "p = a − bQ → MR = a − 2bQ = 0 → Q = a/(2b), p = a/2")],
+ traps=["A monopolist never sits on the inelastic part: it could raise price and earn more."],
+ examples=[(PR, "Demand p = 100 − 2Q. Current price 30. Raise the price? Where is revenue highest?",
+   [L("Q at p = 30", "30 = 100 − 2Q → Q = 35"),
+    L("ε = (ΔQ/ΔP)·P/Q", "ΔQ/ΔP = −½ → ε = −½·30/35 ≈ −0.43 → inelastic"),
+    L("MR = a − 2bQ = 0", "100 − 4Q = 0 → Q = 25, p = 50, R = 1250")],
+   "Inelastic → raise the price. Revenue peaks at p = 50 (R = 1250)")],
+ fig="l10-mr-elasticity.png")
+
+recipe("sd-quota", "Supply & demand", "A quota (limit on quantity)", short="Quota",
+ spot=["\"quota\", \"only Q̄ units may be sold\", \"limit on the number of permits / licences\""],
+ goal="The two prices, the quota rent, CS and the DWL.",
+ steps=[("Quantity is fixed at the quota.", "Q = Q̄"),
+        ("Buyers pay what demand says at Q̄; sellers' cost is what supply says.", "p_b = P_D(Q̄) ,  p_s = P_S(Q̄)"),
+        ("The gap is the **quota rent** — it goes to whoever holds the licences.", "rent = (p_b − p_s)·Q̄"),
+        ("DWL = triangle between Q̄ and Q*.", "DWL = ½·(p_b − p_s)·(Q* − Q̄)")],
+ examples=[(PR, "Demand p = 100 − Q, supply p = 20 + Q. Quota of 30 units.",
+   [L("P_D(Q) = P_S(Q)", "100 − Q = 20 + Q → Q* = 40, p* = 60"),
+    L("p_b = P_D(Q̄) ,  p_s = P_S(Q̄)", "p_b = 70, p_s = 50"),
+    L("rent = (p_b − p_s)·Q̄", "rent = 20·30 = 600"),
+    L("DWL = ½·(p_b − p_s)·(Q* − Q̄)", "DWL = ½·20·10 = 100"),
+    L("CS = ½·(top − p)·Q", "CS: 800 → 450")], "Q = 30, buyers pay 70, sellers' cost 50, rent 600, DWL 100")])
+
+add_ex("sd-ceiling", "Practice: minimum wage (labour market)", "Labour demand L_D = 100 − 2w, labour supply L_S = 3w − 25. Minimum wage w = 30.",
+ [L("L_D(w) = L_S(w)", "100 − 2w = 3w − 25 → w* = 25, L* = 50"),
+  L("floor above w* → binding", "30 > 25 → binding"),
+  L("L = L_D(w_min) ,  unemployment = L_S − L_D", "L_D = 40, L_S = 65 → unemployment = 25")],
+ "Jobs fall 50 → 40; 25 people want work but can't find it")
+
+# ---------------- FIRMS (L1, L6, L7)
+recipe("pc-mp", "Firm costs", "Marginal product & diminishing returns", short="Marginal product",
+ spot=["\"marginal product of labour\"", "\"diminishing marginal returns\"", "K is fixed in the short run"],
+ goal="MP_L and whether it falls as L rises.",
+ steps=[("Put the fixed K into Q.", "Q = f(K̄, L)"),
+        ("MP_L = derivative w.r.t. L.", "MP_L = ∂Q/∂L"),
+        ("Compare MP_L at two values of L. Falling → diminishing marginal returns.", "MP_L(L_2) < MP_L(L_1)"),
+        ("Average product, if asked.", "AP_L = Q / L")],
+ traps=["Diminishing **marginal** product ≠ falling output. Q still rises; each extra worker just adds less."],
+ examples=[(PR, "Q = 4·√(K·L), K = 9. MP_L at L = 4 and L = 9?",
+   [L("Q = f(K̄, L)", "Q = 4·√(9L) = 12·√L"), L("MP_L = ∂Q/∂L", "MP_L = 6 / √L"),
+    L("MP_L(4), MP_L(9)", "MP_L(4) = 6/2 = 3 ,  MP_L(9) = 6/3 = 2")], "3 → 2: diminishing marginal returns")],
+ fig="l6-marginal-product.png")
+
+recipe("pc-lrsupply", "Perfect competition", "Long-run market supply & why one firm is a price taker", short="LR market supply",
+ spot=["\"long-run supply curve\", \"increasing / decreasing-cost industry\"", "\"why does a firm face a flat demand?\", \"residual demand elasticity\""],
+ goal="The shape of LR supply, or a single firm's demand elasticity.",
+ steps=[("Identical firms, free entry, input prices constant → LR supply **flat** at min AC."),
+        ("Upward-sloping if entry is limited, firms differ, or input prices rise with output (increasing-cost). Downward if input prices fall (decreasing-cost)."),
+        ("One firm's demand elasticity:", "ε_A = n·ε − (n − 1)·η")],
+ examples=[("Lecture 7 example (soybeans)", "Market demand elasticity ε = −1.1, other firms' supply elasticity η = 3.1, n = 78 farms.",
+   [L("ε_A = n·ε − (n − 1)·η", "ε_A = 78·(−1.1) − 77·3.1 = −85.8 − 238.7 ≈ −324.5")],
+   "One farm faces an almost flat demand → price taker")], fig="l7-lr-supply.png")
+
+recipe("l1-oc", "Basics", "Opportunity cost & marginal thinking (MB = MC)", short="Opportunity cost",
+ spot=["\"opportunity cost\", \"should she drive or fly?\"", "\"how many hours should he study?\", \"marginal benefit\""],
+ goal="The real cost of a choice, or the best amount.",
+ steps=[("Opportunity cost = what you give up by choosing it — **including time** (hours × wage).", "OC = money cost + hours × wage"),
+        ("Compare options on the full cost."),
+        ("How much? Keep going while the next unit's benefit beats its cost.", "MB = MC → optimum")],
+ examples=[("Lecture 1 example", "Berlin: drive costs 1,280 DKK and 14 h; fly costs 1,930 DKK and 3 h. Wage 118 DKK/h.",
+   [L("extra money for flying", "1,930 − 1,280 = 650"),
+    L("time saved × wage", "11 h × 118 = 1,298"),
+    L("OC(drive) = extra money saved − time value lost", "650 − 1,298 = −648")], "Driving is 648 DKK worse → fly")])
+
+# ---------------- MONOPOLY (L10–L11)
+recipe("mono-perfectpd", "Monopoly", "Perfect (first-degree) price discrimination", short="Perfect price discrimination",
+ spot=["\"charges each consumer their maximum willingness to pay\"", "\"perfect / first-degree price discrimination\""],
+ goal="Q, CS, PS, DWL.",
+ steps=[("Every unit is sold at its WTP, so the firm keeps selling until demand = MC.", "P_D(Q) = MC → Q_PD (= competitive Q)"),
+        ("CS = 0. All surplus is the firm's.", "PS = ½·(top − MC)·Q_PD   (flat MC)"),
+        ("DWL = 0 — efficient, but consumers get nothing.")],
+ examples=[(PR, "Demand p = 100 − Q, MC = 10 (Starfly numbers).",
+   [L("P_D(Q) = MC", "100 − Q = 10 → Q = 90"), L("PS = ½·(top − MC)·Q", "PS = ½·90·90 = 4050"),
+    L("compare: one-price monopoly", "Q = 45, CS = 1012.5, PS = 2025, DWL = 1012.5")],
+   "Q = 90, CS = 0, PS = 4050, DWL = 0")], fig="l11-price-discrimination.png")
+
+recipe("mono-twopart", "Monopoly", "Two-part pricing (fee + price per unit)", short="Two-part pricing",
+ spot=["\"membership fee\", \"access fee + price per unit\", \"entry fee\""],
+ goal="The best fee and unit price, and the profit.",
+ steps=[("Set the unit price = MC (so each buyer buys the efficient amount).", "p = MC → q per buyer from demand"),
+        ("Fee = each buyer's whole CS at that price.", "fee = ½·(top − MC)·q"),
+        ("Profit = number of buyers × fee (unit sales only cover MC).", "π = n·fee")],
+ traps=["Works best when buyers are similar. With very different buyers the fee must be set for the lower one."],
+ examples=[(PR, "100 identical customers, each with demand p = 20 − q. MC = 4.",
+   [L("p = MC → q", "q = 20 − 4 = 16"), L("fee = ½·(top − MC)·q", "fee = ½·16·16 = 128"),
+    L("π = n·fee", "π = 100·128 = 12,800"),
+    L("compare: one price, MR = MC", "20 − 2q = 4 → q = 8, p = 12 → π = 100·8·8 = 6,400")],
+   "Unit price 4, fee 128, profit 12,800 (double the one-price profit)")])
+
+recipe("mono-bundle", "Monopoly", "Bundling", short="Bundling",
+ spot=["a table of how much each buyer would pay for two products", "\"sell separately or as a bundle?\""],
+ goal="Revenue sold separately vs as a bundle.",
+ steps=[("Separately: for each product try each buyer's WTP as the price; keep the best.", "R_sep = best price × buyers who pay it, per product"),
+        ("Bundle: price = the **lowest** total WTP (so everyone buys).", "p_bundle = min(WTP_1 + WTP_2)"),
+        ("Compare. Bundling wins when WTPs are **negatively correlated** (one loves A, the other loves B).", "R_bundle = p_bundle × buyers")],
+ examples=[("Lecture 11 example", "John: Word 120, Excel 50. Maria: Word 90, Excel 70.",
+   [L("R_sep", "Word at 90 → 180 ;  Excel at 50 → 100 ;  total 280"),
+    L("p_bundle = min(WTP totals)", "John 170, Maria 160 → bundle at 160"),
+    L("R_bundle = p × buyers", "160·2 = 320")], "Bundle earns 320 > 280")])
+
+recipe("mono-second", "Monopoly", "Quantity discounts (second-degree) & when price discrimination works", short="2nd degree & conditions",
+ spot=["\"bulk discount\", \"buy two get one free\", \"price depends on quantity\"", "\"what conditions are needed to price discriminate?\""],
+ goal="Why it pays, or the 3 conditions.",
+ steps=[("Three conditions: (1) market power, (2) the firm can tell groups / WTPs apart, (3) **no resale** (arbitrage)."),
+        ("Second degree: a lower price for later units. The buyer picks the deal herself."),
+        ("Profit with blocks = sum of (price − MC) over units, vs. the best single price.", "π = Σ (p_k − MC)")],
+ examples=[(PR, "One buyer values unit 1 at 10, unit 2 at 7, unit 3 at 4. MC = 3.",
+   [L("best single price", "p = 7 → sells 2 → (7 − 3)·2 = 8"),
+    L("π = Σ (p_k − MC)", "(10 − 3) + (7 − 3) + (4 − 3) = 12")], "Pricing by unit earns 12 vs 8")])
+
+recipe("mono-natural", "Monopoly", "Natural monopoly & how to regulate it", short="Natural monopoly",
+ spot=["a big fixed cost: TC = F + c·Q", "\"natural monopoly\", \"regulate the price\", \"average-cost pricing\""],
+ goal="Q, P and profit under: no rule, P = MC, P = AC.",
+ steps=[("No rule: MR = MC.", "MR(Q) = MC → Q_m"),
+        ("P = MC: efficient Q, but the firm loses its fixed cost.", "P_D(Q) = MC → profit = −F"),
+        ("P = AC: zero profit, Q a bit below efficient.", "P_D(Q) = AC(Q) = c + F/Q → take the larger Q")],
+ examples=[(PR, "TC = 500 + 10Q, demand p = 100 − Q.",
+   [L("MR(Q) = MC", "100 − 2Q = 10 → Q = 45, p = 55, π = 2475 − 450 − 500 = 1525"),
+    L("P = MC", "100 − Q = 10 → Q = 90, p = 10, π = −500"),
+    L("P_D(Q) = AC(Q)", "100 − Q = 10 + 500/Q → Q² − 90Q + 500 = 0 → Q ≈ 84.05, p ≈ 15.95, π = 0")],
+   "Unregulated (45, 55) · P = MC loses 500 · P = AC gives Q ≈ 84, p ≈ 16")])
+
+# ---------------- GAME THEORY (L12)
+recipe("g-classic", "Game theory", "Dominant strategies & the 3 classic games", short="Classic games",
+ spot=["\"dominant strategy\"", "\"what kind of game is this?\"", "prisoner's dilemma, coordination, chicken / hawk-dove"],
+ goal="Name the game and its equilibria.",
+ steps=[("**Dominant strategy**: best no matter what the other does. If both have one, that's the equilibrium."),
+        ("**Prisoner's dilemma**: both have a dominant strategy (defect), but both would be better off cooperating.", "unique NE (Defect, Defect), worse than (Cooperate, Cooperate)"),
+        ("**Coordination**: two NE where both choose the **same** thing.", "NE on the diagonal"),
+        ("**Chicken / hawk-dove**: two NE where they choose **different** things; both aggressive = worst.", "NE off the diagonal")],
+ examples=[("Lecture 12 example", "| | Cooperate | Defect |\n|---|---|---|\n| Cooperate | 3, 3 | 1, 4 |\n| Defect | 4, 1 | 2, 2 |",
+   [L("BR_row(each column)", "Defect: 4 > 3 and 2 > 1 → dominant"), L("BR_col(each row)", "Defect: 4 > 3 and 2 > 1 → dominant"),
+    L("NE", "(Defect, Defect) = (2, 2), but (Cooperate, Cooperate) = (3, 3)")], "Prisoner's dilemma")])
+
+recipe("g-auction", "Game theory", "Auctions", short="Auctions",
+ spot=["\"English / Dutch / first-price / second-price auction\"", "\"how much should she bid?\", \"winner's curse\""],
+ goal="Who wins, what they pay, and how to bid.",
+ steps=[("**English** (rising) ≈ **second-price**: bid your true value. Winner pays the 2nd-highest bid.", "pay = 2nd highest bid"),
+        ("**Dutch** (falling) ≈ **first-price**: bid **below** your value (bidding it gives zero gain).", "pay = own bid"),
+        ("Winner's gain.", "gain = value − price paid"),
+        ("**Winner's curse** (common value): the winner is the one who overestimated most → bid more carefully.")],
+ examples=[(PR, "Second-price auction. Values (= bids): A 50, B 70, C 90.",
+   [L("winner = highest bid", "C wins"), L("pay = 2nd highest bid", "C pays 70"), L("gain = value − price", "90 − 70 = 20")],
+   "C wins, pays 70, gains 20")])
+
+# ---------------- EXPLAIN IN WORDS
+recipe("d-behav", "Explain in words", "Limits of the rational model (behavioural economics)", short="Limits of rationality",
+ spot=["\"why do people deviate from the prediction?\"", "\"limits of the neoclassical model\"", "\"is the model realistic?\""],
+ goal="Why real people don't act like the model — and why the model is still useful.",
+ steps=[("People make **mistakes** and have **limited attention / cognition** (bounded rationality)."),
+        ("People care about others: **fairness, reciprocity, inequity aversion** (ultimatum game)."),
+        ("Few people think many steps ahead (\"I think that you think…\")."),
+        ("Still: \"all models are wrong, some are useful\" — the model predicts the **direction** well.")])
+N["d-howto"]["steps"].append(dict(t="**Positive vs normative**: say what **will** happen (positive), not what **should** happen (normative) — unless they ask for your opinion.", m=[]))
+N["d-elast"]["steps"].append(dict(t="Time matters: demand is **more elastic in the long run** (people find substitutes).", m=[]))
+
+
+# ============================================================ MENUS v4 (with the beyond-exam types)
+choice("cc", "Consumer choice: which kind of question?", short="Consumer choice", options=[
+ ("The best bundle", "Find how much x and y they buy. The shape of U decides the method.", "cc-best"),
+ ("MU, MRS, or checking a bundle", "Derive MU / MRS, or check if a given bundle is affordable and optimal.", "cc-margin"),
+ ("Something about prices or income", "A switch price, prices that make a bundle optimal, or demand written with M or p.", "cc-prices"),
+ ("What a price change does", "Split it into substitution and income effects (numbers or graph), or name the good normal / inferior / Giffen.", "cc-effects"),
+ ("Work vs leisure (labour supply)", "Hours, a wage and leisure: how much does she work, and what does a wage rise or a tax do?", "cc-labor"),
+ ("Show the method", "\"Use the Lagrangian\", substitution method, minimum spending to reach a utility, or preference rules.", "cc-method"),
+])
+choice("cc-effects", "What a price change does: which one?", short="Price-change effects", options=[
+ ("Income & substitution effect with numbers", "Old optimum, new optimum, and the compensated point in between.", "cc-slutsky"),
+ ("Income & substitution effect as a graph", "\"Explain with a graph\": draw the helper budget line.", "cc-incsub"),
+ ("Normal, inferior or Giffen?", "Classify the good from how quantity reacts to income or price.", "cc-goodtype"),
+])
+choice("cc-method", "Show the method: which one?", short="Methods", options=[
+ ("Lagrangian / substitution method", "Solve the optimum step by step and interpret λ.", "cc-lagrange"),
+ ("Cheapest way to reach a utility level", "\"Minimum expenditure\", \"expenditure function\", \"compensated demand\".", "cc-expmin"),
+ ("Preference rules (old exams)", "\"Which property of preferences is violated?\"", "cc-axioms"),
+])
+
+choice("sd-topic", "Supply & demand, taxes & subsidies: which kind of question?", short="Supply & demand", options=[
+ ("Equilibrium and shifts", "Where demand meets supply, what a shock does, or adding two groups of buyers.", "sd-eqgroup"),
+ ("Elasticity", "Own-price, cross-price or income elasticity, and what it means for revenue.", "sd-elgroup"),
+ ("A tax", "A per-unit tax τ or t: new prices, quantity, revenue, CS lost, DWL, who pays.", "mkt-tax"),
+ ("A subsidy", "The government pays s per unit: buyers pay less, sellers get more.", "sd-subsidy"),
+ ("A price limit or a quota", "Maximum price, minimum price (e.g. minimum wage), or a cap on quantity.", "sd-limits"),
+])
+choice("sd-eqgroup", "Equilibrium and shifts: which one?", short="Equilibrium", options=[
+ ("Equilibrium price and quantity", "Set demand = supply. Watch out for Q = … vs p = … forms.", "sd-eq"),
+ ("A shock shifts a curve", "Income, costs, weather, technology: which curve moves and where is the new equilibrium?", "sd-shift"),
+ ("Two groups → one market demand", "Add two demand curves; it usually has a kink.", "sd-aggregate"),
+])
+choice("sd-elgroup", "Elasticity: which one?", short="Elasticity", options=[
+ ("Own-price elasticity at a point", "ε = (ΔQ/ΔP)·P/Q for demand or supply.", "sd-elast"),
+ ("Cross-price or income elasticity", "Substitutes vs complements, normal vs inferior.", "sd-otherelast"),
+ ("Revenue & elasticity", "Should the price go up? Where is revenue highest (MR = 0)?", "sd-revenue"),
+])
+choice("sd-limits", "Price limit or quota: which one?", short="Limits", options=[
+ ("Price ceiling or floor (incl. minimum wage)", "Shortage or surplus, CS, PS and DWL.", "sd-ceiling"),
+ ("A quota", "A cap on how many units can be sold: two prices, quota rent, DWL.", "sd-quota"),
+])
+
+N["pc-costgroup"]["options"].append(dict(label="Marginal product & diminishing returns", cue="K is fixed: how much does one more worker add?", to="pc-mp"))
+for o in N["pc"]["options"]:
+    if o["to"] == "pc-lr": o.update(label="Long run", cue="Long-run price, firm size and number of firms — or the shape of long-run market supply.", to="pc-lrgroup")
+choice("pc-lrgroup", "Long run: which one?", short="Long run", options=[
+ ("Price, firm size, number of firms", "Price = min AC, profit = 0, n = Q / q.", "pc-lr"),
+ ("Long-run market supply / price taker", "Flat, rising or falling LR supply; one firm's demand elasticity.", "pc-lrsupply"),
+])
+
+N["mono"]["options"].append(dict(label="Other pricing tricks", cue="Perfect price discrimination, two-part pricing (fee + price), bundling, quantity discounts.", to="mono-tricks"))
+choice("mono-tricks", "Other pricing tricks: which one?", short="Pricing tricks", options=[
+ ("Perfect (first-degree) price discrimination", "Each unit sold at the buyer's maximum WTP.", "mono-perfectpd"),
+ ("Two-part pricing (fee + price per unit)", "A membership or access fee plus a price per unit.", "mono-twopart"),
+ ("Bundling", "Sell two products together or separately?", "mono-bundle"),
+ ("Quantity discounts & the 3 conditions", "Second-degree price discrimination, and when price discrimination is possible.", "mono-second"),
+])
+N["mono-gov"]["options"].append(dict(label="Regulate a natural monopoly", cue="A huge fixed cost: compare no rule, price = MC and price = AC.", to="mono-natural"))
+N["mono-power"]["options"].append(dict(label="Revenue & elasticity", cue="Where MR = 0 and why a monopolist stays on the elastic part.", to="sd-revenue"))
+
+choice("game-topic", "Game theory: which kind of question?", short="Game theory", options=[
+ ("Find the equilibria", "Pure or mixed Nash equilibrium, or the best reply to a given mix.", "game-eqs"),
+ ("Dominated strategies", "Cross out what is always worse; dominant strategies; prisoner's dilemma and the other classic games.", "game-dom"),
+ ("Change the game", "Payoffs rewritten as total surplus, transfers or promises.", "g-change"),
+ ("Timing: someone moves first, or play repeats", "A game tree solved from the end, or the same game over several rounds.", "game-time"),
+ ("Auctions", "English, Dutch, first-price, second-price: who wins and what to bid.", "g-auction"),
+])
+choice("game-eqs", "Find the equilibria: which one?", short="Equilibria", options=[
+ ("Pure strategies", "Underline best replies; cells with both underlined.", "g-pure"),
+ ("Mixed strategies", "Each player's mix makes the other indifferent.", "g-mixed"),
+ ("Best reply to a given mix", "One player's mix is known (e.g. 50-50).", "g-br"),
+])
+choice("game-dom", "Dominated strategies: which one?", short="Dominance", options=[
+ ("Iterated elimination", "Cross out strictly dominated actions again and again.", "g-ide"),
+ ("Dominant strategies & classic games", "Prisoner's dilemma, coordination, chicken.", "g-classic"),
+])
+choice("game-time", "Timing: which one?", short="Timing", options=[
+ ("Someone moves first (game tree)", "Solve from the end; spot non-credible threats.", "g-sequential"),
+ ("The same game many times", "Known last round → no cooperation; unknown end → maybe.", "g-repeated"),
+])
+
+N["disc-concept"]["options"].append(dict(label="Limits of the rational model", cue="Mistakes, fairness, limited thinking — and why models are still useful.", to="d-behav"))
+N["edge"]["options"].insert(0, dict(label="Basics (Lecture 1)", cue="Opportunity cost (time is money) and marginal thinking: MB = MC.", to="l1-oc"))
+
+# final checks
+_seen = {"start"}; _q = _c.deque(["start"])
+while _q:
+    _i = _q.popleft()
+    for _o in (N[_i].get("options") or []) + (N[_i].get("next") or []):
+        if _o["to"] in N and _o["to"] not in _seen: _seen.add(_o["to"]); _q.append(_o["to"])
+for _k in [k for k in N if k not in _seen]:
+    print("dropping unreachable:", _k); del N[_k]
+print("options without description:", [(k, o["to"]) for k, n in N.items() if n["type"] == "choice" for o in n["options"] if not o.get("cue")])
+print("max options per page:", max((len(n["options"]), k) for k, n in N.items() if n["type"] == "choice"))
+print("calc steps without an equation line:", sum(1 for n in N.values() if n["type"] == "recipe" for st in n["steps"] if not st["m"]))
+
+
+for (rid, i), lines in {
+ ("g-pure",0): ["BR_row(column j) = the row with the biggest u_row in column j"],
+ ("g-pure",1): ["BR_col(row i) = the column with the biggest u_col in row i"],
+ ("g-change",1): ["NE: a* = BR(b*) and b* = BR(a*)"],
+ ("g-br",2): ["BR_other(your best action) ≠ the given mix → not an equilibrium"],
+ ("ext-coase",1): ["actor picks max U_actor"],
+ ("sd-revenue",1): ["|ε| < 1: p↑ → R = p·Q ↑   ·   |ε| > 1: p↑ → R ↓"],
+ ("sd-shift",0): ["demand shifters: Y, p_other, tastes   ·   supply shifters: input costs, technology, weather"],
+ ("cc-labor",3): ["w↑ → substitution: N↓ (H↑)   ·   income: N↑ (H↓)"],
+ ("mono-perfectpd",2): ["CS = 0 ,  DWL = 0"],
+ ("g-classic",0): ["s* dominant: u(s*, b) > u(s, b) for every b"],
+ ("l1-oc",1): ["choose the option with the lowest full cost"],
+ ("pc-lrsupply",0): ["p_LR = min AC for any Q → flat"],
+}.items():
+    N[rid]["steps"][i]["m"] = N[rid]["steps"][i]["m"] + lines
+
 out = dict(title="Exam question solver", start="start", nodes=N)
 p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "solver.json")
 json.dump(out, open(p, "w"), ensure_ascii=False, indent=1)

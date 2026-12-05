@@ -57,29 +57,39 @@
   },
   "cc": {
    "type": "choice",
-   "title": "Buying goods: which kind of question?",
-   "short": "Buying goods",
+   "title": "Consumer choice: which kind of question?",
+   "short": "Consumer choice",
    "help": null,
    "options": [
     {
      "label": "The best bundle",
-     "cue": "\"Find the optimal consumption of x and y\"",
+     "cue": "Find how much x and y they buy. The shape of U decides the method.",
      "to": "cc-best"
     },
     {
      "label": "MU, MRS, or checking a bundle",
-     "cue": "\"Calculate the marginal utility\" · \"Is x = 12, y = 4 optimal?\"",
+     "cue": "Derive MU / MRS, or check if a given bundle is affordable and optimal.",
      "to": "cc-margin"
     },
     {
      "label": "Something about prices or income",
-     "cue": "\"What price makes him switch?\" · \"find p_x and p_y\" · \"as a function of M\"",
+     "cue": "A switch price, prices that make a bundle optimal, or demand written with M or p.",
      "to": "cc-prices"
     },
     {
-     "label": "A graph or a theory question",
-     "cue": "\"income and substitution effect\" · \"which property of preferences is violated\"",
-     "to": "cc-theory"
+     "label": "What a price change does",
+     "cue": "Split it into substitution and income effects (numbers or graph), or name the good normal / inferior / Giffen.",
+     "to": "cc-effects"
+    },
+    {
+     "label": "Work vs leisure (labour supply)",
+     "cue": "Hours, a wage and leisure: how much does she work, and what does a wage rise or a tax do?",
+     "to": "cc-labor"
+    },
+    {
+     "label": "Show the method",
+     "cue": "\"Use the Lagrangian\", substitution method, minimum spending to reach a utility, or preference rules.",
+     "to": "cc-method"
     }
    ]
   },
@@ -727,9 +737,9 @@
      "to": "pc-srgroup"
     },
     {
-     "label": "Long run: price, firm size, number of firms",
-     "cue": "\"in the long run\" · \"more or fewer firms\" · long-run price",
-     "to": "pc-lr"
+     "label": "Long run",
+     "cue": "Long-run price, firm size and number of firms — or the shape of long-run market supply.",
+     "to": "pc-lrgroup"
     }
    ]
   },
@@ -1066,6 +1076,11 @@
      "label": "The government steps in (cap, tax, subsidy)",
      "cue": "a price cap · a tax · a subsidy to the monopolist",
      "to": "mono-gov"
+    },
+    {
+     "label": "Other pricing tricks",
+     "cue": "Perfect price discrimination, two-part pricing (fee + price), bundling, quantity discounts.",
+     "to": "mono-tricks"
     }
    ]
   },
@@ -2237,7 +2252,9 @@
     },
     {
      "t": "Without a deal: the person with the right does what's best **for them**.",
-     "m": []
+     "m": [
+      "actor picks max U_actor"
+     ]
     },
     {
      "t": "Gains from trade = how much the other side gains − how much the actor loses. If positive → a deal exists.",
@@ -2367,11 +2384,15 @@
    "steps": [
     {
      "t": "Row player: in each **column**, underline the biggest **first** number.",
-     "m": []
+     "m": [
+      "BR_row(column j) = the row with the biggest u_row in column j"
+     ]
     },
     {
      "t": "Column player: in each **row**, underline the biggest **second** number.",
-     "m": []
+     "m": [
+      "BR_col(row i) = the column with the biggest u_col in row i"
+     ]
     },
     {
      "t": "A cell with **both** numbers underlined = Nash equilibrium. Ties: underline both.",
@@ -2674,7 +2695,9 @@
     },
     {
      "t": "Not an equilibrium: the other player would then switch to beat that action — so 50-50 isn't stable unless it makes the opponent indifferent.",
-     "m": []
+     "m": [
+      "BR_other(your best action) ≠ the given mix → not an equilibrium"
+     ]
     }
    ],
    "traps": [],
@@ -2727,7 +2750,9 @@
     },
     {
      "t": "Find the NE again with underlining.",
-     "m": []
+     "m": [
+      "NE: a* = BR(b*) and b* = BR(a*)"
+     ]
     },
     {
      "t": "\"Only NE?\" → check that no other cell is also an NE.",
@@ -2813,6 +2838,10 @@
     },
     {
      "t": "If asked \"what assumptions\": say what must be true for your story (e.g. people care about fairness).",
+     "m": []
+    },
+    {
+     "t": "**Positive vs normative**: say what **will** happen (positive), not what **should** happen (normative) — unless they ask for your opinion.",
      "m": []
     }
    ],
@@ -2948,6 +2977,10 @@
     {
      "t": "Policy: build alternatives early, keep demand elastic (rules, other activities) so later limits are cheap.",
      "m": []
+    },
+    {
+     "t": "Time matters: demand is **more elastic in the long run** (people find substitutes).",
+     "m": []
     }
    ],
    "traps": [],
@@ -3049,6 +3082,11 @@
    "short": "Other",
    "help": "Older papers (2011–2013) had a few topics that haven't come back. Some variants are **likely** but haven't shown up yet.",
    "options": [
+    {
+     "label": "Basics (Lecture 1)",
+     "cue": "Opportunity cost (time is money) and marginal thinking: MB = MC.",
+     "to": "l1-oc"
+    },
     {
      "label": "Old topics",
      "cue": "oligopoly · preference rules · income & substitution graph",
@@ -3511,6 +3549,25 @@
       }
      ],
      "ans": "Q = 40, shortage 20, CS 1600, PS 800, DWL 100"
+    },
+    {
+     "src": "Practice: minimum wage (labour market)",
+     "q": "Labour demand L_D = 100 − 2w, labour supply L_S = 3w − 25. Minimum wage w = 30.",
+     "lines": [
+      {
+       "s": "L_D(w) = L_S(w)",
+       "n": "100 − 2w = 3w − 25 → w* = 25, L* = 50"
+      },
+      {
+       "s": "floor above w* → binding",
+       "n": "30 > 25 → binding"
+      },
+      {
+       "s": "L = L_D(w_min) ,  unemployment = L_S − L_D",
+       "n": "L_D = 40, L_S = 65 → unemployment = 25"
+      }
+     ],
+     "ans": "Jobs fall 50 → 40; 25 people want work but can't find it"
     }
    ],
    "next": [],
@@ -4568,24 +4625,6 @@
     }
    ]
   },
-  "cc-theory": {
-   "type": "choice",
-   "title": "Graph or theory: which one?",
-   "short": "Theory",
-   "help": null,
-   "options": [
-    {
-     "label": "Income & substitution effect",
-     "cue": "\"explain with a graph\" a price change",
-     "to": "cc-incsub"
-    },
-    {
-     "label": "Preference rules (old exams)",
-     "cue": "\"which property of preferences is violated?\"",
-     "to": "cc-axioms"
-    }
-   ]
-  },
   "risk-value": {
    "type": "choice",
    "title": "What is the gamble worth: which number?",
@@ -4624,6 +4663,11 @@
      "label": "Q = K^{a}·L^{b} (inputs)",
      "cue": "MRTS · returns to scale · cheapest K and L",
      "to": "pc-production"
+    },
+    {
+     "label": "Marginal product & diminishing returns",
+     "cue": "K is fixed: how much does one more worker add?",
+     "to": "pc-mp"
     }
    ]
   },
@@ -4688,6 +4732,11 @@
      "label": "Slopes / which group is more inelastic",
      "cue": "\"compute the slope ΔQ/ΔP\" · \"more inelastic\"",
      "to": "mono-elast"
+    },
+    {
+     "label": "Revenue & elasticity",
+     "cue": "Where MR = 0 and why a monopolist stays on the elastic part.",
+     "to": "sd-revenue"
     }
    ]
   },
@@ -4729,6 +4778,11 @@
      "label": "A subsidy",
      "cue": "\"subsidize the monopolist… as much as a perfectly competitive market\"",
      "to": "mono-subsidy"
+    },
+    {
+     "label": "Regulate a natural monopoly",
+     "cue": "A huge fixed cost: compare no rule, price = MC and price = AC.",
+     "to": "mono-natural"
     }
    ]
   },
@@ -4867,6 +4921,11 @@
      "label": "Pros & cons",
      "cue": "\"two arguments in favor and two against\"",
      "to": "d-proscons"
+    },
+    {
+     "label": "Limits of the rational model",
+     "cue": "Mistakes, fairness, limited thinking — and why models are still useful.",
+     "to": "d-behav"
     }
    ]
   },
@@ -4928,19 +4987,14 @@
    "help": null,
    "options": [
     {
-     "label": "Equilibrium price and quantity",
-     "cue": "Where demand meets supply. Watch out for Q = … vs p = … forms.",
-     "to": "sd-eq"
+     "label": "Equilibrium and shifts",
+     "cue": "Where demand meets supply, what a shock does, or adding two groups of buyers.",
+     "to": "sd-eqgroup"
     },
     {
      "label": "Elasticity",
-     "cue": "How strongly quantity reacts to price at one point: ε = (ΔQ/ΔP)·P/Q.",
-     "to": "sd-elast"
-    },
-    {
-     "label": "Two groups → one market demand",
-     "cue": "Two buyer groups added into one market demand — it usually has a kink.",
-     "to": "sd-aggregate"
+     "cue": "Own-price, cross-price or income elasticity, and what it means for revenue.",
+     "to": "sd-elgroup"
     },
     {
      "label": "A tax",
@@ -4953,9 +5007,9 @@
      "to": "sd-subsidy"
     },
     {
-     "label": "A price ceiling or floor",
-     "cue": "A maximum price (ceiling) or minimum price (floor): shortage or surplus.",
-     "to": "sd-ceiling"
+     "label": "A price limit or a quota",
+     "cue": "Maximum price, minimum price (e.g. minimum wage), or a cap on quantity.",
+     "to": "sd-limits"
     }
    ]
   },
@@ -4966,38 +5020,1476 @@
    "help": null,
    "options": [
     {
-     "label": "Nash equilibrium in pure strategies",
-     "cue": "Find the cells where nobody wants to switch. Always do this first.",
-     "to": "g-pure"
+     "label": "Find the equilibria",
+     "cue": "Pure or mixed Nash equilibrium, or the best reply to a given mix.",
+     "to": "game-eqs"
     },
     {
-     "label": "Mixed-strategy equilibrium",
-     "cue": "Players randomise; each one's mix makes the other indifferent.",
-     "to": "g-mixed"
+     "label": "Dominated strategies",
+     "cue": "Cross out what is always worse; dominant strategies; prisoner's dilemma and the other classic games.",
+     "to": "game-dom"
     },
     {
-     "label": "Dominated strategies / iterated elimination",
-     "cue": "Cross out actions that are always worse, again and again.",
-     "to": "g-ide"
-    },
-    {
-     "label": "Best reply to a given mix (e.g. 50-50)",
-     "cue": "One player's mix is known (e.g. 50-50): what does the other do?",
-     "to": "g-br"
-    },
-    {
-     "label": "Change the payoffs (surplus, transfers)",
-     "cue": "Payoffs are rewritten (total surplus, transfers, promises): find the new equilibrium.",
+     "label": "Change the game",
+     "cue": "Payoffs rewritten as total surplus, transfers or promises.",
      "to": "g-change"
     },
     {
+     "label": "Timing: someone moves first, or play repeats",
+     "cue": "A game tree solved from the end, or the same game over several rounds.",
+     "to": "game-time"
+    },
+    {
+     "label": "Auctions",
+     "cue": "English, Dutch, first-price, second-price: who wins and what to bid.",
+     "to": "g-auction"
+    }
+   ]
+  },
+  "cc-slutsky": {
+   "type": "recipe",
+   "tag": "Consumer choice",
+   "title": "Income & substitution effect with numbers",
+   "short": "Income & substitution (numbers)",
+   "spot": [
+    "A price changes and they ask you to split the change into a **substitution effect** and an **income effect**"
+   ],
+   "goal": "Three numbers: total effect = substitution effect + income effect.",
+   "steps": [
+    {
+     "t": "Old optimum: solve with the old prices.",
+     "m": [
+      "x_old, y_old, U_old = U(x_old, y_old)"
+     ]
+    },
+    {
+     "t": "New optimum: solve with the new prices.",
+     "m": [
+      "x_new"
+     ]
+    },
+    {
+     "t": "**Compensated point**: new prices, but keep the **old utility**. Set MRS = new price ratio and U(x, y) = U_old.",
+     "m": [
+      "MRS(x, y) = p_x' / p_y",
+      "U(x, y) = U_old  → x_comp"
+     ]
+    },
+    {
+     "t": "Split it.",
+     "m": [
+      "substitution effect = x_comp − x_old",
+      "income effect = x_new − x_comp",
+      "total = x_new − x_old"
+     ]
+    }
+   ],
+   "traps": [
+    "Substitution effect is **always** opposite to the price change (price ↑ → buy less).",
+    "Income effect: same sign as the substitution effect → **normal** good; opposite → **inferior**."
+   ],
+   "examples": [
+    {
+     "src": "Practice (not from an exam)",
+     "q": "U = x^{0.5}·y^{0.5}, M = 100, p_y = 1. p_x rises from 1 to 2.",
+     "lines": [
+      {
+       "s": "x_old = [a/(a+b)]·M / p_x",
+       "n": "x_old = 0.5·100 / 1 = 50, y_old = 50, U_old = √(50·50) = 50"
+      },
+      {
+       "s": "x_new = [a/(a+b)]·M / p_x'",
+       "n": "x_new = 0.5·100 / 2 = 25"
+      },
+      {
+       "s": "MRS = y/x = p_x'/p_y → y = 2x",
+       "n": "y = 2x"
+      },
+      {
+       "s": "U(x, y) = U_old",
+       "n": "√(x·2x) = 50 → x·√2 = 50 → x_comp ≈ 35.36"
+      },
+      {
+       "s": "SE = x_comp − x_old ,  IE = x_new − x_comp",
+       "n": "SE = 35.36 − 50 = −14.64 ,  IE = 25 − 35.36 = −10.36"
+      },
+      {
+       "s": "total = SE + IE",
+       "n": "−14.64 + (−10.36) = −25 ✓ (50 → 25)"
+      }
+     ],
+     "ans": "Substitution −14.64, income −10.36, total −25. Both negative → normal good"
+    }
+   ],
+   "next": [
+    {
+     "label": "The graph version",
+     "to": "cc-incsub"
+    },
+    {
+     "label": "Normal, inferior or Giffen?",
+     "to": "cc-goodtype"
+    }
+   ],
+   "fig": null,
+   "figCaption": null
+  },
+  "cc-goodtype": {
+   "type": "recipe",
+   "tag": "Consumer choice",
+   "title": "Normal, inferior or Giffen?",
+   "short": "Normal / inferior / Giffen",
+   "spot": [
+    "\"Is x a normal or inferior good?\"",
+    "income changes and the quantity changes",
+    "\"Giffen\""
+   ],
+   "goal": "Name the type of good, with a reason.",
+   "steps": [
+    {
+     "t": "Income ↑ and quantity ↑ → **normal**. Income ↑ and quantity ↓ → **inferior**.",
+     "m": [
+      "ε_I = %ΔQ / %ΔI :  > 0 normal · < 0 inferior · > 1 luxury"
+     ]
+    },
+    {
+     "t": "Giffen: price ↑ and quantity ↑. Only possible for an inferior good whose income effect beats the substitution effect.",
+     "m": [
+      "Giffen: IE > 0 and |IE| > |SE|"
+     ]
+    },
+    {
+     "t": "Real-world Giffen example: rice for poor households in China (Jensen & Miller 2008).",
+     "m": []
+    }
+   ],
+   "traps": [
+    "Cobb-Douglas goods are always **normal** (ε_I = 1).",
+    "Giffen ≠ just inferior. Inferior goods still have downward-sloping demand."
+   ],
+   "examples": [
+    {
+     "src": "Practice (not from an exam)",
+     "q": "Income rises from 100 to 120. Instant noodles go from 10 to 9 packs.",
+     "lines": [
+      {
+       "s": "%ΔI = ΔI / I",
+       "n": "%ΔI = 20/100 = +20%"
+      },
+      {
+       "s": "%ΔQ = ΔQ / Q",
+       "n": "%ΔQ = −1/10 = −10%"
+      },
+      {
+       "s": "ε_I = %ΔQ / %ΔI",
+       "n": "ε_I = −10% / 20% = −0.5 < 0"
+      }
+     ],
+     "ans": "Inferior good"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "cc-labor": {
+   "type": "recipe",
+   "tag": "Consumer choice",
+   "title": "Labour supply: work vs leisure",
+   "short": "Labour supply",
+   "spot": [
+    "hours of **work** and **leisure**, a **wage** w, \"time endowment\" (e.g. 24 hours)",
+    "\"does a wage rise make her work more or less?\"",
+    "income tax on wages"
+   ],
+   "goal": "Hours of leisure N and work H = T − N, and how they react to the wage.",
+   "steps": [
+    {
+     "t": "Leisure is a good. Its **price is the wage** (an hour off costs w).",
+     "m": [
+      "goods: C (consumption) and N (leisure)"
+     ]
+    },
+    {
+     "t": "Budget: everything you could earn plus other income V.",
+     "m": [
+      "C + w·N = w·T + V"
+     ]
+    },
+    {
+     "t": "Solve like any bundle. Cobb-Douglas shortcut works with **full income** w·T + V.",
+     "m": [
+      "N* = [b/(a+b)]·(w·T + V) / w ,  H* = T − N*"
+     ]
+    },
+    {
+     "t": "Wage ↑: substitution effect → **less** leisure (work more). Income effect → **more** leisure (work less). Net = which is bigger.",
+     "m": [
+      "w↑ → substitution: N↓ (H↑)   ·   income: N↑ (H↓)"
+     ]
+    },
+    {
+     "t": "Income tax: the take-home wage falls to w·(1 − t). Use that as the wage.",
+     "m": [
+      "w_net = w·(1 − t)"
+     ]
+    }
+   ],
+   "traps": [
+    "With Cobb-Douglas and **no** other income (V = 0), hours don't change with the wage — the two effects cancel.",
+    "Backward-bending labour supply: at high wages the income effect can win → work less."
+   ],
+   "examples": [
+    {
+     "src": "Practice (not from an exam)",
+     "q": "U = C^{0.5}·N^{0.5}, T = 24 hours, other income V = 60. Wage rises from 10 to 20.",
+     "lines": [
+      {
+       "s": "C + w·N = w·T + V",
+       "n": "w = 10: full income = 10·24 + 60 = 300"
+      },
+      {
+       "s": "N* = [b/(a+b)]·full income / w",
+       "n": "N* = 0.5·300 / 10 = 15 → H* = 24 − 15 = 9"
+      },
+      {
+       "s": "C + w·N = w·T + V",
+       "n": "w = 20: full income = 20·24 + 60 = 540"
+      },
+      {
+       "s": "N* = [b/(a+b)]·full income / w",
+       "n": "N* = 0.5·540 / 20 = 13.5 → H* = 24 − 13.5 = 10.5"
+      }
+     ],
+     "ans": "Works more (9 → 10.5 hours): the substitution effect wins here"
+    }
+   ],
+   "next": [
+    {
+     "label": "Minimum wage (labour market)",
+     "to": "sd-ceiling"
+    }
+   ],
+   "fig": "l5-is-labor.png",
+   "figCaption": "A wage rise split into a substitution effect (work more) and an income effect (work less)."
+  },
+  "cc-lagrange": {
+   "type": "recipe",
+   "tag": "Consumer choice",
+   "title": "Show the method: substitution method or Lagrangian",
+   "short": "Lagrangian",
+   "spot": [
+    "\"use the substitution method\"",
+    "\"use the Lagrangian\", \"interpret λ\""
+   ],
+   "goal": "The demand functions, with every step shown.",
+   "steps": [
+    {
+     "t": "**Substitution method**: solve the budget for y, put it into U, take the derivative w.r.t. x, set it to 0.",
+     "m": [
+      "y = (M − p_x·x) / p_y",
+      "dU/dx = 0 → x*"
+     ]
+    },
+    {
+     "t": "**Lagrangian**: add the budget to U with a λ.",
+     "m": [
+      "𝓛 = U(x, y) + λ·(M − p_x·x − p_y·y)"
+     ]
+    },
+    {
+     "t": "Three conditions: derivative w.r.t. x, y and λ all = 0.",
+     "m": [
+      "∂𝓛/∂x = MU_x − λ·p_x = 0",
+      "∂𝓛/∂y = MU_y − λ·p_y = 0",
+      "∂𝓛/∂λ = M − p_x·x − p_y·y = 0"
+     ]
+    },
+    {
+     "t": "Divide the first two → MRS = p_x/p_y. Put into the budget → x*, y*.",
+     "m": [
+      "MU_x / MU_y = p_x / p_y"
+     ]
+    },
+    {
+     "t": "λ = MU_x / p_x = **marginal utility of one more euro** of income.",
+     "m": [
+      "λ = MU_x / p_x"
+     ]
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Practice (not from an exam)",
+     "q": "U = x·y, M = 120, p_x = 4, p_y = 2. Use the Lagrangian and interpret λ.",
+     "lines": [
+      {
+       "s": "𝓛 = x·y + λ·(120 − 4x − 2y)",
+       "n": "𝓛 = xy + λ(120 − 4x − 2y)"
+      },
+      {
+       "s": "∂𝓛/∂x = MU_x − λp_x = 0 ,  ∂𝓛/∂y = MU_y − λp_y = 0",
+       "n": "y − 4λ = 0 ,  x − 2λ = 0"
+      },
+      {
+       "s": "divide: MU_x / MU_y = p_x / p_y",
+       "n": "y / x = 4 / 2 → y = 2x"
+      },
+      {
+       "s": "p_x·x + p_y·y = M",
+       "n": "4x + 2·2x = 120 → 8x = 120 → x* = 15, y* = 30"
+      },
+      {
+       "s": "λ = MU_x / p_x",
+       "n": "λ = 30 / 4 = 7.5"
+      }
+     ],
+     "ans": "x* = 15, y* = 30, λ = 7.5: one more euro of budget adds about 7.5 utility"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "cc-expmin": {
+   "type": "recipe",
+   "tag": "Consumer choice",
+   "title": "Cheapest way to reach a utility level (expenditure minimisation)",
+   "short": "Expenditure minimisation",
+   "spot": [
+    "\"minimum expenditure to reach utility Ū\"",
+    "\"expenditure function\", \"compensated (Hicksian) demand\""
+   ],
+   "goal": "The cheapest bundle that reaches Ū, and its cost E.",
+   "steps": [
+    {
+     "t": "Same tangency as always.",
+     "m": [
+      "MRS = p_x / p_y → y in terms of x"
+     ]
+    },
+    {
+     "t": "But now the constraint is the **utility level**, not the budget.",
+     "m": [
+      "U(x, y) = Ū → x, y"
+     ]
+    },
+    {
+     "t": "Cost of that bundle.",
+     "m": [
+      "E = p_x·x + p_y·y"
+     ]
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Practice (not from an exam)",
+     "q": "U = √(x·y), Ū = 20, p_x = 4, p_y = 1.",
+     "lines": [
+      {
+       "s": "MRS = y/x = p_x/p_y",
+       "n": "y/x = 4 → y = 4x"
+      },
+      {
+       "s": "U(x, y) = Ū",
+       "n": "√(x·4x) = 20 → 2x = 20 → x = 10, y = 40"
+      },
+      {
+       "s": "E = p_x·x + p_y·y",
+       "n": "E = 4·10 + 1·40 = 80"
+      }
+     ],
+     "ans": "x = 10, y = 40, minimum spending E = 80"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "sd-shift": {
+   "type": "recipe",
+   "tag": "Supply & demand",
+   "title": "A shock: which curve moves, new equilibrium",
+   "short": "Shifts",
+   "spot": [
+    "\"income rises\", \"input costs rise\", \"a bad harvest\", \"a new technology\"",
+    "demand or supply with an extra letter (Y, p_other, wage) in it"
+   ],
+   "goal": "Which curve shifts, which way, and the new P and Q.",
+   "steps": [
+    {
+     "t": "Ask: does it change **buyers'** plans (demand) or **sellers'** costs (supply)?",
+     "m": [
+      "demand shifters: Y, p_other, tastes   ·   supply shifters: input costs, technology, weather"
+     ]
+    },
+    {
+     "t": "Which way at a given price? Put the new value into the curve.",
+     "m": [
+      "Q_D(p; Y_new) or Q_S(p; cost_new)"
+     ]
+    },
+    {
+     "t": "Solve the new equilibrium.",
+     "m": [
+      "Q_D(p) = Q_S(p) → p_new, Q_new"
+     ]
+    },
+    {
+     "t": "Two shifts at once: one of P or Q is certain, the other **depends on which shift is bigger**.",
+     "m": []
+    }
+   ],
+   "traps": [
+    "A shift is not a movement along the curve. Price ↑ and Q ↑ together does not break the law of demand.",
+    "The **slope of the other curve** decides the size: steep supply → mostly price changes; flat supply → mostly quantity."
+   ],
+   "examples": [
+    {
+     "src": "Practice (not from an exam)",
+     "q": "Q_D = 60 − 2p + 0.1·Y, Q_S = 3p − 10. Income Y goes from 200 to 300.",
+     "lines": [
+      {
+       "s": "Q_D(p; Y = 200)",
+       "n": "Q_D = 60 − 2p + 20 = 80 − 2p"
+      },
+      {
+       "s": "Q_D = Q_S",
+       "n": "80 − 2p = 3p − 10 → p = 18, Q = 44"
+      },
+      {
+       "s": "Q_D(p; Y = 300)",
+       "n": "Q_D = 60 − 2p + 30 = 90 − 2p (demand shifts right)"
+      },
+      {
+       "s": "Q_D = Q_S",
+       "n": "90 − 2p = 3p − 10 → p = 20, Q = 50"
+      }
+     ],
+     "ans": "Demand shifts out: price 18 → 20, quantity 44 → 50 (normal good)"
+    }
+   ],
+   "next": [],
+   "fig": "l2-shift-demand-eq.png",
+   "figCaption": null
+  },
+  "sd-otherelast": {
+   "type": "recipe",
+   "tag": "Elasticity",
+   "title": "Cross-price and income elasticity",
+   "short": "Cross & income elasticity",
+   "spot": [
+    "\"cross-price elasticity\", \"substitutes or complements?\"",
+    "\"income elasticity\", \"normal / inferior / luxury\"",
+    "a demand with p_B or Y in it, or % changes"
+   ],
+   "goal": "The number and what its sign means.",
+   "steps": [
+    {
+     "t": "From % changes: just divide.",
+     "m": [
+      "ε_cross = %ΔQ_A / %Δp_B",
+      "ε_I = %ΔQ / %ΔI"
+     ]
+    },
+    {
+     "t": "From a demand function: number in front of the letter × (that letter / Q).",
+     "m": [
+      "ε_cross = (ΔQ_A/Δp_B)·p_B / Q_A",
+      "ε_I = (ΔQ/ΔI)·I / Q"
+     ]
+    },
+    {
+     "t": "Read the sign.",
+     "m": [
+      "ε_cross > 0 substitutes · < 0 complements · ≈ 0 unrelated",
+      "ε_I > 0 normal (> 1 luxury) · < 0 inferior"
+     ]
+    }
+   ],
+   "traps": [
+    "Cross-price elasticity is **not symmetric** (phone → case ≠ case → phone).",
+    "Demand is usually **more elastic in the long run** (time to find substitutes)."
+   ],
+   "examples": [
+    {
+     "src": "Practice (not from an exam)",
+     "q": "Q_A = 100 − 2p_A + 0.5p_B + 0.1·I, with p_A = 10, p_B = 20, I = 500.",
+     "lines": [
+      {
+       "s": "Q_A at the point",
+       "n": "Q_A = 100 − 20 + 10 + 50 = 140"
+      },
+      {
+       "s": "ε_cross = (ΔQ_A/Δp_B)·p_B/Q_A",
+       "n": "ε_cross = 0.5·20/140 ≈ 0.07 > 0"
+      },
+      {
+       "s": "ε_I = (ΔQ/ΔI)·I/Q",
+       "n": "ε_I = 0.1·500/140 ≈ 0.36, between 0 and 1"
+      }
+     ],
+     "ans": "Substitutes (weak). Normal good, a necessity"
+    },
+    {
+     "src": "Lecture 3 example",
+     "q": "Smartphones get 10% dearer and phone-case demand falls 6%.",
+     "lines": [
+      {
+       "s": "ε_cross = %ΔQ_A / %Δp_B",
+       "n": "ε_cross = −6% / 10% = −0.6 < 0"
+      }
+     ],
+     "ans": "Complements"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "sd-revenue": {
+   "type": "recipe",
+   "tag": "Elasticity",
+   "title": "Revenue & elasticity: should the price go up?",
+   "short": "Revenue & elasticity",
+   "spot": [
+    "\"will raising the price increase revenue?\"",
+    "\"revenue-maximising price\"",
+    "\"where is MR = 0?\""
+   ],
+   "goal": "Whether revenue rises with price, and the revenue-maximising point.",
+   "steps": [
+    {
+     "t": "Compute ε at the current point.",
+     "m": [
+      "ε = (ΔQ/ΔP)·P/Q"
+     ]
+    },
+    {
+     "t": "|ε| < 1 (inelastic) → raising the price **raises** revenue. |ε| > 1 → it **lowers** revenue.",
+     "m": [
+      "|ε| < 1: p↑ → R = p·Q ↑   ·   |ε| > 1: p↑ → R ↓"
+     ]
+    },
+    {
+     "t": "Revenue is highest where MR = 0, which is where |ε| = 1 — the **middle** of a straight demand line.",
+     "m": [
+      "p = a − bQ → MR = a − 2bQ = 0 → Q = a/(2b), p = a/2"
+     ]
+    }
+   ],
+   "traps": [
+    "A monopolist never sits on the inelastic part: it could raise price and earn more."
+   ],
+   "examples": [
+    {
+     "src": "Practice (not from an exam)",
+     "q": "Demand p = 100 − 2Q. Current price 30. Raise the price? Where is revenue highest?",
+     "lines": [
+      {
+       "s": "Q at p = 30",
+       "n": "30 = 100 − 2Q → Q = 35"
+      },
+      {
+       "s": "ε = (ΔQ/ΔP)·P/Q",
+       "n": "ΔQ/ΔP = −½ → ε = −½·30/35 ≈ −0.43 → inelastic"
+      },
+      {
+       "s": "MR = a − 2bQ = 0",
+       "n": "100 − 4Q = 0 → Q = 25, p = 50, R = 1250"
+      }
+     ],
+     "ans": "Inelastic → raise the price. Revenue peaks at p = 50 (R = 1250)"
+    }
+   ],
+   "next": [],
+   "fig": "l10-mr-elasticity.png",
+   "figCaption": null
+  },
+  "sd-quota": {
+   "type": "recipe",
+   "tag": "Supply & demand",
+   "title": "A quota (limit on quantity)",
+   "short": "Quota",
+   "spot": [
+    "\"quota\", \"only Q̄ units may be sold\", \"limit on the number of permits / licences\""
+   ],
+   "goal": "The two prices, the quota rent, CS and the DWL.",
+   "steps": [
+    {
+     "t": "Quantity is fixed at the quota.",
+     "m": [
+      "Q = Q̄"
+     ]
+    },
+    {
+     "t": "Buyers pay what demand says at Q̄; sellers' cost is what supply says.",
+     "m": [
+      "p_b = P_D(Q̄) ,  p_s = P_S(Q̄)"
+     ]
+    },
+    {
+     "t": "The gap is the **quota rent** — it goes to whoever holds the licences.",
+     "m": [
+      "rent = (p_b − p_s)·Q̄"
+     ]
+    },
+    {
+     "t": "DWL = triangle between Q̄ and Q*.",
+     "m": [
+      "DWL = ½·(p_b − p_s)·(Q* − Q̄)"
+     ]
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Practice (not from an exam)",
+     "q": "Demand p = 100 − Q, supply p = 20 + Q. Quota of 30 units.",
+     "lines": [
+      {
+       "s": "P_D(Q) = P_S(Q)",
+       "n": "100 − Q = 20 + Q → Q* = 40, p* = 60"
+      },
+      {
+       "s": "p_b = P_D(Q̄) ,  p_s = P_S(Q̄)",
+       "n": "p_b = 70, p_s = 50"
+      },
+      {
+       "s": "rent = (p_b − p_s)·Q̄",
+       "n": "rent = 20·30 = 600"
+      },
+      {
+       "s": "DWL = ½·(p_b − p_s)·(Q* − Q̄)",
+       "n": "DWL = ½·20·10 = 100"
+      },
+      {
+       "s": "CS = ½·(top − p)·Q",
+       "n": "CS: 800 → 450"
+      }
+     ],
+     "ans": "Q = 30, buyers pay 70, sellers' cost 50, rent 600, DWL 100"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "pc-mp": {
+   "type": "recipe",
+   "tag": "Firm costs",
+   "title": "Marginal product & diminishing returns",
+   "short": "Marginal product",
+   "spot": [
+    "\"marginal product of labour\"",
+    "\"diminishing marginal returns\"",
+    "K is fixed in the short run"
+   ],
+   "goal": "MP_L and whether it falls as L rises.",
+   "steps": [
+    {
+     "t": "Put the fixed K into Q.",
+     "m": [
+      "Q = f(K̄, L)"
+     ]
+    },
+    {
+     "t": "MP_L = derivative w.r.t. L.",
+     "m": [
+      "MP_L = ∂Q/∂L"
+     ]
+    },
+    {
+     "t": "Compare MP_L at two values of L. Falling → diminishing marginal returns.",
+     "m": [
+      "MP_L(L_2) < MP_L(L_1)"
+     ]
+    },
+    {
+     "t": "Average product, if asked.",
+     "m": [
+      "AP_L = Q / L"
+     ]
+    }
+   ],
+   "traps": [
+    "Diminishing **marginal** product ≠ falling output. Q still rises; each extra worker just adds less."
+   ],
+   "examples": [
+    {
+     "src": "Practice (not from an exam)",
+     "q": "Q = 4·√(K·L), K = 9. MP_L at L = 4 and L = 9?",
+     "lines": [
+      {
+       "s": "Q = f(K̄, L)",
+       "n": "Q = 4·√(9L) = 12·√L"
+      },
+      {
+       "s": "MP_L = ∂Q/∂L",
+       "n": "MP_L = 6 / √L"
+      },
+      {
+       "s": "MP_L(4), MP_L(9)",
+       "n": "MP_L(4) = 6/2 = 3 ,  MP_L(9) = 6/3 = 2"
+      }
+     ],
+     "ans": "3 → 2: diminishing marginal returns"
+    }
+   ],
+   "next": [],
+   "fig": "l6-marginal-product.png",
+   "figCaption": null
+  },
+  "pc-lrsupply": {
+   "type": "recipe",
+   "tag": "Perfect competition",
+   "title": "Long-run market supply & why one firm is a price taker",
+   "short": "LR market supply",
+   "spot": [
+    "\"long-run supply curve\", \"increasing / decreasing-cost industry\"",
+    "\"why does a firm face a flat demand?\", \"residual demand elasticity\""
+   ],
+   "goal": "The shape of LR supply, or a single firm's demand elasticity.",
+   "steps": [
+    {
+     "t": "Identical firms, free entry, input prices constant → LR supply **flat** at min AC.",
+     "m": [
+      "p_LR = min AC for any Q → flat"
+     ]
+    },
+    {
+     "t": "Upward-sloping if entry is limited, firms differ, or input prices rise with output (increasing-cost). Downward if input prices fall (decreasing-cost).",
+     "m": []
+    },
+    {
+     "t": "One firm's demand elasticity:",
+     "m": [
+      "ε_A = n·ε − (n − 1)·η"
+     ]
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Lecture 7 example (soybeans)",
+     "q": "Market demand elasticity ε = −1.1, other firms' supply elasticity η = 3.1, n = 78 farms.",
+     "lines": [
+      {
+       "s": "ε_A = n·ε − (n − 1)·η",
+       "n": "ε_A = 78·(−1.1) − 77·3.1 = −85.8 − 238.7 ≈ −324.5"
+      }
+     ],
+     "ans": "One farm faces an almost flat demand → price taker"
+    }
+   ],
+   "next": [],
+   "fig": "l7-lr-supply.png",
+   "figCaption": null
+  },
+  "l1-oc": {
+   "type": "recipe",
+   "tag": "Basics",
+   "title": "Opportunity cost & marginal thinking (MB = MC)",
+   "short": "Opportunity cost",
+   "spot": [
+    "\"opportunity cost\", \"should she drive or fly?\"",
+    "\"how many hours should he study?\", \"marginal benefit\""
+   ],
+   "goal": "The real cost of a choice, or the best amount.",
+   "steps": [
+    {
+     "t": "Opportunity cost = what you give up by choosing it — **including time** (hours × wage).",
+     "m": [
+      "OC = money cost + hours × wage"
+     ]
+    },
+    {
+     "t": "Compare options on the full cost.",
+     "m": [
+      "choose the option with the lowest full cost"
+     ]
+    },
+    {
+     "t": "How much? Keep going while the next unit's benefit beats its cost.",
+     "m": [
+      "MB = MC → optimum"
+     ]
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Lecture 1 example",
+     "q": "Berlin: drive costs 1,280 DKK and 14 h; fly costs 1,930 DKK and 3 h. Wage 118 DKK/h.",
+     "lines": [
+      {
+       "s": "extra money for flying",
+       "n": "1,930 − 1,280 = 650"
+      },
+      {
+       "s": "time saved × wage",
+       "n": "11 h × 118 = 1,298"
+      },
+      {
+       "s": "OC(drive) = extra money saved − time value lost",
+       "n": "650 − 1,298 = −648"
+      }
+     ],
+     "ans": "Driving is 648 DKK worse → fly"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "mono-perfectpd": {
+   "type": "recipe",
+   "tag": "Monopoly",
+   "title": "Perfect (first-degree) price discrimination",
+   "short": "Perfect price discrimination",
+   "spot": [
+    "\"charges each consumer their maximum willingness to pay\"",
+    "\"perfect / first-degree price discrimination\""
+   ],
+   "goal": "Q, CS, PS, DWL.",
+   "steps": [
+    {
+     "t": "Every unit is sold at its WTP, so the firm keeps selling until demand = MC.",
+     "m": [
+      "P_D(Q) = MC → Q_PD (= competitive Q)"
+     ]
+    },
+    {
+     "t": "CS = 0. All surplus is the firm's.",
+     "m": [
+      "PS = ½·(top − MC)·Q_PD   (flat MC)"
+     ]
+    },
+    {
+     "t": "DWL = 0 — efficient, but consumers get nothing.",
+     "m": [
+      "CS = 0 ,  DWL = 0"
+     ]
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Practice (not from an exam)",
+     "q": "Demand p = 100 − Q, MC = 10 (Starfly numbers).",
+     "lines": [
+      {
+       "s": "P_D(Q) = MC",
+       "n": "100 − Q = 10 → Q = 90"
+      },
+      {
+       "s": "PS = ½·(top − MC)·Q",
+       "n": "PS = ½·90·90 = 4050"
+      },
+      {
+       "s": "compare: one-price monopoly",
+       "n": "Q = 45, CS = 1012.5, PS = 2025, DWL = 1012.5"
+      }
+     ],
+     "ans": "Q = 90, CS = 0, PS = 4050, DWL = 0"
+    }
+   ],
+   "next": [],
+   "fig": "l11-price-discrimination.png",
+   "figCaption": null
+  },
+  "mono-twopart": {
+   "type": "recipe",
+   "tag": "Monopoly",
+   "title": "Two-part pricing (fee + price per unit)",
+   "short": "Two-part pricing",
+   "spot": [
+    "\"membership fee\", \"access fee + price per unit\", \"entry fee\""
+   ],
+   "goal": "The best fee and unit price, and the profit.",
+   "steps": [
+    {
+     "t": "Set the unit price = MC (so each buyer buys the efficient amount).",
+     "m": [
+      "p = MC → q per buyer from demand"
+     ]
+    },
+    {
+     "t": "Fee = each buyer's whole CS at that price.",
+     "m": [
+      "fee = ½·(top − MC)·q"
+     ]
+    },
+    {
+     "t": "Profit = number of buyers × fee (unit sales only cover MC).",
+     "m": [
+      "π = n·fee"
+     ]
+    }
+   ],
+   "traps": [
+    "Works best when buyers are similar. With very different buyers the fee must be set for the lower one."
+   ],
+   "examples": [
+    {
+     "src": "Practice (not from an exam)",
+     "q": "100 identical customers, each with demand p = 20 − q. MC = 4.",
+     "lines": [
+      {
+       "s": "p = MC → q",
+       "n": "q = 20 − 4 = 16"
+      },
+      {
+       "s": "fee = ½·(top − MC)·q",
+       "n": "fee = ½·16·16 = 128"
+      },
+      {
+       "s": "π = n·fee",
+       "n": "π = 100·128 = 12,800"
+      },
+      {
+       "s": "compare: one price, MR = MC",
+       "n": "20 − 2q = 4 → q = 8, p = 12 → π = 100·8·8 = 6,400"
+      }
+     ],
+     "ans": "Unit price 4, fee 128, profit 12,800 (double the one-price profit)"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "mono-bundle": {
+   "type": "recipe",
+   "tag": "Monopoly",
+   "title": "Bundling",
+   "short": "Bundling",
+   "spot": [
+    "a table of how much each buyer would pay for two products",
+    "\"sell separately or as a bundle?\""
+   ],
+   "goal": "Revenue sold separately vs as a bundle.",
+   "steps": [
+    {
+     "t": "Separately: for each product try each buyer's WTP as the price; keep the best.",
+     "m": [
+      "R_sep = best price × buyers who pay it, per product"
+     ]
+    },
+    {
+     "t": "Bundle: price = the **lowest** total WTP (so everyone buys).",
+     "m": [
+      "p_bundle = min(WTP_1 + WTP_2)"
+     ]
+    },
+    {
+     "t": "Compare. Bundling wins when WTPs are **negatively correlated** (one loves A, the other loves B).",
+     "m": [
+      "R_bundle = p_bundle × buyers"
+     ]
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Lecture 11 example",
+     "q": "John: Word 120, Excel 50. Maria: Word 90, Excel 70.",
+     "lines": [
+      {
+       "s": "R_sep",
+       "n": "Word at 90 → 180 ;  Excel at 50 → 100 ;  total 280"
+      },
+      {
+       "s": "p_bundle = min(WTP totals)",
+       "n": "John 170, Maria 160 → bundle at 160"
+      },
+      {
+       "s": "R_bundle = p × buyers",
+       "n": "160·2 = 320"
+      }
+     ],
+     "ans": "Bundle earns 320 > 280"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "mono-second": {
+   "type": "recipe",
+   "tag": "Monopoly",
+   "title": "Quantity discounts (second-degree) & when price discrimination works",
+   "short": "2nd degree & conditions",
+   "spot": [
+    "\"bulk discount\", \"buy two get one free\", \"price depends on quantity\"",
+    "\"what conditions are needed to price discriminate?\""
+   ],
+   "goal": "Why it pays, or the 3 conditions.",
+   "steps": [
+    {
+     "t": "Three conditions: (1) market power, (2) the firm can tell groups / WTPs apart, (3) **no resale** (arbitrage).",
+     "m": []
+    },
+    {
+     "t": "Second degree: a lower price for later units. The buyer picks the deal herself.",
+     "m": []
+    },
+    {
+     "t": "Profit with blocks = sum of (price − MC) over units, vs. the best single price.",
+     "m": [
+      "π = Σ (p_k − MC)"
+     ]
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Practice (not from an exam)",
+     "q": "One buyer values unit 1 at 10, unit 2 at 7, unit 3 at 4. MC = 3.",
+     "lines": [
+      {
+       "s": "best single price",
+       "n": "p = 7 → sells 2 → (7 − 3)·2 = 8"
+      },
+      {
+       "s": "π = Σ (p_k − MC)",
+       "n": "(10 − 3) + (7 − 3) + (4 − 3) = 12"
+      }
+     ],
+     "ans": "Pricing by unit earns 12 vs 8"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "mono-natural": {
+   "type": "recipe",
+   "tag": "Monopoly",
+   "title": "Natural monopoly & how to regulate it",
+   "short": "Natural monopoly",
+   "spot": [
+    "a big fixed cost: TC = F + c·Q",
+    "\"natural monopoly\", \"regulate the price\", \"average-cost pricing\""
+   ],
+   "goal": "Q, P and profit under: no rule, P = MC, P = AC.",
+   "steps": [
+    {
+     "t": "No rule: MR = MC.",
+     "m": [
+      "MR(Q) = MC → Q_m"
+     ]
+    },
+    {
+     "t": "P = MC: efficient Q, but the firm loses its fixed cost.",
+     "m": [
+      "P_D(Q) = MC → profit = −F"
+     ]
+    },
+    {
+     "t": "P = AC: zero profit, Q a bit below efficient.",
+     "m": [
+      "P_D(Q) = AC(Q) = c + F/Q → take the larger Q"
+     ]
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Practice (not from an exam)",
+     "q": "TC = 500 + 10Q, demand p = 100 − Q.",
+     "lines": [
+      {
+       "s": "MR(Q) = MC",
+       "n": "100 − 2Q = 10 → Q = 45, p = 55, π = 2475 − 450 − 500 = 1525"
+      },
+      {
+       "s": "P = MC",
+       "n": "100 − Q = 10 → Q = 90, p = 10, π = −500"
+      },
+      {
+       "s": "P_D(Q) = AC(Q)",
+       "n": "100 − Q = 10 + 500/Q → Q² − 90Q + 500 = 0 → Q ≈ 84.05, p ≈ 15.95, π = 0"
+      }
+     ],
+     "ans": "Unregulated (45, 55) · P = MC loses 500 · P = AC gives Q ≈ 84, p ≈ 16"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "g-classic": {
+   "type": "recipe",
+   "tag": "Game theory",
+   "title": "Dominant strategies & the 3 classic games",
+   "short": "Classic games",
+   "spot": [
+    "\"dominant strategy\"",
+    "\"what kind of game is this?\"",
+    "prisoner's dilemma, coordination, chicken / hawk-dove"
+   ],
+   "goal": "Name the game and its equilibria.",
+   "steps": [
+    {
+     "t": "**Dominant strategy**: best no matter what the other does. If both have one, that's the equilibrium.",
+     "m": [
+      "s* dominant: u(s*, b) > u(s, b) for every b"
+     ]
+    },
+    {
+     "t": "**Prisoner's dilemma**: both have a dominant strategy (defect), but both would be better off cooperating.",
+     "m": [
+      "unique NE (Defect, Defect), worse than (Cooperate, Cooperate)"
+     ]
+    },
+    {
+     "t": "**Coordination**: two NE where both choose the **same** thing.",
+     "m": [
+      "NE on the diagonal"
+     ]
+    },
+    {
+     "t": "**Chicken / hawk-dove**: two NE where they choose **different** things; both aggressive = worst.",
+     "m": [
+      "NE off the diagonal"
+     ]
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Lecture 12 example",
+     "q": "| | Cooperate | Defect |\n|---|---|---|\n| Cooperate | 3, 3 | 1, 4 |\n| Defect | 4, 1 | 2, 2 |",
+     "lines": [
+      {
+       "s": "BR_row(each column)",
+       "n": "Defect: 4 > 3 and 2 > 1 → dominant"
+      },
+      {
+       "s": "BR_col(each row)",
+       "n": "Defect: 4 > 3 and 2 > 1 → dominant"
+      },
+      {
+       "s": "NE",
+       "n": "(Defect, Defect) = (2, 2), but (Cooperate, Cooperate) = (3, 3)"
+      }
+     ],
+     "ans": "Prisoner's dilemma"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "g-auction": {
+   "type": "recipe",
+   "tag": "Game theory",
+   "title": "Auctions",
+   "short": "Auctions",
+   "spot": [
+    "\"English / Dutch / first-price / second-price auction\"",
+    "\"how much should she bid?\", \"winner's curse\""
+   ],
+   "goal": "Who wins, what they pay, and how to bid.",
+   "steps": [
+    {
+     "t": "**English** (rising) ≈ **second-price**: bid your true value. Winner pays the 2nd-highest bid.",
+     "m": [
+      "pay = 2nd highest bid"
+     ]
+    },
+    {
+     "t": "**Dutch** (falling) ≈ **first-price**: bid **below** your value (bidding it gives zero gain).",
+     "m": [
+      "pay = own bid"
+     ]
+    },
+    {
+     "t": "Winner's gain.",
+     "m": [
+      "gain = value − price paid"
+     ]
+    },
+    {
+     "t": "**Winner's curse** (common value): the winner is the one who overestimated most → bid more carefully.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Practice (not from an exam)",
+     "q": "Second-price auction. Values (= bids): A 50, B 70, C 90.",
+     "lines": [
+      {
+       "s": "winner = highest bid",
+       "n": "C wins"
+      },
+      {
+       "s": "pay = 2nd highest bid",
+       "n": "C pays 70"
+      },
+      {
+       "s": "gain = value − price",
+       "n": "90 − 70 = 20"
+      }
+     ],
+     "ans": "C wins, pays 70, gains 20"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "d-behav": {
+   "type": "recipe",
+   "tag": "Explain in words",
+   "title": "Limits of the rational model (behavioural economics)",
+   "short": "Limits of rationality",
+   "spot": [
+    "\"why do people deviate from the prediction?\"",
+    "\"limits of the neoclassical model\"",
+    "\"is the model realistic?\""
+   ],
+   "goal": "Why real people don't act like the model — and why the model is still useful.",
+   "steps": [
+    {
+     "t": "People make **mistakes** and have **limited attention / cognition** (bounded rationality).",
+     "m": []
+    },
+    {
+     "t": "People care about others: **fairness, reciprocity, inequity aversion** (ultimatum game).",
+     "m": []
+    },
+    {
+     "t": "Few people think many steps ahead (\"I think that you think…\").",
+     "m": []
+    },
+    {
+     "t": "Still: \"all models are wrong, some are useful\" — the model predicts the **direction** well.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "cc-effects": {
+   "type": "choice",
+   "title": "What a price change does: which one?",
+   "short": "Price-change effects",
+   "help": null,
+   "options": [
+    {
+     "label": "Income & substitution effect with numbers",
+     "cue": "Old optimum, new optimum, and the compensated point in between.",
+     "to": "cc-slutsky"
+    },
+    {
+     "label": "Income & substitution effect as a graph",
+     "cue": "\"Explain with a graph\": draw the helper budget line.",
+     "to": "cc-incsub"
+    },
+    {
+     "label": "Normal, inferior or Giffen?",
+     "cue": "Classify the good from how quantity reacts to income or price.",
+     "to": "cc-goodtype"
+    }
+   ]
+  },
+  "cc-method": {
+   "type": "choice",
+   "title": "Show the method: which one?",
+   "short": "Methods",
+   "help": null,
+   "options": [
+    {
+     "label": "Lagrangian / substitution method",
+     "cue": "Solve the optimum step by step and interpret λ.",
+     "to": "cc-lagrange"
+    },
+    {
+     "label": "Cheapest way to reach a utility level",
+     "cue": "\"Minimum expenditure\", \"expenditure function\", \"compensated demand\".",
+     "to": "cc-expmin"
+    },
+    {
+     "label": "Preference rules (old exams)",
+     "cue": "\"Which property of preferences is violated?\"",
+     "to": "cc-axioms"
+    }
+   ]
+  },
+  "sd-eqgroup": {
+   "type": "choice",
+   "title": "Equilibrium and shifts: which one?",
+   "short": "Equilibrium",
+   "help": null,
+   "options": [
+    {
+     "label": "Equilibrium price and quantity",
+     "cue": "Set demand = supply. Watch out for Q = … vs p = … forms.",
+     "to": "sd-eq"
+    },
+    {
+     "label": "A shock shifts a curve",
+     "cue": "Income, costs, weather, technology: which curve moves and where is the new equilibrium?",
+     "to": "sd-shift"
+    },
+    {
+     "label": "Two groups → one market demand",
+     "cue": "Add two demand curves; it usually has a kink.",
+     "to": "sd-aggregate"
+    }
+   ]
+  },
+  "sd-elgroup": {
+   "type": "choice",
+   "title": "Elasticity: which one?",
+   "short": "Elasticity",
+   "help": null,
+   "options": [
+    {
+     "label": "Own-price elasticity at a point",
+     "cue": "ε = (ΔQ/ΔP)·P/Q for demand or supply.",
+     "to": "sd-elast"
+    },
+    {
+     "label": "Cross-price or income elasticity",
+     "cue": "Substitutes vs complements, normal vs inferior.",
+     "to": "sd-otherelast"
+    },
+    {
+     "label": "Revenue & elasticity",
+     "cue": "Should the price go up? Where is revenue highest (MR = 0)?",
+     "to": "sd-revenue"
+    }
+   ]
+  },
+  "sd-limits": {
+   "type": "choice",
+   "title": "Price limit or quota: which one?",
+   "short": "Limits",
+   "help": null,
+   "options": [
+    {
+     "label": "Price ceiling or floor (incl. minimum wage)",
+     "cue": "Shortage or surplus, CS, PS and DWL.",
+     "to": "sd-ceiling"
+    },
+    {
+     "label": "A quota",
+     "cue": "A cap on how many units can be sold: two prices, quota rent, DWL.",
+     "to": "sd-quota"
+    }
+   ]
+  },
+  "pc-lrgroup": {
+   "type": "choice",
+   "title": "Long run: which one?",
+   "short": "Long run",
+   "help": null,
+   "options": [
+    {
+     "label": "Price, firm size, number of firms",
+     "cue": "Price = min AC, profit = 0, n = Q / q.",
+     "to": "pc-lr"
+    },
+    {
+     "label": "Long-run market supply / price taker",
+     "cue": "Flat, rising or falling LR supply; one firm's demand elasticity.",
+     "to": "pc-lrsupply"
+    }
+   ]
+  },
+  "mono-tricks": {
+   "type": "choice",
+   "title": "Other pricing tricks: which one?",
+   "short": "Pricing tricks",
+   "help": null,
+   "options": [
+    {
+     "label": "Perfect (first-degree) price discrimination",
+     "cue": "Each unit sold at the buyer's maximum WTP.",
+     "to": "mono-perfectpd"
+    },
+    {
+     "label": "Two-part pricing (fee + price per unit)",
+     "cue": "A membership or access fee plus a price per unit.",
+     "to": "mono-twopart"
+    },
+    {
+     "label": "Bundling",
+     "cue": "Sell two products together or separately?",
+     "to": "mono-bundle"
+    },
+    {
+     "label": "Quantity discounts & the 3 conditions",
+     "cue": "Second-degree price discrimination, and when price discrimination is possible.",
+     "to": "mono-second"
+    }
+   ]
+  },
+  "game-eqs": {
+   "type": "choice",
+   "title": "Find the equilibria: which one?",
+   "short": "Equilibria",
+   "help": null,
+   "options": [
+    {
+     "label": "Pure strategies",
+     "cue": "Underline best replies; cells with both underlined.",
+     "to": "g-pure"
+    },
+    {
+     "label": "Mixed strategies",
+     "cue": "Each player's mix makes the other indifferent.",
+     "to": "g-mixed"
+    },
+    {
+     "label": "Best reply to a given mix",
+     "cue": "One player's mix is known (e.g. 50-50).",
+     "to": "g-br"
+    }
+   ]
+  },
+  "game-dom": {
+   "type": "choice",
+   "title": "Dominated strategies: which one?",
+   "short": "Dominance",
+   "help": null,
+   "options": [
+    {
+     "label": "Iterated elimination",
+     "cue": "Cross out strictly dominated actions again and again.",
+     "to": "g-ide"
+    },
+    {
+     "label": "Dominant strategies & classic games",
+     "cue": "Prisoner's dilemma, coordination, chicken.",
+     "to": "g-classic"
+    }
+   ]
+  },
+  "game-time": {
+   "type": "choice",
+   "title": "Timing: which one?",
+   "short": "Timing",
+   "help": null,
+   "options": [
+    {
      "label": "Someone moves first (game tree)",
-     "cue": "One player moves first, the other sees it. Solve from the end.",
+     "cue": "Solve from the end; spot non-credible threats.",
      "to": "g-sequential"
     },
     {
-     "label": "The same game played many times",
-     "cue": "The same game is played several rounds. Can they keep cooperating?",
+     "label": "The same game many times",
+     "cue": "Known last round → no cooperation; unknown end → maybe.",
      "to": "g-repeated"
     }
    ]
