@@ -238,6 +238,7 @@ function mathInline(s) {
   s = s.replace(/_\{([^}]*)\}/g, '<sub>$1</sub>').replace(/_([0-9A-Za-z]+)/g, '<sub>$1</sub>');
   s = s.replace(/`([^`]+)`/g, '<code>$1</code>');
   s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  s = s.replace(/⟨=\s*([^⟩]*)⟩/g, '<span class="gl">(= $1)</span>');
   return s;
 }
 function mathBlock(s) {

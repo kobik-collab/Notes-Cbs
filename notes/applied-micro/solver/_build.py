@@ -2619,6 +2619,138 @@ for _f in sorted(_glob.glob(os.path.join(_wdir, "*.json"))):
         if _k in N and not N[_k].get("write"): N[_k]["write"] = _v
 print("recipes with a write-up:", sum(1 for n in N.values() if n["type"] == "recipe" and n.get("write")), "/", sum(1 for n in N.values() if n["type"] == "recipe"))
 
+
+# ============================================================ GLOSSARY: explain each term the first time it is used on a page
+# Rendered as a small grey "(= …)" after the term. Marker syntax: ⟨= gloss⟩ (both renderers turn it into a span).
+GLOSS = [
+ # words / phrases (case-insensitive)
+ (r"relax(?:ing)? (?:an |the |that |this )?assumptions?|relax", "say it no longer holds, and see what changes"),
+ (r"assumptions?", "what the model takes as true"),
+ (r"price takers?", "too small to change the price, takes it as given"),
+ (r"price makers?", "can choose its own price"),
+ (r"market power", "able to set a price above marginal cost"),
+ (r"marginal revenue", "extra revenue from one more unit"),
+ (r"marginal cost", "extra cost of one more unit"),
+ (r"marginal utility", "extra happiness from one more unit"),
+ (r"marginal product", "extra output from one more worker"),
+ (r"marginal benefit", "extra benefit from one more unit"),
+ (r"average cost", "cost per unit"),
+ (r"fixed costs?", "cost that doesn't change with output"),
+ (r"variable costs?", "cost that grows with output"),
+ (r"elasticity", "% change in quantity when price changes 1%"),
+ (r"inelastic", "quantity barely reacts to price"),
+ (r"elastic", "quantity reacts a lot to price"),
+ (r"consumer surplus", "what buyers would pay minus what they pay"),
+ (r"producer surplus", "what sellers get minus their minimum"),
+ (r"deadweight loss", "value of trades that no longer happen"),
+ (r"welfare", "total surplus, CS + PS"),
+ (r"equilibrium", "where nobody wants to change"),
+ (r"nash equilibrium", "nobody gains by changing their own choice"),
+ (r"best repl(?:y|ies)|best response", "the best move given what the other does"),
+ (r"strictly dominated", "always worse than another action"),
+ (r"dominant strategy", "best whatever the other does"),
+ (r"mixed strateg(?:y|ies)", "choosing actions with probabilities"),
+ (r"indifferent", "both options give the same"),
+ (r"utility", "how happy a choice makes you"),
+ (r"cobb-douglas", "U = x^a·y^b type utility"),
+ (r"perfect substitutes", "goods you swap at a fixed rate"),
+ (r"perfect complements", "goods you only use together"),
+ (r"corner solution", "you buy only one of the goods"),
+ (r"bang per buck", "extra utility per krone spent"),
+ (r"budget line|budget constraint", "all bundles that cost exactly your money"),
+ (r"indifference curves?", "bundles that make you equally happy"),
+ (r"inverse demand", "written as p = …"),
+ (r"direct demand", "written as Q = …"),
+ (r"choke price|top of demand|top price", "price where nobody buys (Q = 0)"),
+ (r"incidence", "who really pays"),
+ (r"wedge", "gap between the buyer's and the seller's price"),
+ (r"pigouvian", "a tax or subsidy equal to the external effect"),
+ (r"externality", "an effect on people outside the deal"),
+ (r"transaction costs?", "the cost of making a deal"),
+ (r"arbitrage|resale", "buying cheap and reselling dear"),
+ (r"price discrimination", "charging different prices for the same good"),
+ (r"lerner index", "markup as a share of price"),
+ (r"markup", "how far price is above marginal cost"),
+ (r"shut down|shutdown", "stop producing"),
+ (r"free entry", "firms can join the market freely"),
+ (r"economic profit", "profit after all opportunity costs"),
+ (r"opportunity cost", "the value of the best option you give up"),
+ (r"homogeneous|identical product", "every firm's good is the same"),
+ (r"full information", "everyone knows prices and quality"),
+ (r"comparative statics", "what changes when one thing changes"),
+ (r"quota rent", "extra money for whoever holds the quota"),
+ (r"quota", "a cap on how much can be sold"),
+ (r"certainty equivalent", "sure amount as good as the gamble"),
+ (r"risk premium", "what you'd pay to avoid the risk"),
+ (r"expected value", "probability-weighted average"),
+ (r"expected utility", "probability-weighted average of utility"),
+ (r"risk averse", "dislikes risk"),
+ (r"risk loving", "likes risk"),
+ (r"compensated", "given just enough money to stay as happy as before"),
+ (r"lagrangian", "a way to maximise with a constraint"),
+ (r"isoquants?", "input mixes that give the same output"),
+ (r"isocost", "input mixes that cost the same"),
+ (r"returns to scale", "what happens to output when all inputs double"),
+ (r"diminishing (?:marginal )?returns", "each extra worker adds less"),
+ (r"natural monopoly", "one firm can supply the market cheapest"),
+ (r"ad valorem", "a % of the price"),
+ (r"subsid(?:y|ies)", "the government pays per unit"),
+ (r"shortage", "people want more than is sold"),
+ (r"surplus(?= of goods)", "more is offered than bought"),
+ (r"willingness to pay", "the most a buyer would pay"),
+ (r"free-rid(?:e|ing|er)", "benefiting without paying"),
+ (r"backward induction", "solve from the last move back"),
+ (r"credible", "the player would really carry it out"),
+ (r"winner's curse", "the winner overpaid"),
+ (r"social optimum|socially optimal", "the amount that is best for society as a whole"),
+ (r"normal good", "you buy more when richer"),
+ (r"inferior good", "you buy less when richer"),
+ (r"giffen", "you buy more when the price rises"),
+ (r"aggregate demand|market demand", "everyone's demand added up"),
+ (r"strategic interdependence", "your payoff depends on my choice"),
+]
+GLOSS_ABBR = [  # case-sensitive abbreviations, only when standing alone
+ ("MRS", "marginal rate of substitution — how much y you'd give for one more x"),
+ ("MRT", "the rate the market lets you swap goods (price ratio)"),
+ ("MRTS", "how much K can replace one L"),
+ ("MR", "marginal revenue"), ("MC", "marginal cost"), ("MU", "marginal utility"),
+ ("AC", "average cost"), ("ATC", "average total cost"), ("AVC", "average variable cost"),
+ ("AFC", "average fixed cost"), ("FC", "fixed cost"), ("VC", "variable cost"), ("TC", "total cost"),
+ ("CS", "consumer surplus"), ("PS", "producer surplus"), ("DWL", "deadweight loss"),
+ ("NE", "Nash equilibrium"), ("WTP", "willingness to pay"), ("EV", "expected value"),
+ ("EU", "expected utility"), ("CE", "certainty equivalent"), ("RP", "risk premium"),
+]
+import re as _re
+_gl_rx = [(_re.compile(r"(?<![\w-])(" + t + r")(?![\w-])(\*\*)?", _re.I), g) for t, g in GLOSS]
+_gl_rx += [(_re.compile(r"(?<![\w-])(" + a + r")(?=[\s,.;:!?]|\*\*|$)(\*\*)?"), g) for a, g in GLOSS_ABBR]
+def _gloss_text(t, used):
+    if not t: return t
+    for rx, g in _gl_rx:
+        if g in used: continue
+        prot = [(a.start(), a.end()) for a in _re.finditer(r"⟨[^⟩]*⟩", t)]
+        m_ = next((x for x in rx.finditer(t) if not any(a <= x.start() < b for a, b in prot)), None)
+        if not m_: continue
+        used.add(g)
+        end = m_.end()
+        if t[end:].lstrip().startswith(("—", "(", "=", ":")): continue   # already explained right after
+        t = t[:end] + f" ⟨= {g}⟩" + t[end:]
+    return t
+for _k, _n in N.items():
+    if _n.get("tag") == "Definitions": continue
+    used = set()
+    if _n["type"] == "choice":
+        _n["help"] = _gloss_text(_n.get("help"), used)
+        for _o in _n["options"]: _o["cue"] = _gloss_text(_o.get("cue"), used)
+    else:
+        _n["spot"] = [_gloss_text(x, used) for x in _n["spot"]]
+        _n["goal"] = _gloss_text(_n.get("goal"), used)
+        for _st in _n["steps"]: _st["t"] = _gloss_text(_st["t"], used)
+        if _n.get("write"): _n["write"] = _gloss_text(_n["write"], used)
+        _n["traps"] = [_gloss_text(x, used) for x in _n["traps"]]
+# explicit line on the assumptions page
+N["d-assumptions"]["write"] = N["d-assumptions"]["write"].replace("**Which assumption to relax:**",
+  "**Which assumption to relax** — to *relax* an assumption means: say it is **not true** in this case, and use that to explain what you see:", 1)
+
 out = dict(title="Exam question solver", start="start", nodes=N)
 p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "solver.json")
 json.dump(out, open(p, "w"), ensure_ascii=False, indent=1)

@@ -24,6 +24,7 @@ def m(s):
     s = re.sub(r'\^(-?[0-9A-Za-z.]+)', r'<sup>\1</sup>', s)
     s = re.sub(r'_\{([^}]*)\}', r'<sub>\1</sub>', s)
     s = re.sub(r'_([0-9A-Za-z]+)', r'<sub>\1</sub>', s)
+    s = re.sub(r'⟨=\s*([^⟩]*)⟩', lambda g: '<span class="gl">(= ' + g.group(1) + ')</span>', s)
     s = re.sub(r'`([^`]+)`', r'<code>\1</code>', s)
     s = re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', s)
     s = re.sub(r'(?<![*\w])\*([^*]+)\*(?![*\w])', r'<em>\1</em>', s)
@@ -163,6 +164,7 @@ figcaption { font-size: 11pt; color:#5b6572; }
 .write { border-left-color:#2f9e5b; background:#f4fbf6; } .write p { margin: 0 0 8px; } .write ol, .write ul { margin: 0 0 8px; padding-left: 24px; } .write li { margin: 0 0 6px; }
 .write table.mx { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 11.5pt; } .write table.mx td, .write table.mx th { text-align: left; padding: 4px 8px; }
 em { color:#5b6572; }
+.gl { font-weight: normal; font-style: normal; color:#7a8591; font-size: .82em; }
 sup, sub { font-size: .7em; } code { font-size: .9em; }
 '''
 doc = f'<!doctype html><html><head><meta charset="utf-8"><title>Applied Micro — Exam Question Solver</title><style>{css}</style></head><body>{"".join(page(i) for i in order)}{"".join(idx)}</body></html>'
