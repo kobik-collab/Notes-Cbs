@@ -150,7 +150,8 @@
      "t": "If they want you to **show the method**: set MRS = p_x / p_y, solve for y in terms of x, put it in the budget.",
      "m": [
       "MRS = MU_x / MU_y = (a·y) / (b·x)",
-      "(a·y)/(b·x) = p_x/p_y  →  y = (b/a)·(p_x/p_y)·x  →  into budget"
+      "(a·y)/(b·x) = p_x/p_y  →  y = (b/a)·(p_x/p_y)·x  →  into budget",
+      "into budget:  p_x·x·(1 + b/a) = M  →  x* = [a/(a+b)]·M/p_x  (= the shortcut)"
      ]
     }
    ],
@@ -435,13 +436,16 @@
     {
      "t": "Set the two parts inside min equal. That is the ratio they always buy in.",
      "m": [
-      "a·x = b·y"
+      "a·x = b·y  →  y = (a/b)·x"
      ]
     },
     {
      "t": "Put that ratio into the budget and solve.",
      "m": [
-      "p_x·x + p_y·y = M"
+      "p_x·x + p_y·y = M",
+      "p_x·x + p_y·(a/b)·x = M",
+      "x·(p_x + (a/b)·p_y) = M",
+      "x* = M / (p_x + (a/b)·p_y) ,  y* = (a/b)·x*"
      ]
     }
    ],
@@ -755,7 +759,9 @@
     {
      "t": "Put in the numbers you know and solve for the unknown price.",
      "m": [
-      "a/p_x = b/p_y → solve for the unknown price"
+      "a/p_x = b/p_y → solve for the unknown price",
+      "tie:  a/p_x = b/p_y  →  p_y = b·p_x / a",
+      "only x:  p_y > b·p_x / a  →  the next integer above"
      ]
     },
     {
@@ -986,7 +992,8 @@
     {
      "t": "Price taker ⟨= too small to change the price, takes it as given⟩ → set **p = MC** ⟨= marginal cost⟩ and solve for q.",
      "m": [
-      "p = MC → q*"
+      "p = MC → q*",
+      "if MC = c + d·q:  p = c + d·q  →  q* = (p − c) / d"
      ]
     },
     {
@@ -1149,7 +1156,9 @@
     {
      "t": "Find min AC: set **MC = AC** (or dAC/dq = 0) and solve for q.",
      "m": [
-      "MC = AC → q_LR"
+      "MC = AC → q_LR",
+      "TC = f·q² + e·q + F  →  AC = f·q + e + F/q ,  MC = 2f·q + e",
+      "MC = AC:  2f·q + e = f·q + e + F/q  →  f·q = F/q  →  q² = F/f  →  q_LR = √(F/f)"
      ]
     },
     {
@@ -1322,13 +1331,16 @@
     {
      "t": "Set MR = MC, solve for Q*.",
      "m": [
-      "MR(Q) = MC(Q) → Q*"
+      "MR(Q) = MC(Q) → Q*",
+      "flat MC = c:  a − 2b·Q = c  →  2b·Q = a − c  →  Q* = (a − c) / (2b)",
+      "rising MC = c + d·Q:  a − 2b·Q = c + d·Q  →  Q* = (a − c) / (2b + d)"
      ]
     },
     {
      "t": "Put Q* into **demand** (not MR!) to get P*.",
      "m": [
-      "P* = P(Q*)   (the demand curve)"
+      "P* = P(Q*)   (the demand curve)",
+      "P* = a − b·Q*"
      ]
     },
     {
@@ -1490,7 +1502,8 @@
      "t": "In each: MR = MC ⟨= marginal cost⟩ → Q, then demand → P, then profit.",
      "m": [
       "market 1: MR_1 = MC_1",
-      "market 2: MR_2 = MC_2"
+      "market 2: MR_2 = MC_2",
+      "each market:  a_i − 2b_i·Q_i = c_i  →  Q_i = (a_i − c_i)/(2b_i) ,  P_i = a_i − b_i·Q_i"
      ]
     },
     {
@@ -1748,7 +1761,8 @@
      "t": "**Best cap for consumers = MC** (the competitive price). Q from demand at p = MC.",
      "m": [
       "p̄ = MC → Q = Q_D(MC)",
-      "CS = ½·(top − p̄)·Q"
+      "CS = ½·(top − p̄)·Q",
+      "p̄ = MC = c:  c = a − b·Q  →  Q = (a − c)/b"
      ]
     }
    ],
@@ -1824,7 +1838,8 @@
     {
      "t": "With a subsidy the firm gets p + s per unit, so it sets **MR ⟨= marginal revenue⟩ + s = MC** ⟨= marginal cost⟩. Put in Q_c, solve for s.",
      "m": [
-      "MR(Q_c) + s = MC"
+      "MR(Q_c) + s = MC",
+      "s = MC − MR(Q_c) = c − (a − 2b·Q_c)"
      ]
     },
     {
@@ -1967,13 +1982,17 @@
     {
      "t": "Make both curves the **same form**: both p = … or both Q = …",
      "m": [
-      "Q_D(p) and Q_S(p)   (or P_D(Q) and P_S(Q))"
+      "Q_D(p) and Q_S(p)   (or P_D(Q) and P_S(Q))",
+      "write demand as p = a − b·Q and supply as p = e + f·Q",
+      "or direct: Q_D = c − d·p and Q_S = g + h·p"
      ]
     },
     {
      "t": "Set them equal, solve.",
      "m": [
-      "Q_D(p) = Q_S(p) → p*"
+      "Q_D(p) = Q_S(p) → p*",
+      "inverse:  a − b·Q = e + f·Q  →  (b + f)·Q = a − e  →  Q* = (a − e)/(b + f) ,  p* = a − b·Q*",
+      "direct:  c − d·p = g + h·p  →  (d + h)·p = c − g  →  p* = (c − g)/(d + h) ,  Q* = c − d·p*"
      ]
     },
     {
@@ -2167,7 +2186,9 @@
     {
      "t": "Solve for p_s. Then p_b = p_s + t. Then Q.",
      "m": [
-      "p_s → p_b = p_s + t → Q = Q_S(p_s)"
+      "p_s → p_b = p_s + t → Q = Q_S(p_s)",
+      "inverse:  (a − b·Q) − t = e + f·Q  →  Q = (a − e − t)/(b + f) ,  p_b = a − b·Q ,  p_s = p_b − t",
+      "direct:  c − d·(p_s + t) = g + h·p_s  →  (d + h)·p_s = c − g − d·t  →  p_s = (c − g − d·t)/(d + h)"
      ]
     },
     {
@@ -2290,7 +2311,9 @@
     {
      "t": "Put it in, set demand = supply, solve.",
      "m": [
-      "inverse curves: demand(Q) = supply(Q) − s"
+      "inverse curves: demand(Q) = supply(Q) − s",
+      "a − b·Q = (e + f·Q) − s  →  (b + f)·Q = a − e + s  →  Q = (a − e + s)/(b + f)",
+      "p_b = a − b·Q ,  p_s = p_b + s"
      ]
     },
     {
@@ -2556,7 +2579,8 @@
     {
      "t": "Social optimum: demand = social cost → Q_social.",
      "m": [
-      "P_D(Q) = P_S(Q) + MC_E → Q_social"
+      "P_D(Q) = P_S(Q) + MC_E → Q_social",
+      "a − b·Q = e + f·Q + MC_E  →  Q_social = (a − e − MC_E)/(b + f)"
      ]
     },
     {
@@ -2568,7 +2592,8 @@
     {
      "t": "If they compare with a monopoly: solve MR = MC ⟨= marginal cost⟩ and compare Q.",
      "m": [
-      "MR(Q) = MC(Q) → Q_monopoly"
+      "MR(Q) = MC(Q) → Q_monopoly",
+      "a − 2b·Q = MC(Q)  →  Q_monopoly  (see the monopoly page)"
      ]
     }
    ],
@@ -2644,7 +2669,8 @@
     {
      "t": "Set = supply → Q_social.",
      "m": [
-      "P_social(Q) = P_S(Q) → Q_social"
+      "P_social(Q) = P_S(Q) → Q_social",
+      "(a + MB_E) − b·Q = e + f·Q  →  Q_social = (a + MB_E − e)/(b + f) ,  p = e + f·Q_social"
      ]
     },
     {
@@ -3790,7 +3816,9 @@
     {
      "t": "Put both into the budget p_x·x + p_y·y = M and solve.",
      "m": [
-      "p_x·x + p_y·y = M → p_x, p_y"
+      "p_x·x + p_y·y = M → p_x, p_y",
+      "p_y = p_x / MRS  →  p_x·x + (p_x / MRS)·y = M",
+      "p_x·(x + y / MRS) = M  →  p_x = M / (x + y / MRS) ,  p_y = p_x / MRS"
      ]
     }
    ],
@@ -4216,7 +4244,8 @@
     {
      "t": "Ceiling **below** P* → sellers decide: Q = supply at the ceiling. Shortage = demand − supply.",
      "m": [
-      "p̄ < P* → Q = Q_S(p̄) ;  shortage = Q_D(p̄) − Q_S(p̄)"
+      "p̄ < P* → Q = Q_S(p̄) ;  shortage = Q_D(p̄) − Q_S(p̄)",
+      "inverse supply p = e + f·Q:  p̄ = e + f·Q  →  Q = (p̄ − e)/f"
      ]
     },
     {
@@ -4343,7 +4372,8 @@
     {
      "t": "MR = MC ⟨= marginal cost⟩ → Q, then P from that combined demand.",
      "m": [
-      "MR(Q) = MC → Q* → P* = P(Q*)"
+      "MR(Q) = MC → Q* → P* = P(Q*)",
+      "P = A − B·Q:  A − 2B·Q = c  →  Q* = (A − c)/(2B) ,  P* = A − B·Q*"
      ]
     },
     {
@@ -4503,7 +4533,8 @@
     {
      "t": "Solve the monopoly (MR = MC) → P, MC ⟨= marginal cost⟩ at that Q.",
      "m": [
-      "MR(Q) = MC(Q) → Q*, P*, MC(Q*)"
+      "MR(Q) = MC(Q) → Q*, P*, MC(Q*)",
+      "linear demand, MC = c + d·Q:  Q* = (a − c)/(2b + d) ,  P* = a − b·Q*"
      ]
     },
     {
@@ -5317,7 +5348,8 @@
     {
      "t": "Max WTP: U(W − X) = EU → solve X.",
      "m": [
-      "U(W − X) = EU → X_max"
+      "U(W − X) = EU → X_max",
+      "U = √W:  √(W − X) = EU  →  W − X = EU²  →  X_max = W − EU²"
      ]
     },
     {
@@ -6058,20 +6090,22 @@
     {
      "t": "Old optimum: solve with the old prices.",
      "m": [
-      "x_old, y_old, U_old = U(x_old, y_old)"
+      "x_old, y_old, U_old = U(x_old, y_old)",
+      "Cobb-Douglas: x_old = [a/(a+b)]·M / p_x ,  y_old = [b/(a+b)]·M / p_y"
      ]
     },
     {
      "t": "New optimum: solve with the new prices.",
      "m": [
-      "x_new"
+      "x_new = [a/(a+b)]·M / p_x'"
      ]
     },
     {
      "t": "**Compensated ⟨= given just enough money to stay as happy as before⟩ point**: new prices, but keep the **old utility** ⟨= how happy a choice makes you⟩. Set MRS = new price ratio and U(x, y) = U_old.",
      "m": [
       "MRS(x, y) = p_x' / p_y",
-      "U(x, y) = U_old  → x_comp"
+      "U(x, y) = U_old  → x_comp",
+      "Cobb-Douglas: y = (b/a)·(p_x'/p_y)·x  →  put into U(x, y) = U_old  →  solve for x"
      ]
     },
     {
@@ -6482,7 +6516,8 @@
     {
      "t": "Solve the new equilibrium ⟨= where nobody wants to change⟩.",
      "m": [
-      "Q_D(p) = Q_S(p) → p_new, Q_new"
+      "Q_D(p) = Q_S(p) → p_new, Q_new",
+      "same algebra as equilibrium:  c' − d·p = g + h·p  →  p_new = (c' − g)/(d + h)"
      ]
     },
     {
@@ -7251,7 +7286,9 @@
     {
      "t": "P = AC: zero profit, Q a bit below efficient.",
      "m": [
-      "P_D(Q) = AC(Q) = c + F/Q → take the larger Q"
+      "P_D(Q) = AC(Q) = c + F/Q → take the larger Q",
+      "a − b·Q = c + F/Q  →  ×Q:  a·Q − b·Q² = c·Q + F",
+      "b·Q² − (a − c)·Q + F = 0  →  Q = [(a − c) + √((a − c)² − 4b·F)] / (2b)"
      ]
     },
     {
@@ -7852,7 +7889,8 @@
     {
      "t": "Fix U at a number and solve for q_2.",
      "m": [
-      "U(q_1, q_2) = Ū → q_2 = f(q_1)"
+      "U(q_1, q_2) = Ū → q_2 = f(q_1)",
+      "example:  √(q_1·q_2) = Ū  →  q_1·q_2 = Ū²  →  q_2 = Ū² / q_1"
      ]
     },
     {
@@ -8112,7 +8150,8 @@
     {
      "t": "Demand at p_b = supply at (1 − α)·p_b. Solve for p_b.",
      "m": [
-      "Q_D(p_b) = Q_S((1 − α)·p_b)"
+      "Q_D(p_b) = Q_S((1 − α)·p_b)",
+      "direct:  c − d·p_b = g + h·(1 − α)·p_b  →  p_b = (c − g) / (d + h·(1 − α))"
      ]
     },
     {
@@ -8171,7 +8210,8 @@
     {
      "t": "Solve the equilibrium.",
      "m": [
-      "P_D(Q) = P_S(Q) → P*, Q*"
+      "P_D(Q) = P_S(Q) → P*, Q*",
+      "a − b·Q = e + f·Q  →  Q* = (a − e)/(b + f) ,  P* = a − b·Q*"
      ]
     },
     {
@@ -8269,7 +8309,8 @@
     {
      "t": "Fewer firms → supply shifts left. Solve the new equilibrium ⟨= where nobody wants to change⟩.",
      "m": [
-      "Q_D(p) = n_new·q(p)"
+      "Q_D(p) = n_new·q(p)",
+      "if each firm supplies q = k·p:  c − d·p = n·k·p  →  p = c / (d + n·k) ,  Q = c − d·p"
      ]
     },
     {
@@ -8702,7 +8743,8 @@
     {
      "t": "Set MR = MC and solve for p.",
      "m": [
-      "p = MC / (1 + 1/ε)"
+      "p = MC / (1 + 1/ε)",
+      "p·(1 + 1/ε) = MC  →  p = MC / (1 + 1/ε) = MC·ε / (ε + 1)"
      ]
     },
     {
@@ -9467,7 +9509,9 @@
     {
      "t": "Put that y into the budget and solve for x.",
      "m": [
-      "p_x·x + p_y·y = M  →  x*"
+      "p_x·x + p_y·y = M  →  x*",
+      "p_x·x + p_y·(b/a)·(p_x/p_y)·x = M",
+      "p_x·x·(1 + b/a) = M  →  x* = [a/(a + b)]·M / p_x"
      ]
     },
     {

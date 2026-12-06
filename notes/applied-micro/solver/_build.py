@@ -2719,6 +2719,54 @@ for k, t in {
 }.items():
     N[k]["traps"].insert(0, t)
 
+
+# ============================================================ HOW TO SOLVE: algebra shown wherever a step says "solve" / "→ result"
+LIN_INV = "write demand as p = a − b·Q and supply as p = e + f·Q"
+LIN_DIR = "or direct: Q_D = c − d·p and Q_S = g + h·p"
+SOLVE = {
+ ("cc-comp", 0): ["a·x = b·y  →  y = (a/b)·x"],
+ ("cc-comp", 1): ["p_x·x + p_y·(a/b)·x = M", "x·(p_x + (a/b)·p_y) = M", "x* = M / (p_x + (a/b)·p_y) ,  y* = (a/b)·x*"],
+ ("cc-switch", 1): ["tie:  a/p_x = b/p_y  →  p_y = b·p_x / a", "only x:  p_y > b·p_x / a  →  the next integer above"],
+ ("pc-sr", 0): ["if MC = c + d·q:  p = c + d·q  →  q* = (p − c) / d"],
+ ("pc-lr", 1): ["TC = f·q² + e·q + F  →  AC = f·q + e + F/q ,  MC = 2f·q + e",
+                "MC = AC:  2f·q + e = f·q + e + F/q  →  f·q = F/q  →  q² = F/f  →  q_LR = √(F/f)"],
+ ("mono-basic", 2): ["flat MC = c:  a − 2b·Q = c  →  2b·Q = a − c  →  Q* = (a − c) / (2b)",
+                     "rising MC = c + d·Q:  a − 2b·Q = c + d·Q  →  Q* = (a − c) / (2b + d)"],
+ ("mono-basic", 3): ["P* = a − b·Q*"],
+ ("mono-subsidy", 1): ["s = MC − MR(Q_c) = c − (a − 2b·Q_c)"],
+ ("sd-eq", 0): [LIN_INV, LIN_DIR],
+ ("sd-eq", 1): ["inverse:  a − b·Q = e + f·Q  →  (b + f)·Q = a − e  →  Q* = (a − e)/(b + f) ,  p* = a − b·Q*",
+                "direct:  c − d·p = g + h·p  →  (d + h)·p = c − g  →  p* = (c − g)/(d + h) ,  Q* = c − d·p*"],
+ ("sd-tax", 2): ["inverse:  (a − b·Q) − t = e + f·Q  →  Q = (a − e − t)/(b + f) ,  p_b = a − b·Q ,  p_s = p_b − t",
+                 "direct:  c − d·(p_s + t) = g + h·p_s  →  (d + h)·p_s = c − g − d·t  →  p_s = (c − g − d·t)/(d + h)"],
+ ("sd-subsidy", 1): ["a − b·Q = (e + f·Q) − s  →  (b + f)·Q = a − e + s  →  Q = (a − e + s)/(b + f)",
+                     "p_b = a − b·Q ,  p_s = p_b + s"],
+ ("ext-neg", 1): ["a − b·Q = e + f·Q + MC_E  →  Q_social = (a − e − MC_E)/(b + f)"],
+ ("ext-neg", 3): ["a − 2b·Q = MC(Q)  →  Q_monopoly  (see the monopoly page)"],
+ ("ext-pos", 1): ["(a + MB_E) − b·Q = e + f·Q  →  Q_social = (a + MB_E − e)/(b + f) ,  p = e + f·Q_social"],
+ ("cc-inverse", 2): ["p_y = p_x / MRS  →  p_x·x + (p_x / MRS)·y = M", "p_x·(x + y / MRS) = M  →  p_x = M / (x + y / MRS) ,  p_y = p_x / MRS"],
+ ("mono-lerner", 0): ["linear demand, MC = c + d·Q:  Q* = (a − c)/(2b + d) ,  P* = a − b·Q*"],
+ ("r-insurance", 2): ["U = √W:  √(W − X) = EU  →  W − X = EU²  →  X_max = W − EU²"],
+ ("cc-slutsky", 0): ["Cobb-Douglas: x_old = [a/(a+b)]·M / p_x ,  y_old = [b/(a+b)]·M / p_y"],
+ ("cc-slutsky", 1): ["x_new = [a/(a+b)]·M / p_x'"],
+ ("cc-slutsky", 2): ["Cobb-Douglas: y = (b/a)·(p_x'/p_y)·x  →  put into U(x, y) = U_old  →  solve for x"],
+ ("sd-shift", 2): ["same algebra as equilibrium:  c' − d·p = g + h·p  →  p_new = (c' − g)/(d + h)"],
+ ("cc-indiff", 0): ["example:  √(q_1·q_2) = Ū  →  q_1·q_2 = Ū²  →  q_2 = Ū² / q_1"],
+ ("sd-advalorem", 1): ["direct:  c − d·p_b = g + h·(1 − α)·p_b  →  p_b = (c − g) / (d + h·(1 − α))"],
+ ("sd-surplus", 0): ["a − b·Q = e + f·Q  →  Q* = (a − e)/(b + f) ,  P* = a − b·Q*"],
+ ("sd-firmcap", 1): ["if each firm supplies q = k·p:  c − d·p = n·k·p  →  p = c / (d + n·k) ,  Q = c − d·p"],
+ ("mono-markup", 1): ["p·(1 + 1/ε) = MC  →  p = MC / (1 + 1/ε) = MC·ε / (ε + 1)"],
+ ("cc-cd-full", 3): ["p_x·x + p_y·(b/a)·(p_x/p_y)·x = M", "p_x·x·(1 + b/a) = M  →  x* = [a/(a + b)]·M / p_x"],
+ ("cc-cd", 3): ["into budget:  p_x·x·(1 + b/a) = M  →  x* = [a/(a+b)]·M/p_x  (= the shortcut)"],
+ ("mono-cap", 3): ["p̄ = MC = c:  c = a − b·Q  →  Q = (a − c)/b"],
+ ("sd-ceiling", 0): ["inverse supply p = e + f·Q:  p̄ = e + f·Q  →  Q = (p̄ − e)/f"],
+ ("mono-natural", 2): ["a − b·Q = c + F/Q  →  ×Q:  a·Q − b·Q² = c·Q + F", "b·Q² − (a − c)·Q + F = 0  →  Q = [(a − c) + √((a − c)² − 4b·F)] / (2b)"],
+ ("mono-pd", 1): ["each market:  a_i − 2b_i·Q_i = c_i  →  Q_i = (a_i − c_i)/(2b_i) ,  P_i = a_i − b_i·Q_i"],
+ ("mono-uniform", 2): ["P = A − B·Q:  A − 2B·Q = c  →  Q* = (A − c)/(2B) ,  P* = A − B·Q*"],
+}
+for (rid, i), lines in SOLVE.items():
+    N[rid]["steps"][i]["m"] = [x for x in N[rid]["steps"][i]["m"] if not any(l.startswith(x) for l in lines)] + lines
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {
