@@ -2855,6 +2855,38 @@ for rid, tl in {"sd-eq": ["tb-flip", "tb-solve"], "mono-basic": ["tb-flip", "tb-
                 "sd-tax": ["tb-solve"], "g-mixed": ["tb-solve"], "pc-costfn": ["tb-powers"], "mono-uniform": ["tb-flip"], "mono-elast": ["tb-flip"]}.items():
     for t in tl: N[rid]["next"].append(dict(label="Tool: " + N[t]["short"], to=t))
 
+
+# ============================================================ "Forgot how?" links on the step that needs a basic tool
+import re as _re2
+FORGOT = [  # (tool, question text, pattern on step text + equations)
+ ("tb-flip",   "Forgot how to flip Q = … into p = … (or back)?", r"\bflip|\bdirect\b|\binverse\b|written as p|as Q = |Q = … vs p = …|p = … or both Q"),
+ ("tb-deriv",  "Forgot how to take a derivative?", r"derivative|d/d|∂|dTC|dTR|dAC|dVC|dU/d|dπ|π″|C′|MC = 2q"),
+ ("tb-quad",   "Forgot how to solve q² = … or a quadratic?", r"q² = |Q²|√\(F/f\)|quadratic|q = 16/q"),
+ ("tb-areas",  "Forgot how to find the area (triangle / rectangle)?", r"½·\(|½ · \(|triangle|rectangle|\barea\b"),
+ ("tb-percent","Forgot how to compute a % change?", r"%Δ|% change"),
+ ("tb-powers", "Forgot the rules for powers?", r"MU_x / MU_y|x\^\{a\}|\^\{−|power rule|cancel"),
+ ("tb-solve",  "Forgot how to solve the equation?", r"\bsolve|set them equal|set .* equal|→ Q\* = |→ x\* =|Q\* = \(a"),
+]
+_skip_tags = {"Basic tools", "Definitions", "Explain in words"}
+for k, n in N.items():
+    if n["type"] != "recipe" or n.get("tag") in _skip_tags: continue
+    done = set()
+    for st in n["steps"]:
+        text = st["t"] + " " + " ".join(st["m"])
+        for tool_id, q, pat in FORGOT:
+            if tool_id in done or tool_id not in N: continue
+            if _re2.search(pat, text, _re2.I):
+                st.setdefault("tools", []).append(dict(to=tool_id, q=q)); done.add(tool_id)
+    # manual additions where the move is clearly needed but not named in the step
+    for (rid, i, tool_id) in [("mono-basic", 0, "tb-flip"), ("mono-basic-full", 0, "tb-flip"), ("g-mixed", 1, "tb-solve"),
+                              ("sd-tax", 1, "tb-flip"), ("mono-pd", 1, "tb-deriv"), ("cc-mu", 2, "tb-powers"), ("sd-aggregate", 0, "tb-flip")]:
+        if k == rid and tool_id not in done:
+            q = next(q for t, q, _ in FORGOT if t == tool_id)
+            n["steps"][i].setdefault("tools", []).append(dict(to=tool_id, q=q)); done.add(tool_id)
+    # the old bottom "Tool:" links are now inline
+    n["next"] = [x for x in n["next"] if not x["label"].startswith("Tool: ")]
+print("steps with a 'forgot how' link:", sum(len(st.get("tools", [])) for n in N.values() if n["type"] == "recipe" for st in n["steps"]))
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {

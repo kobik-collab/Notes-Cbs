@@ -157,6 +157,16 @@
       "MRS = MU_x / MU_y = (a·y) / (b·x)",
       "(a·y)/(b·x) = p_x/p_y  →  y = (b/a)·(p_x/p_y)·x  →  into budget",
       "into budget:  p_x·x·(1 + b/a) = M  →  x* = [a/(a+b)]·M/p_x  (= the shortcut)"
+     ],
+     "tools": [
+      {
+       "to": "tb-powers",
+       "q": "Forgot the rules for powers?"
+      },
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     }
    ],
@@ -442,6 +452,12 @@
      "t": "Set the two parts inside min equal. That is the ratio they always buy in.",
      "m": [
       "a·x = b·y  →  y = (a/b)·x"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -545,6 +561,16 @@
      "m": [
       "MU_x = ∂U/∂x",
       "power rule: x^{a} → a·x^{a−1}"
+     ],
+     "tools": [
+      {
+       "to": "tb-deriv",
+       "q": "Forgot how to take a derivative?"
+      },
+      {
+       "to": "tb-powers",
+       "q": "Forgot the rules for powers?"
+      }
      ]
     },
     {
@@ -655,14 +681,6 @@
     {
      "label": "Cobb-Douglas optimal bundle",
      "to": "cc-cd"
-    },
-    {
-     "label": "Tool: Derivatives",
-     "to": "tb-deriv"
-    },
-    {
-     "label": "Tool: Powers & roots",
-     "to": "tb-powers"
     }
    ],
    "fig": null,
@@ -775,6 +793,12 @@
       "a/p_x = b/p_y → solve for the unknown price",
       "tie:  a/p_x = b/p_y  →  p_y = b·p_x / a",
       "only x:  p_y > b·p_x / a  →  the next integer above"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -890,6 +914,12 @@
      "t": "**FC** = the part of TC with no q in it.",
      "m": [
       "TC = q² + 4q + 16 → FC = 16"
+     ],
+     "tools": [
+      {
+       "to": "tb-quad",
+       "q": "Forgot how to solve q² = … or a quadratic?"
+      }
      ]
     },
     {
@@ -909,6 +939,12 @@
      "t": "**MC** = derivative of TC.",
      "m": [
       "MC = 2q + 4"
+     ],
+     "tools": [
+      {
+       "to": "tb-deriv",
+       "q": "Forgot how to take a derivative?"
+      }
      ]
     },
     {
@@ -980,10 +1016,6 @@
     {
      "label": "Short run: produce or shut down?",
      "to": "pc-sr"
-    },
-    {
-     "label": "Tool: Derivatives",
-     "to": "tb-deriv"
     }
    ],
    "fig": "l6-cost-curves.png",
@@ -1011,6 +1043,12 @@
      "m": [
       "p = MC → q*",
       "if MC = c + d·q:  p = c + d·q  →  q* = (p − c) / d"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -1030,6 +1068,12 @@
      "t": "Profit as a rectangle.",
      "m": [
       "π = (p − AC)·q"
+     ],
+     "tools": [
+      {
+       "to": "tb-areas",
+       "q": "Forgot how to find the area (triangle / rectangle)?"
+      }
      ]
     }
    ],
@@ -1176,6 +1220,20 @@
       "MC = AC → q_LR",
       "TC = f·q² + e·q + F  →  AC = f·q + e + F/q ,  MC = 2f·q + e",
       "MC = AC:  2f·q + e = f·q + e + F/q  →  f·q = F/q  →  q² = F/f  →  q_LR = √(F/f)"
+     ],
+     "tools": [
+      {
+       "to": "tb-deriv",
+       "q": "Forgot how to take a derivative?"
+      },
+      {
+       "to": "tb-quad",
+       "q": "Forgot how to solve q² = … or a quadratic?"
+      },
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -1267,16 +1325,7 @@
      "ans": "p = 70, q = 5, 28 firms"
     }
    ],
-   "next": [
-    {
-     "label": "Tool: Derivatives",
-     "to": "tb-deriv"
-    },
-    {
-     "label": "Tool: Squares & quadratics",
-     "to": "tb-quad"
-    }
-   ],
+   "next": [],
    "fig": "l7-lr-equilibrium.png",
    "figCaption": null,
    "write": "**Find the long-run price, firm size and number of firms.**\n\n1. Short-run profit was −7 < 0, so firms leave the market.\n2. In the long run p = min AC. Set MC = AC: 2q + 4 = q + 4 + 16/q, so q = 16/q and q = 4.\n3. Long-run price = AC at q = 4: p = 4 + 4 + 4 = 12.\n4. Market quantity from demand: Q = 40 − 12 = 28.\n5. Number of firms: n = Q/q = 28/4 = 7.\n6. Check profit: π = 12·4 − (16 + 16 + 16) = 0.\n\n**Answer:** p = 12, q = 4 per firm, 7 firms, profit = 0. Firms left, so the price rose from 10 to 12.",
@@ -1346,12 +1395,24 @@
      "t": "MR: same start as demand, **double** the slope.",
      "m": [
       "p = a − b·Q  →  MR = a − 2b·Q"
+     ],
+     "tools": [
+      {
+       "to": "tb-flip",
+       "q": "Forgot how to flip Q = … into p = … (or back)?"
+      }
      ]
     },
     {
      "t": "MC = derivative of TC.",
      "m": [
       "TC = 14Q → MC = 14"
+     ],
+     "tools": [
+      {
+       "to": "tb-deriv",
+       "q": "Forgot how to take a derivative?"
+      }
      ]
     },
     {
@@ -1360,6 +1421,12 @@
       "MR(Q) = MC(Q) → Q*",
       "flat MC = c:  a − 2b·Q = c  →  2b·Q = a − c  →  Q* = (a − c) / (2b)",
       "rising MC = c + d·Q:  a − 2b·Q = c + d·Q  →  Q* = (a − c) / (2b + d)"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -1497,14 +1564,6 @@
     {
      "label": "CS, PS, DWL",
      "to": "mono-welfare"
-    },
-    {
-     "label": "Tool: Flip Q ↔ p",
-     "to": "tb-flip"
-    },
-    {
-     "label": "Tool: Derivatives",
-     "to": "tb-deriv"
     }
    ],
    "fig": "l10-monopoly.png",
@@ -1538,6 +1597,12 @@
       "market 1: MR_1 = MC_1",
       "market 2: MR_2 = MC_2",
       "each market:  a_i − 2b_i·Q_i = c_i  →  Q_i = (a_i − c_i)/(2b_i) ,  P_i = a_i − b_i·Q_i"
+     ],
+     "tools": [
+      {
+       "to": "tb-deriv",
+       "q": "Forgot how to take a derivative?"
+      }
      ]
     },
     {
@@ -1557,6 +1622,12 @@
      "m": [
       "MR_1(q_1) = MR_2(q_2) = MC(q_1 + q_2)",
       "q_i < 0 → set q_i = 0"
+     ],
+     "tools": [
+      {
+       "to": "tb-quad",
+       "q": "Forgot how to solve q² = … or a quadratic?"
+      }
      ]
     }
    ],
@@ -1637,6 +1708,12 @@
      "t": "**CS** = triangle under demand, above P*.",
      "m": [
       "CS = ½ · (top of demand − P*) · Q*"
+     ],
+     "tools": [
+      {
+       "to": "tb-areas",
+       "q": "Forgot how to find the area (triangle / rectangle)?"
+      }
      ]
     },
     {
@@ -1753,12 +1830,7 @@
      "ans": "CS 4, PS 16, DWL ≈ 1.33"
     }
    ],
-   "next": [
-    {
-     "label": "Tool: Areas",
-     "to": "tb-areas"
-    }
-   ],
+   "next": [],
    "fig": "l8-deadweight.png",
    "figCaption": null,
    "write": "**Find CS, PS, government revenue and DWL for Starfly's monopoly.**\n\n1. CS = triangle under demand, above P*: CS = ½·(top − P*)·Q* = ½·(100 − 55)·45 = 1012.5.\n2. PS = rectangle between P* and the flat MC: PS = (P* − MC)·Q* = (55 − 10)·45 = 2025.\n3. Government revenue = 0, because there is no tax.\n4. Competitive Q, where demand = MC: 100 − Q = 10 → Q_c = 90.\n5. DWL = triangle between Q* and Q_c: DWL = ½·(P* − MC)·(Q_c − Q*) = ½·(55 − 10)·(90 − 45) = 1012.5.\n\n**Answer:** CS = 1012.5, PS = 2025, Gov = 0, DWL = 1012.5. The DWL exists because the monopoly sells 45 instead of 90.",
@@ -1802,6 +1874,12 @@
       "p̄ = MC → Q = Q_D(MC)",
       "CS = ½·(top − p̄)·Q",
       "p̄ = MC = c:  c = a − b·Q  →  Q = (a − c)/b"
+     ],
+     "tools": [
+      {
+       "to": "tb-areas",
+       "q": "Forgot how to find the area (triangle / rectangle)?"
+      }
      ]
     }
    ],
@@ -1879,6 +1957,12 @@
      "m": [
       "MR(Q_c) + s = MC",
       "s = MC − MR(Q_c) = c − (a − 2b·Q_c)"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -1949,6 +2033,12 @@
      "t": "Flip each demand to Q = … and read the slope ΔQ/ΔP.",
      "m": [
       "P = 22 − 2Q → Q = 11 − P/2 → slope −½"
+     ],
+     "tools": [
+      {
+       "to": "tb-flip",
+       "q": "Forgot how to flip Q = … into p = … (or back)?"
+      }
      ]
     },
     {
@@ -1997,10 +2087,6 @@
     {
      "label": "Elasticity in a normal market",
      "to": "sd-elast"
-    },
-    {
-     "label": "Tool: Flip Q ↔ p",
-     "to": "tb-flip"
     }
    ],
    "fig": null,
@@ -2028,6 +2114,12 @@
       "Q_D(p) and Q_S(p)   (or P_D(Q) and P_S(Q))",
       "write demand as p = a − b·Q and supply as p = e + f·Q",
       "or direct: Q_D = c − d·p and Q_S = g + h·p"
+     ],
+     "tools": [
+      {
+       "to": "tb-flip",
+       "q": "Forgot how to flip Q = … into p = … (or back)?"
+      }
      ]
     },
     {
@@ -2036,6 +2128,12 @@
       "Q_D(p) = Q_S(p) → p*",
       "inverse:  a − b·Q = e + f·Q  →  (b + f)·Q = a − e  →  Q* = (a − e)/(b + f) ,  p* = a − b·Q*",
       "direct:  c − d·p = g + h·p  →  (d + h)·p = c − g  →  p* = (c − g)/(d + h) ,  Q* = c − d·p*"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -2094,14 +2192,6 @@
     {
      "label": "Add a tax",
      "to": "sd-tax"
-    },
-    {
-     "label": "Tool: Flip Q ↔ p",
-     "to": "tb-flip"
-    },
-    {
-     "label": "Tool: Solving equations",
-     "to": "tb-solve"
     }
    ],
    "fig": "l2-equilibrium.png",
@@ -2128,6 +2218,12 @@
      "t": "Write the curve as Q = … and read ΔQ/ΔP (the number in front of P).",
      "m": [
       "p = 200 − 2Q → Q = 100 − ½p → ΔQ/ΔP = −½"
+     ],
+     "tools": [
+      {
+       "to": "tb-flip",
+       "q": "Forgot how to flip Q = … into p = … (or back)?"
+      }
      ]
     },
     {
@@ -2201,14 +2297,6 @@
     {
      "label": "Which market is more inelastic?",
      "to": "mono-elast"
-    },
-    {
-     "label": "Tool: Flip Q ↔ p",
-     "to": "tb-flip"
-    },
-    {
-     "label": "Tool: % changes",
-     "to": "tb-percent"
     }
    ],
    "fig": null,
@@ -2248,6 +2336,16 @@
       "p_s → p_b = p_s + t → Q = Q_S(p_s)",
       "inverse:  (a − b·Q) − t = e + f·Q  →  Q = (a − e − t)/(b + f) ,  p_b = a − b·Q ,  p_s = p_b − t",
       "direct:  c − d·(p_s + t) = g + h·p_s  →  (d + h)·p_s = c − g − d·t  →  p_s = (c − g − d·t)/(d + h)"
+     ],
+     "tools": [
+      {
+       "to": "tb-flip",
+       "q": "Forgot how to flip Q = … into p = … (or back)?"
+      },
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -2340,10 +2438,6 @@
     {
      "label": "Who pays the tax?",
      "to": "sd-incidence"
-    },
-    {
-     "label": "Tool: Solving equations",
-     "to": "tb-solve"
     }
    ],
    "fig": "l3-tax-equivalence.png",
@@ -2377,6 +2471,16 @@
       "inverse curves: demand(Q) = supply(Q) − s",
       "a − b·Q = (e + f·Q) − s  →  (b + f)·Q = a − e + s  →  Q = (a − e + s)/(b + f)",
       "p_b = a − b·Q ,  p_s = p_b + s"
+     ],
+     "tools": [
+      {
+       "to": "tb-flip",
+       "q": "Forgot how to flip Q = … into p = … (or back)?"
+      },
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -2451,6 +2555,12 @@
      "m": [
       "CS = ½·(top − p_b)·Q",
       "CS lost = CS_before − CS_after"
+     ],
+     "tools": [
+      {
+       "to": "tb-areas",
+       "q": "Forgot how to find the area (triangle / rectangle)?"
+      }
      ]
     },
     {
@@ -2538,12 +2648,7 @@
      "ans": "CS −43.2, PS −64.8, revenue 96, DWL 12"
     }
    ],
-   "next": [
-    {
-     "label": "Tool: Areas",
-     "to": "tb-areas"
-    }
-   ],
+   "next": [],
    "fig": "l8-deadweight.png",
    "figCaption": null,
    "write": "**Find the consumer surplus lost and the deadweight loss from the tax τ = 8.**\n\n1. Top of demand (price where Q = 0): 40.\n2. CS before the tax: CS = ½·(40 − 22)·9 = 81.\n3. CS after the tax, using the price buyers pay: CS = ½·(40 − 26)·7 = 49.\n4. CS lost = CS before − CS after = 81 − 49 = 32.\n5. DWL = ½·t·(Q before − Q after) = ½·8·(9 − 7) = 8.\n\n**Answer:** Consumers lose 32 of surplus and the DWL is 8. If consumers were more elastic ⟨= quantity reacts a lot to price⟩, Q would fall more and the DWL would be bigger.",
@@ -2662,6 +2767,12 @@
      "m": [
       "MR(Q) = MC(Q) → Q_monopoly",
       "a − 2b·Q = MC(Q)  →  Q_monopoly  (see the monopoly page)"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     }
    ],
@@ -3171,6 +3282,12 @@
       "② q's to the left, numbers to the right:  qa − qb − qc + qd = d − b",
       "③ take q out:  q·(a − b − c + d) = d − b",
       "④ divide:  q = (d − b) / (a − b − c + d)"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -3294,10 +3411,6 @@
     {
      "label": "Best response to a given mix",
      "to": "g-br"
-    },
-    {
-     "label": "Tool: Solving equations",
-     "to": "tb-solve"
     }
    ],
    "fig": "g-mixed.png",
@@ -3767,7 +3880,13 @@
     },
     {
      "t": "Direct demand (Q = …) when you need inverse? Flip it.",
-     "m": []
+     "m": [],
+     "tools": [
+      {
+       "to": "tb-flip",
+       "q": "Forgot how to flip Q = … into p = … (or back)?"
+      }
+     ]
     },
     {
      "t": "Still stuck: draw the graph. Label curves and the point they ask about.",
@@ -3812,6 +3931,12 @@
      "t": "Income rises → x* rises → normal good ⟨= you buy more when richer⟩.",
      "m": [
       "∂x*/∂M > 0 → normal good"
+     ],
+     "tools": [
+      {
+       "to": "tb-deriv",
+       "q": "Forgot how to take a derivative?"
+      }
      ]
     },
     {
@@ -3824,6 +3949,12 @@
      "t": "Build the demand curve: solve the optimum at several prices and plot the (q, p) pairs.",
      "m": [
       "(p_1, q_1*) , (p_2, q_2*) , …"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     }
    ],
@@ -3891,6 +4022,12 @@
       "p_x·x + p_y·y = M → p_x, p_y",
       "p_y = p_x / MRS  →  p_x·x + (p_x / MRS)·y = M",
       "p_x·(x + y / MRS) = M  →  p_x = M / (x + y / MRS) ,  p_y = p_x / MRS"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     }
    ],
@@ -4046,6 +4183,12 @@
      "t": "Write each as **Q = …** (direct). You add quantities, not prices.",
      "m": [
       "p = 30 − 2q → q = 15 − p/2"
+     ],
+     "tools": [
+      {
+       "to": "tb-flip",
+       "q": "Forgot how to flip Q = … into p = … (or back)?"
+      }
      ]
     },
     {
@@ -4146,10 +4289,6 @@
     {
      "label": "Monopoly with one price for both",
      "to": "mono-uniform"
-    },
-    {
-     "label": "Tool: Flip Q ↔ p",
-     "to": "tb-flip"
     }
    ],
    "fig": null,
@@ -4322,6 +4461,12 @@
      "m": [
       "p̄ < P* → Q = Q_S(p̄) ;  shortage = Q_D(p̄) − Q_S(p̄)",
       "inverse supply p = e + f·Q:  p̄ = e + f·Q  →  Q = (p̄ − e)/f"
+     ],
+     "tools": [
+      {
+       "to": "tb-flip",
+       "q": "Forgot how to flip Q = … into p = … (or back)?"
+      }
      ]
     },
     {
@@ -4334,6 +4479,12 @@
      "t": "CS and PS: areas up to the **new** Q. DWL = triangle between new Q and old Q*.",
      "m": [
       "DWL = ½·(P_D(Q) − P_S(Q))·(Q* − Q)"
+     ],
+     "tools": [
+      {
+       "to": "tb-areas",
+       "q": "Forgot how to find the area (triangle / rectangle)?"
+      }
      ]
     },
     {
@@ -4443,6 +4594,12 @@
      "t": "Flip back to p = … for the part where both buy.",
      "m": [
       "P(Q) = inverse of Q(P)"
+     ],
+     "tools": [
+      {
+       "to": "tb-flip",
+       "q": "Forgot how to flip Q = … into p = … (or back)?"
+      }
      ]
     },
     {
@@ -4450,6 +4607,12 @@
      "m": [
       "MR(Q) = MC → Q* → P* = P(Q*)",
       "P = A − B·Q:  A − 2B·Q = c  →  Q* = (A − c)/(2B) ,  P* = A − B·Q*"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -4516,10 +4679,6 @@
     {
      "label": "With price discrimination",
      "to": "mono-pd"
-    },
-    {
-     "label": "Tool: Flip Q ↔ p",
-     "to": "tb-flip"
     }
    ],
    "fig": null,
@@ -4615,6 +4774,12 @@
      "m": [
       "MR(Q) = MC(Q) → Q*, P*, MC(Q*)",
       "linear demand, MC = c + d·Q:  Q* = (a − c)/(2b + d) ,  P* = a − b·Q*"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -4677,6 +4842,12 @@
      "t": "MC = derivative of TC.",
      "m": [
       "MC = dTC/dq"
+     ],
+     "tools": [
+      {
+       "to": "tb-deriv",
+       "q": "Forgot how to take a derivative?"
+      }
      ]
     },
     {
@@ -4749,6 +4920,12 @@
      "t": "**MP**: derivative of Q w.r.t. L (MP_L) or K (MP_K).",
      "m": [
       "MP_L = ∂Q/∂L ,  MP_K = ∂Q/∂K"
+     ],
+     "tools": [
+      {
+       "to": "tb-deriv",
+       "q": "Forgot how to take a derivative?"
+      }
      ]
     },
     {
@@ -5015,6 +5192,16 @@
      "t": "**Full method** (if they ask for best-response / reaction functions): write firm 1's profit, take the derivative w.r.t. q_1, solve for q_1(q_2); do the same for firm 2; solve the two together.",
      "m": [
       "π_1 = (a − b(q_1 + q_2))·q_1 − c·q_1 → ∂π_1/∂q_1 = 0 → q_1(q_2)"
+     ],
+     "tools": [
+      {
+       "to": "tb-deriv",
+       "q": "Forgot how to take a derivative?"
+      },
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     }
    ],
@@ -5330,6 +5517,12 @@
      "t": "CE: solve U(CE) = EU.",
      "m": [
       "√: CE = EU²   ·   Y²: CE = √EU"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -5430,6 +5623,12 @@
      "m": [
       "U(W − X) = EU → X_max",
       "U = √W:  √(W − X) = EU  →  W − X = EU²  →  X_max = W − EU²"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -6172,6 +6371,12 @@
      "m": [
       "x_old, y_old, U_old = U(x_old, y_old)",
       "Cobb-Douglas: x_old = [a/(a+b)]·M / p_x ,  y_old = [b/(a+b)]·M / p_y"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -6288,6 +6493,12 @@
      "t": "Income ↑ and quantity ↑ → **normal**. Income ↑ and quantity ↓ → **inferior**.",
      "m": [
       "ε_I = %ΔQ / %ΔI :  > 0 normal · < 0 inferior · > 1 luxury"
+     ],
+     "tools": [
+      {
+       "to": "tb-percent",
+       "q": "Forgot how to compute a % change?"
+      }
      ]
     },
     {
@@ -6364,6 +6575,12 @@
      "t": "Solve like any bundle. Cobb-Douglas ⟨= U = x^a·y^b type utility⟩ shortcut works with **full income** w·T + V.",
      "m": [
       "N* = [b/(a+b)]·(w·T + V) / w ,  H* = T − N*"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -6439,6 +6656,16 @@
      "m": [
       "y = (M − p_x·x) / p_y",
       "dU/dx = 0 → x*"
+     ],
+     "tools": [
+      {
+       "to": "tb-deriv",
+       "q": "Forgot how to take a derivative?"
+      },
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -6459,6 +6686,12 @@
      "t": "Divide the first two → MRS = p_x/p_y. Put into the budget → x*, y*.",
      "m": [
       "MU_x / MU_y = p_x / p_y"
+     ],
+     "tools": [
+      {
+       "to": "tb-powers",
+       "q": "Forgot the rules for powers?"
+      }
      ]
     },
     {
@@ -6598,6 +6831,12 @@
      "m": [
       "Q_D(p) = Q_S(p) → p_new, Q_new",
       "same algebra as equilibrium:  c' − d·p = g + h·p  →  p_new = (c' − g)/(d + h)"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -6662,6 +6901,12 @@
      "m": [
       "ε_cross = %ΔQ_A / %Δp_B",
       "ε_I = %ΔQ / %ΔI"
+     ],
+     "tools": [
+      {
+       "to": "tb-percent",
+       "q": "Forgot how to compute a % change?"
+      }
      ]
     },
     {
@@ -6823,6 +7068,12 @@
      "t": "DWL = triangle between Q̄ and Q*.",
      "m": [
       "DWL = ½·(p_b − p_s)·(Q* − Q̄)"
+     ],
+     "tools": [
+      {
+       "to": "tb-areas",
+       "q": "Forgot how to find the area (triangle / rectangle)?"
+      }
      ]
     }
    ],
@@ -6888,6 +7139,12 @@
      "t": "MP_L = derivative w.r.t. L.",
      "m": [
       "MP_L = ∂Q/∂L"
+     ],
+     "tools": [
+      {
+       "to": "tb-deriv",
+       "q": "Forgot how to take a derivative?"
+      }
      ]
     },
     {
@@ -7087,6 +7344,12 @@
      "t": "CS = 0. All surplus is the firm's.",
      "m": [
       "PS = ½·(top − MC)·Q_PD   (flat MC)"
+     ],
+     "tools": [
+      {
+       "to": "tb-areas",
+       "q": "Forgot how to find the area (triangle / rectangle)?"
+      }
      ]
     },
     {
@@ -7173,6 +7436,12 @@
      "t": "Fee = each buyer's whole CS ⟨= consumer surplus⟩ at that price.",
      "m": [
       "fee = ½·(top − MC)·q"
+     ],
+     "tools": [
+      {
+       "to": "tb-areas",
+       "q": "Forgot how to find the area (triangle / rectangle)?"
+      }
      ]
     },
     {
@@ -7369,6 +7638,12 @@
       "P_D(Q) = AC(Q) = c + F/Q → take the larger Q",
       "a − b·Q = c + F/Q  →  ×Q:  a·Q − b·Q² = c·Q + F",
       "b·Q² − (a − c)·Q + F = 0  →  Q = [(a − c) + √((a − c)² − 4b·F)] / (2b)"
+     ],
+     "tools": [
+      {
+       "to": "tb-quad",
+       "q": "Forgot how to solve q² = … or a quadratic?"
+      }
      ]
     },
     {
@@ -7404,12 +7679,7 @@
      "ans": "Unregulated (45, 55) · P = MC loses 500 · P = AC gives Q ≈ 84, p ≈ 16"
     }
    ],
-   "next": [
-    {
-     "label": "Tool: Squares & quadratics",
-     "to": "tb-quad"
-    }
-   ],
+   "next": [],
    "fig": null,
    "figCaption": null,
    "write": "**Find Q, P and profit with no rule, with P = MC and with P = AC, and show it is a natural monopoly.**\n\n1. No rule, MR = MC: 100 − 2Q = 10 → Q = 45, p = 55, π = 2475 − 450 − 500 = 1525.\n2. P = MC: 100 − Q = 10 → Q = 90, p = 10, π = −500 (the firm loses its fixed cost).\n3. P = AC: 100 − Q = 10 + 500/Q → Q² − 90Q + 500 = 0. Take the larger Q: Q ≈ 84.05, p ≈ 15.95, π = 0.\n4. Natural monopoly: C(90) = 500 + 900 = 1400 < 2·C(45) = 2·(500 + 450) = 1900. One firm is cheaper than two.\n\n**Answer:** Unregulated: Q = 45, p = 55. P = MC loses 500. P = AC gives Q ≈ 84, p ≈ 16 and zero profit.",
@@ -7899,6 +8169,12 @@
      "t": "Write the budget and solve for the good on the vertical axis.",
      "m": [
       "p_1·q_1 + p_2·q_2 = Y  →  q_2 = Y/p_2 − (p_1/p_2)·q_1"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -7976,6 +8252,12 @@
      "m": [
       "U(q_1, q_2) = Ū → q_2 = f(q_1)",
       "example:  √(q_1·q_2) = Ū  →  q_1·q_2 = Ū²  →  q_2 = Ū² / q_1"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -7988,6 +8270,12 @@
      "t": "Curvature: positive second derivative → convex (bowed in).",
      "m": [
       "d²q_2/dq_1² > 0 convex · = 0 straight · < 0 concave"
+     ],
+     "tools": [
+      {
+       "to": "tb-deriv",
+       "q": "Forgot how to take a derivative?"
+      }
      ]
     },
     {
@@ -8169,6 +8457,12 @@
      "t": "% change in Q, using the **starting** values.",
      "m": [
       "%ΔQ = (Q_new − Q_old) / Q_old"
+     ],
+     "tools": [
+      {
+       "to": "tb-percent",
+       "q": "Forgot how to compute a % change?"
+      }
      ]
     },
     {
@@ -8206,12 +8500,7 @@
      "ans": "Same slope, different elasticity: −0.02 and −0.25"
     }
    ],
-   "next": [
-    {
-     "label": "Tool: % changes",
-     "to": "tb-percent"
-    }
-   ],
+   "next": [],
    "fig": null,
    "figCaption": null,
    "write": "**Find the elasticity ⟨= % change in quantity when price changes 1%⟩ for the price changes 1 → 2 and 10 → 14 (q = 100 − 2p).**\n\n1. Use ε = (ΔQ/ΔP)·(P_old/Q_old), with the starting values.\n2. Price 1 → 2: Q goes from 98 to 96.\n3. ε = (−2/1)·(1/98) ≈ −0.02.\n4. Price 10 → 14: Q goes from 80 to 72.\n5. ε = (−8/4)·(10/80) = −0.25.\n\n**Answer:** ε ≈ −0.02 and ε = −0.25. The slope is the same, but elasticity is different, because P/Q changes along the line.",
@@ -8242,6 +8531,16 @@
      "m": [
       "Q_D(p_b) = Q_S((1 − α)·p_b)",
       "direct:  c − d·p_b = g + h·(1 − α)·p_b  →  p_b = (c − g) / (d + h·(1 − α))"
+     ],
+     "tools": [
+      {
+       "to": "tb-flip",
+       "q": "Forgot how to flip Q = … into p = … (or back)?"
+      },
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -8302,12 +8601,24 @@
      "m": [
       "P_D(Q) = P_S(Q) → P*, Q*",
       "a − b·Q = e + f·Q  →  Q* = (a − e)/(b + f) ,  P* = a − b·Q*"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
      "t": "CS = triangle under demand, above P*.",
      "m": [
       "CS = ½·(P_D(0) − P*)·Q*"
+     ],
+     "tools": [
+      {
+       "to": "tb-areas",
+       "q": "Forgot how to find the area (triangle / rectangle)?"
+      }
      ]
     },
     {
@@ -8370,12 +8681,7 @@
      "ans": "CS = 3, PS = 6"
     }
    ],
-   "next": [
-    {
-     "label": "Tool: Areas",
-     "to": "tb-areas"
-    }
-   ],
+   "next": [],
    "fig": "l8-surplus.png",
    "figCaption": null,
    "write": "**Find CS, PS and total welfare in the free market.**\n\n1. Equilibrium: 20 − Q = 10 + 3Q, so Q* = 2.5 and P* = 17.5.\n2. CS = ½·(top of demand ⟨= price where nobody buys (Q = 0)⟩ − P*)·Q* = ½·(20 − 17.5)·2.5 = 3.125.\n3. PS = ½·(P* − start of supply)·Q* = ½·(17.5 − 10)·2.5 = 9.375.\n4. Total welfare: W = CS + PS = 3.125 + 9.375 = 12.5.\n\n**Answer:** CS = 3.125, PS = 9.375, W = 12.5.",
@@ -8406,6 +8712,12 @@
      "m": [
       "Q_D(p) = n_new·q(p)",
       "if each firm supplies q = k·p:  c − d·p = n·k·p  →  p = c / (d + n·k) ,  Q = c − d·p"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -8479,6 +8791,12 @@
      "t": "Cost.",
      "m": [
       "C(q) = w·L(q) + r·K(q) ,  MC = C′(q) ,  AC = C/q"
+     ],
+     "tools": [
+      {
+       "to": "tb-deriv",
+       "q": "Forgot how to take a derivative?"
+      }
      ]
     },
     {
@@ -8540,12 +8858,7 @@
      "ans": "L = 4, K = 16, cost 32"
     }
    ],
-   "next": [
-    {
-     "label": "Tool: Powers & roots",
-     "to": "tb-powers"
-    }
-   ],
+   "next": [],
    "fig": null,
    "figCaption": null,
    "write": "**Find the cost function C(q), MC and AC (w = 4, r = 1).**\n\n1. Cheapest mix: MP_L/MP_K = w/r, so K/L = 4 and K = 4L.\n2. Put K = 4L into the production function: (4L²)^{0.25} = q.\n3. Solve: L = q²/2 and K = 2q².\n4. Cost: C = w·L + r·K = 4·q²/2 + 2q² = 4q².\n5. MC = C′(q) = 8q and AC = C/q = 4q.\n\n**Answer:** C(q) = 4q², MC = 8q, AC = 4q. AC rises with q, so there are decreasing returns to scale ⟨= what happens to output when all inputs double⟩.",
@@ -8642,6 +8955,12 @@
      "t": "Profit (or loss) as a rectangle.",
      "m": [
       "π = (p − AC)·q"
+     ],
+     "tools": [
+      {
+       "to": "tb-areas",
+       "q": "Forgot how to find the area (triangle / rectangle)?"
+      }
      ]
     },
     {
@@ -8710,6 +9029,12 @@
      "t": "PS = revenue − variable cost (area above MC, below p).",
      "m": [
       "PS = p·q − VC(q)"
+     ],
+     "tools": [
+      {
+       "to": "tb-areas",
+       "q": "Forgot how to find the area (triangle / rectangle)?"
+      }
      ]
     },
     {
@@ -8845,6 +9170,12 @@
      "m": [
       "p = MC / (1 + 1/ε)",
       "p·(1 + 1/ε) = MC  →  p = MC / (1 + 1/ε) = MC·ε / (ε + 1)"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -9592,18 +9923,36 @@
      "t": "Marginal utilities: take the derivative of U for each good.",
      "m": [
       "MU_x = ∂U/∂x ,  MU_y = ∂U/∂y"
+     ],
+     "tools": [
+      {
+       "to": "tb-deriv",
+       "q": "Forgot how to take a derivative?"
+      }
      ]
     },
     {
      "t": "MRS: divide them and cancel.",
      "m": [
       "MRS = MU_x / MU_y = (a·y) / (b·x)"
+     ],
+     "tools": [
+      {
+       "to": "tb-powers",
+       "q": "Forgot the rules for powers?"
+      }
      ]
     },
     {
      "t": "Tangency: at the optimum the MRS equals the price ratio. Solve for y in terms of x.",
      "m": [
       "MRS = p_x / p_y  →  y = (b/a)·(p_x/p_y)·x"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
      ]
     },
     {
@@ -9681,14 +10030,6 @@
     {
      "label": "Lagrangian",
      "to": "cc-lagrange"
-    },
-    {
-     "label": "Tool: Powers & roots",
-     "to": "tb-powers"
-    },
-    {
-     "label": "Tool: Solving equations",
-     "to": "tb-solve"
     }
    ],
    "fig": null,
@@ -9741,6 +10082,12 @@
      "t": "Write demand as p = P(Q) (flip it if it's Q = …).",
      "m": [
       "p = P(Q)"
+     ],
+     "tools": [
+      {
+       "to": "tb-flip",
+       "q": "Forgot how to flip Q = … into p = … (or back)?"
+      }
      ]
     },
     {
@@ -9753,6 +10100,12 @@
      "t": "MR = derivative of TR. MC = derivative of TC ⟨= total cost⟩.",
      "m": [
       "MR = dTR/dQ ,  MC = dTC/dQ"
+     ],
+     "tools": [
+      {
+       "to": "tb-deriv",
+       "q": "Forgot how to take a derivative?"
+      }
      ]
     },
     {
@@ -9804,14 +10157,6 @@
     {
      "label": "The shortcut instead",
      "to": "mono-basic"
-    },
-    {
-     "label": "Tool: Flip Q ↔ p",
-     "to": "tb-flip"
-    },
-    {
-     "label": "Tool: Derivatives",
-     "to": "tb-deriv"
     }
    ],
    "fig": null,

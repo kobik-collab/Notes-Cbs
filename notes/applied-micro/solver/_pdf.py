@@ -98,7 +98,8 @@ def page(i):
         if n.get('figBefore') and os.path.exists(os.path.join(HERE, 'fig', n['figBefore'])):
             h.append(f'<figure><img src="file://{os.path.join(HERE, "fig", n["figBefore"])}">' + (f'<figcaption>{m(n.get("figBeforeCaption"))}</figcaption>' if n.get('figBeforeCaption') else '') + '</figure>')
         if n.get('steps'):
-            st = ''.join(f'<li><div class="st">{m(s["t"])}</div>' + (('<div class="mt">' + ''.join(f'<div>{m(l)}</div>' for l in s['m']) + '</div>') if s.get('m') else '') + '</li>' for s in n['steps'])
+            st = ''.join(f'<li><div class="st">{m(s["t"])}</div>' + (('<div class="mt">' + ''.join(f'<div>{m(l)}</div>' for l in s['m']) + '</div>') if s.get('m') else '')
+                         + ''.join(f'<a class="forgot" href="#{t["to"]}">↪ {m(t["q"])} <b>Click here</b></a>' for t in s.get('tools', [])) + '</li>' for s in n['steps'])
             h.append(f'<div class="box steps"><div class="bl">Steps</div><ol>{st}</ol></div>')
         if n.get('write'):
             h.append(f'<div class="box write"><div class="bl">✍️ Answer you can write</div>{block(n["write"])}</div>')
@@ -181,6 +182,7 @@ em { color:#5b6572; }
 .freq { font-size: 11.5pt; color:#5b6572; margin: -6px 0 12px; } .stars { color:#e0a800; letter-spacing: 1px; font-size: 13pt; } .stars.s0 { color:#c9d3df; }
 .opt .top { display:flex; justify-content:space-between; align-items:baseline; gap: 12px; } .opt .stars { flex: 0 0 auto; font-size: 13pt; }
 .note { color:#b4541a; font-weight: 600; font-size: 11.5pt; margin: -6px 0 12px; } .opt .note { margin: 2px 0 0; font-size: 11pt; }
+.forgot { display:block; font-size: 10.5pt; color:#2c6aa8; margin-top: 4px; } .forgot b { text-decoration: underline; }
 sup, sub { font-size: .7em; } code { font-size: .9em; }
 '''
 doc = f'<!doctype html><html><head><meta charset="utf-8"><title>Applied Micro — Exam Question Solver</title><style>{css}</style></head><body>{"".join(page(i) for i in order)}{"".join(idx)}</body></html>'

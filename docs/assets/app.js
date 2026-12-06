@@ -430,6 +430,7 @@ async function renderSolver(subject, ids) {
         <div class="sv-step-body">
           <div class="sv-step-t">${M(s.t)}</div>
           ${(s.m || []).length ? `<div class="sv-math">${s.m.map((l) => `<div>${M(l)}</div>`).join('')}</div>` : ''}
+          ${(s.tools || []).map((t) => `<a class="sv-forgot" href="${linkTo(t.to)}">↪ ${M(t.q)} <b>Click here</b></a>`).join('')}
         </div>
       </li>`).join('');
     const ex = (node.examples || (node.example ? [node.example] : [])).map((e) => `

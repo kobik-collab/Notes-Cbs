@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:34:26.567Z",
+  "generatedAt": "2026-12-06T13:36:19.483Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -162,7 +162,7 @@
           "slug": "exam-question-solver",
           "title": "Exam Question Solver (PDF)",
           "pdf": "pdfs/applied-micro/exam-question-solver.pdf",
-          "sizeKB": 8772
+          "sizeKB": 8826
         }
       }
     },
