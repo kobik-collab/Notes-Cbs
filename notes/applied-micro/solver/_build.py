@@ -2767,6 +2767,94 @@ SOLVE = {
 for (rid, i), lines in SOLVE.items():
     N[rid]["steps"][i]["m"] = [x for x in N[rid]["steps"][i]["m"] if not any(l.startswith(x) for l in lines)] + lines
 
+
+# ============================================================ BASIC TOOLS (algebra used everywhere)
+def tool(id, title, short, spot, steps, examples, traps=()):
+    recipe(id, "Basic tools", title, short=short, spot=spot, goal="The algebra move, done right.", steps=steps, examples=examples, traps=traps)
+tool("tb-flip", "Flip demand or supply: Q = … ↔ p = …", "Flip Q ↔ p",
+ ["The question gives Q = … but you need p = … (or the other way round)", "Monopoly needs p = … ; adding demands needs Q = …"],
+ [("**Q = … → p = …** (direct → inverse): move the number to the other side, then divide by the number in front of p.", "Q = c − d·p  →  d·p = c − Q  →  p = c/d − (1/d)·Q"),
+  ("**p = … → Q = …** (inverse → direct): same moves, the other way.", "p = a − b·Q  →  b·Q = a − p  →  Q = a/b − (1/b)·p"),
+  ("Supply works the same (the sign in front of Q / p stays **+**).", "Q = g + h·p  →  p = −g/h + (1/h)·Q"),
+  ("Check: put one point (p, Q) into both versions — they must agree.")],
+ [("Regular 2025/26 · Q2", "Demand Q = 20 − ½P and supply Q = ½P − 2. Write both as P = ….",
+   [L("Q = c − d·p → p = c/d − (1/d)·Q", "Q = 20 − ½P → ½P = 20 − Q → P = 40 − 2Q"),
+    L("Q = g + h·p → p = −g/h + (1/h)·Q", "Q = ½P − 2 → ½P = Q + 2 → P = 4 + 2Q"),
+    L("check at Q = 9", "40 − 18 = 22 and 4 + 18 = 22 ✓")], "Demand P = 40 − 2Q, supply P = 4 + 2Q"),
+  ("Retake 2023/24 · Q2", "q = 26 − p (monopoly needs p = …).",
+   [L("Q = c − d·p → p = c/d − (1/d)·Q", "q = 26 − p → p = 26 − q")], "p = 26 − q")],
+ traps=["Dividing by ½ is multiplying by 2.", "Don't flip the slope's sign: Q = 20 − ½P gives P = 40 **− 2**Q."])
+tool("tb-deriv", "Derivatives you need (MR, MC, MU, MP)", "Derivatives",
+ ["MC from TC, MR from TR, MU from U, MP from Q = f(L, K), dAC/dq = 0"],
+ [("**Power rule**: bring the power down, lower it by 1.", "d/dx (k·x^{n}) = k·n·x^{n−1}"),
+  ("A number alone (fixed cost) → 0. A sum → take each part.", "d/dq (q² + 4q + 16) = 2q + 4"),
+  ("Roots and fractions are powers too.", "√x = x^{1/2} → ½·x^{−1/2}   ·   16/q = 16·q^{−1} → −16/q²"),
+  ("**Partial derivative** (∂): treat the other letter like a number.", "∂/∂x (x^{0.5}·y^{0.5}) = 0.5·x^{−0.5}·y^{0.5}"),
+  ("Logs.", "d/dx (a·ln x) = a/x")],
+ [("Retake 2025/26 · Q2", "TC = q² + 4q + 16. Find MC and the q where AC is lowest.",
+   [L("MC = dTC/dq", "MC = 2q + 4"), L("AC = TC/q", "AC = q + 4 + 16/q"),
+    L("dAC/dq = 0", "1 − 16/q² = 0 → q² = 16 → q = 4")], "MC = 2q + 4, lowest AC at q = 4")])
+tool("tb-solve", "Solving equations (one or two unknowns)", "Solving equations",
+ ["\"set equal and solve\" — demand = supply, MR = MC, MRS = price ratio + budget"],
+ [("**One unknown**: letters to one side, numbers to the other, divide.", "a − b·x = c + d·x  →  a − c = (b + d)·x  →  x = (a − c)/(b + d)"),
+  ("**Fractions**: multiply both sides by the bottom number first.", "½P = 11  →  P = 22"),
+  ("**Two unknowns**: write one in terms of the other, put it into the second equation.", "y = 2x and x + 2y = 100  →  x + 4x = 100  →  x = 20, y = 40"),
+  ("Check: put the answer back into **both** original equations.")],
+ [("Regular 2025/26 · Q2 A", "20 − ½P = ½P − 2.",
+   [L("letters left, numbers right", "20 + 2 = ½P + ½P"), L("collect", "22 = P"), L("check", "20 − 11 = 9 and 11 − 2 = 9 ✓")], "P = 22, Q = 9")])
+tool("tb-quad", "Squares and quadratic equations", "Squares & quadratics",
+ ["q = 16/q, q² = F/f (min AC)", "an equation with Q² and Q (natural monopoly, AC pricing)"],
+ [("**x² = number**: take the square root. In economics keep the **positive** one.", "q² = 16  →  q = 4"),
+  ("**x = k/x**: multiply by x first.", "q = 16/q  →  q² = 16  →  q = 4"),
+  ("**a·x² + b·x + c = 0**: use the formula.", "x = [−b ± √(b² − 4ac)] / (2a)"),
+  ("Two answers? Pick the one that makes sense (positive, inside the range, usually the larger Q).")],
+ [("Natural monopoly (practice)", "Q² − 90Q + 500 = 0.",
+   [L("x = [−b ± √(b² − 4ac)]/(2a)", "Q = [90 ± √(8100 − 2000)] / 2 = [90 ± 78.10] / 2"),
+    L("two answers", "Q ≈ 84.05 or Q ≈ 5.95 → AC pricing uses the larger: 84.05")], "Q ≈ 84.05")])
+tool("tb-areas", "Areas for surplus (CS, PS, DWL)", "Areas",
+ ["consumer surplus, producer surplus, deadweight loss, tax revenue"],
+ [("**Triangle** = ½ × base × height. (CS, DWL, PS with a straight supply from the origin.)", "A = ½·b·h"),
+  ("**Rectangle** = base × height. (Tax revenue, PS with flat MC, quota rent.)", "A = b·h"),
+  ("**Trapezoid** = big rectangle minus the triangle you don't want. (PS with rising MC.)", "A = p·Q − ½·Q·(MC(Q) − MC(0))"),
+  ("Base is always a **quantity**, height a **price** gap. Draw it first.")],
+ [("Lecture 10 (slide 16)", "p = 24 − Q, MC = 2Q, monopoly Q = 6, p = 18. CS and PS?",
+   [L("CS = ½·(top − p)·Q", "½·(24 − 18)·6 = 18"), L("PS = p·Q − ½·Q·MC(Q)", "18·6 − ½·6·12 = 108 − 36 = 72")], "CS = 18, PS = 72")])
+tool("tb-percent", "% changes, shares and elasticity numbers", "% changes",
+ ["\"by how many %\", \"what share\", elasticity from two points"],
+ [("% change: new minus old, divided by **old**.", "%Δ = (new − old) / old × 100%"),
+  ("Elasticity from %: divide the two % changes.", "ε = %ΔQ / %ΔP   ·   %ΔQ = ε × %ΔP"),
+  ("Share of a total.", "share = part / total"),
+  ("Round at the **end**, not in between.")],
+ [("Lecture 3 (whiteboard)", "Price 1 → 2, quantity 98 → 96.",
+   [L("%ΔQ = (new − old)/old", "(96 − 98)/98 ≈ −2.04%"), L("%ΔP", "(2 − 1)/1 = +100%"),
+    L("ε = %ΔQ / %ΔP", "−2.04% / 100% ≈ −0.02")], "ε ≈ −0.02")])
+tool("tb-powers", "Rules for powers and roots", "Powers & roots",
+ ["Cobb-Douglas, MRS, production functions: x^{0.25}, x^{−0.5}, (4L²)^{0.25}"],
+ [("Multiply → **add** the powers. Divide → **subtract**.", "x^{a}·x^{b} = x^{a+b}   ·   x^{a} / x^{b} = x^{a−b}"),
+  ("Power of a power → **multiply**.", "(x^{a})^{b} = x^{a·b}"),
+  ("Negative power = 1 over it. Half = square root.", "x^{−a} = 1/x^{a}   ·   x^{1/2} = √x"),
+  ("Power of a product → each part.", "(4L²)^{0.25} = 4^{0.25}·L^{0.5} = √2·√L")],
+ [("MRS for Cobb-Douglas", "U = x^{0.75}·y^{0.25}. Simplify MU_x / MU_y.",
+   [L("MU_x / MU_y", "(0.75·x^{−0.25}·y^{0.25}) / (0.25·x^{0.75}·y^{−0.75})"),
+    L("x^{a} / x^{b} = x^{a−b}", "= 3·x^{−0.25−0.75}·y^{0.25+0.75} = 3·x^{−1}·y^{1} = 3y/x")], "MRS = 3y/x")])
+choice("tools", "Basic tools: which algebra move?", short="Basic tools", help="The small maths moves that show up in almost every question.", options=[
+ ("Flip demand or supply (Q = … ↔ p = …)", "Direct → inverse and back, with the sign kept right.", "tb-flip"),
+ ("Derivatives (MR, MC, MU, MP)", "Power rule, partial derivatives, roots, 1/x, ln.", "tb-deriv"),
+ ("Solving equations", "One unknown, fractions, two equations at once.", "tb-solve"),
+ ("Squares and quadratic equations", "q = 16/q, q² = F/f, the quadratic formula.", "tb-quad"),
+ ("Areas for CS, PS, DWL", "Triangle, rectangle, trapezoid — base = quantity, height = price gap.", "tb-areas"),
+ ("% changes and shares", "% change from the old value, elasticity from two points.", "tb-percent"),
+ ("Rules for powers and roots", "Add, subtract, multiply powers; x^{−a}, √x.", "tb-powers"),
+])
+N["start"]["options"].insert(len(N["start"]["options"]) - 1, dict(label="Basic tools (algebra you need everywhere)",
+  cue="Flip Q = … ↔ p = …, derivatives, solving equations, areas of triangles, % changes, powers.", to="tools"))
+for rid, tl in {"sd-eq": ["tb-flip", "tb-solve"], "mono-basic": ["tb-flip", "tb-deriv"], "mono-basic-full": ["tb-flip", "tb-deriv"],
+                "sd-aggregate": ["tb-flip"], "sd-elast": ["tb-flip", "tb-percent"], "sd-twopoint": ["tb-percent"],
+                "pc-costs": ["tb-deriv"], "pc-lr": ["tb-deriv", "tb-quad"], "cc-mu": ["tb-deriv", "tb-powers"], "cc-cd-full": ["tb-powers", "tb-solve"],
+                "sd-welfare": ["tb-areas"], "mono-welfare": ["tb-areas"], "sd-surplus": ["tb-areas"], "mono-natural": ["tb-quad"],
+                "sd-tax": ["tb-solve"], "g-mixed": ["tb-solve"], "pc-costfn": ["tb-powers"], "mono-uniform": ["tb-flip"], "mono-elast": ["tb-flip"]}.items():
+    for t in tl: N[rid]["next"].append(dict(label="Tool: " + N[t]["short"], to=t))
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {
@@ -2784,7 +2872,7 @@ FREQ = {
  "g-pure": (12, 0), "g-ide": (5, 1), "g-mixed": (7, 0), "g-br": (4, 0), "g-change": (2, 0), "g-repeated": (2, 0), "g-classic": (1, 0),
  "d-public": (3, 0), "d-ultimatum": (3, 0), "d-pit": (3, 0), "d-entry": (1, 0), "d-assumptions": (2, 0), "d-elast": (1, 0), "d-proscons": (1, 0),
 }
-NO_STARS = {"d-howto", "edge-plan"} | {k for k, n in N.items() if n.get("tag") == "Definitions"}
+NO_STARS = {"d-howto", "edge-plan"} | {k for k, n in N.items() if n.get("tag") in ("Definitions", "Basic tools")}
 def _stars(r):
     return 5 if r >= 9 else 4 if r >= 6 else 3 if r >= 4 else 2 if r >= 2 else 1 if r >= 1 else 0
 for k, n in N.items():

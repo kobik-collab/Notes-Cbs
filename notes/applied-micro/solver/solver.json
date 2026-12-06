@@ -58,6 +58,11 @@
      "stars": 2
     },
     {
+     "label": "Basic tools (algebra you need everywhere)",
+     "cue": "Flip Q = … ↔ p = …, derivatives, solving equations, areas of triangles, % changes, powers.",
+     "to": "tools"
+    },
+    {
      "label": "Can't find your question?",
      "cue": "A general attack plan: what are you given, what do they want, who decides?",
      "to": "edge-plan"
@@ -650,6 +655,14 @@
     {
      "label": "Cobb-Douglas optimal bundle",
      "to": "cc-cd"
+    },
+    {
+     "label": "Tool: Derivatives",
+     "to": "tb-deriv"
+    },
+    {
+     "label": "Tool: Powers & roots",
+     "to": "tb-powers"
     }
    ],
    "fig": null,
@@ -967,6 +980,10 @@
     {
      "label": "Short run: produce or shut down?",
      "to": "pc-sr"
+    },
+    {
+     "label": "Tool: Derivatives",
+     "to": "tb-deriv"
     }
    ],
    "fig": "l6-cost-curves.png",
@@ -1250,7 +1267,16 @@
      "ans": "p = 70, q = 5, 28 firms"
     }
    ],
-   "next": [],
+   "next": [
+    {
+     "label": "Tool: Derivatives",
+     "to": "tb-deriv"
+    },
+    {
+     "label": "Tool: Squares & quadratics",
+     "to": "tb-quad"
+    }
+   ],
    "fig": "l7-lr-equilibrium.png",
    "figCaption": null,
    "write": "**Find the long-run price, firm size and number of firms.**\n\n1. Short-run profit was −7 < 0, so firms leave the market.\n2. In the long run p = min AC. Set MC = AC: 2q + 4 = q + 4 + 16/q, so q = 16/q and q = 4.\n3. Long-run price = AC at q = 4: p = 4 + 4 + 4 = 12.\n4. Market quantity from demand: Q = 40 − 12 = 28.\n5. Number of firms: n = Q/q = 28/4 = 7.\n6. Check profit: π = 12·4 − (16 + 16 + 16) = 0.\n\n**Answer:** p = 12, q = 4 per firm, 7 firms, profit = 0. Firms left, so the price rose from 10 to 12.",
@@ -1471,6 +1497,14 @@
     {
      "label": "CS, PS, DWL",
      "to": "mono-welfare"
+    },
+    {
+     "label": "Tool: Flip Q ↔ p",
+     "to": "tb-flip"
+    },
+    {
+     "label": "Tool: Derivatives",
+     "to": "tb-deriv"
     }
    ],
    "fig": "l10-monopoly.png",
@@ -1719,7 +1753,12 @@
      "ans": "CS 4, PS 16, DWL ≈ 1.33"
     }
    ],
-   "next": [],
+   "next": [
+    {
+     "label": "Tool: Areas",
+     "to": "tb-areas"
+    }
+   ],
    "fig": "l8-deadweight.png",
    "figCaption": null,
    "write": "**Find CS, PS, government revenue and DWL for Starfly's monopoly.**\n\n1. CS = triangle under demand, above P*: CS = ½·(top − P*)·Q* = ½·(100 − 55)·45 = 1012.5.\n2. PS = rectangle between P* and the flat MC: PS = (P* − MC)·Q* = (55 − 10)·45 = 2025.\n3. Government revenue = 0, because there is no tax.\n4. Competitive Q, where demand = MC: 100 − Q = 10 → Q_c = 90.\n5. DWL = triangle between Q* and Q_c: DWL = ½·(P* − MC)·(Q_c − Q*) = ½·(55 − 10)·(90 − 45) = 1012.5.\n\n**Answer:** CS = 1012.5, PS = 2025, Gov = 0, DWL = 1012.5. The DWL exists because the monopoly sells 45 instead of 90.",
@@ -1958,6 +1997,10 @@
     {
      "label": "Elasticity in a normal market",
      "to": "sd-elast"
+    },
+    {
+     "label": "Tool: Flip Q ↔ p",
+     "to": "tb-flip"
     }
    ],
    "fig": null,
@@ -2051,6 +2094,14 @@
     {
      "label": "Add a tax",
      "to": "sd-tax"
+    },
+    {
+     "label": "Tool: Flip Q ↔ p",
+     "to": "tb-flip"
+    },
+    {
+     "label": "Tool: Solving equations",
+     "to": "tb-solve"
     }
    ],
    "fig": "l2-equilibrium.png",
@@ -2150,6 +2201,14 @@
     {
      "label": "Which market is more inelastic?",
      "to": "mono-elast"
+    },
+    {
+     "label": "Tool: Flip Q ↔ p",
+     "to": "tb-flip"
+    },
+    {
+     "label": "Tool: % changes",
+     "to": "tb-percent"
     }
    ],
    "fig": null,
@@ -2281,6 +2340,10 @@
     {
      "label": "Who pays the tax?",
      "to": "sd-incidence"
+    },
+    {
+     "label": "Tool: Solving equations",
+     "to": "tb-solve"
     }
    ],
    "fig": "l3-tax-equivalence.png",
@@ -2475,7 +2538,12 @@
      "ans": "CS −43.2, PS −64.8, revenue 96, DWL 12"
     }
    ],
-   "next": [],
+   "next": [
+    {
+     "label": "Tool: Areas",
+     "to": "tb-areas"
+    }
+   ],
    "fig": "l8-deadweight.png",
    "figCaption": null,
    "write": "**Find the consumer surplus lost and the deadweight loss from the tax τ = 8.**\n\n1. Top of demand (price where Q = 0): 40.\n2. CS before the tax: CS = ½·(40 − 22)·9 = 81.\n3. CS after the tax, using the price buyers pay: CS = ½·(40 − 26)·7 = 49.\n4. CS lost = CS before − CS after = 81 − 49 = 32.\n5. DWL = ½·t·(Q before − Q after) = ½·8·(9 − 7) = 8.\n\n**Answer:** Consumers lose 32 of surplus and the DWL is 8. If consumers were more elastic ⟨= quantity reacts a lot to price⟩, Q would fall more and the DWL would be bigger.",
@@ -3226,6 +3294,10 @@
     {
      "label": "Best response to a given mix",
      "to": "g-br"
+    },
+    {
+     "label": "Tool: Solving equations",
+     "to": "tb-solve"
     }
    ],
    "fig": "g-mixed.png",
@@ -4074,6 +4146,10 @@
     {
      "label": "Monopoly with one price for both",
      "to": "mono-uniform"
+    },
+    {
+     "label": "Tool: Flip Q ↔ p",
+     "to": "tb-flip"
     }
    ],
    "fig": null,
@@ -4440,6 +4516,10 @@
     {
      "label": "With price discrimination",
      "to": "mono-pd"
+    },
+    {
+     "label": "Tool: Flip Q ↔ p",
+     "to": "tb-flip"
     }
    ],
    "fig": null,
@@ -7324,7 +7404,12 @@
      "ans": "Unregulated (45, 55) · P = MC loses 500 · P = AC gives Q ≈ 84, p ≈ 16"
     }
    ],
-   "next": [],
+   "next": [
+    {
+     "label": "Tool: Squares & quadratics",
+     "to": "tb-quad"
+    }
+   ],
    "fig": null,
    "figCaption": null,
    "write": "**Find Q, P and profit with no rule, with P = MC and with P = AC, and show it is a natural monopoly.**\n\n1. No rule, MR = MC: 100 − 2Q = 10 → Q = 45, p = 55, π = 2475 − 450 − 500 = 1525.\n2. P = MC: 100 − Q = 10 → Q = 90, p = 10, π = −500 (the firm loses its fixed cost).\n3. P = AC: 100 − Q = 10 + 500/Q → Q² − 90Q + 500 = 0. Take the larger Q: Q ≈ 84.05, p ≈ 15.95, π = 0.\n4. Natural monopoly: C(90) = 500 + 900 = 1400 < 2·C(45) = 2·(500 + 450) = 1900. One firm is cheaper than two.\n\n**Answer:** Unregulated: Q = 45, p = 55. P = MC loses 500. P = AC gives Q ≈ 84, p ≈ 16 and zero profit.",
@@ -8121,7 +8206,12 @@
      "ans": "Same slope, different elasticity: −0.02 and −0.25"
     }
    ],
-   "next": [],
+   "next": [
+    {
+     "label": "Tool: % changes",
+     "to": "tb-percent"
+    }
+   ],
    "fig": null,
    "figCaption": null,
    "write": "**Find the elasticity ⟨= % change in quantity when price changes 1%⟩ for the price changes 1 → 2 and 10 → 14 (q = 100 − 2p).**\n\n1. Use ε = (ΔQ/ΔP)·(P_old/Q_old), with the starting values.\n2. Price 1 → 2: Q goes from 98 to 96.\n3. ε = (−2/1)·(1/98) ≈ −0.02.\n4. Price 10 → 14: Q goes from 80 to 72.\n5. ε = (−8/4)·(10/80) = −0.25.\n\n**Answer:** ε ≈ −0.02 and ε = −0.25. The slope is the same, but elasticity is different, because P/Q changes along the line.",
@@ -8280,7 +8370,12 @@
      "ans": "CS = 3, PS = 6"
     }
    ],
-   "next": [],
+   "next": [
+    {
+     "label": "Tool: Areas",
+     "to": "tb-areas"
+    }
+   ],
    "fig": "l8-surplus.png",
    "figCaption": null,
    "write": "**Find CS, PS and total welfare in the free market.**\n\n1. Equilibrium: 20 − Q = 10 + 3Q, so Q* = 2.5 and P* = 17.5.\n2. CS = ½·(top of demand ⟨= price where nobody buys (Q = 0)⟩ − P*)·Q* = ½·(20 − 17.5)·2.5 = 3.125.\n3. PS = ½·(P* − start of supply)·Q* = ½·(17.5 − 10)·2.5 = 9.375.\n4. Total welfare: W = CS + PS = 3.125 + 9.375 = 12.5.\n\n**Answer:** CS = 3.125, PS = 9.375, W = 12.5.",
@@ -8445,7 +8540,12 @@
      "ans": "L = 4, K = 16, cost 32"
     }
    ],
-   "next": [],
+   "next": [
+    {
+     "label": "Tool: Powers & roots",
+     "to": "tb-powers"
+    }
+   ],
    "fig": null,
    "figCaption": null,
    "write": "**Find the cost function C(q), MC and AC (w = 4, r = 1).**\n\n1. Cheapest mix: MP_L/MP_K = w/r, so K/L = 4 and K = 4L.\n2. Put K = 4L into the production function: (4L²)^{0.25} = q.\n3. Solve: L = q²/2 and K = 2q².\n4. Cost: C = w·L + r·K = 4·q²/2 + 2q² = 4q².\n5. MC = C′(q) = 8q and AC = C/q = 4q.\n\n**Answer:** C(q) = 4q², MC = 8q, AC = 4q. AC rises with q, so there are decreasing returns to scale ⟨= what happens to output when all inputs double⟩.",
@@ -9581,6 +9681,14 @@
     {
      "label": "Lagrangian",
      "to": "cc-lagrange"
+    },
+    {
+     "label": "Tool: Powers & roots",
+     "to": "tb-powers"
+    },
+    {
+     "label": "Tool: Solving equations",
+     "to": "tb-solve"
     }
    ],
    "fig": null,
@@ -9696,6 +9804,14 @@
     {
      "label": "The shortcut instead",
      "to": "mono-basic"
+    },
+    {
+     "label": "Tool: Flip Q ↔ p",
+     "to": "tb-flip"
+    },
+    {
+     "label": "Tool: Derivatives",
+     "to": "tb-deriv"
     }
    ],
    "fig": null,
@@ -9724,6 +9840,476 @@
      "cue": "\"Derive MR\", \"write the profit function\", \"second-order condition\", or a curved demand.",
      "to": "mono-basic-full",
      "stars": 4
+    }
+   ]
+  },
+  "tb-flip": {
+   "type": "recipe",
+   "tag": "Basic tools",
+   "title": "Flip demand or supply: Q = … ↔ p = …",
+   "short": "Flip Q ↔ p",
+   "spot": [
+    "The question gives Q = … but you need p = … (or the other way round)",
+    "Monopoly needs p = … ; adding demands needs Q = …"
+   ],
+   "goal": "The algebra move, done right.",
+   "steps": [
+    {
+     "t": "**Q = … → p = …** (direct → inverse): move the number to the other side, then divide by the number in front of p.",
+     "m": [
+      "Q = c − d·p  →  d·p = c − Q  →  p = c/d − (1/d)·Q"
+     ]
+    },
+    {
+     "t": "**p = … → Q = …** (inverse → direct): same moves, the other way.",
+     "m": [
+      "p = a − b·Q  →  b·Q = a − p  →  Q = a/b − (1/b)·p"
+     ]
+    },
+    {
+     "t": "Supply works the same (the sign in front of Q / p stays **+**).",
+     "m": [
+      "Q = g + h·p  →  p = −g/h + (1/h)·Q"
+     ]
+    },
+    {
+     "t": "Check: put one point (p, Q) into both versions — they must agree.",
+     "m": []
+    }
+   ],
+   "traps": [
+    "Dividing by ½ is multiplying by 2.",
+    "Don't flip the slope's sign: Q = 20 − ½P gives P = 40 **− 2**Q."
+   ],
+   "examples": [
+    {
+     "src": "Regular 2025/26 · Q2",
+     "q": "Demand Q = 20 − ½P and supply Q = ½P − 2. Write both as P = ….",
+     "lines": [
+      {
+       "s": "Q = c − d·p → p = c/d − (1/d)·Q",
+       "n": "Q = 20 − ½P → ½P = 20 − Q → P = 40 − 2Q"
+      },
+      {
+       "s": "Q = g + h·p → p = −g/h + (1/h)·Q",
+       "n": "Q = ½P − 2 → ½P = Q + 2 → P = 4 + 2Q"
+      },
+      {
+       "s": "check at Q = 9",
+       "n": "40 − 18 = 22 and 4 + 18 = 22 ✓"
+      }
+     ],
+     "ans": "Demand P = 40 − 2Q, supply P = 4 + 2Q"
+    },
+    {
+     "src": "Retake 2023/24 · Q2",
+     "q": "q = 26 − p (monopoly needs p = …).",
+     "lines": [
+      {
+       "s": "Q = c − d·p → p = c/d − (1/d)·Q",
+       "n": "q = 26 − p → p = 26 − q"
+      }
+     ],
+     "ans": "p = 26 − q"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "tb-deriv": {
+   "type": "recipe",
+   "tag": "Basic tools",
+   "title": "Derivatives you need (MR, MC, MU, MP)",
+   "short": "Derivatives",
+   "spot": [
+    "MC ⟨= marginal cost⟩ from TC ⟨= total cost⟩, MR ⟨= marginal revenue⟩ from TR, MU ⟨= marginal utility⟩ from U, MP from Q = f(L, K), dAC/dq = 0"
+   ],
+   "goal": "The algebra move, done right.",
+   "steps": [
+    {
+     "t": "**Power rule**: bring the power down, lower it by 1.",
+     "m": [
+      "d/dx (k·x^{n}) = k·n·x^{n−1}"
+     ]
+    },
+    {
+     "t": "A number alone (fixed cost ⟨= cost that doesn't change with output⟩) → 0. A sum → take each part.",
+     "m": [
+      "d/dq (q² + 4q + 16) = 2q + 4"
+     ]
+    },
+    {
+     "t": "Roots and fractions are powers too.",
+     "m": [
+      "√x = x^{1/2} → ½·x^{−1/2}   ·   16/q = 16·q^{−1} → −16/q²"
+     ]
+    },
+    {
+     "t": "**Partial derivative** (∂): treat the other letter like a number.",
+     "m": [
+      "∂/∂x (x^{0.5}·y^{0.5}) = 0.5·x^{−0.5}·y^{0.5}"
+     ]
+    },
+    {
+     "t": "Logs.",
+     "m": [
+      "d/dx (a·ln x) = a/x"
+     ]
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Retake 2025/26 · Q2",
+     "q": "TC = q² + 4q + 16. Find MC and the q where AC is lowest.",
+     "lines": [
+      {
+       "s": "MC = dTC/dq",
+       "n": "MC = 2q + 4"
+      },
+      {
+       "s": "AC = TC/q",
+       "n": "AC = q + 4 + 16/q"
+      },
+      {
+       "s": "dAC/dq = 0",
+       "n": "1 − 16/q² = 0 → q² = 16 → q = 4"
+      }
+     ],
+     "ans": "MC = 2q + 4, lowest AC at q = 4"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "tb-solve": {
+   "type": "recipe",
+   "tag": "Basic tools",
+   "title": "Solving equations (one or two unknowns)",
+   "short": "Solving equations",
+   "spot": [
+    "\"set equal and solve\" — demand = supply, MR = MC ⟨= marginal cost⟩, MRS = price ratio + budget"
+   ],
+   "goal": "The algebra move, done right.",
+   "steps": [
+    {
+     "t": "**One unknown**: letters to one side, numbers to the other, divide.",
+     "m": [
+      "a − b·x = c + d·x  →  a − c = (b + d)·x  →  x = (a − c)/(b + d)"
+     ]
+    },
+    {
+     "t": "**Fractions**: multiply both sides by the bottom number first.",
+     "m": [
+      "½P = 11  →  P = 22"
+     ]
+    },
+    {
+     "t": "**Two unknowns**: write one in terms of the other, put it into the second equation.",
+     "m": [
+      "y = 2x and x + 2y = 100  →  x + 4x = 100  →  x = 20, y = 40"
+     ]
+    },
+    {
+     "t": "Check: put the answer back into **both** original equations.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Regular 2025/26 · Q2 A",
+     "q": "20 − ½P = ½P − 2.",
+     "lines": [
+      {
+       "s": "letters left, numbers right",
+       "n": "20 + 2 = ½P + ½P"
+      },
+      {
+       "s": "collect",
+       "n": "22 = P"
+      },
+      {
+       "s": "check",
+       "n": "20 − 11 = 9 and 11 − 2 = 9 ✓"
+      }
+     ],
+     "ans": "P = 22, Q = 9"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "tb-quad": {
+   "type": "recipe",
+   "tag": "Basic tools",
+   "title": "Squares and quadratic equations",
+   "short": "Squares & quadratics",
+   "spot": [
+    "q = 16/q, q² = F/f (min AC)",
+    "an equation with Q² and Q (natural monopoly ⟨= one firm can supply the market cheapest⟩, AC ⟨= average cost⟩ pricing)"
+   ],
+   "goal": "The algebra move, done right.",
+   "steps": [
+    {
+     "t": "**x² = number**: take the square root. In economics keep the **positive** one.",
+     "m": [
+      "q² = 16  →  q = 4"
+     ]
+    },
+    {
+     "t": "**x = k/x**: multiply by x first.",
+     "m": [
+      "q = 16/q  →  q² = 16  →  q = 4"
+     ]
+    },
+    {
+     "t": "**a·x² + b·x + c = 0**: use the formula.",
+     "m": [
+      "x = [−b ± √(b² − 4ac)] / (2a)"
+     ]
+    },
+    {
+     "t": "Two answers? Pick the one that makes sense (positive, inside the range, usually the larger Q).",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Natural monopoly (practice)",
+     "q": "Q² − 90Q + 500 = 0.",
+     "lines": [
+      {
+       "s": "x = [−b ± √(b² − 4ac)]/(2a)",
+       "n": "Q = [90 ± √(8100 − 2000)] / 2 = [90 ± 78.10] / 2"
+      },
+      {
+       "s": "two answers",
+       "n": "Q ≈ 84.05 or Q ≈ 5.95 → AC pricing uses the larger: 84.05"
+      }
+     ],
+     "ans": "Q ≈ 84.05"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "tb-areas": {
+   "type": "recipe",
+   "tag": "Basic tools",
+   "title": "Areas for surplus (CS, PS, DWL)",
+   "short": "Areas",
+   "spot": [
+    "consumer surplus ⟨= what buyers would pay minus what they pay⟩, producer surplus ⟨= what sellers get minus their minimum⟩, deadweight loss ⟨= value of trades that no longer happen⟩, tax revenue"
+   ],
+   "goal": "The algebra move, done right.",
+   "steps": [
+    {
+     "t": "**Triangle** = ½ × base × height. (CS ⟨= consumer surplus⟩, DWL ⟨= deadweight loss⟩, PS ⟨= producer surplus⟩ with a straight supply from the origin.)",
+     "m": [
+      "A = ½·b·h"
+     ]
+    },
+    {
+     "t": "**Rectangle** = base × height. (Tax revenue, PS with flat MC ⟨= marginal cost⟩, quota ⟨= a cap on how much can be sold⟩ rent ⟨= extra money for whoever holds the quota⟩.)",
+     "m": [
+      "A = b·h"
+     ]
+    },
+    {
+     "t": "**Trapezoid** = big rectangle minus the triangle you don't want. (PS with rising MC.)",
+     "m": [
+      "A = p·Q − ½·Q·(MC(Q) − MC(0))"
+     ]
+    },
+    {
+     "t": "Base is always a **quantity**, height a **price** gap. Draw it first.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Lecture 10 (slide 16)",
+     "q": "p = 24 − Q, MC = 2Q, monopoly Q = 6, p = 18. CS and PS?",
+     "lines": [
+      {
+       "s": "CS = ½·(top − p)·Q",
+       "n": "½·(24 − 18)·6 = 18"
+      },
+      {
+       "s": "PS = p·Q − ½·Q·MC(Q)",
+       "n": "18·6 − ½·6·12 = 108 − 36 = 72"
+      }
+     ],
+     "ans": "CS = 18, PS = 72"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "tb-percent": {
+   "type": "recipe",
+   "tag": "Basic tools",
+   "title": "% changes, shares and elasticity numbers",
+   "short": "% changes",
+   "spot": [
+    "\"by how many %\", \"what share\", elasticity ⟨= % change in quantity when price changes 1%⟩ from two points"
+   ],
+   "goal": "The algebra move, done right.",
+   "steps": [
+    {
+     "t": "% change: new minus old, divided by **old**.",
+     "m": [
+      "%Δ = (new − old) / old × 100%"
+     ]
+    },
+    {
+     "t": "Elasticity from %: divide the two % changes.",
+     "m": [
+      "ε = %ΔQ / %ΔP   ·   %ΔQ = ε × %ΔP"
+     ]
+    },
+    {
+     "t": "Share of a total.",
+     "m": [
+      "share = part / total"
+     ]
+    },
+    {
+     "t": "Round at the **end**, not in between.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Lecture 3 (whiteboard)",
+     "q": "Price 1 → 2, quantity 98 → 96.",
+     "lines": [
+      {
+       "s": "%ΔQ = (new − old)/old",
+       "n": "(96 − 98)/98 ≈ −2.04%"
+      },
+      {
+       "s": "%ΔP",
+       "n": "(2 − 1)/1 = +100%"
+      },
+      {
+       "s": "ε = %ΔQ / %ΔP",
+       "n": "−2.04% / 100% ≈ −0.02"
+      }
+     ],
+     "ans": "ε ≈ −0.02"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "tb-powers": {
+   "type": "recipe",
+   "tag": "Basic tools",
+   "title": "Rules for powers and roots",
+   "short": "Powers & roots",
+   "spot": [
+    "Cobb-Douglas ⟨= U = x^a·y^b type utility⟩, MRS ⟨= marginal rate of substitution — how much y you'd give for one more x⟩, production functions: x^{0.25}, x^{−0.5}, (4L²)^{0.25}"
+   ],
+   "goal": "The algebra move, done right.",
+   "steps": [
+    {
+     "t": "Multiply → **add** the powers. Divide → **subtract**.",
+     "m": [
+      "x^{a}·x^{b} = x^{a+b}   ·   x^{a} / x^{b} = x^{a−b}"
+     ]
+    },
+    {
+     "t": "Power of a power → **multiply**.",
+     "m": [
+      "(x^{a})^{b} = x^{a·b}"
+     ]
+    },
+    {
+     "t": "Negative power = 1 over it. Half = square root.",
+     "m": [
+      "x^{−a} = 1/x^{a}   ·   x^{1/2} = √x"
+     ]
+    },
+    {
+     "t": "Power of a product → each part.",
+     "m": [
+      "(4L²)^{0.25} = 4^{0.25}·L^{0.5} = √2·√L"
+     ]
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "MRS for Cobb-Douglas",
+     "q": "U = x^{0.75}·y^{0.25}. Simplify MU_x / MU_y.",
+     "lines": [
+      {
+       "s": "MU_x / MU_y",
+       "n": "(0.75·x^{−0.25}·y^{0.25}) / (0.25·x^{0.75}·y^{−0.75})"
+      },
+      {
+       "s": "x^{a} / x^{b} = x^{a−b}",
+       "n": "= 3·x^{−0.25−0.75}·y^{0.25+0.75} = 3·x^{−1}·y^{1} = 3y/x"
+      }
+     ],
+     "ans": "MRS = 3y/x"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
+  },
+  "tools": {
+   "type": "choice",
+   "title": "Basic tools: which algebra move?",
+   "short": "Basic tools",
+   "help": "The small maths moves that show up in almost every question.",
+   "options": [
+    {
+     "label": "Flip demand or supply (Q = … ↔ p = …)",
+     "cue": "Direct → inverse and back, with the sign kept right.",
+     "to": "tb-flip"
+    },
+    {
+     "label": "Derivatives (MR, MC, MU, MP)",
+     "cue": "Power rule, partial derivatives, roots, 1/x, ln.",
+     "to": "tb-deriv"
+    },
+    {
+     "label": "Solving equations",
+     "cue": "One unknown, fractions, two equations at once.",
+     "to": "tb-solve"
+    },
+    {
+     "label": "Squares and quadratic equations",
+     "cue": "q = 16/q, q² = F/f, the quadratic formula.",
+     "to": "tb-quad"
+    },
+    {
+     "label": "Areas for CS, PS, DWL",
+     "cue": "Triangle, rectangle, trapezoid — base = quantity, height = price gap.",
+     "to": "tb-areas"
+    },
+    {
+     "label": "% changes and shares",
+     "cue": "% change from the old value, elasticity ⟨= % change in quantity when price changes 1%⟩ from two points.",
+     "to": "tb-percent"
+    },
+    {
+     "label": "Rules for powers and roots",
+     "cue": "Add, subtract, multiply powers; x^{−a}, √x.",
+     "to": "tb-powers"
     }
    ]
   }

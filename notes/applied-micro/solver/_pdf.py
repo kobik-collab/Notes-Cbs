@@ -168,9 +168,9 @@ figcaption { font-size: 11pt; color:#5b6572; }
 .related { font-size: 12pt; margin-top: 8px; }
 .idx a { display:block; padding: 4px 0; border-bottom: 1px dotted #dfe4ea; page-break-inside: avoid; color:#1a1a1a; }
 .idx b { color:#1f4e79; font-size: 13pt; } .idx span { display:block; font-size: 10.5pt; color:#5b6572; }
-#start h1.q { font-size: 22pt; margin: 2px 0 6px; } #start .help { font-size: 12pt; margin-bottom: 6px; }
-#start .crumbs { margin-bottom: 6px; } #start .opt { padding: 5px 14px 3px; margin: 0 0 6px; border-width: 2px; } #start .lab { font-size: 14pt; } #start .exs { font-size: 10pt; margin-top: 1px; line-height: 1.3; } #start .exs li { margin: 0; }
-.opt .desc { margin: 4px 0 2px; font-size: 13pt; color:#3d4651; line-height: 1.4; } #start .desc { font-size: 11.5pt; margin: 1px 0 1px; line-height: 1.3; }
+#start h1.q { font-size: 20pt; margin: 0 0 4px; } #start .help { font-size: 11pt; margin-bottom: 4px; }
+#start .crumbs { margin-bottom: 4px; } #start .opt { padding: 4px 12px 3px; margin: 0 0 5px; border-width: 2px; } #start .lab { font-size: 13.5pt; } #start .note { font-size: 10pt; margin: 0; } #start .exs { font-size: 10pt; margin-top: 1px; line-height: 1.3; } #start .exs li { margin: 0; }
+.opt .desc { margin: 4px 0 2px; font-size: 13pt; color:#3d4651; line-height: 1.4; } #start .desc { font-size: 10.5pt; margin: 0; line-height: 1.25; }
 .exl { margin: 0 0 7px; page-break-inside: avoid; } .exl:last-child { margin-bottom: 0; }
 .sym { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 11pt; color:#2c6aa8; font-weight: 600; }
 .num { font-size: 14pt; }
