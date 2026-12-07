@@ -1121,7 +1121,7 @@
        "n": "1250 − 987.5 = 262.5"
       },
       {
-       "s": "n = Q_D(p) / q",
+       "s": "n = Q_D(p̂) / q",
        "n": "Q = 110 → n = 110 / 12.5 = 8.8"
       }
      ],
@@ -1161,7 +1161,7 @@
     {
      "t": "Put the price into market demand → total Q.",
      "m": [
-      "Q = Q_D(p)"
+      "Q = Q_D(p̂)   (p̂ = the price given in the question)"
      ],
      "tools": [
       {
@@ -1184,7 +1184,7 @@
      "q": "Demand Q = 40 − p, p = 10, each firm makes q = 3.",
      "lines": [
       {
-       "s": "Q = Q_D(p)",
+       "s": "Q = Q_D(p̂)   (p̂ = the price given in the question)",
        "n": "Q = 40 − 10 = 30"
       },
       {
@@ -1668,11 +1668,11 @@
      "q": "Rural: P_R = 22 − 2Q_R, TC_R = 14Q_R. Urban: P_U = 20 − Q_U, TC_U = 4Q_U.",
      "lines": [
       {
-       "s": "MR_R(Q) = MC_R → Q ;  P = P_R(Q) ;  π = P·Q − TC_R",
+       "s": "MR_R(Q) = MC_R → Q* ;  P = P_R(Q*) ;  π = P·Q − TC_R",
        "n": "Rural: 22 − 4Q = 14 → Q = 2, P = 18, π = 36 − 28 = 8"
       },
       {
-       "s": "MR_U(Q) = MC_U → Q ;  P = P_U(Q) ;  π = P·Q − TC_U",
+       "s": "MR_U(Q) = MC_U → Q* ;  P = P_U(Q*) ;  π = P·Q − TC_U",
        "n": "Urban: 20 − 2Q = 4 → Q = 8, P = 12, π = 96 − 32 = 64"
       }
      ],
@@ -2428,7 +2428,7 @@
      "t": "Solve for p_s. Then p_b = p_s + t. Then Q.",
      "m": [
       "p_s → p_b = p_s + t → Q = Q_S(p_s)",
-      "inverse:  (a − b·Q) − t = e + f·Q  →  Q = (a − e − t)/(b + f) ,  p_b = a − b·Q ,  p_s = p_b − t",
+      "inverse:  (a − b·Q) − t = e + f·Q  →  Q* = (a − e − t)/(b + f) ,  p_b = a − b·Q* ,  p_s = p_b − t",
       "direct:  c − d·(p_s + t) = g + h·p_s  →  (d + h)·p_s = c − g − d·t  →  p_s = (c − g − d·t)/(d + h)"
      ],
      "tools": [
@@ -2522,7 +2522,7 @@
        "n": "20 = (¼ + ⅙)Q = (5/12)Q → Q = 48"
       },
       {
-       "s": "p_b = P_D(Q) ,  p_s = p_b − t",
+       "s": "p_b = P_D(Q*) ,  p_s = p_b − t",
        "n": "p_b = 30 − 12 = 18, p_s = 18 − 10 = 8"
       }
      ],
@@ -2570,8 +2570,8 @@
      "t": "Put it in, set demand = supply, solve.",
      "m": [
       "inverse curves: demand(Q) = supply(Q) − s",
-      "a − b·Q = (e + f·Q) − s  →  (b + f)·Q = a − e + s  →  Q = (a − e + s)/(b + f)",
-      "p_b = a − b·Q ,  p_s = p_b + s"
+      "a − b·Q = (e + f·Q) − s  →  (b + f)·Q = a − e + s  →  Q* = (a − e + s)/(b + f)",
+      "p_b = a − b·Q* ,  p_s = p_b + s"
      ],
      "tools": [
       {
@@ -2616,7 +2616,7 @@
        "n": "200 − 2Q = 2Q − 60 → 260 = 4Q → Q = 65"
       },
       {
-       "s": "p_b = P_D(Q) ,  p_s = p_b + s",
+       "s": "p_b = P_D(Q*) ,  p_s = p_b + s",
        "n": "consumers pay 200 − 2·65 = 70, producers get 70 + 60 = 130"
       },
       {
@@ -11539,7 +11539,7 @@
        "n": "200 − 2Q = 2Q − 60 → 4Q = 260 → Q = 65"
       },
       {
-       "s": "p_b = P_D(Q) ,  p_s = p_b + s",
+       "s": "p_b = P_D(Q*) ,  p_s = p_b + s",
        "n": "consumers pay 200 − 2·65 = 70 ;  producers get 70 + 60 = 130"
       },
       {
@@ -12400,6 +12400,18 @@
      "t": "**A number inside** → put it in straight away.",
      "m": [
       "TC = q² + 4q + 16  →  TC(3) = 9 + 12 + 16 = 37"
+     ]
+    },
+    {
+     "t": "**Value given in the question** (\"the price is 10\") → that's known too; the solver writes it as p̂ (a hat) — put it in.",
+     "m": [
+      "Q_D(p̂) with p̂ = 10:  Q = 40 − 10 = 30"
+     ]
+    },
+    {
+     "t": "**Summary**: same letter on **both** sides of the = → solve for it. Letter with *, _c, _LR, ¯ or ^ → put the number in.",
+     "m": [
+      "P_D(Q) = P_S(Q) → solve   ·   P_D(Q*) → plug in"
      ]
     },
     {
