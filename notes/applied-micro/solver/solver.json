@@ -2293,10 +2293,18 @@
    "title": "Market equilibrium",
    "short": "Equilibrium",
    "spot": [
-    "A demand and a supply curve"
+    "A demand and a supply curve",
+    "**No supply curve, only costs** (TC ⟨= total cost⟩ or MC ⟨= marginal cost⟩) in a competitive market → MC **is** the supply"
    ],
    "goal": "P* and Q*.",
    "steps": [
+    {
+     "t": "**No supply curve given, only TC or MC?** In a competitive market the supply curve **is** MC (firms produce where p = MC). Get MC = dTC/dq; with n identical firms, market supply adds them up.",
+     "m": [
+      "MC = dTC/dq  →  supply: p = MC(q)",
+      "n identical firms:  q(p) from p = MC  →  Q_S(p) = n·q(p)"
+     ]
+    },
     {
      "t": "Make both curves the **same form**: both p = … or both Q = …",
      "m": [
@@ -2379,6 +2387,48 @@
      "ans": "Q* = 50, p* = 100",
      "given": "Perfectly competitive market for flu vaccines in Danesia. Inverse demand p = 200 − 2Q. Inverse supply p = 2Q.",
      "asked": "Calculate the equilibrium price and quantity for this market."
+    },
+    {
+     "src": "Lecture 7 example (supply built from costs)",
+     "given": "28 identical firms, each with TC = 2q² + 50q + 50. Market demand p = 210 − Q (so Q_D = 210 − p).",
+     "asked": "Find the market supply curve and the equilibrium price and quantity.",
+     "q": "",
+     "lines": [
+      {
+       "s": "MC = dTC/dq ,  p = MC(q)",
+       "n": "MC = 4q + 50 → p = 4q + 50 → q(p) = (p − 50)/4"
+      },
+      {
+       "s": "Q_S(p) = n·q(p)",
+       "n": "Q_S = 28·(p − 50)/4 = 7p − 350"
+      },
+      {
+       "s": "Q_D(p) = Q_S(p)",
+       "n": "210 − p = 7p − 350 → 8p = 560 → p* = 70"
+      },
+      {
+       "s": "Q* = Q_D(p*)",
+       "n": "Q* = 210 − 70 = 140  (= 28 firms × 5)"
+      }
+     ],
+     "ans": "Market supply Q_S = 7p − 350; equilibrium p* = 70, Q* = 140."
+    },
+    {
+     "src": "Butera's course notes (one cost curve, competitive outcome)",
+     "given": "Cost TC = 2Q² + 50Q + 50 (so MC = 4Q + 50). Demand p = 210 − Q. The market behaves competitively.",
+     "asked": "What are the competitive price and quantity?",
+     "q": "",
+     "lines": [
+      {
+       "s": "supply = MC:  P_D(Q) = MC(Q)",
+       "n": "210 − Q = 4Q + 50 → 5Q = 160 → Q* = 32"
+      },
+      {
+       "s": "p* = P_D(Q*)",
+       "n": "p* = 210 − 32 = 178"
+      }
+     ],
+     "ans": "Q* = 32, p* = 178"
     }
    ],
    "next": [
@@ -2389,6 +2439,10 @@
     {
      "label": "Add a tax",
      "to": "sd-tax"
+    },
+    {
+     "label": "Why MC = supply (the firm's supply curve)",
+     "to": "pc-supply"
     }
    ],
    "fig": "l2-equilibrium.png",
