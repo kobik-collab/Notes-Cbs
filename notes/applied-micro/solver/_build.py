@@ -3158,6 +3158,156 @@ for e in N["d-ultimatum"]["examples"]:
     if "dictator game" in e["q"]:
         e["src"] = "Possible twist (practice) — NOT taught in class; a common variation of the ultimatum game"
 
+
+# ============================================================ "CHANGE THE GAME" in depth: 3 types, each its own page
+R24M = "Robin (rows) vs Cecilia (columns):\n\n| | High | Low |\n|---|---|---|\n| High | 50, 50 | 20, 5 |\n| Low | 5, 20 | 20, 20 |\n| Stay out | 0, 200 | 0, 20 |"
+R23M = "Rita (rows) vs Carla (columns):\n\n| | Dishes | No dishes |\n|---|---|---|\n| Dishes | 5, 5 | 0, 10 |\n| No dishes | 10, 0 | −10, −10 |"
+recipe("g-surplus", "Game theory", "Payoffs become the total surplus (a social planner)", short="Total-surplus payoffs",
+ spot=["\"the government would like to maximise the social surplus\"", "\"each player's payoff becomes the sum of both payoffs\"", "\"will the government succeed in making its preferred outcome the **only** NE?\""],
+ goal="The planner's favourite cell, the new matrix, and whether that cell is the only Nash equilibrium.",
+ steps=[("**Add the two payoffs** in every cell. That number is the total surplus W of that cell.", "W(cell) = u_row + u_col"),
+        ("The planner's **preferred cell** is the one with the biggest W.", "planner's choice = the cell with max W"),
+        ("**New matrix**: both players now get W in every cell (the same number twice).", "new payoffs in each cell: (W, W)"),
+        ("**Find all NE of the new game** with underlining: each player picks the biggest W **given what the other does**.", "NE: no player can raise W by changing only their own action"),
+        ("**Only NE?** If another cell is also a NE, the plan fails — players can get stuck in a worse cell because nobody can improve by moving **alone**.", "unique ⇔ no other cell is a best reply for both")],
+ traps=["Both players now want the same thing, but that does **not** make the best cell the only NE — one player can't move the pair alone.",
+        "Ties: if a player is indifferent, underline both — that can create extra NE."],
+ examples=[("Regular 2024/25 · Q3 B", R24M,
+   [L("W(cell) = u_row + u_col", "High-High 100 · High-Low 25 · Low-High 25 · Low-Low 40 · Out-High 200 · Out-Low 20"),
+    L("planner's choice = max W", "(Stay out, High) with W = 200"),
+    L("Robin's best reply in each column", "vs High: 100 / 25 / 200 → Stay out ;  vs Low: 25 / 40 / 20 → Low"),
+    L("Cecilia's best reply in each row", "vs High: High (100) ;  vs Low: Low (40) ;  vs Stay out: High (200)"),
+    L("cells underlined for both", "(Stay out, High) = 200 and (Low, Low) = 40")],
+   "Two NE → the government does NOT make (Stay out, High) the only equilibrium; players can get stuck in (Low, Low)")],
+ next=[("A promised transfer", "g-transfer"), ("A cost on yourself", "g-commit")])
+N["g-surplus"]["write"] = """**Find the government's preferred outcome, write the new matrix and check whether it is the only NE.**
+
+1. The total surplus of each cell is the sum of both payoffs. The biggest is (Stay out, High): 0 + 200 = **200**, so this is the government's preferred outcome.
+2. With each player's payoff equal to the total surplus, the new matrix is:
+
+| | High | Low |
+|---|---|---|
+| High | 100, 100 | 25, 25 |
+| Low | 25, 25 | 40, 40 |
+| Stay out | 200, 200 | 20, 20 |
+
+3. Robin's best replies: against High → Stay out (200); against Low → Low (40). Cecilia's best replies: against High → High (100); against Low → Low (40); against Stay out → High (200).
+4. Cells that are best replies for both: **(Stay out, High)** and **(Low, Low)**.
+
+**Answer:** No. (Stay out, High) is a NE, but (Low, Low) is also a NE: from (Low, Low) neither player can raise the surplus by changing only their own action, so they can get stuck there."""
+
+recipe("g-transfer", "Game theory", "A promised transfer (side payment)", short="Promised transfer",
+ spot=["\"before the game, she can commit to transfer a sum to him\"", "\"for each possible action of the other player, she can promise …\"", "\"is there a promise that makes … the only NE?\""],
+ goal="The promise (who pays, for which action, how much), the new matrix, and proof that the target cell is the only NE.",
+ steps=[("**Pick the target cell**: usually the one with the highest total surplus that is also good for the player making the promise.", "target = (a*, b*)"),
+        ("Look at the **other player**: when you play your part of the target, what does he get from his **best alternative** action?", "gap = u_other(best alternative) − u_other(target)"),
+        ("**Promise a transfer T** paid only if he plays his target action — bigger than the gap (integer: gap + 1).", "T > gap"),
+        ("**Rewrite the matrix**: add T to his payoffs in the cells where he plays the target action; subtract T from yours.", "u_other + T ,  u_you − T"),
+        ("**Check it's the only NE**: his target action should now beat his other actions (ideally in every column), and your target action should be your best reply to it.", "check every other cell: someone wants to deviate"),
+        ("Total surplus doesn't change — a transfer only moves money between the two.", "W = (u_1 + T) + (u_2 − T) = u_1 + u_2")],
+ traps=["The transfer must be **conditional** on his action (\"if you play Out, I pay you T\") — otherwise it changes nothing.",
+        "Pay **just** above the gap: more is wasted money for you."],
+ examples=[("Regular 2024/25 · Q3 C", R24M,
+   [L("target = max W and best for Cecilia", "(Stay out, High): W = 200, Cecilia gets 200 (her maximum)"),
+    L("gap = u_Robin(best alternative vs High) − u_Robin(Stay out)", "50 − 0 = 50"),
+    L("T > gap", "Cecilia promises T = 51 if Robin stays out"),
+    L("new Stay-out row: (0 + 51, 200 − 51) and (0 + 51, 20 − 51)", "(51, 149) and (51, −31)"),
+    L("Robin: Stay out vs High/Low in every column", "vs High: 51 > 50, 5 ;  vs Low: 51 > 20 → Stay out always best"),
+    L("Cecilia's best reply to Stay out", "High: 149 > −31 → unique NE (Stay out, High)"),
+    L("W = 51 + 149", "= 200 (the maximum)")], "Promise 51 if Robin stays out → (Stay out, High) is the only NE, W = 200, Cecilia keeps 149")],
+ next=[("Total-surplus payoffs", "g-surplus"), ("A cost on yourself", "g-commit")])
+N["g-transfer"]["write"] = """**Find a promise that makes one NE that maximises Cecilia's payoff and the total surplus, and show the new matrix.**
+
+1. The cell with the highest total surplus is (Stay out, High) = 0 + 200 = 200, and it also gives Cecilia her highest payoff (200). So this is the target.
+2. When Cecilia plays High, Robin's best alternative to Stay out is High with 50, while Stay out gives 0. The gap is 50.
+3. Cecilia promises Robin a transfer of **51 if he stays out** (more than the gap of 50).
+4. New matrix (only the Stay-out row changes: Robin + 51, Cecilia − 51):
+
+| | High | Low |
+|---|---|---|
+| High | 50, 50 | 20, 5 |
+| Low | 5, 20 | 20, 20 |
+| Stay out | 51, 149 | 51, −31 |
+
+5. Now Stay out is Robin's best action against both High (51 > 50) and Low (51 > 20). Given Stay out, Cecilia plays High (149 > −31). So **(Stay out, High) is the only NE**.
+6. Total surplus is still 51 + 149 = 200, the maximum, because the transfer only moves money.
+
+**Answer:** Cecilia promises 51 if Robin stays out. The unique NE is (Stay out, High), with payoffs (51, 149) and total surplus 200."""
+
+recipe("g-commit", "Game theory", "A player puts a cost on herself (commitment)", short="Cost on yourself",
+ spot=["\"she can impose on herself a cost C on her action …\"", "\"make it so costly that she never chooses …\"", "\"minimum (integer) cost\"", "\"both do the same\" (a war / race)"],
+ goal="The smallest C, the new matrix and the NE — and what happens when both commit.",
+ steps=[("**Goal**: make your unwanted action **strictly worse** than your other action **in every case**, so the other player knows you'll never play it.", "u_you(bad, b) − C < u_you(good, b) for every action b of the other player"),
+        ("For each action b of the other player, compute the gap between your bad and good action.", "gap_b = u_you(bad, b) − u_you(good, b)"),
+        ("C must beat the **largest** gap (strictly). Integer: the next whole number.", "C > max_b gap_b  →  C_min = max gap + 1"),
+        ("**New matrix**: subtract C from all your payoffs of that action. The other player now best-responds to your committed action.", "u_you(bad, ·) − C"),
+        ("**Both commit**: both 'bad' actions become dominated, so both play their other action — this can be the **worst** cell for both (a war). Raising C further changes nothing: the dominated action is never played anyway.")],
+ traps=["Check the **strict** inequality: with C exactly equal to the largest gap you get a tie, and a second NE can survive.",
+        "The cost only works if it's **credible** (the other player believes it) — that's the whole point of committing."],
+ examples=[("Regular 2023/24 · Q3 B", R23M,
+   [L("gap_b = u_Carla(Dishes, b) − u_Carla(No, b)", "Rita Dishes: 5 − 10 = −5 ;  Rita No: 0 − (−10) = 10"),
+    L("C > max gap", "C > 10 → C_min = 11 (with 10: −10 vs −10 is a tie)"),
+    L("new Carla payoffs on Dishes: −11", "(Dishes, Dishes) = (5, −6) ;  (No, Dishes) = (10, −11)"),
+    L("Carla: No dishes always better", "10 > −6 and −10 > −11 → Carla never does dishes"),
+    L("Rita's best reply to No dishes", "Dishes 0 > No −10 → Rita does the dishes")], "C = 11 → unique NE (Dishes, No dishes) = (0, 10)"),
+  ("Regular 2023/24 · Q3 C (both commit: dish war)", "Rita also imposes C = 11 on her own Dishes action.",
+   [L("new matrix", "(D, D) = (−6, −6) · (D, N) = (−11, 10) · (N, D) = (10, −11) · (N, N) = (−10, −10)"),
+    L("Rita: No dishes always better", "10 > −6 and −10 > −11 ;  Carla the same"),
+    L("NE", "(No dishes, No dishes) = (−10, −10)"),
+    L("bigger C?", "No dishes is already dominant → same NE, nothing changes")], "Dish war: unique NE (No, No) = (−10, −10), the worst cell for both")],
+ next=[("Total-surplus payoffs", "g-surplus"), ("A promised transfer", "g-transfer")])
+N["g-commit"]["write"] = """**Find the minimum cost C, the new game and its NE.**
+
+1. Carla wants Rita to do the dishes, so she must make Dishes strictly worse for herself than No dishes, **whatever Rita does**.
+2. If Rita does the dishes: Carla gets 5 from Dishes and 10 from No dishes, so any C ≥ 0 works.
+3. If Rita does not: Carla gets 0 from Dishes and −10 from No dishes, so she needs 0 − C < −10, i.e. **C > 10**. With C = 10 she is indifferent (a tie), so the minimum integer is **C = 11**.
+4. New game:
+
+| | Dishes | No dishes |
+|---|---|---|
+| Dishes | 5, −6 | 0, 10 |
+| No dishes | 10, −11 | −10, −10 |
+
+5. No dishes is now strictly dominant for Carla (10 > −6 and −10 > −11). Rita knows this, and her best reply to No dishes is Dishes (0 > −10).
+
+**Answer:** C = 11. The unique NE is (Rita: Dishes, Carla: No dishes) with payoffs (0, 10). If Rita does the same, both end up in (No dishes, No dishes) = (−10, −10), the worst outcome for both, and a higher C changes nothing."""
+
+# "Change the game" becomes a menu of the 3 types
+N.pop("g-change", None)
+choice("g-change", "Change the game: which kind of change?", short="Change the game", help=
+"Three ways the exam changes a game. In all of them you **rewrite the matrix** and **find the NE again**.", options=[
+ ("Payoffs become the total surplus", "\"The government makes each payoff equal to the sum of both payoffs\" — is its favourite cell the only NE?", "g-surplus"),
+ ("A promised transfer (side payment)", "\"She can commit to transfer a sum to him if he plays …\" — find the promise that gives one NE.", "g-transfer"),
+ ("A cost on yourself (commitment)", "\"She can impose a cost C on her own action\" — the minimum C, and what happens if both do it.", "g-commit"),
+])
+
+
+# ============================================================ GIFFEN GOODS (own page)
+recipe("cc-giffen", "Consumer choice", "Giffen goods: when demand slopes up", short="Giffen goods",
+ spot=["\"Giffen good\"", "\"the price rises and people buy MORE\"", "\"can demand slope upwards?\""],
+ goal="What a Giffen good is, why it happens (income vs substitution effect), the conditions and an example.",
+ steps=[("**Definition**: a good where a **price rise increases** the quantity bought → the demand curve slopes **up** (breaks the law of demand).", "p ↑ → x ↑"),
+        ("Split the price rise into two effects. The **substitution effect** always lowers x (it's relatively dearer).", "SE < 0  (for a price rise)"),
+        ("For an **inferior** good the **income effect** goes the other way: being poorer makes you buy **more** of it.", "inferior: IE > 0"),
+        ("**Giffen** = the income effect is **bigger** than the substitution effect, so the total is positive.", "total = SE + IE > 0  ⇔  IE > |SE|"),
+        ("**Three conditions** (why it's rare): (1) strongly **inferior**, (2) a **large share** of the budget, (3) **few substitutes**."),
+        ("**Examples**: rice for poor households in China (Jensen & Miller 2008); potatoes in Ireland in the 1840s (contested).")],
+ traps=["Every Giffen good is inferior, but most inferior goods are **not** Giffen — their demand still slopes down.",
+        "A demand **shift** (e.g. income rises) that raises both price and quantity is not a Giffen good — Giffen is about a movement **along** demand."],
+ next=[("Normal, inferior or Giffen? (classify)", "cc-goodtype"), ("Income & substitution with numbers", "cc-slutsky")])
+N["cc-giffen"]["write"] = """1. A **Giffen good** is a good whose quantity demanded **rises when its price rises**, so its demand curve slopes upward. It breaks the law of demand.
+2. A price rise has two effects. The **substitution effect** always lowers the quantity, because the good is now relatively more expensive.
+3. The **income effect** comes from being poorer. For an **inferior** good, being poorer makes you buy **more** of it.
+4. If this income effect is **larger** than the substitution effect, the total effect is an increase in quantity: that is a Giffen good.
+5. This needs three things: the good is strongly **inferior**, it takes a **large share of the budget**, and it has **few substitutes**. That is why Giffen goods are very rare.
+6. **Example:** when rice became more expensive for poor households in China, they could no longer afford meat and bought **more** rice to fill up (Jensen & Miller, 2008)."""
+add_ex("cc-giffen", "Possible exam twist (practice)", "Poor households spend 70% of their budget on rice and the rest on meat. The rice price rises and they buy more rice. Explain.",
+ [], "Rice is a **Giffen good** here. The price rise makes households much poorer because rice is a big share of their budget. Being poorer, they cut the expensive good (meat) and buy **more** of the cheap staple (rice) to get enough calories. This **income effect** (more rice) is bigger than the **substitution effect** (less rice), so total rice demand rises.")
+add_ex("cc-giffen", "Possible exam twist (practice)", "Is every inferior good a Giffen good?",
+ [], "**No.** For an inferior good the income effect works against the substitution effect, but usually it is **smaller**, so demand still falls when the price rises (just by less). Only when the income effect is **bigger** — strongly inferior, large budget share, few substitutes — is the good Giffen.")
+N["cc-effects"]["options"].append(dict(label="Giffen goods (demand slopes up)", cue="Price up → quantity up: inferior good with an income effect bigger than the substitution effect.", to="cc-giffen"))
+N["cc-words"]["options"].append(dict(label="Giffen goods", cue="Definition, why it happens, the 3 conditions, rice in China.", to="cc-giffen"))
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {
@@ -3172,7 +3322,7 @@ FREQ = {
  "sd-eq": (8, 2), "sd-aggregate": (1, 2), "sd-elast": (8, 1), "sd-tax": (8, 0), "sd-share": (3, 0), "sd-welfare": (7, 0),
  "sd-whichmarket": (1, 0), "sd-subsidy": (1, 0), "sd-incidence": (1, 0), "sd-ceiling": (0, 1), "sd-surplus": (5, 0),
  "ext-pos": (1, 0), "ext-neg": (1, 0), "ext-neg-cons": (1, 0), "ext-pos-cons": (1, 0), "ext-coase": (1, 0), "ext-permits": (1, 0), "ext-words": (1, 0),
- "g-pure": (12, 0), "g-ide": (5, 1), "g-mixed": (7, 0), "g-br": (4, 0), "g-change": (2, 0), "g-repeated": (2, 0), "g-classic": (1, 0),
+ "g-pure": (12, 0), "g-ide": (5, 1), "g-mixed": (7, 0), "g-br": (4, 0), "g-surplus": (1, 0), "g-transfer": (1, 0), "g-commit": (1, 0), "g-repeated": (2, 0), "g-classic": (1, 0),
  "d-public": (3, 0), "d-ultimatum": (3, 0), "d-pit": (3, 0), "d-entry": (1, 0), "d-demandexp": (0, 0), "d-assumptions": (2, 0), "d-elast": (1, 0), "d-proscons": (1, 0),
 }
 NO_STARS = {"d-howto", "edge-plan"} | {k for k, n in N.items() if n.get("tag") in ("Definitions", "Basic tools")}
