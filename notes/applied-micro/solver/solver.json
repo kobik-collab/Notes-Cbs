@@ -898,6 +898,12 @@
      "cue": "The perfect competition assumptions ⟨= what the model takes as true⟩, key definitions, entry experiment.",
      "to": "pc-words",
      "stars": 2
+    },
+    {
+     "label": "What if it were a monopoly?",
+     "cue": "Turn the competitive market into a monopoly (or the other way round): supply = the monopolist's MC.",
+     "to": "mono-vs-comp",
+     "stars": 2
     }
    ]
   },
@@ -6397,6 +6403,12 @@
      "stars": 4
     },
     {
+     "label": "Compare with perfect competition",
+     "cue": "\"If the market were competitive\" / \"turn it into a monopoly\": same MC ⟨= marginal cost⟩, p = MC vs MR = MC.",
+     "to": "mono-vs-comp",
+     "stars": 2
+    },
+    {
      "label": "CS, PS, deadweight loss",
      "cue": "\"consumer surplus ⟨= what buyers would pay minus what they pay⟩\" · \"deadweight loss ⟨= value of trades that no longer happen⟩ from the market being monopolistic\"",
      "to": "mono-welfare",
@@ -6410,7 +6422,7 @@
     },
     {
      "label": "Just the cost formulas",
-     "cue": "\"What is AC ⟨= average cost⟩, MC ⟨= marginal cost⟩, AVC ⟨= average variable cost⟩, FC ⟨= fixed cost⟩ of the company?\"",
+     "cue": "\"What is AC ⟨= average cost⟩, MC, AVC ⟨= average variable cost⟩, FC ⟨= fixed cost⟩ of the company?\"",
      "to": "pc-costs",
      "stars": 3
     }
@@ -12475,6 +12487,137 @@
    "next": [],
    "fig": null,
    "figCaption": null
+  },
+  "mono-vs-comp": {
+   "type": "recipe",
+   "tag": "Monopoly",
+   "title": "Competition ↔ monopoly: switch between the two",
+   "short": "Competition ↔ monopoly",
+   "spot": [
+    "\"transform this competitive market into a monopoly\"",
+    "\"if the market were perfectly competitive instead\"",
+    "\"compare with the competitive outcome\"",
+    "\"if the monopolist behaved like a competitive market\""
+   ],
+   "goal": "Q and p under both market types, and how they compare.",
+   "steps": [
+    {
+     "t": "**Key idea**: same costs, different rule. The competitive **supply curve is the monopolist's MC ⟨= marginal cost⟩ curve** (each firm supplies where p = MC).",
+     "m": [
+      "supply (competition)  =  MC (monopoly)"
+     ]
+    },
+    {
+     "t": "**Competition**: demand meets supply (= MC). Price = MC.",
+     "m": [
+      "P_D(Q) = MC(Q) → Q_c ,  p_c = P_D(Q_c)"
+     ]
+    },
+    {
+     "t": "**Monopoly**: the same MC, but MR = MC. Price read from demand.",
+     "m": [
+      "MR(Q) = MC(Q) → Q_m ,  p_m = P_D(Q_m)"
+     ]
+    },
+    {
+     "t": "**Competition → monopoly** (you're given supply): use the inverse supply as MC, build MR from demand, set MR = MC.",
+     "m": [
+      "MC(Q) = P_S(Q)"
+     ]
+    },
+    {
+     "t": "**Monopoly → competition** (you're given the monopolist's TC ⟨= total cost⟩): MC = dTC/dQ is the supply curve; set demand = MC.",
+     "m": [
+      "MC = dTC/dQ → P_D(Q) = MC(Q)"
+     ]
+    },
+    {
+     "t": "**Compare**: the monopoly sells **less** at a **higher** price; CS ⟨= consumer surplus⟩ falls, PS ⟨= producer surplus⟩ rises, and the lost trades are the DWL ⟨= deadweight loss⟩.",
+     "m": [
+      "Q_m < Q_c ,  p_m > p_c ,  DWL = area between demand and MC from Q_m to Q_c"
+     ]
+    }
+   ],
+   "traps": [
+    "**Many identical firms** with a U-shaped AC (e.g. TC = 3q² + q + 12): the competitive outcome is the **long-run** one — p = min AC with many firms — not one firm setting p = MC.",
+    "Don't use MR in the competitive case: a price taker ⟨= too small to change the price, takes it as given⟩'s MR is just p."
+   ],
+   "examples": [
+    {
+     "src": "Regular 2024/25 · Q2 D (competition → monopoly)",
+     "q": "Sugary drinks: demand p = 1200 − 4Q, competitive supply p = 2Q. Turn the market into a monopoly with MC = 2Q.",
+     "lines": [
+      {
+       "s": "P_D(Q) = P_S(Q)",
+       "n": "1200 − 4Q = 2Q → Q_c = 200, p_c = 400"
+      },
+      {
+       "s": "MR = a − 2b·Q ,  MC = P_S(Q)",
+       "n": "MR = 1200 − 8Q ,  MC = 2Q"
+      },
+      {
+       "s": "MR(Q) = MC(Q)",
+       "n": "1200 − 8Q = 2Q → Q_m = 120"
+      },
+      {
+       "s": "p_m = P_D(Q_m)",
+       "n": "1200 − 4·120 = 720"
+      }
+     ],
+     "ans": "Competition Q = 200, p = 400; monopoly Q = 120, p = 720"
+    },
+    {
+     "src": "Retake 2024/25 · Q1 C (monopoly → competition)",
+     "q": "Starfly: p = 100 − Q, TC = 10Q (MC = 10).",
+     "lines": [
+      {
+       "s": "MR(Q) = MC",
+       "n": "100 − 2Q = 10 → Q_m = 45, p_m = 55"
+      },
+      {
+       "s": "P_D(Q) = MC",
+       "n": "100 − Q = 10 → Q_c = 90, p_c = 10"
+      },
+      {
+       "s": "DWL = ½·(p_m − MC)·(Q_c − Q_m)",
+       "n": "½·45·45 = 1012.5"
+      }
+     ],
+     "ans": "Monopoly (45, 55) vs competition (90, 10), DWL 1012.5"
+    },
+    {
+     "src": "Retake 2020/21 · Q1 (many firms vs one monopolist)",
+     "q": "Each firm: TC = 3q² + q + 12. Market demand Q = 121 − p.",
+     "lines": [
+      {
+       "s": "competition, long run: dAC/dq = 0",
+       "n": "AC = 3q + 1 + 12/q → 3 = 12/q² → q = 2, p = AC(2) = 13"
+      },
+      {
+       "s": "Q = Q_D(p_LR) ,  n = Q/q",
+       "n": "Q = 121 − 13 = 108 → 54 firms"
+      },
+      {
+       "s": "monopoly with this TC: MR = MC",
+       "n": "p = 121 − Q → MR = 121 − 2Q ;  MC = 6Q + 1 → 121 − 2Q = 6Q + 1 → Q = 15"
+      },
+      {
+       "s": "p_m = P_D(Q_m)",
+       "n": "121 − 15 = 106"
+      }
+     ],
+     "ans": "Competition: Q = 108 at p = 13 (54 firms). Monopoly: Q = 15 at p = 106"
+    }
+   ],
+   "next": [],
+   "fig": "l10-monopoly.png",
+   "figCaption": "Competition sells Qc at p = MC; the monopoly sells Qm < Qc at a higher price; the triangle between them is the DWL.",
+   "write": "**Compare the competitive outcome with the monopoly outcome.**\n\n1. In a competitive market firms supply where price = marginal cost ⟨= extra cost of one more unit⟩, so the supply curve is the MC curve: MC = 2Q.\n2. Competition: demand = supply, 1200 − 4Q = 2Q, so Q_c = 200 and p_c = 400.\n3. A monopolist with the same MC sets MR = MC. With demand p = 1200 − 4Q, MR = 1200 − 8Q.\n4. 1200 − 8Q = 2Q gives Q_m = 120, and the price from demand is p_m = 1200 − 4·120 = 720.\n5. The monopoly sells less (120 < 200) at a higher price (720 > 400); consumer surplus ⟨= what buyers would pay minus what they pay⟩ falls and there is a deadweight loss ⟨= value of trades that no longer happen⟩.\n\n**Answer:** Competition: Q = 200, p = 400. Monopoly: Q = 120, p = 720.",
+   "freq": {
+    "recent": 3,
+    "old": 0,
+    "stars": 2
+   }
   }
  }
 }

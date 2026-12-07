@@ -3520,6 +3520,46 @@ for ex in N["ext-pos"]["examples"]:
         ex["lines"].insert(2, L("why s* = MB_E: a subsidy s works like adding s to demand → to reach the social optimum, add exactly MB_E",
                                 "check with s = 40:  200 − 2Q = 2Q − 40 → 4Q = 240 → Q = 60 = Q_social ✓"))
 
+
+# ============================================================ COMPETITION ↔ MONOPOLY (switch between the two)
+recipe("mono-vs-comp", "Monopoly", "Competition ↔ monopoly: switch between the two", short="Competition ↔ monopoly",
+ spot=["\"transform this competitive market into a monopoly\"", "\"if the market were perfectly competitive instead\"", "\"compare with the competitive outcome\"", "\"if the monopolist behaved like a competitive market\""],
+ goal="Q and p under both market types, and how they compare.",
+ steps=[("**Key idea**: same costs, different rule. The competitive **supply curve is the monopolist's MC curve** (each firm supplies where p = MC).", "supply (competition)  =  MC (monopoly)"),
+        ("**Competition**: demand meets supply (= MC). Price = MC.", "P_D(Q) = MC(Q) → Q_c ,  p_c = P_D(Q_c)"),
+        ("**Monopoly**: the same MC, but MR = MC. Price read from demand.", "MR(Q) = MC(Q) → Q_m ,  p_m = P_D(Q_m)"),
+        ("**Competition → monopoly** (you're given supply): use the inverse supply as MC, build MR from demand, set MR = MC.", "MC(Q) = P_S(Q)"),
+        ("**Monopoly → competition** (you're given the monopolist's TC): MC = dTC/dQ is the supply curve; set demand = MC.", "MC = dTC/dQ → P_D(Q) = MC(Q)"),
+        ("**Compare**: the monopoly sells **less** at a **higher** price; CS falls, PS rises, and the lost trades are the DWL.", "Q_m < Q_c ,  p_m > p_c ,  DWL = area between demand and MC from Q_m to Q_c")],
+ traps=["**Many identical firms** with a U-shaped AC (e.g. TC = 3q² + q + 12): the competitive outcome is the **long-run** one — p = min AC with many firms — not one firm setting p = MC.",
+        "Don't use MR in the competitive case: a price taker's MR is just p."],
+ examples=[("Regular 2024/25 · Q2 D (competition → monopoly)", "Sugary drinks: demand p = 1200 − 4Q, competitive supply p = 2Q. Turn the market into a monopoly with MC = 2Q.",
+   [L("P_D(Q) = P_S(Q)", "1200 − 4Q = 2Q → Q_c = 200, p_c = 400"),
+    L("MR = a − 2b·Q ,  MC = P_S(Q)", "MR = 1200 − 8Q ,  MC = 2Q"),
+    L("MR(Q) = MC(Q)", "1200 − 8Q = 2Q → Q_m = 120"),
+    L("p_m = P_D(Q_m)", "1200 − 4·120 = 720")], "Competition Q = 200, p = 400; monopoly Q = 120, p = 720"),
+  ("Retake 2024/25 · Q1 C (monopoly → competition)", "Starfly: p = 100 − Q, TC = 10Q (MC = 10).",
+   [L("MR(Q) = MC", "100 − 2Q = 10 → Q_m = 45, p_m = 55"),
+    L("P_D(Q) = MC", "100 − Q = 10 → Q_c = 90, p_c = 10"),
+    L("DWL = ½·(p_m − MC)·(Q_c − Q_m)", "½·45·45 = 1012.5")], "Monopoly (45, 55) vs competition (90, 10), DWL 1012.5"),
+  ("Retake 2020/21 · Q1 (many firms vs one monopolist)", "Each firm: TC = 3q² + q + 12. Market demand Q = 121 − p.",
+   [L("competition, long run: dAC/dq = 0", "AC = 3q + 1 + 12/q → 3 = 12/q² → q = 2, p = AC(2) = 13"),
+    L("Q = Q_D(p_LR) ,  n = Q/q", "Q = 121 − 13 = 108 → 54 firms"),
+    L("monopoly with this TC: MR = MC", "p = 121 − Q → MR = 121 − 2Q ;  MC = 6Q + 1 → 121 − 2Q = 6Q + 1 → Q = 15"),
+    L("p_m = P_D(Q_m)", "121 − 15 = 106")], "Competition: Q = 108 at p = 13 (54 firms). Monopoly: Q = 15 at p = 106")],
+ fig="l10-monopoly.png", figCaption="Competition sells Qc at p = MC; the monopoly sells Qm < Qc at a higher price; the triangle between them is the DWL.")
+N["mono-vs-comp"]["write"] = """**Compare the competitive outcome with the monopoly outcome.**
+
+1. In a competitive market firms supply where price = marginal cost, so the supply curve is the MC curve: MC = 2Q.
+2. Competition: demand = supply, 1200 − 4Q = 2Q, so Q_c = 200 and p_c = 400.
+3. A monopolist with the same MC sets MR = MC. With demand p = 1200 − 4Q, MR = 1200 − 8Q.
+4. 1200 − 8Q = 2Q gives Q_m = 120, and the price from demand is p_m = 1200 − 4·120 = 720.
+5. The monopoly sells less (120 < 200) at a higher price (720 > 400); consumer surplus falls and there is a deadweight loss.
+
+**Answer:** Competition: Q = 200, p = 400. Monopoly: Q = 120, p = 720."""
+N["mono-one"]["options"].insert(1, dict(label="Compare with perfect competition", cue="\"If the market were competitive\" / \"turn it into a monopoly\": same MC, p = MC vs MR = MC.", to="mono-vs-comp"))
+N["pc"]["options"].append(dict(label="What if it were a monopoly?", cue="Turn the competitive market into a monopoly (or the other way round): supply = the monopolist's MC.", to="mono-vs-comp"))
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {
@@ -3528,7 +3568,7 @@ FREQ = {
  "r-attitude": (2, 2), "r-eu": (4, 2), "r-ce": (7, 0), "r-insurance": (1, 3), "r-redis": (1, 0),
  "pc-costs": (4, 0), "pc-sr": (6, 0), "pc-nfirms": (3, 0), "pc-lr": (7, 0), "pc-supply": (1, 0), "pc-production": (3, 1),
  "pc-costfn": (1, 0), "pc-mp": (1, 0),
- "mono-basic": (6, 4), "mono-pd": (4, 0), "mono-uniform": (2, 0), "mono-welfare": (4, 0), "mono-tax": (1, 0),
+ "mono-basic": (6, 4), "mono-vs-comp": (3, 0), "mono-pd": (4, 0), "mono-uniform": (2, 0), "mono-welfare": (4, 0), "mono-tax": (1, 0),
  "mono-subsidy": (1, 0), "mono-cap": (1, 0), "mono-lerner": (1, 0), "mono-elast": (1, 0),
  "o-cournot": (0, 2), "o-stackelberg": (0, 1), "o-bertrand": (0, 1),
  "sd-eq": (8, 2), "sd-aggregate": (1, 2), "sd-elast": (8, 1), "sd-tax": (8, 0), "sd-share": (3, 0), "sd-welfare": (7, 0),
