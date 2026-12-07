@@ -2567,7 +2567,7 @@
       },
       {
        "s": "p_b = P_D(Q) ,  p_s = p_b + s",
-       "n": "consumers pay 200 − 130 = 70, producers get 70 + 60 = 130"
+       "n": "consumers pay 200 − 2·65 = 70, producers get 70 + 60 = 130"
       },
       {
        "s": "Cost = s·Q",
@@ -11305,7 +11305,7 @@
    "examples": [
     {
      "src": "Regular 2024/25 · Q2 B (subsidy paid to producers)",
-     "q": "Vaccines: inverse demand p = 200 − 2Q, inverse supply p = 2Q. The benefit comes from citizens getting vaccinated (consumption). The government gives a subsidy s = 60 per vaccine **to producers**. New Q, price consumers pay, price producers pocket, cost?",
+     "q": "Vaccines: inverse demand p = 200 − 2Q, inverse supply p = 2Q. The government gives a subsidy s = 60 per vaccine **to producers**. New Q, price consumers pay, price producers pocket, cost?\n\n*(Our note: the benefit comes from citizens getting vaccinated → a consumption externality, even though producers get the subsidy.)*",
      "lines": [
       {
        "s": "P_D(Q) = P_S(Q) − s",
@@ -11313,7 +11313,7 @@
       },
       {
        "s": "p_b = P_D(Q) ,  p_s = p_b + s",
-       "n": "consumers pay 200 − 130 = 70 ;  producers get 70 + 60 = 130"
+       "n": "consumers pay 200 − 2·65 = 70 ;  producers get 70 + 60 = 130"
       },
       {
        "s": "cost = s·Q",
@@ -11324,7 +11324,7 @@
     },
     {
      "src": "Regular 2024/25 · Q2 C (was the subsidy too high?)",
-     "q": "Vaccines: inverse demand p = 200 − 2Q, inverse supply p = 2Q. The benefit comes from citizens getting vaccinated (consumption). The true external benefit is MB_E = 40 per vaccine. Social optimum? Was s = 60 too high? How much would the government save with the optimal subsidy?",
+     "q": "Vaccines: inverse demand p = 200 − 2Q, inverse supply p = 2Q. The true external benefit is MB_E = 40 per vaccine. Social optimum? Was s = 60 too high? How much would the government save with the optimal subsidy?",
      "lines": [
       {
        "s": "p = P_D(Q) + MB_E",

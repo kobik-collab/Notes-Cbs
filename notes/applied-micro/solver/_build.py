@@ -408,7 +408,7 @@ recipe("sd-subsidy", "Subsidies", "A per-unit subsidy", short="Subsidy",
         ("Government cost = s · Q.")],
  examples=[("Regular 2024/25 · Q2 B", "p = 200 − 2Q (demand), p = 2Q (supply), s = 60.",
    ["200 − 2Q = 2Q − 60 → 260 = 4Q → Q = 65",
-    "consumers pay 200 − 130 = 70, producers get 70 + 60 = 130",
+    "consumers pay 200 − 2·65 = 70, producers get 70 + 60 = 130",
     "cost = 60 · 65 = 3900"], "Q = 65, pay 70, pocket 130, cost 3900")],
  next=[("Optimal (Pigouvian) subsidy", "ext-pos")])
 
@@ -3402,11 +3402,11 @@ N["sd-subsidy"]["next"] = N["sd-subsidy"].get("next", []) + [dict(label="Was the
 
 
 # ---- the vaccine exam questions as examples ON the positive-consumption page
-VAC = "Vaccines: inverse demand p = 200 − 2Q, inverse supply p = 2Q. The benefit comes from citizens getting vaccinated (consumption)."
+VAC = "Vaccines: inverse demand p = 200 − 2Q, inverse supply p = 2Q."
 N["ext-pos-cons"]["examples"].insert(0, dict(src="Regular 2024/25 · Q2 B (subsidy paid to producers)",
-  q=VAC + " The government gives a subsidy s = 60 per vaccine **to producers**. New Q, price consumers pay, price producers pocket, cost?",
+  q=VAC + " The government gives a subsidy s = 60 per vaccine **to producers**. New Q, price consumers pay, price producers pocket, cost?\n\n*(Our note: the benefit comes from citizens getting vaccinated → a consumption externality, even though producers get the subsidy.)*",
   lines=[L("P_D(Q) = P_S(Q) − s", "200 − 2Q = 2Q − 60 → 4Q = 260 → Q = 65"),
-         L("p_b = P_D(Q) ,  p_s = p_b + s", "consumers pay 200 − 130 = 70 ;  producers get 70 + 60 = 130"),
+         L("p_b = P_D(Q) ,  p_s = p_b + s", "consumers pay 200 − 2·65 = 70 ;  producers get 70 + 60 = 130"),
          L("cost = s·Q", "60 · 65 = 3,900")],
   ans="Q = 65, consumers pay 70, producers pocket 130, the subsidy costs 3,900. (Paying it to consumers instead would give the same Q and prices.)"))
 N["ext-pos-cons"]["examples"].insert(1, dict(src="Regular 2024/25 · Q2 C (was the subsidy too high?)",
