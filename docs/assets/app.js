@@ -442,6 +442,7 @@ async function renderSolver(subject, ids) {
           ${(e.lines || []).length ? '' : ''}<div class="sv-math"${(e.lines || []).length ? '' : ' style="display:none"'}>${(e.lines || []).map((l) => (l && typeof l === 'object')
             ? `<div class="sv-exl"><div class="sv-sym">${M(l.s)}</div><div>${M(l.n)}</div></div>`
             : `<div class="sv-exl"><div>${M(l)}</div></div>`).join('')}</div>
+          ${e.after ? `<div class="sv-after"><div class="sv-after-label">${M(e.afterLabel || 'New matrix')}</div>${svBlock(e.after)}</div>` : ''}
           ${e.ans ? `<div class="sv-ans">✅ ${M(e.ans)}</div>` : ''}
         </details>
       </div>`).join('');

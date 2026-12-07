@@ -3560,6 +3560,28 @@ N["mono-vs-comp"]["write"] = """**Compare the competitive outcome with the monop
 N["mono-one"]["options"].insert(1, dict(label="Compare with perfect competition", cue="\"If the market were competitive\" / \"turn it into a monopoly\": same MC, p = MC vs MR = MC.", to="mono-vs-comp"))
 N["pc"]["options"].append(dict(label="What if it were a monopoly?", cue="Turn the competitive market into a monopoly (or the other way round): supply = the monopolist's MC.", to="mono-vs-comp"))
 
+
+# ============================================================ "AFTER" MATRICES: show the new matrix whenever an example changes it
+def after(rid, src_start, table, label="New matrix (NE in bold)"):
+    for ex in N[rid]["examples"]:
+        if ex["src"].startswith(src_start): ex["after"] = table; ex["afterLabel"] = label; return
+    raise KeyError((rid, src_start))
+after("g-surplus", "Regular 2024/25 · Q3 B",
+ "| | High | Low |\n|---|---|---|\n| High | 100, 100 | 25, 25 |\n| Low | 25, 25 | **40, 40** |\n| Stay out | **200, 200** | 20, 20 |",
+ "New matrix: every payoff = total surplus (NE in bold — two of them)")
+after("g-transfer", "Regular 2024/25 · Q3 C",
+ "| | High | Low |\n|---|---|---|\n| High | 50, 50 | 20, 5 |\n| Low | 5, 20 | 20, 20 |\n| Stay out | **51, 149** | 51, −31 |",
+ "New matrix: Stay-out row with the transfer of 51 (the only NE in bold)")
+after("g-commit", "Regular 2023/24 · Q3 B",
+ "| | Dishes | No dishes |\n|---|---|---|\n| Dishes | 5, −6 | **0, 10** |\n| No dishes | 10, −11 | −10, −10 |",
+ "New matrix: Carla's Dishes payoffs minus C = 11 (the only NE in bold)")
+after("g-commit", "Regular 2023/24 · Q3 C",
+ "| | Dishes | No dishes |\n|---|---|---|\n| Dishes | −6, −6 | −11, 10 |\n| No dishes | 10, −11 | **−10, −10** |",
+ "New matrix: both pay C = 11 for Dishes — the dish war (the only NE in bold)")
+after("g-ide", "Regular 2025/26 · Q3 B",
+ "| | B | C |\n|---|---|---|\n| X | 2, 4 | **3, 4** |\n| Y | **3, 4** | 2, 4 |",
+ "What's left after crossing out D, Q, A, Z (the two NE in bold)")
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {

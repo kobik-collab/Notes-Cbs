@@ -110,6 +110,7 @@ def page(i):
         for e in n.get('examples') or []:
             h.append('<div class="box ex"><div class="src">' + m(e.get('src')) + '</div>' + block(e.get('q')) +
                      (('<div class="mt">' + ''.join(exline(l) for l in e.get('lines')) + '</div>') if e.get('lines') else '') +
+                     (f'<div class="after"><div class="al">{m(e.get("afterLabel") or "New matrix")}</div>{block(e["after"])}</div>' if e.get('after') else '') +
                      (f'<div class="ans">✓ {m(e["ans"])}</div>' if e.get('ans') else '') + '</div>')
         if n.get('next'): h.append('<div class="related">Related: ' + ' · '.join(f'<a href="#{x["to"]}">{m(x["label"])} →</a>' for x in n['next'] if x['to'] in N) + '</div>')
     h.append('</section>'); return ''.join(h)
@@ -184,6 +185,7 @@ em { color:#5b6572; }
 .note { color:#b4541a; font-weight: 600; font-size: 11.5pt; margin: -6px 0 12px; } .opt .note { margin: 2px 0 0; font-size: 11pt; }
 .forgot { display:block; font-size: 10.5pt; color:#2c6aa8; margin-top: 4px; } .forgot b { text-decoration: underline; }
 .help table.mx { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 10.5pt; margin: 4px 0 8px; } .help table.mx td, .help table.mx th { text-align: left; padding: 3px 8px; } .help p { font-size: 12pt; }
+.after { margin-top: 8px; } .after .al { font-size: 10.5pt; font-weight: 700; color:#2c6aa8; margin-bottom: 2px; } .after table.mx td strong { color:#176a38; }
 sup, sub { font-size: .7em; } code { font-size: .9em; }
 '''
 doc = f'<!doctype html><html><head><meta charset="utf-8"><title>Applied Micro — Exam Question Solver</title><style>{css}</style></head><body>{"".join(page(i) for i in order)}{"".join(idx)}</body></html>'

@@ -3405,7 +3405,9 @@
        "n": "Left: Rita X, Y · Carl B, C. Nothing more is strictly dominated"
       }
      ],
-     "ans": "{X, Y} for Rita and {B, C} for Carl"
+     "ans": "{X, Y} for Rita and {B, C} for Carl",
+     "after": "| | B | C |\n|---|---|---|\n| X | 2, 4 | **3, 4** |\n| Y | **3, 4** | 2, 4 |",
+     "afterLabel": "What's left after crossing out D, Q, A, Z (the two NE in bold)"
     },
     {
      "src": "Lecture 12 example",
@@ -11996,7 +11998,9 @@
        "n": "(Stay out, High) = 200 and (Low, Low) = 40"
       }
      ],
-     "ans": "Two NE → the government does NOT make (Stay out, High) the only equilibrium; players can get stuck in (Low, Low)"
+     "ans": "Two NE → the government does NOT make (Stay out, High) the only equilibrium; players can get stuck in (Low, Low)",
+     "after": "| | High | Low |\n|---|---|---|\n| High | 100, 100 | 25, 25 |\n| Low | 25, 25 | **40, 40** |\n| Stay out | **200, 200** | 20, 20 |",
+     "afterLabel": "New matrix: every payoff = total surplus (NE in bold — two of them)"
     }
    ],
    "next": [
@@ -12105,7 +12109,9 @@
        "n": "= 200 (the maximum)"
       }
      ],
-     "ans": "Promise 51 if Robin stays out → (Stay out, High) is the only NE, W = 200, Cecilia keeps 149"
+     "ans": "Promise 51 if Robin stays out → (Stay out, High) is the only NE, W = 200, Cecilia keeps 149",
+     "after": "| | High | Low |\n|---|---|---|\n| High | 50, 50 | 20, 5 |\n| Low | 5, 20 | 20, 20 |\n| Stay out | **51, 149** | 51, −31 |",
+     "afterLabel": "New matrix: Stay-out row with the transfer of 51 (the only NE in bold)"
     }
    ],
    "next": [
@@ -12199,7 +12205,9 @@
        "n": "Dishes 0 > No −10 → Rita does the dishes"
       }
      ],
-     "ans": "C = 11 → unique NE (Dishes, No dishes) = (0, 10)"
+     "ans": "C = 11 → unique NE (Dishes, No dishes) = (0, 10)",
+     "after": "| | Dishes | No dishes |\n|---|---|---|\n| Dishes | 5, −6 | **0, 10** |\n| No dishes | 10, −11 | −10, −10 |",
+     "afterLabel": "New matrix: Carla's Dishes payoffs minus C = 11 (the only NE in bold)"
     },
     {
      "src": "Regular 2023/24 · Q3 C (both commit: dish war)",
@@ -12222,7 +12230,9 @@
        "n": "No dishes is already dominant → same NE, nothing changes"
       }
      ],
-     "ans": "Dish war: unique NE (No, No) = (−10, −10), the worst cell for both"
+     "ans": "Dish war: unique NE (No, No) = (−10, −10), the worst cell for both",
+     "after": "| | Dishes | No dishes |\n|---|---|---|\n| Dishes | −6, −6 | −11, 10 |\n| No dishes | 10, −11 | **−10, −10** |",
+     "afterLabel": "New matrix: both pay C = 11 for Dishes — the dish war (the only NE in bold)"
     }
    ],
    "next": [

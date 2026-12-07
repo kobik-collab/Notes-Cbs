@@ -569,3 +569,5 @@ main {
 .sv-note { color: #b4541a; font-weight: 600; font-size: 16px; margin: -14px 0 22px; } .sv-opt .sv-note { margin: 4px 0 0; }
 .sv-forgot { display: block; font-size: 15px; color: var(--accent-2); margin-top: 6px; } .sv-forgot b { text-decoration: underline; }
 .sv-ans { font-weight: 400 !important; } .sv-ans strong { font-weight: 700; }
+.sv-after { margin-top: 12px; } .sv-after-label { font-size: 15px; font-weight: 700; color: var(--accent-2); margin-bottom: 4px; }
+.sv-after .sv-table td strong { color: #176a38; }
