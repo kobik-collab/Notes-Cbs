@@ -3025,6 +3025,12 @@
      "m": [
       "difference = s_old·Q_old − MB_E·Q_social"
      ]
+    },
+    {
+     "t": "**Why s* = MB_E**: a subsidy of s per unit moves the market exactly like adding s to demand. The social optimum adds MB_E to demand — so the subsidy that hits it is s = MB_E.",
+     "m": [
+      "P_D(Q) = P_S(Q) − s  with s = MB_E  ⇔  P_D(Q) + MB_E = P_S(Q)"
+     ]
     }
    ],
    "traps": [],
@@ -11304,7 +11310,8 @@
     {
      "t": "Fix: tax (harm) or subsidy (benefit) **= the external effect per unit**, on the same side that causes it.",
      "m": [
-      "t* = MC_E   ·   s* = MB_E"
+      "t* = MC_E   ·   s* = MB_E",
+      "why: a tax t shifts the market like subtracting t from the curve → t = MC_E lands exactly on Q_social"
      ]
     }
    ],
@@ -11414,7 +11421,8 @@
     {
      "t": "Fix: tax (harm) or subsidy (benefit) **= the external effect per unit**, on the same side that causes it.",
      "m": [
-      "t* = MC_E   ·   s* = MB_E"
+      "t* = MC_E   ·   s* = MB_E",
+      "why: a tax t shifts the market like subtracting t from the curve → t = MC_E lands exactly on Q_social"
      ]
     }
    ],
@@ -11524,7 +11532,8 @@
     {
      "t": "Fix: tax (harm) or subsidy (benefit) **= the external effect per unit**, on the same side that causes it.",
      "m": [
-      "t* = MC_E   ·   s* = MB_E"
+      "t* = MC_E   ·   s* = MB_E",
+      "why: a subsidy s shifts the market like adding s to the curve → s = MB_E lands exactly on Q_social"
      ]
     }
    ],
@@ -11558,6 +11567,10 @@
      "q": "Vaccines: inverse demand p = 200 − 2Q, inverse supply p = 2Q. The true external benefit is MB_E = 40 per vaccine. Social optimum? Was s = 60 too high? How much would the government save with the optimal subsidy?",
      "lines": [
       {
+       "s": "MB_E is given in the question",
+       "n": "\"the marginal externality benefit … is actually MB_E = 40\" → the benefit to OTHER people per vaccine"
+      },
+      {
        "s": "p = P_D(Q) + MB_E",
        "n": "p = 200 − 2Q + 40 = 240 − 2Q"
       },
@@ -11568,6 +11581,10 @@
       {
        "s": "Q with s = 60 vs Q_social",
        "n": "65 > 60 → the subsidy was too high"
+      },
+      {
+       "s": "why s* = MB_E: a subsidy s works like adding s to demand → to reach the social optimum, add exactly MB_E",
+       "n": "check with s = 40:  200 − 2Q = 2Q − 40 → 4Q = 240 → Q = 60 = Q_social ✓"
       },
       {
        "s": "s* = MB_E ;  cost = s*·Q_social",
@@ -11689,7 +11706,8 @@
     {
      "t": "Fix: tax (harm) or subsidy (benefit) **= the external effect per unit**, on the same side that causes it.",
      "m": [
-      "t* = MC_E   ·   s* = MB_E"
+      "t* = MC_E   ·   s* = MB_E",
+      "why: a subsidy s shifts the market like adding s to the curve → s = MB_E lands exactly on Q_social"
      ]
     }
    ],

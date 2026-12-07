@@ -3495,6 +3495,24 @@ N["ext-pos"]["fig"] = "ext-pos-vaccines.png"; N["ext-pos"]["figCaption"] = "Mark
 N["ext-neg-cons"]["fig"] = "ext-neg-sugar.png"; N["ext-neg-cons"]["figCaption"] = "The sugary-drinks exam: market Q = 200, social optimum Q = 120 (demand − 480)."
 N["ext-neg"]["fig"] = "ext-neg-sugar.png"; N["ext-neg"]["figCaption"] = "Market Q = 200, social optimum Q = 120. A tax of 480 (or the monopoly) brings Q down to 120."
 
+
+# ---- say where MB_E comes from and WHY the optimal subsidy = MB_E (vaccine Q2 C)
+def _vax_fix(ex):
+    L0 = L("MB_E is given in the question", "\"the marginal externality benefit … is actually MB_E = 40\" → the benefit to OTHER people per vaccine")
+    idx = next(i for i, l in enumerate(ex["lines"]) if isinstance(l, dict) and l["s"].startswith("s* = MB_E"))
+    why = L("why s* = MB_E: a subsidy s works like adding s to demand → to reach the social optimum, add exactly MB_E",
+            "check with s = 40:  200 − 2Q = 2Q − 40 → 4Q = 240 → Q = 60 = Q_social ✓")
+    ex["lines"] = [L0] + ex["lines"][:idx] + [why] + ex["lines"][idx:]
+for rid in ("ext-pos-cons", "ext-pos"):
+    for ex in N[rid]["examples"]:
+        if "MB_E = 40" in ex["q"] or ex["src"].startswith("Regular 2024/25 · Q2 C"):
+            if any(isinstance(l, dict) and l["s"].startswith("s* = MB_E") for l in ex["lines"]): _vax_fix(ex)
+add_step("ext-pos", "**Why s* = MB_E**: a subsidy of s per unit moves the market exactly like adding s to demand. The social optimum adds MB_E to demand — so the subsidy that hits it is s = MB_E.", "P_D(Q) = P_S(Q) − s  with s = MB_E  ⇔  P_D(Q) + MB_E = P_S(Q)")
+for rid in ("ext-pos-cons", "ext-pos-prod"):
+    N[rid]["steps"][4]["m"] = N[rid]["steps"][4]["m"] + ["why: a subsidy s shifts the market like adding s to the curve → s = MB_E lands exactly on Q_social"]
+for rid in ("ext-neg-cons", "ext-neg-prod"):
+    N[rid]["steps"][4]["m"] = N[rid]["steps"][4]["m"] + ["why: a tax t shifts the market like subtracting t from the curve → t = MC_E lands exactly on Q_social"]
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {
