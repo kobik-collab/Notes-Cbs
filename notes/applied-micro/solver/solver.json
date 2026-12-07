@@ -3788,7 +3788,20 @@
     }
    ],
    "traps": [],
-   "examples": [],
+   "examples": [
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "We play a **dictator game** instead: the receiver cannot reject. What do theory and data say?",
+     "lines": [],
+     "ans": "Theory (selfish): the dictator keeps **everything** (gives 0). Data: many still give something (often 10–30%), which shows **altruism / fairness**. Offers are **lower** than in the ultimatum game, because there is no fear of rejection — so part of ultimatum offers is strategic, not pure kindness."
+    },
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "We play for 10,000 dkk instead of 100 dkk. Would receivers still reject low offers?",
+     "lines": [],
+     "ans": "Rejection gets **more costly** (rejecting 10% means losing 1,000 dkk), so receivers are likely to accept **lower percentages**, and proposers may offer a bit less in %. Fairness still matters, but people trade it off against more money. Theory is unchanged: accept anything > 0."
+    }
+   ],
    "next": [],
    "fig": null,
    "figCaption": null,
@@ -3832,7 +3845,26 @@
     }
    ],
    "traps": [],
-   "examples": [],
+   "examples": [
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "Each 1 dkk put in the pot now returns 1.2 dkk to **each** of the 4 players (instead of 0.5). What changes?",
+     "lines": [],
+     "ans": "Now putting in 1 dkk gives **you** 1.2 > 1 back, so contributing is **individually rational**: the Nash equilibrium becomes contributing **everything**, the same as the social optimum. Free-riding disappears because helping the group also helps you."
+    },
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "Players see who contributed what, and can **reward** high contributors afterwards. Effect?",
+     "lines": [],
+     "ans": "Contributions likely **rise**: rewards and reputation make cooperating pay. Counter: rewarding costs money too, and in the **last round** there is no future to protect, so contributions may still fall at the end."
+    },
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "The group only gets the pot if total contributions reach 20 dkk (a threshold). Effect?",
+     "lines": [],
+     "ans": "A threshold gives a clear **coordination target**: if others are close, my contribution can be decisive, so contributing is more attractive and groups often reach it. Risk: if people expect others to fail, nobody contributes (two equilibria, like a coordination game)."
+    }
+   ],
    "next": [],
    "fig": null,
    "figCaption": null,
@@ -5247,7 +5279,20 @@
     }
    ],
    "traps": [],
-   "examples": [],
+   "examples": [
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "The prisoner's dilemma is played repeatedly, but after each round there is a 90% chance of another round (no known end). Prediction?",
+     "lines": [],
+     "ans": "With **no known last round**, backward induction doesn't start, so **cooperation can be an equilibrium**: \"I cooperate as long as you do\" (tit-for-tat / grim trigger) works because defecting today loses future cooperation. With a high continuation chance (90%), the future matters enough to sustain cooperation."
+    },
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "Players can talk before each round of a finitely repeated prisoner's dilemma. Effect?",
+     "lines": [],
+     "ans": "Theory: talk is **cheap**, so the prediction (defect every round) doesn't change. Data: communication usually **raises cooperation** — promises create trust and guilt about breaking them — but defection still tends to rise near the end."
+    }
+   ],
    "next": [],
    "fig": null,
    "figCaption": null,

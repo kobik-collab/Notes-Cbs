@@ -3136,6 +3136,23 @@ N["d-pit"]["examples"].insert(0, dict(src="Regular 2024/25 · Q3 D (asked before
   q="Buyers now cause a negative externality by consuming oranges. Change the rules so less is traded. Which players react, and how?",
   lines=[], ans="Charge buyers a **fee per orange** equal to the external damage (or cap the number of trades). The **marginal buyers** react — e.g. a buyer whose max willingness to pay is just above 0.98 no longer buys, while high-WTP buyers still trade. Quantity falls below 40, toward the social optimum."))
 
+
+# ---- more twists for the other class games
+twist("d-public", "Each 1 dkk put in the pot now returns 1.2 dkk to **each** of the 4 players (instead of 0.5). What changes?",
+ "Now putting in 1 dkk gives **you** 1.2 > 1 back, so contributing is **individually rational**: the Nash equilibrium becomes contributing **everything**, the same as the social optimum. Free-riding disappears because helping the group also helps you.")
+twist("d-public", "Players see who contributed what, and can **reward** high contributors afterwards. Effect?",
+ "Contributions likely **rise**: rewards and reputation make cooperating pay. Counter: rewarding costs money too, and in the **last round** there is no future to protect, so contributions may still fall at the end.")
+twist("d-public", "The group only gets the pot if total contributions reach 20 dkk (a threshold). Effect?",
+ "A threshold gives a clear **coordination target**: if others are close, my contribution can be decisive, so contributing is more attractive and groups often reach it. Risk: if people expect others to fail, nobody contributes (two equilibria, like a coordination game).")
+twist("d-ultimatum", "We play a **dictator game** instead: the receiver cannot reject. What do theory and data say?",
+ "Theory (selfish): the dictator keeps **everything** (gives 0). Data: many still give something (often 10–30%), which shows **altruism / fairness**. Offers are **lower** than in the ultimatum game, because there is no fear of rejection — so part of ultimatum offers is strategic, not pure kindness.")
+twist("d-ultimatum", "We play for 10,000 dkk instead of 100 dkk. Would receivers still reject low offers?",
+ "Rejection gets **more costly** (rejecting 10% means losing 1,000 dkk), so receivers are likely to accept **lower percentages**, and proposers may offer a bit less in %. Fairness still matters, but people trade it off against more money. Theory is unchanged: accept anything > 0.")
+twist("g-repeated", "The prisoner's dilemma is played repeatedly, but after each round there is a 90% chance of another round (no known end). Prediction?",
+ "With **no known last round**, backward induction doesn't start, so **cooperation can be an equilibrium**: \"I cooperate as long as you do\" (tit-for-tat / grim trigger) works because defecting today loses future cooperation. With a high continuation chance (90%), the future matters enough to sustain cooperation.")
+twist("g-repeated", "Players can talk before each round of a finitely repeated prisoner's dilemma. Effect?",
+ "Theory: talk is **cheap**, so the prediction (defect every round) doesn't change. Data: communication usually **raises cooperation** — promises create trust and guilt about breaking them — but defection still tends to rise near the end.")
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {
