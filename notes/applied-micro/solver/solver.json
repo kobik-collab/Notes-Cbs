@@ -1056,6 +1056,12 @@
      "t": "Profit = p·q − TC(q).",
      "m": [
       "π = p·q* − TC(q*)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -1156,6 +1162,12 @@
      "t": "Put the price into market demand → total Q.",
      "m": [
       "Q = Q_D(p)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -1241,6 +1253,12 @@
      "t": "Long-run price = AC at that q.",
      "m": [
       "p_LR = AC(q_LR)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -1427,6 +1445,10 @@
       {
        "to": "tb-solve",
        "q": "Forgot how to solve the equation?"
+      },
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
       }
      ]
     },
@@ -1628,6 +1650,10 @@
       {
        "to": "tb-quad",
        "q": "Forgot how to solve q² = … or a quadratic?"
+      },
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
       }
      ]
     }
@@ -1905,6 +1931,12 @@
      "t": "Under the cap, demand becomes **flat** at the cap. For those units, MR = the cap.",
      "m": [
       "p ≤ p̄ → MR = p̄ for Q up to Q_D(p̄)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -2013,6 +2045,10 @@
       {
        "to": "tb-solve",
        "q": "Forgot how to solve the equation?"
+      },
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
       }
      ]
     },
@@ -2172,6 +2208,10 @@
       {
        "to": "tb-flip",
        "q": "Forgot how to flip Q = … into p = … (or back)?"
+      },
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
       }
      ]
     },
@@ -2399,6 +2439,10 @@
       {
        "to": "tb-solve",
        "q": "Forgot how to solve the equation?"
+      },
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
       }
      ]
     },
@@ -2550,6 +2594,12 @@
      "t": "Target Q given? The subsidy = demand price − supply price **at that Q**.",
      "m": [
       "s = P_D(Q_target) − P_S(Q_target)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     }
    ],
@@ -2611,6 +2661,12 @@
      "t": "Find the top of demand (price where Q = 0).",
      "m": [
       "top = P_D(0)   (price where Q = 0)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -2848,6 +2904,12 @@
      "m": [
       "P_D(Q) = P_S(Q) + MC_E → Q_social",
       "a − b·Q = e + f·Q + MC_E  →  Q_social = (a − e − MC_E)/(b + f)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -2937,6 +2999,12 @@
      "t": "Social demand = private demand + MB_E.",
      "m": [
       "P_social(Q) = P_D(Q) + MB_E"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -4375,6 +4443,12 @@
      "t": "Market **supply** of several firms: add quantities the same way.",
      "m": [
       "Q_S(p) = Σ q_j(p)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     }
    ],
@@ -4489,6 +4563,12 @@
      "t": "Find the price **without** tax (P*) and the price buyers pay **with** tax (p_b ⟨= price buyers pay⟩).",
      "m": [
       "Q_D(P*) = Q_S(P*) → P* ;  tax → p_b"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -4573,6 +4653,12 @@
      "t": "Do the tax in each market (p_b = p_s ⟨= price sellers keep⟩ + t).",
      "m": [
       "P_D(Q) − t = P_S(Q) in each market"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -4641,6 +4727,10 @@
       {
        "to": "tb-flip",
        "q": "Forgot how to flip Q = … into p = … (or back)?"
+      },
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
       }
      ]
     },
@@ -4787,6 +4877,10 @@
       {
        "to": "tb-solve",
        "q": "Forgot how to solve the equation?"
+      },
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
       }
      ]
     },
@@ -4954,6 +5048,10 @@
       {
        "to": "tb-solve",
        "q": "Forgot how to solve the equation?"
+      },
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
       }
      ]
     },
@@ -5035,6 +5133,12 @@
      "t": "Supply: P = MC for prices **above** min AVC. Below it: Q = 0.",
      "m": [
       "p = MC(q) for p ≥ min AVC ;  q = 0 below"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -5639,6 +5743,12 @@
      "t": "EU = Σ probability · U(money). Apply U **before** averaging.",
      "m": [
       "EU = Σ p_i·U(Y_i)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -5709,6 +5819,12 @@
      "t": "Compute EU ⟨= expected utility⟩.",
      "m": [
       "EU = Σ p_i·U(Y_i)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -5808,6 +5924,12 @@
      "t": "EU ⟨= expected utility⟩ without protection = Σ p · U(wealth in each case).",
      "m": [
       "EU = Σ p_i·U(W_i)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -5918,6 +6040,12 @@
      "t": "Check with numbers: total U before vs after.",
      "m": [
       "U(Y_A + 1) + U(Y_B − 1)  vs  U(Y_A) + U(Y_B)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     }
    ],
@@ -6644,6 +6772,10 @@
       {
        "to": "tb-solve",
        "q": "Forgot how to solve the equation?"
+      },
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
       }
      ]
     },
@@ -6940,6 +7072,12 @@
      "t": "**Lagrangian**: add the budget to U with a λ ⟨= extra utility from one more krone of budget⟩.",
      "m": [
       "𝓛 = U(x, y) + λ·(M − p_x·x − p_y·y)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -7053,6 +7191,12 @@
      "t": "But now the constraint is the **utility level**, not the budget.",
      "m": [
       "U(x, y) = Ū → x, y"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -7147,6 +7291,12 @@
      "t": "Which way at a given price? Put the new value into the curve.",
      "m": [
       "Q_D(p; Y_new) or Q_S(p; cost_new)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -7385,6 +7535,12 @@
      "t": "Buyers pay what demand says at Q̄; sellers' cost is what supply says.",
      "m": [
       "p_b = P_D(Q̄) ,  p_s = P_S(Q̄)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -7667,6 +7823,12 @@
      "t": "Every unit is sold at its WTP ⟨= willingness to pay⟩, so the firm keeps selling until demand = MC ⟨= marginal cost⟩.",
      "m": [
       "P_D(Q) = MC → Q_PD (= competitive Q)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -7953,6 +8115,12 @@
      "t": "No rule: MR = MC.",
      "m": [
       "MR(Q) = MC → Q_m"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -8592,6 +8760,10 @@
       {
        "to": "tb-solve",
        "q": "Forgot how to solve the equation?"
+      },
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
       }
      ]
     },
@@ -8732,6 +8904,12 @@
      "t": "Put the price into both curves.",
      "m": [
       "Q_D(p̂) and Q_S(p̂)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -8875,6 +9053,10 @@
       {
        "to": "tb-solve",
        "q": "Forgot how to solve the equation?"
+      },
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
       }
      ]
     },
@@ -8942,6 +9124,10 @@
       {
        "to": "tb-solve",
        "q": "Forgot how to solve the equation?"
+      },
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
       }
      ]
     },
@@ -9041,6 +9227,12 @@
      "t": "Market supply = number of firms × one firm's supply.",
      "m": [
       "Q_S(p) = n·q(p)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -9386,6 +9578,12 @@
      "t": "q from p = MC ⟨= marginal cost⟩.",
      "m": [
       "p = MC(q)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -10493,6 +10691,12 @@
      "t": "Set MR = MC → Q*. Price from demand.",
      "m": [
       "MR(Q) = MC(Q) → Q* ,  P* = P(Q*)"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -11003,6 +11207,11 @@
    "help": "The small maths moves that show up in almost every question.",
    "options": [
     {
+     "label": "Reading the symbols (P_D(Q), TC(q*) …)",
+     "cue": "What f(…) means, and when to put a number in vs keep the formula and solve.",
+     "to": "tb-notation"
+    },
+    {
      "label": "Flip demand or supply (Q = … ↔ p = …)",
      "cue": "Direct → inverse and back, with the sign kept right.",
      "to": "tb-flip"
@@ -11054,6 +11263,12 @@
      "t": "Market (externality ⟨= an effect on people outside the deal⟩ ignored): demand = supply as usual.",
      "m": [
       "P_D(Q) = P_S(Q) → Q_market, p_market"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -11156,6 +11371,12 @@
      "t": "Market (externality ⟨= an effect on people outside the deal⟩ ignored): demand = supply as usual.",
      "m": [
       "P_D(Q) = P_S(Q) → Q_market, p_market"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -11258,6 +11479,12 @@
      "t": "Market (externality ⟨= an effect on people outside the deal⟩ ignored): demand = supply as usual.",
      "m": [
       "P_D(Q) = P_S(Q) → Q_market, p_market"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -11415,6 +11642,12 @@
      "t": "Market (externality ⟨= an effect on people outside the deal⟩ ignored): demand = supply as usual.",
      "m": [
       "P_D(Q) = P_S(Q) → Q_market, p_market"
+     ],
+     "tools": [
+      {
+       "to": "tb-notation",
+       "q": "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+      }
      ]
     },
     {
@@ -12133,6 +12366,69 @@
    "figCaption": null,
    "note": "Not in the lectures, Butera's notes or past exams — included in case it was played in class or comes up as a variation of the ultimatum game.",
    "write": "1. In the dictator game one player (the dictator) decides how to split a sum of money, and the receiver cannot reject.\n2. **Theory** (selfish players): the dictator keeps everything and gives **0**.\n3. **Data**: many dictators give a positive amount, on average around **20–30%** of the pot, so the selfish prediction is **disconfirmed**.\n4. **Why**: people have **other-regarding preferences** — altruism, fairness and a \"warm glow\" from giving — and care about how they look to others.\n5. **Compared with the ultimatum game**, offers are **lower**, because there is no risk of rejection. This shows that part of the generosity in the ultimatum game is **strategic** (fear of rejection), while part is genuine altruism."
+  },
+  "tb-notation": {
+   "type": "recipe",
+   "tag": "Basic tools",
+   "title": "Reading the symbols: P_D(Q), Q_D(p), TC(q*), U(x, y)",
+   "short": "Reading the symbols",
+   "spot": [
+    "P_D(Q), P_S(Q), Q_D(p), TC(q), MR(Q), U(x, y) in the steps"
+   ],
+   "goal": "The algebra move, done right.",
+   "steps": [
+    {
+     "t": "**f(…)** means: take formula f and put what's in the brackets into it.",
+     "m": [
+      "P_D(Q) = the demand curve as p = …   ·   P_S(Q) = supply as p = …",
+      "Q_D(p) = demand as Q = …   ·   TC(q) = total cost   ·   MR(Q) = marginal revenue"
+     ]
+    },
+    {
+     "t": "**Plain letter inside** (Q, q, p, x) = still unknown → keep the formula and **solve**.",
+     "m": [
+      "P_D(Q) = P_S(Q)  →  200 − 2Q = 2Q  →  Q = 50"
+     ]
+    },
+    {
+     "t": "**Letter with a mark** (Q*, Q_c, q_LR, p̄, p_LR …) = a number you already found → **put it in**.",
+     "m": [
+      "P* = P_D(Q*) with Q* = 65  →  200 − 2·65 = 70"
+     ]
+    },
+    {
+     "t": "**A number inside** → put it in straight away.",
+     "m": [
+      "TC = q² + 4q + 16  →  TC(3) = 9 + 12 + 16 = 37"
+     ]
+    },
+    {
+     "t": "Two letters: U(x, y) → put in both.",
+     "m": [
+      "U = x^{0.5}·y^{0.5}  →  U(4, 9) = 2·3 = 6"
+     ]
+    }
+   ],
+   "traps": [
+    "P_D(Q) is **not** \"P times D times Q\" — it's the demand formula evaluated at Q.",
+    "Subscripts are labels, not numbers: P_D = demand price, P_S = supply price, Q_c = competitive quantity."
+   ],
+   "examples": [
+    {
+     "src": "Monopoly (Rural, 2025/26)",
+     "q": "Demand p = 22 − 2Q, so P_D(Q) = 22 − 2Q. MR = MC gave Q* = 2. Find P* = P_D(Q*).",
+     "lines": [
+      {
+       "s": "P_D(Q*)",
+       "n": "22 − 2·2 = 18"
+      }
+     ],
+     "ans": "P* = 18"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null
   }
  }
 }

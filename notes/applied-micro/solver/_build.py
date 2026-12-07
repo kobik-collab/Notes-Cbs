@@ -3457,6 +3457,27 @@ N["sd-subsidy"]["steps"][0]["m"] = N["sd-subsidy"]["steps"][0]["m"] + ["subsidy:
 for rid in ("ext-pos-cons", "ext-pos-prod", "ext-neg-cons", "ext-neg-prod", "mono-subsidy", "sd-advalorem"):
     if rid in N: N[rid]["traps"].append(WAY)
 
+
+# ============================================================ TOOL: reading the notation (P_D(Q), TC(q*) …)
+tool("tb-notation", "Reading the symbols: P_D(Q), Q_D(p), TC(q*), U(x, y)", "Reading the symbols",
+ ["P_D(Q), P_S(Q), Q_D(p), TC(q), MR(Q), U(x, y) in the steps"],
+ [("**f(…)** means: take formula f and put what's in the brackets into it.", "P_D(Q) = the demand curve as p = …   ·   P_S(Q) = supply as p = …", "Q_D(p) = demand as Q = …   ·   TC(q) = total cost   ·   MR(Q) = marginal revenue"),
+  ("**Plain letter inside** (Q, q, p, x) = still unknown → keep the formula and **solve**.", "P_D(Q) = P_S(Q)  →  200 − 2Q = 2Q  →  Q = 50"),
+  ("**Letter with a mark** (Q*, Q_c, q_LR, p̄, p_LR …) = a number you already found → **put it in**.", "P* = P_D(Q*) with Q* = 65  →  200 − 2·65 = 70"),
+  ("**A number inside** → put it in straight away.", "TC = q² + 4q + 16  →  TC(3) = 9 + 12 + 16 = 37"),
+  ("Two letters: U(x, y) → put in both.", "U = x^{0.5}·y^{0.5}  →  U(4, 9) = 2·3 = 6")],
+ [("Monopoly (Rural, 2025/26)", "Demand p = 22 − 2Q, so P_D(Q) = 22 − 2Q. MR = MC gave Q* = 2. Find P* = P_D(Q*).",
+   [L("P_D(Q*)", "22 − 2·2 = 18")], "P* = 18")],
+ traps=["P_D(Q) is **not** \"P times D times Q\" — it's the demand formula evaluated at Q.",
+        "Subscripts are labels, not numbers: P_D = demand price, P_S = supply price, Q_c = competitive quantity."])
+N["tools"]["options"].insert(0, dict(label="Reading the symbols (P_D(Q), TC(q*) …)", cue="What f(…) means, and when to put a number in vs keep the formula and solve.", to="tb-notation"))
+_NOTQ = "Not sure what P_D(Q), Q_D(p) or TC(q*) means?"
+for k, n in N.items():
+    if n["type"] != "recipe" or n.get("tag") in ("Basic tools", "Definitions", "Explain in words"): continue
+    for st in n["steps"]:
+        if any(_re2.search(r"\b(P_D|P_S|Q_D|Q_S|TC|MR|MC|AC|U)\(", x) for x in st["m"]):
+            st.setdefault("tools", []).append(dict(to="tb-notation", q=_NOTQ)); break
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {
