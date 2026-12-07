@@ -3400,6 +3400,24 @@ for rid in ("ext-neg-cons", "ext-neg-prod"):
 N["sd-subsidy"]["spot"].append("A subsidy meant to fix a **positive externality** (e.g. vaccines) — it can be paid to producers or consumers")
 N["sd-subsidy"]["next"] = N["sd-subsidy"].get("next", []) + [dict(label="Was the subsidy too high? (optimal subsidy = MB_E)", to="ext-pos")]
 
+
+# ---- the vaccine exam questions as examples ON the positive-consumption page
+VAC = "Vaccines: inverse demand p = 200 − 2Q, inverse supply p = 2Q. The benefit comes from citizens getting vaccinated (consumption)."
+N["ext-pos-cons"]["examples"].insert(0, dict(src="Regular 2024/25 · Q2 B (subsidy paid to producers)",
+  q=VAC + " The government gives a subsidy s = 60 per vaccine **to producers**. New Q, price consumers pay, price producers pocket, cost?",
+  lines=[L("P_D(Q) = P_S(Q) − s", "200 − 2Q = 2Q − 60 → 4Q = 260 → Q = 65"),
+         L("p_b = P_D(Q) ,  p_s = p_b + s", "consumers pay 200 − 130 = 70 ;  producers get 70 + 60 = 130"),
+         L("cost = s·Q", "60 · 65 = 3,900")],
+  ans="Q = 65, consumers pay 70, producers pocket 130, the subsidy costs 3,900. (Paying it to consumers instead would give the same Q and prices.)"))
+N["ext-pos-cons"]["examples"].insert(1, dict(src="Regular 2024/25 · Q2 C (was the subsidy too high?)",
+  q=VAC + " The true external benefit is MB_E = 40 per vaccine. Social optimum? Was s = 60 too high? How much would the government save with the optimal subsidy?",
+  lines=[L("p = P_D(Q) + MB_E", "p = 200 − 2Q + 40 = 240 − 2Q"),
+         L("240 − 2Q = 2Q", "4Q = 240 → Q_social = 60, p = 120"),
+         L("Q with s = 60 vs Q_social", "65 > 60 → the subsidy was too high"),
+         L("s* = MB_E ;  cost = s*·Q_social", "s* = 40 → cost 40 · 60 = 2,400"),
+         L("saving = 3,900 − 2,400", "1,500")],
+  ans="Social optimum Q = 60 (p = 120). The subsidy of 60 was too high (Q = 65); the optimal subsidy is 40, costing 2,400 — 1,500 less."))
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {
