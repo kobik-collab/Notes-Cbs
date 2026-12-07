@@ -3619,13 +3619,69 @@ n["write"] = """**Derive the long-run market supply curve.**
 for o in N["pc-lrgroup"]["options"]:
     if o["to"] == "pc-lrsupply": o.update(label="Derive the long-run (aggregate) supply curve", cue="\"Derive the long-run supply curve\": p = min AC → a flat line; Q and the number of firms from demand. Also: why one firm is a price taker.")
 
+
+# ============================================================ SHORT RUN → LONG RUN (the whole transition)
+recipe("pc-srlr", "Perfect competition", "From short run to long run (the whole story)", short="Short run → long run",
+ spot=["The question first gives a **short-run price**, then asks \"what happens in the long run?\"", "\"more or fewer firms in the long run?\"", "parts B → E walk you from short run to long run"],
+ goal="Short run (q, profit, number of firms) → direction (entry or exit) → long run (price, q, number of firms) → comparison.",
+ steps=[("**Short run** (n fixed, price given): each firm sets p = MC.", "p_SR = MC(q) → q_SR"),
+        ("Short-run profit — and keep producing only if p ≥ min AVC.", "π_SR = p_SR·q_SR − TC(q_SR)"),
+        ("Short-run number of firms from market demand.", "n_SR = Q_D(p_SR) / q_SR"),
+        ("**Direction**: profit > 0 → firms **enter** (price falls). Profit < 0 → firms **leave** (price rises). Profit = 0 → nothing changes.", "π_SR > 0 → entry ,  π_SR < 0 → exit"),
+        ("**Long run**: entry/exit stops when profit = 0, i.e. at the bottom of AC.", "dAC/dq = 0 → q_LR ,  p_LR = min AC"),
+        ("Long-run quantity and number of firms.", "Q_LR = Q_D(p_LR) ,  n_LR = Q_LR / q_LR ,  π_LR = 0"),
+        ("**Compare** short vs long run: price moves toward min AC; each firm produces at the lowest AC; the number of firms adjusts.")],
+ traps=["In the short run a firm can make a loss and still produce (if p ≥ min AVC) — in the long run it leaves.",
+        "Don't keep the short-run number of firms in the long run — it changes.",
+        "Each firm's q usually changes too (to the q at min AC)."],
+ examples=[], fig="l7-lr-equilibrium.png", figCaption="Long run: price ends at the bottom of AC, where profit is zero.")
+N["pc-srlr"]["examples"] = [
+ dict(src="Retake 2025/26 · Q2 B–E (losses → exit)",
+      given="Representative firm: TC = q² + 4q + 16. Short-run price p_SR = 10. Market demand Q = 40 − p.",
+      asked="B: Optimal quantity and profit in the short run? Produce or shut down?\nC: How many firms operate in the short run?\nD: More or fewer firms in the long run? Long-run price and quantity per firm?\nE: How many firms in the long run, and their profit?",
+      q="", lines=[L("p_SR = MC(q)", "10 = 2q + 4 → q_SR = 3"),
+                   L("π_SR = p·q − TC(q)", "30 − (9 + 12 + 16) = −7 ;  min AVC = 4 < 10 → keep producing"),
+                   L("n_SR = Q_D(p_SR) / q_SR", "Q = 40 − 10 = 30 → n = 30 / 3 = 10"),
+                   L("π_SR < 0 → exit", "losses → firms leave → price rises"),
+                   L("dAC/dq = 0 → q_LR ,  p_LR = AC(q_LR)", "AC = q + 4 + 16/q → 1 − 16/q² = 0 → q = 4 ;  p = 4 + 4 + 4 = 12"),
+                   L("Q_LR = Q_D(p_LR) ,  n_LR = Q_LR/q_LR", "Q = 40 − 12 = 28 → n = 7 ;  π = 12·4 − 48 = 0")],
+      ans="Short run: q = 3, loss 7, 10 firms. Long run: firms leave → p = 12, q = 4, 7 firms, profit 0."),
+ dict(src="Lecture 7 example (profits → entry)",
+      given="TC = 2q² + 50q + 50. Short-run price p = 100. Market demand p = 210 − Q.",
+      asked="Short-run output, profit and number of firms? What happens in the long run (price, output per firm, number of firms)?",
+      q="", lines=[L("p_SR = MC(q)", "100 = 4q + 50 → q = 12.5"),
+                   L("π_SR", "1250 − 987.5 = 262.5 > 0"),
+                   L("n_SR = Q_D(p_SR)/q", "Q = 210 − 100 = 110 → n = 8.8"),
+                   L("π_SR > 0 → entry", "profits → firms enter → price falls"),
+                   L("dAC/dq = 0", "2 − 50/q² = 0 → q = 5 ;  p = AC(5) = 70"),
+                   L("Q_LR, n_LR", "Q = 210 − 70 = 140 → n = 28 ;  π = 0")],
+      ans="Short run: q = 12.5, profit 262.5, 8.8 firms. Long run: p = 70, q = 5, 28 firms, profit 0."),
+]
+N["pc-srlr"]["write"] = """**From the short run to the long run.**
+
+1. **Short run**: the firm sets p = MC: 10 = 2q + 4, so q = 3. Profit = 10·3 − (9 + 12 + 16) = −7. Since p = 10 is above min AVC = 4, it keeps producing in the short run.
+2. Market quantity Q = 40 − 10 = 30, so there are n = 30/3 = **10 firms**.
+3. **Direction**: firms make losses, so in the long run some **leave** the market and the price rises.
+4. **Long run**: firms stop leaving when profit is zero, at min AC. AC = q + 4 + 16/q, so 1 − 16/q² = 0 gives q = 4 and p = AC(4) = **12**.
+5. Market quantity Q = 40 − 12 = 28, so n = 28/4 = **7 firms**, each with zero profit.
+
+| | Short run | Long run |
+|---|---|---|
+| Price | 10 | 12 |
+| Output per firm | 3 | 4 |
+| Number of firms | 10 | 7 |
+| Profit per firm | −7 | 0 |
+
+**Answer:** Losses make 3 firms leave; the price rises from 10 to 12 and each remaining firm produces at min AC."""
+N["pc"]["options"].insert(2, dict(label="Short run → long run (the whole story)", cue="A short-run price is given, then \"what happens in the long run?\": profit sign → entry/exit → p = min AC → new number of firms.", to="pc-srlr"))
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {
  "cc-cd": (9, 3), "cc-cd-full": (2, 2), "mono-basic-full": (6, 4), "cc-subs": (5, 0), "cc-comp": (4, 1), "cc-mu": (4, 3), "cc-check": (1, 1), "cc-switch": (2, 0),
  "cc-inverse": (1, 0), "cc-demandfn": (2, 0), "cc-axioms": (0, 2), "cc-incsub": (0, 1), "cc-budget": (2, 0), "cc-indiff": (1, 0),
  "r-attitude": (2, 2), "r-eu": (4, 2), "r-ce": (7, 0), "r-insurance": (1, 3), "r-redis": (1, 0),
- "pc-costs": (4, 0), "pc-sr": (6, 0), "pc-nfirms": (3, 0), "pc-lr": (7, 0), "pc-supply": (1, 0), "pc-lrsupply": (1, 0), "pc-production": (3, 1),
+ "pc-costs": (4, 0), "pc-sr": (6, 0), "pc-nfirms": (3, 0), "pc-lr": (7, 0), "pc-srlr": (6, 0), "pc-supply": (1, 0), "pc-lrsupply": (1, 0), "pc-production": (3, 1),
  "pc-costfn": (1, 0), "pc-mp": (1, 0),
  "mono-basic": (6, 4), "mono-vs-comp": (3, 0), "mono-pd": (4, 0), "mono-uniform": (2, 0), "mono-welfare": (4, 0), "mono-tax": (1, 0),
  "mono-subsidy": (1, 0), "mono-cap": (1, 0), "mono-lerner": (1, 0), "mono-elast": (1, 0),
@@ -3807,6 +3863,19 @@ for _k, _n in N.items():
 # explicit line on the assumptions page
 N["d-assumptions"]["write"] = N["d-assumptions"]["write"].replace("**Which assumption to relax:**",
   "**Which assumption to relax** — to *relax* an assumption means: say it is **not true** in this case, and use that to explain what you see:", 1)
+
+
+# ============================================================ GIVEN / ASKED for every example (given_asked/*.json, keyed "recipe#index")
+_gadir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "given_asked")
+_ga_n = 0
+for _f in sorted(_glob.glob(os.path.join(_gadir, "*.json"))):
+    for _key, _v in json.load(open(_f)).items():
+        _rid, _i = _key.rsplit("#", 1); _i = int(_i)
+        if _rid in N and _i < len(N[_rid]["examples"]):
+            _ex = N[_rid]["examples"][_i]
+            if not _ex.get("given") and _v.get("given"): _ex["given"] = _v["given"]
+            if not _ex.get("asked") and _v.get("asked"): _ex["asked"] = _v["asked"]; _ga_n += 1
+print("examples with Given/Asked:", sum(1 for n in N.values() if n["type"] == "recipe" for e in n["examples"] if e.get("asked")), "/", sum(len(n["examples"]) for n in N.values() if n["type"] == "recipe"))
 
 out = dict(title="Exam question solver", start="start", nodes=N)
 p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "solver.json")

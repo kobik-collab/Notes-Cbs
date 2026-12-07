@@ -571,3 +571,6 @@ main {
 .sv-ans { font-weight: 400 !important; } .sv-ans strong { font-weight: 700; }
 .sv-after { margin-top: 12px; } .sv-after-label { font-size: 15px; font-weight: 700; color: var(--accent-2); margin-bottom: 4px; }
 .sv-after .sv-table td strong { color: #176a38; }
+.sv-given, .sv-asked { margin: 6px 0 10px; font-family: var(--serif); font-size: 18px; } .sv-asked { background: #fff8e6; border-radius: 8px; padding: 8px 12px; }
+.sv-gl { font-family: var(--sans); font-size: 13px; font-weight: 800; letter-spacing: .4px; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+.sv-given p, .sv-asked p { margin: 0 0 4px; }

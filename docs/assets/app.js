@@ -436,7 +436,7 @@ async function renderSolver(subject, ids) {
     const ex = (node.examples || (node.example ? [node.example] : [])).map((e) => `
       <div class="sv-ex">
         <div class="sv-ex-src">${esc(e.src || 'Exam example')}</div>
-        <div class="sv-ex-q">${svBlock(e.q)}</div>
+        ${(e.given || e.asked) ? `${e.given ? `<div class="sv-given"><div class="sv-gl">📥 Given</div>${svBlock(e.given)}</div>` : ''}${e.asked ? `<div class="sv-asked"><div class="sv-gl">❓ Asked</div>${svBlock(e.asked)}</div>` : ''}` : `<div class="sv-ex-q">${svBlock(e.q)}</div>`}
         <details class="sv-ex-sol">
           <summary>Try it first — then click to see the solution</summary>
           ${(e.lines || []).length ? '' : ''}<div class="sv-math"${(e.lines || []).length ? '' : ' style="display:none"'}>${(e.lines || []).map((l) => (l && typeof l === 'object')

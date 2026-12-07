@@ -1,0 +1,270 @@
+{
+ "cc-cd#2": {
+  "given": "Martin: U(x, y) = x^{0.75} · y^{0.25}. Budget 1200. New prices: p_x = 60, p_y = 30.",
+  "asked": "C: The prices that Martin faces have now changed to p_x = 60, p_y = 30. Find the optimal consumption of x and y."
+ },
+ "cc-cd#5": {
+  "given": "Vitus consumes Cola (C) and Shawarma (S): U = C·S. Daily income M = 160 DKK. Price of Cola p_C = 20, price of Shawarma p_S = 40.",
+  "asked": "B: How many Colas and how many Shawarmas does Vitus consume a day to maximize utility?\nC: A new tax raises the price of Cola to 40 DKK. What is his new optimal bundle?"
+ },
+ "cc-subs#2": {
+  "given": "Anna: junk food (x) and healthy food (y), U(x, y) = 4x + 2y. Budget 100.\nA: p_x = 1, p_y = 1.\nB: a policy raises the junk-food price to p_x = 1.5 (p_y stays 1).",
+  "asked": "A: What is Anna's optimal consumption of the two goods?\nB: Is the government succeeding in reducing Anna's junk food consumption? Is it succeeding in increasing her consumption of healthy food? Motivate your answers numerically."
+ },
+ "cc-comp#1": {
+  "given": "Mike: vegetables (x) and candies (y), U(x, y) = min{2x, y}. Budget 100, p_x = 1, p_y = 2.",
+  "asked": "C: Find Mike's optimal consumption."
+ },
+ "cc-mu#1": {
+  "given": "Siblings Amalia and Lone: U(x, y) = x^{0.5} · y^{0.5} (x = junk food, y = healthy food). Amalia has x = 25, Lone has x = 64. Both have y = 1.",
+  "asked": "E: Calculate the marginal utility with respect to x (MU_x) and explain what MU_x tells us. What are the MU_x of Amalia and Lone at these two bundles? Explain why the two numbers differ / are the same."
+ },
+ "cc-check#0": {
+  "given": "Martin: U(x, y) = x^{0.75} · y^{0.25}. Budget 1200. Prices p_x = 90, p_y = 30.",
+  "asked": "B: Martin considers consuming x = 12 and y = 4. Is he spending exactly his budget of 1200, more, or less? Can this bundle be optimal for Martin (does it respect the optimality condition)?"
+ },
+ "pc-costs#0": {
+  "given": "A firm in a perfectly competitive market has total cost TC = q² + 4q + 16.",
+  "asked": "A: What are the average cost function (AC), the fixed cost (FC), the variable cost (VC), the average variable cost (AVC), and the marginal cost (MC)?"
+ },
+ "pc-sr#1": {
+  "given": "Each firm in a perfectly competitive market: TC = 2q² + 50q + 50. Short-run market price p = 100. Market (inverse) demand: p = 210 − Q.",
+  "asked": "A: How much does one firm produce, and what is its profit? Does it produce or shut down?\nB: How many firms are in the market?"
+ },
+ "pc-lr#1": {
+  "given": "A representative firm in a perfectly competitive market: TC = 15Q² + 5Q + 65. In the short run the price is p = 65.",
+  "asked": "D: What is the optimal level of production and the price in the long run?"
+ },
+ "mono-basic#1": {
+  "given": "KingPin Inc. is a monopolist (bowling alleys). Rural market: inverse demand P_R = 22 − 2Q_R, total cost TC_R = 14Q_R.",
+  "asked": "B: The monopolist can price discriminate. For the rural market, calculate the quantity sold, the price, and the profits of the monopolist."
+ },
+ "mono-pd#0": {
+  "given": "KingPin Inc. is a monopolist with two separate markets.\nRural: P_R = 22 − 2Q_R, TC_R = 14Q_R.\nUrban: P_U = 20 − Q_U, TC_U = 4Q_U.",
+  "asked": "B: The monopolist can price discriminate. For each market, calculate the quantity sold, the price, and the profits of the monopolist."
+ },
+ "mono-welfare#0": {
+  "given": "Starfly Inc. is a monopolist: TC = 10·Q (so MC = 10), inverse demand p = 100 − Q. From part B: Q* = 45, P* = 55.",
+  "asked": "C: Calculate the consumer surplus, the producer surplus, the government revenue, and the deadweight loss from the market being monopolistic instead of perfectly competitive."
+ },
+ "mono-welfare#3": {
+  "given": "Monopolist: inverse demand P = 20 − 2Q, TC = 10 + 4Q + 2Q². The monopoly outcome is Q = 2, P = 16.",
+  "asked": "Calculate the consumer surplus, the producer surplus and the deadweight loss of the monopoly (compared with perfect competition)."
+ },
+ "mono-cap#1": {
+  "given": "Monopolist: inverse demand p = 24 − Q, MC = 2Q. Without regulation: Q = 6, p = 18, DWL = 6.",
+  "asked": "The government sets a price cap. What happens to quantity, shortage and DWL with a cap of 16? And with a cap of 14?"
+ },
+ "sd-eq#0": {
+  "given": "Perfectly competitive market for candies. Direct demand Q = 20 − ½P, direct supply Q = ½P − 2.",
+  "asked": "A: What is the equilibrium price and quantity in this market?"
+ },
+ "sd-elast#1": {
+  "given": "Demand for pork: Q = 286 − 20p.",
+  "asked": "Find the price elasticity of demand at the middle of the demand curve, near the top (p = 11.44) and near the bottom (p = 3.30). Where is demand elastic and where inelastic?"
+ },
+ "sd-tax#2": {
+  "given": "Perfectly competitive market: inverse demand p = 30 − ¼Q, inverse supply p = ⅙Q. The government puts a tax of 10 on producers.",
+  "asked": "D: Suppose now that the government imposes a tax of 10 on producers. Find the new equilibrium quantity, the price that consumers pay, and the price that producers pocket."
+ },
+ "sd-welfare#1": {
+  "given": "Beer in France: demand q = 12 − 6p (demand hits zero at p = 2), supply q = 4 + 2p. Before the tax: p = 1, q = 6. With a tax τ = 1 on consumers: consumers pay p_b = 1.25, q = 4.5.",
+  "asked": "E: The government will get rid of the tax if it reduces consumers' original surplus by more than 50%. By what percentage does consumer surplus fall? Will the government get rid of the tax?"
+ },
+ "ext-neg#0": {
+  "given": "Perfectly competitive market for sugary drinks: inverse demand p = 1200 − 4Q, inverse supply p = 2Q. Negative externality: MC_E = 480 per unit.\nOption 1: a tax τ = 480 on consumers.\nOption 2: turn the market into a monopoly with the same MC = 2Q.",
+  "asked": "D: Which of the two options would generate the lowest amount of sugary beverages? Give numerical answers."
+ },
+ "ext-coase#0": {
+  "given": "Greg, your neighbour, has the legal right to smoke at his window, but the smoke comes into your apartment. He could smoke downstairs instead (a hassle for him). Payoffs:\n\n| | Greg | You |\n|---|---|---|\n| Greg smokes | 14 | 1 |\n| Greg doesn't | 8 | 10 |",
+  "asked": "D: From a social standpoint, what is the most desirable action for Greg? Is it the action Greg would actually take if you could not make a private agreement?\nE: Are there any gains from trade between you and Greg? With no transaction costs, could you make an agreement to improve your own payoff? Would it lead to the socially optimal outcome?"
+ },
+ "g-pure#1": {
+  "given": "Rita (rows: X, Y, Z, Q) and Carl (columns: A, B, C, D) choose at the same time. First number = Rita's payoff.\n\n| | A | B | C | D |\n|---|---|---|---|---|\n| X | 2, 2 | 2, 4 | 3, 4 | 1, 2 |\n| Y | 0, 2 | 3, 4 | 2, 4 | 2, 0 |\n| Z | 4, 1 | 0, 5 | 0, 2 | 2, 0 |\n| Q | 1, 5 | 1, 4 | 0, 0 | 4, 2 |",
+  "asked": "A: Are there any Nash equilibria in pure strategies? If so, find them."
+ },
+ "g-ide#1": {
+  "given": "Two players choose at the same time. Row player: Up or Down. Column player: Left, Middle or Right. First number = row player's payoff.\n\n| | Left | Middle | Right |\n|---|---|---|---|\n| Up | 1, 0 | 1, 2 | 0, 1 |\n| Down | 0, 3 | 0, 1 | 2, 0 |",
+  "asked": "Use iterated elimination of strictly dominated strategies. Which outcome is left?"
+ },
+ "g-mixed#2": {
+  "given": "Penalty kick. Ronaldo (rows) kicks left or right; goalkeeper Carl (columns) jumps left or right. Ronaldo gets 2 if he scores to the left, 1 if he scores to the right. First number = Ronaldo's payoff.\n\n| | Jump L | Jump R |\n|---|---|---|\n| Kick L | 0, 1 | 2, 0 |\n| Kick R | 1, 0 | 0, 1 |",
+  "asked": "Find the mixed-strategy Nash equilibrium. How often does Carl jump left, and how often does Ronaldo kick left?"
+ },
+ "g-mixed#5": {
+  "given": "Ron (rows: Up, Down) and Camilla (columns: Left, Right) choose at the same time. First number = Ron's payoff.\n\n| | Left | Right |\n|---|---|---|\n| Up | 3, −3 | −2, 2 |\n| Down | −1, 1 | 0, 0 |",
+  "asked": "The game has no Nash equilibrium in pure strategies. Find the mixed-strategy Nash equilibrium."
+ },
+ "d-ultimatum#0": {
+  "given": "Ultimatum game: a proposer splits 100 DKK with a receiver. The receiver can accept (both get the split) or reject (both get 0).\nTwist: we play a **dictator game** instead — the receiver cannot reject.",
+  "asked": "What does theory predict the dictator gives, and what do experiments show? How do offers compare with the ultimatum game?"
+ },
+ "d-public#1": {
+  "given": "Public goods game: groups of 4, each player gets 10 dollars per round and chooses how much to contribute. Each 1 dollar contributed pays 0.5 dollars to everyone in the group. Several rounds, same groups.\nTwist: players see who contributed what, and can **reward** high contributors afterwards.",
+  "asked": "What is the effect on contributions? Give one argument why this could fail to improve cooperation."
+ },
+ "d-pit#1": {
+  "given": "Trading pit experiment: students are buyers (each with a maximum willingness to buy) or sellers (each with a minimum willingness to sell). Each knows only their own value and can post offers to buy or sell. No communication. Prices converged to the predicted equilibrium price.",
+  "asked": "E: We play again, but sellers can now privately communicate with each other. Give one argument why prices might converge above the equilibrium price, and one argument why they might still converge to the equilibrium price."
+ },
+ "d-pit#4": {
+  "given": "Trading pit experiment: buyers (each with a maximum willingness to pay) and sellers (each with a minimum willingness to sell) make offers until a trade is accepted. Predicted equilibrium: p* = 0.98, Q* = 40.\nTwist: each trade now pays a tax of 0.20 to the experimenter.",
+  "asked": "What happens to the prices and the number of trades? Which buyers and sellers react?"
+ },
+ "cc-demandfn#0": {
+  "given": "Sophie: burgers (B) and slices of pizza (S), U(B, S) = B^{⅔}·S^{⅓}. Prices P_B = 60 kr, P_S = 30 kr. Her budget M is unknown.",
+  "asked": "C: What is Sophie's optimal demand for burgers and slices of pizza as a function of her budget M?"
+ },
+ "sd-aggregate#0": {
+  "given": "A monopolist (TC = 2Q²) sells in two markets.\nMarket 1: inverse demand p₁ = 30 − 2q₁.\nMarket 2: inverse demand p₂ = 80 − 2q₂.",
+  "asked": "A: Calculate the aggregate demand of the two markets. Is the aggregate demand linear? Explain your reasoning."
+ },
+ "sd-aggregate#3": {
+  "given": "Two buyers: p = 100 − 2q_A and p = 50 − ½q_B.\nTwo firms: p = 3q_C and p = 2 + ½q_E.",
+  "asked": "Find the market (aggregate) demand and the market supply by adding quantities. Then find the market equilibrium price and quantity."
+ },
+ "sd-whichmarket#0": {
+  "given": "Two separate perfectly competitive markets, both with supply q = p.\nMarket A: inverse demand p_A = 15 − ½q_A.\nMarket B: inverse demand p_B = 30 − 2q_B.\nThe government can put a tax τ = 3 on consumers in A **or** in B.",
+  "asked": "D: The government wants to maximize tax revenue. Calculate the revenue in each market. Which market should it tax?\nE: Calculate consumer surplus in each market with the tax. Which market should it tax if the only goal is to minimize the loss of consumer surplus (in absolute terms)?"
+ },
+ "sd-ceiling#2": {
+  "given": "Demand P = 23 − Q, supply P = 2 + 2Q. The government sets a price ceiling of 12.",
+  "asked": "Find the equilibrium without the ceiling. With the ceiling at 12: how much surplus moves from sellers to buyers, and what is the deadweight loss?"
+ },
+ "mono-tax#0": {
+  "given": "Monopolist: aggregate demand Q = 20 − 2P (so P = 10 − ½Q), TC = Q² + 2Q + 1. Tax of 2 kroner per unit, paid by consumers.",
+  "asked": "E: The government introduces a tax of 2 kroner on each unit sold and levies it on consumers. What is the optimal level of production and profit for the monopolist?"
+ },
+ "pc-production#0": {
+  "given": "Production function Q = K^{0.25}·L^{0.75}. The firm produces Q = 100 units. Price of capital P_K = r = 5, price of labour P_L = w = 10.",
+  "asked": "C: Let the price of capital be P_K = 5 and P_L = 10. What is the optimal demand for capital and labor for the firm (same production function and output level Q = 100)?"
+ },
+ "g-repeated#0": {
+  "given": "Prisoner's dilemma: each round both players choose Cooperate or Defect. In one round, both defecting is the Nash equilibrium, though both cooperating pays more.\nTwist: after each round there is a 90% chance of another round (no known end).",
+  "asked": "What do you predict? Can cooperation be an equilibrium?"
+ },
+ "o-cournot#0": {
+  "given": "Market for teddy bears: inverse demand P = 15 − Q. Each firm has total cost TC = 5q (MC = 5).",
+  "asked": "A: With only one firm (a monopolist), how many teddy bears are sold, and at what price?\nB: A second firm enters; the two are Cournot duopolists. How much will each firm produce? What is the total quantity sold?\nD: Is the total quantity different under monopoly, Cournot and perfect competition? Give a short intuitive reason."
+ },
+ "r-eu#0": {
+  "given": "Emma: utility over money U(Y) = Y². She finds a lottery ticket that pays 10 dkk with 80% probability and 2000 dkk with 20% probability.",
+  "asked": "B: (a) Calculate the expected value (EV) of the ticket. (b) Calculate Emma's expected utility (EU). (c) Calculate her utility from having the expected value for sure, U(EV)."
+ },
+ "r-insurance#0": {
+  "given": "Pat: U = √W, wealth W = 1000 DKK. A 24-hour Metro City Pass costs 75 DKK. If he rides without paying, he thinks there is a 1% chance of being caught and fined 700 DKK.\nPart D: he now believes the chance is 10%.",
+  "asked": "B: Will Pat buy the City Pass, or ride without paying and risk the fine?\nC: What is the maximum amount Pat would pay for the City Pass?\nD: With a 10% chance of being caught, what is the maximum price Pat would pay? Will he buy the pass now?"
+ },
+ "d-entry#0": {
+  "given": "Entry experiment: students are cab drivers. Each round you decide whether to **enter** the market. Profit falls the more drivers enter; theory predicts 6 drivers in the long run (zero profit). Each player only knows their own costs.\nTwist: players can now talk before deciding to enter.",
+  "asked": "What happens to the number of drivers who enter, and to their profits?"
+ },
+ "d-entry#3": {
+  "given": "Entry experiment: students are cab drivers. Each round you decide whether to **enter** the market. Profit falls the more drivers enter; in the long run drivers enter until profit is zero.\nTwist: demand for cab rides increases.",
+  "asked": "What happens in the short run and in the long run?"
+ },
+ "cc-goodtype#0": {
+  "given": "A student's income rises from 100 to 120. Her purchases of instant noodles fall from 10 to 9 packs.",
+  "asked": "Calculate the income elasticity of demand. Are instant noodles a normal or an inferior good?"
+ },
+ "cc-lagrange#1": {
+  "given": "U(x, y) = x^{0.5}·y^{0.5}. Budget 32, p_x = 8, p_y = 2.",
+  "asked": "Find the optimal bundle (x*, y*) using the Lagrangian method."
+ },
+ "sd-shift#0": {
+  "given": "Demand Q_D = 60 − 2p + 0.1·Y, where Y is income. Supply Q_S = 3p − 10. Income rises from Y = 200 to Y = 300.",
+  "asked": "Find the equilibrium price and quantity before and after. Which curve moves, and in which direction?"
+ },
+ "sd-revenue#0": {
+  "given": "Inverse demand p = 100 − 2Q. The current price is 30.",
+  "asked": "Is demand elastic or inelastic at p = 30? Should the firm raise the price to increase revenue? At what price is revenue highest?"
+ },
+ "pc-lrsupply#0": {
+  "given": "Perfect competition, identical firms. Each firm: TC = Q³ − 4Q² + 5Q (no fixed cost). Aggregate demand Q = 15 − P.",
+  "asked": "C: What is the optimal level of production for the firm in the long run? Derive the aggregate supply curve in the long run.\nD: How many firms operate in the market in the long run? What is the value of producer and consumer surplus?"
+ },
+ "l1-oc#0": {
+  "given": "A trip to Berlin. Drive: costs 1,280 DKK and takes 14 hours. Fly: costs 1,930 DKK and takes 3 hours. Your time is worth your wage: 118 DKK per hour.",
+  "asked": "Should you drive or fly? Include the opportunity cost of your time."
+ },
+ "mono-perfectpd#1": {
+  "given": "Monopolist: inverse demand P = 20 − 2Q, TC = 10 + 4Q + 2Q². (With one price: Q = 2, P = 16, profit 6.)",
+  "asked": "The monopolist can now perfectly price discriminate (charge each buyer their willingness to pay). Find the quantity, consumer surplus, DWL and profit."
+ },
+ "mono-second#0": {
+  "given": "One buyer values the 1st unit at 10, the 2nd at 7 and the 3rd at 4. The firm's MC = 3.",
+  "asked": "What is the best single price and the profit? How much profit can the firm make if it charges a different price for each unit (quantity discounts)?"
+ },
+ "g-auction#0": {
+  "given": "Second-price sealed-bid auction. Each bidder bids their value: A 50, B 70, C 90.",
+  "asked": "Who wins, what does the winner pay, and how much does the winner gain?"
+ },
+ "cc-stamps#0": {
+  "given": "Cash income M = 300, plus food stamps S = 100 (can only be spent on food F). Price of food p_F = 1, price of other goods p_G = 1.\n(a) U = F^{0.2}·G^{0.8}.\n(b) U = F^{0.5}·G^{0.5}.",
+  "asked": "Is the consumer worse off with 100 in food stamps than with 100 in cash? Answer for (a) and (b)."
+ },
+ "sd-advalorem#0": {
+  "given": "Demand q_d = 100 − 2p, supply q_s = p. An ad valorem tax α = 25% of the price buyers pay (sellers keep 75%).",
+  "asked": "Find the price buyers pay, the price sellers keep, the quantity traded and the tax revenue."
+ },
+ "sd-firmcap#0": {
+  "given": "Market demand Q_D = 100 − P. Each firm supplies q = P/10. There are 10 firms; a rule cuts the number of firms to 5.",
+  "asked": "Find the price, quantity and total welfare with 10 firms and with 5 firms. How much welfare is lost?"
+ },
+ "pc-costfn#2": {
+  "given": "Production function Q = L^{0.25}·K^{0.25}. Wage w = 16, rental rate of capital r = 1.",
+  "asked": "Find the cheapest combination of L and K to make Q units, and derive the cost function TC(Q)."
+ },
+ "pc-firmps#0": {
+  "given": "A firm in a perfectly competitive market: TC = 2q² + 50q + 50 (fixed cost 50). Market price p = 100.",
+  "asked": "Find the firm's optimal quantity, its producer surplus and its profit. Why are PS and profit different?"
+ },
+ "mono-groups#0": {
+  "given": "A seller faces two groups, each person buys at most one unit: 10 students with willingness to pay 10, and 20 seniors with willingness to pay 5. MC = 0.",
+  "asked": "What is the best single price and the revenue? What if the seller charges each group its own price? Where does the extra revenue come from?"
+ },
+ "mono-basic-full#0": {
+  "given": "Monopolist: inverse demand P = 20 − 2Q, TC = 10 + 4Q + 2Q².",
+  "asked": "Find the profit-maximizing quantity, price and profit. Use TR to find MR, and check that it is a maximum."
+ },
+ "tb-deriv#0": {
+  "given": "A firm in a perfectly competitive market has total cost TC = q² + 4q + 16.",
+  "asked": "A: What is the marginal cost function (MC)?\nD: Calculate the quantity produced by an individual firm in the long run (where AC is lowest)."
+ },
+ "tb-areas#0": {
+  "given": "Monopolist: inverse demand p = 24 − Q, MC = 2Q. Monopoly outcome: Q = 6, p = 18.",
+  "asked": "Calculate the consumer surplus (CS) and the producer surplus (PS)."
+ },
+ "ext-neg-cons#0": {
+  "given": "Supply p = 10 + Q, demand p = 150 − 3Q. Consuming each unit harms other people by 20 (external cost per unit).",
+  "asked": "Find the market quantity and price, and the socially optimal quantity. What is the deadweight loss, and what tax would fix it?"
+ },
+ "ext-pos-cons#1": {
+  "given": "Perfectly competitive market for flu vaccines: inverse demand p = 200 − 2Q, inverse supply p = 2Q. In part B the government gave a subsidy s = 60 per vaccine to producers (Q = 65, cost 3,900). New data: the marginal external benefit is MB_E = 40 per vaccine.",
+  "asked": "C: What would be the optimal social quantity and price if citizens fully internalized the externality of 40, with no subsidy? Was the subsidy at point B too high or too low? How much more (or less) would the government spend if it set the subsidy at its optimal level?"
+ },
+ "d-demandexp#0": {
+  "given": "Demand experiment: each student said whether they would buy candy at each price, and whether they like sweet or salty. In the graph, the sweet demand curve starts much higher than the salty one, then the two become very similar.",
+  "asked": "Why could the sweet demand start much higher than the salty demand, but then become very similar?"
+ },
+ "d-demandexp#3": {
+  "given": "Demand experiment: each student said whether they would buy candy at each price (some like sweet, some salty). Counting buyers at each price gives the candy demand curve.\nTwist: chips (a substitute) are sold next to the candy at half price.",
+  "asked": "What happens to candy demand?"
+ },
+ "g-transfer#0": {
+  "given": "Two chefs choose at the same time. Robin (rows) can play High, Low or Stay out; Cecilia (columns) can play High or Low. First number = Robin's payoff.\n\n| | High | Low |\n|---|---|---|\n| High | 50, 50 | 20, 5 |\n| Low | 5, 20 | 20, 20 |\n| Stay out | 0, 200 | 0, 20 |",
+  "asked": "C: Before the game, for each action of Robin, Cecilia can commit to transfer a sum to Robin from her own payoff (she may end up with a negative payoff). Is there any promise that ensures only one Nash equilibrium, and that it maximizes both her own payoff and the social surplus? Show the new matrix."
+ },
+ "cc-giffen#0": {
+  "given": "Poor households spend 70% of their budget on rice and the rest on meat. The price of rice rises, and they buy **more** rice.",
+  "asked": "Explain why this can happen. What type of good is rice here?"
+ },
+ "d-dictator#1": {
+  "given": "Dictator game: the dictator splits a sum of money with a receiver, who cannot reject.\nTwist: the dictator first **earns** the money in a quiz.",
+  "asked": "What happens to how much dictators give? Does the theory prediction change?"
+ },
+ "mono-vs-comp#0": {
+  "given": "Perfectly competitive market for sugary drinks: inverse demand p = 1200 − 4Q, inverse supply p = 2Q. Option: turn the market into a monopoly with the same marginal cost MC = p = 2Q.",
+  "asked": "D: Compare the competitive market with the monopoly (same MC = 2Q). Find the quantity and price in each. Which option generates the lowest amount of sugary beverages?"
+ }
+}

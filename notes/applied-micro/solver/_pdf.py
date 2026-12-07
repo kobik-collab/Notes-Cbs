@@ -108,7 +108,9 @@ def page(i):
         if figp:
             h.append(f'<figure><img src="file://{os.path.abspath(figp)}">' + (f'<figcaption>{m(n.get("figCaption"))}</figcaption>' if n.get('figCaption') else '') + '</figure>')
         for e in n.get('examples') or []:
-            h.append('<div class="box ex"><div class="src">' + m(e.get('src')) + '</div>' + block(e.get('q')) +
+            ga = ((f'<div class="given"><span class="gl2">📥 Given</span>{block(e["given"])}</div>' if e.get('given') else '') +
+                  (f'<div class="asked"><span class="gl2">❓ Asked</span>{block(e["asked"])}</div>' if e.get('asked') else ''))
+            h.append('<div class="box ex"><div class="src">' + m(e.get('src')) + '</div>' + (ga or block(e.get('q'))) +
                      (('<div class="mt">' + ''.join(exline(l) for l in e.get('lines')) + '</div>') if e.get('lines') else '') +
                      (f'<div class="after"><div class="al">{m(e.get("afterLabel") or "New matrix")}</div>{block(e["after"])}</div>' if e.get('after') else '') +
                      (f'<div class="ans">✓ {m(e["ans"])}</div>' if e.get('ans') else '') + '</div>')
@@ -186,6 +188,7 @@ em { color:#5b6572; }
 .forgot { display:block; font-size: 10.5pt; color:#2c6aa8; margin-top: 4px; } .forgot b { text-decoration: underline; }
 .help table.mx { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 10.5pt; margin: 4px 0 8px; } .help table.mx td, .help table.mx th { text-align: left; padding: 3px 8px; } .help p { font-size: 12pt; }
 .after { margin-top: 8px; } .after .al { font-size: 10.5pt; font-weight: 700; color:#2c6aa8; margin-bottom: 2px; } .after table.mx td strong { color:#176a38; }
+.given, .asked { margin: 4px 0 6px; } .gl2 { display:block; font-size: 10.5pt; font-weight: 800; color:#5b6572; letter-spacing:.3px; text-transform: uppercase; } .asked { background:#fff8e6; border-radius: 6px; padding: 4px 10px; } .asked p, .given p { margin: 0 0 3px; }
 sup, sub { font-size: .7em; } code { font-size: .9em; }
 '''
 doc = f'<!doctype html><html><head><meta charset="utf-8"><title>Applied Micro — Exam Question Solver</title><style>{css}</style></head><body>{"".join(page(i) for i in order)}{"".join(idx)}</body></html>'
