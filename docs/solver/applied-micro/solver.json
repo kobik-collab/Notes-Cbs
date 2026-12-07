@@ -2975,8 +2975,8 @@
      "to": "ext-pos"
     }
    ],
-   "fig": null,
-   "figCaption": null,
+   "fig": "ext-neg-sugar.png",
+   "figCaption": "Market Q = 200, social optimum Q = 120. A tax of 480 (or the monopoly) brings Q down to 120.",
    "write": "**Which gives less output: a tax of 480, or turning the market into a monopoly?**\n\n1. Tax: the seller keeps the demand price minus t, so set P_D(Q) − t = P_S(Q).\n2. (1200 − 4Q) − 480 = 2Q → 720 = 6Q → Q = 120.\n3. Monopoly: set MR = MC. MR = 1200 − 8Q (double slope) and MC = supply = 2Q.\n4. 1200 − 8Q = 2Q → Q = 120.\n5. Compare the two quantities: they are equal.\n\n**Answer:** Both give the same output, Q = 120. This is also the social optimum, because the tax equals MC_E = 480.",
    "freq": {
     "recent": 1,
@@ -3050,8 +3050,8 @@
     }
    ],
    "next": [],
-   "fig": null,
-   "figCaption": null,
+   "fig": "ext-pos-vaccines.png",
+   "figCaption": "Market Q = 50, social optimum Q = 60 (demand + 40); the subsidy of 60 gives Q = 65 — too much.",
    "write": "**Find the social optimum and say if the old subsidy of 60 was too high.**\n\n1. Social demand = private demand + MB_E: (200 − 2Q) + 40 = 240 − 2Q.\n2. Set social demand = supply: 240 − 2Q = 2Q → Q = 60, price = 120.\n3. The optimal subsidy is s* = MB_E = 40.\n4. The old subsidy gave Q = 65 > 60, so s = 60 was too high.\n5. Spending: old 60·65 = 3900, new 40·60 = 2400 → 1500 less.\n\n**Answer:** Q* = 60 and p = 120. The subsidy of 60 was too high (optimal is 40), and the government would spend 1500 less.",
    "freq": {
     "recent": 1,
@@ -11347,9 +11347,11 @@
     }
    ],
    "next": [],
-   "fig": null,
-   "figCaption": null,
+   "fig": "ext-neg-sugar.png",
+   "figCaption": "The sugary-drinks exam: market Q = 200, social optimum Q = 120 (demand − 480).",
    "write": "**Find the market and socially optimal ⟨= the amount that is best for society as a whole⟩ quantities, the DWL and the optimal tax.**\n\n1. Market: 150 − 3Q = 10 + Q, so Q = 35 and p = 45.\n2. Buyers cause a harm of 20 per unit, so the social demand is p = 150 − 3Q − 20 = 130 − 3Q.\n3. Social optimum: 130 − 3Q = 10 + Q, so Q = 30 and p = 40.\n4. 5 units too many are traded. At Q = 35 the gap is 45 − 25 = 20, so DWL = ½·5·20 = 50.\n5. A tax of 20 per unit on consumers gives Q = 30: producers get 40, consumers pay 60.\n\n**Answer:** The market trades 35 units instead of 30, the DWL is 50, and a tax of 20 on consumers restores the social optimum.",
+   "figBefore": "ext-neg-cons.png",
+   "figBeforeCaption": "Buyers ignore the harm → too much is traded (35 instead of 30). Counting the harm moves demand down by 20; the red triangle is the deadweight loss.",
    "freq": {
     "recent": 1,
     "old": 0,
@@ -11458,6 +11460,8 @@
    "fig": null,
    "figCaption": null,
    "write": "**Find the market and socially optimal ⟨= the amount that is best for society as a whole⟩ quantities, the DWL and the optimal tax.**\n\n1. Market: 150 − 3Q = 10 + Q, so Q = 35 and p = 45.\n2. Producers cause a harm of 20 per unit, so the social supply is p = 10 + Q + 20 = 30 + Q.\n3. Social optimum: 150 − 3Q = 30 + Q, so Q = 30 and p = 60.\n4. At Q = 35 the gap is 65 − 45 = 20, so DWL = ½·5·20 = 50.\n5. A tax of 20 per unit on producers gives Q = 30: consumers pay 60, producers keep 40.\n\n**Answer:** Too much is produced (35 vs 30), DWL = 50; a tax of 20 on producers fixes it.",
+   "figBefore": "ext-neg-prod.png",
+   "figBeforeCaption": "Producers ignore the harm → too much is produced (35 instead of 30). Counting the harm moves supply up by 20; the red triangle is the deadweight loss.",
    "freq": {
     "recent": 0,
     "old": 0,
@@ -11618,9 +11622,11 @@
      "to": "ext-pos"
     }
    ],
-   "fig": null,
-   "figCaption": null,
+   "fig": "ext-pos-vaccines.png",
+   "figCaption": "The vaccine exam: market Q = 50, social optimum Q = 60; the subsidy of 60 pushes Q to 65 — too much.",
    "write": "**Find the market and socially optimal ⟨= the amount that is best for society as a whole⟩ quantities, the DWL and the optimal subsidy.**\n\n1. Market: 150 − 3Q = 10 + Q, so Q = 35 and p = 45.\n2. Buyers create a benefit of 20 per unit for others, so the social demand is p = 170 − 3Q.\n3. Social optimum: 170 − 3Q = 10 + Q, so Q = 40 and p = 50.\n4. 5 units too few are traded. At Q = 35 the gap is 65 − 45 = 20, so DWL = ½·5·20 = 50.\n5. A subsidy of 20 per unit to consumers gives Q = 40: producers get 50, consumers pay 30.\n\n**Answer:** Too little is consumed (35 vs 40), DWL = 50; a subsidy of 20 to consumers fixes it.",
+   "figBefore": "ext-pos-cons.png",
+   "figBeforeCaption": "Buyers ignore the benefit to others → too little is traded (35 instead of 40). Counting the benefit moves demand up by 20; the red triangle is the deadweight loss.",
    "freq": {
     "recent": 1,
     "old": 0,
@@ -11738,6 +11744,8 @@
    "fig": null,
    "figCaption": null,
    "write": "**Find the market and socially optimal ⟨= the amount that is best for society as a whole⟩ quantities, the DWL and the optimal subsidy.**\n\n1. Market: 150 − 3Q = 10 + Q, so Q = 35 and p = 45.\n2. Producers create a benefit of 20 per unit, so the social supply is p = −10 + Q.\n3. Social optimum: 150 − 3Q = −10 + Q, so Q = 40 and p = 30.\n4. At Q = 35 the gap is 45 − 25 = 20, so DWL = ½·5·20 = 50.\n5. A subsidy of 20 per unit to producers gives Q = 40: consumers pay 30, producers get 50.\n\n**Answer:** Too little is produced (35 vs 40), DWL = 50; a subsidy of 20 to producers fixes it.",
+   "figBefore": "ext-pos-prod.png",
+   "figBeforeCaption": "Producers ignore the benefit to others → too little is produced (35 instead of 40). Counting the benefit moves supply down by 20; the red triangle is the deadweight loss.",
    "freq": {
     "recent": 0,
     "old": 0,

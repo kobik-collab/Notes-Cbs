@@ -101,3 +101,42 @@ ax.text(2.5, 2.9, "(0, 10)", ha="center", fontsize=13); ax.text(6.0, 0.6, "(−2
 ax.text(0.2, -0.15, "① Last mover first: Incumbent picks 5 > 2 → Accommodate\n② Entrant then compares In (3) vs Out (0) → In", fontsize=11.5, va="top")
 ax.set_title("Solve from the end (backward induction)", fontsize=13)
 save(fig, "g-sequential.png")
+
+# ---------- externality graphs: D, S, shifted curve, market vs social point, DWL triangle
+from matplotlib.patches import Polygon
+def ext_graph(name, a, b, e, f, which, delta, title, qmax, ymin=0, ymax=None, extra=None):
+    """demand p = a − bQ, supply p = e + fQ; which = 'D' or 'S' curve shifted by delta (+ up, − down)."""
+    D = lambda q: a - b * q; S = lambda q: e + f * q
+    if which == "D": Dn = lambda q: a + delta - b * q; Sn = S
+    else: Dn = D; Sn = lambda q: e + delta + f * q
+    qm = (a - e) / (b + f); pm = D(qm)
+    if which == "D": qs = (a + delta - e) / (b + f); ps = S(qs)
+    else: qs = (a - e - delta) / (b + f); ps = D(qs)
+    fig, ax = plt.subplots(figsize=(7.4, 4.8)); q = [0, qmax]
+    ax.plot(q, [D(x) for x in q], color=BLUE, lw=2.6, label="Demand (private)")
+    ax.plot(q, [S(x) for x in q], color=ORANGE, lw=2.6, label="Supply (private)")
+    if which == "D": ax.plot(q, [Dn(x) for x in q], color=BLUE, lw=2.2, ls="--", label=f"Demand incl. external effect ({'+' if delta > 0 else '−'}{abs(delta):g})")
+    else: ax.plot(q, [Sn(x) for x in q], color=ORANGE, lw=2.2, ls="--", label=f"Supply incl. external effect ({'+' if delta > 0 else '−'}{abs(delta):g})")
+    top, bot = (Dn(qm), Sn(qm))
+    ax.add_patch(Polygon([(qs, ps), (qm, top), (qm, bot)], closed=True, fc="#e05252", alpha=.28, ec="#c03030", lw=1.2))
+    yr = (ymax or a * 1.12) - ymin; cx, cy = (2 * qm + qs) / 3, (top + bot + ps) / 3
+    over = qm > qs   # negative externality: too much traded
+    ax.annotate("DWL", xy=(cx, cy), xytext=(qm + 0.08 * qmax, min(top, bot) - 0.16 * yr) if over else (qm - 0.22 * qmax, max(top, bot) + 0.12 * yr),
+                color="#a02020", weight="bold", fontsize=11, arrowprops=dict(arrowstyle="->", color="#a02020"))
+    ax.plot([qm], [pm], "o", color=INK, ms=7); ax.plot([qs], [ps], "o", color=GREEN, ms=8)
+    ax.annotate(f"market: Q = {qm:g}", xy=(qm, pm), xytext=(10, 12) if over else (-118, -22), textcoords="offset points", fontsize=10.5)
+    ax.annotate(f"social optimum: Q = {qs:g}", xy=(qs, ps), xytext=(-185, 14) if over else (10, -20), textcoords="offset points", fontsize=10.5, color=GREEN, weight="bold")
+    ax.axvline(qm, color=GREY, ls=":", lw=1); ax.axvline(qs, color=GREEN, ls=":", lw=1)
+    if extra: extra(ax)
+    ax.set_xlim(0, qmax); ax.set_ylim(ymin, ymax or a * 1.12); ax.set_xlabel("Q"); ax.set_ylabel("p")
+    ax.set_title(title, fontsize=12.5); ax.legend(loc="upper right", fontsize=9.5, frameon=False); ax.spines[["top", "right"]].set_visible(False)
+    save(fig, name)
+
+ext_graph("ext-neg-cons.png", 150, 3, 10, 1, "D", -20, "Negative consumption externality: demand shifts DOWN by MC_E = 20", 50)
+ext_graph("ext-neg-prod.png", 150, 3, 10, 1, "S", +20, "Negative production externality: supply shifts UP by MC_E = 20", 50)
+ext_graph("ext-pos-cons.png", 150, 3, 10, 1, "D", +20, "Positive consumption externality: demand shifts UP by MB_E = 20", 50, ymax=190)
+ext_graph("ext-pos-prod.png", 150, 3, 10, 1, "S", -20, "Positive production externality: supply shifts DOWN by MB_E = 20", 50, ymin=-15)
+def _vac(ax):
+    ax.axvline(65, color="#7a3db8", ls="--", lw=1.4); ax.text(65.5, 20, "subsidy of 60 → Q = 65\n(too much)", color="#7a3db8", fontsize=10)
+ext_graph("ext-pos-vaccines.png", 200, 2, 0, 2, "D", +40, "Vaccines (exam 2024/25): demand + MB_E = 40", 100, ymax=260, extra=_vac)
+ext_graph("ext-neg-sugar.png", 1200, 4, 0, 2, "D", -480, "Sugary drinks (exam 2024/25): demand − MC_E = 480", 300, ymin=-150)

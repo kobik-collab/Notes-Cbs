@@ -3480,6 +3480,21 @@ for k, n in N.items():
         if any(_re2.search(r"\b(P_D|P_S|Q_D|Q_S|TC|MR|MC|AC|U)\(", x) for x in st["m"]):
             st.setdefault("tools", []).append(dict(to="tb-notation", q=_NOTQ)); break
 
+
+# ---- externality graphs
+CAP = {"D": "demand", "S": "supply"}
+for rid, f, cap in [
+ ("ext-neg-cons", "ext-neg-cons.png", "Buyers ignore the harm → too much is traded (35 instead of 30). Counting the harm moves demand down by 20; the red triangle is the deadweight loss."),
+ ("ext-neg-prod", "ext-neg-prod.png", "Producers ignore the harm → too much is produced (35 instead of 30). Counting the harm moves supply up by 20; the red triangle is the deadweight loss."),
+ ("ext-pos-cons", "ext-pos-cons.png", "Buyers ignore the benefit to others → too little is traded (35 instead of 40). Counting the benefit moves demand up by 20; the red triangle is the deadweight loss."),
+ ("ext-pos-prod", "ext-pos-prod.png", "Producers ignore the benefit to others → too little is produced (35 instead of 40). Counting the benefit moves supply down by 20; the red triangle is the deadweight loss."),
+]:
+    N[rid]["figBefore"] = f; N[rid]["figBeforeCaption"] = cap
+N["ext-pos-cons"]["fig"] = "ext-pos-vaccines.png"; N["ext-pos-cons"]["figCaption"] = "The vaccine exam: market Q = 50, social optimum Q = 60; the subsidy of 60 pushes Q to 65 — too much."
+N["ext-pos"]["fig"] = "ext-pos-vaccines.png"; N["ext-pos"]["figCaption"] = "Market Q = 50, social optimum Q = 60 (demand + 40); the subsidy of 60 gives Q = 65 — too much."
+N["ext-neg-cons"]["fig"] = "ext-neg-sugar.png"; N["ext-neg-cons"]["figCaption"] = "The sugary-drinks exam: market Q = 200, social optimum Q = 120 (demand − 480)."
+N["ext-neg"]["fig"] = "ext-neg-sugar.png"; N["ext-neg"]["figCaption"] = "Market Q = 200, social optimum Q = 120. A tax of 480 (or the monopoly) brings Q down to 120."
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {
