@@ -3052,6 +3052,90 @@ for k, n in N.items():
             if _re2.search(pat, text, _re2.I):
                 st.setdefault("tools", []).append(dict(to=tool_id, q=q)); done.add(tool_id)
 
+
+# ============================================================ CLASS EXPERIMENTS: debriefs + possible exam twists
+TW = "Possible exam twist (practice)"
+def twist(rid, q, ans): N[rid]["examples"].append(dict(src=TW, q=q, lines=[], ans=ans))
+
+# ---- Demand experiment (candies)
+recipe("d-demandexp", "Explain in words", "Demand experiment (candies)", short="Demand experiment",
+ spot=["\"In class we ran a demand experiment\"", "a graph of how many students would buy candy at each price, split by hungry / not hungry or sweet / salty"],
+ goal="What the experiment shows about demand, and how groups differ.",
+ steps=[("**Law of demand**: the curve slopes down — fewer people buy as the price rises (≈ 50 students at 20 kr, only 2 at 70 kr)."),
+        ("This was **aggregate demand**: the number of people willing to buy at each price (individual demand = how much one person buys)."),
+        ("**Groups differ**: hungry students have a higher willingness to pay along the whole curve; sweet demand starts higher than salty but then becomes similar."),
+        ("**Linear is an approximation**: drop the outliers at both ends and the data look quite linear — good enough for the course."),
+        ("**Why groups matter**: elasticity changes **along** a curve and **across** curves — different groups react differently to the same price or policy (→ regulation, price discrimination).")])
+N["d-demandexp"]["write"] = """1. The experiment confirms the **law of demand**: as the price rises, fewer students are willing to buy (around 50 at 20 kr, only 2 at 70 kr).
+2. The curve is an **aggregate demand**: for each price it counts how many people would buy.
+3. **Subgroups have different demand curves.** Students who could use a snack have a higher willingness to pay at almost every price. Sweet demand starts much higher than salty demand at the top, then the two become similar.
+4. A **linear demand** is a simplification, but after removing outliers at both ends the data look close to linear, so the model does a decent job.
+5. This matters because **elasticity differs across groups**: a price change or a tax affects groups differently, which governments (taxes) and firms (price discrimination) care about."""
+twist("d-demandexp", "Why could the sweet demand start much higher than the salty demand, but then become very similar?",
+ "A **few students love sweets** and have a very high willingness to pay — they create the high top of the sweet curve. For **most** students sweet and salty snacks are close **substitutes** with similar willingness to pay, so lower down the two curves look alike.")
+twist("d-demandexp", "We repeat the experiment right after lunch. What happens to the demand curve?",
+ "Fewer students are hungry, so willingness to pay falls at every price: the demand curve **shifts left/down**. This is a **shift** (taste/hunger changed), not a movement along the curve.")
+twist("d-demandexp", "A seller could tell which students are hungry. What would it do, and why?",
+ "Charge hungry students a **higher price** and others a lower one (third-degree **price discrimination**). Hungry students have a higher willingness to pay and react less to the price (more **inelastic**), so the seller captures more surplus. It needs market power and no resale.")
+twist("d-demandexp", "Chips (a substitute) are sold next to the candy at half price. What happens to candy demand?",
+ "Candy demand **shifts left**: when a substitute gets cheaper, people switch to it. Salty-lovers react most.")
+twist("d-demandexp", "Why do economists use linear demand curves if real data are not perfectly linear?",
+ "Linear curves are a **simple approximation** that is easy to work with. As long as the data are close to linear (here, once outliers are removed), the model predicts well enough; we only need non-linear curves if linearity is clearly rejected by the data.")
+
+# ---- Trading pit: full debrief + twists
+N["d-pit"]["steps"] = [
+ dict(t="**Early trades** were often far from the predicted price — traders only knew their own value (e.g. nervous sellers sold cheap).", m=[]),
+ dict(t="**Over time prices converged** to the predicted equilibrium without anyone knowing it — the \"invisible hand\": sellers learned they could ask more, buyers that low bids failed.", m=[]),
+ dict(t="**Both sides gained**: buyers paid less than their max (consumer surplus), sellers got more than their min (producer surplus).", m=["CS = Σ (WTP − p) ,  PS = Σ (p − cost)"]),
+ dict(t="**Some couldn't trade**: buyers with WTP below p*, sellers with costs above p* — like goods you find too expensive in real life.", m=[]),
+ dict(t="It worked because the pit was **perfectly competitive**: same information, no externalities, same transaction costs. When those fail (information gaps, externalities, high transaction costs), markets can fail and regulation may help — if its benefits beat its costs.", m=[])]
+N["d-pit"]["write"] = """1. **Early on**, many trades happened away from the predicted equilibrium price, because each trader only knew their own value (some sellers accepted low prices out of fear of not selling).
+2. **Over time** most trades happened very close to the predicted equilibrium price, even though nobody knew it. Competition pushed prices there: sellers learned they could ask more, buyers learned that very low bids were refused.
+3. **Both sides gained**: buyers paid less than their maximum willingness to pay (consumer surplus) and sellers received more than their minimum (producer surplus).
+4. **Not everyone traded**: buyers whose willingness to pay was below the equilibrium price, and sellers whose costs were above it, found no partner.
+5. The pit was a **perfectly competitive market** (same information, no externalities, same transaction costs), which is why it reached an efficient equilibrium without a government setting the price."""
+twist("d-pit", "Sellers can talk to each other, buyers can't. Would trades still end near the equilibrium price?",
+ "**Maybe not.** Sellers could **collude** on a higher price (like a cartel), so prices end above equilibrium and fewer units trade. **But** collusion can fail: each seller is tempted to undercut the agreed price to make a sale (a prisoner's dilemma), and buyers can refuse high asks — so prices might still drift toward equilibrium.")
+twist("d-pit", "Sellers can't talk, but they know the demand curve before trading. What happens?",
+ "Sellers know buyers' willingness to pay, so they can **hold out for higher prices** and target high-WTP buyers. Early prices are likely **above** equilibrium and sellers capture more surplus. Competition between sellers still pushes toward equilibrium over time, but **faster** (less guessing).")
+twist("d-pit", "Buyers only see their own bid, sellers see all bids. Who benefits?",
+ "**Sellers** — they have more information. They can see how much buyers are offering and accept only the highest bids, so prices tend to be **above** equilibrium and sellers capture more surplus. In the reverse case (buyers see all asks), **buyers** benefit and prices tend to be below equilibrium.")
+twist("d-pit", "Each trade now pays a tax of 0.20 to the experimenter. What happens?",
+ "The tax drives a **wedge**: buyers pay more and sellers keep less, so the **marginal** traders (buyers just above p*, sellers just below) drop out. **Fewer trades** happen (a deadweight loss), and the price paid by buyers rises by part of the tax — the more inelastic side pays more.")
+twist("d-pit", "The experimenter forbids prices above 0.80 (equilibrium ≈ 0.98). What happens?",
+ "A **binding price ceiling**: sellers with costs above 0.80 won't sell, while more buyers want to buy → a **shortage** (excess demand). Fewer trades happen than at equilibrium, so total surplus falls (deadweight loss), and some buyers can't buy despite being willing to pay more.")
+
+# ---- Entry / exit game: actual results + twists
+N["d-entry"]["steps"] = [
+ dict(t="**Prediction**: in the long run 6 drivers enter (zero profit).", m=["entry until π = 0 → n* = 6"]),
+ dict(t="**Result**: the average number of entrants was close to 6 but **consistently above** it → too many firms → **losses on average**.", m=[]),
+ dict(t="**But** once in, most drivers chose their hours (the variable cost) **optimally**.", m=[]),
+ dict(t="**Why over-entry**: you didn't know how many others would enter (costs depended on it), and people tend to be over-optimistic about their own chances.", m=[]),
+ dict(t="**Over rounds**: losses push some to stay out, profits pull more in — entry swings **around** the long-run number.", m=[])]
+N["d-entry"]["write"] = """1. Theory predicts that drivers enter until profits are zero: **6 drivers** in the long run.
+2. In our game the average number of entrants was **close to 6 but consistently above it**, so there were too many firms and drivers made **losses on average**.
+3. Over-entry happened because each player only knew their own costs, not how many others would enter (and costs depended on that), and people tend to be over-optimistic.
+4. **Conditional on entering**, most players chose their hours (variable costs) **optimally** — the short-run decision was right, the entry decision was the hard part.
+5. This is free entry and exit at work: losses push firms out, profits pull firms in, so entry moves **around** the long-run equilibrium."""
+twist("d-entry", "Players can now talk before deciding to enter. What happens?",
+ "Communication helps **coordinate**: players can agree who enters, so the number of entrants should get **closer to 6** and losses shrink. (Some might also try to keep others out to earn profits — but anyone can still enter, so free entry limits that.)")
+twist("d-entry", "Before each round, players are told how many entered last round. What changes?",
+ "With better information, players **adjust faster**: after a round with too many entrants (losses), some stay out; after too few (profits), more enter. Entry should **converge** toward 6 more quickly.")
+twist("d-entry", "The cost of entering the market doubles. What happens to the number of drivers?",
+ "Higher entry (fixed) costs mean each driver needs more customers to break even, so the **long-run number of drivers falls** (below 6) and the long-run price is higher.")
+twist("d-entry", "Demand for cab rides increases. Short run vs long run?",
+ "**Short run**: the existing drivers earn **profits** (price above average cost). **Long run**: profits attract **entry**, more drivers enter until profit is back to **zero**, ending with more drivers than before.")
+
+N["disc-exp"]["options"].insert(0, dict(label="Demand experiment (candies)", cue="How many would buy candy at each price; hungry vs not hungry, sweet vs salty.", to="d-demandexp"))
+N["sd-words"]["options"].append(dict(label="Demand experiment (candies)", cue="Law of demand, aggregate demand, different groups, linear approximation.", to="d-demandexp"))
+
+
+for e in N["d-pit"]["examples"]:
+    if e["q"].startswith("Sellers can talk to each other"): e["src"] = "Retake 2023/24 · Q2 E (asked before!)"
+N["d-pit"]["examples"].insert(0, dict(src="Regular 2024/25 · Q3 D (asked before!)",
+  q="Buyers now cause a negative externality by consuming oranges. Change the rules so less is traded. Which players react, and how?",
+  lines=[], ans="Charge buyers a **fee per orange** equal to the external damage (or cap the number of trades). The **marginal buyers** react — e.g. a buyer whose max willingness to pay is just above 0.98 no longer buys, while high-WTP buyers still trade. Quantity falls below 40, toward the social optimum."))
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {
@@ -3067,7 +3151,7 @@ FREQ = {
  "sd-whichmarket": (1, 0), "sd-subsidy": (1, 0), "sd-incidence": (1, 0), "sd-ceiling": (0, 1), "sd-surplus": (5, 0),
  "ext-pos": (1, 0), "ext-neg": (1, 0), "ext-neg-cons": (1, 0), "ext-pos-cons": (1, 0), "ext-coase": (1, 0), "ext-permits": (1, 0), "ext-words": (1, 0),
  "g-pure": (12, 0), "g-ide": (5, 1), "g-mixed": (7, 0), "g-br": (4, 0), "g-change": (2, 0), "g-repeated": (2, 0), "g-classic": (1, 0),
- "d-public": (3, 0), "d-ultimatum": (3, 0), "d-pit": (3, 0), "d-entry": (1, 0), "d-assumptions": (2, 0), "d-elast": (1, 0), "d-proscons": (1, 0),
+ "d-public": (3, 0), "d-ultimatum": (3, 0), "d-pit": (3, 0), "d-entry": (1, 0), "d-demandexp": (0, 0), "d-assumptions": (2, 0), "d-elast": (1, 0), "d-proscons": (1, 0),
 }
 NO_STARS = {"d-howto", "edge-plan"} | {k for k, n in N.items() if n.get("tag") in ("Definitions", "Basic tools")}
 def _stars(r):

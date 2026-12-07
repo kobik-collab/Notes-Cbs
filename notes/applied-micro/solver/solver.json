@@ -3854,24 +3854,71 @@
    "goal": "Explain the result, or a rule change.",
    "steps": [
     {
-     "t": "Prediction: price and Q where demand = supply. Real trades usually end near it.",
+     "t": "**Early trades** were often far from the predicted price — traders only knew their own value (e.g. nervous sellers sold cheap).",
      "m": []
     },
     {
-     "t": "Add a negative externality ⟨= an effect on people outside the deal⟩ → want fewer trades: e.g. charge buyers a fee per unit.",
+     "t": "**Over time prices converged** to the predicted equilibrium without anyone knowing it — the \"invisible hand\": sellers learned they could ask more, buyers that low bids failed.",
      "m": []
     },
     {
-     "t": "Who reacts: the **marginal** buyers (max willingness just above the price) drop out first. High-value buyers still trade.",
+     "t": "**Both sides gained**: buyers paid less than their max (consumer surplus ⟨= what buyers would pay minus what they pay⟩), sellers got more than their min (producer surplus ⟨= what sellers get minus their minimum⟩).",
+     "m": [
+      "CS = Σ (WTP − p) ,  PS = Σ (p − cost)"
+     ]
+    },
+    {
+     "t": "**Some couldn't trade**: buyers with WTP ⟨= willingness to pay⟩ below p*, sellers with costs above p* — like goods you find too expensive in real life.",
+     "m": []
+    },
+    {
+     "t": "It worked because the pit was **perfectly competitive**: same information, no externalities, same transaction costs ⟨= the cost of making a deal⟩. When those fail (information gaps, externalities, high transaction costs), markets can fail and regulation may help — if its benefits beat its costs.",
      "m": []
     }
    ],
    "traps": [],
-   "examples": [],
+   "examples": [
+    {
+     "src": "Regular 2024/25 · Q3 D (asked before!)",
+     "q": "Buyers now cause a negative externality by consuming oranges. Change the rules so less is traded. Which players react, and how?",
+     "lines": [],
+     "ans": "Charge buyers a **fee per orange** equal to the external damage (or cap the number of trades). The **marginal buyers** react — e.g. a buyer whose max willingness to pay is just above 0.98 no longer buys, while high-WTP buyers still trade. Quantity falls below 40, toward the social optimum."
+    },
+    {
+     "src": "Retake 2023/24 · Q2 E (asked before!)",
+     "q": "Sellers can talk to each other, buyers can't. Would trades still end near the equilibrium price?",
+     "lines": [],
+     "ans": "**Maybe not.** Sellers could **collude** on a higher price (like a cartel), so prices end above equilibrium and fewer units trade. **But** collusion can fail: each seller is tempted to undercut the agreed price to make a sale (a prisoner's dilemma), and buyers can refuse high asks — so prices might still drift toward equilibrium."
+    },
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "Sellers can't talk, but they know the demand curve before trading. What happens?",
+     "lines": [],
+     "ans": "Sellers know buyers' willingness to pay, so they can **hold out for higher prices** and target high-WTP buyers. Early prices are likely **above** equilibrium and sellers capture more surplus. Competition between sellers still pushes toward equilibrium over time, but **faster** (less guessing)."
+    },
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "Buyers only see their own bid, sellers see all bids. Who benefits?",
+     "lines": [],
+     "ans": "**Sellers** — they have more information. They can see how much buyers are offering and accept only the highest bids, so prices tend to be **above** equilibrium and sellers capture more surplus. In the reverse case (buyers see all asks), **buyers** benefit and prices tend to be below equilibrium."
+    },
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "Each trade now pays a tax of 0.20 to the experimenter. What happens?",
+     "lines": [],
+     "ans": "The tax drives a **wedge**: buyers pay more and sellers keep less, so the **marginal** traders (buyers just above p*, sellers just below) drop out. **Fewer trades** happen (a deadweight loss), and the price paid by buyers rises by part of the tax — the more inelastic side pays more."
+    },
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "The experimenter forbids prices above 0.80 (equilibrium ≈ 0.98). What happens?",
+     "lines": [],
+     "ans": "A **binding price ceiling**: sellers with costs above 0.80 won't sell, while more buyers want to buy → a **shortage** (excess demand). Fewer trades happen than at equilibrium, so total surplus falls (deadweight loss), and some buyers can't buy despite being willing to pay more."
+    }
+   ],
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "Trades end up close to the **predicted equilibrium** (here price ≈ 0.98, 40 units): buyers whose WTP ⟨= willingness to pay⟩ is below the going price and sellers whose cost is above it drop out, and bargaining pushes prices to where demand meets supply.\n\nTo cut output when buyers cause a negative externality: **charge buyers a fee per unit** equal to the damage (or cap the number of trades).\n\n**Who reacts:** the **marginal buyers** — e.g. a buyer with a maximum WTP just above 0.98 no longer buys, while buyers with a high WTP still trade. The quantity falls below 40, closer to the social optimum ⟨= the amount that is best for society as a whole⟩.",
+   "write": "1. **Early on**, many trades happened away from the predicted equilibrium price, because each trader only knew their own value (some sellers accepted low prices out of fear of not selling).\n2. **Over time** most trades happened very close to the predicted equilibrium price, even though nobody knew it. Competition pushed prices there: sellers learned they could ask more, buyers learned that very low bids were refused.\n3. **Both sides gained**: buyers paid less than their maximum willingness to pay (consumer surplus) and sellers received more than their minimum (producer surplus).\n4. **Not everyone traded**: buyers whose willingness to pay was below the equilibrium price, and sellers whose costs were above it, found no partner.\n5. The pit was a **perfectly competitive market** (same information, no externalities, same transaction costs), which is why it reached an efficient equilibrium without a government setting the price.",
    "freq": {
     "recent": 3,
     "old": 0,
@@ -5895,24 +5942,59 @@
    "goal": "Explain why entry goes up and down.",
    "steps": [
     {
-     "t": "Too many entered → losses → some leave next round.",
+     "t": "**Prediction**: in the long run 6 drivers enter (zero profit).",
+     "m": [
+      "entry until π = 0 → n* = 6"
+     ]
+    },
+    {
+     "t": "**Result**: the average number of entrants was close to 6 but **consistently above** it → too many firms → **losses on average**.",
      "m": []
     },
     {
-     "t": "Too few → profits → more enter.",
+     "t": "**But** once in, most drivers chose their hours (the variable cost ⟨= cost that grows with output⟩) **optimally**.",
      "m": []
     },
     {
-     "t": "Over the rounds it swings **around** the long-run number (zero profit). That's free entry ⟨= firms can join the market freely⟩ at work.",
+     "t": "**Why over-entry**: you didn't know how many others would enter (costs depended on it), and people tend to be over-optimistic about their own chances.",
+     "m": []
+    },
+    {
+     "t": "**Over rounds**: losses push some to stay out, profits pull more in — entry swings **around** the long-run number.",
      "m": []
     }
    ],
    "traps": [],
-   "examples": [],
+   "examples": [
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "Players can now talk before deciding to enter. What happens?",
+     "lines": [],
+     "ans": "Communication helps **coordinate**: players can agree who enters, so the number of entrants should get **closer to 6** and losses shrink. (Some might also try to keep others out to earn profits — but anyone can still enter, so free entry limits that.)"
+    },
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "Before each round, players are told how many entered last round. What changes?",
+     "lines": [],
+     "ans": "With better information, players **adjust faster**: after a round with too many entrants (losses), some stay out; after too few (profits), more enter. Entry should **converge** toward 6 more quickly."
+    },
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "The cost of entering the market doubles. What happens to the number of drivers?",
+     "lines": [],
+     "ans": "Higher entry (fixed) costs mean each driver needs more customers to break even, so the **long-run number of drivers falls** (below 6) and the long-run price is higher."
+    },
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "Demand for cab rides increases. Short run vs long run?",
+     "lines": [],
+     "ans": "**Short run**: the existing drivers earn **profits** (price above average cost). **Long run**: profits attract **entry**, more drivers enter until profit is back to **zero**, ending with more drivers than before."
+    }
+   ],
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "When too many drivers enter, each makes a **loss**, so some leave next round; when too few enter, each makes a **profit**, so more come in. Entry therefore swings **around** the long-run number where profit is zero. That is free entry and exit at work: profits attract entry, losses cause exit.",
+   "write": "1. Theory predicts that drivers enter until profits are zero: **6 drivers** in the long run.\n2. In our game the average number of entrants was **close to 6 but consistently above it**, so there were too many firms and drivers made **losses on average**.\n3. Over-entry happened because each player only knew their own costs, not how many others would enter (and costs depended on that), and people tend to be over-optimistic.\n4. **Conditional on entering**, most players chose their hours (variable costs) **optimally** — the short-run decision was right, the entry decision was the hard part.\n5. This is free entry ⟨= firms can join the market freely⟩ and exit at work: losses push firms out, profits pull firms in, so entry moves **around** the long-run equilibrium ⟨= where nobody wants to change⟩.",
    "freq": {
     "recent": 1,
     "old": 0,
@@ -6327,6 +6409,12 @@
    "short": "Class game",
    "help": null,
    "options": [
+    {
+     "label": "Demand experiment (candies)",
+     "cue": "How many would buy candy at each price; hungry vs not hungry, sweet vs salty.",
+     "to": "d-demandexp",
+     "stars": 0
+    },
     {
      "label": "Ultimatum game",
      "cue": "proposer / receiver split 100 dkk",
@@ -10080,6 +10168,12 @@
      "cue": "Why trades end near the equilibrium ⟨= where nobody wants to change⟩; who reacts to a fee.",
      "to": "d-pit",
      "stars": 2
+    },
+    {
+     "label": "Demand experiment (candies)",
+     "cue": "Law of demand, aggregate demand ⟨= everyone's demand added up⟩, different groups, linear approximation.",
+     "to": "d-demandexp",
+     "stars": 0
     }
    ]
   },
@@ -11352,6 +11446,81 @@
      "stars": 1
     }
    ]
+  },
+  "d-demandexp": {
+   "type": "recipe",
+   "tag": "Explain in words",
+   "title": "Demand experiment (candies)",
+   "short": "Demand experiment",
+   "spot": [
+    "\"In class we ran a demand experiment\"",
+    "a graph of how many students would buy candy at each price, split by hungry / not hungry or sweet / salty"
+   ],
+   "goal": "What the experiment shows about demand, and how groups differ.",
+   "steps": [
+    {
+     "t": "**Law of demand**: the curve slopes down — fewer people buy as the price rises (≈ 50 students at 20 kr, only 2 at 70 kr).",
+     "m": []
+    },
+    {
+     "t": "This was **aggregate demand**: the number of people willing to buy at each price (individual demand = how much one person buys).",
+     "m": []
+    },
+    {
+     "t": "**Groups differ**: hungry students have a higher willingness to pay ⟨= the most a buyer would pay⟩ along the whole curve; sweet demand starts higher than salty but then becomes similar.",
+     "m": []
+    },
+    {
+     "t": "**Linear is an approximation**: drop the outliers at both ends and the data look quite linear — good enough for the course.",
+     "m": []
+    },
+    {
+     "t": "**Why groups matter**: elasticity ⟨= % change in quantity when price changes 1%⟩ changes **along** a curve and **across** curves — different groups react differently to the same price or policy (→ regulation, price discrimination ⟨= charging different prices for the same good⟩).",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "Why could the sweet demand start much higher than the salty demand, but then become very similar?",
+     "lines": [],
+     "ans": "A **few students love sweets** and have a very high willingness to pay — they create the high top of the sweet curve. For **most** students sweet and salty snacks are close **substitutes** with similar willingness to pay, so lower down the two curves look alike."
+    },
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "We repeat the experiment right after lunch. What happens to the demand curve?",
+     "lines": [],
+     "ans": "Fewer students are hungry, so willingness to pay falls at every price: the demand curve **shifts left/down**. This is a **shift** (taste/hunger changed), not a movement along the curve."
+    },
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "A seller could tell which students are hungry. What would it do, and why?",
+     "lines": [],
+     "ans": "Charge hungry students a **higher price** and others a lower one (third-degree **price discrimination**). Hungry students have a higher willingness to pay and react less to the price (more **inelastic**), so the seller captures more surplus. It needs market power and no resale."
+    },
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "Chips (a substitute) are sold next to the candy at half price. What happens to candy demand?",
+     "lines": [],
+     "ans": "Candy demand **shifts left**: when a substitute gets cheaper, people switch to it. Salty-lovers react most."
+    },
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "Why do economists use linear demand curves if real data are not perfectly linear?",
+     "lines": [],
+     "ans": "Linear curves are a **simple approximation** that is easy to work with. As long as the data are close to linear (here, once outliers are removed), the model predicts well enough; we only need non-linear curves if linearity is clearly rejected by the data."
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null,
+   "write": "1. The experiment confirms the **law of demand**: as the price rises, fewer students are willing to buy (around 50 at 20 kr, only 2 at 70 kr).\n2. The curve is an **aggregate demand**: for each price it counts how many people would buy.\n3. **Subgroups have different demand curves.** Students who could use a snack have a higher willingness to pay at almost every price. Sweet demand starts much higher than salty demand at the top, then the two become similar.\n4. A **linear demand** is a simplification, but after removing outliers at both ends the data look close to linear, so the model does a decent job.\n5. This matters because **elasticity differs across groups**: a price change or a tax affects groups differently, which governments (taxes) and firms (price discrimination) care about.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
   }
  }
 }

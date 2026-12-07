@@ -109,7 +109,7 @@ def page(i):
             h.append(f'<figure><img src="file://{os.path.abspath(figp)}">' + (f'<figcaption>{m(n.get("figCaption"))}</figcaption>' if n.get('figCaption') else '') + '</figure>')
         for e in n.get('examples') or []:
             h.append('<div class="box ex"><div class="src">' + m(e.get('src')) + '</div>' + block(e.get('q')) +
-                     '<div class="mt">' + ''.join(exline(l) for l in e.get('lines') or []) + '</div>' +
+                     (('<div class="mt">' + ''.join(exline(l) for l in e.get('lines')) + '</div>') if e.get('lines') else '') +
                      (f'<div class="ans">✓ {m(e["ans"])}</div>' if e.get('ans') else '') + '</div>')
         if n.get('next'): h.append('<div class="related">Related: ' + ' · '.join(f'<a href="#{x["to"]}">{m(x["label"])} →</a>' for x in n['next'] if x['to'] in N) + '</div>')
     h.append('</section>'); return ''.join(h)
@@ -161,7 +161,7 @@ h2 { font-family: Georgia, serif; color:#1f4e79; font-size: 16pt; margin: 18px 0
 .mt { font-family: Georgia, serif; background:#f5f8fc; border-radius: 6px; padding: 6px 12px; margin-top: 5px; font-size: 14pt; }
 .ex { border-left-color:#a35200; } .src { font-size:10pt; font-weight:700; color:#a35200; margin-bottom: 4px; }
 .ex p { font-family: Georgia, serif; margin: 0 0 4px; }
-.ans { margin-top: 6px; font-weight: 700; color:#176a38; background:#effaf3; border-radius: 6px; padding: 5px 10px; }
+.ans { margin-top: 6px; font-weight: 400; color:#176a38; background:#effaf3; border-radius: 6px; padding: 5px 10px; }
 table.mx { border-collapse: collapse; margin: 4px 0 6px; font-family: Georgia, serif; }
 table.mx th, table.mx td { border: 1.2px solid #c9d3df; padding: 3px 12px; text-align:center; } table.mx th { background:#eaf1f8; color:#1f4e79; }
 figure { text-align:center; margin: 6px 0 12px; page-break-inside: avoid; } figure img { max-width: 100%; max-height: 95mm; }
