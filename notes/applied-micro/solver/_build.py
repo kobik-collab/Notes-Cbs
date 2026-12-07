@@ -3386,6 +3386,20 @@ N["game-words"]["options"].insert(2, dict(label="Dictator game", cue="Theory (gi
 for o in N["d-ultimatum"]["next"] if N["d-ultimatum"].get("next") else []: pass
 N["d-ultimatum"]["next"] = N["d-ultimatum"].get("next", []) + [dict(label="Dictator game (compare)", to="d-dictator")]
 
+
+# ---- make the vaccine subsidy (R24 Q2B) findable from the externality pages
+WHO = "**Decide the case by who CREATES the benefit/harm, not by who gets the subsidy or pays the tax.** Vaccines: citizens getting vaccinated create the benefit → consumption externality, even if the subsidy is paid to producers. Like taxes, it doesn't matter who receives the subsidy — the result is the same."
+N["ext-pos-which"]["help"] = WHO
+N["ext-neg-which"]["help"] = WHO.replace("benefit/harm", "harm").replace("Vaccines: citizens getting vaccinated create the benefit → consumption externality, even if the subsidy is paid to producers. ", "Sugary drinks: drinking them causes the harm → consumption externality, even if the tax is collected from producers. ")
+N["ext-pos-which"]["options"].insert(2, dict(label="Exam: a subsidy is paid to producers (vaccines)", cue="Regular 2024/25 Q2 B: \"subsidy s = 60 to vaccine producers\" — new Q, both prices, cost to the government.", to="sd-subsidy"))
+for rid in ("ext-pos-cons", "ext-pos-prod"):
+    N[rid]["traps"].insert(0, "Who **receives** the subsidy (buyers or producers) doesn't change Q or the prices — only who **creates** the benefit decides which curve shifts.")
+    N[rid]["next"] = N[rid].get("next", []) + [dict(label="A subsidy paid to producers (vaccines, Q2 B)", to="sd-subsidy"), dict(label="Was the subsidy too high? (vaccines, Q2 C)", to="ext-pos")]
+for rid in ("ext-neg-cons", "ext-neg-prod"):
+    N[rid]["traps"].insert(0, "Who **pays** the tax (buyers or producers) doesn't change Q or the prices — only who **causes** the harm decides which curve shifts.")
+N["sd-subsidy"]["spot"].append("A subsidy meant to fix a **positive externality** (e.g. vaccines) — it can be paid to producers or consumers")
+N["sd-subsidy"]["next"] = N["sd-subsidy"].get("next", []) + [dict(label="Was the subsidy too high? (optimal subsidy = MB_E)", to="ext-pos")]
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {

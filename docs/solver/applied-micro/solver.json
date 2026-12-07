@@ -2506,7 +2506,8 @@
    "title": "A per-unit subsidy",
    "short": "Subsidy",
    "spot": [
-    "\"per-unit subsidy ⟨= the government pays per unit⟩ s = …\""
+    "\"per-unit subsidy ⟨= the government pays per unit⟩ s = …\"",
+    "A subsidy meant to fix a **positive externality** (e.g. vaccines) — it can be paid to producers or consumers"
    ],
    "goal": "New Q, price consumers pay, price producers pocket, cost to government.",
    "steps": [
@@ -2572,6 +2573,10 @@
    "next": [
     {
      "label": "Optimal (Pigouvian) subsidy",
+     "to": "ext-pos"
+    },
+    {
+     "label": "Was the subsidy too high? (optimal subsidy = MB_E)",
      "to": "ext-pos"
     }
    ],
@@ -11081,6 +11086,7 @@
     }
    ],
    "traps": [
+    "Who **pays** the tax (buyers or producers) doesn't change Q or the prices — only who **causes** the harm decides which curve shifts.",
     "If the external cost/benefit is **not constant** (e.g. MC_E = Q), shift the curve by the whole expression: p = 150 − 3Q − Q = 150 − 4Q."
    ],
    "examples": [
@@ -11181,6 +11187,7 @@
     }
    ],
    "traps": [
+    "Who **pays** the tax (buyers or producers) doesn't change Q or the prices — only who **causes** the harm decides which curve shifts.",
     "If the external cost/benefit is **not constant** (e.g. MC_E = Q), shift the curve by the whole expression: p = 150 − 3Q − Q = 150 − 4Q."
    ],
    "examples": [
@@ -11281,6 +11288,7 @@
     }
    ],
    "traps": [
+    "Who **receives** the subsidy (buyers or producers) doesn't change Q or the prices — only who **creates** the benefit decides which curve shifts.",
     "If the external cost/benefit is **not constant** (e.g. MC_E = Q), shift the curve by the whole expression: p = 150 − 3Q − Q = 150 − 4Q."
    ],
    "examples": [
@@ -11316,7 +11324,16 @@
      "ans": "Market 35 vs social 40 (too little), DWL 50, a subsidy of 20 fixes it"
     }
    ],
-   "next": [],
+   "next": [
+    {
+     "label": "A subsidy paid to producers (vaccines, Q2 B)",
+     "to": "sd-subsidy"
+    },
+    {
+     "label": "Was the subsidy too high? (vaccines, Q2 C)",
+     "to": "ext-pos"
+    }
+   ],
    "fig": null,
    "figCaption": null,
    "write": "**Find the market and socially optimal ⟨= the amount that is best for society as a whole⟩ quantities, the DWL and the optimal subsidy.**\n\n1. Market: 150 − 3Q = 10 + Q, so Q = 35 and p = 45.\n2. Buyers create a benefit of 20 per unit for others, so the social demand is p = 170 − 3Q.\n3. Social optimum: 170 − 3Q = 10 + Q, so Q = 40 and p = 50.\n4. 5 units too few are traded. At Q = 35 the gap is 65 − 45 = 20, so DWL = ½·5·20 = 50.\n5. A subsidy of 20 per unit to consumers gives Q = 40: producers get 50, consumers pay 30.\n\n**Answer:** Too little is consumed (35 vs 40), DWL = 50; a subsidy of 20 to consumers fixes it.",
@@ -11381,6 +11398,7 @@
     }
    ],
    "traps": [
+    "Who **receives** the subsidy (buyers or producers) doesn't change Q or the prices — only who **creates** the benefit decides which curve shifts.",
     "If the external cost/benefit is **not constant** (e.g. MC_E = Q), shift the curve by the whole expression: p = 150 − 3Q − Q = 150 − 4Q."
    ],
    "examples": [
@@ -11416,7 +11434,16 @@
      "ans": "Market 35 vs social 40, DWL 50, a subsidy of 20 to producers fixes it"
     }
    ],
-   "next": [],
+   "next": [
+    {
+     "label": "A subsidy paid to producers (vaccines, Q2 B)",
+     "to": "sd-subsidy"
+    },
+    {
+     "label": "Was the subsidy too high? (vaccines, Q2 C)",
+     "to": "ext-pos"
+    }
+   ],
    "fig": null,
    "figCaption": null,
    "write": "**Find the market and socially optimal ⟨= the amount that is best for society as a whole⟩ quantities, the DWL and the optimal subsidy.**\n\n1. Market: 150 − 3Q = 10 + Q, so Q = 35 and p = 45.\n2. Producers create a benefit of 20 per unit, so the social supply is p = −10 + Q.\n3. Social optimum: 150 − 3Q = −10 + Q, so Q = 40 and p = 30.\n4. At Q = 35 the gap is 45 − 25 = 20, so DWL = ½·5·20 = 50.\n5. A subsidy of 20 per unit to producers gives Q = 40: consumers pay 30, producers get 50.\n\n**Answer:** Too little is produced (35 vs 40), DWL = 50; a subsidy of 20 to producers fixes it.",
@@ -11430,7 +11457,7 @@
    "type": "choice",
    "title": "Harm per unit: who causes it?",
    "short": "Negative externality",
-   "help": "Shift the curve of whoever **causes** the harm.",
+   "help": "**Decide the case by who CREATES the harm, not by who gets the subsidy ⟨= the government pays per unit⟩ or pays the tax.** Sugary drinks: drinking them causes the harm → consumption externality ⟨= an effect on people outside the deal⟩, even if the tax is collected from producers. Like taxes, it doesn't matter who receives the subsidy — the result is the same.",
    "options": [
     {
      "label": "Buyers cause it (consumption)",
@@ -11456,7 +11483,7 @@
    "type": "choice",
    "title": "Benefit per unit: who creates it?",
    "short": "Positive externality",
-   "help": "Shift the curve of whoever **creates** the benefit.",
+   "help": "**Decide the case by who CREATES the benefit/harm, not by who gets the subsidy ⟨= the government pays per unit⟩ or pays the tax.** Vaccines: citizens getting vaccinated create the benefit → consumption externality ⟨= an effect on people outside the deal⟩, even if the subsidy is paid to producers. Like taxes, it doesn't matter who receives the subsidy — the result is the same.",
    "options": [
     {
      "label": "Buyers create it (consumption)",
@@ -11471,8 +11498,14 @@
      "stars": 0
     },
     {
+     "label": "Exam: a subsidy is paid to producers (vaccines)",
+     "cue": "Regular 2024/25 Q2 B: \"subsidy s = 60 to vaccine producers\" — new Q, both prices, cost to the government.",
+     "to": "sd-subsidy",
+     "stars": 1
+    },
+    {
      "label": "Exam: was the subsidy too high? (vaccines)",
-     "cue": "Regular 2024/25: compare a given subsidy ⟨= the government pays per unit⟩ with the optimal one.",
+     "cue": "Regular 2024/25: compare a given subsidy with the optimal one.",
      "to": "ext-pos",
      "stars": 1
     }
