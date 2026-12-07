@@ -183,6 +183,7 @@ em { color:#5b6572; }
 .opt .top { display:flex; justify-content:space-between; align-items:baseline; gap: 12px; } .opt .stars { flex: 0 0 auto; font-size: 13pt; }
 .note { color:#b4541a; font-weight: 600; font-size: 11.5pt; margin: -6px 0 12px; } .opt .note { margin: 2px 0 0; font-size: 11pt; }
 .forgot { display:block; font-size: 10.5pt; color:#2c6aa8; margin-top: 4px; } .forgot b { text-decoration: underline; }
+.help table.mx { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 10.5pt; margin: 4px 0 8px; } .help table.mx td, .help table.mx th { text-align: left; padding: 3px 8px; } .help p { font-size: 12pt; }
 sup, sub { font-size: .7em; } code { font-size: .9em; }
 '''
 doc = f'<!doctype html><html><head><meta charset="utf-8"><title>Applied Micro — Exam Question Solver</title><style>{css}</style></head><body>{"".join(page(i) for i in order)}{"".join(idx)}</body></html>'

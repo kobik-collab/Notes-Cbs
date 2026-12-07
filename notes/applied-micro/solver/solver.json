@@ -11503,17 +11503,17 @@
    "type": "choice",
    "title": "Harm per unit: who causes it?",
    "short": "Negative externality",
-   "help": "**Decide the case by who CREATES the harm, not by who gets the subsidy ⟨= the government pays per unit⟩ or pays the tax.** Sugary drinks: drinking them causes the harm → consumption externality ⟨= an effect on people outside the deal⟩, even if the tax is collected from producers. Like taxes, it doesn't matter who receives the subsidy — the result is the same.",
+   "help": "**Same thing, different words:** producer = supplier = firm = seller (the **supply** side). Consumer = buyer = citizen = user (the **demand** side).\n\n**The test:** does the harm happen when the good is **used** or when it is **made**?\n\n| | Consumption (buyers) | Production (producers) |\n|---|---|---|\n| When does it happen? | when someone **uses / consumes** the good | when a firm **makes / produces** the good |\n| Words in the question | \"consuming\", \"each unit consumed\", \"citizens / consumers don't take it into account\", \"getting vaccinated\", \"smoking\", \"drinking\" | \"producing\", \"each unit produced\", \"firms / producers don't take it into account\", \"factory\", \"pollution from production\" |\n| Which curve you move | **demand** | **supply** |\n| Examples | smoking, sugary drinks, flights | factory pollution, noise from a plant |\n\n**Don't decide by who gets the tax** — that can be either side and gives the same result.\n\n**Mixed wording?** (e.g. \"sugar **consumption** harms … each unit **produced** causes 480 of damage\") — relax: the **socially best Q is the same** whichever curve you shift. Only the price you read off differs (shift demand → you get the price sellers receive; shift supply → the price buyers pay).",
    "options": [
     {
      "label": "Buyers cause it (consumption)",
-     "cue": "Using the good hurts others: flights, smoking, sugary drinks → demand shifts down.",
+     "cue": "The harm happens when the good is **used**: \"consumption\", \"smoking\", \"flying\" → shift **demand down**.",
      "to": "ext-neg-cons",
      "stars": 1
     },
     {
      "label": "Producers cause it (production)",
-     "cue": "Making the good pollutes → supply shifts up.",
+     "cue": "The harm happens when the good is **made**: \"production\", \"factory\", \"each unit produced\" → shift **supply up**.",
      "to": "ext-neg-prod",
      "stars": 0
     },
@@ -11529,17 +11529,17 @@
    "type": "choice",
    "title": "Benefit per unit: who creates it?",
    "short": "Positive externality",
-   "help": "**Decide the case by who CREATES the benefit/harm, not by who gets the subsidy ⟨= the government pays per unit⟩ or pays the tax.** Vaccines: citizens getting vaccinated create the benefit → consumption externality ⟨= an effect on people outside the deal⟩, even if the subsidy is paid to producers. Like taxes, it doesn't matter who receives the subsidy — the result is the same.",
+   "help": "**Same thing, different words:** producer = supplier = firm = seller (the **supply** side). Consumer = buyer = citizen = user (the **demand** side).\n\n**The test:** does the benefit happen when the good is **used** or when it is **made**?\n\n| | Consumption (buyers) | Production (producers) |\n|---|---|---|\n| When does it happen? | when someone **uses / consumes** the good | when a firm **makes / produces** the good |\n| Words in the question | \"consuming\", \"each unit consumed\", \"citizens / consumers don't take it into account\", \"getting vaccinated\", \"smoking\", \"drinking\" | \"producing\", \"each unit produced\", \"firms / producers don't take it into account\", \"factory\", \"pollution from production\" |\n| Which curve you move | **demand** | **supply** |\n| Examples | vaccines, education | research others can use, bees pollinating the neighbour's fields |\n\n**Don't decide by who gets the subsidy** — that can be either side and gives the same result.\n\n**Mixed wording?** (e.g. \"sugar **consumption** harms … each unit **produced** causes 480 of damage\") — relax: the **socially best Q is the same** whichever curve you shift. Only the price you read off differs (shift demand → you get the price sellers receive; shift supply → the price buyers pay).",
    "options": [
     {
      "label": "Buyers create it (consumption)",
-     "cue": "Vaccines, education → demand shifts up.",
+     "cue": "The benefit happens when the good is **used**: \"getting vaccinated\", \"consumers don't take into account\" → shift **demand up**.",
      "to": "ext-pos-cons",
      "stars": 1
     },
     {
      "label": "Producers create it (production)",
-     "cue": "Research others can use → supply shifts down.",
+     "cue": "The benefit happens when the good is **made**: \"each unit produced\", \"firms don't take into account\" → shift **supply down**.",
      "to": "ext-pos-prod",
      "stars": 0
     },

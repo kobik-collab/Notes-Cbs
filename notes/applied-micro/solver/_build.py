@@ -3418,6 +3418,35 @@ N["ext-pos-cons"]["examples"].insert(1, dict(src="Regular 2024/25 · Q2 C (was t
          L("saving = 3,900 − 2,400", "1,500")],
   ans="Social optimum Q = 60 (p = 120). The subsidy of 60 was too high (Q = 65); the optimal subsidy is 40, costing 2,400 — 1,500 less."))
 
+
+# ---- crystal-clear "consumption vs production" test on both externality menus
+def ext_help(kind):  # kind = "benefit" or "harm"
+    ex_c = "vaccines, education" if kind == "benefit" else "smoking, sugary drinks, flights"
+    ex_p = "research others can use, bees pollinating the neighbour's fields" if kind == "benefit" else "factory pollution, noise from a plant"
+    fix = "subsidy" if kind == "benefit" else "tax"
+    return f"""**Same thing, different words:** producer = supplier = firm = seller (the **supply** side). Consumer = buyer = citizen = user (the **demand** side).
+
+**The test:** does the {kind} happen when the good is **used** or when it is **made**?
+
+| | Consumption (buyers) | Production (producers) |
+|---|---|---|
+| When does it happen? | when someone **uses / consumes** the good | when a firm **makes / produces** the good |
+| Words in the question | "consuming", "each unit consumed", "citizens / consumers don't take it into account", "getting vaccinated", "smoking", "drinking" | "producing", "each unit produced", "firms / producers don't take it into account", "factory", "pollution from production" |
+| Which curve you move | **demand** | **supply** |
+| Examples | {ex_c} | {ex_p} |
+
+**Don't decide by who gets the {fix}** — that can be either side and gives the same result.
+
+**Mixed wording?** (e.g. "sugar **consumption** harms … each unit **produced** causes 480 of damage") — relax: the **socially best Q is the same** whichever curve you shift. Only the price you read off differs (shift demand → you get the price sellers receive; shift supply → the price buyers pay)."""
+N["ext-pos-which"]["help"] = ext_help("benefit")
+N["ext-neg-which"]["help"] = ext_help("harm")
+for o in N["ext-pos-which"]["options"]:
+    if o["to"] == "ext-pos-cons": o["cue"] = "The benefit happens when the good is **used**: \"getting vaccinated\", \"consumers don't take into account\" → shift **demand up**."
+    if o["to"] == "ext-pos-prod": o["cue"] = "The benefit happens when the good is **made**: \"each unit produced\", \"firms don't take into account\" → shift **supply down**."
+for o in N["ext-neg-which"]["options"]:
+    if o["to"] == "ext-neg-cons": o["cue"] = "The harm happens when the good is **used**: \"consumption\", \"smoking\", \"flying\" → shift **demand down**."
+    if o["to"] == "ext-neg-prod": o["cue"] = "The harm happens when the good is **made**: \"production\", \"factory\", \"each unit produced\" → shift **supply up**."
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {
