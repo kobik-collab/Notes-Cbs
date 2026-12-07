@@ -2887,6 +2887,171 @@ for k, n in N.items():
     n["next"] = [x for x in n["next"] if not x["label"].startswith("Tool: ")]
 print("steps with a 'forgot how' link:", sum(len(st.get("tools", [])) for n in N.values() if n["type"] == "recipe" for st in n["steps"]))
 
+
+# ============================================================ BUTERA'S COURSE NOTES (Nov 2025) — gaps filled
+BN = "Butera's course notes"
+# ---- Externalities: the 4 cases (supply p = 10 + Q, demand p = 150 − 3Q, MC_E / MB_E = 20)
+EXQ = "Supply p = 10 + Q, demand p = 150 − 3Q, external effect 20 per unit."
+def ext_case(id, title, short, who, sign, shift_txt, shift_eq, opt_line, dwl_line, tax_lines, ans, write):
+    recipe(id, "Externalities", title, short=short,
+     spot=[f"The harm/benefit comes from **{who}**", f"{sign} per unit is given"],
+     goal="Market Q vs socially best Q, the deadweight loss, and the tax / subsidy that fixes it.",
+     steps=[("Market (externality ignored): demand = supply as usual.", "P_D(Q) = P_S(Q) → Q_market, p_market"),
+            (shift_txt, shift_eq),
+            ("Socially best Q: set the shifted curve equal to the other one.", "→ Q_social"),
+            ("DWL = triangle between Q_social and Q_market. Height = gap between the shifted curve and the other curve at Q_market.", "DWL = ½·|Q_market − Q_social|·(height at Q_market)"),
+            ("Fix: tax (harm) or subsidy (benefit) **= the external effect per unit**, on the same side that causes it.", "t* = MC_E   ·   s* = MB_E")],
+     traps=["If the external cost/benefit is **not constant** (e.g. MC_E = Q), shift the curve by the whole expression: p = 150 − 3Q − Q = 150 − 4Q."],
+     examples=[(BN, EXQ, [L("P_D(Q) = P_S(Q)", "150 − 3Q = 10 + Q → 4Q = 140 → Q_market = 35, p = 45")] + opt_line + dwl_line + tax_lines, ans)])
+    N[id]["write"] = write
+ext_case("ext-neg-cons", "Negative consumption externality (buyers cause harm)", "Negative, from buyers", "consumers (using it hurts others: flights, smoking, sugar)", "MC_E",
+ "Buyers internalise the harm → **demand shifts down** by MC_E.", "p = P_D(Q) − MC_E",
+ [L("p = P_D(Q) − MC_E", "p = 150 − 3Q − 20 = 130 − 3Q"), L("130 − 3Q = 10 + Q", "4Q = 120 → Q_social = 30, p = 40")],
+ [L("height: P_S(35) − (shifted demand at 35)", "45 − (130 − 105) = 45 − 25 = 20"), L("DWL = ½·(35 − 30)·20", "DWL = 50")],
+ [L("tax t = 20 on consumers", "Q = 30, producers get 40, consumers pay 40 + 20 = 60")],
+ "Market 35 vs social 30, DWL 50, a tax of 20 on buyers fixes it",
+ """**Find the market and socially optimal quantities, the DWL and the optimal tax.**
+
+1. Market: 150 − 3Q = 10 + Q, so Q = 35 and p = 45.
+2. Buyers cause a harm of 20 per unit, so the social demand is p = 150 − 3Q − 20 = 130 − 3Q.
+3. Social optimum: 130 − 3Q = 10 + Q, so Q = 30 and p = 40.
+4. 5 units too many are traded. At Q = 35 the gap is 45 − 25 = 20, so DWL = ½·5·20 = 50.
+5. A tax of 20 per unit on consumers gives Q = 30: producers get 40, consumers pay 60.
+
+**Answer:** The market trades 35 units instead of 30, the DWL is 50, and a tax of 20 on consumers restores the social optimum.""")
+ext_case("ext-neg-prod", "Negative production externality (producers cause harm)", "Negative, from producers", "producers (making it pollutes)", "MC_E",
+ "Producers internalise the harm → **supply shifts up** by MC_E.", "p = P_S(Q) + MC_E",
+ [L("p = P_S(Q) + MC_E", "p = 10 + Q + 20 = 30 + Q"), L("150 − 3Q = 30 + Q", "4Q = 120 → Q_social = 30, p = 60")],
+ [L("height: (shifted supply at 35) − P_D(35)", "(30 + 35) − 45 = 20"), L("DWL = ½·(35 − 30)·20", "DWL = 50")],
+ [L("tax t = 20 on producers", "Q = 30, consumers pay 60, producers keep 60 − 20 = 40")],
+ "Market 35 vs social 30, DWL 50, a tax of 20 on producers fixes it",
+ """**Find the market and socially optimal quantities, the DWL and the optimal tax.**
+
+1. Market: 150 − 3Q = 10 + Q, so Q = 35 and p = 45.
+2. Producers cause a harm of 20 per unit, so the social supply is p = 10 + Q + 20 = 30 + Q.
+3. Social optimum: 150 − 3Q = 30 + Q, so Q = 30 and p = 60.
+4. At Q = 35 the gap is 65 − 45 = 20, so DWL = ½·5·20 = 50.
+5. A tax of 20 per unit on producers gives Q = 30: consumers pay 60, producers keep 40.
+
+**Answer:** Too much is produced (35 vs 30), DWL = 50; a tax of 20 on producers fixes it.""")
+ext_case("ext-pos-cons", "Positive consumption externality (buyers create a benefit)", "Positive, from buyers", "consumers (vaccines, education)", "MB_E",
+ "Buyers internalise the benefit → **demand shifts up** by MB_E.", "p = P_D(Q) + MB_E",
+ [L("p = P_D(Q) + MB_E", "p = 150 − 3Q + 20 = 170 − 3Q"), L("170 − 3Q = 10 + Q", "4Q = 160 → Q_social = 40, p = 50")],
+ [L("height: (shifted demand at 35) − P_S(35)", "(170 − 105) − 45 = 20"), L("DWL = ½·(40 − 35)·20", "DWL = 50")],
+ [L("subsidy s = 20 to consumers", "Q = 40, producers get 50, consumers pay 50 − 20 = 30")],
+ "Market 35 vs social 40 (too little), DWL 50, a subsidy of 20 fixes it",
+ """**Find the market and socially optimal quantities, the DWL and the optimal subsidy.**
+
+1. Market: 150 − 3Q = 10 + Q, so Q = 35 and p = 45.
+2. Buyers create a benefit of 20 per unit for others, so the social demand is p = 170 − 3Q.
+3. Social optimum: 170 − 3Q = 10 + Q, so Q = 40 and p = 50.
+4. 5 units too few are traded. At Q = 35 the gap is 65 − 45 = 20, so DWL = ½·5·20 = 50.
+5. A subsidy of 20 per unit to consumers gives Q = 40: producers get 50, consumers pay 30.
+
+**Answer:** Too little is consumed (35 vs 40), DWL = 50; a subsidy of 20 to consumers fixes it.""")
+ext_case("ext-pos-prod", "Positive production externality (producers create a benefit)", "Positive, from producers", "producers (e.g. research that others can use, beekeepers)", "MB_E",
+ "Producers internalise the benefit → **supply shifts down** by MB_E.", "p = P_S(Q) − MB_E",
+ [L("p = P_S(Q) − MB_E", "p = 10 + Q − 20 = −10 + Q"), L("150 − 3Q = −10 + Q", "4Q = 160 → Q_social = 40, p = 30")],
+ [L("height: P_D(35) − (shifted supply at 35)", "45 − (−10 + 35) = 20"), L("DWL = ½·(40 − 35)·20", "DWL = 50")],
+ [L("subsidy s = 20 to producers", "Q = 40, consumers pay 30, producers get 30 + 20 = 50")],
+ "Market 35 vs social 40, DWL 50, a subsidy of 20 to producers fixes it",
+ """**Find the market and socially optimal quantities, the DWL and the optimal subsidy.**
+
+1. Market: 150 − 3Q = 10 + Q, so Q = 35 and p = 45.
+2. Producers create a benefit of 20 per unit, so the social supply is p = −10 + Q.
+3. Social optimum: 150 − 3Q = −10 + Q, so Q = 40 and p = 30.
+4. At Q = 35 the gap is 45 − 25 = 20, so DWL = ½·5·20 = 50.
+5. A subsidy of 20 per unit to producers gives Q = 40: consumers pay 30, producers get 50.
+
+**Answer:** Too little is produced (35 vs 40), DWL = 50; a subsidy of 20 to producers fixes it.""")
+choice("ext-neg-which", "Harm per unit: who causes it?", short="Negative externality", help="Shift the curve of whoever **causes** the harm.", options=[
+ ("Buyers cause it (consumption)", "Using the good hurts others: flights, smoking, sugary drinks → demand shifts down.", "ext-neg-cons"),
+ ("Producers cause it (production)", "Making the good pollutes → supply shifts up.", "ext-neg-prod"),
+ ("Exam: tax vs monopoly (sugary drinks)", "Regular 2024/25: compare a tax of MC_E with turning the market into a monopoly.", "ext-neg"),
+])
+choice("ext-pos-which", "Benefit per unit: who creates it?", short="Positive externality", help="Shift the curve of whoever **creates** the benefit.", options=[
+ ("Buyers create it (consumption)", "Vaccines, education → demand shifts up.", "ext-pos-cons"),
+ ("Producers create it (production)", "Research others can use → supply shifts down.", "ext-pos-prod"),
+ ("Exam: was the subsidy too high? (vaccines)", "Regular 2024/25: compare a given subsidy with the optimal one.", "ext-pos"),
+])
+for o in N["ext"]["options"]:
+    if o["to"] == "ext-neg": o["to"] = "ext-neg-which"
+    if o["to"] == "ext-pos": o["to"] = "ext-pos-which"
+
+# ---- Lagrangian for minimisation (dual)
+add_step("cc-expmin", "**Lagrangian version** (if asked): minimise spending with the utility level as the constraint.", "𝓛 = p_x·x + p_y·y + λ·(Ū − U(x, y))", "∂𝓛/∂x = 0 , ∂𝓛/∂y = 0 , ∂𝓛/∂λ = 0 → same tangency y(x), then U = Ū")
+add_ex("cc-expmin", BN, "U = x^{0.5}·y^{0.5}, Ū = 4, p_x = 8, p_y = 2. Minimise spending.",
+ [L("MRS = (a·y)/(b·x) = p_x/p_y", "y/x = 8/2 = 4 → y = 4x"),
+  L("U(x, y) = Ū", "x^{0.5}·(4x)^{0.5} = 2x = 4 → x = 2, y = 8"),
+  L("E = p_x·x + p_y·y", "E = 16 + 16 = 32")], "x = 2, y = 8, minimum spending 32 (same bundle as maximising U with a budget of 32)")
+add_ex("cc-lagrange", BN, "U = x^{0.5}·y^{0.5}, budget 32, p_x = 8, p_y = 2.",
+ [L("𝓛 = U + λ·(M − p_x·x − p_y·y)", "𝓛 = x^{0.5}y^{0.5} + λ(32 − 8x − 2y)"),
+  L("∂𝓛/∂x = 0 ,  ∂𝓛/∂y = 0", "0.5x^{−0.5}y^{0.5} = 8λ ,  0.5x^{0.5}y^{−0.5} = 2λ"),
+  L("divide → MRS = p_x/p_y", "y/x = 4 → y = 4x (the expansion path)"),
+  L("budget", "8x + 2·4x = 32 → x = 2, y = 8")], "x* = 2, y* = 8")
+add_trap("cc-cd", "**Expansion path**: the line y = (b/a)·(p_x/p_y)·x from the tangency — all optimal bundles as the budget changes.")
+
+# ---- cost function: lecturer's example + expansion path
+add_step("pc-costfn", "The line K(L) from step 1 is the firm's **expansion path** (cheapest mix for every output level).")
+add_ex("pc-costfn", BN, "Q = L^{0.25}·K^{0.25}, w = 16, r = 1.",
+ [L("MP_L / MP_K = w / r", "K/L = 16 → K = 16L"), L("f(L, K(L)) = Q", "(16L²)^{0.25} = 2√L = Q → L = Q²/4"),
+  L("K(Q)", "K = 16·Q²/4 = 4Q²"), L("TC = wL + rK", "TC = 16·Q²/4 + 4Q² = 8Q²")], "TC(Q) = 8Q²")
+
+# ---- monopoly worked example (rising MC, PS = triangle + rectangle) + group PD per market
+add_ex("mono-welfare", BN + " (rising MC)", "TC = 2Q² + 50Q + 50 (MC = 4Q + 50), demand p = 210 − Q.",
+ [L("MR = MC", "210 − 2Q = 4Q + 50 → Q* = 26.67, p* = 183.33, MC(Q*) = 156.67"),
+  L("CS = ½·(top − p*)·Q*", "½·(210 − 183.33)·26.67 ≈ 355.6"),
+  L("PS = triangle + rectangle", "½·26.67·(156.67 − 50) + 26.67·(183.33 − 156.67) ≈ 1422.2 + 711.1 = 2133.3"),
+  L("competition: P_D = MC", "210 − Q = 4Q + 50 → Q = 32, p = 178 → CS 512, PS 2048"),
+  L("DWL = ½·(p* − MC(Q*))·(Q_c − Q*)", "½·26.67·5.33 ≈ 71.1"),
+  L("p/MC and Lerner", "183.33/156.67 ≈ 1.17 ;  L = 26.67/183.33 ≈ 0.15")], "CS 355.6, PS 2133.3, profit 2083.3, DWL 71.1")
+add_ex("mono-pd", BN + " (MC per market)", "Groups A: Q_A = 100 − (2/3)p, B: Q_B = 110 − (1/3)p, MC = 4Q + 50 (the notes apply it market by market).",
+ [L("flip", "A: p = 150 − 1.5Q_A ;  B: p = 330 − 3Q_B"),
+  L("MR_A = MC", "150 − 3Q_A = 4Q_A + 50 → Q_A ≈ 14.3, p_A ≈ 128.6"),
+  L("MR_B = MC", "330 − 6Q_B = 4Q_B + 50 → Q_B = 28, p_B = 246")],
+ "A pays 128.6, B (more inelastic) pays 246. If MC depends on **total** output, use MR_A = MR_B = MC(Q_A + Q_B) instead — follow the exam's wording")
+
+# ---- tax welfare accounting & share (lecturer's example), VAT, aggregate supply, general demand
+add_ex("sd-welfare", BN, "Demand p = 7.5 − ½q, supply p = 0.5 + q/5, tax τ = 1.4.",
+ [L("P_D = P_S", "q* = 10, p* = 2.5 → CS = ½·10·5 = 25, PS = ½·10·2 = 10, W = 35"),
+  L("P_D(q) − τ = P_S(q)", "6.1 − ½q = 0.5 + q/5 → q = 8 ;  p_s = 2.1, p_b = 3.5"),
+  L("CS, PS, revenue after", "CS = ½·8·4 = 16 ,  PS = ½·8·1.6 = 6.4 ,  revenue = 1.4·8 = 11.2"),
+  L("DWL = W_before − W_after", "35 − (16 + 6.4 + 11.2) = 35 − 33.6 = 1.4"),
+  L("consumer share = (p_b − p*)/τ", "(3.5 − 2.5)/1.4 ≈ 71%")], "DWL 1.4; consumers bear 71% of the tax")
+add_step("sd-incidence", "Why real governments collect VAT from **sellers**: in real life collecting it from every consumer would be impossible (transaction costs) — the textbook equivalence assumes collecting is free on both sides.")
+add_ex("sd-aggregate", BN + " (aggregate supply too)", "Buyers p = 100 − 2q_A and p = 50 − ½q_B. Firms p = 3q_C and p = 2 + ½q_E.",
+ [L("Q_D = q_A + q_B", "(50 − ½p) + (100 − 2p) = 150 − 2.5p   (for p < 50)"),
+  L("Q_S = q_C + q_E", "p/3 + (2p − 4) = 2.33p − 4"),
+  L("Q_D = Q_S", "150 − 2.5p = 2.33p − 4 → 154 = 4.83p → p ≈ 31.86, Q ≈ 70.3")],
+ "p ≈ 31.86, Q ≈ 70.3 (the notes use 100 − 2.5p here by mistake)")
+add_step("sd-shift", "General demand: every factor except the own price sits in the intercept. Own price → move along; anything else → shift.", "Q_D = a − b·p + α·Y − β·p_c + γ·p_s − δ·τ")
+
+# ---- game theory examples from the notes
+add_ex("g-mixed", BN + " (pub or concert)", "| | Pub | Concert |\n|---|---|---|\n| Pub | 5, 5 | 0, 4 |\n| Concert | 4, 0 | 2, 2 |",
+ [L("E[u_Rob(Pub)] = E[u_Rob(Concert)]", "5p = 4p + 2(1 − p) → 5p = 2p + 2 → p = 2/3"),
+  L("symmetric for Carl", "θ = 2/3")], "Both go to the pub 2/3 of the time (and there are 2 pure NE too)")
+add_ex("g-mixed", BN + " (Ron & Camilla, no pure NE)", "| | Left | Right |\n|---|---|---|\n| Up | 3, −3 | −2, 2 |\n| Down | −1, 1 | 0, 0 |",
+ [L("E[u_Ron(Up)] = E[u_Ron(Down)]", "3p − 2(1 − p) = −p → 5p − 2 = −p → p = 1/3"),
+  L("E[u_Cam(Left)] = E[u_Cam(Right)]", "−3θ + (1 − θ) = 2θ → 1 − 4θ = 2θ → θ = 1/6")], "Camilla plays Left 1/3; Ron plays Up 1/6")
+add_trap("g-mixed", "If an action is **strictly dominated** (e.g. prisoner's dilemma), there is no real mix — the only 'mixed' NE is playing the dominant action with probability 1.")
+add_ex("r-insurance", BN + " (David's car)", "U = √W, wealth 500,000 incl. a car worth 250,000. 10% chance of a crash (car worth 0). Insurance costs 25,000.",
+ [L("EU = Σ p_i·U(W_i)", "0.9·√500,000 + 0.1·√250,000 ≈ 686.4"), L("U(W − price)", "√475,000 ≈ 689.2 > 686.4 → buy"),
+  L("U(W − X) = EU → X", "500,000 − X = 686.4² → X ≈ 28,860"),
+  L("WTP = expected loss + risk premium", "25,000 + 3,860 = 28,860")], "Buys; max WTP ≈ 28,860 (fair price 25,000 + risk premium 3,860)")
+
+
+# second pass: "Forgot how?" links for pages added after the first pass
+for k, n in N.items():
+    if n["type"] != "recipe" or n.get("tag") in _skip_tags: continue
+    if any(st.get("tools") for st in n["steps"]): continue
+    done = set()
+    for st in n["steps"]:
+        text = st["t"] + " " + " ".join(st["m"])
+        for tool_id, q, pat in FORGOT:
+            if tool_id in done: continue
+            if _re2.search(pat, text, _re2.I):
+                st.setdefault("tools", []).append(dict(to=tool_id, q=q)); done.add(tool_id)
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {
@@ -2900,7 +3065,7 @@ FREQ = {
  "o-cournot": (0, 2), "o-stackelberg": (0, 1), "o-bertrand": (0, 1),
  "sd-eq": (8, 2), "sd-aggregate": (1, 2), "sd-elast": (8, 1), "sd-tax": (8, 0), "sd-share": (3, 0), "sd-welfare": (7, 0),
  "sd-whichmarket": (1, 0), "sd-subsidy": (1, 0), "sd-incidence": (1, 0), "sd-ceiling": (0, 1), "sd-surplus": (5, 0),
- "ext-pos": (1, 0), "ext-neg": (1, 0), "ext-coase": (1, 0), "ext-permits": (1, 0), "ext-words": (1, 0),
+ "ext-pos": (1, 0), "ext-neg": (1, 0), "ext-neg-cons": (1, 0), "ext-pos-cons": (1, 0), "ext-coase": (1, 0), "ext-permits": (1, 0), "ext-words": (1, 0),
  "g-pure": (12, 0), "g-ide": (5, 1), "g-mixed": (7, 0), "g-br": (4, 0), "g-change": (2, 0), "g-repeated": (2, 0), "g-classic": (1, 0),
  "d-public": (3, 0), "d-ultimatum": (3, 0), "d-pit": (3, 0), "d-entry": (1, 0), "d-assumptions": (2, 0), "d-elast": (1, 0), "d-proscons": (1, 0),
 }

@@ -175,7 +175,8 @@
     "A price change of y does **not** change x* (only y* moves). That's a Cobb-Douglas special feature — say it if asked.",
     "Write the share as a fraction, then divide by the **price** of that good, not the other one.",
     "Powers that don't add to 1 (e.g. X^{½}·Y^{¼}): shares are ½ ÷ ¾ = 2/3 and ¼ ÷ ¾ = 1/3. A number in front (100·…) changes nothing.",
-    "Log form a·ln x + b·ln y works exactly the same: shares a/(a+b) and b/(a+b)."
+    "Log form a·ln x + b·ln y works exactly the same: shares a/(a+b) and b/(a+b).",
+    "**Expansion path**: the line y = (b/a)·(p_x/p_y)·x from the tangency — all optimal bundles as the budget changes."
    ],
    "examples": [
     {
@@ -1673,6 +1674,25 @@
       }
      ],
      "ans": "Market 1: nothing. Market 2: q = 10, p = 60"
+    },
+    {
+     "src": "Butera's course notes (MC per market)",
+     "q": "Groups A: Q_A = 100 − (2/3)p, B: Q_B = 110 − (1/3)p, MC = 4Q + 50 (the notes apply it market by market).",
+     "lines": [
+      {
+       "s": "flip",
+       "n": "A: p = 150 − 1.5Q_A ;  B: p = 330 − 3Q_B"
+      },
+      {
+       "s": "MR_A = MC",
+       "n": "150 − 3Q_A = 4Q_A + 50 → Q_A ≈ 14.3, p_A ≈ 128.6"
+      },
+      {
+       "s": "MR_B = MC",
+       "n": "330 − 6Q_B = 4Q_B + 50 → Q_B = 28, p_B = 246"
+      }
+     ],
+     "ans": "A pays 128.6, B (more inelastic) pays 246. If MC depends on **total** output, use MR_A = MR_B = MC(Q_A + Q_B) instead — follow the exam's wording"
     }
    ],
    "next": [
@@ -1828,6 +1848,37 @@
       }
      ],
      "ans": "CS 4, PS 16, DWL ≈ 1.33"
+    },
+    {
+     "src": "Butera's course notes (rising MC)",
+     "q": "TC = 2Q² + 50Q + 50 (MC = 4Q + 50), demand p = 210 − Q.",
+     "lines": [
+      {
+       "s": "MR = MC",
+       "n": "210 − 2Q = 4Q + 50 → Q* = 26.67, p* = 183.33, MC(Q*) = 156.67"
+      },
+      {
+       "s": "CS = ½·(top − p*)·Q*",
+       "n": "½·(210 − 183.33)·26.67 ≈ 355.6"
+      },
+      {
+       "s": "PS = triangle + rectangle",
+       "n": "½·26.67·(156.67 − 50) + 26.67·(183.33 − 156.67) ≈ 1422.2 + 711.1 = 2133.3"
+      },
+      {
+       "s": "competition: P_D = MC",
+       "n": "210 − Q = 4Q + 50 → Q = 32, p = 178 → CS 512, PS 2048"
+      },
+      {
+       "s": "DWL = ½·(p* − MC(Q*))·(Q_c − Q*)",
+       "n": "½·26.67·5.33 ≈ 71.1"
+      },
+      {
+       "s": "p/MC and Lerner",
+       "n": "183.33/156.67 ≈ 1.17 ;  L = 26.67/183.33 ≈ 0.15"
+      }
+     ],
+     "ans": "CS 355.6, PS 2133.3, profit 2083.3, DWL 71.1"
     }
    ],
    "next": [],
@@ -2646,6 +2697,33 @@
       }
      ],
      "ans": "CS −43.2, PS −64.8, revenue 96, DWL 12"
+    },
+    {
+     "src": "Butera's course notes",
+     "q": "Demand p = 7.5 − ½q, supply p = 0.5 + q/5, tax τ = 1.4.",
+     "lines": [
+      {
+       "s": "P_D = P_S",
+       "n": "q* = 10, p* = 2.5 → CS = ½·10·5 = 25, PS = ½·10·2 = 10, W = 35"
+      },
+      {
+       "s": "P_D(q) − τ = P_S(q)",
+       "n": "6.1 − ½q = 0.5 + q/5 → q = 8 ;  p_s = 2.1, p_b = 3.5"
+      },
+      {
+       "s": "CS, PS, revenue after",
+       "n": "CS = ½·8·4 = 16 ,  PS = ½·8·1.6 = 6.4 ,  revenue = 1.4·8 = 11.2"
+      },
+      {
+       "s": "DWL = W_before − W_after",
+       "n": "35 − (16 + 6.4 + 11.2) = 35 − 33.6 = 1.4"
+      },
+      {
+       "s": "consumer share = (p_b − p*)/τ",
+       "n": "(3.5 − 2.5)/1.4 ≈ 71%"
+      }
+     ],
+     "ans": "DWL 1.4; consumers bear 71% of the tax"
     }
    ],
    "next": [],
@@ -2686,6 +2764,10 @@
     {
      "t": "To break the equivalence: relax an assumption ⟨= say it no longer holds, and see what changes⟩, e.g. consumers don't notice a tax hidden in the price (not full information / salience), or there are transaction costs.",
      "m": []
+    },
+    {
+     "t": "Why real governments collect VAT from **sellers**: in real life collecting it from every consumer would be impossible (transaction costs) — the textbook equivalence assumes collecting is free on both sides.",
+     "m": []
     }
    ],
    "traps": [],
@@ -2709,13 +2791,13 @@
     {
      "label": "A harm per unit is given (MC_E = …)",
      "cue": "pollution, sugar, \"damage of 480 per unit\"",
-     "to": "ext-neg",
+     "to": "ext-neg-which",
      "stars": 1
     },
     {
      "label": "A benefit per unit is given (MB_E = …)",
      "cue": "vaccines, \"benefit to others of 40\"",
-     "to": "ext-pos",
+     "to": "ext-pos-which",
      "stars": 1
     },
     {
@@ -3311,7 +3393,8 @@
     "**Shortcut vs full:** the letter formulas q = (d − b)/(a − b − c + d) are only a **check**. In the exam write the indifference equations (Up = Down, Left = Right) — that's what gets the marks.",
     "Each player's mix is set by the **other** player's payoffs. That feels backwards — it's right.",
     "Penalty kicks: if the kicker likes scoring left more, the keeper must jump left **more** often to keep him indifferent.",
-    "Easiest in the exam: put the numbers in **first**, then multiply out. You get two short lines like 4 − 3p = 2 + 2p — much easier than the letter formula."
+    "Easiest in the exam: put the numbers in **first**, then multiply out. You get two short lines like 4 − 3p = 2 + 2p — much easier than the letter formula.",
+    "If an action is **strictly dominated** (e.g. prisoner's dilemma), there is no real mix — the only 'mixed' NE is playing the dominant action with probability 1."
    ],
    "examples": [
     {
@@ -3405,6 +3488,36 @@
       }
      ],
      "ans": "Each plays Hawk 2/3 (two pure NE exist too)"
+    },
+    {
+     "src": "Butera's course notes (pub or concert)",
+     "q": "| | Pub | Concert |\n|---|---|---|\n| Pub | 5, 5 | 0, 4 |\n| Concert | 4, 0 | 2, 2 |",
+     "lines": [
+      {
+       "s": "E[u_Rob(Pub)] = E[u_Rob(Concert)]",
+       "n": "5p = 4p + 2(1 − p) → 5p = 2p + 2 → p = 2/3"
+      },
+      {
+       "s": "symmetric for Carl",
+       "n": "θ = 2/3"
+      }
+     ],
+     "ans": "Both go to the pub 2/3 of the time (and there are 2 pure NE too)"
+    },
+    {
+     "src": "Butera's course notes (Ron & Camilla, no pure NE)",
+     "q": "| | Left | Right |\n|---|---|---|\n| Up | 3, −3 | −2, 2 |\n| Down | −1, 1 | 0, 0 |",
+     "lines": [
+      {
+       "s": "E[u_Ron(Up)] = E[u_Ron(Down)]",
+       "n": "3p − 2(1 − p) = −p → 5p − 2 = −p → p = 1/3"
+      },
+      {
+       "s": "E[u_Cam(Left)] = E[u_Cam(Right)]",
+       "n": "−3θ + (1 − θ) = 2θ → 1 − 4θ = 2θ → θ = 1/6"
+      }
+     ],
+     "ans": "Camilla plays Left 1/3; Ron plays Up 1/6"
     }
    ],
    "next": [
@@ -4283,6 +4396,25 @@
       }
      ],
      "ans": "Q = 150 − 15P; P = 6, Q = 60"
+    },
+    {
+     "src": "Butera's course notes (aggregate supply too)",
+     "q": "Buyers p = 100 − 2q_A and p = 50 − ½q_B. Firms p = 3q_C and p = 2 + ½q_E.",
+     "lines": [
+      {
+       "s": "Q_D = q_A + q_B",
+       "n": "(50 − ½p) + (100 − 2p) = 150 − 2.5p   (for p < 50)"
+      },
+      {
+       "s": "Q_S = q_C + q_E",
+       "n": "p/3 + (2p − 4) = 2.33p − 4"
+      },
+      {
+       "s": "Q_D = Q_S",
+       "n": "150 − 2.5p = 2.33p − 4 → 154 = 4.83p → p ≈ 31.86, Q ≈ 70.3"
+      }
+     ],
+     "ans": "p ≈ 31.86, Q ≈ 70.3 (the notes use 100 − 2.5p here by mistake)"
     }
    ],
    "next": [
@@ -5658,6 +5790,29 @@
       }
      ],
      "ans": "1%: max 9, don't buy. 10%: max 88.4, buy"
+    },
+    {
+     "src": "Butera's course notes (David's car)",
+     "q": "U = √W, wealth 500,000 incl. a car worth 250,000. 10% chance of a crash (car worth 0). Insurance costs 25,000.",
+     "lines": [
+      {
+       "s": "EU = Σ p_i·U(W_i)",
+       "n": "0.9·√500,000 + 0.1·√250,000 ≈ 686.4"
+      },
+      {
+       "s": "U(W − price)",
+       "n": "√475,000 ≈ 689.2 > 686.4 → buy"
+      },
+      {
+       "s": "U(W − X) = EU → X",
+       "n": "500,000 − X = 686.4² → X ≈ 28,860"
+      },
+      {
+       "s": "WTP = expected loss + risk premium",
+       "n": "25,000 + 3,860 = 28,860"
+      }
+     ],
+     "ans": "Buys; max WTP ≈ 28,860 (fair price 25,000 + risk premium 3,860)"
     }
    ],
    "next": [],
@@ -6729,6 +6884,29 @@
       }
      ],
      "ans": "x* = 15, y* = 30, λ = 7.5: one more euro of budget adds about 7.5 utility"
+    },
+    {
+     "src": "Butera's course notes",
+     "q": "U = x^{0.5}·y^{0.5}, budget 32, p_x = 8, p_y = 2.",
+     "lines": [
+      {
+       "s": "𝓛 = U + λ·(M − p_x·x − p_y·y)",
+       "n": "𝓛 = x^{0.5}y^{0.5} + λ(32 − 8x − 2y)"
+      },
+      {
+       "s": "∂𝓛/∂x = 0 ,  ∂𝓛/∂y = 0",
+       "n": "0.5x^{−0.5}y^{0.5} = 8λ ,  0.5x^{0.5}y^{−0.5} = 2λ"
+      },
+      {
+       "s": "divide → MRS = p_x/p_y",
+       "n": "y/x = 4 → y = 4x (the expansion path)"
+      },
+      {
+       "s": "budget",
+       "n": "8x + 2·4x = 32 → x = 2, y = 8"
+      }
+     ],
+     "ans": "x* = 2, y* = 8"
     }
    ],
    "next": [],
@@ -6769,6 +6947,19 @@
      "m": [
       "E = p_x·x + p_y·y"
      ]
+    },
+    {
+     "t": "**Lagrangian ⟨= a way to maximise with a constraint⟩ version** (if asked): minimise spending with the utility level as the constraint.",
+     "m": [
+      "𝓛 = p_x·x + p_y·y + λ·(Ū − U(x, y))",
+      "∂𝓛/∂x = 0 , ∂𝓛/∂y = 0 , ∂𝓛/∂λ = 0 → same tangency y(x), then U = Ū"
+     ],
+     "tools": [
+      {
+       "to": "tb-deriv",
+       "q": "Forgot how to take a derivative?"
+      }
+     ]
     }
    ],
    "traps": [],
@@ -6791,6 +6982,25 @@
       }
      ],
      "ans": "x = 10, y = 40, minimum spending E = 80"
+    },
+    {
+     "src": "Butera's course notes",
+     "q": "U = x^{0.5}·y^{0.5}, Ū = 4, p_x = 8, p_y = 2. Minimise spending.",
+     "lines": [
+      {
+       "s": "MRS = (a·y)/(b·x) = p_x/p_y",
+       "n": "y/x = 8/2 = 4 → y = 4x"
+      },
+      {
+       "s": "U(x, y) = Ū",
+       "n": "x^{0.5}·(4x)^{0.5} = 2x = 4 → x = 2, y = 8"
+      },
+      {
+       "s": "E = p_x·x + p_y·y",
+       "n": "E = 16 + 16 = 32"
+      }
+     ],
+     "ans": "x = 2, y = 8, minimum spending 32 (same bundle as maximising U with a budget of 32)"
     }
    ],
    "next": [],
@@ -6842,6 +7052,12 @@
     {
      "t": "Two shifts at once: one of P or Q is certain, the other **depends on which shift is bigger**.",
      "m": []
+    },
+    {
+     "t": "General demand: every factor except the own price sits in the intercept. Own price → move along; anything else → shift.",
+     "m": [
+      "Q_D = a − b·p + α·Y − β·p_c + γ·p_s − δ·τ"
+     ]
     }
    ],
    "traps": [
@@ -8804,6 +9020,10 @@
      "m": [
       "𝓛 = wL + rK + λ·(q − f(L, K))"
      ]
+    },
+    {
+     "t": "The line K(L) from step 1 is the firm's **expansion path** (cheapest mix for every output level).",
+     "m": []
     }
    ],
    "traps": [
@@ -8856,6 +9076,29 @@
       }
      ],
      "ans": "L = 4, K = 16, cost 32"
+    },
+    {
+     "src": "Butera's course notes",
+     "q": "Q = L^{0.25}·K^{0.25}, w = 16, r = 1.",
+     "lines": [
+      {
+       "s": "MP_L / MP_K = w / r",
+       "n": "K/L = 16 → K = 16L"
+      },
+      {
+       "s": "f(L, K(L)) = Q",
+       "n": "(16L²)^{0.25} = 2√L = Q → L = Q²/4"
+      },
+      {
+       "s": "K(Q)",
+       "n": "K = 16·Q²/4 = 4Q²"
+      },
+      {
+       "s": "TC = wL + rK",
+       "n": "TC = 16·Q²/4 + 4Q² = 8Q²"
+      }
+     ],
+     "ans": "TC(Q) = 8Q²"
     }
    ],
    "next": [],
@@ -10655,6 +10898,458 @@
      "label": "Rules for powers and roots",
      "cue": "Add, subtract, multiply powers; x^{−a}, √x.",
      "to": "tb-powers"
+    }
+   ]
+  },
+  "ext-neg-cons": {
+   "type": "recipe",
+   "tag": "Externalities",
+   "title": "Negative consumption externality (buyers cause harm)",
+   "short": "Negative, from buyers",
+   "spot": [
+    "The harm/benefit comes from **consumers (using it hurts others: flights, smoking, sugar)**",
+    "MC_E per unit is given"
+   ],
+   "goal": "Market Q vs socially best Q, the deadweight loss ⟨= value of trades that no longer happen⟩, and the tax / subsidy ⟨= the government pays per unit⟩ that fixes it.",
+   "steps": [
+    {
+     "t": "Market (externality ⟨= an effect on people outside the deal⟩ ignored): demand = supply as usual.",
+     "m": [
+      "P_D(Q) = P_S(Q) → Q_market, p_market"
+     ]
+    },
+    {
+     "t": "Buyers internalise the harm → **demand shifts down** by MC_E.",
+     "m": [
+      "p = P_D(Q) − MC_E"
+     ]
+    },
+    {
+     "t": "Socially best Q: set the shifted curve equal to the other one.",
+     "m": [
+      "→ Q_social"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
+     ]
+    },
+    {
+     "t": "DWL = triangle between Q_social and Q_market. Height = gap between the shifted curve and the other curve at Q_market.",
+     "m": [
+      "DWL = ½·|Q_market − Q_social|·(height at Q_market)"
+     ],
+     "tools": [
+      {
+       "to": "tb-areas",
+       "q": "Forgot how to find the area (triangle / rectangle)?"
+      }
+     ]
+    },
+    {
+     "t": "Fix: tax (harm) or subsidy (benefit) **= the external effect per unit**, on the same side that causes it.",
+     "m": [
+      "t* = MC_E   ·   s* = MB_E"
+     ]
+    }
+   ],
+   "traps": [
+    "If the external cost/benefit is **not constant** (e.g. MC_E = Q), shift the curve by the whole expression: p = 150 − 3Q − Q = 150 − 4Q."
+   ],
+   "examples": [
+    {
+     "src": "Butera's course notes",
+     "q": "Supply p = 10 + Q, demand p = 150 − 3Q, external effect 20 per unit.",
+     "lines": [
+      {
+       "s": "P_D(Q) = P_S(Q)",
+       "n": "150 − 3Q = 10 + Q → 4Q = 140 → Q_market = 35, p = 45"
+      },
+      {
+       "s": "p = P_D(Q) − MC_E",
+       "n": "p = 150 − 3Q − 20 = 130 − 3Q"
+      },
+      {
+       "s": "130 − 3Q = 10 + Q",
+       "n": "4Q = 120 → Q_social = 30, p = 40"
+      },
+      {
+       "s": "height: P_S(35) − (shifted demand at 35)",
+       "n": "45 − (130 − 105) = 45 − 25 = 20"
+      },
+      {
+       "s": "DWL = ½·(35 − 30)·20",
+       "n": "DWL = 50"
+      },
+      {
+       "s": "tax t = 20 on consumers",
+       "n": "Q = 30, producers get 40, consumers pay 40 + 20 = 60"
+      }
+     ],
+     "ans": "Market 35 vs social 30, DWL 50, a tax of 20 on buyers fixes it"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null,
+   "write": "**Find the market and socially optimal ⟨= the amount that is best for society as a whole⟩ quantities, the DWL and the optimal tax.**\n\n1. Market: 150 − 3Q = 10 + Q, so Q = 35 and p = 45.\n2. Buyers cause a harm of 20 per unit, so the social demand is p = 150 − 3Q − 20 = 130 − 3Q.\n3. Social optimum: 130 − 3Q = 10 + Q, so Q = 30 and p = 40.\n4. 5 units too many are traded. At Q = 35 the gap is 45 − 25 = 20, so DWL = ½·5·20 = 50.\n5. A tax of 20 per unit on consumers gives Q = 30: producers get 40, consumers pay 60.\n\n**Answer:** The market trades 35 units instead of 30, the DWL is 50, and a tax of 20 on consumers restores the social optimum.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
+  },
+  "ext-neg-prod": {
+   "type": "recipe",
+   "tag": "Externalities",
+   "title": "Negative production externality (producers cause harm)",
+   "short": "Negative, from producers",
+   "spot": [
+    "The harm/benefit comes from **producers (making it pollutes)**",
+    "MC_E per unit is given"
+   ],
+   "goal": "Market Q vs socially best Q, the deadweight loss ⟨= value of trades that no longer happen⟩, and the tax / subsidy ⟨= the government pays per unit⟩ that fixes it.",
+   "steps": [
+    {
+     "t": "Market (externality ⟨= an effect on people outside the deal⟩ ignored): demand = supply as usual.",
+     "m": [
+      "P_D(Q) = P_S(Q) → Q_market, p_market"
+     ]
+    },
+    {
+     "t": "Producers internalise the harm → **supply shifts up** by MC_E.",
+     "m": [
+      "p = P_S(Q) + MC_E"
+     ]
+    },
+    {
+     "t": "Socially best Q: set the shifted curve equal to the other one.",
+     "m": [
+      "→ Q_social"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
+     ]
+    },
+    {
+     "t": "DWL = triangle between Q_social and Q_market. Height = gap between the shifted curve and the other curve at Q_market.",
+     "m": [
+      "DWL = ½·|Q_market − Q_social|·(height at Q_market)"
+     ],
+     "tools": [
+      {
+       "to": "tb-areas",
+       "q": "Forgot how to find the area (triangle / rectangle)?"
+      }
+     ]
+    },
+    {
+     "t": "Fix: tax (harm) or subsidy (benefit) **= the external effect per unit**, on the same side that causes it.",
+     "m": [
+      "t* = MC_E   ·   s* = MB_E"
+     ]
+    }
+   ],
+   "traps": [
+    "If the external cost/benefit is **not constant** (e.g. MC_E = Q), shift the curve by the whole expression: p = 150 − 3Q − Q = 150 − 4Q."
+   ],
+   "examples": [
+    {
+     "src": "Butera's course notes",
+     "q": "Supply p = 10 + Q, demand p = 150 − 3Q, external effect 20 per unit.",
+     "lines": [
+      {
+       "s": "P_D(Q) = P_S(Q)",
+       "n": "150 − 3Q = 10 + Q → 4Q = 140 → Q_market = 35, p = 45"
+      },
+      {
+       "s": "p = P_S(Q) + MC_E",
+       "n": "p = 10 + Q + 20 = 30 + Q"
+      },
+      {
+       "s": "150 − 3Q = 30 + Q",
+       "n": "4Q = 120 → Q_social = 30, p = 60"
+      },
+      {
+       "s": "height: (shifted supply at 35) − P_D(35)",
+       "n": "(30 + 35) − 45 = 20"
+      },
+      {
+       "s": "DWL = ½·(35 − 30)·20",
+       "n": "DWL = 50"
+      },
+      {
+       "s": "tax t = 20 on producers",
+       "n": "Q = 30, consumers pay 60, producers keep 60 − 20 = 40"
+      }
+     ],
+     "ans": "Market 35 vs social 30, DWL 50, a tax of 20 on producers fixes it"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null,
+   "write": "**Find the market and socially optimal ⟨= the amount that is best for society as a whole⟩ quantities, the DWL and the optimal tax.**\n\n1. Market: 150 − 3Q = 10 + Q, so Q = 35 and p = 45.\n2. Producers cause a harm of 20 per unit, so the social supply is p = 10 + Q + 20 = 30 + Q.\n3. Social optimum: 150 − 3Q = 30 + Q, so Q = 30 and p = 60.\n4. At Q = 35 the gap is 65 − 45 = 20, so DWL = ½·5·20 = 50.\n5. A tax of 20 per unit on producers gives Q = 30: consumers pay 60, producers keep 40.\n\n**Answer:** Too much is produced (35 vs 30), DWL = 50; a tax of 20 on producers fixes it.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
+  },
+  "ext-pos-cons": {
+   "type": "recipe",
+   "tag": "Externalities",
+   "title": "Positive consumption externality (buyers create a benefit)",
+   "short": "Positive, from buyers",
+   "spot": [
+    "The harm/benefit comes from **consumers (vaccines, education)**",
+    "MB_E per unit is given"
+   ],
+   "goal": "Market Q vs socially best Q, the deadweight loss ⟨= value of trades that no longer happen⟩, and the tax / subsidy ⟨= the government pays per unit⟩ that fixes it.",
+   "steps": [
+    {
+     "t": "Market (externality ⟨= an effect on people outside the deal⟩ ignored): demand = supply as usual.",
+     "m": [
+      "P_D(Q) = P_S(Q) → Q_market, p_market"
+     ]
+    },
+    {
+     "t": "Buyers internalise the benefit → **demand shifts up** by MB_E.",
+     "m": [
+      "p = P_D(Q) + MB_E"
+     ]
+    },
+    {
+     "t": "Socially best Q: set the shifted curve equal to the other one.",
+     "m": [
+      "→ Q_social"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
+     ]
+    },
+    {
+     "t": "DWL = triangle between Q_social and Q_market. Height = gap between the shifted curve and the other curve at Q_market.",
+     "m": [
+      "DWL = ½·|Q_market − Q_social|·(height at Q_market)"
+     ],
+     "tools": [
+      {
+       "to": "tb-areas",
+       "q": "Forgot how to find the area (triangle / rectangle)?"
+      }
+     ]
+    },
+    {
+     "t": "Fix: tax (harm) or subsidy (benefit) **= the external effect per unit**, on the same side that causes it.",
+     "m": [
+      "t* = MC_E   ·   s* = MB_E"
+     ]
+    }
+   ],
+   "traps": [
+    "If the external cost/benefit is **not constant** (e.g. MC_E = Q), shift the curve by the whole expression: p = 150 − 3Q − Q = 150 − 4Q."
+   ],
+   "examples": [
+    {
+     "src": "Butera's course notes",
+     "q": "Supply p = 10 + Q, demand p = 150 − 3Q, external effect 20 per unit.",
+     "lines": [
+      {
+       "s": "P_D(Q) = P_S(Q)",
+       "n": "150 − 3Q = 10 + Q → 4Q = 140 → Q_market = 35, p = 45"
+      },
+      {
+       "s": "p = P_D(Q) + MB_E",
+       "n": "p = 150 − 3Q + 20 = 170 − 3Q"
+      },
+      {
+       "s": "170 − 3Q = 10 + Q",
+       "n": "4Q = 160 → Q_social = 40, p = 50"
+      },
+      {
+       "s": "height: (shifted demand at 35) − P_S(35)",
+       "n": "(170 − 105) − 45 = 20"
+      },
+      {
+       "s": "DWL = ½·(40 − 35)·20",
+       "n": "DWL = 50"
+      },
+      {
+       "s": "subsidy s = 20 to consumers",
+       "n": "Q = 40, producers get 50, consumers pay 50 − 20 = 30"
+      }
+     ],
+     "ans": "Market 35 vs social 40 (too little), DWL 50, a subsidy of 20 fixes it"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null,
+   "write": "**Find the market and socially optimal ⟨= the amount that is best for society as a whole⟩ quantities, the DWL and the optimal subsidy.**\n\n1. Market: 150 − 3Q = 10 + Q, so Q = 35 and p = 45.\n2. Buyers create a benefit of 20 per unit for others, so the social demand is p = 170 − 3Q.\n3. Social optimum: 170 − 3Q = 10 + Q, so Q = 40 and p = 50.\n4. 5 units too few are traded. At Q = 35 the gap is 65 − 45 = 20, so DWL = ½·5·20 = 50.\n5. A subsidy of 20 per unit to consumers gives Q = 40: producers get 50, consumers pay 30.\n\n**Answer:** Too little is consumed (35 vs 40), DWL = 50; a subsidy of 20 to consumers fixes it.",
+   "freq": {
+    "recent": 1,
+    "old": 0,
+    "stars": 1
+   }
+  },
+  "ext-pos-prod": {
+   "type": "recipe",
+   "tag": "Externalities",
+   "title": "Positive production externality (producers create a benefit)",
+   "short": "Positive, from producers",
+   "spot": [
+    "The harm/benefit comes from **producers (e.g. research that others can use, beekeepers)**",
+    "MB_E per unit is given"
+   ],
+   "goal": "Market Q vs socially best Q, the deadweight loss ⟨= value of trades that no longer happen⟩, and the tax / subsidy ⟨= the government pays per unit⟩ that fixes it.",
+   "steps": [
+    {
+     "t": "Market (externality ⟨= an effect on people outside the deal⟩ ignored): demand = supply as usual.",
+     "m": [
+      "P_D(Q) = P_S(Q) → Q_market, p_market"
+     ]
+    },
+    {
+     "t": "Producers internalise the benefit → **supply shifts down** by MB_E.",
+     "m": [
+      "p = P_S(Q) − MB_E"
+     ]
+    },
+    {
+     "t": "Socially best Q: set the shifted curve equal to the other one.",
+     "m": [
+      "→ Q_social"
+     ],
+     "tools": [
+      {
+       "to": "tb-solve",
+       "q": "Forgot how to solve the equation?"
+      }
+     ]
+    },
+    {
+     "t": "DWL = triangle between Q_social and Q_market. Height = gap between the shifted curve and the other curve at Q_market.",
+     "m": [
+      "DWL = ½·|Q_market − Q_social|·(height at Q_market)"
+     ],
+     "tools": [
+      {
+       "to": "tb-areas",
+       "q": "Forgot how to find the area (triangle / rectangle)?"
+      }
+     ]
+    },
+    {
+     "t": "Fix: tax (harm) or subsidy (benefit) **= the external effect per unit**, on the same side that causes it.",
+     "m": [
+      "t* = MC_E   ·   s* = MB_E"
+     ]
+    }
+   ],
+   "traps": [
+    "If the external cost/benefit is **not constant** (e.g. MC_E = Q), shift the curve by the whole expression: p = 150 − 3Q − Q = 150 − 4Q."
+   ],
+   "examples": [
+    {
+     "src": "Butera's course notes",
+     "q": "Supply p = 10 + Q, demand p = 150 − 3Q, external effect 20 per unit.",
+     "lines": [
+      {
+       "s": "P_D(Q) = P_S(Q)",
+       "n": "150 − 3Q = 10 + Q → 4Q = 140 → Q_market = 35, p = 45"
+      },
+      {
+       "s": "p = P_S(Q) − MB_E",
+       "n": "p = 10 + Q − 20 = −10 + Q"
+      },
+      {
+       "s": "150 − 3Q = −10 + Q",
+       "n": "4Q = 160 → Q_social = 40, p = 30"
+      },
+      {
+       "s": "height: P_D(35) − (shifted supply at 35)",
+       "n": "45 − (−10 + 35) = 20"
+      },
+      {
+       "s": "DWL = ½·(40 − 35)·20",
+       "n": "DWL = 50"
+      },
+      {
+       "s": "subsidy s = 20 to producers",
+       "n": "Q = 40, consumers pay 30, producers get 30 + 20 = 50"
+      }
+     ],
+     "ans": "Market 35 vs social 40, DWL 50, a subsidy of 20 to producers fixes it"
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null,
+   "write": "**Find the market and socially optimal ⟨= the amount that is best for society as a whole⟩ quantities, the DWL and the optimal subsidy.**\n\n1. Market: 150 − 3Q = 10 + Q, so Q = 35 and p = 45.\n2. Producers create a benefit of 20 per unit, so the social supply is p = −10 + Q.\n3. Social optimum: 150 − 3Q = −10 + Q, so Q = 40 and p = 30.\n4. At Q = 35 the gap is 45 − 25 = 20, so DWL = ½·5·20 = 50.\n5. A subsidy of 20 per unit to producers gives Q = 40: consumers pay 30, producers get 50.\n\n**Answer:** Too little is produced (35 vs 40), DWL = 50; a subsidy of 20 to producers fixes it.",
+   "freq": {
+    "recent": 0,
+    "old": 0,
+    "stars": 0
+   }
+  },
+  "ext-neg-which": {
+   "type": "choice",
+   "title": "Harm per unit: who causes it?",
+   "short": "Negative externality",
+   "help": "Shift the curve of whoever **causes** the harm.",
+   "options": [
+    {
+     "label": "Buyers cause it (consumption)",
+     "cue": "Using the good hurts others: flights, smoking, sugary drinks → demand shifts down.",
+     "to": "ext-neg-cons",
+     "stars": 1
+    },
+    {
+     "label": "Producers cause it (production)",
+     "cue": "Making the good pollutes → supply shifts up.",
+     "to": "ext-neg-prod",
+     "stars": 0
+    },
+    {
+     "label": "Exam: tax vs monopoly (sugary drinks)",
+     "cue": "Regular 2024/25: compare a tax of MC_E with turning the market into a monopoly.",
+     "to": "ext-neg",
+     "stars": 1
+    }
+   ]
+  },
+  "ext-pos-which": {
+   "type": "choice",
+   "title": "Benefit per unit: who creates it?",
+   "short": "Positive externality",
+   "help": "Shift the curve of whoever **creates** the benefit.",
+   "options": [
+    {
+     "label": "Buyers create it (consumption)",
+     "cue": "Vaccines, education → demand shifts up.",
+     "to": "ext-pos-cons",
+     "stars": 1
+    },
+    {
+     "label": "Producers create it (production)",
+     "cue": "Research others can use → supply shifts down.",
+     "to": "ext-pos-prod",
+     "stars": 0
+    },
+    {
+     "label": "Exam: was the subsidy too high? (vaccines)",
+     "cue": "Regular 2024/25: compare a given subsidy ⟨= the government pays per unit⟩ with the optimal one.",
+     "to": "ext-pos",
+     "stars": 1
     }
    ]
   }
