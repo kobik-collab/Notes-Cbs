@@ -95,6 +95,9 @@ def page(i):
         if n.get('note'): h.append(f'<div class="note">⚠️ {m(n["note"])}</div>')
         if n.get('spot'): h.append('<div class="box spot"><div class="bl">How you spot it</div><ul>' + ''.join(f'<li>{m(x)}</li>' for x in n['spot']) + '</ul></div>')
         if n.get('goal'): h.append(f'<div class="box goal"><div class="bl">What you are looking for</div><p>{m(n["goal"])}</p></div>')
+        if n.get('symbols'):
+            h.append('<div class="box syms"><div class="bl">🔣 Symbols on this page</div><div class="symgrid">' +
+                     ''.join(f'<div class="sy"><b>{m(x["s"])}</b> = {m(x["m"])}</div>' for x in n['symbols']) + '</div></div>')
         if n.get('figBefore') and os.path.exists(os.path.join(HERE, 'fig', n['figBefore'])):
             h.append(f'<figure><img src="file://{os.path.join(HERE, "fig", n["figBefore"])}">' + (f'<figcaption>{m(n.get("figBeforeCaption"))}</figcaption>' if n.get('figBeforeCaption') else '') + '</figure>')
         if n.get('steps'):
@@ -189,6 +192,7 @@ em { color:#5b6572; }
 .help table.mx { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 10.5pt; margin: 4px 0 8px; } .help table.mx td, .help table.mx th { text-align: left; padding: 3px 8px; } .help p { font-size: 12pt; }
 .after { margin-top: 8px; } .after .al { font-size: 10.5pt; font-weight: 700; color:#2c6aa8; margin-bottom: 2px; } .after table.mx td strong { color:#176a38; }
 .given, .asked { margin: 4px 0 6px; } .gl2 { display:block; font-size: 10.5pt; font-weight: 800; color:#5b6572; letter-spacing:.3px; text-transform: uppercase; } .asked { background:#fff8e6; border-radius: 6px; padding: 4px 10px; } .asked p, .given p { margin: 0 0 3px; }
+.syms { border-left-color:#7a3db8; } .symgrid { columns: 2; column-gap: 18px; font-size: 10.5pt; line-height: 1.35; } .sy { break-inside: avoid; margin: 0 0 3px; } .sy b { font-family: Georgia, serif; font-size: 11.5pt; }
 sup, sub { font-size: .7em; } code { font-size: .9em; }
 '''
 doc = f'<!doctype html><html><head><meta charset="utf-8"><title>Applied Micro — Exam Question Solver</title><style>{css}</style></head><body>{"".join(page(i) for i in order)}{"".join(idx)}</body></html>'

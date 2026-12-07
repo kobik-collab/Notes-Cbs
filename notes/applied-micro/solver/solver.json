@@ -323,7 +323,61 @@
     "recent": 9,
     "old": 3,
     "stars": 5
-   }
+   },
+   "symbols": [
+    {
+     "s": "a",
+     "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
+    },
+    {
+     "s": "b",
+     "m": "power on y in Cobb-Douglas, or the weight on y (b·y)"
+    },
+    {
+     "s": "x*",
+     "m": "optimal amount of good x"
+    },
+    {
+     "s": "M",
+     "m": "the budget (money to spend)"
+    },
+    {
+     "s": "p_x",
+     "m": "price of good x"
+    },
+    {
+     "s": "y*",
+     "m": "optimal amount of good y"
+    },
+    {
+     "s": "p_y",
+     "m": "price of good y"
+    },
+    {
+     "s": "MRS",
+     "m": "marginal rate of substitution = MU_x / MU_y"
+    },
+    {
+     "s": "MU_x",
+     "m": "marginal utility of x (extra utility from one more x)"
+    },
+    {
+     "s": "MU_y",
+     "m": "marginal utility of y"
+    },
+    {
+     "s": "Y",
+     "m": "income / budget"
+    },
+    {
+     "s": "U",
+     "m": "utility (happiness) — a formula of the goods"
+    },
+    {
+     "s": "C",
+     "m": "consumption (money spent on goods)"
+    }
+   ]
   },
   "cc-subs": {
    "type": "recipe",
@@ -457,7 +511,45 @@
     "recent": 5,
     "old": 0,
     "stars": 3
-   }
+   },
+   "symbols": [
+    {
+     "s": "a",
+     "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
+    },
+    {
+     "s": "p_x",
+     "m": "price of good x"
+    },
+    {
+     "s": "b",
+     "m": "power on y in Cobb-Douglas, or the weight on y (b·y)"
+    },
+    {
+     "s": "p_y",
+     "m": "price of good y"
+    },
+    {
+     "s": "M",
+     "m": "the budget (money to spend)"
+    },
+    {
+     "s": "MU_x",
+     "m": "marginal utility of x (extra utility from one more x)"
+    },
+    {
+     "s": "MU_y",
+     "m": "marginal utility of y"
+    },
+    {
+     "s": "y*",
+     "m": "optimal amount of good y"
+    },
+    {
+     "s": "x*",
+     "m": "optimal amount of good x"
+    }
+   ]
   },
   "cc-comp": {
    "type": "recipe",
@@ -570,7 +662,41 @@
     "recent": 4,
     "old": 1,
     "stars": 3
-   }
+   },
+   "symbols": [
+    {
+     "s": "a",
+     "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
+    },
+    {
+     "s": "b",
+     "m": "power on y in Cobb-Douglas, or the weight on y (b·y)"
+    },
+    {
+     "s": "p_x",
+     "m": "price of good x"
+    },
+    {
+     "s": "p_y",
+     "m": "price of good y"
+    },
+    {
+     "s": "M",
+     "m": "the budget (money to spend)"
+    },
+    {
+     "s": "x*",
+     "m": "optimal amount of good x"
+    },
+    {
+     "s": "y*",
+     "m": "optimal amount of good y"
+    },
+    {
+     "s": "U",
+     "m": "utility (happiness) — a formula of the goods"
+    }
+   ]
   },
   "cc-mu": {
    "type": "recipe",
@@ -725,7 +851,37 @@
     "recent": 4,
     "old": 3,
     "stars": 3
-   }
+   },
+   "symbols": [
+    {
+     "s": "MU_x",
+     "m": "marginal utility of x (extra utility from one more x)"
+    },
+    {
+     "s": "U",
+     "m": "utility (happiness) — a formula of the goods"
+    },
+    {
+     "s": "a",
+     "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
+    },
+    {
+     "s": "MU_y",
+     "m": "marginal utility of y"
+    },
+    {
+     "s": "MRS",
+     "m": "marginal rate of substitution = MU_x / MU_y"
+    },
+    {
+     "s": "b",
+     "m": "power on y in Cobb-Douglas, or the weight on y (b·y)"
+    },
+    {
+     "s": "C",
+     "m": "consumption (money spent on goods)"
+    }
+   ]
   },
   "cc-check": {
    "type": "recipe",
@@ -805,7 +961,41 @@
     "recent": 1,
     "old": 1,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "p_x",
+     "m": "price of good x"
+    },
+    {
+     "s": "p_y",
+     "m": "price of good y"
+    },
+    {
+     "s": "M",
+     "m": "the budget (money to spend)"
+    },
+    {
+     "s": "MRS",
+     "m": "marginal rate of substitution = MU_x / MU_y"
+    },
+    {
+     "s": "x*",
+     "m": "optimal amount of good x"
+    },
+    {
+     "s": "a",
+     "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
+    },
+    {
+     "s": "b",
+     "m": "power on y in Cobb-Douglas, or the weight on y (b·y)"
+    },
+    {
+     "s": "y*",
+     "m": "optimal amount of good y"
+    }
+   ]
   },
   "cc-switch": {
    "type": "recipe",
@@ -907,7 +1097,33 @@
     "recent": 2,
     "old": 0,
     "stars": 2
-   }
+   },
+   "symbols": [
+    {
+     "s": "a",
+     "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
+    },
+    {
+     "s": "p_x",
+     "m": "price of good x"
+    },
+    {
+     "s": "b",
+     "m": "power on y in Cobb-Douglas, or the weight on y (b·y)"
+    },
+    {
+     "s": "p_y",
+     "m": "price of good y"
+    },
+    {
+     "s": "y*",
+     "m": "optimal amount of good y"
+    },
+    {
+     "s": "M",
+     "m": "the budget (money to spend)"
+    }
+   ]
   },
   "pc": {
    "type": "choice",
@@ -1082,7 +1298,49 @@
     "recent": 4,
     "old": 0,
     "stars": 3
-   }
+   },
+   "symbols": [
+    {
+     "s": "TC",
+     "m": "total cost"
+    },
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
+    },
+    {
+     "s": "FC",
+     "m": "fixed cost"
+    },
+    {
+     "s": "VC",
+     "m": "variable cost"
+    },
+    {
+     "s": "AC",
+     "m": "average cost = TC / q"
+    },
+    {
+     "s": "AVC",
+     "m": "average variable cost = VC / q"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "w",
+     "m": "the wage (price of labour)"
+    },
+    {
+     "s": "MP_L",
+     "m": "marginal product of labour (extra output from one more worker)"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    }
+   ]
   },
   "pc-sr": {
    "type": "recipe",
@@ -1205,7 +1463,57 @@
     "recent": 6,
     "old": 0,
     "stars": 4
-   }
+   },
+   "symbols": [
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "q*",
+     "m": "one firm's optimal output"
+    },
+    {
+     "s": "TC",
+     "m": "total cost"
+    },
+    {
+     "s": "π",
+     "m": "profit = revenue − total cost"
+    },
+    {
+     "s": "AVC",
+     "m": "average variable cost = VC / q"
+    },
+    {
+     "s": "FC",
+     "m": "fixed cost"
+    },
+    {
+     "s": "AC",
+     "m": "average cost = TC / q"
+    },
+    {
+     "s": "n",
+     "m": "number of firms"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    },
+    {
+     "s": "p̂",
+     "m": "a price given in the question"
+    }
+   ]
   },
   "pc-nfirms": {
    "type": "recipe",
@@ -1270,7 +1578,29 @@
     "recent": 3,
     "old": 0,
     "stars": 2
-   }
+   },
+   "symbols": [
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    },
+    {
+     "s": "p̂",
+     "m": "a price given in the question"
+    },
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
+    },
+    {
+     "s": "n",
+     "m": "number of firms"
+    }
+   ]
   },
   "pc-lr": {
    "type": "recipe",
@@ -1420,7 +1750,61 @@
     "recent": 7,
     "old": 0,
     "stars": 4
-   }
+   },
+   "symbols": [
+    {
+     "s": "AC",
+     "m": "average cost = TC / q"
+    },
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "q_LR",
+     "m": "one firm's output in the long run"
+    },
+    {
+     "s": "TC",
+     "m": "total cost"
+    },
+    {
+     "s": "f",
+     "m": "the number in front of q² in TC (TC = f·q² + e·q + F)"
+    },
+    {
+     "s": "e",
+     "m": "the number in front of q in TC"
+    },
+    {
+     "s": "F",
+     "m": "fixed cost"
+    },
+    {
+     "s": "p_LR",
+     "m": "the long-run price"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "n",
+     "m": "number of firms"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    },
+    {
+     "s": "π",
+     "m": "profit = revenue − total cost"
+    }
+   ]
   },
   "mono": {
    "type": "choice",
@@ -1672,7 +2056,69 @@
     "recent": 6,
     "old": 4,
     "stars": 4
-   }
+   },
+   "symbols": [
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "b",
+     "m": "slope of demand (p = a − b·Q)"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "TC",
+     "m": "total cost"
+    },
+    {
+     "s": "Q*",
+     "m": "the optimal / equilibrium quantity (a number you find)"
+    },
+    {
+     "s": "c",
+     "m": "constant marginal cost (MC = c)"
+    },
+    {
+     "s": "d",
+     "m": "how fast MC rises (MC = c + d·Q)"
+    },
+    {
+     "s": "P*",
+     "m": "the optimal / equilibrium price"
+    },
+    {
+     "s": "π",
+     "m": "profit = revenue − total cost"
+    },
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
+    },
+    {
+     "s": "q*",
+     "m": "one firm's optimal output"
+    },
+    {
+     "s": "p*",
+     "m": "the equilibrium price"
+    }
+   ]
   },
   "mono-pd": {
    "type": "recipe",
@@ -1820,7 +2266,37 @@
     "recent": 4,
     "old": 0,
     "stars": 3
-   }
+   },
+   "symbols": [
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "π",
+     "m": "profit = revenue − total cost"
+    },
+    {
+     "s": "TC",
+     "m": "total cost"
+    },
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
+    },
+    {
+     "s": "Q*",
+     "m": "the optimal / equilibrium quantity (a number you find)"
+    }
+   ]
   },
   "mono-welfare": {
    "type": "recipe",
@@ -2007,7 +2483,69 @@
     "recent": 4,
     "old": 0,
     "stars": 3
-   }
+   },
+   "symbols": [
+    {
+     "s": "P*",
+     "m": "the optimal / equilibrium price"
+    },
+    {
+     "s": "CS",
+     "m": "consumer surplus"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "Q*",
+     "m": "the optimal / equilibrium quantity (a number you find)"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "FC",
+     "m": "fixed cost"
+    },
+    {
+     "s": "PS",
+     "m": "producer surplus"
+    },
+    {
+     "s": "Q_c",
+     "m": "the competitive quantity (where price = MC)"
+    },
+    {
+     "s": "DWL",
+     "m": "deadweight loss"
+    },
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "p*",
+     "m": "the equilibrium price"
+    },
+    {
+     "s": "π",
+     "m": "profit = revenue − total cost"
+    }
+   ]
   },
   "mono-cap": {
    "type": "recipe",
@@ -2113,7 +2651,69 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "p̄",
+     "m": "a price cap / limit (given)"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "DWL",
+     "m": "deadweight loss"
+    },
+    {
+     "s": "CS",
+     "m": "consumer surplus"
+    },
+    {
+     "s": "P*",
+     "m": "the optimal / equilibrium price"
+    },
+    {
+     "s": "c",
+     "m": "constant marginal cost (MC = c)"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "b",
+     "m": "slope of demand (p = a − b·Q)"
+    },
+    {
+     "s": "p_c",
+     "m": "the competitive price"
+    },
+    {
+     "s": "Q_c",
+     "m": "the competitive quantity (where price = MC)"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    }
+   ]
   },
   "mono-subsidy": {
    "type": "recipe",
@@ -2203,7 +2803,49 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "Q_c",
+     "m": "the competitive quantity (where price = MC)"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "s",
+     "m": "subsidy per unit"
+    },
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    },
+    {
+     "s": "c",
+     "m": "constant marginal cost (MC = c)"
+    },
+    {
+     "s": "CS",
+     "m": "consumer surplus"
+    },
+    {
+     "s": "PS",
+     "m": "producer surplus"
+    },
+    {
+     "s": "W",
+     "m": "total welfare = CS + PS (+ tax revenue)"
+    }
+   ]
   },
   "mono-elast": {
    "type": "recipe",
@@ -2285,7 +2927,17 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "ε",
+     "m": "price elasticity (% change in Q when p rises 1%)"
+    }
+   ]
   },
   "sd-eq": {
    "type": "recipe",
@@ -2452,7 +3104,73 @@
     "recent": 8,
     "old": 2,
     "stars": 4
-   }
+   },
+   "symbols": [
+    {
+     "s": "TC",
+     "m": "total cost"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "n",
+     "m": "number of firms"
+    },
+    {
+     "s": "Q_S",
+     "m": "quantity supplied (supply written as Q = …)"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
+    },
+    {
+     "s": "b",
+     "m": "slope of demand (p = a − b·Q)"
+    },
+    {
+     "s": "e",
+     "m": "where supply hits the price axis (p = e + f·Q)"
+    },
+    {
+     "s": "f",
+     "m": "slope of supply (p = e + f·Q)"
+    },
+    {
+     "s": "p*",
+     "m": "the equilibrium price"
+    },
+    {
+     "s": "Q*",
+     "m": "the optimal / equilibrium quantity (a number you find)"
+    },
+    {
+     "s": "P*",
+     "m": "the optimal / equilibrium price"
+    }
+   ]
   },
   "sd-elast": {
    "type": "recipe",
@@ -2561,7 +3279,53 @@
     "recent": 8,
     "old": 1,
     "stars": 4
-   }
+   },
+   "symbols": [
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "ε",
+     "m": "price elasticity (% change in Q when p rises 1%)"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "b",
+     "m": "slope of demand (p = a − b·Q)"
+    },
+    {
+     "s": "ε_D",
+     "m": "elasticity of demand"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    },
+    {
+     "s": "P*",
+     "m": "the optimal / equilibrium price"
+    },
+    {
+     "s": "Q*",
+     "m": "the optimal / equilibrium quantity (a number you find)"
+    },
+    {
+     "s": "ε_S",
+     "m": "elasticity of supply"
+    },
+    {
+     "s": "Q_S",
+     "m": "quantity supplied (supply written as Q = …)"
+    }
+   ]
   },
   "sd-tax": {
    "type": "recipe",
@@ -2714,7 +3478,61 @@
     "recent": 8,
     "old": 0,
     "stars": 4
-   }
+   },
+   "symbols": [
+    {
+     "s": "p_s",
+     "m": "the price sellers keep"
+    },
+    {
+     "s": "t",
+     "m": "tax per unit"
+    },
+    {
+     "s": "p_b",
+     "m": "the price buyers pay"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "Q_S",
+     "m": "quantity supplied (supply written as Q = …)"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "b",
+     "m": "slope of demand (p = a − b·Q)"
+    },
+    {
+     "s": "e",
+     "m": "where supply hits the price axis (p = e + f·Q)"
+    },
+    {
+     "s": "f",
+     "m": "slope of supply (p = e + f·Q)"
+    },
+    {
+     "s": "Q*",
+     "m": "the optimal / equilibrium quantity (a number you find)"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    }
+   ]
   },
   "sd-subsidy": {
    "type": "recipe",
@@ -2814,7 +3632,53 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "p_b",
+     "m": "the price buyers pay"
+    },
+    {
+     "s": "s",
+     "m": "subsidy per unit"
+    },
+    {
+     "s": "p_s",
+     "m": "the price sellers keep"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "b",
+     "m": "slope of demand (p = a − b·Q)"
+    },
+    {
+     "s": "e",
+     "m": "where supply hits the price axis (p = e + f·Q)"
+    },
+    {
+     "s": "f",
+     "m": "slope of supply (p = e + f·Q)"
+    },
+    {
+     "s": "Q*",
+     "m": "the optimal / equilibrium quantity (a number you find)"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
+    }
+   ]
   },
   "sd-welfare": {
    "type": "recipe",
@@ -2980,7 +3844,73 @@
     "recent": 7,
     "old": 0,
     "stars": 4
-   }
+   },
+   "symbols": [
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "CS",
+     "m": "consumer surplus"
+    },
+    {
+     "s": "p_b",
+     "m": "the price buyers pay"
+    },
+    {
+     "s": "DWL",
+     "m": "deadweight loss"
+    },
+    {
+     "s": "t",
+     "m": "tax per unit"
+    },
+    {
+     "s": "PS",
+     "m": "producer surplus"
+    },
+    {
+     "s": "P*",
+     "m": "the optimal / equilibrium price"
+    },
+    {
+     "s": "Q*",
+     "m": "the optimal / equilibrium quantity (a number you find)"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    },
+    {
+     "s": "p_s",
+     "m": "the price sellers keep"
+    },
+    {
+     "s": "Q_S",
+     "m": "quantity supplied (supply written as Q = …)"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
+    },
+    {
+     "s": "τ",
+     "m": "tax per unit"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "p*",
+     "m": "the equilibrium price"
+    }
+   ]
   },
   "sd-incidence": {
    "type": "recipe",
@@ -3026,7 +3956,29 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "ε_S",
+     "m": "elasticity of supply"
+    },
+    {
+     "s": "ε_D",
+     "m": "elasticity of demand"
+    },
+    {
+     "s": "e",
+     "m": "where supply hits the price axis (p = e + f·Q)"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    }
+   ]
   },
   "ext": {
    "type": "choice",
@@ -3164,7 +4116,69 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "MC_E",
+     "m": "marginal external cost: harm to OTHER people per unit"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "Q_social",
+     "m": "the quantity that is best for society"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "b",
+     "m": "slope of demand (p = a − b·Q)"
+    },
+    {
+     "s": "e",
+     "m": "where supply hits the price axis (p = e + f·Q)"
+    },
+    {
+     "s": "f",
+     "m": "slope of supply (p = e + f·Q)"
+    },
+    {
+     "s": "t",
+     "m": "tax per unit"
+    },
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    },
+    {
+     "s": "Q_market",
+     "m": "the quantity the market trades on its own"
+    },
+    {
+     "s": "DWL",
+     "m": "deadweight loss"
+    }
+   ]
   },
   "ext-pos": {
    "type": "recipe",
@@ -3255,7 +4269,53 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "MB_E",
+     "m": "marginal external benefit: benefit to OTHER people per unit"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "Q_social",
+     "m": "the quantity that is best for society"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "b",
+     "m": "slope of demand (p = a − b·Q)"
+    },
+    {
+     "s": "e",
+     "m": "where supply hits the price axis (p = e + f·Q)"
+    },
+    {
+     "s": "f",
+     "m": "slope of supply (p = e + f·Q)"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "s",
+     "m": "subsidy per unit"
+    }
+   ]
   },
   "ext-coase": {
    "type": "recipe",
@@ -3328,7 +4388,17 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "W",
+     "m": "total welfare = CS + PS (+ tax revenue)"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    }
+   ]
   },
   "ext-permits": {
    "type": "recipe",
@@ -3380,7 +4450,13 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "e",
+     "m": "where supply hits the price axis (p = e + f·Q)"
+    }
+   ]
   },
   "ext-words": {
    "type": "recipe",
@@ -3415,7 +4491,13 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    }
+   ]
   },
   "g-pure": {
    "type": "recipe",
@@ -3534,7 +4616,17 @@
     "recent": 12,
     "old": 0,
     "stars": 5
-   }
+   },
+   "symbols": [
+    {
+     "s": "NE",
+     "m": "Nash equilibrium"
+    },
+    {
+     "s": "BR",
+     "m": "best response (best reply)"
+    }
+   ]
   },
   "g-ide": {
    "type": "recipe",
@@ -3629,7 +4721,13 @@
     "recent": 5,
     "old": 1,
     "stars": 3
-   }
+   },
+   "symbols": [
+    {
+     "s": "u",
+     "m": "a player's payoff"
+    }
+   ]
   },
   "g-mixed": {
    "type": "recipe",
@@ -3841,7 +4939,17 @@
     "recent": 7,
     "old": 0,
     "stars": 4
-   }
+   },
+   "symbols": [
+    {
+     "s": "q",
+     "m": "probability the column player plays the first column (Left)"
+    },
+    {
+     "s": "p",
+     "m": "probability the row player plays the first row (Up)"
+    }
+   ]
   },
   "g-br": {
    "type": "recipe",
@@ -3929,7 +5037,17 @@
     "recent": 4,
     "old": 0,
     "stars": 3
-   }
+   },
+   "symbols": [
+    {
+     "s": "u",
+     "m": "a player's payoff"
+    },
+    {
+     "s": "q",
+     "m": "probability the column player plays the first column (Left)"
+    }
+   ]
   },
   "disc": {
    "type": "choice",
@@ -4385,7 +5503,25 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**How to attack a question type you have not seen before.**\n\n1. List what you are **given**: a utility? a TC? a demand? a matrix? Each one points to a topic.\n2. List what they **want**: a quantity, a price, a surplus, a probability, an explanation.\n3. Ask who decides: a consumer (maximise U), a price-taking firm (p = MC), a monopolist (MR = MC), or players (best responses).\n4. No supply curve but a TC? MC from TC is the supply (competition) or the cost side (monopoly).\n5. Direct demand (Q = …) when you need inverse? Flip it to p = ….\n6. Still stuck? Draw the graph. Label the curves and the point they ask about.\n7. Write the method in words even if the numbers fail. That still earns points."
+   "write": "**How to attack a question type you have not seen before.**\n\n1. List what you are **given**: a utility? a TC? a demand? a matrix? Each one points to a topic.\n2. List what they **want**: a quantity, a price, a surplus, a probability, an explanation.\n3. Ask who decides: a consumer (maximise U), a price-taking firm (p = MC), a monopolist (MR = MC), or players (best responses).\n4. No supply curve but a TC? MC from TC is the supply (competition) or the cost side (monopoly).\n5. Direct demand (Q = …) when you need inverse? Flip it to p = ….\n6. Still stuck? Draw the graph. Label the curves and the point they ask about.\n7. Write the method in words even if the numbers fail. That still earns points.",
+   "symbols": [
+    {
+     "s": "TC",
+     "m": "total cost"
+    },
+    {
+     "s": "U",
+     "m": "utility (happiness) — a formula of the goods"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    }
+   ]
   },
   "cc-demandfn": {
    "type": "recipe",
@@ -4471,7 +5607,37 @@
     "recent": 2,
     "old": 0,
     "stars": 2
-   }
+   },
+   "symbols": [
+    {
+     "s": "x*",
+     "m": "optimal amount of good x"
+    },
+    {
+     "s": "a",
+     "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
+    },
+    {
+     "s": "b",
+     "m": "power on y in Cobb-Douglas, or the weight on y (b·y)"
+    },
+    {
+     "s": "M",
+     "m": "the budget (money to spend)"
+    },
+    {
+     "s": "p_x",
+     "m": "price of good x"
+    },
+    {
+     "s": "ε",
+     "m": "price elasticity (% change in Q when p rises 1%)"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
+    }
+   ]
   },
   "cc-inverse": {
    "type": "recipe",
@@ -4547,7 +5713,33 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "MRS",
+     "m": "marginal rate of substitution = MU_x / MU_y"
+    },
+    {
+     "s": "p_x",
+     "m": "price of good x"
+    },
+    {
+     "s": "p_y",
+     "m": "price of good y"
+    },
+    {
+     "s": "M",
+     "m": "the budget (money to spend)"
+    },
+    {
+     "s": "a",
+     "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
+    },
+    {
+     "s": "b",
+     "m": "power on y in Cobb-Douglas, or the weight on y (b·y)"
+    }
+   ]
   },
   "cc-incsub": {
    "type": "recipe",
@@ -4593,7 +5785,17 @@
     "recent": 0,
     "old": 1,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "C",
+     "m": "consumption (money spent on goods)"
+    },
+    {
+     "s": "a",
+     "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
+    }
+   ]
   },
   "cc-axioms": {
    "type": "recipe",
@@ -4650,7 +5852,17 @@
     "recent": 0,
     "old": 2,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "C",
+     "m": "consumption (money spent on goods)"
+    },
+    {
+     "s": "a",
+     "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
+    }
+   ]
   },
   "sd-aggregate": {
    "type": "recipe",
@@ -4815,7 +6027,25 @@
     "recent": 1,
     "old": 2,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "Q_S",
+     "m": "quantity supplied (supply written as Q = …)"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    }
+   ]
   },
   "sd-share": {
    "type": "recipe",
@@ -4909,7 +6139,53 @@
     "recent": 3,
     "old": 0,
     "stars": 2
-   }
+   },
+   "symbols": [
+    {
+     "s": "P*",
+     "m": "the optimal / equilibrium price"
+    },
+    {
+     "s": "p_b",
+     "m": "the price buyers pay"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    },
+    {
+     "s": "Q_S",
+     "m": "quantity supplied (supply written as Q = …)"
+    },
+    {
+     "s": "t",
+     "m": "tax per unit"
+    },
+    {
+     "s": "ε_S",
+     "m": "elasticity of supply"
+    },
+    {
+     "s": "ε_D",
+     "m": "elasticity of demand"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
+    },
+    {
+     "s": "DWL",
+     "m": "deadweight loss"
+    }
+   ]
   },
   "sd-whichmarket": {
    "type": "recipe",
@@ -4978,7 +6254,49 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "p_b",
+     "m": "the price buyers pay"
+    },
+    {
+     "s": "p_s",
+     "m": "the price sellers keep"
+    },
+    {
+     "s": "t",
+     "m": "tax per unit"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
+    },
+    {
+     "s": "CS",
+     "m": "consumer surplus"
+    },
+    {
+     "s": "ε",
+     "m": "price elasticity (% change in Q when p rises 1%)"
+    },
+    {
+     "s": "Q*",
+     "m": "the optimal / equilibrium quantity (a number you find)"
+    },
+    {
+     "s": "P*",
+     "m": "the optimal / equilibrium price"
+    }
+   ]
   },
   "sd-ceiling": {
    "type": "recipe",
@@ -5117,7 +6435,65 @@
     "recent": 0,
     "old": 1,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "P*",
+     "m": "the optimal / equilibrium price"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "p̄",
+     "m": "a price cap / limit (given)"
+    },
+    {
+     "s": "Q_S",
+     "m": "quantity supplied (supply written as Q = …)"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "e",
+     "m": "where supply hits the price axis (p = e + f·Q)"
+    },
+    {
+     "s": "f",
+     "m": "slope of supply (p = e + f·Q)"
+    },
+    {
+     "s": "CS",
+     "m": "consumer surplus"
+    },
+    {
+     "s": "PS",
+     "m": "producer surplus"
+    },
+    {
+     "s": "DWL",
+     "m": "deadweight loss"
+    },
+    {
+     "s": "Q*",
+     "m": "the optimal / equilibrium quantity (a number you find)"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
+    }
+   ]
   },
   "mono-uniform": {
    "type": "recipe",
@@ -5241,7 +6617,45 @@
     "recent": 2,
     "old": 0,
     "stars": 2
-   }
+   },
+   "symbols": [
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "Q*",
+     "m": "the optimal / equilibrium quantity (a number you find)"
+    },
+    {
+     "s": "P*",
+     "m": "the optimal / equilibrium price"
+    },
+    {
+     "s": "c",
+     "m": "constant marginal cost (MC = c)"
+    },
+    {
+     "s": "π",
+     "m": "profit = revenue − total cost"
+    },
+    {
+     "s": "TC",
+     "m": "total cost"
+    }
+   ]
   },
   "mono-tax": {
    "type": "recipe",
@@ -5312,7 +6726,37 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "t",
+     "m": "tax per unit"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "Q*",
+     "m": "the optimal / equilibrium quantity (a number you find)"
+    },
+    {
+     "s": "b",
+     "m": "slope of demand (p = a − b·Q)"
+    }
+   ]
   },
   "mono-lerner": {
    "type": "recipe",
@@ -5386,7 +6830,65 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "Q*",
+     "m": "the optimal / equilibrium quantity (a number you find)"
+    },
+    {
+     "s": "P*",
+     "m": "the optimal / equilibrium price"
+    },
+    {
+     "s": "c",
+     "m": "constant marginal cost (MC = c)"
+    },
+    {
+     "s": "d",
+     "m": "how fast MC rises (MC = c + d·Q)"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "b",
+     "m": "slope of demand (p = a − b·Q)"
+    },
+    {
+     "s": "ε",
+     "m": "price elasticity (% change in Q when p rises 1%)"
+    },
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
+    },
+    {
+     "s": "q*",
+     "m": "one firm's optimal output"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "p*",
+     "m": "the equilibrium price"
+    }
+   ]
   },
   "pc-supply": {
    "type": "recipe",
@@ -5478,7 +6980,57 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "AVC",
+     "m": "average variable cost = VC / q"
+    },
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
+    },
+    {
+     "s": "TC",
+     "m": "total cost"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "n",
+     "m": "number of firms"
+    },
+    {
+     "s": "Q_S",
+     "m": "quantity supplied (supply written as Q = …)"
+    },
+    {
+     "s": "VC",
+     "m": "variable cost"
+    },
+    {
+     "s": "p_LR",
+     "m": "the long-run price"
+    },
+    {
+     "s": "AC",
+     "m": "average cost = TC / q"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    }
+   ]
   },
   "pc-production": {
    "type": "recipe",
@@ -5622,7 +7174,65 @@
     "recent": 3,
     "old": 1,
     "stars": 2
-   }
+   },
+   "symbols": [
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "w",
+     "m": "the wage (price of labour)"
+    },
+    {
+     "s": "r",
+     "m": "the rental price of capital"
+    },
+    {
+     "s": "L",
+     "m": "labour (workers / hours)"
+    },
+    {
+     "s": "MP_L",
+     "m": "marginal product of labour (extra output from one more worker)"
+    },
+    {
+     "s": "K",
+     "m": "capital (machines)"
+    },
+    {
+     "s": "MP_K",
+     "m": "marginal product of capital"
+    },
+    {
+     "s": "MRTS",
+     "m": "how much K can replace one L = MP_L / MP_K"
+    },
+    {
+     "s": "VC",
+     "m": "variable cost"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
+    },
+    {
+     "s": "Q_S",
+     "m": "quantity supplied (supply written as Q = …)"
+    },
+    {
+     "s": "n",
+     "m": "number of firms"
+    }
+   ]
   },
   "g-repeated": {
    "type": "recipe",
@@ -5860,7 +7470,37 @@
     "recent": 0,
     "old": 2,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    },
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "b",
+     "m": "slope of demand (p = a − b·Q)"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "c",
+     "m": "constant marginal cost (MC = c)"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    }
+   ]
   },
   "o-stackelberg": {
    "type": "recipe",
@@ -5927,7 +7567,37 @@
     "recent": 0,
     "old": 1,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "c",
+     "m": "constant marginal cost (MC = c)"
+    },
+    {
+     "s": "b",
+     "m": "slope of demand (p = a − b·Q)"
+    },
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "FC",
+     "m": "fixed cost"
+    }
+   ]
   },
   "o-bertrand": {
    "type": "recipe",
@@ -5958,7 +7628,13 @@
     "recent": 0,
     "old": 1,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    }
+   ]
   },
   "risk": {
    "type": "choice",
@@ -6034,7 +7710,17 @@
     "old": 2,
     "stars": 2
    },
-   "note": "Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026)."
+   "note": "Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026).",
+   "symbols": [
+    {
+     "s": "Y",
+     "m": "income / money"
+    },
+    {
+     "s": "U",
+     "m": "utility (happiness) — a formula of the goods"
+    }
+   ]
   },
   "r-eu": {
    "type": "recipe",
@@ -6116,7 +7802,21 @@
     "old": 2,
     "stars": 3
    },
-   "note": "Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026)."
+   "note": "Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026).",
+   "symbols": [
+    {
+     "s": "EV",
+     "m": "expected value (average money)"
+    },
+    {
+     "s": "EU",
+     "m": "expected utility (average happiness)"
+    },
+    {
+     "s": "U",
+     "m": "utility (happiness) — a formula of the goods"
+    }
+   ]
   },
   "r-ce": {
    "type": "recipe",
@@ -6228,7 +7928,33 @@
     "old": 0,
     "stars": 4
    },
-   "note": "Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026)."
+   "note": "Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026).",
+   "symbols": [
+    {
+     "s": "EU",
+     "m": "expected utility (average happiness)"
+    },
+    {
+     "s": "U",
+     "m": "utility (happiness) — a formula of the goods"
+    },
+    {
+     "s": "CE",
+     "m": "certainty equivalent"
+    },
+    {
+     "s": "Y",
+     "m": "income / money"
+    },
+    {
+     "s": "EV",
+     "m": "expected value (average money)"
+    },
+    {
+     "s": "RP",
+     "m": "risk premium = EV − CE"
+    }
+   ]
   },
   "r-insurance": {
    "type": "recipe",
@@ -6336,7 +8062,25 @@
     "old": 3,
     "stars": 1
    },
-   "note": "Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026)."
+   "note": "Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026).",
+   "symbols": [
+    {
+     "s": "EU",
+     "m": "expected utility (average happiness)"
+    },
+    {
+     "s": "U",
+     "m": "utility (happiness) — a formula of the goods"
+    },
+    {
+     "s": "W",
+     "m": "wealth (money)"
+    },
+    {
+     "s": "X",
+     "m": "the most you would pay (willingness to pay)"
+    }
+   ]
   },
   "r-redis": {
    "type": "recipe",
@@ -6402,7 +8146,17 @@
     "old": 0,
     "stars": 1
    },
-   "note": "Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026)."
+   "note": "Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026).",
+   "symbols": [
+    {
+     "s": "U",
+     "m": "utility (happiness) — a formula of the goods"
+    },
+    {
+     "s": "Y",
+     "m": "income / money"
+    }
+   ]
   },
   "d-entry": {
    "type": "recipe",
@@ -7219,7 +8973,41 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "U",
+     "m": "utility (happiness) — a formula of the goods"
+    },
+    {
+     "s": "a",
+     "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
+    },
+    {
+     "s": "b",
+     "m": "power on y in Cobb-Douglas, or the weight on y (b·y)"
+    },
+    {
+     "s": "M",
+     "m": "the budget (money to spend)"
+    },
+    {
+     "s": "p_x",
+     "m": "price of good x"
+    },
+    {
+     "s": "p_y",
+     "m": "price of good y"
+    },
+    {
+     "s": "p_x'",
+     "m": "the NEW price of good x"
+    },
+    {
+     "s": "MRS",
+     "m": "marginal rate of substitution = MU_x / MU_y"
+    }
+   ]
   },
   "cc-goodtype": {
    "type": "recipe",
@@ -7291,7 +9079,13 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "ε_I",
+     "m": "income elasticity"
+    }
+   ]
   },
   "cc-labor": {
    "type": "recipe",
@@ -7386,7 +9180,41 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "a",
+     "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
+    },
+    {
+     "s": "w",
+     "m": "the wage (price of labour)"
+    },
+    {
+     "s": "C",
+     "m": "consumption (money spent on goods)"
+    },
+    {
+     "s": "N",
+     "m": "hours of leisure"
+    },
+    {
+     "s": "V",
+     "m": "income not from work"
+    },
+    {
+     "s": "T",
+     "m": "total hours available"
+    },
+    {
+     "s": "b",
+     "m": "power on y in Cobb-Douglas, or the weight on y (b·y)"
+    },
+    {
+     "s": "H",
+     "m": "hours of work"
+    }
+   ]
   },
   "cc-lagrange": {
    "type": "recipe",
@@ -7520,7 +9348,61 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "U",
+     "m": "utility (happiness) — a formula of the goods"
+    },
+    {
+     "s": "w",
+     "m": "the wage (price of labour)"
+    },
+    {
+     "s": "M",
+     "m": "the budget (money to spend)"
+    },
+    {
+     "s": "p_x",
+     "m": "price of good x"
+    },
+    {
+     "s": "p_y",
+     "m": "price of good y"
+    },
+    {
+     "s": "x*",
+     "m": "optimal amount of good x"
+    },
+    {
+     "s": "a",
+     "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
+    },
+    {
+     "s": "λ",
+     "m": "extra utility (or cost) from one more krone of budget"
+    },
+    {
+     "s": "𝓛",
+     "m": "the Lagrangian function"
+    },
+    {
+     "s": "MU_x",
+     "m": "marginal utility of x (extra utility from one more x)"
+    },
+    {
+     "s": "MU_y",
+     "m": "marginal utility of y"
+    },
+    {
+     "s": "MRS",
+     "m": "marginal rate of substitution = MU_x / MU_y"
+    },
+    {
+     "s": "y*",
+     "m": "optimal amount of good y"
+    }
+   ]
   },
   "cc-expmin": {
    "type": "recipe",
@@ -7624,7 +9506,45 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "MRS",
+     "m": "marginal rate of substitution = MU_x / MU_y"
+    },
+    {
+     "s": "p_x",
+     "m": "price of good x"
+    },
+    {
+     "s": "p_y",
+     "m": "price of good y"
+    },
+    {
+     "s": "U",
+     "m": "utility (happiness) — a formula of the goods"
+    },
+    {
+     "s": "Ū",
+     "m": "a fixed utility level (given)"
+    },
+    {
+     "s": "𝓛",
+     "m": "the Lagrangian function"
+    },
+    {
+     "s": "λ",
+     "m": "extra utility (or cost) from one more krone of budget"
+    },
+    {
+     "s": "a",
+     "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
+    },
+    {
+     "s": "b",
+     "m": "power on y in Cobb-Douglas, or the weight on y (b·y)"
+    }
+   ]
   },
   "sd-shift": {
    "type": "recipe",
@@ -7719,7 +9639,45 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "Q_S",
+     "m": "quantity supplied (supply written as Q = …)"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "b",
+     "m": "slope of demand (p = a − b·Q)"
+    },
+    {
+     "s": "p_c",
+     "m": "the competitive price"
+    },
+    {
+     "s": "p_s",
+     "m": "the price sellers keep"
+    },
+    {
+     "s": "τ",
+     "m": "tax per unit"
+    }
+   ]
   },
   "sd-otherelast": {
    "type": "recipe",
@@ -7809,7 +9767,21 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "ε_I",
+     "m": "income elasticity"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    }
+   ]
   },
   "sd-revenue": {
    "type": "recipe",
@@ -7877,7 +9849,29 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "ε",
+     "m": "price elasticity (% change in Q when p rises 1%)"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    }
+   ]
   },
   "sd-quota": {
    "type": "recipe",
@@ -7966,7 +9960,45 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "p_b",
+     "m": "the price buyers pay"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "p_s",
+     "m": "the price sellers keep"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
+    },
+    {
+     "s": "DWL",
+     "m": "deadweight loss"
+    },
+    {
+     "s": "Q*",
+     "m": "the optimal / equilibrium quantity (a number you find)"
+    },
+    {
+     "s": "CS",
+     "m": "consumer surplus"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    }
+   ]
   },
   "pc-mp": {
    "type": "recipe",
@@ -8045,7 +10077,33 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "K",
+     "m": "capital (machines)"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "L",
+     "m": "labour (workers / hours)"
+    },
+    {
+     "s": "MP_L",
+     "m": "marginal product of labour (extra output from one more worker)"
+    },
+    {
+     "s": "w",
+     "m": "the wage (price of labour)"
+    },
+    {
+     "s": "r",
+     "m": "the rental price of capital"
+    }
+   ]
   },
   "pc-lrsupply": {
    "type": "recipe",
@@ -8164,7 +10222,61 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "AC",
+     "m": "average cost = TC / q"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "TC",
+     "m": "total cost"
+    },
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
+    },
+    {
+     "s": "q*",
+     "m": "one firm's optimal output"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    },
+    {
+     "s": "n",
+     "m": "number of firms"
+    },
+    {
+     "s": "Q_S",
+     "m": "quantity supplied (supply written as Q = …)"
+    },
+    {
+     "s": "ε_A",
+     "m": "elasticity of demand for one single firm"
+    },
+    {
+     "s": "ε",
+     "m": "price elasticity (% change in Q when p rises 1%)"
+    },
+    {
+     "s": "η",
+     "m": "elasticity of supply of the other firms"
+    }
+   ]
   },
   "l1-oc": {
    "type": "recipe",
@@ -8245,7 +10357,17 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "TC",
+     "m": "total cost"
+    }
+   ]
   },
   "mono-perfectpd": {
    "type": "recipe",
@@ -8348,7 +10470,45 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "CS",
+     "m": "consumer surplus"
+    },
+    {
+     "s": "PS",
+     "m": "producer surplus"
+    },
+    {
+     "s": "DWL",
+     "m": "deadweight loss"
+    },
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    },
+    {
+     "s": "π",
+     "m": "profit = revenue − total cost"
+    },
+    {
+     "s": "FC",
+     "m": "fixed cost"
+    }
+   ]
   },
   "mono-twopart": {
    "type": "recipe",
@@ -8423,7 +10583,33 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
+    },
+    {
+     "s": "CS",
+     "m": "consumer surplus"
+    },
+    {
+     "s": "π",
+     "m": "profit = revenue − total cost"
+    },
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    }
+   ]
   },
   "mono-bundle": {
    "type": "recipe",
@@ -8487,7 +10673,13 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "p",
+     "m": "price"
+    }
+   ]
   },
   "mono-second": {
    "type": "recipe",
@@ -8547,7 +10739,21 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "π",
+     "m": "profit = revenue − total cost"
+    }
+   ]
   },
   "mono-natural": {
    "type": "recipe",
@@ -8635,7 +10841,49 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "Q_m",
+     "m": "the monopoly quantity"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "F",
+     "m": "fixed cost"
+    },
+    {
+     "s": "AC",
+     "m": "average cost = TC / q"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "c",
+     "m": "constant marginal cost (MC = c)"
+    },
+    {
+     "s": "b",
+     "m": "slope of demand (p = a − b·Q)"
+    }
+   ]
   },
   "g-classic": {
    "type": "recipe",
@@ -8714,7 +10962,17 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "u",
+     "m": "a player's payoff"
+    },
+    {
+     "s": "NE",
+     "m": "Nash equilibrium"
+    }
+   ]
   },
   "g-auction": {
    "type": "recipe",
@@ -9194,7 +11452,17 @@
     "recent": 2,
     "old": 0,
     "stars": 2
-   }
+   },
+   "symbols": [
+    {
+     "s": "Y",
+     "m": "income / budget"
+    },
+    {
+     "s": "MRT",
+     "m": "the market's trade-off = price ratio"
+    }
+   ]
   },
   "cc-indiff": {
    "type": "recipe",
@@ -9283,7 +11551,21 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "U",
+     "m": "utility (happiness) — a formula of the goods"
+    },
+    {
+     "s": "a",
+     "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
+    },
+    {
+     "s": "Ū",
+     "m": "a fixed utility level (given)"
+    }
+   ]
   },
   "cc-stamps": {
    "type": "recipe",
@@ -9348,7 +11630,25 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "M",
+     "m": "the budget (money to spend)"
+    },
+    {
+     "s": "a",
+     "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
+    },
+    {
+     "s": "b",
+     "m": "power on y in Cobb-Douglas, or the weight on y (b·y)"
+    },
+    {
+     "s": "U",
+     "m": "utility (happiness) — a formula of the goods"
+    }
+   ]
   },
   "sd-excess": {
    "type": "recipe",
@@ -9416,7 +11716,29 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    },
+    {
+     "s": "p̂",
+     "m": "a price given in the question"
+    },
+    {
+     "s": "Q_S",
+     "m": "quantity supplied (supply written as Q = …)"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "p*",
+     "m": "the equilibrium price"
+    }
+   ]
   },
   "sd-twopoint": {
    "type": "recipe",
@@ -9486,7 +11808,21 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "ε",
+     "m": "price elasticity (% change in Q when p rises 1%)"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    }
+   ]
   },
   "sd-advalorem": {
    "type": "recipe",
@@ -9567,7 +11903,33 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "p_s",
+     "m": "the price sellers keep"
+    },
+    {
+     "s": "p_b",
+     "m": "the price buyers pay"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    },
+    {
+     "s": "Q_S",
+     "m": "quantity supplied (supply written as Q = …)"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    }
+   ]
   },
   "sd-surplus": {
    "type": "recipe",
@@ -9682,7 +12044,65 @@
     "recent": 5,
     "old": 0,
     "stars": 3
-   }
+   },
+   "symbols": [
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
+    },
+    {
+     "s": "P*",
+     "m": "the optimal / equilibrium price"
+    },
+    {
+     "s": "Q*",
+     "m": "the optimal / equilibrium quantity (a number you find)"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "b",
+     "m": "slope of demand (p = a − b·Q)"
+    },
+    {
+     "s": "e",
+     "m": "where supply hits the price axis (p = e + f·Q)"
+    },
+    {
+     "s": "f",
+     "m": "slope of supply (p = e + f·Q)"
+    },
+    {
+     "s": "CS",
+     "m": "consumer surplus"
+    },
+    {
+     "s": "PS",
+     "m": "producer surplus"
+    },
+    {
+     "s": "W",
+     "m": "total welfare = CS + PS (+ tax revenue)"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    }
+   ]
   },
   "sd-firmcap": {
    "type": "recipe",
@@ -9762,7 +12182,45 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "Q_S",
+     "m": "quantity supplied (supply written as Q = …)"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "n",
+     "m": "number of firms"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "W",
+     "m": "total welfare = CS + PS (+ tax revenue)"
+    },
+    {
+     "s": "DWL",
+     "m": "deadweight loss"
+    },
+    {
+     "s": "CS",
+     "m": "consumer surplus"
+    },
+    {
+     "s": "PS",
+     "m": "producer surplus"
+    }
+   ]
   },
   "pc-costfn": {
    "type": "recipe",
@@ -9900,7 +12358,65 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "MRTS",
+     "m": "how much K can replace one L = MP_L / MP_K"
+    },
+    {
+     "s": "w",
+     "m": "the wage (price of labour)"
+    },
+    {
+     "s": "r",
+     "m": "the rental price of capital"
+    },
+    {
+     "s": "K",
+     "m": "capital (machines)"
+    },
+    {
+     "s": "L",
+     "m": "labour (workers / hours)"
+    },
+    {
+     "s": "MP_L",
+     "m": "marginal product of labour (extra output from one more worker)"
+    },
+    {
+     "s": "MP_K",
+     "m": "marginal product of capital"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "AC",
+     "m": "average cost = TC / q"
+    },
+    {
+     "s": "λ",
+     "m": "extra utility (or cost) from one more krone of budget"
+    },
+    {
+     "s": "𝓛",
+     "m": "the Lagrangian function"
+    },
+    {
+     "s": "TC",
+     "m": "total cost"
+    }
+   ]
   },
   "pc-costtable": {
    "type": "recipe",
@@ -9971,7 +12487,49 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "TC",
+     "m": "total cost"
+    },
+    {
+     "s": "VC",
+     "m": "variable cost"
+    },
+    {
+     "s": "FC",
+     "m": "fixed cost"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "AVC",
+     "m": "average variable cost = VC / q"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "w",
+     "m": "the wage (price of labour)"
+    },
+    {
+     "s": "MP_L",
+     "m": "marginal product of labour (extra output from one more worker)"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "π",
+     "m": "profit = revenue − total cost"
+    }
+   ]
   },
   "pc-graph": {
    "type": "recipe",
@@ -10044,7 +12602,41 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "π",
+     "m": "profit = revenue − total cost"
+    },
+    {
+     "s": "AC",
+     "m": "average cost = TC / q"
+    },
+    {
+     "s": "FC",
+     "m": "fixed cost"
+    },
+    {
+     "s": "AVC",
+     "m": "average variable cost = VC / q"
+    },
+    {
+     "s": "e",
+     "m": "the number in front of q in TC"
+    }
+   ]
   },
   "pc-firmps": {
    "type": "recipe",
@@ -10120,7 +12712,37 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "PS",
+     "m": "producer surplus"
+    },
+    {
+     "s": "VC",
+     "m": "variable cost"
+    },
+    {
+     "s": "FC",
+     "m": "fixed cost"
+    },
+    {
+     "s": "π",
+     "m": "profit = revenue − total cost"
+    }
+   ]
   },
   "pc-shock": {
    "type": "recipe",
@@ -10194,7 +12816,49 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "n",
+     "m": "number of firms"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "Q_S",
+     "m": "quantity supplied (supply written as Q = …)"
+    },
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    },
+    {
+     "s": "p_SR",
+     "m": "the short-run price"
+    },
+    {
+     "s": "π",
+     "m": "profit = revenue − total cost"
+    },
+    {
+     "s": "AC",
+     "m": "average cost = TC / q"
+    },
+    {
+     "s": "p_LR",
+     "m": "the long-run price"
+    }
+   ]
   },
   "mono-markup": {
    "type": "recipe",
@@ -10269,7 +12933,33 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "ε",
+     "m": "price elasticity (% change in Q when p rises 1%)"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    }
+   ]
   },
   "mono-groups": {
    "type": "recipe",
@@ -10333,7 +13023,25 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "π",
+     "m": "profit = revenue − total cost"
+    },
+    {
+     "s": "CS",
+     "m": "consumer surplus"
+    }
+   ]
   },
   "g-hotelling": {
    "type": "recipe",
@@ -10370,7 +13078,13 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "NE",
+     "m": "Nash equilibrium"
+    }
+   ]
   },
   "def-l1": {
    "type": "recipe",
@@ -11117,7 +13831,53 @@
     "recent": 2,
     "old": 2,
     "stars": 2
-   }
+   },
+   "symbols": [
+    {
+     "s": "U",
+     "m": "utility (happiness) — a formula of the goods"
+    },
+    {
+     "s": "MU_x",
+     "m": "marginal utility of x (extra utility from one more x)"
+    },
+    {
+     "s": "MU_y",
+     "m": "marginal utility of y"
+    },
+    {
+     "s": "MRS",
+     "m": "marginal rate of substitution = MU_x / MU_y"
+    },
+    {
+     "s": "a",
+     "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
+    },
+    {
+     "s": "b",
+     "m": "power on y in Cobb-Douglas, or the weight on y (b·y)"
+    },
+    {
+     "s": "p_x",
+     "m": "price of good x"
+    },
+    {
+     "s": "p_y",
+     "m": "price of good y"
+    },
+    {
+     "s": "M",
+     "m": "the budget (money to spend)"
+    },
+    {
+     "s": "x*",
+     "m": "optimal amount of good x"
+    },
+    {
+     "s": "y*",
+     "m": "optimal amount of good y"
+    }
+   ]
   },
   "cc-cd-choose": {
    "type": "choice",
@@ -11252,7 +14012,49 @@
     "recent": 6,
     "old": 4,
     "stars": 4
-   }
+   },
+   "symbols": [
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "TR",
+     "m": "total revenue = p·Q"
+    },
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "TC",
+     "m": "total cost"
+    },
+    {
+     "s": "Q*",
+     "m": "the optimal / equilibrium quantity (a number you find)"
+    },
+    {
+     "s": "P*",
+     "m": "the optimal / equilibrium price"
+    },
+    {
+     "s": "π",
+     "m": "profit = revenue − total cost"
+    }
+   ]
   },
   "mono-basic-choose": {
    "type": "choice",
@@ -11419,7 +14221,21 @@
    ],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "symbols": [
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "AC",
+     "m": "average cost = TC / q"
+    },
+    {
+     "s": "TC",
+     "m": "total cost"
+    }
+   ]
   },
   "tb-solve": {
    "type": "recipe",
@@ -11538,7 +14354,13 @@
    ],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "symbols": [
+    {
+     "s": "x*",
+     "m": "optimal amount of good x"
+    }
+   ]
   },
   "tb-areas": {
    "type": "recipe",
@@ -11595,7 +14417,25 @@
    ],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "symbols": [
+    {
+     "s": "CS",
+     "m": "consumer surplus"
+    },
+    {
+     "s": "DWL",
+     "m": "deadweight loss"
+    },
+    {
+     "s": "PS",
+     "m": "producer surplus"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    }
+   ]
   },
   "tb-percent": {
    "type": "recipe",
@@ -11656,7 +14496,13 @@
    ],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "symbols": [
+    {
+     "s": "ε",
+     "m": "price elasticity (% change in Q when p rises 1%)"
+    }
+   ]
   },
   "tb-powers": {
    "type": "recipe",
@@ -11715,7 +14561,17 @@
    ],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "symbols": [
+    {
+     "s": "MU_x",
+     "m": "marginal utility of x (extra utility from one more x)"
+    },
+    {
+     "s": "MU_y",
+     "m": "marginal utility of y"
+    }
+   ]
   },
   "tools": {
    "type": "choice",
@@ -11876,7 +14732,57 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
+    },
+    {
+     "s": "Q_market",
+     "m": "the quantity the market trades on its own"
+    },
+    {
+     "s": "MC_E",
+     "m": "marginal external cost: harm to OTHER people per unit"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "Q_social",
+     "m": "the quantity that is best for society"
+    },
+    {
+     "s": "DWL",
+     "m": "deadweight loss"
+    },
+    {
+     "s": "t",
+     "m": "tax per unit"
+    },
+    {
+     "s": "s",
+     "m": "subsidy per unit"
+    },
+    {
+     "s": "MB_E",
+     "m": "marginal external benefit: benefit to OTHER people per unit"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    }
+   ]
   },
   "ext-neg-prod": {
    "type": "recipe",
@@ -11989,7 +14895,57 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
+    },
+    {
+     "s": "Q_market",
+     "m": "the quantity the market trades on its own"
+    },
+    {
+     "s": "MC_E",
+     "m": "marginal external cost: harm to OTHER people per unit"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "Q_social",
+     "m": "the quantity that is best for society"
+    },
+    {
+     "s": "DWL",
+     "m": "deadweight loss"
+    },
+    {
+     "s": "t",
+     "m": "tax per unit"
+    },
+    {
+     "s": "s",
+     "m": "subsidy per unit"
+    },
+    {
+     "s": "MB_E",
+     "m": "marginal external benefit: benefit to OTHER people per unit"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    }
+   ]
   },
   "ext-pos-cons": {
    "type": "recipe",
@@ -12169,7 +15125,69 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
+    },
+    {
+     "s": "Q_market",
+     "m": "the quantity the market trades on its own"
+    },
+    {
+     "s": "MB_E",
+     "m": "marginal external benefit: benefit to OTHER people per unit"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "Q_social",
+     "m": "the quantity that is best for society"
+    },
+    {
+     "s": "DWL",
+     "m": "deadweight loss"
+    },
+    {
+     "s": "t",
+     "m": "tax per unit"
+    },
+    {
+     "s": "MC_E",
+     "m": "marginal external cost: harm to OTHER people per unit"
+    },
+    {
+     "s": "s",
+     "m": "subsidy per unit"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "p_b",
+     "m": "the price buyers pay"
+    },
+    {
+     "s": "Q*",
+     "m": "the optimal / equilibrium quantity (a number you find)"
+    },
+    {
+     "s": "p_s",
+     "m": "the price sellers keep"
+    }
+   ]
   },
   "ext-pos-prod": {
    "type": "recipe",
@@ -12291,7 +15309,57 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
+    },
+    {
+     "s": "Q_market",
+     "m": "the quantity the market trades on its own"
+    },
+    {
+     "s": "MB_E",
+     "m": "marginal external benefit: benefit to OTHER people per unit"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "Q_social",
+     "m": "the quantity that is best for society"
+    },
+    {
+     "s": "DWL",
+     "m": "deadweight loss"
+    },
+    {
+     "s": "t",
+     "m": "tax per unit"
+    },
+    {
+     "s": "MC_E",
+     "m": "marginal external cost: harm to OTHER people per unit"
+    },
+    {
+     "s": "s",
+     "m": "subsidy per unit"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    }
+   ]
   },
   "ext-neg-which": {
    "type": "choice",
@@ -12533,7 +15601,17 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "W",
+     "m": "total welfare = CS + PS (+ tax revenue)"
+    },
+    {
+     "s": "NE",
+     "m": "Nash equilibrium"
+    }
+   ]
   },
   "g-transfer": {
    "type": "recipe",
@@ -12646,7 +15724,21 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "T",
+     "m": "the transfer (side payment)"
+    },
+    {
+     "s": "NE",
+     "m": "Nash equilibrium"
+    },
+    {
+     "s": "W",
+     "m": "total welfare = CS + PS (+ tax revenue)"
+    }
+   ]
   },
   "g-commit": {
    "type": "recipe",
@@ -12771,7 +15863,17 @@
     "recent": 1,
     "old": 0,
     "stars": 1
-   }
+   },
+   "symbols": [
+    {
+     "s": "C",
+     "m": "the cost a player puts on her own action"
+    },
+    {
+     "s": "NE",
+     "m": "Nash equilibrium"
+    }
+   ]
   },
   "g-change": {
    "type": "choice",
@@ -12883,7 +15985,13 @@
     "recent": 0,
     "old": 0,
     "stars": 0
-   }
+   },
+   "symbols": [
+    {
+     "s": "a",
+     "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
+    }
+   ]
   },
   "d-dictator": {
    "type": "recipe",
@@ -13027,7 +16135,61 @@
    ],
    "next": [],
    "fig": null,
-   "figCaption": null
+   "figCaption": null,
+   "symbols": [
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    },
+    {
+     "s": "TC",
+     "m": "total cost"
+    },
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    },
+    {
+     "s": "Q*",
+     "m": "the optimal / equilibrium quantity (a number you find)"
+    },
+    {
+     "s": "Q_c",
+     "m": "the competitive quantity (where price = MC)"
+    },
+    {
+     "s": "q_LR",
+     "m": "one firm's output in the long run"
+    },
+    {
+     "s": "p̄",
+     "m": "a price cap / limit (given)"
+    },
+    {
+     "s": "p_LR",
+     "m": "the long-run price"
+    },
+    {
+     "s": "P*",
+     "m": "the optimal / equilibrium price"
+    },
+    {
+     "s": "p̂",
+     "m": "a price given in the question"
+    },
+    {
+     "s": "U",
+     "m": "utility (happiness) — a formula of the goods"
+    }
+   ]
   },
   "mono-vs-comp": {
    "type": "recipe",
@@ -13164,7 +16326,81 @@
     "recent": 3,
     "old": 0,
     "stars": 2
-   }
+   },
+   "symbols": [
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "Q_c",
+     "m": "the competitive quantity (where price = MC)"
+    },
+    {
+     "s": "p_c",
+     "m": "the competitive price"
+    },
+    {
+     "s": "MR",
+     "m": "marginal revenue (extra revenue from one more unit)"
+    },
+    {
+     "s": "Q_m",
+     "m": "the monopoly quantity"
+    },
+    {
+     "s": "p_m",
+     "m": "the monopoly price"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
+    },
+    {
+     "s": "TC",
+     "m": "total cost"
+    },
+    {
+     "s": "CS",
+     "m": "consumer surplus"
+    },
+    {
+     "s": "PS",
+     "m": "producer surplus"
+    },
+    {
+     "s": "DWL",
+     "m": "deadweight loss"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    },
+    {
+     "s": "p_LR",
+     "m": "the long-run price"
+    },
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
+    }
+   ]
   },
   "pc-srlr": {
    "type": "recipe",
@@ -13300,7 +16536,69 @@
     "recent": 6,
     "old": 0,
     "stars": 4
-   }
+   },
+   "symbols": [
+    {
+     "s": "n",
+     "m": "number of firms"
+    },
+    {
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "p_SR",
+     "m": "the short-run price"
+    },
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
+    },
+    {
+     "s": "q_SR",
+     "m": "one firm's output in the short run"
+    },
+    {
+     "s": "AVC",
+     "m": "average variable cost = VC / q"
+    },
+    {
+     "s": "TC",
+     "m": "total cost"
+    },
+    {
+     "s": "n_SR",
+     "m": "number of firms in the short run"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
+    },
+    {
+     "s": "e",
+     "m": "the number in front of q in TC"
+    },
+    {
+     "s": "AC",
+     "m": "average cost = TC / q"
+    },
+    {
+     "s": "q_LR",
+     "m": "one firm's output in the long run"
+    },
+    {
+     "s": "p_LR",
+     "m": "the long-run price"
+    },
+    {
+     "s": "n_LR",
+     "m": "number of firms in the long run"
+    }
+   ]
   }
  }
 }

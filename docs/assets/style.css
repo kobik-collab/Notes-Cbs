@@ -574,3 +574,5 @@ main {
 .sv-given, .sv-asked { margin: 6px 0 10px; font-family: var(--serif); font-size: 18px; } .sv-asked { background: #fff8e6; border-radius: 8px; padding: 8px 12px; }
 .sv-gl { font-family: var(--sans); font-size: 13px; font-weight: 800; letter-spacing: .4px; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
 .sv-given p, .sv-asked p { margin: 0 0 4px; }
+.sv-syms { border-left: 6px solid #7a3db8; } .sv-symgrid { columns: 2; column-gap: 24px; font-size: 16px; } .sv-symgrid div { break-inside: avoid; margin-bottom: 4px; } .sv-symgrid b { font-family: var(--serif); font-size: 18px; }
+@media (max-width: 640px) { .sv-symgrid { columns: 1; } }

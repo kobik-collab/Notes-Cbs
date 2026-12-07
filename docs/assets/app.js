@@ -455,6 +455,7 @@ async function renderSolver(subject, ids) {
       ${node.note ? `<div class="sv-note">⚠️ ${M(node.note)}</div>` : ''}
       ${box('sv-spot', '👀 How you spot it', list(node.spot))}
       ${box('sv-goal', '🎯 What you are looking for', node.goal ? `<p>${M(node.goal)}</p>` : '')}
+      ${(node.symbols || []).length ? `<section class="sv-box sv-syms"><div class="sv-box-label">🔣 Symbols on this page</div><div class="sv-symgrid">${node.symbols.map((x) => `<div><b>${M(x.s)}</b> = ${M(x.m)}</div>`).join('')}</div></section>` : ''}
       ${node.figBefore ? `<figure class="sv-fig"><img src="${esc(data._base + 'fig/' + node.figBefore)}" alt="">${node.figBeforeCaption ? `<figcaption>${M(node.figBeforeCaption)}</figcaption>` : ''}</figure>` : ''}
       ${steps ? `<section class="sv-box sv-steps-box"><div class="sv-box-label">🪜 Steps</div><ol class="sv-steps">${steps}</ol></section>` : ''}
       ${fig}

@@ -3904,6 +3904,76 @@ for _f in sorted(_glob.glob(os.path.join(_gadir, "*.json"))):
             if not _ex.get("asked") and _v.get("asked"): _ex["asked"] = _v["asked"]; _ga_n += 1
 print("examples with Given/Asked:", sum(1 for n in N.values() if n["type"] == "recipe" for e in n["examples"] if e.get("asked")), "/", sum(len(n["examples"]) for n in N.values() if n["type"] == "recipe"))
 
+
+# ============================================================ SYMBOL LEGEND per page ("Symbols on this page")
+SYMS = [  # (symbol as written, meaning, only for these tags or None)
+ ("Q*", "the optimal / equilibrium quantity (a number you find)", None), ("P*", "the optimal / equilibrium price", None),
+ ("p*", "the equilibrium price", None), ("q*", "one firm's optimal output", None), ("x*", "optimal amount of good x", None), ("y*", "optimal amount of good y", None),
+ ("Q_D", "quantity demanded (demand written as Q = …)", None), ("Q_S", "quantity supplied (supply written as Q = …)", None),
+ ("P_D", "demand written as price: p = …", None), ("P_S", "supply written as price: p = …", None),
+ ("q_SR", "one firm's output in the short run", None), ("q_LR", "one firm's output in the long run", None),
+ ("p_SR", "the short-run price", None), ("p_LR", "the long-run price", None), ("n_SR", "number of firms in the short run", None), ("n_LR", "number of firms in the long run", None),
+ ("Q_c", "the competitive quantity (where price = MC)", None), ("p_c", "the competitive price", None), ("Q_m", "the monopoly quantity", None), ("p_m", "the monopoly price", None),
+ ("Q_social", "the quantity that is best for society", None), ("Q_market", "the quantity the market trades on its own", None),
+ ("p_b", "the price buyers pay", None), ("p_s", "the price sellers keep", None), ("p̄", "a price cap / limit (given)", None), ("p̂", "a price given in the question", None),
+ ("TC", "total cost", None), ("VC", "variable cost", None), ("FC", "fixed cost", None), ("AC", "average cost = TC / q", None), ("AVC", "average variable cost = VC / q", None),
+ ("MC", "marginal cost = dTC/dq (extra cost of one more unit)", None), ("MR", "marginal revenue (extra revenue from one more unit)", None), ("TR", "total revenue = p·Q", None),
+ ("π", "profit = revenue − total cost", None), ("n", "number of firms", ("Perfect competition", "Supply & demand", "Firm costs")),
+ ("CS", "consumer surplus", None), ("PS", "producer surplus", None), ("DWL", "deadweight loss", None),
+ ("W", "total welfare = CS + PS (+ tax revenue)", ("Supply & demand", "Taxes", "Monopoly", "Externalities", "Game theory", "Perfect competition")),
+ ("W", "wealth (money)", ("Risk",)),
+ ("t", "tax per unit", ("Taxes", "Supply & demand", "Externalities", "Monopoly")), ("τ", "tax per unit", None),
+ ("s", "subsidy per unit", ("Taxes", "Supply & demand", "Externalities", "Monopoly", "Subsidies")),
+ ("MC_E", "marginal external cost: harm to OTHER people per unit", None), ("MB_E", "marginal external benefit: benefit to OTHER people per unit", None),
+ ("ε", "price elasticity (% change in Q when p rises 1%)", None), ("ε_D", "elasticity of demand", None), ("ε_S", "elasticity of supply", None),
+ ("ε_I", "income elasticity", None), ("ε_A", "elasticity of demand for one single firm", None), ("η", "elasticity of supply of the other firms", None),
+ ("U", "utility (happiness) — a formula of the goods", None), ("Ū", "a fixed utility level (given)", None),
+ ("MU_x", "marginal utility of x (extra utility from one more x)", None), ("MU_y", "marginal utility of y", None),
+ ("MRS", "marginal rate of substitution = MU_x / MU_y", None), ("MRT", "the market's trade-off = price ratio", None),
+ ("M", "the budget (money to spend)", None), ("Y", "income / budget", ("Consumer choice",)), ("Y", "income / money", ("Risk",)),
+ ("p_x", "price of good x", None), ("p_y", "price of good y", None), ("p_x'", "the NEW price of good x", None),
+ ("a", "power on x in Cobb-Douglas, or the weight on x (a·x)", ("Consumer choice",)), ("b", "power on y in Cobb-Douglas, or the weight on y (b·y)", ("Consumer choice",)),
+ ("a", "where demand hits the price axis (p = a − b·Q)", ("Supply & demand", "Taxes", "Subsidies", "Monopoly", "Externalities", "Elasticity", "Oligopoly")),
+ ("b", "slope of demand (p = a − b·Q)", ("Supply & demand", "Taxes", "Subsidies", "Monopoly", "Externalities", "Elasticity", "Oligopoly")),
+ ("e", "where supply hits the price axis (p = e + f·Q)", ("Supply & demand", "Taxes", "Subsidies", "Externalities")),
+ ("f", "slope of supply (p = e + f·Q)", ("Supply & demand", "Taxes", "Subsidies", "Externalities")),
+ ("f", "the number in front of q² in TC (TC = f·q² + e·q + F)", ("Perfect competition",)),
+ ("e", "the number in front of q in TC", ("Perfect competition",)),
+ ("c", "constant marginal cost (MC = c)", ("Monopoly", "Oligopoly")), ("d", "how fast MC rises (MC = c + d·Q)", ("Monopoly",)),
+ ("F", "fixed cost", ("Perfect competition", "Monopoly", "Firm costs")),
+ ("L", "labour (workers / hours)", ("Firm costs",)), ("K", "capital (machines)", ("Firm costs",)),
+ ("w", "the wage (price of labour)", ("Firm costs", "Consumer choice")), ("r", "the rental price of capital", ("Firm costs",)),
+ ("MP_L", "marginal product of labour (extra output from one more worker)", None), ("MP_K", "marginal product of capital", None),
+ ("MRTS", "how much K can replace one L = MP_L / MP_K", None), ("λ", "extra utility (or cost) from one more krone of budget", None), ("𝓛", "the Lagrangian function", None),
+ ("N", "hours of leisure", ("Consumer choice",)), ("H", "hours of work", ("Consumer choice",)), ("T", "total hours available", ("Consumer choice",)),
+ ("V", "income not from work", ("Consumer choice",)), ("C", "consumption (money spent on goods)", ("Consumer choice",)),
+ ("C", "the cost a player puts on her own action", ("Game theory",)), ("T", "the transfer (side payment)", ("Game theory",)),
+ ("EV", "expected value (average money)", None), ("EU", "expected utility (average happiness)", None), ("CE", "certainty equivalent", None), ("RP", "risk premium = EV − CE", None),
+ ("X", "the most you would pay (willingness to pay)", ("Risk",)),
+ ("BR", "best response (best reply)", None), ("u", "a player's payoff", ("Game theory",)), ("NE", "Nash equilibrium", None),
+ ("q", "probability the column player plays the first column (Left)", ("Game theory",)), ("p", "probability the row player plays the first row (Up)", ("Game theory",)),
+ ("Q", "quantity (whole market)", ("Supply & demand", "Taxes", "Subsidies", "Monopoly", "Externalities", "Elasticity", "Perfect competition", "Oligopoly", "Firm costs")),
+ ("q", "quantity of ONE firm", ("Perfect competition", "Firm costs", "Monopoly", "Oligopoly")),
+ ("p", "price", ("Supply & demand", "Taxes", "Subsidies", "Monopoly", "Externalities", "Elasticity", "Perfect competition", "Oligopoly", "Firm costs")),
+]
+_sym_rx = [(sym, mean, tags, _re.compile(r"(?<![A-Za-z0-9_'*̄̂])" + _re.escape(sym) + r"(?![A-Za-z0-9_'̄̂])")) for sym, mean, tags in SYMS]
+for k, n in N.items():
+    if n["type"] != "recipe" or n.get("tag") in ("Definitions", "Explain in words"): continue
+    texts = []
+    for st in n["steps"]: texts += [_re.sub(r"⟨[^⟩]*⟩", "", st["t"])] + st.get("m", [])
+    for ex in n["examples"]:
+        texts += [(l["s"] if isinstance(l, dict) else "") for l in ex["lines"]]
+    blob = "\n".join(texts)
+    found, seen = [], set()
+    for sym, mean, tags, rx in _sym_rx:
+        if sym in seen: continue
+        if tags and n.get("tag") not in tags: continue
+        mm = rx.search(blob)
+        if mm: found.append((mm.start(), sym, mean)); seen.add(sym)
+    found.sort()
+    if found: n["symbols"] = [dict(s=sy, m=me) for _, sy, me in found]
+print("pages with a symbol legend:", sum(1 for n in N.values() if n.get("symbols")))
+
 out = dict(title="Exam question solver", start="start", nodes=N)
 p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "solver.json")
 json.dump(out, open(p, "w"), ensure_ascii=False, indent=1)
