@@ -3582,13 +3582,50 @@ after("g-ide", "Regular 2025/26 · Q3 B",
  "| | B | C |\n|---|---|---|\n| X | 2, 4 | **3, 4** |\n| Y | **3, 4** | 2, 4 |",
  "What's left after crossing out D, Q, A, Z (the two NE in bold)")
 
+
+# ============================================================ DERIVE the long-run (aggregate) supply curve
+n = N["pc-lrsupply"]
+n["title"] = "Derive the long-run (aggregate) market supply curve — and why one firm is a price taker"
+n["short"] = "Long-run supply curve"
+n["spot"] = ["\"derive the long-run (aggregate / market) supply curve\"", "\"what does the long-run supply curve look like?\"",
+             "\"increasing / decreasing-cost industry\"", "\"why does a firm face a flat demand?\", \"residual demand elasticity\""]
+n["goal"] = "The long-run supply curve as an equation (usually p = min AC, a flat line) and the number of firms."
+n["steps"] = [
+ dict(t="**Find min AC** of one firm: set dAC/dq = 0 (or MC = AC).", m=["AC = TC/q ,  dAC/dq = 0 → q* ,  min AC = AC(q*)"]),
+ dict(t="**Long run, identical firms, free entry**: firms enter or leave until p = min AC. At any higher price new firms enter; at a lower price firms leave. So the long-run supply curve is **flat** at that price — for **any** Q.", m=["long-run supply:  p = min AC   (a horizontal line)"]),
+ dict(t="**Quantity and number of firms** come from demand: put p = min AC into demand, then divide by one firm's q*.", m=["Q = Q_D(min AC) ,  n = Q / q*"]),
+ dict(t="**Compare with the short run**: short-run market supply adds the firms' MC curves (n fixed), so it slopes up.", m=["short run:  Q_S(p) = n·q(p)  with q(p) from p = MC(q)"]),
+ dict(t="**When it is NOT flat**: firms differ, entry is limited, or input prices rise as the industry grows (increasing-cost) → slopes **up**; input prices fall (decreasing-cost) → slopes **down**."),
+ dict(t="**Why one firm is a price taker**: its own demand is far more elastic than the market's.", m=["ε_A = n·ε − (n − 1)·η"])]
+n["examples"].insert(0, dict(src="Regular 2019/20 · Q1 C–D", q="Each firm: TC = Q³ − 4Q² + 5Q (no fixed cost). Market demand Q = 15 − P. Derive the long-run market supply.",
+  lines=[L("AC = TC/q", "AC = Q² − 4Q + 5"),
+         L("dAC/dq = 0 → q*", "2Q − 4 = 0 → q* = 2 ;  min AC = 4 − 8 + 5 = 1"),
+         L("long-run supply:  p = min AC", "p = 1 for any quantity (flat line)"),
+         L("Q = Q_D(min AC) ,  n = Q / q*", "Q = 15 − 1 = 14 → n = 14 / 2 = 7 firms ;  PS = 0")],
+  ans="Long-run supply is the horizontal line p = 1. In equilibrium Q = 14, produced by 7 firms making q = 2 each."))
+n["examples"].insert(1, dict(src="Lecture 7 (short run vs long run)", q="TC = 2q² + 50q + 50 (min AC = 70 at q = 5), 28 firms.",
+  lines=[L("short run: p = MC → q(p) ,  Q_S = n·q(p)", "p = 4q + 50 → q = (p − 50)/4 → Q_S = 28·(p − 50)/4 = 7p − 350 (slopes up)"),
+         L("long run: p = min AC", "p = 70 for any Q (flat)"),
+         L("check at p = 70", "short-run Q_S = 7·70 − 350 = 140 = 28·5 ✓")],
+  ans="Short-run supply Q_S = 7p − 350 (upward); long-run supply p = 70 (flat)."))
+n["write"] = """**Derive the long-run market supply curve.**
+
+1. Average cost of one firm: AC = TC/q = Q² − 4Q + 5.
+2. Minimum AC: dAC/dq = 2Q − 4 = 0, so q* = 2 and min AC = 1.
+3. In the long run firms enter while p > min AC and leave while p < min AC, so the price ends at p = min AC = 1 whatever the quantity. The long-run supply curve is the **horizontal line p = 1**.
+4. With demand Q = 15 − P, the market quantity is Q = 14, produced by n = 14/2 = **7 firms**, each making zero profit.
+
+**Answer:** Long-run supply: p = 1 (flat). Equilibrium Q = 14 with 7 firms."""
+for o in N["pc-lrgroup"]["options"]:
+    if o["to"] == "pc-lrsupply": o.update(label="Derive the long-run (aggregate) supply curve", cue="\"Derive the long-run supply curve\": p = min AC → a flat line; Q and the number of firms from demand. Also: why one firm is a price taker.")
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {
  "cc-cd": (9, 3), "cc-cd-full": (2, 2), "mono-basic-full": (6, 4), "cc-subs": (5, 0), "cc-comp": (4, 1), "cc-mu": (4, 3), "cc-check": (1, 1), "cc-switch": (2, 0),
  "cc-inverse": (1, 0), "cc-demandfn": (2, 0), "cc-axioms": (0, 2), "cc-incsub": (0, 1), "cc-budget": (2, 0), "cc-indiff": (1, 0),
  "r-attitude": (2, 2), "r-eu": (4, 2), "r-ce": (7, 0), "r-insurance": (1, 3), "r-redis": (1, 0),
- "pc-costs": (4, 0), "pc-sr": (6, 0), "pc-nfirms": (3, 0), "pc-lr": (7, 0), "pc-supply": (1, 0), "pc-production": (3, 1),
+ "pc-costs": (4, 0), "pc-sr": (6, 0), "pc-nfirms": (3, 0), "pc-lr": (7, 0), "pc-supply": (1, 0), "pc-lrsupply": (1, 0), "pc-production": (3, 1),
  "pc-costfn": (1, 0), "pc-mp": (1, 0),
  "mono-basic": (6, 4), "mono-vs-comp": (3, 0), "mono-pd": (4, 0), "mono-uniform": (2, 0), "mono-welfare": (4, 0), "mono-tax": (1, 0),
  "mono-subsidy": (1, 0), "mono-cap": (1, 0), "mono-lerner": (1, 0), "mono-elast": (1, 0),

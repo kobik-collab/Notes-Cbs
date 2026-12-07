@@ -7710,26 +7710,45 @@
   "pc-lrsupply": {
    "type": "recipe",
    "tag": "Perfect competition",
-   "title": "Long-run market supply & why one firm is a price taker",
-   "short": "LR market supply",
+   "title": "Derive the long-run (aggregate) market supply curve — and why one firm is a price taker",
+   "short": "Long-run supply curve",
    "spot": [
-    "\"long-run supply curve\", \"increasing / decreasing-cost industry\"",
+    "\"derive the long-run (aggregate / market) supply curve\"",
+    "\"what does the long-run supply curve look like?\"",
+    "\"increasing / decreasing-cost industry\"",
     "\"why does a firm face a flat demand?\", \"residual demand elasticity ⟨= % change in quantity when price changes 1%⟩\""
    ],
-   "goal": "The shape of LR supply, or a single firm's demand elasticity.",
+   "goal": "The long-run supply curve as an equation (usually p = min AC ⟨= average cost⟩, a flat line) and the number of firms.",
    "steps": [
     {
-     "t": "Identical firms, free entry ⟨= firms can join the market freely⟩, input prices constant → LR supply **flat** at min AC ⟨= average cost⟩.",
+     "t": "**Find min AC** of one firm: set dAC/dq = 0 (or MC = AC).",
      "m": [
-      "p_LR = min AC for any Q → flat"
+      "AC = TC/q ,  dAC/dq = 0 → q* ,  min AC = AC(q*)"
      ]
     },
     {
-     "t": "Upward-sloping if entry is limited, firms differ, or input prices rise with output (increasing-cost). Downward if input prices fall (decreasing-cost).",
-     "m": []
+     "t": "**Long run, identical firms, free entry**: firms enter or leave until p = min AC. At any higher price new firms enter; at a lower price firms leave. So the long-run supply curve is **flat** at that price — for **any** Q.",
+     "m": [
+      "long-run supply:  p = min AC   (a horizontal line)"
+     ]
     },
     {
-     "t": "One firm's demand elasticity:",
+     "t": "**Quantity and number of firms** come from demand: put p = min AC into demand, then divide by one firm's q*.",
+     "m": [
+      "Q = Q_D(min AC) ,  n = Q / q*"
+     ]
+    },
+    {
+     "t": "**Compare with the short run**: short-run market supply adds the firms' MC curves (n fixed), so it slopes up.",
+     "m": [
+      "short run:  Q_S(p) = n·q(p)  with q(p) from p = MC(q)"
+     ]
+    },
+    {
+     "t": "**When it is NOT flat**: firms differ, entry is limited, or input prices rise as the industry grows (increasing-cost) → slopes **up**; input prices fall (decreasing-cost) → slopes **down**."
+    },
+    {
+     "t": "**Why one firm is a price taker**: its own demand is far more elastic ⟨= quantity reacts a lot to price⟩ than the market's.",
      "m": [
       "ε_A = n·ε − (n − 1)·η"
      ]
@@ -7737,6 +7756,48 @@
    ],
    "traps": [],
    "examples": [
+    {
+     "src": "Regular 2019/20 · Q1 C–D",
+     "q": "Each firm: TC = Q³ − 4Q² + 5Q (no fixed cost). Market demand Q = 15 − P. Derive the long-run market supply.",
+     "lines": [
+      {
+       "s": "AC = TC/q",
+       "n": "AC = Q² − 4Q + 5"
+      },
+      {
+       "s": "dAC/dq = 0 → q*",
+       "n": "2Q − 4 = 0 → q* = 2 ;  min AC = 4 − 8 + 5 = 1"
+      },
+      {
+       "s": "long-run supply:  p = min AC",
+       "n": "p = 1 for any quantity (flat line)"
+      },
+      {
+       "s": "Q = Q_D(min AC) ,  n = Q / q*",
+       "n": "Q = 15 − 1 = 14 → n = 14 / 2 = 7 firms ;  PS = 0"
+      }
+     ],
+     "ans": "Long-run supply is the horizontal line p = 1. In equilibrium Q = 14, produced by 7 firms making q = 2 each."
+    },
+    {
+     "src": "Lecture 7 (short run vs long run)",
+     "q": "TC = 2q² + 50q + 50 (min AC = 70 at q = 5), 28 firms.",
+     "lines": [
+      {
+       "s": "short run: p = MC → q(p) ,  Q_S = n·q(p)",
+       "n": "p = 4q + 50 → q = (p − 50)/4 → Q_S = 28·(p − 50)/4 = 7p − 350 (slopes up)"
+      },
+      {
+       "s": "long run: p = min AC",
+       "n": "p = 70 for any Q (flat)"
+      },
+      {
+       "s": "check at p = 70",
+       "n": "short-run Q_S = 7·70 − 350 = 140 = 28·5 ✓"
+      }
+     ],
+     "ans": "Short-run supply Q_S = 7p − 350 (upward); long-run supply p = 70 (flat)."
+    },
     {
      "src": "Lecture 7 example (soybeans)",
      "q": "Market demand elasticity ε = −1.1, other firms' supply elasticity η = 3.1, n = 78 farms.",
@@ -7752,11 +7813,11 @@
    "next": [],
    "fig": "l7-lr-supply.png",
    "figCaption": null,
-   "write": "**Find the demand elasticity one soybean farm faces. Why is it a price taker ⟨= too small to change the price, takes it as given⟩?**\n\n1. Formula: ε_A = n·ε ⟨= elasticity⟩ − (n − 1)·η.\n2. Put in n = 78, ε = −1.1, η = 3.1.\n3. ε_A = 78·(−1.1) − 77·3.1 = −85.8 − 238.7 ≈ −324.5.\n4. This is very large in size, so the farm's demand curve is almost flat.\n5. If the farm raises its price even a little, it loses almost all its buyers.\n\n**Answer:** ε_A ≈ −324.5. One farm faces an almost flat demand, so it is a price taker.",
+   "write": "**Derive the long-run market supply curve.**\n\n1. Average cost ⟨= cost per unit⟩ of one firm: AC = TC ⟨= total cost⟩/q = Q² − 4Q + 5.\n2. Minimum AC: dAC/dq = 2Q − 4 = 0, so q* = 2 and min AC = 1.\n3. In the long run firms enter while p > min AC and leave while p < min AC, so the price ends at p = min AC = 1 whatever the quantity. The long-run supply curve is the **horizontal line p = 1**.\n4. With demand Q = 15 − P, the market quantity is Q = 14, produced by n = 14/2 = **7 firms**, each making zero profit.\n\n**Answer:** Long-run supply: p = 1 (flat). Equilibrium ⟨= where nobody wants to change⟩ Q = 14 with 7 firms.",
    "freq": {
-    "recent": 0,
+    "recent": 1,
     "old": 0,
-    "stars": 0
+    "stars": 1
    }
   },
   "l1-oc": {
@@ -8567,10 +8628,10 @@
      "stars": 4
     },
     {
-     "label": "Long-run market supply / price taker",
-     "cue": "Flat, rising or falling LR supply; one firm's demand elasticity ⟨= % change in quantity when price changes 1%⟩.",
+     "label": "Derive the long-run (aggregate) supply curve",
+     "cue": "\"Derive the long-run supply curve\": p = min AC → a flat line; Q and the number of firms from demand. Also: why one firm is a price taker ⟨= too small to change the price, takes it as given⟩.",
      "to": "pc-lrsupply",
-     "stars": 0
+     "stars": 1
     },
     {
      "label": "Demand shock: short run → long run",
@@ -10369,7 +10430,7 @@
      "label": "Why one firm is a price taker / LR supply shape",
      "cue": "Residual demand elasticity ⟨= % change in quantity when price changes 1%⟩; flat, rising or falling long-run supply.",
      "to": "pc-lrsupply",
-     "stars": 0
+     "stars": 1
     },
     {
      "label": "Free entry experiment (cab drivers)",
