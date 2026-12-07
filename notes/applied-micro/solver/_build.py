@@ -3153,6 +3153,11 @@ twist("g-repeated", "The prisoner's dilemma is played repeatedly, but after each
 twist("g-repeated", "Players can talk before each round of a finitely repeated prisoner's dilemma. Effect?",
  "Theory: talk is **cheap**, so the prediction (defect every round) doesn't change. Data: communication usually **raises cooperation** — promises create trust and guilt about breaking them — but defection still tends to rise near the end.")
 
+
+for e in N["d-ultimatum"]["examples"]:
+    if "dictator game" in e["q"]:
+        e["src"] = "Possible twist (practice) — NOT taught in class; a common variation of the ultimatum game"
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {

@@ -3790,7 +3790,7 @@
    "traps": [],
    "examples": [
     {
-     "src": "Possible exam twist (practice)",
+     "src": "Possible twist (practice) — NOT taught in class; a common variation of the ultimatum game",
      "q": "We play a **dictator game** instead: the receiver cannot reject. What do theory and data say?",
      "lines": [],
      "ans": "Theory (selfish): the dictator keeps **everything** (gives 0). Data: many still give something (often 10–30%), which shows **altruism / fairness**. Offers are **lower** than in the ultimatum game, because there is no fear of rejection — so part of ultimatum offers is strategic, not pure kindness."
