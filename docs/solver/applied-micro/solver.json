@@ -2029,7 +2029,9 @@
      ]
     }
    ],
-   "traps": [],
+   "traps": [
+    "**Which way round?** Ask who ends up with more money. **Tax**: the government takes money out → the **buyer pays more** than the seller keeps → **p_b = p_s ⟨= price sellers keep⟩ + t**. **Subsidy**: the government adds money → the **seller gets more** than the buyer pays → **p_s = p_b + s**. Trick: the **bigger** price stands alone on the left."
+   ],
    "examples": [
     {
      "src": "Retake 2024/25 · Q1 D–E",
@@ -2372,7 +2374,8 @@
     {
      "t": "The trick: **p_b = p_s + t**. Who is taxed doesn't matter for the answer.",
      "m": [
-      "p_b = p_s + t"
+      "p_b = p_s + t",
+      "tax: buyer pays more → p_b > p_s  (check: candies 26 = 18 + 8)"
      ]
     },
     {
@@ -2407,6 +2410,7 @@
     }
    ],
    "traps": [
+    "**Which way round?** Ask who ends up with more money. **Tax**: the government takes money out → the **buyer pays more** than the seller keeps → **p_b = p_s + t**. **Subsidy**: the government adds money → the **seller gets more** than the buyer pays → **p_s = p_b + s**. Trick: the **bigger** price stands alone on the left.",
     "Don't shift both curves. Use the one equation p_b = p_s + t.",
     "Check: the two prices must differ by exactly t."
    ],
@@ -2514,7 +2518,8 @@
     {
      "t": "The trick: **p_s = p_b ⟨= price buyers pay⟩ + s** (sellers get more than buyers pay).",
      "m": [
-      "p_s = p_b + s"
+      "p_s = p_b + s",
+      "subsidy: seller gets more → p_s > p_b  (check: vaccines 130 = 70 + 60)"
      ]
     },
     {
@@ -2548,7 +2553,9 @@
      ]
     }
    ],
-   "traps": [],
+   "traps": [
+    "**Which way round?** Ask who ends up with more money. **Tax**: the government takes money out → the **buyer pays more** than the seller keeps → **p_b = p_s + t**. **Subsidy**: the government adds money → the **seller gets more** than the buyer pays → **p_s = p_b + s**. Trick: the **bigger** price stands alone on the left."
+   ],
    "examples": [
     {
      "src": "Regular 2024/25 · Q2 B",
@@ -8879,7 +8886,8 @@
     }
    ],
    "traps": [
-    "If the % is added **on top** of the seller's price (VAT style), use p_b = (1 + α)·p_s instead. Read which one they mean."
+    "If the % is added **on top** of the seller's price (VAT style), use p_b = (1 + α)·p_s instead. Read which one they mean.",
+    "**Which way round?** Ask who ends up with more money. **Tax**: the government takes money out → the **buyer pays more** than the seller keeps → **p_b = p_s + t**. **Subsidy**: the government adds money → the **seller gets more** than the buyer pays → **p_s = p_b + s**. Trick: the **bigger** price stands alone on the left."
    ],
    "examples": [
     {
@@ -11087,7 +11095,8 @@
    ],
    "traps": [
     "Who **pays** the tax (buyers or producers) doesn't change Q or the prices — only who **causes** the harm decides which curve shifts.",
-    "If the external cost/benefit is **not constant** (e.g. MC_E = Q), shift the curve by the whole expression: p = 150 − 3Q − Q = 150 − 4Q."
+    "If the external cost/benefit is **not constant** (e.g. MC_E = Q), shift the curve by the whole expression: p = 150 − 3Q − Q = 150 − 4Q.",
+    "**Which way round?** Ask who ends up with more money. **Tax**: the government takes money out → the **buyer pays more** than the seller keeps → **p_b = p_s ⟨= price sellers keep⟩ + t**. **Subsidy**: the government adds money → the **seller gets more** than the buyer pays → **p_s = p_b + s**. Trick: the **bigger** price stands alone on the left."
    ],
    "examples": [
     {
@@ -11188,7 +11197,8 @@
    ],
    "traps": [
     "Who **pays** the tax (buyers or producers) doesn't change Q or the prices — only who **causes** the harm decides which curve shifts.",
-    "If the external cost/benefit is **not constant** (e.g. MC_E = Q), shift the curve by the whole expression: p = 150 − 3Q − Q = 150 − 4Q."
+    "If the external cost/benefit is **not constant** (e.g. MC_E = Q), shift the curve by the whole expression: p = 150 − 3Q − Q = 150 − 4Q.",
+    "**Which way round?** Ask who ends up with more money. **Tax**: the government takes money out → the **buyer pays more** than the seller keeps → **p_b = p_s ⟨= price sellers keep⟩ + t**. **Subsidy**: the government adds money → the **seller gets more** than the buyer pays → **p_s = p_b + s**. Trick: the **bigger** price stands alone on the left."
    ],
    "examples": [
     {
@@ -11289,7 +11299,8 @@
    ],
    "traps": [
     "Who **receives** the subsidy (buyers or producers) doesn't change Q or the prices — only who **creates** the benefit decides which curve shifts.",
-    "If the external cost/benefit is **not constant** (e.g. MC_E = Q), shift the curve by the whole expression: p = 150 − 3Q − Q = 150 − 4Q."
+    "If the external cost/benefit is **not constant** (e.g. MC_E = Q), shift the curve by the whole expression: p = 150 − 3Q − Q = 150 − 4Q.",
+    "**Which way round?** Ask who ends up with more money. **Tax**: the government takes money out → the **buyer pays more** than the seller keeps → **p_b = p_s ⟨= price sellers keep⟩ + t**. **Subsidy**: the government adds money → the **seller gets more** than the buyer pays → **p_s = p_b + s**. Trick: the **bigger** price stands alone on the left."
    ],
    "examples": [
     {
@@ -11445,7 +11456,8 @@
    ],
    "traps": [
     "Who **receives** the subsidy (buyers or producers) doesn't change Q or the prices — only who **creates** the benefit decides which curve shifts.",
-    "If the external cost/benefit is **not constant** (e.g. MC_E = Q), shift the curve by the whole expression: p = 150 − 3Q − Q = 150 − 4Q."
+    "If the external cost/benefit is **not constant** (e.g. MC_E = Q), shift the curve by the whole expression: p = 150 − 3Q − Q = 150 − 4Q.",
+    "**Which way round?** Ask who ends up with more money. **Tax**: the government takes money out → the **buyer pays more** than the seller keeps → **p_b = p_s ⟨= price sellers keep⟩ + t**. **Subsidy**: the government adds money → the **seller gets more** than the buyer pays → **p_s = p_b + s**. Trick: the **bigger** price stands alone on the left."
    ],
    "examples": [
     {

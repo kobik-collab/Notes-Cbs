@@ -3447,6 +3447,16 @@ for o in N["ext-neg-which"]["options"]:
     if o["to"] == "ext-neg-cons": o["cue"] = "The harm happens when the good is **used**: \"consumption\", \"smoking\", \"flying\" → shift **demand down**."
     if o["to"] == "ext-neg-prod": o["cue"] = "The harm happens when the good is **made**: \"production\", \"factory\", \"each unit produced\" → shift **supply up**."
 
+
+# ---- which way round? p_b = p_s + t vs p_s = p_b + s
+WAY = "**Which way round?** Ask who ends up with more money. **Tax**: the government takes money out → the **buyer pays more** than the seller keeps → **p_b = p_s + t**. **Subsidy**: the government adds money → the **seller gets more** than the buyer pays → **p_s = p_b + s**. Trick: the **bigger** price stands alone on the left."
+N["sd-tax"]["traps"].insert(0, WAY)
+N["sd-subsidy"]["traps"].insert(0, WAY)
+N["sd-tax"]["steps"][0]["m"] = N["sd-tax"]["steps"][0]["m"] + ["tax: buyer pays more → p_b > p_s  (check: candies 26 = 18 + 8)"]
+N["sd-subsidy"]["steps"][0]["m"] = N["sd-subsidy"]["steps"][0]["m"] + ["subsidy: seller gets more → p_s > p_b  (check: vaccines 130 = 70 + 60)"]
+for rid in ("ext-pos-cons", "ext-pos-prod", "ext-neg-cons", "ext-neg-prod", "mono-subsidy", "sd-advalorem"):
+    if rid in N: N[rid]["traps"].append(WAY)
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {
