@@ -3040,8 +3040,16 @@
      "q": "p = 200 − 2Q, supply p = 2Q, MB_E = 40. Earlier subsidy s = 60 gave Q = 65.",
      "lines": [
       {
+       "s": "MB_E is given in the question",
+       "n": "\"the marginal externality benefit … is actually MB_E = 40\" → the benefit to OTHER people per vaccine"
+      },
+      {
        "s": "P_D(Q) + MB_E = P_S(Q) → Q_social",
        "n": "240 − 2Q = 2Q → Q = 60, price = 120"
+      },
+      {
+       "s": "why s* = MB_E: a subsidy s works like adding s to demand → to reach the social optimum, add exactly MB_E",
+       "n": "check with s = 40:  200 − 2Q = 2Q − 40 → 4Q = 240 → Q = 60 = Q_social ✓"
       },
       {
        "s": "Q_old > Q_social → s too high ;  s* = MB_E",

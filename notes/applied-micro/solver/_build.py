@@ -3513,6 +3513,13 @@ for rid in ("ext-pos-cons", "ext-pos-prod"):
 for rid in ("ext-neg-cons", "ext-neg-prod"):
     N[rid]["steps"][4]["m"] = N[rid]["steps"][4]["m"] + ["why: a tax t shifts the market like subtracting t from the curve → t = MC_E lands exactly on Q_social"]
 
+
+for ex in N["ext-pos"]["examples"]:
+    if ex["src"].startswith("Regular 2024/25 · Q2 C") and not any(isinstance(l, dict) and l["s"].startswith("MB_E is given") for l in ex["lines"]):
+        ex["lines"].insert(0, L("MB_E is given in the question", "\"the marginal externality benefit … is actually MB_E = 40\" → the benefit to OTHER people per vaccine"))
+        ex["lines"].insert(2, L("why s* = MB_E: a subsidy s works like adding s to demand → to reach the social optimum, add exactly MB_E",
+                                "check with s = 40:  200 − 2Q = 2Q − 40 → 4Q = 240 → Q = 60 = Q_social ✓"))
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {
