@@ -3704,23 +3704,29 @@
    "goal": "Theory vs what people actually do, and how a twist changes it.",
    "steps": [
     {
-     "t": "**Theory (selfish)**: receiver accepts anything > 0 → proposer offers the smallest amount (1).",
+     "t": "**How the game works**: A **proposer** splits a pot (e.g. 100 dkk) and offers part of it to a **receiver**. The receiver **accepts** (both get the split) or **rejects** (both get 0).",
      "m": []
     },
     {
-     "t": "**Data**: offers around 40–50%, low offers often rejected. Explained by **social preferences**: fairness, inequity aversion, reciprocity (punishing unfair offers).",
+     "t": "**What theory predicts** (selfish, rational players): the receiver accepts **any** offer above 0 (something beats nothing), so the proposer offers the **smallest possible amount** (1 dkk) and it is accepted.",
+     "m": [
+      "NE: offer 1, accept"
+     ]
+    },
+    {
+     "t": "**What actually happens**: offers are usually **40–50%** (the most common offer is 50), and **low offers are often rejected** (class data: average offer ≈ 36, about half of offers rejected, rejected offers ≈ 28 on average).",
      "m": []
     },
     {
-     "t": "**Twist: computer sometimes offers 0** → a 0 may not be the proposer's fault → receivers punish less → proposers can offer less.",
+     "t": "**Why**: **social preferences** — receivers care about **fairness** (inequity aversion) and are willing to pay to **punish** an unfair proposer (reciprocity). Proposers expect this and offer more; some are also altruistic.",
      "m": []
     },
     {
-     "t": "**Twist: receiver can send a message** → cheap talk, NE ⟨= Nash equilibrium⟩ unchanged; in practice proposers may offer more (fear of blame, guilt).",
+     "t": "**What we learn**: people are not purely selfish; models can add fairness to utility ⟨= how happy a choice makes you⟩. The selfish prediction gets the **direction** right but not the numbers.",
      "m": []
     },
     {
-     "t": "**Twist: roles by ability test** → proposers feel they **earned** it (entitlement) → lower offers, and receivers accept more. NE unchanged.",
+     "t": "**Twists seen on exams**: a computer sometimes sends 0 (receivers punish less → lower offers) · the receiver can send a message (cheap talk, NE ⟨= Nash equilibrium⟩ unchanged) · roles from an ability test (entitlement → lower offers accepted).",
      "m": []
     }
    ],
@@ -3739,7 +3745,12 @@
      "ans": "Rejection gets **more costly** (rejecting 10% means losing 1,000 dkk), so receivers are likely to accept **lower percentages**, and proposers may offer a bit less in %. Fairness still matters, but people trade it off against more money. Theory is unchanged: accept anything > 0."
     }
    ],
-   "next": [],
+   "next": [
+    {
+     "label": "Dictator game (compare)",
+     "to": "d-dictator"
+    }
+   ],
    "fig": null,
    "figCaption": null,
    "write": "**Theory:** if players only care about their own money, the receiver accepts any offer above 0, so the proposer offers the smallest possible amount (1 dkk) and it is accepted.\n\n**Data:** offers are usually around 40–50% and low offers are often rejected — this **disconfirms** the selfish prediction.\n\n**Why:** **social preferences** — fairness / inequity aversion (receivers dislike unequal splits and will pay to punish them) and reciprocity. Proposers expect this, so they offer more (some are also simply altruistic).\n\n**Twists:**\n- *A computer sometimes sends 0:* a 0 may not be the proposer's fault, so receivers punish less → proposers can offer less.\n- *Receiver can send a message:* cheap talk, the Nash equilibrium ⟨= nobody gains by changing their own choice⟩ is unchanged; in practice proposers may offer more (fear of blame, guilt).\n- *Roles from an ability test:* proposers feel they **earned** it (entitlement) → lower offers, and receivers accept them more. Nash equilibrium ⟨= where nobody wants to change⟩ unchanged.",
@@ -3761,23 +3772,27 @@
    "goal": "Why contributions fall and how to raise them.",
    "steps": [
     {
-     "t": "Theory: each euro you give returns less than a euro to you → **free-ride** ⟨= benefiting without paying⟩, contribute 0 (NE).",
-     "m": []
-    },
-    {
-     "t": "Data: people start around half, then fall — conditional cooperators get disappointed by free-riders.",
-     "m": []
-    },
-    {
-     "t": "Fixes + counterarguments:",
+     "t": "**How the game works**: Groups of 4, each gets 10 dkk. Each player puts 0–10 in a **group pot**. Every 1 dkk in the pot pays **0.5 to every member** (so 1 dkk becomes 2 dkk for the group). Usually played several rounds.",
      "m": [
-      "• **Punishment** → but it's costly and can cause revenge",
-      "• **Communication / pledges** → but talk is cheap",
-      "• **Smaller groups / repeated with same people** → but last round still collapses"
+      "your payoff = 10 − c_you + 0.5·(c_1 + c_2 + c_3 + c_4)"
      ]
     },
     {
-     "t": "Payoff check with numbers: endowment 10, each 1 put in pays 0.5 to everyone. Your payoff = 10 − c + 0.5·(all contributions). Putting in 1 more costs you 1 and returns 0.5 → free-riding pays.",
+     "t": "**What theory predicts** (selfish, rational players): each 1 dkk you put in costs you 1 and returns only 0.5 to you, so **contribute 0** in every round (free-ride ⟨= benefiting without paying⟩). With a known last round this holds in every round.",
+     "m": [
+      "NE: c = 0 for everyone  ·  social optimum: c = 10 for everyone"
+     ]
+    },
+    {
+     "t": "**What actually happens**: people start around **half** their money and contributions **fall** over the rounds (class: the median group fell from ~47% to ~25%, the best group stayed ~85%, the worst fell to 0).",
+     "m": []
+    },
+    {
+     "t": "**Why**: many are **conditional cooperators** — they give if others give. When they see free-riders, they cut back, so cooperation unravels.",
+     "m": []
+    },
+    {
+     "t": "**What we learn**: individual incentives (free-riding) clash with what is best for the group. Fixes: punishment, communication, rewards, smaller groups, thresholds — each with a counterargument.",
      "m": []
     }
    ],
@@ -3823,25 +3838,25 @@
    "goal": "Explain the result, or a rule change.",
    "steps": [
     {
-     "t": "**Early trades** were often far from the predicted price — traders only knew their own value (e.g. nervous sellers sold cheap).",
+     "t": "**How the game works**: Each student is a **buyer** (with a secret max willingness to pay ⟨= the most a buyer would pay⟩) or a **seller** (with a secret minimum price). Everyone can make offers to buy and sell freely; a deal happens when a buyer and a seller agree on a price.",
      "m": []
     },
     {
-     "t": "**Over time prices converged** to the predicted equilibrium without anyone knowing it — the \"invisible hand\": sellers learned they could ask more, buyers that low bids failed.",
-     "m": []
-    },
-    {
-     "t": "**Both sides gained**: buyers paid less than their max (consumer surplus ⟨= what buyers would pay minus what they pay⟩), sellers got more than their min (producer surplus ⟨= what sellers get minus their minimum⟩).",
+     "t": "**What theory predicts** (selfish, rational players): trades happen at the **competitive equilibrium** where demand = supply (here ≈ 0.98, 40 units).",
      "m": [
-      "CS = Σ (WTP − p) ,  PS = Σ (p − cost)"
+      "P_D(Q) = P_S(Q) → p* ≈ 0.98, Q* ≈ 40"
      ]
     },
     {
-     "t": "**Some couldn't trade**: buyers with WTP ⟨= willingness to pay⟩ below p*, sellers with costs above p* — like goods you find too expensive in real life.",
+     "t": "**What actually happens**: early trades are spread out (some sellers sell too cheap), but over time prices **converge** very close to the predicted equilibrium.",
      "m": []
     },
     {
-     "t": "It worked because the pit was **perfectly competitive**: same information, no externalities, same transaction costs ⟨= the cost of making a deal⟩. When those fail (information gaps, externalities, high transaction costs), markets can fail and regulation may help — if its benefits beat its costs.",
+     "t": "**Why**: competition: sellers learn they can ask more, buyers learn that very low bids fail. Nobody needs to know the equilibrium — the \"**invisible hand**\".",
+     "m": []
+    },
+    {
+     "t": "**What we learn**: competitive markets reach an efficient result without a planner; both sides earn surplus; people whose value is on the wrong side of p* don't trade. Imperfections (information gaps, externalities, transaction costs ⟨= the cost of making a deal⟩) can break this.",
      "m": []
     }
    ],
@@ -3887,7 +3902,7 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "1. **Early on**, many trades happened away from the predicted equilibrium price, because each trader only knew their own value (some sellers accepted low prices out of fear of not selling).\n2. **Over time** most trades happened very close to the predicted equilibrium price, even though nobody knew it. Competition pushed prices there: sellers learned they could ask more, buyers learned that very low bids were refused.\n3. **Both sides gained**: buyers paid less than their maximum willingness to pay (consumer surplus) and sellers received more than their minimum (producer surplus).\n4. **Not everyone traded**: buyers whose willingness to pay was below the equilibrium price, and sellers whose costs were above it, found no partner.\n5. The pit was a **perfectly competitive market** (same information, no externalities, same transaction costs), which is why it reached an efficient equilibrium without a government setting the price.",
+   "write": "1. **Early on**, many trades happened away from the predicted equilibrium price, because each trader only knew their own value (some sellers accepted low prices out of fear of not selling).\n2. **Over time** most trades happened very close to the predicted equilibrium price, even though nobody knew it. Competition pushed prices there: sellers learned they could ask more, buyers learned that very low bids were refused.\n3. **Both sides gained**: buyers paid less than their maximum willingness to pay (consumer surplus ⟨= what buyers would pay minus what they pay⟩) and sellers received more than their minimum (producer surplus ⟨= what sellers get minus their minimum⟩).\n4. **Not everyone traded**: buyers whose willingness to pay was below the equilibrium price, and sellers whose costs were above it, found no partner.\n5. The pit was a **perfectly competitive market** (same information, no externalities, same transaction costs), which is why it reached an efficient equilibrium without a government setting the price.",
    "freq": {
     "recent": 3,
     "old": 0,
@@ -5203,15 +5218,25 @@
    "goal": "Prediction with a known end vs an unknown end.",
    "steps": [
     {
-     "t": "**Known last round**: in the last round nobody can be punished → defect. Then the round before is like the last → defect. All the way back: **defect every round** (backward induction ⟨= solve from the last move back⟩).",
+     "t": "**How the game works**: Two players play a **prisoner's dilemma** several times (e.g. 4 or 7 rounds) with the same partner. Each round both choose Cooperate or Defect.",
      "m": []
     },
     {
-     "t": "**No known end** (could go on): cooperation can survive with \"I cooperate as long as you do\" strategies.",
+     "t": "**What theory predicts** (selfish, rational players): with a **known** last round, both defect in the last round (no future to protect); then the round before is like the last one… so they **defect in every round** (backward induction ⟨= solve from the last move back⟩).",
+     "m": [
+      "known end → (Defect, Defect) every round"
+     ]
+    },
+    {
+     "t": "**What actually happens**: people often **cooperate in the early rounds** and defect more as the end gets close.",
      "m": []
     },
     {
-     "t": "**Real data**: people cooperate early and drop near the end. Fixes: communication, punishment, reputation, unknown end.",
+     "t": "**Why**: people use **conditional strategies** (\"I cooperate if you do\"), care about fairness and reputation, and don't reason backward many steps.",
+     "m": []
+    },
+    {
+     "t": "**What we learn**: with **no known end**, cooperation **can** be an equilibrium (tit-for-tat). Communication, punishment and reputation raise cooperation.",
      "m": []
     }
    ],
@@ -5924,25 +5949,25 @@
    "goal": "Explain why entry goes up and down.",
    "steps": [
     {
-     "t": "**Prediction**: in the long run 6 drivers enter (zero profit).",
+     "t": "**How the game works**: Students are cab drivers. Each round you decide whether to **enter** the market. Your profit depends on how many others enter (more drivers → fewer customers each). You only know your own costs.",
+     "m": []
+    },
+    {
+     "t": "**What theory predicts** (selfish, rational players): drivers enter until profit is **zero**: the long-run number of drivers (here **6**).",
      "m": [
-      "entry until π = 0 → n* = 6"
+      "enter while π > 0 → n* = 6"
      ]
     },
     {
-     "t": "**Result**: the average number of entrants was close to 6 but **consistently above** it → too many firms → **losses on average**.",
+     "t": "**What actually happens**: the average number of entrants was close to 6 but **consistently above** → too many drivers → **losses** on average. Once in, most chose their hours (variable costs ⟨= cost that grows with output⟩) optimally.",
      "m": []
     },
     {
-     "t": "**But** once in, most drivers chose their hours (the variable cost ⟨= cost that grows with output⟩) **optimally**.",
+     "t": "**Why**: nobody knows how many others will enter, and people tend to be **over-optimistic** about their own chances.",
      "m": []
     },
     {
-     "t": "**Why over-entry**: you didn't know how many others would enter (costs depended on it), and people tend to be over-optimistic about their own chances.",
-     "m": []
-    },
-    {
-     "t": "**Over rounds**: losses push some to stay out, profits pull more in — entry swings **around** the long-run number.",
+     "t": "**What we learn**: free entry ⟨= firms can join the market freely⟩ pushes the market toward zero profit; losses lead to exit, profits to entry, so the number of firms swings **around** the long-run level.",
      "m": []
     }
    ],
@@ -5976,7 +6001,7 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "1. Theory predicts that drivers enter until profits are zero: **6 drivers** in the long run.\n2. In our game the average number of entrants was **close to 6 but consistently above it**, so there were too many firms and drivers made **losses on average**.\n3. Over-entry happened because each player only knew their own costs, not how many others would enter (and costs depended on that), and people tend to be over-optimistic.\n4. **Conditional on entering**, most players chose their hours (variable costs) **optimally** — the short-run decision was right, the entry decision was the hard part.\n5. This is free entry ⟨= firms can join the market freely⟩ and exit at work: losses push firms out, profits pull firms in, so entry moves **around** the long-run equilibrium ⟨= where nobody wants to change⟩.",
+   "write": "1. Theory predicts that drivers enter until profits are zero: **6 drivers** in the long run.\n2. In our game the average number of entrants was **close to 6 but consistently above it**, so there were too many firms and drivers made **losses on average**.\n3. Over-entry happened because each player only knew their own costs, not how many others would enter (and costs depended on that), and people tend to be over-optimistic.\n4. **Conditional on entering**, most players chose their hours (variable costs) **optimally** — the short-run decision was right, the entry decision was the hard part.\n5. This is free entry and exit at work: losses push firms out, profits pull firms in, so entry moves **around** the long-run equilibrium ⟨= where nobody wants to change⟩.",
    "freq": {
     "recent": 1,
     "old": 0,
@@ -6402,6 +6427,12 @@
      "cue": "proposer / receiver split 100 dkk",
      "to": "d-ultimatum",
      "stars": 2
+    },
+    {
+     "label": "Dictator game",
+     "cue": "One player splits, the other can't reject. (Not in the slides — in case it was played in class.)",
+     "to": "d-dictator",
+     "stars": 0
     },
     {
      "label": "Public goods game",
@@ -10221,6 +10252,12 @@
      "stars": 2
     },
     {
+     "label": "Dictator game",
+     "cue": "Theory (give 0) vs data (~20–30%); compared with the ultimatum game.",
+     "to": "d-dictator",
+     "stars": 0
+    },
+    {
      "label": "Repeated prisoner's dilemma",
      "cue": "Why theory says defect, and what people actually do.",
      "to": "g-repeated",
@@ -11453,23 +11490,23 @@
    "goal": "What the experiment shows about demand, and how groups differ.",
    "steps": [
     {
-     "t": "**Law of demand**: the curve slopes down — fewer people buy as the price rises (≈ 50 students at 20 kr, only 2 at 70 kr).",
+     "t": "**How the game works**: Each student said whether they would buy candy at each price (and whether they were hungry, and liked sweet or salty). Counting buyers at each price gives a **demand curve**.",
      "m": []
     },
     {
-     "t": "This was **aggregate demand**: the number of people willing to buy at each price (individual demand = how much one person buys).",
+     "t": "**What theory predicts** (selfish, rational players): demand **slopes down** (law of demand); groups with a higher willingness to pay ⟨= the most a buyer would pay⟩ have a higher curve.",
      "m": []
     },
     {
-     "t": "**Groups differ**: hungry students have a higher willingness to pay ⟨= the most a buyer would pay⟩ along the whole curve; sweet demand starts higher than salty but then becomes similar.",
+     "t": "**What actually happens**: about 50 students would buy at 20 kr, only 2 at 70 kr. Hungry students had a higher willingness to pay; sweet demand started higher than salty, then became similar.",
      "m": []
     },
     {
-     "t": "**Linear is an approximation**: drop the outliers at both ends and the data look quite linear — good enough for the course.",
+     "t": "**Why**: scarcity and diminishing marginal utility ⟨= extra happiness from one more unit⟩; **tastes and hunger** shift demand.",
      "m": []
     },
     {
-     "t": "**Why groups matter**: elasticity ⟨= % change in quantity when price changes 1%⟩ changes **along** a curve and **across** curves — different groups react differently to the same price or policy (→ regulation, price discrimination ⟨= charging different prices for the same good⟩).",
+     "t": "**What we learn**: linear demand is a good approximation; elasticity ⟨= % change in quantity when price changes 1%⟩ differs **across groups**, which matters for taxes and price discrimination ⟨= charging different prices for the same good⟩.",
      "m": []
     }
    ],
@@ -11944,6 +11981,67 @@
     "old": 0,
     "stars": 0
    }
+  },
+  "d-dictator": {
+   "type": "recipe",
+   "tag": "Explain in words",
+   "title": "Dictator game",
+   "short": "Dictator game",
+   "spot": [
+    "\"dictator game\"",
+    "one player splits money and the other **cannot** reject"
+   ],
+   "goal": "Theory vs data, why people give, and how it differs from the ultimatum game.",
+   "steps": [
+    {
+     "t": "**How the game works**: A **dictator** splits a pot (e.g. 100 dkk) between herself and a **receiver**. The receiver **cannot** do anything — the split just happens.",
+     "m": []
+    },
+    {
+     "t": "**What theory predicts** (selfish, rational players): a selfish dictator keeps **everything** and gives 0.",
+     "m": [
+      "NE: give 0"
+     ]
+    },
+    {
+     "t": "**What actually happens**: many dictators still **give something** — on average around 20–30%; many give 0, some give half.",
+     "m": []
+    },
+    {
+     "t": "**Why**: **altruism / fairness**, \"**warm glow**\" (feeling good about giving — like the warm-glow model of charity in Lecture 1), and **social image** (not wanting to look greedy, even to the experimenter).",
+     "m": []
+    },
+    {
+     "t": "**What we learn**: giving is **lower than offers in the ultimatum game** — so part of ultimatum offers is **strategic** (fear of rejection), and part is real kindness.",
+     "m": []
+    }
+   ],
+   "traps": [],
+   "examples": [
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "The game is made fully anonymous: not even the experimenter can see who gave what. What happens to giving?",
+     "lines": [],
+     "ans": "Giving **falls**: part of the giving was driven by **social image** (not wanting to look greedy). When nobody can see you, that motive disappears, so only pure altruism remains. The selfish prediction (give 0) is still not fully reached."
+    },
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "The dictator first **earns** the money in a quiz. What happens to giving?",
+     "lines": [],
+     "ans": "Giving **falls**: people feel **entitled** to money they earned. (If instead the **receiver** earned the money, dictators give more.) Theory is unchanged: give 0."
+    },
+    {
+     "src": "Possible exam twist (practice)",
+     "q": "The dictator can also **take** up to 50 dkk from the receiver's own money. What happens?",
+     "lines": [],
+     "ans": "Many people who gave a little before now give **0** or even **take**: the option to take changes what feels \"normal\". It shows giving depends on the **choice set**, not only on fixed altruism."
+    }
+   ],
+   "next": [],
+   "fig": null,
+   "figCaption": null,
+   "note": "Not in the lectures, Butera's notes or past exams — included in case it was played in class or comes up as a variation of the ultimatum game.",
+   "write": "1. In the dictator game one player (the dictator) decides how to split a sum of money, and the receiver cannot reject.\n2. **Theory** (selfish players): the dictator keeps everything and gives **0**.\n3. **Data**: many dictators give a positive amount, on average around **20–30%** of the pot, so the selfish prediction is **disconfirmed**.\n4. **Why**: people have **other-regarding preferences** — altruism, fairness and a \"warm glow\" from giving — and care about how they look to others.\n5. **Compared with the ultimatum game**, offers are **lower**, because there is no risk of rejection. This shows that part of the generosity in the ultimatum game is **strategic** (fear of rejection), while part is genuine altruism."
   }
  }
 }

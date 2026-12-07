@@ -3308,6 +3308,84 @@ add_ex("cc-giffen", "Possible exam twist (practice)", "Is every inferior good a 
 N["cc-effects"]["options"].append(dict(label="Giffen goods (demand slopes up)", cue="Price up → quantity up: inferior good with an income effect bigger than the substitution effect.", to="cc-giffen"))
 N["cc-words"]["options"].append(dict(label="Giffen goods", cue="Definition, why it happens, the 3 conditions, rice in China.", to="cc-giffen"))
 
+
+# ============================================================ CLASS GAMES: same 5-part explanation everywhere
+def five(rid, rules, theory, data, why, learn, extra=()):
+    N[rid]["steps"] = [dict(t="**How the game works**: " + rules[0], m=list(rules[1:])),
+                       dict(t="**What theory predicts** (selfish, rational players): " + theory[0], m=list(theory[1:])),
+                       dict(t="**What actually happens**: " + data[0], m=list(data[1:])),
+                       dict(t="**Why**: " + why[0], m=list(why[1:])),
+                       dict(t="**What we learn**: " + learn[0], m=list(learn[1:]))] + [dict(t=x, m=[]) for x in extra]
+
+five("d-ultimatum",
+ ("A **proposer** splits a pot (e.g. 100 dkk) and offers part of it to a **receiver**. The receiver **accepts** (both get the split) or **rejects** (both get 0).",),
+ ("the receiver accepts **any** offer above 0 (something beats nothing), so the proposer offers the **smallest possible amount** (1 dkk) and it is accepted.", "NE: offer 1, accept"),
+ ("offers are usually **40–50%** (the most common offer is 50), and **low offers are often rejected** (class data: average offer ≈ 36, about half of offers rejected, rejected offers ≈ 28 on average).",),
+ ("**social preferences** — receivers care about **fairness** (inequity aversion) and are willing to pay to **punish** an unfair proposer (reciprocity). Proposers expect this and offer more; some are also altruistic.",),
+ ("people are not purely selfish; models can add fairness to utility. The selfish prediction gets the **direction** right but not the numbers.",),
+ ["**Twists seen on exams**: a computer sometimes sends 0 (receivers punish less → lower offers) · the receiver can send a message (cheap talk, NE unchanged) · roles from an ability test (entitlement → lower offers accepted)."])
+
+five("d-public",
+ ("Groups of 4, each gets 10 dkk. Each player puts 0–10 in a **group pot**. Every 1 dkk in the pot pays **0.5 to every member** (so 1 dkk becomes 2 dkk for the group). Usually played several rounds.", "your payoff = 10 − c_you + 0.5·(c_1 + c_2 + c_3 + c_4)"),
+ ("each 1 dkk you put in costs you 1 and returns only 0.5 to you, so **contribute 0** in every round (free-ride). With a known last round this holds in every round.", "NE: c = 0 for everyone  ·  social optimum: c = 10 for everyone"),
+ ("people start around **half** their money and contributions **fall** over the rounds (class: the median group fell from ~47% to ~25%, the best group stayed ~85%, the worst fell to 0).",),
+ ("many are **conditional cooperators** — they give if others give. When they see free-riders, they cut back, so cooperation unravels.",),
+ ("individual incentives (free-riding) clash with what is best for the group. Fixes: punishment, communication, rewards, smaller groups, thresholds — each with a counterargument.",))
+
+five("d-pit",
+ ("Each student is a **buyer** (with a secret max willingness to pay) or a **seller** (with a secret minimum price). Everyone can make offers to buy and sell freely; a deal happens when a buyer and a seller agree on a price.",),
+ ("trades happen at the **competitive equilibrium** where demand = supply (here ≈ 0.98, 40 units).", "P_D(Q) = P_S(Q) → p* ≈ 0.98, Q* ≈ 40"),
+ ("early trades are spread out (some sellers sell too cheap), but over time prices **converge** very close to the predicted equilibrium.",),
+ ("competition: sellers learn they can ask more, buyers learn that very low bids fail. Nobody needs to know the equilibrium — the \"**invisible hand**\".",),
+ ("competitive markets reach an efficient result without a planner; both sides earn surplus; people whose value is on the wrong side of p* don't trade. Imperfections (information gaps, externalities, transaction costs) can break this.",))
+
+five("d-entry",
+ ("Students are cab drivers. Each round you decide whether to **enter** the market. Your profit depends on how many others enter (more drivers → fewer customers each). You only know your own costs.",),
+ ("drivers enter until profit is **zero**: the long-run number of drivers (here **6**).", "enter while π > 0 → n* = 6"),
+ ("the average number of entrants was close to 6 but **consistently above** → too many drivers → **losses** on average. Once in, most chose their hours (variable costs) optimally.",),
+ ("nobody knows how many others will enter, and people tend to be **over-optimistic** about their own chances.",),
+ ("free entry pushes the market toward zero profit; losses lead to exit, profits to entry, so the number of firms swings **around** the long-run level.",))
+
+five("g-repeated",
+ ("Two players play a **prisoner's dilemma** several times (e.g. 4 or 7 rounds) with the same partner. Each round both choose Cooperate or Defect.",),
+ ("with a **known** last round, both defect in the last round (no future to protect); then the round before is like the last one… so they **defect in every round** (backward induction).", "known end → (Defect, Defect) every round"),
+ ("people often **cooperate in the early rounds** and defect more as the end gets close.",),
+ ("people use **conditional strategies** (\"I cooperate if you do\"), care about fairness and reputation, and don't reason backward many steps.",),
+ ("with **no known end**, cooperation **can** be an equilibrium (tit-for-tat). Communication, punishment and reputation raise cooperation.",))
+
+five("d-demandexp",
+ ("Each student said whether they would buy candy at each price (and whether they were hungry, and liked sweet or salty). Counting buyers at each price gives a **demand curve**.",),
+ ("demand **slopes down** (law of demand); groups with a higher willingness to pay have a higher curve.",),
+ ("about 50 students would buy at 20 kr, only 2 at 70 kr. Hungry students had a higher willingness to pay; sweet demand started higher than salty, then became similar.",),
+ ("scarcity and diminishing marginal utility; **tastes and hunger** shift demand.",),
+ ("linear demand is a good approximation; elasticity differs **across groups**, which matters for taxes and price discrimination.",))
+
+# ---- the dictator game (own page)
+recipe("d-dictator", "Explain in words", "Dictator game", short="Dictator game", spot=["\"dictator game\"", "one player splits money and the other **cannot** reject"],
+ goal="Theory vs data, why people give, and how it differs from the ultimatum game.", steps=[])
+five("d-dictator",
+ ("A **dictator** splits a pot (e.g. 100 dkk) between herself and a **receiver**. The receiver **cannot** do anything — the split just happens.",),
+ ("a selfish dictator keeps **everything** and gives 0.", "NE: give 0"),
+ ("many dictators still **give something** — on average around 20–30%; many give 0, some give half.",),
+ ("**altruism / fairness**, \"**warm glow**\" (feeling good about giving — like the warm-glow model of charity in Lecture 1), and **social image** (not wanting to look greedy, even to the experimenter).",),
+ ("giving is **lower than offers in the ultimatum game** — so part of ultimatum offers is **strategic** (fear of rejection), and part is real kindness.",))
+N["d-dictator"]["note"] = "Not in the lectures, Butera's notes or past exams — included in case it was played in class or comes up as a variation of the ultimatum game."
+N["d-dictator"]["write"] = """1. In the dictator game one player (the dictator) decides how to split a sum of money, and the receiver cannot reject.
+2. **Theory** (selfish players): the dictator keeps everything and gives **0**.
+3. **Data**: many dictators give a positive amount, on average around **20–30%** of the pot, so the selfish prediction is **disconfirmed**.
+4. **Why**: people have **other-regarding preferences** — altruism, fairness and a \"warm glow\" from giving — and care about how they look to others.
+5. **Compared with the ultimatum game**, offers are **lower**, because there is no risk of rejection. This shows that part of the generosity in the ultimatum game is **strategic** (fear of rejection), while part is genuine altruism."""
+add_ex("d-dictator", "Possible exam twist (practice)", "The game is made fully anonymous: not even the experimenter can see who gave what. What happens to giving?",
+ [], "Giving **falls**: part of the giving was driven by **social image** (not wanting to look greedy). When nobody can see you, that motive disappears, so only pure altruism remains. The selfish prediction (give 0) is still not fully reached.")
+add_ex("d-dictator", "Possible exam twist (practice)", "The dictator first **earns** the money in a quiz. What happens to giving?",
+ [], "Giving **falls**: people feel **entitled** to money they earned. (If instead the **receiver** earned the money, dictators give more.) Theory is unchanged: give 0.")
+add_ex("d-dictator", "Possible exam twist (practice)", "The dictator can also **take** up to 50 dkk from the receiver's own money. What happens?",
+ [], "Many people who gave a little before now give **0** or even **take**: the option to take changes what feels \"normal\". It shows giving depends on the **choice set**, not only on fixed altruism.")
+N["disc-exp"]["options"].insert(2, dict(label="Dictator game", cue="One player splits, the other can't reject. (Not in the slides — in case it was played in class.)", to="d-dictator"))
+N["game-words"]["options"].insert(2, dict(label="Dictator game", cue="Theory (give 0) vs data (~20–30%); compared with the ultimatum game.", to="d-dictator"))
+for o in N["d-ultimatum"]["next"] if N["d-ultimatum"].get("next") else []: pass
+N["d-ultimatum"]["next"] = N["d-ultimatum"].get("next", []) + [dict(label="Dictator game (compare)", to="d-dictator")]
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {
@@ -3355,6 +3433,7 @@ N["risk"]["help"] = "⚠️ " + RISK_NOTE + "\n\n" + (N["risk"].get("help") or "
 for o in N["start"]["options"]:
     if o["to"] == "risk": o["note"] = "Will probably not be on the exam"
 
+N["d-dictator"].pop("freq", None)
 # ============================================================ GLOSSARY: explain each term the first time it is used on a page
 # Rendered as a small grey "(= …)" after the term. Marker syntax: ⟨= gloss⟩ (both renderers turn it into a span).
 GLOSS = [
