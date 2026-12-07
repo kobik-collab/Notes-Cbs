@@ -5346,6 +5346,12 @@
    "goal": "Supply = the MC ⟨= marginal cost⟩ curve, above min AVC ⟨= average variable cost⟩.",
    "steps": [
     {
+     "t": "**Why MC = supply**: a price taker ⟨= too small to change the price, takes it as given⟩ always produces where p = MC. So for any price, the MC curve tells you how much the firm makes — that is exactly what a supply curve is. (Below min AVC the firm shuts down, so supply is 0 there.) Market supply = all firms' MC curves added sideways.",
+     "m": [
+      "p = MC(q)  ⇔  q = q(p) = the supply curve   (for p ≥ min AVC)"
+     ]
+    },
+    {
      "t": "MC = derivative of TC.",
      "m": [
       "MC = dTC/dq"
@@ -10509,6 +10515,10 @@
     {
      "t": "**CS, PS, W, DWL**; W is largest in competition. Policy either **shifts a curve** or **drives a wedge**.",
      "m": []
+    },
+    {
+     "t": "**MC = supply (perfect competition)**: a price taker produces where p = MC, so its MC curve above min AVC **is** its supply curve; the market supply adds them up.",
+     "m": []
     }
    ],
    "traps": [],
@@ -12979,7 +12989,7 @@
    "goal": "Q and p under both market types, and how they compare.",
    "steps": [
     {
-     "t": "**Key idea**: same costs, different rule. The competitive **supply curve is the monopolist's MC ⟨= marginal cost⟩ curve** (each firm supplies where p = MC).",
+     "t": "**Key idea**: same costs, different rule. The competitive **supply curve is the monopolist's MC ⟨= marginal cost⟩ curve** (each firm supplies where p = MC). Why: each competitive firm produces where p = MC, so reading the MC curve at a price gives the quantity supplied.",
      "m": [
       "supply (competition)  =  MC (monopoly)"
      ]

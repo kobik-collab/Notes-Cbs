@@ -3675,6 +3675,13 @@ N["pc-srlr"]["write"] = """**From the short run to the long run.**
 **Answer:** Losses make 3 firms leave; the price rises from 10 to 12 and each remaining firm produces at min AC."""
 N["pc"]["options"].insert(2, dict(label="Short run → long run (the whole story)", cue="A short-run price is given, then \"what happens in the long run?\": profit sign → entry/exit → p = min AC → new number of firms.", to="pc-srlr"))
 
+
+# ---- WHY the MC curve is the supply curve
+WHYMC = "**Why MC = supply**: a price taker always produces where p = MC. So for any price, the MC curve tells you how much the firm makes — that is exactly what a supply curve is. (Below min AVC the firm shuts down, so supply is 0 there.) Market supply = all firms' MC curves added sideways."
+N["pc-supply"]["steps"].insert(0, dict(t=WHYMC, m=["p = MC(q)  ⇔  q = q(p) = the supply curve   (for p ≥ min AVC)"]))
+N["def-l69"]["steps"].append(dict(t="**MC = supply (perfect competition)**: a price taker produces where p = MC, so its MC curve above min AVC **is** its supply curve; the market supply adds them up.", m=[]))
+N["mono-vs-comp"]["steps"][0]["t"] += " Why: each competitive firm produces where p = MC, so reading the MC curve at a price gives the quantity supplied."
+
 # ============================================================ FREQUENCY: how often the type appeared in past exams
 # (recent = the 15 papers 2016/17–2025/26, old = 2011–2013). Counted from the full exam catalogue.
 FREQ = {
