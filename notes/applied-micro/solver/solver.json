@@ -10,7 +10,7 @@
    "options": [
     {
      "label": "Consumer choice",
-     "cue": "A person splits a budget between two goods to be as happy as possible. You see a utility ⟨= how happy a choice makes you⟩ function U(x, y), a budget M and prices p_x, p_y.",
+     "cue": "A person splits a budget between two goods to be as happy as possible. You see a utility ⟨= how happy a choice makes you⟩ function U(x, y), a budget M and prices p_x ⟨= price of good x⟩, p_y ⟨= price of good y⟩.",
      "to": "cc",
      "stars": 5
     },
@@ -41,7 +41,7 @@
     },
     {
      "label": "Externalities",
-     "cue": "Buying or producing hurts or helps people outside the deal. You see MC_E or MB_E, pollution, smoke, vaccines, \"socially optimal ⟨= the amount that is best for society as a whole⟩\", permits.",
+     "cue": "Buying or producing hurts or helps people outside the deal. You see MC_E ⟨= marginal external cost — the extra harm to OTHER people from one more unit⟩ or MB_E ⟨= marginal external benefit — the extra benefit to OTHER people from one more unit⟩, pollution, smoke, vaccines, \"socially optimal ⟨= the amount that is best for society as a whole⟩\", permits.",
      "to": "ext",
      "stars": 2
     },
@@ -126,7 +126,7 @@
    "short": "Cobb-Douglas shortcut",
    "spot": [
     "U has x and y **multiplied**, each with a power: U = x^{a}·y^{b}",
-    "You get a budget M (or I) and prices p_x, p_y",
+    "You get a budget M (or I) and prices p_x ⟨= price of good x⟩, p_y ⟨= price of good y⟩",
     "The question **only** asks for the optimal bundle — it does **not** say \"show all steps\", \"derive the MRS\" or \"use the substitution method\""
    ],
    "goal": "How much x and y the person buys (x*, y*).",
@@ -432,7 +432,7 @@
    ],
    "fig": "l4-preference-types.png",
    "figCaption": "Substitutes = straight indifference curves → you end up in a corner.",
-   "write": "**Find Jacob's optimal bundle.**\n\n1. U = x + 3y is perfect substitutes ⟨= goods you swap at a fixed rate⟩, so compare bang per buck (MU / price) for each good.\n2. Good x: MU_x / p_x = 1 / 4 = 0.25.\n3. Good y: MU_y / p_y = 3 / 2 = 1.5. So y gives more utility ⟨= how happy a choice makes you⟩ per krone.\n4. He spends all his money on y: y* = M / p_y = 80 / 2 = 40, and x* = 0.\n\n**Answer:** x* = 0, y* = 40. This is a corner solution: he buys only y.",
+   "write": "**Find Jacob's optimal bundle.**\n\n1. U = x + 3y is perfect substitutes ⟨= goods you swap at a fixed rate⟩, so compare bang per buck (MU / price) for each good.\n2. Good x: MU_x ⟨= marginal utility of x — extra happiness from one more x⟩ / p_x = 1 / 4 = 0.25.\n3. Good y: MU_y ⟨= marginal utility of y⟩ / p_y = 3 / 2 = 1.5. So y gives more utility ⟨= how happy a choice makes you⟩ per krone.\n4. He spends all his money on y: y* = M / p_y = 80 / 2 = 40, and x* = 0.\n\n**Answer:** x* = 0, y* = 40. This is a corner solution: he buys only y.",
    "freq": {
     "recent": 5,
     "old": 0,
@@ -539,7 +539,7 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Does junk food (x) fall and healthy food (y) rise when p_x goes from 1 to 1.5?**\n\n1. U = min{x, 4y} is perfect complements ⟨= goods you only use together⟩, so he always buys where the two parts are equal: x = 4y.\n2. Before: put x = 4y into the budget: p_x·(4y) + p_y·y = M → 4y + y = 100, so y = 20 and x = 80.\n3. After: 1.5·(4y) + y = 100 → 7y = 100, so y ≈ 14.29 and x ≈ 57.14.\n4. Compare: x falls from 80 to 57.14, and y also falls from 20 to 14.29.\n\n**Answer:** Junk food falls, but healthy food **also** falls. The goods are complements, so a higher price of x makes him buy less of both — the policy fails on healthy food.",
+   "write": "**Does junk food (x) fall and healthy food (y) rise when p_x ⟨= price of good x⟩ goes from 1 to 1.5?**\n\n1. U = min{x, 4y} is perfect complements ⟨= goods you only use together⟩, so he always buys where the two parts are equal: x = 4y.\n2. Before: put x = 4y into the budget: p_x·(4y) + p_y·y = M → 4y + y = 100, so y = 20 and x = 80.\n3. After: 1.5·(4y) + y = 100 → 7y = 100, so y ≈ 14.29 and x ≈ 57.14.\n4. Compare: x falls from 80 to 57.14, and y also falls from 20 to 14.29.\n\n**Answer:** Junk food falls, but healthy food **also** falls. The goods are complements, so a higher price of x makes him buy less of both — the policy fails on healthy food.",
    "freq": {
     "recent": 4,
     "old": 1,
@@ -555,7 +555,7 @@
     "\"Calculate the marginal utility ⟨= extra happiness from one more unit⟩\"",
     "\"derive the MRS ⟨= marginal rate of substitution — how much y you'd give for one more x⟩ showing all steps\""
    ],
-   "goal": "MU_x, MU_y (formulas) and MRS = MU_x / MU_y.",
+   "goal": "MU_x ⟨= marginal utility of x — extra happiness from one more x⟩, MU_y (formulas) and MRS = MU_x / MU_y.",
    "steps": [
     {
      "t": "MU_x: take the derivative of U with respect to x. Treat y like a number.",
@@ -701,7 +701,7 @@
    "spot": [
     "They give you a bundle (x = …, y = …) and ask if it's affordable / optimal"
    ],
-   "goal": "Two checks: (1) does it cost exactly the budget? (2) does MRS = p_x / p_y?",
+   "goal": "Two checks: (1) does it cost exactly the budget? (2) does MRS = p_x ⟨= price of good x⟩ / p_y ⟨= price of good y⟩?",
    "steps": [
     {
      "t": "Cost of the bundle = p_x·x + p_y·y. Compare with M.",
@@ -862,7 +862,7 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the smallest whole-number p_y that makes Jacob buy only x.**\n\n1. He buys only x when x has the bigger bang per buck: a / p_x > b / p_y.\n2. Put in the numbers: 1/4 > 3/p_y.\n3. Solve for p_y: p_y > 12.\n4. At p_y = 12 it is a tie (1/4 = 3/12), so he is indifferent. We need one step past the tie.\n\n**Answer:** p_y = 13 is the smallest whole-number price that makes him buy only x.",
+   "write": "**Find the smallest whole-number p_y ⟨= price of good y⟩ that makes Jacob buy only x.**\n\n1. He buys only x when x has the bigger bang per buck: a / p_x ⟨= price of good x⟩ > b / p_y.\n2. Put in the numbers: 1/4 > 3/p_y.\n3. Solve for p_y: p_y > 12.\n4. At p_y = 12 it is a tie (1/4 = 3/12), so he is indifferent. We need one step past the tie.\n\n**Answer:** p_y = 13 is the smallest whole-number price that makes him buy only x.",
    "freq": {
     "recent": 2,
     "old": 0,
@@ -1059,7 +1059,7 @@
      ]
     },
     {
-     "t": "Shut down ⟨= stop producing⟩ only if **p < min AVC** ⟨= average variable cost⟩. Losing money is OK in the short run if price covers AVC (you lose less than FC).",
+     "t": "Shut down ⟨= stop producing⟩ only if **p < min AVC** ⟨= average variable cost⟩. Losing money is OK in the short run if price covers AVC (you lose less than FC ⟨= fixed cost⟩).",
      "m": [
       "shut down if p < min AVC",
       "min AVC: dAVC/dq = 0"
@@ -1737,7 +1737,7 @@
      ]
     },
     {
-     "t": "**PS** = area above MC ⟨= marginal cost⟩, below P*. With flat MC it's a rectangle (= profit if no FC).",
+     "t": "**PS** = area above MC ⟨= marginal cost⟩, below P*. With flat MC it's a rectangle (= profit if no FC ⟨= fixed cost⟩).",
      "m": [
       "PS = (P* − MC) · Q*"
      ]
@@ -1998,13 +1998,13 @@
    "goal": "The per-unit subsidy ⟨= the government pays per unit⟩ s, its cost, and the welfare ⟨= total surplus, CS + PS⟩ effect.",
    "steps": [
     {
-     "t": "Find the competitive Q_c (demand = MC).",
+     "t": "Find the competitive Q_c (demand = MC ⟨= marginal cost⟩).",
      "m": [
       "P(Q_c) = MC → Q_c"
      ]
     },
     {
-     "t": "With a subsidy the firm gets p + s per unit, so it sets **MR ⟨= marginal revenue⟩ + s = MC** ⟨= marginal cost⟩. Put in Q_c, solve for s.",
+     "t": "With a subsidy the firm gets p + s per unit, so it sets **MR ⟨= marginal revenue⟩ + s = MC**. Put in Q_c, solve for s.",
      "m": [
       "MR(Q_c) + s = MC",
       "s = MC − MR(Q_c) = c − (a − 2b·Q_c)"
@@ -2062,7 +2062,7 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the per-unit subsidy that makes Starfly produce the competitive Q, its cost and the welfare effect.**\n\n1. Competitive Q, where demand = MC: 100 − Q = 10 → Q_c = 90.\n2. With a subsidy the firm sets MR + s = MC. At Q_c: (100 − 2·90) + s = 10 → s = 90.\n3. Cost to the government = s·Q_c = 90·90 = 8100. Consumers pay 100 − 90 = 10.\n4. Welfare with subsidy: CS = ½·90·90 = 4050, PS = (10 + 90 − 10)·90 = 8100, minus the cost 8100 → W = 4050.\n5. Welfare without subsidy: CS + PS = 1012.5 + 2025 = 3037.5.\n\n**Answer:** s = 90 and it costs 8100. Welfare rises by 1012.5 (the old DWL), so yes, if the goal is total welfare.",
+   "write": "**Find the per-unit subsidy that makes Starfly produce the competitive Q, its cost and the welfare effect.**\n\n1. Competitive Q, where demand = MC: 100 − Q = 10 → Q_c = 90.\n2. With a subsidy the firm sets MR + s = MC. At Q_c: (100 − 2·90) + s = 10 → s = 90.\n3. Cost to the government = s·Q_c = 90·90 = 8100. Consumers pay 100 − 90 = 10.\n4. Welfare with subsidy: CS = ½·90·90 = 4050, PS = (10 + 90 − 10)·90 = 8100, minus the cost 8100 → W = 4050.\n5. Welfare without subsidy: CS + PS = 1012.5 + 2025 = 3037.5.\n\n**Answer:** s = 90 and it costs 8100. Welfare rises by 1012.5 (the old DWL ⟨= deadweight loss⟩), so yes, if the goal is total welfare.",
    "freq": {
     "recent": 1,
     "old": 0,
@@ -2367,7 +2367,7 @@
    "spot": [
     "\"tax τ = …\" / \"t = …\" on consumers or producers"
    ],
-   "goal": "New Q, price buyers pay (p_b), price sellers keep (p_s).",
+   "goal": "New Q, price buyers pay (p_b ⟨= price buyers pay⟩), price sellers keep (p_s ⟨= price sellers keep⟩).",
    "steps": [
     {
      "t": "The trick: **p_b = p_s + t**. Who is taxed doesn't matter for the answer.",
@@ -2512,7 +2512,7 @@
    "goal": "New Q, price consumers pay, price producers pocket, cost to government.",
    "steps": [
     {
-     "t": "The trick: **p_s = p_b + s** (sellers get more than buyers pay).",
+     "t": "The trick: **p_s = p_b ⟨= price buyers pay⟩ + s** (sellers get more than buyers pay).",
      "m": [
       "p_s = p_b + s"
      ]
@@ -2633,7 +2633,7 @@
     }
    ],
    "traps": [
-    "After the tax, use the price **buyers pay** (p_b) for CS.",
+    "After the tax, use the price **buyers pay** (p_b ⟨= price buyers pay⟩) for CS.",
     "More elastic demand → Q falls more → **bigger** DWL.",
     "Flat (horizontal) long-run supply → PS = 0 and consumers pay the whole tax."
    ],
@@ -2780,7 +2780,7 @@
    "next": [],
    "fig": "l3-tax-incidence-ped.png",
    "figCaption": null,
-   "write": "Under perfect competition it **does not matter who is legally taxed**. A tax of 100 on consumers (country A) or on producers (country B) gives the **same** price paid by buyers, the same price kept by sellers and the same quantity — the tax just drives a wedge ⟨= gap between the buyer's and the seller's price⟩ between the two prices (p_b = p_s + 100).\n\nThis relies on the assumptions: many price-taking buyers and sellers, an identical product ⟨= every firm's good is the same⟩, **full information** (everyone sees the full price including the tax), **no transaction costs**, and that the government can collect the tax from either side at no cost.\n\nSo consumers in A and B pay the **same share**. Who pays more depends only on the elasticities: the **more inelastic** side pays the larger share.",
+   "write": "Under perfect competition it **does not matter who is legally taxed**. A tax of 100 on consumers (country A) or on producers (country B) gives the **same** price paid by buyers, the same price kept by sellers and the same quantity — the tax just drives a wedge ⟨= gap between the buyer's and the seller's price⟩ between the two prices (p_b = p_s ⟨= price sellers keep⟩ + 100).\n\nThis relies on the assumptions: many price-taking buyers and sellers, an identical product ⟨= every firm's good is the same⟩, **full information** (everyone sees the full price including the tax), **no transaction costs**, and that the government can collect the tax from either side at no cost.\n\nSo consumers in A and B pay the **same share**. Who pays more depends only on the elasticities: the **more inelastic** side pays the larger share.",
    "freq": {
     "recent": 1,
     "old": 0,
@@ -2922,7 +2922,7 @@
    "short": "Positive externality",
    "spot": [
     "MB_E = … (benefit to others per unit)",
-    "\"if citizens internalized\", \"optimal subsidy ⟨= the government pays per unit⟩\""
+    "\"if citizens internalized ⟨= take it into account in their own decision⟩\", \"optimal subsidy ⟨= the government pays per unit⟩\""
    ],
    "goal": "Social optimum ⟨= the amount that is best for society as a whole⟩ Q, and whether a given subsidy was too high/low.",
    "steps": [
@@ -4020,11 +4020,11 @@
      "m": []
     },
     {
-     "t": "Ask: who decides? A consumer (maximise U), a price-taking firm (p = MC), a monopolist (MR = MC), players (best responses).",
+     "t": "Ask: who decides? A consumer (maximise U), a price-taking firm (p = MC ⟨= marginal cost⟩), a monopolist (MR = MC), players (best responses).",
      "m": []
     },
     {
-     "t": "No supply curve but TC given? MC ⟨= marginal cost⟩ from TC **is** the supply (competition) or the cost side (monopoly).",
+     "t": "No supply curve but TC given? MC from TC **is** the supply (competition) or the cost side (monopoly).",
      "m": []
     },
     {
@@ -4068,7 +4068,7 @@
     "\"derive the demand curve\"",
     "\"price elasticity ⟨= % change in quantity when price changes 1%⟩ of demand\" for a Cobb-Douglas ⟨= U = x^a·y^b type utility⟩ person"
    ],
-   "goal": "x* written with M (or p_x) still in it.",
+   "goal": "x* written with M (or p_x ⟨= price of good x⟩) still in it.",
    "steps": [
     {
      "t": "Use the Cobb-Douglas shortcut but **keep the letter** you don't know.",
@@ -4149,12 +4149,12 @@
    "short": "Prices for a target bundle",
    "spot": [
     "\"wants him to consume exactly x = …, y = …\"",
-    "\"find p_x and p_y\""
+    "\"find p_x ⟨= price of good x⟩ and p_y\""
    ],
    "goal": "Two prices.",
    "steps": [
     {
-     "t": "Optimum needs MRS = p_x / p_y. Compute MRS at the target bundle.",
+     "t": "Optimum needs MRS = p_x / p_y ⟨= price of good y⟩. Compute MRS at the target bundle.",
      "m": [
       "MRS(x_target, y_target) = p_x / p_y"
      ]
@@ -4479,7 +4479,7 @@
    "goal": "Consumer share and producer share in %.",
    "steps": [
     {
-     "t": "Find the price **without** tax (P*) and the price buyers pay **with** tax (p_b).",
+     "t": "Find the price **without** tax (P*) and the price buyers pay **with** tax (p_b ⟨= price buyers pay⟩).",
      "m": [
       "Q_D(P*) = Q_S(P*) → P* ;  tax → p_b"
      ]
@@ -4563,7 +4563,7 @@
    "goal": "Compare revenue and CS ⟨= consumer surplus⟩ loss.",
    "steps": [
     {
-     "t": "Do the tax in each market (p_b = p_s + t).",
+     "t": "Do the tax in each market (p_b = p_s ⟨= price sellers keep⟩ + t).",
      "m": [
       "P_D(Q) − t = P_S(Q) in each market"
      ]
@@ -4935,10 +4935,10 @@
    "spot": [
     "\"markup ⟨= how far price is above marginal cost⟩\", \"market power ⟨= able to set a price above marginal cost⟩\", \"Lerner\""
    ],
-   "goal": "L = (P − MC)/P, and what it says.",
+   "goal": "L = (P − MC ⟨= marginal cost⟩)/P, and what it says.",
    "steps": [
     {
-     "t": "Solve the monopoly (MR = MC) → P, MC ⟨= marginal cost⟩ at that Q.",
+     "t": "Solve the monopoly (MR = MC) → P, MC at that Q.",
      "m": [
       "MR(Q) = MC(Q) → Q*, P*, MC(Q*)",
       "linear demand, MC = c + d·Q:  Q* = (a − c)/(2b + d) ,  P* = a − b·Q*"
@@ -5066,7 +5066,7 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the supply curve and the long-run equilibrium ⟨= where nobody wants to change⟩.**\n\n1. MC is the derivative of TC: MC = 3Q² − 8Q + 5.\n2. AVC = VC/Q = Q² − 4Q + 5 (no FC ⟨= fixed cost⟩, so AVC = AC).\n3. Min AVC: 2Q − 4 = 0, so Q = 2 and min AVC = 1.\n4. Supply: p = MC = 3q² − 8q + 5 for p ≥ 1, and q = 0 below p = 1.\n5. Long run: p = min AC = 1, each firm makes q = 2.\n6. Market quantity: Q = 15 − 1 = 14, so n = 14/2 = 7.\n\n**Answer:** Supply = MC above p = 1. Long run: p = 1, q = 2, 7 firms.",
+   "write": "**Find the supply curve and the long-run equilibrium ⟨= where nobody wants to change⟩.**\n\n1. MC is the derivative of TC: MC = 3Q² − 8Q + 5.\n2. AVC = VC ⟨= variable cost⟩/Q = Q² − 4Q + 5 (no FC ⟨= fixed cost⟩, so AVC = AC ⟨= average cost⟩).\n3. Min AVC: 2Q − 4 = 0, so Q = 2 and min AVC = 1.\n4. Supply: p = MC = 3q² − 8q + 5 for p ≥ 1, and q = 0 below p = 1.\n5. Long run: p = min AC = 1, each firm makes q = 2.\n6. Market quantity: Q = 15 − 1 = 14, so n = 14/2 = 7.\n\n**Answer:** Supply = MC above p = 1. Long run: p = 1, q = 2, 7 firms.",
    "freq": {
     "recent": 1,
     "old": 0,
@@ -5085,7 +5085,7 @@
    "goal": "Depends on the question — pick the line below.",
    "steps": [
     {
-     "t": "**MP**: derivative of Q w.r.t. L (MP_L) or K (MP_K).",
+     "t": "**MP**: derivative of Q w.r.t. L (MP_L ⟨= marginal product of labour — extra output from one more worker⟩) or K (MP_K ⟨= marginal product of capital⟩).",
      "m": [
       "MP_L = ∂Q/∂L ,  MP_K = ∂Q/∂K"
      ],
@@ -6083,7 +6083,7 @@
    "options": [
     {
      "label": "Find MU or MRS",
-     "cue": "\"Calculate MU_x, MU_y and derive the MRS\" · \"how many bananas would she give up\"",
+     "cue": "\"Calculate MU_x ⟨= marginal utility of x — extra happiness from one more x⟩, MU_y ⟨= marginal utility of y⟩ and derive the MRS\" · \"how many bananas would she give up\"",
      "to": "cc-mu",
      "stars": 3
     },
@@ -6095,7 +6095,7 @@
     },
     {
      "label": "Budget line",
-     "cue": "End points, slope (MRT), and what a price or income change does to it.",
+     "cue": "End points, slope (MRT ⟨= the rate the market lets you swap goods (price ratio)⟩), and what a price or income change does to it.",
      "to": "cc-budget",
      "stars": 2
     },
@@ -6389,7 +6389,7 @@
     },
     {
      "label": "A percentage (ad valorem) tax",
-     "cue": "A tax as a % of the price (VAT): p_s = (1 − α)·p_b.",
+     "cue": "A tax as a % of the price (VAT): p_s = (1 − α)·p_b ⟨= price buyers pay⟩.",
      "to": "sd-advalorem",
      "stars": 0
     }
@@ -6731,7 +6731,7 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Split the effect of p_x rising from 1 to 2 into substitution and income effects.**\n\n1. Old optimum (p_x = 1): x_old = 0.5·100 / 1 = 50, y_old = 50, U_old = √(50·50) = 50.\n2. New optimum (p_x = 2): x_new = 0.5·100 / 2 = 25.\n3. Compensated point (new prices, old utility): MRS = y/x = p_x'/p_y = 2, so y = 2x.\n4. Put it into U = U_old: √(x·2x) = 50 → x·√2 = 50 → x_comp ≈ 35.36.\n5. Substitution effect = x_comp − x_old = 35.36 − 50 = −14.64.\n6. Income effect = x_new − x_comp = 25 − 35.36 = −10.36.\n7. Check: total = −14.64 + (−10.36) = −25 = 25 − 50 ✓\n\n**Answer:** SE = −14.64, IE = −10.36, total = −25. Both effects are negative (same sign), so x is a normal good ⟨= you buy more when richer⟩.",
+   "write": "**Split the effect of p_x ⟨= price of good x⟩ rising from 1 to 2 into substitution and income effects.**\n\n1. Old optimum (p_x = 1): x_old = 0.5·100 / 1 = 50, y_old = 50, U_old = √(50·50) = 50.\n2. New optimum (p_x = 2): x_new = 0.5·100 / 2 = 25.\n3. Compensated point (new prices, old utility): MRS = y/x = p_x'/p_y = 2, so y = 2x.\n4. Put it into U = U_old: √(x·2x) = 50 → x·√2 = 50 → x_comp ≈ 35.36.\n5. Substitution effect = x_comp − x_old = 35.36 − 50 = −14.64.\n6. Income effect = x_new − x_comp = 25 − 35.36 = −10.36.\n7. Check: total = −14.64 + (−10.36) = −25 = 25 − 50 ✓\n\n**Answer:** SE = −14.64, IE = −10.36, total = −25. Both effects are negative (same sign), so x is a normal good ⟨= you buy more when richer⟩.",
    "freq": {
     "recent": 0,
     "old": 0,
@@ -6930,7 +6930,7 @@
      ]
     },
     {
-     "t": "**Lagrangian**: add the budget to U with a λ.",
+     "t": "**Lagrangian**: add the budget to U with a λ ⟨= extra utility from one more krone of budget⟩.",
      "m": [
       "𝓛 = U(x, y) + λ·(M − p_x·x − p_y·y)"
      ]
@@ -6944,7 +6944,7 @@
      ]
     },
     {
-     "t": "Divide the first two → MRS = p_x/p_y. Put into the budget → x*, y*.",
+     "t": "Divide the first two → MRS = p_x ⟨= price of good x⟩/p_y ⟨= price of good y⟩. Put into the budget → x*, y*.",
      "m": [
       "MU_x / MU_y = p_x / p_y"
      ],
@@ -6956,7 +6956,7 @@
      ]
     },
     {
-     "t": "λ = MU_x / p_x = **marginal utility ⟨= extra happiness from one more unit⟩ of one more euro** of income.",
+     "t": "λ = MU_x ⟨= marginal utility of x — extra happiness from one more x⟩ / p_x = **marginal utility ⟨= extra happiness from one more unit⟩ of one more euro** of income.",
      "m": [
       "λ = MU_x / p_x"
      ]
@@ -7112,7 +7112,7 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the cheapest bundle that gives Ū = 20, and its cost.**\n\n1. Tangency: MRS = y/x = p_x/p_y = 4, so y = 4x.\n2. Use the utility level as the constraint: √(x·4x) = 20 → 2x = 20 → x = 10, y = 40.\n3. Cost of this bundle: E = p_x·x + p_y·y = 4·10 + 1·40 = 80.\n\n**Answer:** x = 10, y = 40. The minimum spending needed to reach U = 20 is E = 80.",
+   "write": "**Find the cheapest bundle that gives Ū = 20, and its cost.**\n\n1. Tangency: MRS = y/x = p_x ⟨= price of good x⟩/p_y = 4, so y = 4x.\n2. Use the utility level as the constraint: √(x·4x) = 20 → 2x = 20 → x = 10, y = 40.\n3. Cost of this bundle: E = p_x·x + p_y·y = 4·10 + 1·40 = 80.\n\n**Answer:** x = 10, y = 40. The minimum spending needed to reach U = 20 is E = 80.",
    "freq": {
     "recent": 0,
     "old": 0,
@@ -7305,7 +7305,7 @@
    "goal": "Whether revenue rises with price, and the revenue-maximising point.",
    "steps": [
     {
-     "t": "Compute ε at the current point.",
+     "t": "Compute ε ⟨= elasticity⟩ at the current point.",
      "m": [
       "ε = (ΔQ/ΔP)·P/Q"
      ]
@@ -7449,7 +7449,7 @@
     "\"diminishing marginal returns ⟨= each extra worker adds less⟩\"",
     "K is fixed in the short run"
    ],
-   "goal": "MP_L and whether it falls as L rises.",
+   "goal": "MP_L ⟨= marginal product of labour — extra output from one more worker⟩ and whether it falls as L rises.",
    "steps": [
     {
      "t": "Put the fixed K into Q.",
@@ -7561,7 +7561,7 @@
    "next": [],
    "fig": "l7-lr-supply.png",
    "figCaption": null,
-   "write": "**Find the demand elasticity one soybean farm faces. Why is it a price taker ⟨= too small to change the price, takes it as given⟩?**\n\n1. Formula: ε_A = n·ε − (n − 1)·η.\n2. Put in n = 78, ε = −1.1, η = 3.1.\n3. ε_A = 78·(−1.1) − 77·3.1 = −85.8 − 238.7 ≈ −324.5.\n4. This is very large in size, so the farm's demand curve is almost flat.\n5. If the farm raises its price even a little, it loses almost all its buyers.\n\n**Answer:** ε_A ≈ −324.5. One farm faces an almost flat demand, so it is a price taker.",
+   "write": "**Find the demand elasticity one soybean farm faces. Why is it a price taker ⟨= too small to change the price, takes it as given⟩?**\n\n1. Formula: ε_A = n·ε ⟨= elasticity⟩ − (n − 1)·η.\n2. Put in n = 78, ε = −1.1, η = 3.1.\n3. ε_A = 78·(−1.1) − 77·3.1 = −85.8 − 238.7 ≈ −324.5.\n4. This is very large in size, so the farm's demand curve is almost flat.\n5. If the farm raises its price even a little, it loses almost all its buyers.\n\n**Answer:** ε_A ≈ −324.5. One farm faces an almost flat demand, so it is a price taker.",
    "freq": {
     "recent": 0,
     "old": 0,
@@ -7893,7 +7893,7 @@
      "m": []
     },
     {
-     "t": "Profit with blocks = sum of (price − MC) over units, vs. the best single price.",
+     "t": "Profit with blocks = sum of (price − MC ⟨= marginal cost⟩) over units, vs. the best single price.",
      "m": [
       "π = Σ (p_k − MC)"
      ]
@@ -8243,7 +8243,7 @@
    "options": [
     {
      "label": "Lagrangian / substitution method",
-     "cue": "Solve the optimum step by step and interpret λ.",
+     "cue": "Solve the optimum step by step and interpret λ ⟨= extra utility from one more krone of budget⟩.",
      "to": "cc-lagrange",
      "stars": 0
     },
@@ -8779,7 +8779,7 @@
     "\"the price rises from 10 to 14 and quantity falls from 80 to 72\"",
     "\"by how many % does Q change if p rises 1%?\""
    ],
-   "goal": "ε from the two points, and what it means.",
+   "goal": "ε ⟨= elasticity⟩ from the two points, and what it means.",
    "steps": [
     {
      "t": "% change in Q, using the **starting** values.",
@@ -9298,7 +9298,7 @@
    "title": "Profit, loss and shutdown from a graph",
    "short": "Read the cost graph",
    "spot": [
-    "a graph with p, MC ⟨= marginal cost⟩, AC (ATC) and AVC ⟨= average variable cost⟩ and numbers on it"
+    "a graph with p, MC ⟨= marginal cost⟩, AC (ATC ⟨= average total cost⟩) and AVC ⟨= average variable cost⟩ and numbers on it"
    ],
    "goal": "Profit/loss, fixed cost ⟨= cost that doesn't change with output⟩, produce or shut down ⟨= stop producing⟩.",
    "steps": [
@@ -9496,7 +9496,7 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Demand rises to p = 250 − Q. Find the short-run and long-run outcome.**\n\n1. Short run, 28 firms: p = MC gives q = (p − 50)/4, so Q_S = 28·q = 7p − 350.\n2. New short-run equilibrium: 250 − p = 7p − 350, so p_SR = 75 and Q = 175.\n3. Each firm makes q = 6.25 with AC = 70.5, so π ≈ 28 > 0.\n4. Profit > 0, so new firms enter.\n5. Long run: price goes back to min AC = 70. Q = 250 − 70 = 180.\n6. New number of firms: n = 180/5 = 36.\n\n**Answer:** Short run: p = 75 with profits. Long run: p = 70 and 36 firms.",
+   "write": "**Demand rises to p = 250 − Q. Find the short-run and long-run outcome.**\n\n1. Short run, 28 firms: p = MC gives q = (p − 50)/4, so Q_S = 28·q = 7p − 350.\n2. New short-run equilibrium: 250 − p = 7p − 350, so p_SR = 75 and Q = 175.\n3. Each firm makes q = 6.25 with AC = 70.5, so π ⟨= profit⟩ ≈ 28 > 0.\n4. Profit > 0, so new firms enter.\n5. Long run: price goes back to min AC = 70. Q = 250 − 70 = 180.\n6. New number of firms: n = 180/5 = 36.\n\n**Answer:** Short run: p = 75 with profits. Long run: p = 70 and 36 firms.",
    "freq": {
     "recent": 0,
     "old": 0,
@@ -9540,7 +9540,7 @@
      ]
     },
     {
-     "t": "|ε| < 1 → MR < 0 → a monopolist never produces there. ε → −∞ → p = MC (competition).",
+     "t": "|ε| < 1 → MR < 0 → a monopolist never produces there. ε ⟨= elasticity⟩ → −∞ → p = MC (competition).",
      "m": []
     }
    ],
@@ -9585,10 +9585,10 @@
     "\"10 students who'd pay $10 and 20 seniors who'd pay $5\"",
     "no demand curve, just groups and WTPs"
    ],
-   "goal": "Profit (and CS) with each single price and with group prices.",
+   "goal": "Profit (and CS ⟨= consumer surplus⟩) with each single price and with group prices.",
    "steps": [
     {
-     "t": "Try each group's WTP ⟨= willingness to pay⟩ as **the** single price. Who buys? Profit = (p − MC)·buyers.",
+     "t": "Try each group's WTP ⟨= willingness to pay⟩ as **the** single price. Who buys? Profit = (p − MC ⟨= marginal cost⟩)·buyers.",
      "m": [
       "π(p) = (p − MC)·#buyers(p)"
      ]
@@ -9600,7 +9600,7 @@
      ]
     },
     {
-     "t": "CS ⟨= consumer surplus⟩ per group = (WTP − price paid)·n.",
+     "t": "CS per group = (WTP − price paid)·n.",
      "m": [
       "CS_g = (WTP_g − p)·n_g"
      ]
@@ -10407,7 +10407,7 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Find Anna's optimal bundle, showing all steps.**\n\n1. Marginal utilities: MU_x = ¼·x^{−3/4}·y^{3/4} and MU_y = ¾·x^{1/4}·y^{−1/4}.\n2. MRS = MU_x / MU_y = (¼·y)/(¾·x) = y/(3x).\n3. At the optimum the MRS equals the price ratio: y/(3x) = p_x/p_y = 4/2 = 2, so y = 6x.\n4. Put this into the budget 4x + 2y = 80: 4x + 12x = 80, so 16x = 80 and x* = 5.\n5. Then y* = 6·5 = 30. Check: 4·5 + 2·30 = 80 ✓.\n\n**Answer:** Anna buys x* = 5 and y* = 30. At this bundle the MRS equals the price ratio, so it is the optimum.",
+   "write": "**Find Anna's optimal bundle, showing all steps.**\n\n1. Marginal utilities: MU_x = ¼·x^{−3/4}·y^{3/4} and MU_y = ¾·x^{1/4}·y^{−1/4}.\n2. MRS = MU_x / MU_y = (¼·y)/(¾·x) = y/(3x).\n3. At the optimum the MRS equals the price ratio: y/(3x) = p_x ⟨= price of good x⟩/p_y = 4/2 = 2, so y = 6x.\n4. Put this into the budget 4x + 2y = 80: 4x + 12x = 80, so 16x = 80 and x* = 5.\n5. Then y* = 6·5 = 30. Check: 4·5 + 2·30 = 80 ✓.\n\n**Answer:** Anna buys x* = 5 and y* = 30. At this bundle the MRS equals the price ratio, so it is the optimum.",
    "freq": {
     "recent": 2,
     "old": 2,
@@ -10470,7 +10470,7 @@
      ]
     },
     {
-     "t": "MR = derivative of TR. MC = derivative of TC ⟨= total cost⟩.",
+     "t": "MR = derivative of TR ⟨= total revenue = p·Q⟩. MC = derivative of TC ⟨= total cost⟩.",
      "m": [
       "MR = dTR/dQ ,  MC = dTC/dQ"
      ],
@@ -10641,7 +10641,7 @@
    "title": "Derivatives you need (MR, MC, MU, MP)",
    "short": "Derivatives",
    "spot": [
-    "MC ⟨= marginal cost⟩ from TC ⟨= total cost⟩, MR ⟨= marginal revenue⟩ from TR, MU ⟨= marginal utility⟩ from U, MP from Q = f(L, K), dAC/dq = 0"
+    "MC ⟨= marginal cost⟩ from TC ⟨= total cost⟩, MR ⟨= marginal revenue⟩ from TR ⟨= total revenue = p·Q⟩, MU ⟨= marginal utility⟩ from U, MP from Q = f(L, K), dAC/dq = 0"
    ],
    "goal": "The algebra move, done right.",
    "steps": [
@@ -10767,8 +10767,8 @@
    "title": "Squares and quadratic equations",
    "short": "Squares & quadratics",
    "spot": [
-    "q = 16/q, q² = F/f (min AC)",
-    "an equation with Q² and Q (natural monopoly ⟨= one firm can supply the market cheapest⟩, AC ⟨= average cost⟩ pricing)"
+    "q = 16/q, q² = F/f (min AC ⟨= average cost⟩)",
+    "an equation with Q² and Q (natural monopoly ⟨= one firm can supply the market cheapest⟩, AC pricing)"
    ],
    "goal": "The algebra move, done right.",
    "steps": [
@@ -11038,7 +11038,7 @@
    "short": "Negative, from buyers",
    "spot": [
     "The harm/benefit comes from **consumers (using it hurts others: flights, smoking, sugar)**",
-    "MC_E per unit is given"
+    "MC_E ⟨= marginal external cost — the extra harm to OTHER people from one more unit⟩ per unit is given"
    ],
    "goal": "Market Q vs socially best Q, the deadweight loss ⟨= value of trades that no longer happen⟩, and the tax / subsidy ⟨= the government pays per unit⟩ that fixes it.",
    "steps": [
@@ -11049,7 +11049,7 @@
      ]
     },
     {
-     "t": "Buyers internalise the harm → **demand shifts down** by MC_E.",
+     "t": "Buyers internalise ⟨= take it into account in their own decision⟩ the harm → **demand shifts down** by MC_E (the extra harm to other people from each unit).",
      "m": [
       "p = P_D(Q) − MC_E"
      ]
@@ -11139,7 +11139,7 @@
    "short": "Negative, from producers",
    "spot": [
     "The harm/benefit comes from **producers (making it pollutes)**",
-    "MC_E per unit is given"
+    "MC_E ⟨= marginal external cost — the extra harm to OTHER people from one more unit⟩ per unit is given"
    ],
    "goal": "Market Q vs socially best Q, the deadweight loss ⟨= value of trades that no longer happen⟩, and the tax / subsidy ⟨= the government pays per unit⟩ that fixes it.",
    "steps": [
@@ -11150,7 +11150,7 @@
      ]
     },
     {
-     "t": "Producers internalise the harm → **supply shifts up** by MC_E.",
+     "t": "Producers internalise ⟨= take it into account in their own decision⟩ the harm → **supply shifts up** by MC_E (the extra harm to other people from each unit).",
      "m": [
       "p = P_S(Q) + MC_E"
      ]
@@ -11240,7 +11240,7 @@
    "short": "Positive, from buyers",
    "spot": [
     "The harm/benefit comes from **consumers (vaccines, education)**",
-    "MB_E per unit is given"
+    "MB_E ⟨= marginal external benefit — the extra benefit to OTHER people from one more unit⟩ per unit is given"
    ],
    "goal": "Market Q vs socially best Q, the deadweight loss ⟨= value of trades that no longer happen⟩, and the tax / subsidy ⟨= the government pays per unit⟩ that fixes it.",
    "steps": [
@@ -11251,7 +11251,7 @@
      ]
     },
     {
-     "t": "Buyers internalise the benefit → **demand shifts up** by MB_E.",
+     "t": "Buyers internalise ⟨= take it into account in their own decision⟩ the benefit → **demand shifts up** by MB_E (the extra benefit to other people from each unit).",
      "m": [
       "p = P_D(Q) + MB_E"
      ]
@@ -11396,7 +11396,7 @@
    "short": "Positive, from producers",
    "spot": [
     "The harm/benefit comes from **producers (e.g. research that others can use, beekeepers)**",
-    "MB_E per unit is given"
+    "MB_E ⟨= marginal external benefit — the extra benefit to OTHER people from one more unit⟩ per unit is given"
    ],
    "goal": "Market Q vs socially best Q, the deadweight loss ⟨= value of trades that no longer happen⟩, and the tax / subsidy ⟨= the government pays per unit⟩ that fixes it.",
    "steps": [
@@ -11407,7 +11407,7 @@
      ]
     },
     {
-     "t": "Producers internalise the benefit → **supply shifts down** by MB_E.",
+     "t": "Producers internalise ⟨= take it into account in their own decision⟩ the benefit → **supply shifts down** by MB_E (the extra benefit to other people from each unit).",
      "m": [
       "p = P_S(Q) − MB_E"
      ]
@@ -11519,7 +11519,7 @@
     },
     {
      "label": "Exam: tax vs monopoly (sugary drinks)",
-     "cue": "Regular 2024/25: compare a tax of MC_E with turning the market into a monopoly.",
+     "cue": "Regular 2024/25: compare a tax of MC_E ⟨= marginal external cost — the extra harm to OTHER people from one more unit⟩ with turning the market into a monopoly.",
      "to": "ext-neg",
      "stars": 1
     }

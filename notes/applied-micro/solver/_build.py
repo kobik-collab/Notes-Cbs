@@ -2905,7 +2905,7 @@ def ext_case(id, title, short, who, sign, shift_txt, shift_eq, opt_line, dwl_lin
      examples=[(BN, EXQ, [L("P_D(Q) = P_S(Q)", "150 − 3Q = 10 + Q → 4Q = 140 → Q_market = 35, p = 45")] + opt_line + dwl_line + tax_lines, ans)])
     N[id]["write"] = write
 ext_case("ext-neg-cons", "Negative consumption externality (buyers cause harm)", "Negative, from buyers", "consumers (using it hurts others: flights, smoking, sugar)", "MC_E",
- "Buyers internalise the harm → **demand shifts down** by MC_E.", "p = P_D(Q) − MC_E",
+ "Buyers internalise the harm → **demand shifts down** by MC_E (the extra harm to other people from each unit).", "p = P_D(Q) − MC_E",
  [L("p = P_D(Q) − MC_E", "p = 150 − 3Q − 20 = 130 − 3Q"), L("130 − 3Q = 10 + Q", "4Q = 120 → Q_social = 30, p = 40")],
  [L("height: P_S(35) − (shifted demand at 35)", "45 − (130 − 105) = 45 − 25 = 20"), L("DWL = ½·(35 − 30)·20", "DWL = 50")],
  [L("tax t = 20 on consumers", "Q = 30, producers get 40, consumers pay 40 + 20 = 60")],
@@ -2920,7 +2920,7 @@ ext_case("ext-neg-cons", "Negative consumption externality (buyers cause harm)",
 
 **Answer:** The market trades 35 units instead of 30, the DWL is 50, and a tax of 20 on consumers restores the social optimum.""")
 ext_case("ext-neg-prod", "Negative production externality (producers cause harm)", "Negative, from producers", "producers (making it pollutes)", "MC_E",
- "Producers internalise the harm → **supply shifts up** by MC_E.", "p = P_S(Q) + MC_E",
+ "Producers internalise the harm → **supply shifts up** by MC_E (the extra harm to other people from each unit).", "p = P_S(Q) + MC_E",
  [L("p = P_S(Q) + MC_E", "p = 10 + Q + 20 = 30 + Q"), L("150 − 3Q = 30 + Q", "4Q = 120 → Q_social = 30, p = 60")],
  [L("height: (shifted supply at 35) − P_D(35)", "(30 + 35) − 45 = 20"), L("DWL = ½·(35 − 30)·20", "DWL = 50")],
  [L("tax t = 20 on producers", "Q = 30, consumers pay 60, producers keep 60 − 20 = 40")],
@@ -2935,7 +2935,7 @@ ext_case("ext-neg-prod", "Negative production externality (producers cause harm)
 
 **Answer:** Too much is produced (35 vs 30), DWL = 50; a tax of 20 on producers fixes it.""")
 ext_case("ext-pos-cons", "Positive consumption externality (buyers create a benefit)", "Positive, from buyers", "consumers (vaccines, education)", "MB_E",
- "Buyers internalise the benefit → **demand shifts up** by MB_E.", "p = P_D(Q) + MB_E",
+ "Buyers internalise the benefit → **demand shifts up** by MB_E (the extra benefit to other people from each unit).", "p = P_D(Q) + MB_E",
  [L("p = P_D(Q) + MB_E", "p = 150 − 3Q + 20 = 170 − 3Q"), L("170 − 3Q = 10 + Q", "4Q = 160 → Q_social = 40, p = 50")],
  [L("height: (shifted demand at 35) − P_S(35)", "(170 − 105) − 45 = 20"), L("DWL = ½·(40 − 35)·20", "DWL = 50")],
  [L("subsidy s = 20 to consumers", "Q = 40, producers get 50, consumers pay 50 − 20 = 30")],
@@ -2950,7 +2950,7 @@ ext_case("ext-pos-cons", "Positive consumption externality (buyers create a bene
 
 **Answer:** Too little is consumed (35 vs 40), DWL = 50; a subsidy of 20 to consumers fixes it.""")
 ext_case("ext-pos-prod", "Positive production externality (producers create a benefit)", "Positive, from producers", "producers (e.g. research that others can use, beekeepers)", "MB_E",
- "Producers internalise the benefit → **supply shifts down** by MB_E.", "p = P_S(Q) − MB_E",
+ "Producers internalise the benefit → **supply shifts down** by MB_E (the extra benefit to other people from each unit).", "p = P_S(Q) − MB_E",
  [L("p = P_S(Q) − MB_E", "p = 10 + Q − 20 = −10 + Q"), L("150 − 3Q = −10 + Q", "4Q = 160 → Q_social = 40, p = 30")],
  [L("height: P_D(35) − (shifted supply at 35)", "45 − (−10 + 35) = 20"), L("DWL = ½·(40 − 35)·20", "DWL = 50")],
  [L("subsidy s = 20 to producers", "Q = 40, consumers pay 30, producers get 30 + 20 = 50")],
@@ -3583,6 +3583,7 @@ GLOSS = [
  (r"giffen", "you buy more when the price rises"),
  (r"aggregate demand|market demand", "everyone's demand added up"),
  (r"strategic interdependence", "your payoff depends on my choice"),
+ (r"internali[sz]es?|internali[sz]ed|internali[sz]ing", "take it into account in their own decision"),
 ]
 GLOSS_ABBR = [  # case-sensitive abbreviations, only when standing alone
  ("MRS", "marginal rate of substitution — how much y you'd give for one more x"),
@@ -3594,11 +3595,18 @@ GLOSS_ABBR = [  # case-sensitive abbreviations, only when standing alone
  ("CS", "consumer surplus"), ("PS", "producer surplus"), ("DWL", "deadweight loss"),
  ("NE", "Nash equilibrium"), ("WTP", "willingness to pay"), ("EV", "expected value"),
  ("EU", "expected utility"), ("CE", "certainty equivalent"), ("RP", "risk premium"),
+ ("MB_E", "marginal external benefit — the extra benefit to OTHER people from one more unit"),
+ ("MC_E", "marginal external cost — the extra harm to OTHER people from one more unit"),
+ ("MU_x", "marginal utility of x — extra happiness from one more x"), ("MU_y", "marginal utility of y"),
+ ("MP_L", "marginal product of labour — extra output from one more worker"), ("MP_K", "marginal product of capital"),
+ ("ε_I", "income elasticity — % change in quantity when income rises 1%"),
+ ("p_b", "price buyers pay"), ("p_s", "price sellers keep"), ("p_x", "price of good x"), ("p_y", "price of good y"),
+ ("TR", "total revenue = p·Q"), ("π", "profit"), ("λ", "extra utility from one more krone of budget"), ("ε", "elasticity"),
 ]
 import re as _re
 GLOSS.sort(key=lambda tg: -len(tg[0].split("|")[0]))   # longest terms first ("nash equilibrium" before "equilibrium")
 _gl_rx = [(_re.compile(r"(?<![\w-])(" + t + r")(?![\w-])(\*\*)?", _re.I), g) for t, g in GLOSS]
-_gl_rx += [(_re.compile(r"(?<![\w-])(" + a + r")(?=[\s,.;:!?]|\*\*|$)(\*\*)?"), g) for a, g in GLOSS_ABBR]
+_gl_rx += [(_re.compile(r"(?<![\w-])(" + _re.escape(a) + r")(?=[\s,.;:!?)/]|\*\*|$)(\*\*)?"), g) for a, g in GLOSS_ABBR]
 def _gloss_text(t, used):
     if not t: return t
     for rx, g in _gl_rx:
