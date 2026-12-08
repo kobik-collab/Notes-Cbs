@@ -3859,6 +3859,34 @@ for k in ("pc-srlr", "pc-supply", "pc-graph"):
 N["pc-supply"]["steps"][2]["t"] = ("Find **min AVC** (the lowest value AVC can reach): set the derivative of AVC to 0 (or AVC = MC), solve for q, "
     "and put that q into AVC. If AVC only rises (like q + 4), min AVC is just AVC at q = 0.")
 
+# ============================================================ MIN AC spelled out (Jakob, Dec 8: q* = 8 is NOT min AC)
+_MINAC_STEPS = [
+ dict(t="Find **q*** = the quantity where AC is lowest. Take the derivative of AC with respect to q, set it equal to 0 and solve for q. "
+        "**q* is a quantity (the size of one firm), not a price.**",
+      m=["AC = TC / q", "dAC/dq = 0  →  solve for q  →  q*",
+         "Typical case: AC = f·q + e + F/q  →  dAC/dq = f − F/q² = 0  →  f = F/q²  →  q² = F/f  →  q* = √(F/f)",
+         "Example: AC = q + 4 + 25/q  →  1 − 25/q² = 0  →  q² = 25  →  q* = 5"]),
+ dict(t="Find **min AC** = how LOW average cost gets at q*. Put q* back into AC. **This number is a price** — it is NOT q*.",
+      m=["min AC = AC(q*)", "Example: AC(5) = 5 + 4 + 25/5 = 5 + 4 + 5 = 14   (q* = 5, but min AC = 14)"]),
+]
+_st = N["pc-lrsupply"]["steps"]
+N["pc-lrsupply"]["steps"] = _MINAC_STEPS + _st[1:]
+N["pc-lrsupply"]["steps"][2]["m"] = ["long-run supply:  p = min AC = AC(q*)   (a horizontal line at that PRICE)", "Example: p = 14 for any Q"]
+N["pc-lrsupply"]["traps"].insert(0, "**q* ≠ min AC.** Setting dAC/dq = 0 gives q* (a quantity). You still have to put q* into AC to get min AC (the price). The long-run supply line sits at min AC, not at q*.")
+N["pc-lrsupply"]["write"] = N["pc-lrsupply"]["write"].replace("/q = Q² − 4Q + 5.", "/q = q² − 4q + 5.").replace(
+    "2. Minimum AC: dAC/dq = 2Q − 4 = 0, so q* = 2 and min AC = 1.",
+    "2. Where is AC lowest? dAC/dq = 2q − 4 = 0, so q* = 2 (a quantity).\n3. How low is it? Put q* = 2 into AC: min AC = 2² − 4·2 + 5 = 1 (a price).").replace(
+    "3. In the long run", "4. In the long run").replace("4. With demand", "5. With demand")
+_e = N["pc-lrsupply"]["examples"][0]["lines"]
+_e[0]["n"] = "AC = q² − 4q + 5"
+_e[1] = dict(s="dAC/dq = 0 → q*", n="2q − 4 = 0 → q* = 2   (a quantity)")
+_e.insert(2, dict(s="min AC = AC(q*)", n="AC(2) = 2² − 4·2 + 5 = 4 − 8 + 5 = 1   (a price)"))
+# short run -> long run page and the plain long-run page say the same thing
+N["pc-srlr"]["steps"][4]["m"] = ["dAC/dq = 0 → q_LR   (a quantity: one firm's size)", "p_LR = min AC = AC(q_LR)   (put q_LR into AC → a price)"]
+N["pc-srlr"]["steps"][4]["t"] += " First find q_LR (where AC is lowest), then put q_LR into AC to get the price p_LR. **q_LR and p_LR are two different numbers.**"
+N["pc-lr"]["steps"][2]["t"] += " q_LR is a quantity; p_LR = AC(q_LR) is a price — don't mix them up."
+N["pc-shock"]["steps"][3]["m"] = ["p_LR = min AC = AC(q*)   (q* from dAC/dq = 0; put it into AC)", "n_new = Q_D,new(p_LR) / q*"]
+
 # ============================================================ GLOSSARY: explain each term the first time it is used on a page
 # Rendered as a small grey "(= …)" after the term. Marker syntax: ⟨= gloss⟩ (both renderers turn it into a span).
 GLOSS = [

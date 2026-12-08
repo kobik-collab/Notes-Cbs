@@ -1696,7 +1696,7 @@
      ]
     },
     {
-     "t": "Find the long-run price by putting q_LR into AC.",
+     "t": "Find the long-run price by putting q_LR into AC. q_LR is a quantity; p_LR = AC(q_LR) is a price — don't mix them up.",
      "m": [
       "p_LR = AC(q_LR)"
      ],
@@ -10169,15 +10169,26 @@
    "goal": "The long-run supply curve as an equation (usually p = min AC ⟨= average cost⟩, a flat line) and the number of firms.",
    "steps": [
     {
-     "t": "**Find min AC** of one firm by setting dAC/dq = 0 (or MC = AC).",
+     "t": "Find **q*** = the quantity where AC is lowest. Take the derivative of AC with respect to q, set it equal to 0 and solve for q. **q* is a quantity (the size of one firm), not a price.**",
      "m": [
-      "AC = TC/q ,  dAC/dq = 0 → q* ,  min AC = AC(q*)"
+      "AC = TC / q",
+      "dAC/dq = 0  →  solve for q  →  q*",
+      "Typical case: AC = f·q + e + F/q  →  dAC/dq = f − F/q² = 0  →  f = F/q²  →  q² = F/f  →  q* = √(F/f)",
+      "Example: AC = q + 4 + 25/q  →  1 − 25/q² = 0  →  q² = 25  →  q* = 5"
+     ]
+    },
+    {
+     "t": "Find **min AC** = how LOW average cost ⟨= cost per unit⟩ gets at q*. Put q* back into AC. **This number is a price** — it is NOT q*.",
+     "m": [
+      "min AC = AC(q*)",
+      "Example: AC(5) = 5 + 4 + 25/5 = 5 + 4 + 5 = 14   (q* = 5, but min AC = 14)"
      ]
     },
     {
      "t": "Draw the long-run supply curve as a **flat** line at p = min AC (**long run, identical firms, free entry** ⟨= firms can join the market freely⟩). Firms enter or leave until p = min AC: at any higher price new firms enter; at a lower price firms leave. So the curve is flat at that price — for **any** Q.",
      "m": [
-      "long-run supply:  p = min AC   (a horizontal line)"
+      "long-run supply:  p = min AC = AC(q*)   (a horizontal line at that PRICE)",
+      "Example: p = 14 for any Q"
      ]
     },
     {
@@ -10187,7 +10198,7 @@
      ]
     },
     {
-     "t": "**Compare with the short run**. Short-run market supply adds the firms' MC curves (n fixed), so it slopes up.",
+     "t": "**Compare with the short run**. Short-run market supply adds the firms' MC ⟨= marginal cost⟩ curves (n fixed), so it slopes up.",
      "m": [
       "short run:  Q_S(p) = n·q(p)  with q(p) from p = MC(q)"
      ]
@@ -10202,7 +10213,9 @@
      ]
     }
    ],
-   "traps": [],
+   "traps": [
+    "**q* ≠ min AC.** Setting dAC/dq = 0 gives q* (a quantity). You still have to put q* into AC to get min AC (the price). The long-run supply line sits at min AC, not at q*."
+   ],
    "examples": [
     {
      "src": "Regular 2019/20 · Q1 C–D",
@@ -10210,11 +10223,15 @@
      "lines": [
       {
        "s": "AC = TC/q",
-       "n": "AC = Q² − 4Q + 5"
+       "n": "AC = q² − 4q + 5"
       },
       {
        "s": "dAC/dq = 0 → q*",
-       "n": "2Q − 4 = 0 → q* = 2 ;  min AC = 4 − 8 + 5 = 1"
+       "n": "2q − 4 = 0 → q* = 2   (a quantity)"
+      },
+      {
+       "s": "min AC = AC(q*)",
+       "n": "AC(2) = 2² − 4·2 + 5 = 4 − 8 + 5 = 1   (a price)"
       },
       {
        "s": "long-run supply:  p = min AC",
@@ -10267,7 +10284,7 @@
    "next": [],
    "fig": "l7-lr-supply.png",
    "figCaption": null,
-   "write": "**Derive the long-run market supply curve.**\n\n1. Average cost ⟨= cost per unit⟩ of one firm: AC = TC ⟨= total cost⟩/q = Q² − 4Q + 5.\n2. Minimum AC: dAC/dq = 2Q − 4 = 0, so q* = 2 and min AC = 1.\n3. In the long run firms enter while p > min AC and leave while p < min AC, so the price ends at p = min AC = 1 whatever the quantity. The long-run supply curve is the **horizontal line p = 1**.\n4. With demand Q = 15 − P, the market quantity is Q = 14, produced by n = 14/2 = **7 firms**, each making zero profit.\n\n**Answer:** Long-run supply: p = 1 (flat). Equilibrium ⟨= where nobody wants to change⟩ Q = 14 with 7 firms.",
+   "write": "**Derive the long-run market supply curve.**\n\n1. Average cost of one firm: AC = TC ⟨= total cost⟩/q = q² − 4q + 5.\n2. Where is AC lowest? dAC/dq = 2q − 4 = 0, so q* = 2 (a quantity).\n3. How low is it? Put q* = 2 into AC: min AC = 2² − 4·2 + 5 = 1 (a price).\n4. In the long run firms enter while p > min AC and leave while p < min AC, so the price ends at p = min AC = 1 whatever the quantity. The long-run supply curve is the **horizontal line p = 1**.\n5. With demand Q = 15 − P, the market quantity is Q = 14, produced by n = 14/2 = **7 firms**, each making zero profit.\n\n**Answer:** Long-run supply: p = 1 (flat). Equilibrium ⟨= where nobody wants to change⟩ Q = 14 with 7 firms.",
    "freq": {
     "recent": 1,
     "old": 0,
@@ -10279,20 +10296,28 @@
      "m": "average cost = TC / q"
     },
     {
-     "s": "MC",
-     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+     "s": "q",
+     "m": "quantity of ONE firm"
     },
     {
      "s": "TC",
      "m": "total cost"
     },
     {
-     "s": "q",
-     "m": "quantity of ONE firm"
-    },
-    {
      "s": "q*",
      "m": "one firm's optimal output"
+    },
+    {
+     "s": "f",
+     "m": "the number in front of q² in TC (TC = f·q² + e·q + F)"
+    },
+    {
+     "s": "e",
+     "m": "the number in front of q in TC"
+    },
+    {
+     "s": "F",
+     "m": "fixed cost"
     },
     {
      "s": "p",
@@ -10309,6 +10334,10 @@
     {
      "s": "n",
      "m": "number of firms"
+    },
+    {
+     "s": "MC",
+     "m": "marginal cost = dTC/dq (extra cost of one more unit)"
     },
     {
      "s": "Q_S",
@@ -12828,7 +12857,8 @@
     {
      "t": "Set the long-run price back to min AC ⟨= average cost⟩, then find the new n by dividing new demand at that price by one firm's q.",
      "m": [
-      "p_LR = min AC ,  n_new = Q_D,new(p_LR) / q_minAC"
+      "p_LR = min AC = AC(q*)   (q* from dAC/dq = 0; put it into AC)",
+      "n_new = Q_D,new(p_LR) / q*"
      ]
     }
    ],
@@ -12909,6 +12939,10 @@
     {
      "s": "p_LR",
      "m": "the long-run price"
+    },
+    {
+     "s": "q*",
+     "m": "one firm's optimal output"
     }
    ]
   },
@@ -16560,9 +16594,10 @@
      ]
     },
     {
-     "t": "Find the **long run** at the bottom of AC: entry/exit stops there because profit = 0.",
+     "t": "Find the **long run** at the bottom of AC: entry/exit stops there because profit = 0. First find q_LR (where AC is lowest), then put q_LR into AC to get the price p_LR. **q_LR and p_LR are two different numbers.**",
      "m": [
-      "dAC/dq = 0 → q_LR ,  p_LR = min AC"
+      "dAC/dq = 0 → q_LR   (a quantity: one firm's size)",
+      "p_LR = min AC = AC(q_LR)   (put q_LR into AC → a price)"
      ]
     },
     {
