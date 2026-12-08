@@ -3750,6 +3750,22 @@ for o in N["start"]["options"]:
     if o["to"] == "risk": o["note"] = "Will probably not be on the exam"
 
 N["d-dictator"].pop("freq", None)
+# ============================================================ PERFECT COMPLEMENTS: utility at the optimum + extra units of one good (R23/24 Q2 D)
+add_step("cc-comp", "Find the utility at the optimum by putting x* and y* into U. Both parts inside min{ } are equal there, so either part gives U*.",
+         "U* = min{a·x*, b·y*} = a·x* = b·y*")
+add_step("cc-comp", "If they give extra units of only ONE good: put the new bundle into U and compare with U*. min{ } only counts the **smaller** part, so extra units of one good alone do not raise U.",
+         "U_new = min{a·(x* + extra), b·y*} = b·y* = U*   (because a·(x* + extra) > b·y*)")
+add_trap("cc-comp", "**Extra units of one good (free or not) → utility stays the same.** The extra units are useless without more of the other good (like a left shoe without a right shoe). To raise U you need more of **both**, in the ratio a·x = b·y.")
+add_ex("cc-comp", "Regular 2023/24 · Q2 D", "U = min{2x, y}, optimum x* = 20, y* = 40; the government gives 20 extra veggies.",
+   [L("U* = min{a·x*, b·y*}", "U* = min{2·20, 40} = min{40, 40} = 40"),
+    L("U_new = min{a·(x* + 20), b·y*}", "U_new = min{2·40, 40} = min{80, 40} = 40"),
+    L("U_new vs U*", "40 = 40 → no change")],
+   "U* = 40. With 20 free veggies U stays 40: he has no extra candies to eat them with, so the extra veggies add nothing.")
+N["cc-comp"]["examples"][-1].update(
+    given="Mike: U(x, y) = min{2x, y}, budget 100, p_x = 1, p_y = 2. Optimal bundle (from C): x* = 20 veggies, y* = 40 candies.",
+    asked="D: What is Mike's utility at his optimal consumption? Would his utility increase/decrease/stay the same if the government gave him 20 extra free units of veggies on top of his optimal consumption? Show your calculations and explain why.")
+N["cc-comp"]["spot"].append("\"What is the utility at the optimum?\" or \"extra free units of one good\" with U = min{ }")
+
 # ============================================================ STEP WORDING: every step starts with what you DO ("Find X by…", "Set A equal to B and solve for…")
 _swdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "step_wording")
 if os.environ.get("DUMP_STEPS"):

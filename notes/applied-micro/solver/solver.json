@@ -557,7 +557,8 @@
    "title": "Optimal bundle with perfect complements: U = min{a·x, b·y}",
    "short": "Perfect complements",
    "spot": [
-    "U = min{ … , … }"
+    "U = min{ … , … }",
+    "\"What is the utility ⟨= how happy a choice makes you⟩ at the optimum?\" or \"extra free units of one good\" with U = min{ }"
    ],
    "goal": "The bundle where they buy the goods in a fixed ratio.",
    "steps": [
@@ -581,12 +582,25 @@
       "x·(p_x + (a/b)·p_y) = M",
       "x* = M / (p_x + (a/b)·p_y) ,  y* = (a/b)·x*"
      ]
+    },
+    {
+     "t": "Find the utility at the optimum by putting x* and y* into U. Both parts inside min{ } are equal there, so either part gives U*.",
+     "m": [
+      "U* = min{a·x*, b·y*} = a·x* = b·y*"
+     ]
+    },
+    {
+     "t": "If they give extra units of only ONE good: put the new bundle into U and compare with U*. min{ } only counts the **smaller** part, so extra units of one good alone do not raise U.",
+     "m": [
+      "U_new = min{a·(x* + extra), b·y*} = b·y* = U*   (because a·(x* + extra) > b·y*)"
+     ]
     }
    ],
    "traps": [
     "Raising the price of one good makes them buy **less of both** — they move together.",
     "So taxing one good can never raise consumption of its complement.",
-    "Asked \"what type of preferences?\" → perfect complements (L-shaped indifference curves ⟨= bundles that make you equally happy⟩)."
+    "Asked \"what type of preferences?\" → perfect complements (L-shaped indifference curves ⟨= bundles that make you equally happy⟩).",
+    "**Extra units of one good (free or not) → utility stays the same.** The extra units are useless without more of the other good (like a left shoe without a right shoe). To raise U you need more of **both**, in the ratio a·x = b·y."
    ],
    "examples": [
     {
@@ -647,6 +661,27 @@
      "ans": "B = 5, F = 2.5",
      "given": "Peter's daily income is 400 DKK. A flæskesteg-sandwich (F) costs P_F = 100, a root beer (B) costs P_B = 30. He eats each sandwich with exactly 2 root beers: U = min{½B, F}.",
      "asked": "With this utility function, what will be Peter's optimal consumption bundle?"
+    },
+    {
+     "src": "Regular 2023/24 · Q2 D",
+     "q": "U = min{2x, y}, optimum x* = 20, y* = 40; the government gives 20 extra veggies.",
+     "lines": [
+      {
+       "s": "U* = min{a·x*, b·y*}",
+       "n": "U* = min{2·20, 40} = min{40, 40} = 40"
+      },
+      {
+       "s": "U_new = min{a·(x* + 20), b·y*}",
+       "n": "U_new = min{2·40, 40} = min{80, 40} = 40"
+      },
+      {
+       "s": "U_new vs U*",
+       "n": "40 = 40 → no change"
+      }
+     ],
+     "ans": "U* = 40. With 20 free veggies U stays 40: he has no extra candies to eat them with, so the extra veggies add nothing.",
+     "given": "Mike: U(x, y) = min{2x, y}, budget 100, p_x = 1, p_y = 2. Optimal bundle (from C): x* = 20 veggies, y* = 40 candies.",
+     "asked": "D: What is Mike's utility at his optimal consumption? Would his utility increase/decrease/stay the same if the government gave him 20 extra free units of veggies on top of his optimal consumption? Show your calculations and explain why."
     }
    ],
    "next": [
