@@ -1,0 +1,865 @@
+{
+ "sd-advalorem#s#1": [
+  {
+   "t": "Find p_b (the price the **buyer** pays) by setting demand at p_b equal to supply at (1 − α)·p_b and solving for p_b.",
+   "m": [
+    "Q_D(p_b) = Q_S((1 − α)·p_b)",
+    "direct:  c − d·p_b = g + h·(1 − α)·p_b  →  p_b = (c − g) / (d + h·(1 − α))"
+   ]
+  },
+  {
+   "t": "Find p_s (the price the **seller** keeps) by putting p_b into p_s = (1 − α)·p_b. This is a different price from p_b.",
+   "m": [
+    "p_s = (1 − α)·p_b"
+   ]
+  },
+  {
+   "t": "Find Q by putting p_s into supply. This number is a **quantity**, not a price (even if it looks the same).",
+   "m": [
+    "Q = Q_S(p_s)"
+   ]
+  }
+ ],
+ "sd-advalorem#e#0#1": [
+  {
+   "s": "p_s = (1 − α)·p_b",
+   "n": "p_s = 0.75·36.36 ≈ 27.27"
+  },
+  {
+   "s": "Q = Q_S(p_s)",
+   "n": "Q ≈ 27.27  (a quantity — here it equals p_s only because q_s = p)"
+  }
+ ],
+ "sd-surplus#s#0": [
+  {
+   "t": "Find Q* by setting demand equal to supply and solving for Q. Q* is a **quantity**.",
+   "m": [
+    "P_D(Q) = P_S(Q) → Q*",
+    "a − b·Q = e + f·Q  →  Q* = (a − e)/(b + f)"
+   ]
+  },
+  {
+   "t": "Find P* by putting Q* back into demand. P* is a **price** — NOT Q*.",
+   "m": [
+    "P* = a − b·Q*"
+   ]
+  }
+ ],
+ "sd-surplus#e#0#0": [
+  {
+   "s": "P_D = P_S → Q*",
+   "n": "20 − Q = 10 + 3Q → Q* = 2.5"
+  },
+  {
+   "s": "P* = P_D(Q*)",
+   "n": "P* = 20 − 2.5 = 17.5"
+  }
+ ],
+ "sd-surplus#s#4": [
+  {
+   "t": "With step (unit) tables, first count the units: buy each unit while WTP_i ≥ p, sell each unit while MC_i ≤ p. This is a **number of units**.",
+   "m": [
+    "buy while WTP_i ≥ p  ·  sell while MC_i ≤ p"
+   ]
+  },
+  {
+   "t": "Find CS and PS by adding up the gap for each unit bought / sold. These are **money amounts**, not the number of units.",
+   "m": [
+    "CS = Σ (WTP_i − p) ,  PS = Σ (p − MC_i)"
+   ]
+  }
+ ],
+ "sd-surplus#e#1#0": [
+  {
+   "s": "buy while WTP ≥ p",
+   "n": "WTP 5, 4, 3 ≥ 3 → buys 3 (units)"
+  },
+  {
+   "s": "CS = Σ (WTP − p)",
+   "n": "CS = 2 + 1 + 0 = 3 (money)"
+  }
+ ],
+ "sd-surplus#e#1#1": [
+  {
+   "s": "sell while MC ≤ p",
+   "n": "MC 1, 2, 3, 4 ≤ 4 → sells 4 (units)"
+  },
+  {
+   "s": "PS = Σ (p − MC)",
+   "n": "PS = 3 + 2 + 1 + 0 = 6 (money)"
+  }
+ ],
+ "sd-firmcap#s#1": [
+  {
+   "t": "Find the new price by setting demand equal to the new market supply (n_new·q(p)) and solving for p. Fewer firms → supply shifts left.",
+   "m": [
+    "Q_D(p) = n_new·q(p)",
+    "if each firm supplies q = k·p:  c − d·p = n·k·p  →  p = c / (d + n·k)"
+   ]
+  },
+  {
+   "t": "Find the new market Q by putting that p into demand. Q is the **market quantity**, not a price.",
+   "m": [
+    "Q = c − d·p"
+   ]
+  }
+ ],
+ "sd-firmcap#e#0#0": [
+  {
+   "s": "Q_S = n·q(p)",
+   "n": "10 firms: Q_S = 10·P/10 = P"
+  },
+  {
+   "s": "Q_D(p) = Q_S(p)",
+   "n": "100 − P = P → P = Q = 50"
+  },
+  {
+   "s": "W = CS + PS",
+   "n": "W = 2500"
+  }
+ ],
+ "sd-firmcap#e#0#1": [
+  {
+   "s": "Q_D(p) = n_new·q(p)",
+   "n": "5 firms: 100 − P = P/2 → P ≈ 66.7"
+  },
+  {
+   "s": "Q = Q_D(p)",
+   "n": "Q = 100 − 66.7 ≈ 33.3"
+  }
+ ],
+ "sd-twopoint#e#0#0": [
+  {
+   "s": "Q_old = Q(P_old) ,  Q_new = Q(P_new)",
+   "n": "1 → 2: Q 98 → 96"
+  },
+  {
+   "s": "ε = (ΔQ/ΔP)·(P_old/Q_old)",
+   "n": "ε = (−2/1)·(1/98) ≈ −0.02"
+  }
+ ],
+ "sd-twopoint#e#0#1": [
+  {
+   "s": "Q_old = Q(P_old) ,  Q_new = Q(P_new)",
+   "n": "10 → 14: Q 80 → 72"
+  },
+  {
+   "s": "ε = (ΔQ/ΔP)·(P_old/Q_old)",
+   "n": "ε = (−8/4)·(10/80) = −0.25"
+  }
+ ],
+ "pc-costfn#s#1": [
+  {
+   "t": "Find L(q) by putting K(L) into Q = q and solving for L.",
+   "m": [
+    "f(L, K(L)) = q → L(q)"
+   ]
+  },
+  {
+   "t": "Find K(q) by putting L(q) back into K(L). K(q) is a different input from L(q).",
+   "m": [
+    "K(q) = K(L(q))"
+   ]
+  }
+ ],
+ "pc-costfn#s#2": [
+  {
+   "t": "Find the cost function by putting L(q) and K(q) into C = w·L + r·K.",
+   "m": [
+    "C(q) = w·L(q) + r·K(q)"
+   ]
+  },
+  {
+   "t": "Find MC by taking the derivative of C(q).",
+   "m": [
+    "MC = C′(q)"
+   ]
+  },
+  {
+   "t": "Find AC by dividing C(q) by q.",
+   "m": [
+    "AC = C/q"
+   ]
+  }
+ ],
+ "pc-costfn#e#0#1": [
+  {
+   "s": "f(L, K(L)) = q → L(q)",
+   "n": "(4L²)^{0.25} = q → L = q²/2"
+  },
+  {
+   "s": "K(q) = 4·L(q)",
+   "n": "K = 4·q²/2 = 2q²"
+  }
+ ],
+ "pc-costfn#e#1#1": [
+  {
+   "s": "f(L, 4L) = 16 → L",
+   "n": "(4L²)^{2/3} = 16 → 4L² = 64 → L = 4"
+  },
+  {
+   "s": "K = 4L",
+   "n": "K = 4·4 = 16"
+  }
+ ],
+ "pc-costtable#e#0#0": [
+  {
+   "s": "MC = ΔTC/ΔQ",
+   "n": "100 → 207: 72/107 ≈ 0.67"
+  },
+  {
+   "s": "lowest MC",
+   "n": "lowest MC 0.585 (a cost per unit) at output 444"
+  }
+ ],
+ "pc-costtable#e#0#3": [
+  {
+   "s": "p = 0.75: produce while MC ≤ p → Q",
+   "n": "up to 762 (output)"
+  },
+  {
+   "s": "π = p·Q − TC",
+   "n": "π = 571.5 − 704 = −132.5 (> −200, so keep producing)"
+  }
+ ],
+ "pc-shock#s#0": [
+  {
+   "t": "Find one firm's supply q(p) by setting p = MC and solving for q. This is **one firm's q**.",
+   "m": [
+    "p = MC(q) → q(p)"
+   ]
+  },
+  {
+   "t": "Find short-run market supply by multiplying q(p) by the number of firms n (n is fixed in the short run). This is the **market Q**.",
+   "m": [
+    "Q_S = n·q(p)"
+   ]
+  }
+ ],
+ "pc-shock#s#1": [
+  {
+   "t": "Find the new SR price p_SR by setting the new demand equal to short-run market supply and solving for p.",
+   "m": [
+    "Q_D,new(p) = n·q(p) → p_SR"
+   ]
+  },
+  {
+   "t": "Find the new SR market Q by putting p_SR into the new demand. This is the **market Q**, not one firm's q.",
+   "m": [
+    "Q = Q_D,new(p_SR)"
+   ]
+  }
+ ],
+ "pc-shock#s#2": [
+  {
+   "t": "Find one firm's q at p_SR by putting p_SR into q(p) from step 1. This is **one firm's q**, not the market Q.",
+   "m": [
+    "q = q(p_SR)"
+   ]
+  },
+  {
+   "t": "Find AC at that q by putting q into AC = TC/q. This is a cost per unit.",
+   "m": [
+    "AC = TC(q)/q"
+   ]
+  },
+  {
+   "t": "Find profit at p_SR. Profit > 0 → entry (< 0 → exit).",
+   "m": [
+    "π = (p_SR − AC)·q"
+   ]
+  }
+ ],
+ "pc-shock#s#3": [
+  {
+   "t": "Find q* = the quantity where AC is lowest: take the derivative of AC, set it to 0, solve for q. q* is **one firm's quantity**, not a price.",
+   "m": [
+    "dAC/dq = 0 → q*"
+   ]
+  },
+  {
+   "t": "Find the long-run price by putting q* back into AC: p_LR = min AC. This number is a **price** — NOT q*.",
+   "m": [
+    "p_LR = min AC = AC(q*)"
+   ]
+  },
+  {
+   "t": "Find the new market Q by putting p_LR into the new demand. This is the **market Q**.",
+   "m": [
+    "Q = Q_D,new(p_LR)"
+   ]
+  },
+  {
+   "t": "Find the new n by dividing the market Q by one firm's q*.",
+   "m": [
+    "n_new = Q_D,new(p_LR) / q*"
+   ]
+  }
+ ],
+ "pc-shock#e#0#0": [
+  {
+   "s": "p = MC → q(p)",
+   "n": "p = 4q + 50 → q = (p − 50)/4"
+  },
+  {
+   "s": "Q_S = n·q(p)",
+   "n": "Q_S = 28·(p − 50)/4 = 7p − 350"
+  }
+ ],
+ "pc-shock#e#0#1": [
+  {
+   "s": "Q_D,new(p) = Q_S(p)",
+   "n": "250 − p = 7p − 350 → p_SR = 75"
+  },
+  {
+   "s": "Q = Q_D,new(p_SR)",
+   "n": "Q = 250 − 75 = 175 (market)"
+  }
+ ],
+ "pc-shock#e#0#2": [
+  {
+   "s": "q = q(p_SR)",
+   "n": "q = (75 − 50)/4 = 6.25 (one firm)"
+  },
+  {
+   "s": "AC = TC(q)/q",
+   "n": "AC = 2·6.25 + 50 + 50/6.25 = 70.5"
+  },
+  {
+   "s": "π = (p_SR − AC)·q",
+   "n": "π = (75 − 70.5)·6.25 ≈ 28 > 0 → entry"
+  }
+ ],
+ "pc-shock#e#0#3": [
+  {
+   "s": "dAC/dq = 0 → q*",
+   "n": "q* = 5 (given: min AC at q = 5)"
+  },
+  {
+   "s": "p_LR = min AC = AC(q*)",
+   "n": "p_LR = AC(5) = 70"
+  },
+  {
+   "s": "Q = Q_D,new(p_LR)",
+   "n": "Q = 250 − 70 = 180"
+  },
+  {
+   "s": "n_new = Q / q*",
+   "n": "n = 180/5 = 36"
+  }
+ ],
+ "mono-markup#e#0#2": [
+  {
+   "s": "check (slide 16): p = 24 − Q, MC = 2Q → MR = MC",
+   "n": "24 − 2Q = 2Q → Q = 6"
+  },
+  {
+   "s": "p = 24 − Q at Q = 6",
+   "n": "p = 18"
+  },
+  {
+   "s": "ε = (dQ/dp)·(p/Q)",
+   "n": "ε = −18/6 = −3"
+  },
+  {
+   "s": "p/MC",
+   "n": "p/MC = 18/12 = 1.5 ✓"
+  }
+ ],
+ "cc-cd-full#e#1#2": [
+  {
+   "s": "p_x·x + p_y·y = M",
+   "n": "x + 2·2x = 100  →  5x = 100  →  x* = 20"
+  },
+  {
+   "s": "y* = 2x*",
+   "n": "y* = 2·20 = 40"
+  }
+ ],
+ "mono-basic-full#s#3": [
+  {
+   "t": "Find Q* by setting MR equal to MC and solving for Q. Q* is a **quantity**.",
+   "m": [
+    "MR(Q) = MC(Q) → Q*"
+   ]
+  },
+  {
+   "t": "Find the price by putting Q* into demand. P* is a **price** — NOT Q*.",
+   "m": [
+    "P* = P(Q*)"
+   ]
+  }
+ ],
+ "mono-basic-full#s#4": [
+  {
+   "t": "Find profit by putting Q* into TR and TC: π = TR − TC.",
+   "m": [
+    "π = TR(Q*) − TC(Q*)"
+   ]
+  },
+  {
+   "t": "Check that it's a maximum: the second derivative of profit must be negative.",
+   "m": [
+    "π″ = R″ − C″ < 0"
+   ]
+  }
+ ],
+ "mono-basic-full#e#0#4": [
+  {
+   "s": "π = TR(Q*) − TC(Q*)",
+   "n": "π = 32 − (10 + 8 + 8) = 6"
+  },
+  {
+   "s": "π″ = R″ − C″",
+   "n": "π″ = −4 − 4 = −8 < 0 ✓"
+  }
+ ],
+ "tb-solve#s#2": [
+  {
+   "t": "Solve for **two unknowns** by writing one unknown in terms of the other, then putting that into the second equation and solving for the first unknown.",
+   "m": [
+    "y = 2x and x + 2y = 100  →  x + 4x = 100  →  x = 20"
+   ]
+  },
+  {
+   "t": "Find the second unknown by putting the first answer back into y = 2x.",
+   "m": [
+    "y = 2·20 = 40"
+   ]
+  }
+ ],
+ "ext-neg-cons#s#0": [
+  {
+   "t": "Find Q_market (externality ignored) by setting demand equal to supply as usual. Q_market is a **quantity**.",
+   "m": [
+    "Demand p = a − b·Q ,  supply p = e + f·Q",
+    "Set them equal:  a − b·Q = e + f·Q  →  (b + f)·Q = a − e  →  Q_market = (a − e)/(b + f)"
+   ]
+  },
+  {
+   "t": "Find p_market by putting Q_market into demand. This is a **price** — NOT Q_market.",
+   "m": [
+    "p_market = a − b·Q_market   (put Q_market into demand)"
+   ]
+  }
+ ],
+ "ext-neg-cons#s#2": [
+  {
+   "t": "Find the socially best Q by setting the shifted demand equal to supply. Q_social is a **quantity**.",
+   "m": [
+    "(a − MC_E) − b·Q = e + f·Q  →  (b + f)·Q = a − MC_E − e  →  Q_social = (a − MC_E − e)/(b + f)"
+   ]
+  },
+  {
+   "t": "Find p_social by putting Q_social into supply. This is a **price** — NOT Q_social.",
+   "m": [
+    "p_social = e + f·Q_social   (put Q_social into supply)"
+   ]
+  }
+ ],
+ "ext-neg-cons#s#3": [
+  {
+   "t": "Find the height of the DWL triangle: the gap between the shifted demand and supply at Q_market. This is a **price gap**.",
+   "m": [
+    "height = P_S(Q_market) − (shifted demand at Q_market)"
+   ]
+  },
+  {
+   "t": "Find the DWL as the triangle between Q_social and Q_market: ½ × base (the quantity gap) × height.",
+   "m": [
+    "DWL = ½·|Q_market − Q_social|·(height at Q_market)"
+   ]
+  }
+ ],
+ "ext-neg-prod#s#0": [
+  {
+   "t": "Find Q_market (externality ignored) by setting demand equal to supply as usual. Q_market is a **quantity**.",
+   "m": [
+    "Demand p = a − b·Q ,  supply p = e + f·Q",
+    "Set them equal:  a − b·Q = e + f·Q  →  (b + f)·Q = a − e  →  Q_market = (a − e)/(b + f)"
+   ]
+  },
+  {
+   "t": "Find p_market by putting Q_market into demand. This is a **price** — NOT Q_market.",
+   "m": [
+    "p_market = a − b·Q_market   (put Q_market into demand)"
+   ]
+  }
+ ],
+ "ext-neg-prod#s#2": [
+  {
+   "t": "Find the socially best Q by setting the shifted supply equal to demand. Q_social is a **quantity**.",
+   "m": [
+    "a − b·Q = (e + MC_E) + f·Q  →  (b + f)·Q = a − e − MC_E  →  Q_social = (a − e − MC_E)/(b + f)"
+   ]
+  },
+  {
+   "t": "Find p_social by putting Q_social into demand. This is a **price** — NOT Q_social.",
+   "m": [
+    "p_social = a − b·Q_social   (put Q_social into demand)"
+   ]
+  }
+ ],
+ "ext-neg-prod#s#3": [
+  {
+   "t": "Find the height of the DWL triangle: the gap between the shifted supply and demand at Q_market. This is a **price gap**.",
+   "m": [
+    "height = (shifted supply at Q_market) − P_D(Q_market)"
+   ]
+  },
+  {
+   "t": "Find the DWL as the triangle between Q_social and Q_market: ½ × base (the quantity gap) × height.",
+   "m": [
+    "DWL = ½·|Q_market − Q_social|·(height at Q_market)"
+   ]
+  }
+ ],
+ "ext-pos-cons#s#0": [
+  {
+   "t": "Find Q_market (externality ignored) by setting demand equal to supply as usual. Q_market is a **quantity**.",
+   "m": [
+    "Demand p = a − b·Q ,  supply p = e + f·Q",
+    "Set them equal:  a − b·Q = e + f·Q  →  (b + f)·Q = a − e  →  Q_market = (a − e)/(b + f)"
+   ]
+  },
+  {
+   "t": "Find p_market by putting Q_market into demand. This is a **price** — NOT Q_market.",
+   "m": [
+    "p_market = a − b·Q_market   (put Q_market into demand)"
+   ]
+  }
+ ],
+ "ext-pos-cons#s#2": [
+  {
+   "t": "Find the socially best Q by setting the shifted demand equal to supply. Q_social is a **quantity**.",
+   "m": [
+    "(a + MB_E) − b·Q = e + f·Q  →  (b + f)·Q = a + MB_E − e  →  Q_social = (a + MB_E − e)/(b + f)"
+   ]
+  },
+  {
+   "t": "Find p_social by putting Q_social into supply. This is a **price** — NOT Q_social.",
+   "m": [
+    "p_social = e + f·Q_social   (put Q_social into supply)"
+   ]
+  }
+ ],
+ "ext-pos-cons#s#3": [
+  {
+   "t": "Find the height of the DWL triangle: the gap between the shifted demand and supply at Q_market. This is a **price gap**.",
+   "m": [
+    "height = (shifted demand at Q_market) − P_S(Q_market)"
+   ]
+  },
+  {
+   "t": "Find the DWL as the triangle between Q_social and Q_market: ½ × base (the quantity gap) × height.",
+   "m": [
+    "DWL = ½·|Q_market − Q_social|·(height at Q_market)"
+   ]
+  }
+ ],
+ "ext-pos-prod#s#0": [
+  {
+   "t": "Find Q_market (externality ignored) by setting demand equal to supply as usual. Q_market is a **quantity**.",
+   "m": [
+    "Demand p = a − b·Q ,  supply p = e + f·Q",
+    "Set them equal:  a − b·Q = e + f·Q  →  (b + f)·Q = a − e  →  Q_market = (a − e)/(b + f)"
+   ]
+  },
+  {
+   "t": "Find p_market by putting Q_market into demand. This is a **price** — NOT Q_market.",
+   "m": [
+    "p_market = a − b·Q_market   (put Q_market into demand)"
+   ]
+  }
+ ],
+ "ext-pos-prod#s#2": [
+  {
+   "t": "Find the socially best Q by setting the shifted supply equal to demand. Q_social is a **quantity**.",
+   "m": [
+    "a − b·Q = (e − MB_E) + f·Q  →  (b + f)·Q = a − e + MB_E  →  Q_social = (a − e + MB_E)/(b + f)"
+   ]
+  },
+  {
+   "t": "Find p_social by putting Q_social into demand. This is a **price** — NOT Q_social.",
+   "m": [
+    "p_social = a − b·Q_social   (put Q_social into demand)"
+   ]
+  }
+ ],
+ "ext-pos-prod#s#3": [
+  {
+   "t": "Find the height of the DWL triangle: the gap between the shifted supply and demand at Q_market. This is a **price gap**.",
+   "m": [
+    "height = P_D(Q_market) − (shifted supply at Q_market)"
+   ]
+  },
+  {
+   "t": "Find the DWL as the triangle between Q_social and Q_market: ½ × base (the quantity gap) × height.",
+   "m": [
+    "DWL = ½·|Q_market − Q_social|·(height at Q_market)"
+   ]
+  }
+ ],
+ "ext-neg-cons#e#0#0": [
+  {
+   "s": "P_D(Q) = P_S(Q) → Q_market",
+   "n": "150 − 3Q = 10 + Q → 4Q = 140 → Q_market = 35"
+  },
+  {
+   "s": "p_market = P_D(Q_market)",
+   "n": "p = 150 − 3·35 = 45"
+  }
+ ],
+ "ext-neg-prod#e#0#0": [
+  {
+   "s": "P_D(Q) = P_S(Q) → Q_market",
+   "n": "150 − 3Q = 10 + Q → 4Q = 140 → Q_market = 35"
+  },
+  {
+   "s": "p_market = P_D(Q_market)",
+   "n": "p = 150 − 3·35 = 45"
+  }
+ ],
+ "ext-pos-prod#e#0#0": [
+  {
+   "s": "P_D(Q) = P_S(Q) → Q_market",
+   "n": "150 − 3Q = 10 + Q → 4Q = 140 → Q_market = 35"
+  },
+  {
+   "s": "p_market = P_D(Q_market)",
+   "n": "p = 150 − 3·35 = 45"
+  }
+ ],
+ "ext-pos-cons#e#2#0": [
+  {
+   "s": "P_D(Q) = P_S(Q) → Q_market",
+   "n": "150 − 3Q = 10 + Q → 4Q = 140 → Q_market = 35"
+  },
+  {
+   "s": "p_market = P_D(Q_market)",
+   "n": "p = 150 − 3·35 = 45"
+  }
+ ],
+ "ext-neg-cons#e#0#2": [
+  {
+   "s": "130 − 3Q = 10 + Q → Q_social",
+   "n": "4Q = 120 → Q_social = 30"
+  },
+  {
+   "s": "p_social = P_S(Q_social)",
+   "n": "p = 10 + 30 = 40"
+  }
+ ],
+ "ext-neg-prod#e#0#2": [
+  {
+   "s": "150 − 3Q = 30 + Q → Q_social",
+   "n": "4Q = 120 → Q_social = 30"
+  },
+  {
+   "s": "p_social = P_D(Q_social)",
+   "n": "p = 150 − 3·30 = 60"
+  }
+ ],
+ "ext-pos-cons#e#2#2": [
+  {
+   "s": "170 − 3Q = 10 + Q → Q_social",
+   "n": "4Q = 160 → Q_social = 40"
+  },
+  {
+   "s": "p_social = P_S(Q_social)",
+   "n": "p = 10 + 40 = 50"
+  }
+ ],
+ "ext-pos-prod#e#0#2": [
+  {
+   "s": "150 − 3Q = −10 + Q → Q_social",
+   "n": "4Q = 160 → Q_social = 40"
+  },
+  {
+   "s": "p_social = P_D(Q_social)",
+   "n": "p = 150 − 3·40 = 30"
+  }
+ ],
+ "ext-pos-cons#e#1#2": [
+  {
+   "s": "240 − 2Q = 2Q → Q_social",
+   "n": "4Q = 240 → Q_social = 60"
+  },
+  {
+   "s": "p_social = P_S(Q_social)",
+   "n": "p = 2·60 = 120"
+  }
+ ],
+ "ext-neg-cons#e#0#5": [
+  {
+   "s": "tax t = 20 on consumers → Q",
+   "n": "Q = 30 (= Q_social)"
+  },
+  {
+   "s": "producers' price = P_S(Q)",
+   "n": "producers get 10 + 30 = 40"
+  },
+  {
+   "s": "consumers' price = producers' price + t",
+   "n": "consumers pay 40 + 20 = 60"
+  }
+ ],
+ "ext-neg-prod#e#0#5": [
+  {
+   "s": "tax t = 20 on producers → Q",
+   "n": "Q = 30 (= Q_social)"
+  },
+  {
+   "s": "consumers' price = P_D(Q)",
+   "n": "consumers pay 150 − 3·30 = 60"
+  },
+  {
+   "s": "producers' price = consumers' price − t",
+   "n": "producers keep 60 − 20 = 40"
+  }
+ ],
+ "ext-pos-cons#e#2#5": [
+  {
+   "s": "subsidy s = 20 to consumers → Q",
+   "n": "Q = 40 (= Q_social)"
+  },
+  {
+   "s": "producers' price = P_S(Q)",
+   "n": "producers get 10 + 40 = 50"
+  },
+  {
+   "s": "consumers' price = producers' price − s",
+   "n": "consumers pay 50 − 20 = 30"
+  }
+ ],
+ "ext-pos-prod#e#0#5": [
+  {
+   "s": "subsidy s = 20 to producers → Q",
+   "n": "Q = 40 (= Q_social)"
+  },
+  {
+   "s": "consumers' price = P_D(Q)",
+   "n": "consumers pay 150 − 3·40 = 30"
+  },
+  {
+   "s": "producers' price = consumers' price + s",
+   "n": "producers get 30 + 20 = 50"
+  }
+ ],
+ "ext-pos-cons#e#0#1": [
+  {
+   "s": "p_b = P_D(Q*)",
+   "n": "consumers pay 200 − 2·65 = 70"
+  },
+  {
+   "s": "p_s = p_b + s",
+   "n": "producers get 70 + 60 = 130"
+  }
+ ],
+ "ext-pos-cons#e#1#5": [
+  {
+   "s": "s* = MB_E",
+   "n": "s* = 40 (per vaccine)"
+  },
+  {
+   "s": "cost = s*·Q_social",
+   "n": "cost 40 · 60 = 2,400 (total)"
+  }
+ ],
+ "mono-vs-comp#s#1": [
+  {
+   "t": "Find the **competition** quantity Q_c by setting demand equal to supply (= MC). Q_c is a **quantity**.",
+   "m": [
+    "P_D(Q) = MC(Q) → Q_c"
+   ]
+  },
+  {
+   "t": "Find the competition price p_c by putting Q_c into demand. Price = MC. p_c is a **price** — NOT Q_c.",
+   "m": [
+    "p_c = P_D(Q_c)"
+   ]
+  }
+ ],
+ "mono-vs-comp#s#2": [
+  {
+   "t": "Find the **monopoly** quantity Q_m with the same MC, but set MR = MC. Q_m is a **quantity**.",
+   "m": [
+    "MR(Q) = MC(Q) → Q_m"
+   ]
+  },
+  {
+   "t": "Find the monopoly price p_m by putting Q_m into demand. p_m is a **price** — NOT Q_m.",
+   "m": [
+    "p_m = P_D(Q_m)"
+   ]
+  }
+ ],
+ "mono-vs-comp#e#0#0": [
+  {
+   "s": "P_D(Q) = P_S(Q) → Q_c",
+   "n": "1200 − 4Q = 2Q → Q_c = 200"
+  },
+  {
+   "s": "p_c = P_D(Q_c)",
+   "n": "p_c = 1200 − 4·200 = 400"
+  }
+ ],
+ "mono-vs-comp#e#1#0": [
+  {
+   "s": "MR(Q) = MC → Q_m",
+   "n": "100 − 2Q = 10 → Q_m = 45"
+  },
+  {
+   "s": "p_m = P_D(Q_m)",
+   "n": "p_m = 100 − 45 = 55"
+  }
+ ],
+ "mono-vs-comp#e#1#1": [
+  {
+   "s": "P_D(Q) = MC → Q_c",
+   "n": "100 − Q = 10 → Q_c = 90"
+  },
+  {
+   "s": "p_c = MC",
+   "n": "p_c = 10"
+  }
+ ],
+ "mono-vs-comp#e#2#0": [
+  {
+   "s": "competition, long run: AC = TC/q",
+   "n": "AC = 3q + 1 + 12/q"
+  },
+  {
+   "s": "dAC/dq = 0 → q*",
+   "n": "3 − 12/q² = 0 → 3 = 12/q² → q = 2 (one firm's q)"
+  },
+  {
+   "s": "p_LR = min AC = AC(q*)",
+   "n": "p = AC(2) = 6 + 1 + 6 = 13 (a price)"
+  }
+ ],
+ "mono-vs-comp#e#2#1": [
+  {
+   "s": "Q = Q_D(p_LR)",
+   "n": "Q = 121 − 13 = 108 (market)"
+  },
+  {
+   "s": "n = Q/q",
+   "n": "n = 108/2 = 54 firms"
+  }
+ ],
+ "mono-vs-comp#e#2#2": [
+  {
+   "s": "monopoly with this TC: MR from p = P_D(Q)",
+   "n": "p = 121 − Q → MR = 121 − 2Q"
+  },
+  {
+   "s": "MC = dTC/dQ",
+   "n": "MC = 6Q + 1"
+  },
+  {
+   "s": "MR = MC → Q_m",
+   "n": "121 − 2Q = 6Q + 1 → Q = 15"
+  }
+ ]
+}

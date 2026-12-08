@@ -3887,6 +3887,43 @@ N["pc-srlr"]["steps"][4]["t"] += " First find q_LR (where AC is lowest), then pu
 N["pc-lr"]["steps"][2]["t"] += " q_LR is a quantity; p_LR = AC(q_LR) is a price — don't mix them up."
 N["pc-shock"]["steps"][3]["m"] = ["p_LR = min AC = AC(q*)   (q* from dAC/dq = 0; put it into AC)", "n_new = Q_D,new(p_LR) / q*"]
 
+# ============================================================ ONE RESULT PER STEP (split_steps/*.json) — applied last, before the glossary
+#   "page#s#i": [ {t, m}, ... ]   replaces step i with these steps
+#   "page#e#j#k": [ {s, n}, ... ] replaces line k of example j with these lines
+_spdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "split_steps")
+if os.environ.get("DUMP_PAGES"):
+    json.dump({k: dict(title=n["title"], steps=[dict(i=i, t=st["t"], m=st.get("m", [])) for i, st in enumerate(n["steps"])],
+                       examples=[dict(j=j, src=e["src"], q=e.get("q"), lines=[dict(k=kk, s=l.get("s"), n=l.get("n")) if isinstance(l, dict) else dict(k=kk, raw=l)
+                                 for kk, l in enumerate(e["lines"])]) for j, e in enumerate(n["examples"])])
+               for k, n in N.items() if n["type"] == "recipe" and n.get("tag") not in ("Definitions",)},
+              open(os.environ["DUMP_PAGES"], "w"), ensure_ascii=False, indent=1)
+if os.path.isdir(_spdir):
+    _sp = {}
+    for f in sorted(os.listdir(_spdir)):
+        if f.endswith(".json"): _sp.update(json.load(open(os.path.join(_spdir, f))))
+    _steps = sorted([(k.split("#")[0], int(k.split("#")[2]), v) for k, v in _sp.items() if k.split("#")[1] == "s"], key=lambda x: -x[1])
+    _exl = sorted([(k.split("#")[0], int(k.split("#")[2]), int(k.split("#")[3]), v) for k, v in _sp.items() if k.split("#")[1] == "e"], key=lambda x: -x[2])
+    _bad = 0
+    for pg, i, v in _steps:
+        if pg in N and i < len(N[pg]["steps"]):
+            N[pg]["steps"][i:i+1] = [dict(t=x["t"], m=list(x.get("m", []))) for x in v]
+        else: _bad += 1
+    for pg, j, kk, v in _exl:
+        if pg in N and j < len(N[pg]["examples"]) and kk < len(N[pg]["examples"][j]["lines"]):
+            N[pg]["examples"][j]["lines"][kk:kk+1] = [dict(s=x["s"], n=x["n"]) for x in v]
+        else: _bad += 1
+    print("split steps:", len(_steps), "example lines:", len(_exl), "bad:", _bad)
+    # re-attach "Forgot how?" links on pages whose steps were split (each tool once per page)
+    for pg in {x[0] for x in _steps}:
+        if pg not in N or N[pg].get("tag") in _skip_tags: continue
+        done = {t["to"] for st in N[pg]["steps"] for t in st.get("tools", [])}
+        for st in N[pg]["steps"]:
+            text = st["t"] + " " + " ".join(st.get("m", []))
+            for tool_id, q, pat in FORGOT:
+                if tool_id in done or tool_id not in N: continue
+                if _re2.search(pat, text, _re2.I):
+                    st.setdefault("tools", []).append(dict(to=tool_id, q=q)); done.add(tool_id)
+
 # ============================================================ GLOSSARY: explain each term the first time it is used on a page
 # Rendered as a small grey "(= …)" after the term. Marker syntax: ⟨= gloss⟩ (both renderers turn it into a span).
 GLOSS = [

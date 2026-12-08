@@ -1,0 +1,804 @@
+{
+ "cc-cd#s#1": [
+  {
+   "t": "Find the **money** spent on each good as share × budget M. This number is money (dkk), not the amount of the good.",
+   "m": [
+    "money on x = [a/(a+b)] · M",
+    "money on y = [b/(a+b)] · M"
+   ]
+  },
+  {
+   "t": "Find x* and y* by dividing that money by the good's price. x* and y* are quantities (units of the good).",
+   "m": [
+    "x* = [a/(a+b)] · M / p_x",
+    "y* = [b/(a+b)] · M / p_y"
+   ]
+  }
+ ],
+ "cc-cd#s#3": [
+  {
+   "t": "**Show the method** if they ask for it. First find the MRS = MU_x / MU_y.",
+   "m": [
+    "MRS = MU_x / MU_y = (a·y) / (b·x)"
+   ]
+  },
+  {
+   "t": "Set the MRS equal to the price ratio p_x / p_y and solve for y in terms of x. This is a rule linking y to x — not y* yet.",
+   "m": [
+    "(a·y)/(b·x) = p_x/p_y  →  y = (b/a)·(p_x/p_y)·x"
+   ]
+  },
+  {
+   "t": "Find x* by putting that rule into the budget and solving for x.",
+   "m": [
+    "into budget:  p_x·x·(1 + b/a) = M  →  x* = [a/(a+b)]·M/p_x  (= the shortcut)"
+   ]
+  }
+ ],
+ "cc-comp#s#1": [
+  {
+   "t": "Find x* by putting the ratio (y = (a/b)·x) into the budget and solving for x.",
+   "m": [
+    "p_x·x + p_y·y = M",
+    "p_x·x + p_y·(a/b)·x = M",
+    "x·(p_x + (a/b)·p_y) = M",
+    "x* = M / (p_x + (a/b)·p_y)"
+   ]
+  },
+  {
+   "t": "Find y* by putting x* back into the ratio. Don't stop at x* — you need both goods.",
+   "m": [
+    "y* = (a/b)·x*"
+   ]
+  }
+ ],
+ "pc-lr#s#1": [
+  {
+   "t": "Find AC (TC divided by q) and MC (derivative of TC) of one firm.",
+   "m": [
+    "TC = f·q² + e·q + F  →  AC = f·q + e + F/q ,  MC = 2f·q + e"
+   ]
+  },
+  {
+   "t": "Find q_LR = the quantity where AC is lowest: set **MC = AC** (or dAC/dq = 0) and solve for q. q_LR is one firm's quantity, not a price — the lowest AC itself comes in the next step.",
+   "m": [
+    "MC = AC → q_LR",
+    "MC = AC:  2f·q + e = f·q + e + F/q  →  f·q = F/q  →  q² = F/f  →  q_LR = √(F/f)"
+   ]
+  }
+ ],
+ "pc-lr#s#3": [
+  {
+   "t": "Find total Q (the **market** Q) by putting that price into market demand.",
+   "m": [
+    "Q = Q_D(p_LR)"
+   ]
+  },
+  {
+   "t": "Find the number of firms n by dividing the market Q by one firm's q_LR.",
+   "m": [
+    "n = Q / q_LR"
+   ]
+  },
+  {
+   "t": "Check that profit = 0 for one firm.",
+   "m": [
+    "π = p_LR·q_LR − TC(q_LR) = 0"
+   ]
+  }
+ ],
+ "mono-pd#s#1": [
+  {
+   "t": "In each market, set MR = MC and solve for that market's Q. Q is a quantity.",
+   "m": [
+    "market 1: MR_1 = MC_1",
+    "market 2: MR_2 = MC_2",
+    "each market:  a_i − 2b_i·Q_i = c_i  →  Q_i = (a_i − c_i)/(2b_i)"
+   ]
+  },
+  {
+   "t": "Find each market's price P by putting its Q into **that market's demand** (not MR!). P is a price.",
+   "m": [
+    "P_i = a_i − b_i·Q_i"
+   ]
+  },
+  {
+   "t": "Find each market's profit by subtracting cost from revenue P·Q.",
+   "m": [
+    "π_i = P_i·Q_i − TC_i(Q_i)"
+   ]
+  }
+ ],
+ "mono-pd#s#4": [
+  {
+   "t": "If MC rises with **total** output (e.g. TC = 2Q²), set MR₁ = MR₂ = MC(q₁ + q₂) and solve for q₁ and q₂.",
+   "m": [
+    "MR_1(q_1) = MR_2(q_2) = MC(q_1 + q_2)"
+   ]
+  },
+  {
+   "t": "Check the signs: if one q comes out **negative**, that market isn't served. Set that q to 0 and redo with the other market only.",
+   "m": [
+    "q_i < 0 → set q_i = 0"
+   ]
+  }
+ ],
+ "mono-cap#s#1": [
+  {
+   "t": "If the **cap is below the competitive price**, find the Q the firm sells where MC = cap (with flat MC below the cap, the firm makes nothing). This is what is **supplied**.",
+   "m": [
+    "Q = MC⁻¹(p̄)"
+   ]
+  },
+  {
+   "t": "Find the shortage by putting the cap into demand (what buyers want) and subtracting the Q supplied. There is a shortage and some DWL.",
+   "m": [
+    "shortage = Q_D(p̄) − Q"
+   ]
+  }
+ ],
+ "mono-cap#s#3": [
+  {
+   "t": "Set the cap at MC for the **best cap for consumers** (the competitive price). The cap is a price.",
+   "m": [
+    "p̄ = MC"
+   ]
+  },
+  {
+   "t": "Find Q by putting p = MC into demand. Q is a quantity.",
+   "m": [
+    "Q = Q_D(MC)",
+    "p̄ = MC = c:  c = a − b·Q  →  Q = (a − c)/b"
+   ]
+  },
+  {
+   "t": "Find CS at the cap with the triangle under demand and above p̄.",
+   "m": [
+    "CS = ½·(top − p̄)·Q"
+   ]
+  }
+ ],
+ "sd-eq#s#2": [
+  {
+   "t": "Set demand equal to supply (both in the same form).",
+   "m": [
+    "Q_D(p) = Q_S(p)   (or P_D(Q) = P_S(Q))"
+   ]
+  },
+  {
+   "t": "Solve it for the **first** unknown: p* if both curves are Q = …, or Q* if both curves are p = …. This gives only ONE of the two numbers.",
+   "m": [
+    "Q_D(p) = Q_S(p) → p*",
+    "inverse:  a − b·Q = e + f·Q  →  (b + f)·Q = a − e  →  Q* = (a − e)/(b + f)",
+    "direct:  c − d·p = g + h·p  →  (d + h)·p = c − g  →  p* = (c − g)/(d + h)"
+   ]
+  }
+ ],
+ "sd-eq#s#3": [
+  {
+   "t": "If you found p* (direct form), find Q* by putting p* back into demand or supply. Q* is a quantity.",
+   "m": [
+    "Q* = Q_D(p*)",
+    "direct:  Q* = c − d·p*"
+   ]
+  },
+  {
+   "t": "If you found Q* (inverse form), find p* by putting Q* back into demand or supply. p* is a price.",
+   "m": [
+    "inverse:  p* = a − b·Q*"
+   ]
+  }
+ ],
+ "sd-tax#s#2": [
+  {
+   "t": "Solve for p_s, the price the **seller** keeps. (Inverse form p = …: you get Q* first instead.)",
+   "m": [
+    "direct:  c − d·(p_s + t) = g + h·p_s  →  (d + h)·p_s = c − g − d·t  →  p_s = (c − g − d·t)/(d + h)",
+    "inverse:  (a − b·Q) − t = e + f·Q  →  Q* = (a − e − t)/(b + f)"
+   ]
+  },
+  {
+   "t": "Find p_b, the price the **buyer** pays, by adding t to p_s. (Inverse form: put Q* into demand to get p_b, then p_s = p_b − t.)",
+   "m": [
+    "p_s → p_b = p_s + t",
+    "inverse:  p_b = a − b·Q*",
+    "inverse:  p_s = p_b − t"
+   ]
+  },
+  {
+   "t": "Find Q by putting p_s into supply (or p_b into demand). Q is a quantity, not a price.",
+   "m": [
+    "Q = Q_S(p_s)"
+   ]
+  }
+ ],
+ "sd-subsidy#s#1": [
+  {
+   "t": "Put p_s = p_b + s in, set demand equal to supply, and solve for Q*. Q* is a quantity.",
+   "m": [
+    "inverse curves: demand(Q) = supply(Q) − s",
+    "a − b·Q = (e + f·Q) − s  →  (b + f)·Q = a − e + s  →  Q* = (a − e + s)/(b + f)"
+   ]
+  },
+  {
+   "t": "Find p_b, the price **buyers** pay, by putting Q* into demand.",
+   "m": [
+    "p_b = a − b·Q*"
+   ]
+  },
+  {
+   "t": "Find p_s, the price **sellers** get, by adding s to p_b.",
+   "m": [
+    "p_s = p_b + s"
+   ]
+  }
+ ],
+ "sd-welfare#s#1": [
+  {
+   "t": "Find CS = ½ · (top − price) · Q. Do this before and after the tax (after: use p_b, the price buyers pay).",
+   "m": [
+    "CS = ½·(top − p_b)·Q"
+   ]
+  },
+  {
+   "t": "Find the CS lost by subtracting CS after from CS before.",
+   "m": [
+    "CS lost = CS_before − CS_after"
+   ]
+  }
+ ],
+ "ext-pos#s#1": [
+  {
+   "t": "Find Q_social by setting social demand equal to supply. Q_social is a quantity.",
+   "m": [
+    "P_social(Q) = P_S(Q) → Q_social",
+    "(a + MB_E) − b·Q = e + f·Q  →  Q_social = (a + MB_E − e)/(b + f)"
+   ]
+  },
+  {
+   "t": "Find the price by putting Q_social into supply.",
+   "m": [
+    "p = e + f·Q_social"
+   ]
+  }
+ ],
+ "cc-inverse#s#2": [
+  {
+   "t": "Find p_x by putting p_y (in terms of p_x) and the target bundle into the budget p_x·x + p_y·y = M and solving.",
+   "m": [
+    "p_y = p_x / MRS  →  p_x·x + (p_x / MRS)·y = M",
+    "p_x·(x + y / MRS) = M  →  p_x = M / (x + y / MRS)"
+   ]
+  },
+  {
+   "t": "Find p_y by putting that p_x back into p_y = p_x / MRS. Don't stop at p_x — they want both prices.",
+   "m": [
+    "p_y = p_x / MRS"
+   ]
+  }
+ ],
+ "cc-cd#e#0#1": [
+  {
+   "s": "money on x = share_x·M",
+   "n": "Money on x = ¼ · 80 = 20"
+  },
+  {
+   "s": "x* = money on x / p_x",
+   "n": "x* = 20 / 4 = 5"
+  }
+ ],
+ "cc-cd#e#0#2": [
+  {
+   "s": "money on y = share_y·M",
+   "n": "Money on y = ¾ · 80 = 60"
+  },
+  {
+   "s": "y* = money on y / p_y",
+   "n": "y* = 60 / 2 = 30"
+  }
+ ],
+ "cc-cd#e#1#0": [
+  {
+   "s": "money on x = share_x·M",
+   "n": "Money on x is still 20"
+  },
+  {
+   "s": "x* = money on x / p_x",
+   "n": "x* = 20 / 4 = 5 (unchanged)"
+  }
+ ],
+ "cc-cd#e#1#1": [
+  {
+   "s": "money on y = share_y·M",
+   "n": "Money on y is still 60"
+  },
+  {
+   "s": "y* = money on y / p_y",
+   "n": "y* = 60 / 4 = 15"
+  }
+ ],
+ "cc-cd#e#5#0": [
+  {
+   "s": "C* = [a/(a+b)]·M/p_C",
+   "n": "C* = ½·160/20 = 4"
+  },
+  {
+   "s": "S* = [b/(a+b)]·M/p_S",
+   "n": "S* = ½·160/40 = 2"
+  }
+ ],
+ "cc-subs#e#2#0": [
+  {
+   "s": "MU_x/p_x vs MU_y/p_y",
+   "n": "A: x: 4/1 = 4, y: 2/1 = 2 → x wins"
+  },
+  {
+   "s": "x* = M / p_x ,  y* = 0",
+   "n": "A: x* = 100, y* = 0"
+  }
+ ],
+ "cc-subs#e#2#1": [
+  {
+   "s": "MU_x/p_x vs MU_y/p_y",
+   "n": "B: x: 4/1.5 ≈ 2.67, y: 2 → x still wins"
+  },
+  {
+   "s": "x* = M / p_x ,  y* = 0",
+   "n": "B: x* = 100/1.5 ≈ 66.67, y* = 0"
+  }
+ ],
+ "cc-comp#e#0#1": [
+  {
+   "s": "p_x·(4y) + p_y·y = M → y*",
+   "n": "Before: 4y + y = 100 → y = 20"
+  },
+  {
+   "s": "x* = 4·y*",
+   "n": "Before: x = 4·20 = 80"
+  }
+ ],
+ "cc-comp#e#0#2": [
+  {
+   "s": "p_x·(4y) + p_y·y = M → y*",
+   "n": "After: 1.5·(4y) + y = 100 → 7y = 100 → y ≈ 14.29"
+  },
+  {
+   "s": "x* = 4·y*",
+   "n": "After: x = 4·14.29 ≈ 57.14"
+  }
+ ],
+ "cc-comp#e#1#2": [
+  {
+   "s": "→ x*",
+   "n": "x = 20"
+  },
+  {
+   "s": "y* = 2·x*",
+   "n": "y = 2·20 = 40"
+  },
+  {
+   "s": "U* = min{2x*, y*}",
+   "n": "U = min{40, 40} = 40"
+  }
+ ],
+ "cc-comp#e#2#1": [
+  {
+   "s": "P_B·(2F) + P_F·F = M → F*",
+   "n": "30·2F + 100F = 400 → 160F = 400 → F = 2.5"
+  },
+  {
+   "s": "B* = 2·F*",
+   "n": "B = 2·2.5 = 5"
+  }
+ ],
+ "pc-lr#e#0#3": [
+  {
+   "s": "Q = Q_D(p_LR)   (the market Q)",
+   "n": "Q = 40 − 12 = 28"
+  },
+  {
+   "s": "n = Q / q_LR",
+   "n": "n = 28 / 4 = 7"
+  }
+ ],
+ "pc-lr#e#1#1": [
+  {
+   "s": "dAC/dQ = 0",
+   "n": "Where AC is lowest: 15 − 65/Q² = 0"
+  },
+  {
+   "s": "→ q_LR   (a quantity, not the lowest AC)",
+   "n": "Q = √(65/15) ≈ 2.08"
+  }
+ ],
+ "pc-lr#e#2#2": [
+  {
+   "s": "Q = Q_D(p_LR)   (the market Q)",
+   "n": "Q = 140"
+  },
+  {
+   "s": "n = Q/q",
+   "n": "n = 28"
+  }
+ ],
+ "mono-basic#e#3#1": [
+  {
+   "s": "MR = MC → Q*",
+   "n": "20 − 4Q = 4 + 4Q → Q = 2"
+  },
+  {
+   "s": "P* = P(Q*)   (demand, not MR)",
+   "n": "P = 20 − 2·2 = 16"
+  }
+ ],
+ "mono-pd#e#0#0": [
+  {
+   "s": "MR_R(Q) = MC_R → Q*",
+   "n": "Rural: 22 − 4Q = 14 → Q = 2"
+  },
+  {
+   "s": "P = P_R(Q*)",
+   "n": "Rural: P = 22 − 2·2 = 18"
+  },
+  {
+   "s": "π = P·Q − TC_R",
+   "n": "Rural: π = 36 − 28 = 8"
+  }
+ ],
+ "mono-pd#e#0#1": [
+  {
+   "s": "MR_U(Q) = MC_U → Q*",
+   "n": "Urban: 20 − 2Q = 4 → Q = 8"
+  },
+  {
+   "s": "P = P_U(Q*)",
+   "n": "Urban: P = 20 − 8 = 12"
+  },
+  {
+   "s": "π = P·Q − TC_U",
+   "n": "Urban: π = 96 − 32 = 64"
+  }
+ ],
+ "mono-pd#e#1#2": [
+  {
+   "s": "q_1 = 0:  MR_2(q_2) = MC(q_2) → q_2",
+   "n": "Only market 2: 80 − 4q₂ = 4q₂ → q₂ = 10"
+  },
+  {
+   "s": "p_2 = P_2(q_2)",
+   "n": "p₂ = 80 − 2·10 = 60"
+  }
+ ],
+ "mono-pd#e#2#1": [
+  {
+   "s": "MR_A = MC → Q_A",
+   "n": "150 − 3Q_A = 4Q_A + 50 → Q_A ≈ 14.3"
+  },
+  {
+   "s": "p_A = P_A(Q_A)",
+   "n": "p_A = 150 − 1.5·14.3 ≈ 128.6"
+  }
+ ],
+ "mono-pd#e#2#2": [
+  {
+   "s": "MR_B = MC → Q_B",
+   "n": "330 − 6Q_B = 4Q_B + 50 → Q_B = 28"
+  },
+  {
+   "s": "p_B = P_B(Q_B)",
+   "n": "p_B = 330 − 3·28 = 246"
+  }
+ ],
+ "mono-welfare#e#2#0": [
+  {
+   "s": "MR = MC → Q*",
+   "n": "24 − 2Q = 2Q → Q = 6"
+  },
+  {
+   "s": "p* = P_D(Q*)",
+   "n": "p = 24 − 6 = 18"
+  }
+ ],
+ "mono-welfare#e#2#1": [
+  {
+   "s": "P_D(Q) = MC → Q_c",
+   "n": "24 − Q = 2Q → Q_c = 8"
+  },
+  {
+   "s": "p_c = P_D(Q_c)",
+   "n": "p_c = 24 − 8 = 16"
+  }
+ ],
+ "mono-welfare#e#4#0": [
+  {
+   "s": "MR = MC → Q*",
+   "n": "210 − 2Q = 4Q + 50 → Q* = 26.67"
+  },
+  {
+   "s": "p* = P_D(Q*)",
+   "n": "p* = 183.33"
+  },
+  {
+   "s": "MC(Q*)",
+   "n": "MC(Q*) = 156.67"
+  }
+ ],
+ "mono-welfare#e#4#3": [
+  {
+   "s": "competition: P_D = MC → Q_c",
+   "n": "210 − Q = 4Q + 50 → Q = 32"
+  },
+  {
+   "s": "p_c = P_D(Q_c)",
+   "n": "p = 178"
+  },
+  {
+   "s": "CS_c = ½·(top − p_c)·Q_c",
+   "n": "CS 512"
+  },
+  {
+   "s": "PS_c = area between p_c and MC",
+   "n": "PS 2048"
+  }
+ ],
+ "mono-welfare#e#4#5": [
+  {
+   "s": "p*/MC(Q*)",
+   "n": "183.33/156.67 ≈ 1.17"
+  },
+  {
+   "s": "Lerner: L = (p* − MC)/p*",
+   "n": "L = 26.67/183.33 ≈ 0.15"
+  }
+ ],
+ "mono-cap#e#0#1": [
+  {
+   "s": "p̄ = MC",
+   "n": "Best cap = MC = 14"
+  },
+  {
+   "s": "Q = Q_D(p̄)",
+   "n": "14 = 22 − 2Q → Q = 4"
+  }
+ ],
+ "mono-cap#e#1#1": [
+  {
+   "s": "Q = MC⁻¹(p̄)   (supplied)",
+   "n": "cap 14: Q = 7"
+  },
+  {
+   "s": "Q_D(p̄)   (demanded)",
+   "n": "demand 10"
+  },
+  {
+   "s": "shortage = Q_D(p̄) − Q",
+   "n": "shortage 3"
+  }
+ ],
+ "mono-subsidy#e#0#2": [
+  {
+   "s": "Cost = s·Q_c",
+   "n": "Cost = 90 · 90 = 8100"
+  },
+  {
+   "s": "p = P(Q_c)",
+   "n": "price paid = 100 − 90 = 10"
+  }
+ ],
+ "mono-subsidy#e#0#3": [
+  {
+   "s": "CS = ½·(top − p)·Q_c",
+   "n": "With subsidy: CS = ½·90·90 = 4050"
+  },
+  {
+   "s": "PS = (p + s − MC)·Q_c",
+   "n": "PS = (10 + 90 − 10)·90 = 8100"
+  },
+  {
+   "s": "W = CS + PS − s·Q_c",
+   "n": "minus 8100 → W = 4050"
+  }
+ ],
+ "sd-elast#e#0#0": [
+  {
+   "s": "ΔQ_D/ΔP   (slope, not ε)",
+   "n": "Demand: ΔQ/ΔP = −½"
+  },
+  {
+   "s": "ε_D = (ΔQ_D/ΔP)·P*/Q*",
+   "n": "ε_D = −½ · 100/50 = −1"
+  }
+ ],
+ "sd-elast#e#0#1": [
+  {
+   "s": "ΔQ_S/ΔP   (slope, not ε)",
+   "n": "Supply: Q = p/2 → ΔQ/ΔP = ½"
+  },
+  {
+   "s": "ε_S = (ΔQ_S/ΔP)·P*/Q*",
+   "n": "ε_S = ½ · 100/50 = 1"
+  }
+ ],
+ "sd-elast#e#1#0": [
+  {
+   "s": "|ε| = 1 at p = a/(2b)",
+   "n": "p = 286/40 = 7.15"
+  },
+  {
+   "s": "Q = a − b·p",
+   "n": "Q = 143"
+  }
+ ],
+ "sd-elast#e#1#1": [
+  {
+   "s": "Q = a − b·p",
+   "n": "p = 11.44: Q = 57.2"
+  },
+  {
+   "s": "ε = (ΔQ/ΔP)·P/Q",
+   "n": "ε = −20·11.44/57.2 = −4"
+  }
+ ],
+ "sd-elast#e#1#2": [
+  {
+   "s": "Q = a − b·p",
+   "n": "p = 3.30: Q = 220"
+  },
+  {
+   "s": "ε = (ΔQ/ΔP)·P/Q",
+   "n": "ε = −0.3"
+  }
+ ],
+ "sd-tax#e#0#3": [
+  {
+   "s": "p_b = p_s + t",
+   "n": "p_b = 18 + 8 = 26"
+  },
+  {
+   "s": "Q = Q_S(p_s)",
+   "n": "Q = ½·18 − 2 = 7"
+  }
+ ],
+ "sd-tax#e#1#2": [
+  {
+   "s": "p_b = p_s + t",
+   "n": "p_b = 14 + 3 = 17"
+  },
+  {
+   "s": "Q = Q_D(p_b)",
+   "n": "Q = 23 − 17 = 6"
+  }
+ ],
+ "sd-tax#e#2#3": [
+  {
+   "s": "p_b = P_D(Q*)",
+   "n": "p_b = 30 − 12 = 18"
+  },
+  {
+   "s": "p_s = p_b − t",
+   "n": "p_s = 18 − 10 = 8"
+  }
+ ],
+ "sd-subsidy#e#0#1": [
+  {
+   "s": "p_b = P_D(Q*)",
+   "n": "consumers pay 200 − 2·65 = 70"
+  },
+  {
+   "s": "p_s = p_b + s",
+   "n": "producers get 70 + 60 = 130"
+  }
+ ],
+ "sd-welfare#e#2#0": [
+  {
+   "s": "Q_D(p_s + t) = Q_S(p_s) → p_s",
+   "n": "150 − 15(p_s + 2) = 10p_s → p_s = 4.8"
+  },
+  {
+   "s": "p_b = p_s + t",
+   "n": "p_b = 6.8"
+  },
+  {
+   "s": "Q = Q_S(p_s)",
+   "n": "Q = 48"
+  }
+ ],
+ "sd-welfare#e#3#0": [
+  {
+   "s": "P_D = P_S → q*",
+   "n": "q* = 10"
+  },
+  {
+   "s": "p* = P_D(q*)",
+   "n": "p* = 2.5"
+  },
+  {
+   "s": "CS = ½·q*·(top − p*)",
+   "n": "CS = ½·10·5 = 25"
+  },
+  {
+   "s": "PS = ½·q*·(p* − bottom of supply)",
+   "n": "PS = ½·10·2 = 10"
+  },
+  {
+   "s": "W = CS + PS",
+   "n": "W = 35"
+  }
+ ],
+ "sd-welfare#e#3#1": [
+  {
+   "s": "P_D(q) − τ = P_S(q) → q",
+   "n": "6.1 − ½q = 0.5 + q/5 → q = 8"
+  },
+  {
+   "s": "p_s = P_S(q)",
+   "n": "p_s = 2.1"
+  },
+  {
+   "s": "p_b = p_s + τ",
+   "n": "p_b = 3.5"
+  }
+ ],
+ "sd-welfare#e#3#2": [
+  {
+   "s": "CS after",
+   "n": "CS = ½·8·4 = 16"
+  },
+  {
+   "s": "PS after",
+   "n": "PS = ½·8·1.6 = 6.4"
+  },
+  {
+   "s": "revenue = τ·q",
+   "n": "revenue = 1.4·8 = 11.2"
+  }
+ ],
+ "ext-pos#e#0#1": [
+  {
+   "s": "(a + MB_E) − b·Q = e + f·Q → Q_social",
+   "n": "240 − 2Q = 2Q → Q = 60"
+  },
+  {
+   "s": "p = e + f·Q_social",
+   "n": "price = 120"
+  }
+ ],
+ "ext-pos#e#0#4": [
+  {
+   "s": "s_old·Q_old",
+   "n": "Spending: 60·65 = 3900"
+  },
+  {
+   "s": "s*·Q_social",
+   "n": "40·60 = 2400"
+  },
+  {
+   "s": "s_old·Q_old − s*·Q_social",
+   "n": "→ 1500 less"
+  }
+ ],
+ "ext-coase#e#0#2": [
+  {
+   "s": "ΔU_Greg",
+   "n": "Greg loses 6 by stopping"
+  },
+  {
+   "s": "ΔU_you",
+   "n": "you gain 9"
+  },
+  {
+   "s": "ΔU_Greg ≤ payment ≤ ΔU_you",
+   "n": "pay him between 6 and 9"
+  }
+ ],
+ "cc-inverse#e#0#3": [
+  {
+   "s": "→ p_x",
+   "n": "p_x = 0.5"
+  },
+  {
+   "s": "p_y = 32·p_x",
+   "n": "p_y = 32·0.5 = 16"
+  }
+ ]
+}
