@@ -1,0 +1,1069 @@
+{
+ "pc-srlr": {
+  "add_spot": [
+   "\"explain what will happen to prices (and why)\" when we move from the short run to the long run",
+   "\"is consumer surplus higher or lower in the long run?\" / \"have consumers become more or less price sensitive?\"",
+   "\"too much or not enough competition in the short run?\""
+  ],
+  "add_steps": [
+   {
+    "t": "Explain **why the price moves** from the short run to the long run: profit or loss makes firms enter or leave, this shifts market supply, and the price moves until p = min AC (profit 0).",
+    "m": [
+     "π_SR < 0 → firms leave → fewer firms → market supply shifts LEFT → p rises → stops at p = min AC (π = 0)",
+     "π_SR > 0 → firms enter → more firms → market supply shifts RIGHT → p falls → stops at p = min AC (π = 0)"
+    ]
+   },
+   {
+    "t": "Find what happens to **consumers**: compare p_LR with p_SR. Then compute CS in both (a money amount) if they ask for numbers.",
+    "m": [
+     "p_LR > p_SR → fewer units AND more paid per unit → CS falls",
+     "p_LR < p_SR → more units AND less paid per unit → CS rises",
+     "CS = ½·(top of demand − p)·Q   (once with p_SR and Q_SR, once with p_LR and Q_LR)"
+    ]
+   },
+   {
+    "t": "Find whether consumers became **more or less price sensitive**: compute ε = (ΔQ/ΔP)·P/Q at the short-run point and at the long-run point, and compare |ε|.",
+    "m": [
+     "|ε_LR| > |ε_SR| → more price sensitive ;  |ε_LR| < |ε_SR| → less price sensitive",
+     "straight demand: higher p (lower Q) → bigger |ε|"
+    ]
+   },
+   {
+    "t": "Say whether there was **too much or too little competition** in the short run, using the sign of short-run profit.",
+    "m": [
+     "π_SR < 0 → too many firms (too much competition) → some leave",
+     "π_SR > 0 → too few firms (not enough competition) → new firms enter"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**Why does the price move? Give the whole chain.** A loss is a signal that there are too many firms: firms **leave**, market supply shifts **left**, and the price **rises**. A profit attracts new firms: they **enter**, market supply shifts **right**, and the price **falls**. Entry or exit stops only at p = min AC, because there profit = 0 and nobody wants to enter or leave.",
+   "**Consumer surplus without calculating.** If the long-run price is higher, consumers buy fewer units and pay more for each unit they still buy, so CS **falls**. If the long-run price is lower, they buy more units and pay less per unit, so CS **rises**.",
+   "**Price sensitivity on a straight demand line.** Moving **up** the line (higher p, lower Q) makes |ε| = |ΔQ/ΔP|·P/Q bigger: consumers become **more** price sensitive. Moving down makes them less price sensitive. The slope does not change, only P/Q."
+  ],
+  "write": "**From the short run to the long run (TC = q² + 4q + 16, p_SR = 10, demand Q = 40 − p).**\n\n**Short run (the number of firms is fixed)**\n\n1. The firm is a price taker, so it sets p = MC: 10 = 2q + 4 → 2q = 6 → q = 3.\n2. Profit: π = p·q − TC(q) = 10·3 − (9 + 12 + 16) = 30 − 37 = −7 (a loss).\n3. Produce or shut down? AVC = q + 4, so min AVC = 4 (at q = 0). p = 10 > 4, so the firm keeps producing in the short run: it loses 7 instead of FC = 16.\n4. Market quantity: Q = 40 − 10 = 30, so n = Q/q = 30/3 = **10 firms**.\n\n**Why the price moves**\n\n5. Firms make a loss, so in the long run some firms **leave** the market (in the long run a firm can avoid all its costs by leaving).\n6. With fewer firms, the market supply curve **shifts left**, so the price **rises**.\n7. Firms keep leaving as long as profit < 0. Exit stops when the price has risen to the bottom of AC, because there profit = 0. So p_LR = min AC.\n\n**Long run**\n\n8. Find one firm's q at the bottom of AC: AC = q + 4 + 16/q, so dAC/dq = 1 − 16/q² = 0 → q² = 16 → q = 4.\n9. Long-run price: p = AC(4) = 4 + 4 + 16/4 = **12**.\n10. Market quantity: Q = 40 − 12 = 28, so n = 28/4 = **7 firms**. Profit: π = 12·4 − (16 + 16 + 16) = 0.\n\n**Consumers**\n\n11. The price rises from 10 to 12, so consumers buy fewer units (30 → 28) and pay more for each unit they still buy. CS falls: ½·(40 − 10)·30 = 450 in the short run, ½·(40 − 12)·28 = 392 in the long run.\n\n| | Short run | Long run |\n|---|---|---|\n| Price | 10 | 12 |\n| Output per firm | 3 | 4 |\n| Number of firms | 10 | 7 |\n| Market Q | 30 | 28 |\n| Profit per firm | −7 | 0 |\n| Consumer surplus | 450 | 392 |\n\n**Answer:** In the short run each of the 10 firms makes q = 3 and loses 7, but keeps producing because p = 10 > min AVC = 4. Because firms lose money, 3 firms leave in the long run. This shifts market supply to the left and pushes the price up from 10 to 12 = min AC, where profit is 0 and exit stops. Each of the 7 remaining firms produces q = 4 at the lowest possible average cost. Consumers pay more and buy less (30 → 28), so consumer surplus falls from 450 to 392.",
+  "add_examples": [
+   {
+    "src": "Practice (not from an exam)",
+    "given": "TC = q² + 2q + 25 for every firm; short-run price p_SR = 16; market demand Q = 74 − 2p.",
+    "asked": "A: Find each firm's quantity, its profit and the number of firms in the short run.\nB: Explain in words what will happen to the price, the number of firms and consumer surplus when we move to the long run, and why.\nC: Find the long-run price, quantity per firm and number of firms.",
+    "lines": [
+     {
+      "s": "p = MC",
+      "n": "16 = 2q + 2 → 2q = 14 → q = 7"
+     },
+     {
+      "s": "π = p·q − TC(q)",
+      "n": "16·7 − (49 + 14 + 25) = 112 − 88 = 24 > 0"
+     },
+     {
+      "s": "min AVC (AVC = q + 2)",
+      "n": "AVC(0) = 2 < 16 → produce"
+     },
+     {
+      "s": "Q = Q_D(p_SR), n = Q/q",
+      "n": "Q = 74 − 32 = 42 → n = 42/7 = 6 firms"
+     },
+     {
+      "s": "dAC/dq = 0 → q_LR",
+      "n": "AC = q + 2 + 25/q → 1 − 25/q² = 0 → q² = 25 → q = 5"
+     },
+     {
+      "s": "p_LR = AC(q_LR)",
+      "n": "5 + 2 + 25/5 = 12"
+     },
+     {
+      "s": "Q_LR = Q_D(p_LR), n = Q/q",
+      "n": "Q = 74 − 24 = 50 → n = 50/5 = 10 firms"
+     },
+     {
+      "s": "CS = ½·(top − p)·Q",
+      "n": "SR: ½·(37 − 16)·42 = 441 ;  LR: ½·(37 − 12)·50 = 625"
+     }
+    ],
+    "ans": "A: Each firm sets p = MC, so q = 7. Profit is 112 − 88 = 24. Market demand at p = 16 is 42, so there are 42/7 = 6 firms.\n\nB: Each firm makes a positive profit (24), which attracts new firms, so in the long run more firms **enter**. With more firms, market supply shifts to the **right**, so the price **falls**. New firms keep entering as long as profit > 0, and entry stops only when the price has fallen to the bottom of AC, where profit = 0. Because the price falls, consumers buy more units and pay less for each unit, so consumer surplus **rises** (from 441 to 625). In the short run there was not enough competition: too few firms for this demand.\n\nC: The bottom of AC is at q = 5, so the long-run price is p = AC(5) = 12. Market quantity is 74 − 24 = 50, made by 50/5 = 10 firms (4 more than before), each with profit 12·5 − 60 = 0."
+   },
+   {
+    "src": "Regular 2023/24 · Q1 C–E",
+    "given": "TC = 36 + q² + 3q; p_SR = 9; inverse demand p = 40 − (1/3)·Q. From A–B: q_SR = 3, π_SR = −27 (keep producing, min AVC = 3), Q_SR = 93, n = 31.",
+    "asked": "C: What is the elasticity of demand at the short-run equilibrium? What is the consumer surplus in the short run?\nD: Calculate the (i) equilibrium price, (ii) quantity and (iii) number of firms in the long run.\nE: What is the elasticity of demand at the long-run equilibrium? Have consumers become more/less/equally price sensitive relative to the short run? Do you expect that the consumer surplus will be higher or lower in the long run compared to the short run (provide an intuitive explanation, no need to calculate it)?",
+    "lines": [
+     {
+      "s": "flip demand to Q = …",
+      "n": "p = 40 − Q/3 → Q/3 = 40 − p → Q = 120 − 3p → ΔQ/ΔP = −3"
+     },
+     {
+      "s": "ε_SR = (ΔQ/ΔP)·P/Q",
+      "n": "−3·9/93 ≈ −0.29"
+     },
+     {
+      "s": "CS_SR = ½·(top − p)·Q",
+      "n": "½·(40 − 9)·93 = 1441.5"
+     },
+     {
+      "s": "dAC/dq = 0 → q_LR",
+      "n": "AC = 36/q + q + 3 → −36/q² + 1 = 0 → q² = 36 → q = 6"
+     },
+     {
+      "s": "p_LR = AC(q_LR)",
+      "n": "36/6 + 6 + 3 = 15"
+     },
+     {
+      "s": "Q_LR = Q_D(p_LR)",
+      "n": "120 − 3·15 = 75"
+     },
+     {
+      "s": "n_LR = Q_LR / q_LR",
+      "n": "75/6 = 12.5 (about 12–13 firms)"
+     },
+     {
+      "s": "ε_LR = (ΔQ/ΔP)·P/Q",
+      "n": "−3·15/75 = −0.6"
+     }
+    ],
+    "ans": "C: ε ≈ −0.29 (inelastic), CS = 1441.5. D: p = 15, Q = 75, n = 12.5 (about 12–13 firms).\n\nE: At the long-run equilibrium ε = −0.6. |ε| went up from 0.29 to 0.6, so consumers have become **more price sensitive**. The slope of demand is the same, but we are now higher up the demand line (higher price, fewer units), and there a 1% price change is a bigger % change in quantity.\n\nConsumer surplus will be **lower** in the long run. In the short run every firm loses money (π = −27), so in the long run firms leave. Fewer firms means market supply shifts to the left, so the price rises from 9 to 15 (min AC), where profit is 0 and exit stops. Consumers now pay 6 more for each unit and buy fewer units (75 instead of 93), so they lose surplus on both counts. (Check, not needed: CS = ½·25·75 = 937.5 < 1441.5.)"
+   },
+   {
+    "src": "Regular 2021/22 · Q2 A–D (cab drivers, profit → entry)",
+    "given": "Every cab driver has c(q) = 64 + q² (q = rides per day). Short run: number of drivers fixed, p = 28. Market demand Q = 96 − p (part D).",
+    "asked": "A: What are the fixed costs in the short run? What is the optimal number of rides q that each driver makes in the short run?\nB: Carefully write the profit function for an individual driver. How much profit does each driver make in the short run? Do you expect the number of drivers to increase, decrease or stay the same in the long run? Motivate your answer.\nC: Concisely explain what will happen to prices (and why) when we move from the short run to the long run. Find the equilibrium price and quantity in the long run for each cab driver.\nD: How many drivers will there be in the long run? Explicitly calculate the profit of each driver in the long run.",
+    "lines": [
+     {
+      "s": "FC = the part of c(q) without q",
+      "n": "FC = 64"
+     },
+     {
+      "s": "p = MC",
+      "n": "28 = 2q → q = 14"
+     },
+     {
+      "s": "π(q) = p·q − c(q)",
+      "n": "π = 28q − 64 − q² → π(14) = 392 − 64 − 196 = 132 > 0"
+     },
+     {
+      "s": "dAC/dq = 0 → q_LR",
+      "n": "AC = 64/q + q → −64/q² + 1 = 0 → q² = 64 → q = 8"
+     },
+     {
+      "s": "p_LR = AC(q_LR)",
+      "n": "64/8 + 8 = 16"
+     },
+     {
+      "s": "Q = Q_D(p_LR), n = Q/q",
+      "n": "Q = 96 − 16 = 80 → n = 80/8 = 10 drivers"
+     },
+     {
+      "s": "π_LR = p·q − c(q)",
+      "n": "16·8 − 64 − 64 = 0"
+     }
+    ],
+    "ans": "A: FC = 64. Each driver sets p = MC: 28 = 2q, so q = 14 rides.\n\nB: π(q) = 28·q − 64 − q². At q = 14: π = 392 − 64 − 196 = 132 > 0. Drivers earn a positive profit, so I expect the number of drivers to **increase**: the profit attracts new drivers, and with free entry nothing stops them.\n\nC: The price will **fall**. New drivers enter because of the profit, so the market supply of rides shifts to the right, and the price goes down. Entry continues as long as drivers make a profit, so it stops only when the price has fallen to the bottom of AC, where profit = 0. AC = 64/q + q is lowest at q = 8, so p_LR = 16 and each driver makes 8 rides.\n\nD: Q = 96 − 16 = 80 rides, so there are 80/8 = **10 drivers**. Each earns π = 16·8 − 64 − 64 = **0**."
+   }
+  ]
+ },
+ "pc-lr": {
+  "add_spot": [
+   "\"Is there too much or not enough competition in the short run?\"",
+   "A price is given and they ask for production \"in the short **and** long run\" at that price"
+  ],
+  "add_traps": [
+   "**Too much or not enough competition?** Short-run **losses** mean there are **too many firms** for this demand (too much competition), so some leave and the price rises. Short-run **profits** mean **too few firms** (not enough competition), so new firms enter and the price falls.",
+   "**The given price does not last in the long run.** If the question gives p = 10 and asks for the long run, check profit at 10: if π > 0, firms enter and the price falls to min AC; if π < 0, it rises to min AC. In the long run each firm always produces at the bottom of AC."
+  ],
+  "add_examples": [
+   {
+    "src": "Retake 2022/23 · Q1 E (explain short run → long run)",
+    "given": "TC = 15Q² + 5Q + 65. Short run: p = 65 → q = 2, π = 130 − 135 = −5. Long run (part D): q ≈ 2.08, p ≈ 67.45.",
+    "asked": "E: Have the price and quantity increased or decreased from the short run to the long run? Given the demand, is there too much competition or not enough in the short run? Use your economic intuition to explain what happened between the short run and the long run.",
+    "lines": [
+     {
+      "s": "π_SR = p·q − TC(q)",
+      "n": "65·2 − (60 + 10 + 65) = 130 − 135 = −5 < 0"
+     },
+     {
+      "s": "q_LR: MC = AC",
+      "n": "30q + 5 = 15q + 5 + 65/q → 15q² = 65 → q = √(65/15) ≈ 2.08"
+     },
+     {
+      "s": "p_LR = AC(q_LR)",
+      "n": "15·2.08 + 5 + 65/2.08 ≈ 67.45"
+     }
+    ],
+    "ans": "The **price increased** (65 → about 67.45) and each firm's **quantity increased** (2 → about 2.08). The **market** quantity decreased: at a higher price consumers buy less, moving up along the demand curve, and there are fewer firms.\n\nIn the short run there was **too much competition**. At p = 65 every firm makes a loss of 5, which means there are too many firms for this demand. Because they lose money, some firms leave in the long run. With fewer firms the market supply curve shifts to the left, so the price rises. Firms keep leaving until the price reaches the bottom of AC (about 67.45), where profit is 0 and nobody wants to leave any more. The firms that stay produce a bit more (about 2.08), at the lowest possible average cost."
+   },
+   {
+    "src": "Retake 2020/21 · Q1 A–D (profit → entry)",
+    "given": "TC = 3q² + q + 12; demand Q = 121 − p; short-run price p = 61.",
+    "asked": "A: Find each firm's quantity and the number of firms in the short run.\nB: Calculate each firm's profit in the short run. What will happen to the number of firms in the long run?\nC: Find each firm's quantity in the long run and the long-run price.\nD: Calculate the number of firms and each firm's profit in the long run.",
+    "lines": [
+     {
+      "s": "p = MC",
+      "n": "61 = 6q + 1 → q = 10"
+     },
+     {
+      "s": "Q = Q_D(61), n = Q/q",
+      "n": "Q = 121 − 61 = 60 → n = 60/10 = 6"
+     },
+     {
+      "s": "π_SR = p·q − TC(q)",
+      "n": "610 − (300 + 10 + 12) = 288 > 0 → firms enter"
+     },
+     {
+      "s": "dAC/dq = 0 → q_LR",
+      "n": "AC = 3q + 1 + 12/q → 3 − 12/q² = 0 → q² = 4 → q = 2"
+     },
+     {
+      "s": "p_LR = AC(q_LR)",
+      "n": "6 + 1 + 6 = 13"
+     },
+     {
+      "s": "Q = Q_D(13), n = Q/q",
+      "n": "Q = 121 − 13 = 108 → n = 108/2 = 54"
+     },
+     {
+      "s": "π_LR = p·q − TC(q)",
+      "n": "13·2 − (12 + 2 + 12) = 0"
+     }
+    ],
+    "ans": "Short run: q = 10, 6 firms, profit 288 each. The profit attracts new firms, so the number of firms **rises** in the long run; market supply shifts right and the price falls. Long run: q = 2, p = 13 (= min AC), 54 firms, profit 0."
+   },
+   {
+    "src": "Regular 2017/18 · Q2 A–C",
+    "given": "TC = Q² + 2Q + 1; market price P = 10; demand Q = 20 − 2P.",
+    "asked": "A: Optimal production in the short run at P = 10?\nB: Optimal production for the same firm in the long run?\nC: How many firms operate in the long run?",
+    "lines": [
+     {
+      "s": "p = MC",
+      "n": "10 = 2Q + 2 → Q = 4"
+     },
+     {
+      "s": "dAC/dq = 0 → q_LR",
+      "n": "AC = Q + 2 + 1/Q → 1 − 1/Q² = 0 → Q = 1"
+     },
+     {
+      "s": "p_LR = AC(q_LR)",
+      "n": "1 + 2 + 1 = 4"
+     },
+     {
+      "s": "Q = Q_D(p_LR), n = Q/q",
+      "n": "Q = 20 − 2·4 = 12 → n = 12/1 = 12"
+     }
+    ],
+    "ans": "Short run: q = 4. Long run: each firm makes q = 1 at p = min AC = 4. Market Q = 12, so 12 firms."
+   },
+   {
+    "src": "Regular 2015 · Q1 B–C",
+    "given": "TC = 2Q² + 4Q + 2; market price P = 10; demand Q = 40 − P.",
+    "asked": "B: What is the optimal level of production at this market price in the short and long run?\nC: How many firms operate in the long run?",
+    "lines": [
+     {
+      "s": "p = MC",
+      "n": "10 = 4Q + 4 → Q = 1.5"
+     },
+     {
+      "s": "π_SR",
+      "n": "10·1.5 − (4.5 + 6 + 2) = 2.5 > 0 → firms enter, price falls"
+     },
+     {
+      "s": "dAC/dq = 0 → q_LR",
+      "n": "AC = 2Q + 4 + 2/Q → 2 − 2/Q² = 0 → Q = 1"
+     },
+     {
+      "s": "p_LR = AC(q_LR)",
+      "n": "2 + 4 + 2 = 8"
+     },
+     {
+      "s": "Q = Q_D(p_LR), n = Q/q",
+      "n": "Q = 40 − 8 = 32 → n = 32/1 = 32"
+     }
+    ],
+    "ans": "Short run at P = 10: q = 1.5 with profit 2.5. In the long run the price 10 does not last: the profit attracts entry, so the price falls to min AC = 8 and each firm makes q = 1. Market Q = 32, so 32 firms."
+   }
+  ]
+ },
+ "pc-lrsupply": {
+  "add_spot": [
+   "\"What is the value of producer and consumer surplus\" in the long run",
+   "A tax in a market with a flat long-run supply"
+  ],
+  "add_steps": [
+   {
+    "t": "Find **PS in the long run**: it is 0, because the long-run supply line is flat at the price (p = min AC). PS is the area between the price and the supply curve, and here that area has no height.",
+    "m": [
+     "PS = area between p and supply = (p − min AC)·Q = 0   (because p = min AC)",
+     "also: each firm makes π = 0"
+    ]
+   },
+   {
+    "t": "Find **CS in the long run** with the triangle under demand and above p = min AC.",
+    "m": [
+     "CS = ½·(top of demand − min AC)·Q",
+     "Example: Q = 15 − P → top = 15:  CS = ½·(15 − 1)·14 = 98"
+    ]
+   },
+   {
+    "t": "Find the effect of a **tax** with flat long-run supply: sellers keep p_s = min AC (they can't accept less in the long run), so buyers pay the whole tax: p_b = min AC + t.",
+    "m": [
+     "p_s = min AC ,  p_b = min AC + t",
+     "Q_new = Q_D(p_b) ,  DWL = ½·t·(Q_old − Q_new)"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**Why PS = 0 in the long run.** Free entry pushes the price down to min AC, so every firm earns exactly zero profit and the supply curve is flat at the market price. There is no gap between the price and the supply curve, so there is no producer surplus. All the surplus goes to consumers.",
+   "**Flat supply → consumers pay the whole tax.** Supply is perfectly elastic: if sellers got less than min AC, they would leave. So the price buyers pay rises by the full tax."
+  ],
+  "write": "**Derive the long-run market supply curve, then find PS and CS.**\n\n1. Average cost of one firm: AC = TC/q = q² − 4q + 5.\n2. Where is AC lowest? dAC/dq = 2q − 4 = 0, so q* = 2 (a quantity).\n3. How low is it? Put q* = 2 into AC: min AC = 2² − 4·2 + 5 = 1 (a price).\n4. In the long run firms enter while p > min AC and leave while p < min AC, so the price ends at p = min AC = 1 whatever the quantity. The long-run supply curve is the **horizontal line p = 1**.\n5. With demand Q = 15 − P, the market quantity is Q = 15 − 1 = 14, produced by n = 14/2 = **7 firms**, each making zero profit.\n6. Producer surplus: PS = (p − min AC)·Q = (1 − 1)·14 = **0**. The supply line is flat at the price, so there is no area between them (every firm earns zero profit).\n7. Consumer surplus: the top of demand is 15 (Q = 0), so CS = ½·(15 − 1)·14 = **98**.\n\n**Answer:** Long-run supply: p = 1 (flat). Equilibrium Q = 14 with 7 firms. PS = 0 and CS = 98: free entry gives all the surplus to consumers.",
+  "add_examples": [
+   {
+    "src": "Regular 2019/20 · Q1 D (PS and CS)",
+    "given": "TC = Q³ − 4Q² + 5Q; long-run supply p = min AC = 1 (q* = 2); demand Q = 15 − P.",
+    "asked": "D: How many firms operate in the market in the long run under perfect competition? What is the value of producer and consumer surplus in this market?",
+    "lines": [
+     {
+      "s": "Q = Q_D(min AC)",
+      "n": "Q = 15 − 1 = 14"
+     },
+     {
+      "s": "n = Q / q*",
+      "n": "14/2 = 7 firms"
+     },
+     {
+      "s": "PS = (p − min AC)·Q",
+      "n": "(1 − 1)·14 = 0"
+     },
+     {
+      "s": "CS = ½·(top − p)·Q",
+      "n": "½·(15 − 1)·14 = 98"
+     }
+    ],
+    "ans": "7 firms. PS = 0, because the long-run supply is flat at p = min AC = 1: firms earn zero profit and there is no area between the price and the supply curve. CS = 98 (all the surplus goes to consumers)."
+   },
+   {
+    "src": "Regular 2019/20 · Q1 E (tax with flat long-run supply)",
+    "given": "Long-run supply p = 1 (flat); demand Q = 15 − P; tax of 2 per unit levied on consumers.",
+    "asked": "E: The government introduces a tax of 2 kroner on each unit of output and levies it on consumers. What is the deadweight loss of introducing the tax?",
+    "lines": [
+     {
+      "s": "p_s = min AC",
+      "n": "p_s = 1"
+     },
+     {
+      "s": "p_b = p_s + t",
+      "n": "1 + 2 = 3"
+     },
+     {
+      "s": "Q_new = Q_D(p_b)",
+      "n": "15 − 3 = 12"
+     },
+     {
+      "s": "DWL = ½·t·(Q_old − Q_new)",
+      "n": "½·2·(14 − 12) = 2"
+     }
+    ],
+    "ans": "Supply is flat, so sellers still get 1 and consumers pay the whole tax: p_b = 3. Quantity falls from 14 to 12. DWL = ½·2·2 = 2 (tax revenue = 2·12 = 24)."
+   }
+  ]
+ },
+ "pc-supply": {
+  "add_spot": [
+   "\"At what level of production does the firm minimise its marginal cost?\""
+  ],
+  "add_steps": [
+   {
+    "t": "Find where **MC is lowest** (if asked): take the derivative of MC, set it to 0 and solve for q. This is a quantity.",
+    "m": [
+     "dMC/dq = 0 → q",
+     "Example: MC = 3Q² − 8Q + 5 → dMC/dQ = 6Q − 8 = 0 → Q = 8/6 = 4/3 ≈ 1.33"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**Lowest MC ≠ lowest AVC.** MC is lowest first (Q ≈ 1.33 here); it then rises and crosses AVC at the bottom of AVC (Q = 2). The supply curve is only the rising part of MC above min AVC."
+  ]
+ },
+ "pc-costs": {
+  "add_examples": [
+   {
+    "src": "Retake 2022/23 · Q1 A",
+    "given": "TC = 15Q² + 5Q + 65.",
+    "asked": "A: Calculate the average cost (AC), the marginal cost (MC), the variable cost (VC) and the average fixed cost (AFC).",
+    "lines": [
+     {
+      "s": "AC = TC/Q",
+      "n": "15Q + 5 + 65/Q"
+     },
+     {
+      "s": "MC = dTC/dQ",
+      "n": "30Q + 5"
+     },
+     {
+      "s": "VC = TC − FC",
+      "n": "15Q² + 5Q"
+     },
+     {
+      "s": "AFC = FC/Q",
+      "n": "65/Q"
+     }
+    ],
+    "ans": "AC = 15Q + 5 + 65/Q, MC = 30Q + 5, VC = 15Q² + 5Q, AFC = 65/Q."
+   },
+   {
+    "src": "Regular 2015 · Q1 A",
+    "given": "TC = 2Q² + 4Q + 2.",
+    "asked": "A: Derive (i) the average fixed cost, (ii) marginal cost and (iii) average variable cost.",
+    "lines": [
+     {
+      "s": "AFC = FC/Q",
+      "n": "2/Q"
+     },
+     {
+      "s": "MC = dTC/dQ",
+      "n": "4Q + 4"
+     },
+     {
+      "s": "AVC = VC/Q",
+      "n": "(2Q² + 4Q)/Q = 2Q + 4"
+     }
+    ],
+    "ans": "AFC = 2/Q, MC = 4Q + 4, AVC = 2Q + 4."
+   }
+  ]
+ },
+ "pc-sr": {
+  "add_examples": [
+   {
+    "src": "Retake 2022/23 · Q1 B–C",
+    "given": "TC = 15Q² + 5Q + 65; short-run price p = 65.",
+    "asked": "B: Calculate the optimal production of the firm in the short run.\nC: Calculate the profit in the short run. Is the firm making a profit or a loss? Is it going to shut down in the short run?",
+    "lines": [
+     {
+      "s": "p = MC",
+      "n": "65 = 30Q + 5 → 30Q = 60 → Q = 2"
+     },
+     {
+      "s": "π = p·q − TC(q)",
+      "n": "65·2 − (60 + 10 + 65) = 130 − 135 = −5"
+     },
+     {
+      "s": "min AVC (AVC = 15Q + 5)",
+      "n": "AVC(0) = 5"
+     },
+     {
+      "s": "p vs min AVC",
+      "n": "65 > 5 → produce"
+     }
+    ],
+    "ans": "Q = 2 and π = −5, a loss. The firm does **not** shut down: p = 65 is above min AVC = 5, so producing loses only 5, while shutting down would lose FC = 65."
+   }
+  ]
+ },
+ "sd-share": {
+  "add_spot": [
+   "\"**Without calculations**, explain who would pay the largest share of the tax\"",
+   "\"Could you have guessed who would pay the largest share from your previous answers?\""
+  ],
+  "add_steps": [
+   {
+    "t": "Tell **without calculations** who pays more: write both curves as Q = … and compare how much Q reacts to a 1-unit price change (|ΔQ/ΔP|, the number in front of p). Both curves go through the same point (P*, Q*), so the curve with the **smaller** |ΔQ/ΔP| is the more inelastic one, and that side pays the bigger share.",
+    "m": [
+     "Q_D = c − d·p ,  Q_S = g + h·p   (d and h = how much Q reacts to p)",
+     "same point (P*, Q*):  |ε_D| = d·P*/Q* ,  ε_S = h·P*/Q*  → compare d with h",
+     "d > h → supply more inelastic → **producers** pay more ;  d < h → **consumers** pay more",
+     "p = … form: p = a − b·Q has ΔQ/ΔP = 1/b → the **steeper** curve (bigger b) is the more inelastic"
+    ]
+   },
+   {
+    "t": "Use earlier elasticities if you already have them: compare |ε_D| and ε_S at the equilibrium. The smaller one is the more inelastic side and pays more.",
+    "m": [
+     "|ε_D| < ε_S → consumers pay more ;  |ε_D| > ε_S → producers pay more"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**\"Steeper\" depends on which axis.** In the usual graph (p up, Q across) and in the p = … form, the **steeper** curve is the more inelastic one. In the Q = … form it is the other way: the **smaller** number in front of p is the more inelastic. Comparing slopes works here only because demand and supply meet at the same point; for two curves at different points use ε = (ΔQ/ΔP)·P/Q (as on mono-elast)."
+  ],
+  "add_examples": [
+   {
+    "src": "Retake 2023/24 · Q1 D",
+    "given": "Demand q = 12 − 6p; supply q = 4 + 2p; tax τ = 1 on consumers. Without tax: p* = 1, q* = 6. With tax: p_b = 1.25, p_s = 0.25, q = 4.5.",
+    "asked": "D: Without calculations, first explain who would you expect to pay the largest share of the tax (consumers or producers) and why. Then, calculate what exact percentage of tax is paid by consumers (e.g. tax incidence on consumers).",
+    "lines": [
+     {
+      "s": "|ΔQ/ΔP| demand vs supply",
+      "n": "6 vs 2 → supply reacts less → supply more inelastic"
+     },
+     {
+      "s": "(check) |ε_D| = d·P*/Q*, ε_S = h·P*/Q*",
+      "n": "|ε_D| = 6·1/6 = 1 ;  ε_S = 2·1/6 = 1/3"
+     },
+     {
+      "s": "consumer share = (p_b − P*)/t",
+      "n": "(1.25 − 1)/1 = 0.25 = 25%"
+     },
+     {
+      "s": "(check) ε_S/(ε_S + |ε_D|)",
+      "n": "(1/3)/(1/3 + 1) = 0.25"
+     }
+    ],
+    "ans": "I expect **producers** to pay the largest share. Both curves go through the same equilibrium point (p = 1, q = 6), so I can compare how strongly quantity reacts to the price. When the price rises by 1, buyers cut their quantity by 6, but sellers change theirs by only 2. Producers react less, so supply is the more inelastic side. The more inelastic side cannot escape the tax by changing its quantity, so it pays more of it.\n\nCalculation: consumers pay p_b − p* = 1.25 − 1 = 0.25 of the tax of 1, so the incidence on consumers is **25%** and on producers **75%**."
+   },
+   {
+    "src": "Retake 2021/22 · Q1 E (could you have guessed?)",
+    "given": "Inverse demand p = 30 − Q/4; inverse supply p = Q/6; tax 10 on producers. Before: Q = 72, p = 12, ε_D ≈ −0.67, ε_S = 1 (part B). With tax: Q = 48, p_b = 18, p_s = 8.",
+    "asked": "E: Find the tax burden (in percentage) incurred by consumers and producers. What is the government revenue? Could you have guessed who would pay the largest share of taxes from your previous answers?",
+    "lines": [
+     {
+      "s": "consumer share = (p_b − P*)/t",
+      "n": "(18 − 12)/10 = 60%"
+     },
+     {
+      "s": "producer share = (P* − p_s)/t",
+      "n": "(12 − 8)/10 = 40%"
+     },
+     {
+      "s": "Revenue = t·Q",
+      "n": "10·48 = 480"
+     },
+     {
+      "s": "(check) ε_S/(ε_S + |ε_D|)",
+      "n": "1/(1 + 0.67) = 0.6"
+     }
+    ],
+    "ans": "Consumers pay 60% and producers 40% of the tax; revenue = 480. Yes, I could have guessed it from part B: at the equilibrium |ε_D| ≈ 0.67 is smaller than ε_S = 1, so consumers are the more inelastic side. They react less to the price, so they cannot escape the tax and pay the larger share. It does not matter that the tax is legally put on producers."
+   }
+  ]
+ },
+ "sd-whichmarket": {
+  "add_spot": [
+   "\"Would you have been able to tell which market to tax **without any calculations**? Explain why or why not.\""
+  ],
+  "add_steps": [
+   {
+    "t": "Explain **why the inelastic market also loses more CS**: its buyers pay more of the tax per unit (p_b rises more) and they keep buying almost as many units, so they pay the higher price on many units.",
+    "m": [
+     "CS lost = (rise in p_b)·Q_new + ½·(rise in p_b)·(Q_old − Q_new)",
+     "A: 1·8 + ½·1·2 = 9 ;  B: 2·9 + ½·2·1 = 19"
+    ]
+   },
+   {
+    "t": "Tell **without calculations**: compare the elasticities at the starting point (same supply, same equilibrium → the steeper demand in p = … form is the more inelastic). The more inelastic market gives **more revenue** and **more CS lost**; the more elastic market gives less of both.",
+    "m": [
+     "more inelastic → Q falls little → revenue τ·Q big",
+     "more inelastic → consumers pay a bigger share of τ on many units → CS lost big"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**Revenue and consumer harm go together.** The revenue comes out of the pockets of buyers who cannot escape. So the market that is best for revenue (inelastic) is the worst for consumer surplus, and the elastic market is the best for consumers. You can see this from the elasticities alone."
+  ],
+  "add_examples": [
+   {
+    "src": "Regular 2022/23 · Q1 E (without calculations?)",
+    "given": "Same supply q = p. Market A: p = 15 − ½q. Market B: p = 30 − 2q. Both start at q = 10, p = 10. |ε_A| = 2, |ε_B| = 0.5 (part C). Tax τ = 3: A → q = 8, p_b = 11; B → q = 9, p_b = 12.",
+    "asked": "E: … Which market should the government tax if its only goal was to minimise losses of consumer surplus (in absolute terms)? Would you have been able to tell which markets the government would choose to tax in question D and E without any calculations? Explain why or why not.",
+    "lines": [
+     {
+      "s": "rise in p_b",
+      "n": "A: 11 − 10 = 1 ;  B: 12 − 10 = 2"
+     },
+     {
+      "s": "CS lost = CS_before − CS_after",
+      "n": "A: 25 − 16 = 9 ;  B: 100 − 81 = 19"
+     },
+     {
+      "s": "Revenue = τ·Q_new",
+      "n": "A: 3·8 = 24 ;  B: 3·9 = 27"
+     }
+    ],
+    "ans": "Tax market **A** to minimise the loss of consumer surplus (9 < 19).\n\n**Yes**, I could have told both answers without calculating. Both markets have the same supply and start at the same point (p = 10, q = 10), so only the demand elasticity differs. At that point demand in B is more inelastic (|ε_B| = 0.5) than in A (|ε_A| = 2); in the p = … form B is the steeper curve (slope 2 vs ½).\n\n(D) Revenue is τ·Q. Inelastic buyers hardly reduce their purchases, so Q stays high in B (9 vs 8) and the revenue is bigger: tax B.\n\n(E) The more inelastic side pays more of the tax. Consumers in B pay 2 of the 3 per unit (price 10 → 12), consumers in A only 1 (10 → 11). B consumers also keep buying almost as many units, so they pay the higher price on many units and lose more surplus. So to protect consumers, tax the elastic market A. The same reason (inelastic buyers can't escape) makes B good for revenue and bad for consumers."
+   }
+  ]
+ },
+ "sd-elast": {
+  "add_spot": [
+   "\"What is the price P when ε = −3?\" (find P from a given ε)",
+   "Non-linear demand like P = 100/Q or Q = 1/p",
+   "\"Explain in words how to interpret your numerical result\"",
+   "\"Who is more elastic, consumers or producers?\""
+  ],
+  "add_steps": [
+   {
+    "t": "Find **P for a given ε**: write Q in terms of P, put it into ε = (ΔQ/ΔP)·P/Q so that ε is a formula of P only, set it equal to the given number and solve for P. P is a price.",
+    "m": [
+     "Q = a − b·P  →  ε(P) = −b·P / (a − b·P)",
+     "ε(P) = given number  →  multiply both sides by (a − b·P)  →  solve for P",
+     "Example P = 20 − Q → Q = 20 − P → ΔQ/ΔP = −1 → ε(P) = −P/(20 − P)",
+     "−P/(20 − P) = −3 → P = 3·(20 − P) → P = 60 − 3P → 4P = 60 → P = 15"
+    ]
+   },
+   {
+    "t": "Find ε for a **non-linear demand** (like P = 100/Q): flip it to Q = …, take the derivative dQ/dP (it replaces ΔQ/ΔP), then multiply by P/Q.",
+    "m": [
+     "P = 100/Q → Q = 100/P = 100·P^{−1}",
+     "dQ/dP = −100·P^{−2} = −100/P²",
+     "ε = (dQ/dP)·P/Q = (−100/P²)·P/Q = −100/(P·Q)",
+     "on the curve P·Q = 100 → ε = −100/100 = −1 at every point (e.g. P = 1, Q = 100)"
+    ]
+   },
+   {
+    "t": "Explain the number **in words**: \"if the price rises by 1%, the quantity demanded falls by |ε|%\". Then say elastic (|ε| > 1, buyers react strongly) or inelastic (|ε| < 1, buyers hardly react).",
+    "m": [
+     "ε = −2 → a 1% higher price → 2% fewer units → elastic",
+     "ε = −0.25 → a 1% higher price → 0.25% fewer units → inelastic"
+    ]
+   },
+   {
+    "t": "Say **who is more elastic** (consumers or producers): compare |ε_D| with ε_S at the equilibrium. The bigger number is the more elastic side.",
+    "m": [
+     "|ε_D| > ε_S → consumers more elastic ;  |ε_D| < ε_S → producers more elastic"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**Cobb-Douglas demand** x* = [a/(a+b)]·M/p_x has ε = −1 at every price, because the person always spends the same share of M on x (see cc-demandfn)."
+  ],
+  "add_examples": [
+   {
+    "src": "Regular 2015 · Q2 D (find P from ε)",
+    "given": "Inverse demand P = 20 − Q.",
+    "asked": "D: Derive the price elasticity of demand, ε. What is the price P when the price elasticity of demand is ε = −3?",
+    "lines": [
+     {
+      "s": "flip to Q = …",
+      "n": "Q = 20 − P → ΔQ/ΔP = −1"
+     },
+     {
+      "s": "ε(P) = (ΔQ/ΔP)·P/Q",
+      "n": "ε = −1·P/(20 − P) = −P/(20 − P)"
+     },
+     {
+      "s": "ε(P) = −3",
+      "n": "−P/(20 − P) = −3 → P = 3·(20 − P) = 60 − 3P"
+     },
+     {
+      "s": "solve for P",
+      "n": "4P = 60 → P = 15  (Q = 5)"
+     }
+    ],
+    "ans": "ε = −P/(20 − P). ε = −3 at P = 15 (Q = 5): high up the demand line, where demand is very elastic."
+   },
+   {
+    "src": "Regular 2017/18 · Q1 B (non-linear demand)",
+    "given": "Inverse demand P = 100/Q.",
+    "asked": "B: Derive the price elasticity of demand, ε. What is the price elasticity of demand when P = 1 and Q = 100?",
+    "lines": [
+     {
+      "s": "flip to Q = …",
+      "n": "Q = 100/P = 100·P^{−1}"
+     },
+     {
+      "s": "dQ/dP",
+      "n": "−100·P^{−2} = −100/P²"
+     },
+     {
+      "s": "ε = (dQ/dP)·P/Q",
+      "n": "(−100/P²)·P/Q = −100/(P·Q)"
+     },
+     {
+      "s": "at P = 1, Q = 100",
+      "n": "−100/(1·100) = −1"
+     }
+    ],
+    "ans": "ε = −100/(P·Q) = −1, and since P·Q = 100 everywhere on this curve, ε = −1 at every point (unit elastic). At P = 1, Q = 100: ε = −1."
+   },
+   {
+    "src": "Regular 2021/22 · Q1 D–E (Q = 1/p)",
+    "given": "Demand Q_d = 1/p; supply Q_s = p/4.",
+    "asked": "D: Find the optimal quantity and price in this market.\nE: Find the elasticity of demand at the equilibrium price and quantity.",
+    "lines": [
+     {
+      "s": "Q_d = Q_s",
+      "n": "1/p = p/4 → p² = 4 → p = 2"
+     },
+     {
+      "s": "Q = Q_d(p)",
+      "n": "1/2 = 0.5"
+     },
+     {
+      "s": "dQ/dp",
+      "n": "Q = p^{−1} → dQ/dp = −1/p² = −1/4"
+     },
+     {
+      "s": "ε = (dQ/dp)·p/Q",
+      "n": "−1/4 · 2/0.5 = −1"
+     }
+    ],
+    "ans": "p = 2, Q = 0.5. ε = −1 (unit elastic): a 1% higher price lowers the quantity by 1%, so spending p·Q = 1 never changes."
+   },
+   {
+    "src": "Regular 2022/23 · Q1 C (explain in words)",
+    "given": "Supply q = p. A: p = 15 − ½q. B: p = 30 − 2q. Both equilibria: q = 10, p = 10.",
+    "asked": "C: Find the elasticity of demand at the equilibrium price and quantity for both markets. Explain in words how to interpret your numerical result.",
+    "lines": [
+     {
+      "s": "flip A to Q = …",
+      "n": "q = 30 − 2p → ΔQ/ΔP = −2"
+     },
+     {
+      "s": "ε_A = (ΔQ/ΔP)·P/Q",
+      "n": "−2·10/10 = −2"
+     },
+     {
+      "s": "flip B to Q = …",
+      "n": "q = 15 − ½p → ΔQ/ΔP = −½"
+     },
+     {
+      "s": "ε_B = (ΔQ/ΔP)·P/Q",
+      "n": "−½·10/10 = −0.5"
+     }
+    ],
+    "ans": "ε_A = −2: if the price rises by 1%, consumers in A buy 2% fewer units. |ε| > 1, so demand in A is **elastic** (buyers react strongly, e.g. they have good substitutes).\n\nε_B = −0.5: if the price rises by 1%, consumers in B buy only 0.5% fewer units. |ε| < 1, so demand in B is **inelastic** (buyers hardly react)."
+   },
+   {
+    "src": "Retake 2021/22 · Q1 B (who is more elastic?)",
+    "given": "Inverse demand p = 30 − Q/4; inverse supply p = Q/6. Equilibrium Q = 72, p = 12.",
+    "asked": "B: Find the elasticity of demand and the elasticity of supply at the equilibrium. Based on your calculations, who is more elastic, consumers or producers?",
+    "lines": [
+     {
+      "s": "flip demand to Q = …",
+      "n": "Q = 120 − 4p → ΔQ/ΔP = −4"
+     },
+     {
+      "s": "ε_D = (ΔQ/ΔP)·P/Q",
+      "n": "−4·12/72 ≈ −0.67"
+     },
+     {
+      "s": "flip supply to Q = …",
+      "n": "Q = 6p → ΔQ/ΔP = 6"
+     },
+     {
+      "s": "ε_S = (ΔQ/ΔP)·P/Q",
+      "n": "6·12/72 = 1"
+     }
+    ],
+    "ans": "ε_D ≈ −0.67 and ε_S = 1. |ε_D| < ε_S, so **producers are more elastic** (consumers are more inelastic). Later this means consumers pay the larger share of a tax."
+   },
+   {
+    "src": "Regular 2021/22 · Q1 B (explain in words)",
+    "given": "Demand Q_d = 100 − p; supply Q_s = 4p. Equilibrium p = 20, Q = 80.",
+    "asked": "B: Find the elasticity of demand at the equilibrium price and quantity. Explain in words how to interpret your numerical result.",
+    "lines": [
+     {
+      "s": "ΔQ/ΔP from Q_d",
+      "n": "−1"
+     },
+     {
+      "s": "ε = (ΔQ/ΔP)·P/Q",
+      "n": "−1·20/80 = −0.25"
+     }
+    ],
+    "ans": "ε = −0.25: if the price of iPhones rises by 1%, the quantity demanded falls by only 0.25%. |ε| < 1, so demand is inelastic: buyers hardly react to the price."
+   }
+  ]
+ },
+ "sd-eq": {
+  "add_spot": [
+   "A curve with **two pieces** (kinked), e.g. \"Q_S = P − 50 for P ≤ 60, and Q_S = 10 for P > 60\"",
+   "Supply written in an odd way, like 3Q = P − 10"
+  ],
+  "add_steps": [
+   {
+    "t": "If a curve has **two pieces** (kinked), solve demand = supply with each piece in turn. Keep only the answer whose price lies **inside that piece's range**; throw away the other.",
+    "m": [
+     "piece 1 (P ≤ 60):  55 − ½P = P − 50 → 105 = 1.5P → P = 70  → 70 > 60, not in this piece → reject",
+     "piece 2 (P > 60):  55 − ½P = 10 → ½P = 45 → P = 90  → 90 > 60 ✓",
+     "Q = 10 (the vertical piece)"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**Odd-looking curve** like 3Q = P − 10: first rewrite it as P = 10 + 3Q (inverse) or Q = (P − 10)/3 (direct), then use the usual steps."
+  ],
+  "add_examples": [
+   {
+    "src": "Regular 2012 · Q2 a–b (kinked supply)",
+    "given": "Demand Q_D = 55 − ½P; supply Q_S = P − 50. In b, supply becomes Q_S = P − 50 for P ≤ 60 and Q_S = 10 for P > 60 (teachers stop at 10 lessons).",
+    "asked": "a) What is the equilibrium quantity and price of yoga lessons?\nb) With the new supply curve, calculate the new equilibrium price and quantity.",
+    "lines": [
+     {
+      "s": "a) Q_D = Q_S",
+      "n": "55 − ½P = P − 50 → 105 = 1.5P → P = 70"
+     },
+     {
+      "s": "a) Q = Q_S(P)",
+      "n": "70 − 50 = 20"
+     },
+     {
+      "s": "b) piece 1 (P ≤ 60)",
+      "n": "same equation → P = 70, but 70 > 60 → not valid"
+     },
+     {
+      "s": "b) piece 2 (P > 60): Q_D = 10",
+      "n": "55 − ½P = 10 → ½P = 45 → P = 90 > 60 ✓"
+     }
+    ],
+    "ans": "a) P = 70, Q = 20. b) The old answer P = 70 lies on the vertical part (P > 60), so supply there is only 10. Setting demand = 10 gives P = 90, Q = 10. Capping supply halves the quantity and raises the price from 70 to 90."
+   }
+  ]
+ },
+ "mono-basic": {
+  "add_spot": [
+   "No TC given, only a **production function** Q = f(K, L) and input prices w and r (\"in the long run\")"
+  ],
+  "add_steps": [
+   {
+    "t": "If you get a **production function and input prices** instead of TC, first find the cost function C(q) (see the cost-from-production-function page pc-costfn). Then find MC = C′(q) and set MR = MC as usual.",
+    "m": [
+     "MP_L / MP_K = w / r → K(L)",
+     "put K(L) into Q = f(K, L) → L(Q) and K(Q)",
+     "C(Q) = w·L(Q) + r·K(Q) → MC = C′(Q)",
+     "MR(Q) = MC(Q) → Q* → P* = P(Q*)"
+    ]
+   }
+  ],
+  "add_examples": [
+   {
+    "src": "Retake Jan 2013 · Q2 c (cost from a production function)",
+    "given": "Market demand (from part a): Q = 300 − 10P for P < 20 (both buyer groups), Q = 200 − 5P for 20 ≤ P < 40 (only group 2). Production Q = K^{1/2}·L^{1/2}, r = 1, w = 4, both inputs flexible (long run).",
+    "asked": "c) Suppose that the market is now served by a monopolist. In the long run, what is the optimal quantity produced by this monopoly and what is the price that it charges to consumers?",
+    "lines": [
+     {
+      "s": "MRTS = MP_L/MP_K = w/r",
+      "n": "(½K^{1/2}L^{−1/2})/(½K^{−1/2}L^{1/2}) = K/L = 4/1 → K = 4L"
+     },
+     {
+      "s": "Q = f(K(L), L) → L(Q), K(Q)",
+      "n": "Q = (4L)^{1/2}·L^{1/2} = 2L → L = Q/2, K = 2Q"
+     },
+     {
+      "s": "C(Q) = w·L + r·K",
+      "n": "4·Q/2 + 1·2Q = 4Q → MC = 4"
+     },
+     {
+      "s": "inverse demand (P < 20) → MR",
+      "n": "P = 30 − Q/10 → MR = 30 − Q/5"
+     },
+     {
+      "s": "MR = MC",
+      "n": "30 − Q/5 = 4 → Q/5 = 26 → Q = 130"
+     },
+     {
+      "s": "P = P(Q)",
+      "n": "30 − 13 = 17  (< 20 ✓ right piece)"
+     },
+     {
+      "s": "check other piece (P ≥ 20)",
+      "n": "P = 40 − Q/5 → MR = 40 − 2Q/5 = 4 → Q = 90, P = 22, π = 18·90 = 1620"
+     },
+     {
+      "s": "π = (P − MC)·Q",
+      "n": "(17 − 4)·130 = 1690 > 1620 → Q = 130"
+     }
+    ],
+    "ans": "The cost function is C(Q) = 4Q, so MC = 4. With MR = MC on the market demand, the monopolist sells Q = 130 at P = 17 (profit 1690, higher than the 1620 it would get by selling only to group 2 at P = 22)."
+   }
+  ]
+ },
+ "sd-welfare": {
+  "add_spot": [
+   "\"What is the welfare cost to consumers and producers of the tax?\"",
+   "\"Does it matter whether the tax is levied on consumers or producers?\""
+  ],
+  "add_steps": [
+   {
+    "t": "Find **PS** before and after the tax as the triangle above supply and below the price sellers get (after the tax use p_s, the price sellers keep). Then PS lost = PS before − PS after.",
+    "m": [
+     "PS = ½·(p_s − bottom of supply)·Q   (bottom = price where Q_S = 0)",
+     "PS lost = PS_before − PS_after"
+    ]
+   },
+   {
+    "t": "Answer \"welfare cost to consumers and producers\" with **CS lost** and **PS lost**. Check: CS lost + PS lost = tax revenue + DWL.",
+    "m": [
+     "CS lost + PS lost = t·Q_after + DWL"
+    ]
+   }
+  ],
+  "add_examples": [
+   {
+    "src": "Regular 2017/18 · Q3 D–E (tax on producers)",
+    "given": "Q_D = 120 − 10P; Q_S = 2P; tax of 3 per unit levied on producers.",
+    "asked": "D: Derive the market equilibrium. What is the producer surplus and consumer surplus?\nE: What are the new prices (including and excluding the tax) and the new quantity? What is the welfare cost to consumers and producers of imposing the tax?",
+    "lines": [
+     {
+      "s": "Q_D = Q_S",
+      "n": "120 − 10P = 2P → P = 10, Q = 20"
+     },
+     {
+      "s": "CS = ½·(top − P)·Q ;  PS = ½·(P − bottom)·Q",
+      "n": "CS = ½·(12 − 10)·20 = 20 ;  PS = ½·10·20 = 100"
+     },
+     {
+      "s": "Q_D(p_s + t) = Q_S(p_s)",
+      "n": "120 − 10(p_s + 3) = 2p_s → 90 = 12p_s → p_s = 7.5"
+     },
+     {
+      "s": "p_b = p_s + t ,  Q = Q_S(p_s)",
+      "n": "p_b = 10.5 ,  Q = 15"
+     },
+     {
+      "s": "CS after, PS after",
+      "n": "½·(12 − 10.5)·15 = 11.25 ;  ½·7.5·15 = 56.25"
+     },
+     {
+      "s": "CS lost, PS lost",
+      "n": "20 − 11.25 = 8.75 ;  100 − 56.25 = 43.75"
+     },
+     {
+      "s": "check: revenue + DWL",
+      "n": "3·15 + ½·3·(20 − 15) = 45 + 7.5 = 52.5 = 8.75 + 43.75 ✓"
+     }
+    ],
+    "ans": "D: P = 10, Q = 20, CS = 20, PS = 100. E: price including the tax p_b = 10.5, excluding the tax p_s = 7.5, Q = 15. Consumers lose 8.75 and producers lose 43.75 (revenue 45, DWL 7.5). Producers lose more because supply is the more inelastic side."
+   },
+   {
+    "src": "Regular 2016/17 · Q1 D–E",
+    "given": "Q_D = 100 − 5P; Q_S = 5P; tax of 4 per unit.",
+    "asked": "D: Derive the market equilibrium. What is the producer surplus and consumer surplus?\nE: What is the welfare cost of imposing the tax? Does it matter to the results whether the tax is levied on consumers or producers?",
+    "lines": [
+     {
+      "s": "Q_D = Q_S",
+      "n": "100 − 5P = 5P → P = 10, Q = 50"
+     },
+     {
+      "s": "CS, PS",
+      "n": "½·(20 − 10)·50 = 250 ;  ½·10·50 = 250"
+     },
+     {
+      "s": "Q_D(p_s + t) = Q_S(p_s)",
+      "n": "100 − 5(p_s + 4) = 5p_s → 80 = 10p_s → p_s = 8, p_b = 12, Q = 40"
+     },
+     {
+      "s": "DWL = ½·t·(Q_before − Q_after)",
+      "n": "½·4·(50 − 40) = 20"
+     },
+     {
+      "s": "CS lost, PS lost",
+      "n": "250 − 160 = 90 ;  250 − 160 = 90"
+     }
+    ],
+    "ans": "D: P = 10, Q = 50, CS = PS = 250. E: the welfare cost (DWL) is 20; consumers and producers each lose 90 of surplus, of which 160 becomes tax revenue. It does **not** matter who is legally taxed: in a competitive market the tax only puts a gap p_b = p_s + 4 between the two prices, so the quantity, both prices and the DWL are the same either way (see sd-incidence)."
+   }
+  ]
+ },
+ "sd-tax": {
+  "add_spot": [
+   "\"new prices (including and excluding the tax)\" → including = p_b (what buyers pay), excluding = p_s (what sellers keep)"
+  ]
+ },
+ "sd-aggregate": {
+  "add_spot": [
+   "\"price elasticity of demand in the market when the price is 4\" (with a kinked market demand)",
+   "\"N identical firms, each with supply q = …\" → aggregate supply"
+  ],
+  "add_steps": [
+   {
+    "t": "Find the **elasticity of market demand at a given price**: first check which piece is valid at that price, then use that piece's ΔQ/ΔP and Q.",
+    "m": [
+     "price below both tops → Q = q_1 + q_2 → ΔQ/ΔP = sum of both numbers in front of p",
+     "ε = (ΔQ/ΔP)·P/Q   (P and Q on that piece)"
+    ]
+   }
+  ],
+  "add_examples": [
+   {
+    "src": "Regular 2011 · Q3 a–c",
+    "given": "Consumer A: P = 20 − 4Q_A. Consumer B: P = 16 − 2Q_B.",
+    "asked": "(a) The market demand will have a kink. At what price will the kink occur?\n(b) What is the market demand above the kink?\n(c) What is the price elasticity of demand in the market when the price is 4?",
+    "lines": [
+     {
+      "s": "flip each to Q = …",
+      "n": "Q_A = 5 − P/4 (P < 20) ;  Q_B = 8 − P/2 (P < 16)"
+     },
+     {
+      "s": "kink at the lower top price",
+      "n": "P = 16"
+     },
+     {
+      "s": "above the kink (16 ≤ P < 20)",
+      "n": "Q = Q_A = 5 − P/4"
+     },
+     {
+      "s": "below the kink (P < 16)",
+      "n": "Q = 5 − P/4 + 8 − P/2 = 13 − 0.75P"
+     },
+     {
+      "s": "at P = 4 (below the kink)",
+      "n": "Q = 13 − 3 = 10 ,  ΔQ/ΔP = −0.75"
+     },
+     {
+      "s": "ε = (ΔQ/ΔP)·P/Q",
+      "n": "−0.75·4/10 = −0.3"
+     }
+    ],
+    "ans": "(a) The kink is at P = 16 (B stops buying above it). (b) Above the kink: Q = 5 − P/4. (c) At P = 4 both buy: Q = 13 − 0.75P = 10, so ε = −0.3 (inelastic)."
+   },
+   {
+    "src": "Regular 2013 · Q4 c (aggregate supply of 100 firms)",
+    "given": "Demand P = 15 − Q. 100 identical competitive firms, each with supply q = 0.05 + 0.01P.",
+    "asked": "c) Calculate the aggregate supply function and then the equilibrium price and quantity.",
+    "lines": [
+     {
+      "s": "Q_S = N·q(P)",
+      "n": "100·(0.05 + 0.01P) = 5 + P"
+     },
+     {
+      "s": "demand as Q = …",
+      "n": "Q = 15 − P"
+     },
+     {
+      "s": "Q_D = Q_S",
+      "n": "15 − P = 5 + P → 2P = 10 → P = 5"
+     },
+     {
+      "s": "Q = Q_S(P)",
+      "n": "5 + 5 = 10"
+     }
+    ],
+    "ans": "Aggregate supply Q_S = 5 + P. Equilibrium P = 5, Q = 10."
+   },
+   {
+    "src": "Retake Jan 2013 · Q2 a–b (demand + short-run supply from a production function)",
+    "given": "Buyers: Q_1 = 100 − 5P, Q_2 = 200 − 5P. 100 identical firms, each Q_i = K^{1/2}·L^{1/2}, K fixed at 4 in the short run, r = 1, w = 4.",
+    "asked": "a) Derive the aggregate demand and the short-run aggregate supply of the 100 firms.\nb) Calculate the short-run equilibrium price and quantity.",
+    "lines": [
+     {
+      "s": "tops of each demand",
+      "n": "Q_1 = 0 at P = 20 ;  Q_2 = 0 at P = 40"
+     },
+     {
+      "s": "aggregate demand",
+      "n": "20 ≤ P < 40: Q = 200 − 5P ;  P < 20: Q = 300 − 10P"
+     },
+     {
+      "s": "L(q) with K = 4",
+      "n": "q = 4^{1/2}·L^{1/2} = 2√L → L = q²/4"
+     },
+     {
+      "s": "VC = w·L(q) → MC",
+      "n": "VC = 4·q²/4 = q² → MC = 2q"
+     },
+     {
+      "s": "P = MC → one firm's q",
+      "n": "P = 2q → q = P/2"
+     },
+     {
+      "s": "Q_S = 100·q",
+      "n": "Q_S = 50P"
+     },
+     {
+      "s": "Q_D = Q_S (try P < 20)",
+      "n": "300 − 10P = 50P → P = 5 (< 20 ✓) → Q = 250"
+     }
+    ],
+    "ans": "a) Q_D = 200 − 5P for 20 ≤ P < 40 and Q_D = 300 − 10P for P < 20 (kink at P = 20); short-run supply Q_S = 50P. b) P = 5, Q = 250."
+   }
+  ]
+ }
+}

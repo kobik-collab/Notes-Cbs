@@ -3924,6 +3924,50 @@ if os.path.isdir(_spdir):
                 if _re2.search(pat, text, _re2.I):
                     st.setdefault("tools", []).append(dict(to=tool_id, q=q)); done.add(tool_id)
 
+# ============================================================ EXPLAIN MENUS: link the "why" parts of calculation pages (Jakob, Dec 8)
+add_opt("pc-words", "Why the price moves from short run to long run", "Entry/exit, what happens to the price and to consumers", "pc-srlr", pos=2)
+add_opt("sd-words", "Who pays more of a tax — without calculations", "Read it from the slopes of the curves", "sd-share", pos=2)
+add_opt("mono-words", "Monopoly vs competition: why less Q and a DWL", "Explain the difference in words", "mono-vs-comp")
+add_opt("game-words", "Mixed strategies in words (penalty kicks, hunting)", "Why you mix, and who sets your mix", "g-mixed")
+
+# ============================================================ PATCHES (patches/*.json): fill gaps found by the past-exam audit
+#   {"<page>": {"write": str, "add_spot": [str], "add_steps": [{t, m}], "add_traps": [str],
+#               "add_examples": [{src, q, given, asked, lines: [{s, n}], ans}]}}
+_pdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "patches")
+if os.path.isdir(_pdir):
+    _pc = _c.Counter(); _touched = set()
+    for f in sorted(os.listdir(_pdir)):
+        if not f.endswith(".json"): continue
+        for k, d in json.load(open(os.path.join(_pdir, f))).items():
+            if k not in N: print("patch: unknown page", k, f); continue
+            n = N[k]; _touched.add(k)
+            if d.get("write"): n["write"] = d["write"]; _pc["write"] += 1
+            for x in d.get("add_spot", []): n["spot"].append(x); _pc["spot"] += 1
+            for x in d.get("add_steps", []): n["steps"].append(dict(t=x["t"], m=list(x.get("m", [])))); _pc["steps"] += 1
+            for x in d.get("add_traps", []): n["traps"].append(x); _pc["traps"] += 1
+            for x in d.get("add_examples", []):
+                e = dict(src=x["src"], q=x.get("q", ""), lines=[dict(s=l["s"], n=l["n"]) for l in x.get("lines", [])], ans=x.get("ans", ""))
+                for fld in ("given", "asked"):
+                    if x.get(fld): e[fld] = x[fld]
+                n["examples"].append(e); _pc["examples"] += 1
+    for pg in _touched:
+        if N[pg].get("tag") in _skip_tags: continue
+        done = {t["to"] for st in N[pg]["steps"] for t in st.get("tools", [])}
+        for st in N[pg]["steps"]:
+            text = st["t"] + " " + " ".join(st.get("m", []))
+            for tool_id, q, pat in FORGOT:
+                if tool_id in done or tool_id not in N: continue
+                if _re2.search(pat, text, _re2.I):
+                    st.setdefault("tools", []).append(dict(to=tool_id, q=q)); done.add(tool_id)
+    print("patches applied:", dict(_pc), "pages:", len(_touched))
+
+# ---- post-patch fixes
+for _e in N["mono-lerner"]["examples"]:
+    if (_e.get("ans") or "").startswith("Markup ≈ 13%"):
+        _e["ans"] = "Lerner index (p − MC)/p ≈ 0.13 (markup p/MC = 23/20 = 1.15) — little market power (very elastic demand)"
+N["ext-words"]["steps"][0]["t"] = ("Describe the effect: negative externality → market Q **too high** vs. the social optimum. "
+    "The price depends on who causes it: harm from **producers** → market price **too low**; harm from **buyers** (consumption) → market price **too high**.")
+
 # ============================================================ GLOSSARY: explain each term the first time it is used on a page
 # Rendered as a small grey "(= …)" after the term. Marker syntax: ⟨= gloss⟩ (both renderers turn it into a span).
 GLOSS = [

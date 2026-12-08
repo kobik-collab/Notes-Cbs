@@ -1,0 +1,1082 @@
+{
+ "g-br": {
+  "add_spot": [
+   "The given mix makes the player **exactly indifferent** (both expected payoffs come out equal, e.g. Chris plays Left 2/5)",
+   "The **row** player's mix is given and they ask what the **column** player does (e.g. \"Rob plays 50-50 — what would Carl do?\")"
+  ],
+  "add_steps": [
+   {
+    "t": "Check for a tie: if the two expected payoffs are **equal**, the player is indifferent. Then Up, Down **and any mix** are all best responses — do not pick just one.",
+    "m": [
+     "E[u(Up)] = E[u(Down)]  →  BR = Up, Down, or any mix of them"
+    ]
+   },
+   {
+    "t": "(Tie case) Find the mix p* of the indifferent player that would make the **other** player indifferent. Use the other player's numbers and set her two expected payoffs equal.",
+    "m": [
+     "Left: p·e + (1 − p)·g  =  Right: p·f + (1 − p)·h  →  p*"
+    ]
+   },
+   {
+    "t": "(Tie case) Answer \"would she deviate?\": if he plays exactly p*, she is indifferent too, so she has **no reason to deviate** — the pair is the mixed NE. If he plays pure Up or pure Down instead, she **would** switch to her best reply to that action.",
+    "m": [
+     "he plays p*  →  no deviation (mixed NE)",
+     "he plays pure Up  →  she plays BR_her(Up)"
+    ]
+   },
+   {
+    "t": "If the **row** player's mix is given, do the same for the **column** player: her expected payoff of each column uses the **second** numbers, weighted by the row player's probabilities.",
+    "m": [
+     "E[u_col(Left)] = p·u_col(Up, Left) + (1 − p)·u_col(Down, Left)",
+     "E[u_col(Right)] = p·u_col(Up, Right) + (1 − p)·u_col(Down, Right)"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**Equal expected payoffs = indifferent, not \"no answer\".** Write: \"Ron gets 2 from Up and 2 from Down, so he is indifferent: Up, Down or any mix is a best response.\" This happens exactly when the given mix **is** the other player's mixed-NE mix.",
+   "**\"Would Chris deviate?\" — use Chris's numbers (second numbers)** against Ron's best response. She deviates if one of her pure actions pays strictly more than the mix she is playing.",
+   "**Best response of the row player → first numbers. Of the column player → second numbers.** Mixing these up is the most common mistake."
+  ],
+  "add_examples": [
+   {
+    "src": "Retake 2023/24 · Q3 A",
+    "given": "Ron (rows: Up, Down) and Chris (columns: Left, Right). First number = Ron's payoff.\n(Up, Left) = (5, 5) · (Up, Right) = (0, 4) · (Down, Left) = (2, 0) · (Down, Right) = (2, 2).\nChris plays Left 0.5 and Right 0.5, and Ron knows it.",
+    "asked": "What would be Ron's best response to Chris playing Left 50% and Right 50%? Given Ron's best response, would Chris have an incentive to deviate from playing (0.5; 0.5)? Motivate your answer.",
+    "lines": [
+     {
+      "s": "E[u_Ron(Up)] = q·5 + (1 − q)·0",
+      "n": "Up = 0.5·5 + 0.5·0 = 2.5"
+     },
+     {
+      "s": "E[u_Ron(Down)] = q·2 + (1 − q)·2",
+      "n": "Down = 0.5·2 + 0.5·2 = 2"
+     },
+     {
+      "s": "pick the biggest",
+      "n": "2.5 > 2 → Ron plays Up"
+     },
+     {
+      "s": "BR_Chris(Up): compare second numbers in the Up row",
+      "n": "Left 5 > Right 4 → Chris prefers Left"
+     },
+     {
+      "s": "E[u_Chris(50-50) | Up]",
+      "n": "0.5·5 + 0.5·4 = 4.5 < 5 → she gains by switching to Left"
+     }
+    ],
+    "ans": "Ron's expected payoff from Up is 0.5·5 + 0.5·0 = 2.5 and from Down 0.5·2 + 0.5·2 = 2. Since 2.5 > 2, Ron's best response is to play **Up**.\n\nYes, Chris has an incentive to deviate. Given that Ron plays Up, Chris gets 5 from Left and only 4 from Right, so her 50-50 mix gives her 4.5, less than the 5 she gets by always playing Left. She would switch to Left. So (Up, 50-50) is not an equilibrium."
+   },
+   {
+    "src": "Retake 2023/24 · Q3 B (the tie case)",
+    "given": "Same Ron/Chris game: (Up, Left) = (5, 5) · (Up, Right) = (0, 4) · (Down, Left) = (2, 0) · (Down, Right) = (2, 2). First number = Ron's payoff.\nNow Chris plays Left 2/5 and Right 3/5, and Ron knows it.",
+    "asked": "What would be Ron's best response to Chris playing Left 2/5 and Right 3/5? Given Ron's best response, would Chris have an incentive to deviate from playing (2/5; 3/5)? Motivate your answer.",
+    "lines": [
+     {
+      "s": "E[u_Ron(Up)] = q·5 + (1 − q)·0",
+      "n": "Up = (2/5)·5 + (3/5)·0 = 2"
+     },
+     {
+      "s": "E[u_Ron(Down)] = q·2 + (1 − q)·2",
+      "n": "Down = (2/5)·2 + (3/5)·2 = 2"
+     },
+     {
+      "s": "E[u(Up)] = E[u(Down)] → indifferent",
+      "n": "2 = 2 → Up, Down and any mix are best responses"
+     },
+     {
+      "s": "Chris indifferent: Left: 5p + 0·(1 − p) = Right: 4p + 2(1 − p)",
+      "n": "5p = 4p + 2 − 2p  →  5p = 2 + 2p  →  3p = 2  →  p* = 2/3"
+     },
+     {
+      "s": "he plays p* → no deviation",
+      "n": "Ron Up 2/3: Chris gets Left 5·2/3 = 10/3 and Right 4·2/3 + 2·1/3 = 10/3 → indifferent"
+     },
+     {
+      "s": "he plays pure Up / pure Down → she deviates",
+      "n": "vs Up: Left 5 > Right 4 · vs Down: Right 2 > Left 0"
+     }
+    ],
+    "ans": "Ron's expected payoff from Up is (2/5)·5 + (3/5)·0 = 2, and from Down (2/5)·2 + (3/5)·2 = 2. The two are equal, so Ron is **indifferent**: Up, Down, or any mix of them is a best response.\n\nWhether Chris wants to deviate depends on which of these best responses Ron picks. If Ron plays Up with probability 2/3 (and Down 1/3), Chris gets 10/3 from Left and 10/3 from Right, so she is indifferent too and has **no incentive to deviate**. Then Ron (Up 2/3) and Chris (Left 2/5) is exactly the **mixed-strategy Nash equilibrium**: each player's mix makes the other indifferent. If instead Ron played pure Up, Chris would deviate to Left (5 > 4), and if he played pure Down she would deviate to Right (2 > 0)."
+   },
+   {
+    "src": "Retake 2020/21 · Q3 C–E",
+    "given": "Robert (rows: Up, Down) and Camilla (columns: Left, Right). First number = Robert's payoff.\n(Up, Left) = (0, 2) · (Up, Right) = (4, 0) · (Down, Left) = (2, 0) · (Down, Right) = (0, 2).\nCamilla plays Left 50% and Right 50%.",
+    "asked": "C: Robert's utility from playing Up when Camilla plays 50-50. D: Robert's utility from playing Down. E: Compare: what would Robert do? Can Camilla playing 50-50 be an equilibrium? Explain.",
+    "lines": [
+     {
+      "s": "E[u(Up)] = ½·u(Up, L) + ½·u(Up, R)",
+      "n": "Up = 0.5·0 + 0.5·4 = 2"
+     },
+     {
+      "s": "E[u(Down)] = ½·u(Down, L) + ½·u(Down, R)",
+      "n": "Down = 0.5·2 + 0.5·0 = 1"
+     },
+     {
+      "s": "pick the biggest",
+      "n": "2 > 1 → Robert always plays Up"
+     },
+     {
+      "s": "BR_Camilla(Up)",
+      "n": "Left 2 > Right 0 → Camilla switches to Left"
+     },
+     {
+      "s": "mixed NE (g-mixed): Robert indifferent",
+      "n": "Up 4(1 − q) = Down 2q → q = 2/3 (not ½)"
+     }
+    ],
+    "ans": "C: Robert's expected utility from Up is 0.5·0 + 0.5·4 = 2. D: from Down it is 0.5·2 + 0.5·0 = 1.\n\nE: Since 2 > 1, Robert would always play **Up**. But if Robert always plays Up, Camilla gets 2 from Left and 0 from Right, so she would stop mixing and play Left. So 50-50 **cannot be an equilibrium**: it does not make Robert indifferent, so he picks a pure action that Camilla can exploit. In the mixed equilibrium Camilla must play Left 2/3, the mix that makes Up and Down pay Robert the same."
+   },
+   {
+    "src": "Retake 2022/23 · Q3 B (row player's mix given)",
+    "given": "Rob (rows) and Carl (columns) choose Library or Dance at the same time. First number = Rob's payoff.\n(Library, Library) = (3, 2) · (Library, Dance) = (1, 1) · (Dance, Library) = (0, 0) · (Dance, Dance) = (2, 3).\nRob plays 50-50.",
+    "asked": "Find the expected utility for Carl of going to the Library or the Dancefloor if he believes Rob plays 50-50. What would Carl do if he knew that Rob always played 50-50? Could that be an equilibrium?",
+    "lines": [
+     {
+      "s": "E[u_Carl(Library)] = ½·u_Carl(Lib, Lib) + ½·u_Carl(Dance, Lib)",
+      "n": "Library = 0.5·2 + 0.5·0 = 1"
+     },
+     {
+      "s": "E[u_Carl(Dance)] = ½·u_Carl(Lib, Dance) + ½·u_Carl(Dance, Dance)",
+      "n": "Dance = 0.5·1 + 0.5·3 = 2"
+     },
+     {
+      "s": "pick the biggest",
+      "n": "2 > 1 → Carl always goes dancing"
+     },
+     {
+      "s": "BR_Rob(Dance): first numbers in the Dance column",
+      "n": "Library 1 < Dance 2 → Rob switches to Dance"
+     }
+    ],
+    "ans": "Carl uses his own (second) payoffs. If Rob plays 50-50, Library gives Carl 0.5·2 + 0.5·0 = 1 and Dance gives 0.5·1 + 0.5·3 = 2. So Carl would always go to the **dancefloor**.\n\nThis cannot be an equilibrium. If Carl always dances, Rob gets 1 from the Library and 2 from Dance, so Rob would stop mixing and go dancing too. They would end up in the pure Nash equilibrium (Dance, Dance). 50-50 is not Rob's equilibrium mix because it does not make Carl indifferent (in the mixed NE Rob goes to the Library 3/4 of the time)."
+   }
+  ]
+ },
+ "g-mixed": {
+  "add_spot": [
+   "Penalty kicks with words, no matrix: \"kicker B likes scoring to your left more — do you jump left more or less often?\"",
+   "\"In the mixed equilibrium she plays one action more often — explain why\" (e.g. stag hunt: deer or rabbit)"
+  ],
+  "add_steps": [
+   {
+    "t": "**Explain a mix in words** (no numbers needed): say whose payoffs set the mix — the **other** player's. Then say what would go wrong with a different mix: the other player would stop being indifferent, pick one pure action, and it would not be an equilibrium.",
+    "m": [
+     "row player's mix p  is set by the column player's payoffs (e, f, g, h)",
+     "column player's mix q  is set by the row player's payoffs (a, b, c, d)"
+    ]
+   },
+   {
+    "t": "**Penalty kick in words:** let the keeper jump left with j. The kicker scores only when the keeper jumps the wrong way. Make the **kicker** indifferent between kicking left and right, using the kicker's values of a goal (u_L for a goal on the keeper's left, u_R on his right).",
+    "m": [
+     "Kick left: (1 − j)·u_L  =  Kick right: j·u_R",
+     "→  j = u_L / (u_L + u_R)",
+     "u_L = u_R  →  j = ½ ;  u_L > u_R  →  j > ½"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**\"Your left\" = the keeper's left.** If the kicker values a goal on **your** left more, you jump to **your** left more often — that is the side where his goal hurts most. He still kicks 50-50 as long as **your** payoffs (save = 1, goal = 0) are the same on both sides.",
+   "**Coordination / stag hunt: the best joint action is played LESS often.** A big payoff from (Deer, Deer) makes deer very attractive, so the **partner** must hunt deer rarely to keep you indifferent. That's why Camilla hunts rabbit 2/3 of the time."
+  ],
+  "add_examples": [
+   {
+    "src": "Retake 2025/26 · Q3 C (penalty kicks, explain)",
+    "given": "You are the goalkeeper and face two kickers, 10 penalties each. You choose how many times to jump left or right. Kicker A values a goal to your left the same as a goal to your right. Kicker B gets **more** utility from scoring to your left than to your right.",
+    "asked": "Using your economic intuition, explain how many times you would plan to jump to the left or to the right against kicker A. Then, explain whether against kicker B you would jump to the left more or less often than against kicker A.",
+    "lines": [
+     {
+      "s": "kicker indifferent: (1 − j)·u_L = j·u_R",
+      "n": "the keeper's jump mix j is set by the KICKER's payoffs"
+     },
+     {
+      "s": "kicker A: u_L = u_R = 1",
+      "n": "(1 − j)·1 = j·1  →  1 = 2j  →  j = ½  →  5 left, 5 right"
+     },
+     {
+      "s": "kicker B (illustration): u_L = 2, u_R = 1",
+      "n": "2(1 − j) = j  →  2 = 3j  →  j = 2/3  →  about 7 left, 3 right"
+     },
+     {
+      "s": "kicker's own mix: set by the keeper's payoffs",
+      "n": "keeper: save = 1 on both sides → kicker still kicks 50-50"
+     }
+    ],
+    "ans": "**Against kicker A: jump left 5 times and right 5 times.** In a penalty game there is no pure-strategy equilibrium: if I always jumped to one side, the kicker would always shoot to the other. So I must mix, and my mix must make the kicker **indifferent** between shooting left and right, otherwise he would shoot to the side I defend less. Kicker A values a goal on both sides the same, so I make him indifferent by jumping 50-50: 5 times left and 5 times right.\n\n**Against kicker B: jump to the left more often than against A (more than 5 times out of 10).** Kicker B gets more utility from a goal on my left. If I still jumped 50-50, shooting left would give him a higher expected utility, so he would always shoot left, and 50-50 would not be an equilibrium. To keep him indifferent, I must make his favourite shot harder: I jump left more often, so that his chance of scoring on the left falls until the higher value of a left goal is exactly offset. For example, if a goal on my left is worth 2 to him and on my right 1, I jump left 2/3 of the time, about 7 times out of 10.\n\nThis is the key lesson of mixed strategies: each player's mix is set by the **other** player's payoffs. B's preference changes **my** mix, not his own: as long as I value every save the same, B still shoots left and right half of the time each."
+   },
+   {
+    "src": "Regular 2021/22 · Q3 B–C (stag hunt: why rabbit more often?)",
+    "given": "Rebecca (rows) and Camilla (columns) hunt a Deer or a Rabbit at the same time. A deer needs both hunters. First number = Rebecca's payoff.\n(Deer, Deer) = (4, 4) · (Deer, Rabbit) = (0, 2) · (Rabbit, Deer) = (2, 0) · (Rabbit, Rabbit) = (1, 1).",
+    "asked": "B: Calculate the mixed strategy Nash equilibrium. C: In the mixed equilibrium Camilla hunts one animal more often than the other. The result may or may not be intuitive: what is your explanation for why Camilla does that?",
+    "lines": [
+     {
+      "s": "Rebecca indifferent (Camilla Deer with q): Deer: 4q + 0·(1 − q) = Rabbit: 2q + 1·(1 − q)",
+      "n": "4q = 2q + 1 − q  →  4q = 1 + q  →  3q = 1  →  q = 1/3"
+     },
+     {
+      "s": "Camilla indifferent (Rebecca Deer with p): Deer: 4p + 0·(1 − p) = Rabbit: 2p + 1·(1 − p)",
+      "n": "same numbers → p = 1/3"
+     },
+     {
+      "s": "check: Rebecca's payoffs at q = 1/3",
+      "n": "Deer 4·1/3 = 4/3 ;  Rabbit 2·1/3 + 1·2/3 = 4/3 ✓"
+     }
+    ],
+    "ans": "B: Both hunters go for the deer with probability 1/3 and the rabbit with probability 2/3.\n\nC: Camilla hunts the **rabbit more often** (2/3), even though (Deer, Deer) gives both the best payoff, 4. This looks odd, but in a mixed equilibrium Camilla does not choose her mix to get the most for herself directly: her mix must make **Rebecca indifferent** between deer and rabbit. Otherwise Rebecca would just pick one animal, and mixing would not be an equilibrium. A deer is very valuable to Rebecca (4) but only if Camilla comes too; a rabbit is almost safe (2 or 1). Because the deer payoff is so big, Rebecca would always hunt deer unless Camilla hunted deer only rarely. At q = 1/3, deer gives Rebecca 4·1/3 = 4/3 and rabbit gives 2·1/3 + 1·2/3 = 4/3, so she is exactly indifferent. In words: the more rewarding the risky joint action is, the less often the partner must choose it in the mixed equilibrium. It also reflects strategic uncertainty: when you are not sure the other will come, the safe rabbit is chosen most of the time."
+   },
+   {
+    "src": "Retake 2023/24 · Q3 C",
+    "given": "Ron (rows) and Chris (columns). First number = Ron's payoff.\n(Up, Left) = (5, 5) · (Up, Right) = (0, 4) · (Down, Left) = (2, 0) · (Down, Right) = (2, 2).",
+    "asked": "Calculate the mixed strategy Nash equilibrium of this game.",
+    "lines": [
+     {
+      "s": "Ron indifferent (Chris Left with q): Up: 5q + 0·(1 − q) = Down: 2q + 2(1 − q)",
+      "n": "5q = 2q + 2 − 2q  →  5q = 2  →  q = 2/5"
+     },
+     {
+      "s": "Chris indifferent (Ron Up with p): Left: 5p + 0·(1 − p) = Right: 4p + 2(1 − p)",
+      "n": "5p = 4p + 2 − 2p  →  5p = 2 + 2p  →  3p = 2  →  p = 2/3"
+     }
+    ],
+    "ans": "Ron plays Up 2/3, Down 1/3. Chris plays Left 2/5, Right 3/5."
+   },
+   {
+    "src": "Retake 2022/23 · Q3 C",
+    "given": "Rob (rows) and Carl (columns) choose Library or Dance. First number = Rob's payoff.\n(Lib, Lib) = (3, 2) · (Lib, Dance) = (1, 1) · (Dance, Lib) = (0, 0) · (Dance, Dance) = (2, 3).",
+    "asked": "Find the mixed strategy Nash equilibrium for this game.",
+    "lines": [
+     {
+      "s": "Rob indifferent (Carl Library with q): Lib: 3q + 1·(1 − q) = Dance: 0·q + 2(1 − q)",
+      "n": "3q + 1 − q = 2 − 2q  →  1 + 2q = 2 − 2q  →  4q = 1  →  q = 1/4"
+     },
+     {
+      "s": "Carl indifferent (Rob Library with p): Lib: 2p + 0·(1 − p) = Dance: 1·p + 3(1 − p)",
+      "n": "2p = p + 3 − 3p  →  2p = 3 − 2p  →  4p = 3  →  p = 3/4"
+     }
+    ],
+    "ans": "Rob goes to the Library 3/4, Dance 1/4. Carl goes to the Library 1/4, Dance 3/4."
+   },
+   {
+    "src": "Regular 2020/21 · Q3 D",
+    "given": "Robert (rows) and Camilla (columns) choose Soccer or Opera. First number = Robert's payoff.\n(Soccer, Soccer) = (3, 1) · (Soccer, Opera) = (0, 0) · (Opera, Soccer) = (0, 0) · (Opera, Opera) = (1, 3).",
+    "asked": "Calculate the Mixed Strategies Nash Equilibrium.",
+    "lines": [
+     {
+      "s": "Robert indifferent (Camilla Soccer with q): Soccer: 3q + 0 = Opera: 0 + 1·(1 − q)",
+      "n": "3q = 1 − q  →  4q = 1  →  q = 1/4"
+     },
+     {
+      "s": "Camilla indifferent (Robert Soccer with p): Soccer: 1·p + 0 = Opera: 0 + 3(1 − p)",
+      "n": "p = 3 − 3p  →  4p = 3  →  p = 3/4"
+     }
+    ],
+    "ans": "Robert goes to Soccer 3/4, Opera 1/4. Camilla goes to Soccer 1/4, Opera 3/4 (each goes to their own favourite 3/4 of the time)."
+   },
+   {
+    "src": "Retake 2020/21 · Q3 B",
+    "given": "Robert (rows) and Camilla (columns). First number = Robert's payoff.\n(Up, Left) = (0, 2) · (Up, Right) = (4, 0) · (Down, Left) = (2, 0) · (Down, Right) = (0, 2).",
+    "asked": "Find the mixed strategy Nash Equilibrium.",
+    "lines": [
+     {
+      "s": "Robert indifferent (Camilla Left with q): Up: 0·q + 4(1 − q) = Down: 2q + 0·(1 − q)",
+      "n": "4 − 4q = 2q  →  4 = 6q  →  q = 2/3"
+     },
+     {
+      "s": "Camilla indifferent (Robert Up with p): Left: 2p + 0·(1 − p) = Right: 0·p + 2(1 − p)",
+      "n": "2p = 2 − 2p  →  4p = 2  →  p = 1/2"
+     }
+    ],
+    "ans": "Robert plays Up 1/2, Down 1/2. Camilla plays Left 2/3, Right 1/3."
+   }
+  ]
+ },
+ "g-pure": {
+  "add_examples": [
+   {
+    "src": "Retake 2021/22 · Q3 B (ties → three NE)",
+    "given": "Robert (rows: X, Y) and Carl (columns: A, B, C, D). First number = Robert's payoff.\nX: (2, 1) (2, 1) (0, 0) (0, 0)\nY: (−1, 1) (3, 2) (−1, 1) (3, 2)",
+    "asked": "Are there any Nash Equilibria in pure actions? If so find it/them.",
+    "lines": [
+     {
+      "s": "BR_Robert(each column)",
+      "n": "A → X (2 > −1) · B → Y (3 > 2) · C → X (0 > −1) · D → Y (3 > 0)"
+     },
+     {
+      "s": "BR_Carl(each row) — ties: underline all",
+      "n": "X → A and B (1 = 1) · Y → B and D (2 = 2)"
+     },
+     {
+      "s": "cells underlined for both",
+      "n": "(X, A), (Y, B), (Y, D)"
+     }
+    ],
+    "ans": "Three pure NE: (X, A) = (2, 1), (Y, B) = (3, 2) and (Y, D) = (3, 2). The ties in Carl's payoffs give him two best replies in each row, which creates the extra equilibria."
+   },
+   {
+    "src": "Regular 2024/25 · Q3 A (ties in a 3×2)",
+    "given": "Robin (rows: High, Low, Stay out) and Cecilia (columns: High, Low). First number = Robin's payoff.\nHigh: (50, 50) (20, 5)\nLow: (5, 20) (20, 20)\nStay out: (0, 200) (0, 20)",
+    "asked": "Are there any Nash equilibria in pure strategies? If so, find them.",
+    "lines": [
+     {
+      "s": "BR_Robin(each column)",
+      "n": "vs High → High (50 > 5 > 0) · vs Low → High and Low (20 = 20 > 0)"
+     },
+     {
+      "s": "BR_Cecilia(each row)",
+      "n": "vs High → High (50 > 5) · vs Low → High and Low (20 = 20) · vs Stay out → High (200 > 20)"
+     },
+     {
+      "s": "cells underlined for both",
+      "n": "(High, High) and (Low, Low)"
+     }
+    ],
+    "ans": "Two pure NE: (High, High) = (50, 50) and (Low, Low) = (20, 20). In (Low, Low) both players are indifferent between High and Low (20 = 20), so neither gains by switching alone. (High, Low) is not a NE: against Robin's High, Cecilia prefers High (50 > 5)."
+   },
+   {
+    "src": "Regular 2022/23 · Q3 A (3×3)",
+    "given": "Rebecca (rows: U, C, D) and Carl (columns: L, M, R). First number = Rebecca's payoff.\nU: (3, 0) (0, −5) (0, −4)\nC: (1, −1) (3, 3) (−2, 2)\nD: (2, 4) (4, 1) (−1, 8)",
+    "asked": "How many Nash Equilibria in pure strategies exist in this game? If any, find it/them.",
+    "lines": [
+     {
+      "s": "BR_Rebecca(each column)",
+      "n": "L → U (3) · M → D (4) · R → U (0 > −1 > −2)"
+     },
+     {
+      "s": "BR_Carl(each row)",
+      "n": "U → L (0 > −4 > −5) · C → M (3) · D → R (8)"
+     },
+     {
+      "s": "cells underlined for both",
+      "n": "only (U, L)"
+     }
+    ],
+    "ans": "One pure NE: (U, L) with payoffs (3, 0)."
+   }
+  ]
+ },
+ "g-ide": {
+  "add_steps": [
+   {
+    "t": "Write each round as a sentence with the reason: \"Step k: [player] never plays X, because Y gives more in every case. [Other player] knows this, so we delete X from the matrix.\"",
+    "m": [
+     "Step 1: X < Y everywhere → delete X",
+     "Step 2: knowing X is gone, Z < W everywhere → delete Z  …"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**\"Motivate\" = show the numbers.** Write both lists next to each other, e.g. \"C (0, 1) < B (1, 2): B is better in every case, so C is strictly dominated.\" If even one pair is equal, say it is only **weakly** dominated.",
+   "**What survives IEDS is always a NE.** If only one cell is left, check it against your pure-NE answer — they must match."
+  ],
+  "add_examples": [
+   {
+    "src": "Regular 2022/23 · Q3 B",
+    "given": "Rebecca (rows: U, C, D) and Carl (columns: L, M, R). First number = Rebecca's payoff.\nU: (3, 0) (0, −5) (0, −4)\nC: (1, −1) (3, 3) (−2, 2)\nD: (2, 4) (4, 1) (−1, 8)",
+    "asked": "Do Rebecca and Carl have any dominated actions? If so, find the NE using iterative elimination of dominated strategies (IEDS). Show all the logical steps.",
+    "lines": [
+     {
+      "s": "Step 1: u_Reb(C, ·) < u_Reb(D, ·)",
+      "n": "C (1, 3, −2) < D (2, 4, −1) in every column → Rebecca never plays C. Carl has no dominated action yet"
+     },
+     {
+      "s": "Step 2: Carl knows C is gone → compare in rows U, D",
+      "n": "M (−5, 1) < L (0, 4) → Carl never plays M"
+     },
+     {
+      "s": "Step 3: Rebecca knows M is gone → compare in columns L, R",
+      "n": "D (2, −1) < U (3, 0) → Rebecca never plays D"
+     },
+     {
+      "s": "Step 4: Carl knows only U is left",
+      "n": "R (−4) < L (0) → Carl never plays R"
+     },
+     {
+      "s": "what survives",
+      "n": "(U, L) = (3, 0) — the same as the pure NE ✓"
+     }
+    ],
+    "ans": "Step 1: Rebecca's C is strictly dominated by D (1 < 2, 3 < 4, −2 < −1), so she never plays C. Step 2: Carl knows this; in the remaining rows U and D, M gives him −5 and 1, less than L (0 and 4), so he never plays M. Step 3: Rebecca knows this; in the remaining columns L and R, D gives her 2 and −1, less than U (3 and 0), so she drops D. Step 4: Carl knows Rebecca plays U; L gives him 0 > −4, so he drops R. The NE is (U, L) with payoffs (3, 0)."
+   },
+   {
+    "src": "Regular 2020/21 · Q3 B",
+    "given": "Rebecca (rows: Ultramarine, Dark orange) and Camilla (columns: Lilac, Mango, Red). First number = Rebecca's payoff.\nUltramarine: (0, 2) (2, 4) (2, 0)\nDark orange: (4, 0) (0, 2) (0, 6)",
+    "asked": "Do Rebecca or Camilla have any actions that are initially dominated? If so, find the NE by IEDS. Show all the logical steps.",
+    "lines": [
+     {
+      "s": "Step 1: u_Cam(Lilac, ·) < u_Cam(Mango, ·)",
+      "n": "Lilac (2, 0) < Mango (4, 2) → Camilla never plays Lilac. Rebecca: nothing dominated yet (4 > 0 vs Lilac)"
+     },
+     {
+      "s": "Step 2: Rebecca knows Lilac is gone",
+      "n": "Dark orange (0, 0) < Ultramarine (2, 2) in Mango, Red → drop Dark orange"
+     },
+     {
+      "s": "Step 3: Camilla knows Rebecca plays Ultramarine",
+      "n": "Red 0 < Mango 4 → drop Red"
+     }
+    ],
+    "ans": "Only Camilla has an initially dominated action: Lilac is worse than Mango in both rows (2 < 4, 0 < 2). Once Lilac is gone, Dark orange pays Rebecca 0 in both remaining columns, less than Ultramarine (2), so she drops it. Knowing Rebecca wears Ultramarine, Camilla prefers Mango (4) to Red (0). The NE is (Ultramarine, Mango) with payoffs (2, 4)."
+   },
+   {
+    "src": "Retake 2021/22 · Q3 A and D",
+    "given": "Game 1: Robert (rows: X, Y), Carl (columns: A, B, C, D). First number = Robert's payoff.\nX: (2, 1) (2, 1) (0, 0) (0, 0)\nY: (−1, 1) (3, 2) (−1, 1) (3, 2)\nGame 2: Rita (rows: Oysters, Pizza), Claire (columns: Champagne, Beer).\nOysters: (3, 3) (2, 0)\nPizza: (0, 2) (1, 1)",
+    "asked": "A: Does Robert have any actions that are strictly dominated? Does Carl? Motivate your answers. D: Does Rita have any strictly dominated actions? Does Claire? Motivate.",
+    "lines": [
+     {
+      "s": "Robert: X (2, 2, 0, 0) vs Y (−1, 3, −1, 3)",
+      "n": "X better vs A, C; Y better vs B, D → nothing dominated"
+     },
+     {
+      "s": "Carl (rows X, Y): A (1, 1) · B (1, 2) · C (0, 1) · D (0, 2)",
+      "n": "C < B in both rows (0 < 1, 1 < 2) → C strictly dominated"
+     },
+     {
+      "s": "ties: A vs B, D vs B",
+      "n": "A (1, 1) vs B (1, 2): equal in row X → only weakly dominated; D (0, 2) vs B (1, 2): equal in row Y → only weakly"
+     },
+     {
+      "s": "Rita: Pizza (0, 1) vs Oysters (3, 2)",
+      "n": "0 < 3 and 1 < 2 → Pizza strictly dominated"
+     },
+     {
+      "s": "Claire: Beer (0, 1) vs Champagne (3, 2)",
+      "n": "0 < 3 and 1 < 2 → Beer strictly dominated"
+     }
+    ],
+    "ans": "A: Robert has no strictly dominated action: X is better against A and C, Y is better against B and D. Carl's C is strictly dominated by B, because B gives more in both rows (1 > 0 and 2 > 1). A and D are only weakly dominated by B (equal in one row), so they are not strictly dominated.\n\nD: Rita's Pizza is strictly dominated by Oysters (3 > 0 and 2 > 1), and Claire's Beer is strictly dominated by Champagne (3 > 0 and 2 > 1). So the only NE is (Oysters, Champagne) = (3, 3)."
+   }
+  ]
+ },
+ "o-cournot": {
+  "add_spot": [
+   "The two firms have **different** costs (c_1 ≠ c_2) — then q_1 ≠ q_2",
+   "Demand given as Q = … (e.g. Q = 1600 − 1000P): flip it to P = … first"
+  ],
+  "add_steps": [
+   {
+    "t": "**Different costs:** find firm 1's best response with **its own** MC c_1 (set MR_1 = c_1 and solve for q_1). This is a function of q_2.",
+    "m": [
+     "a − 2b·q_1 − b·q_2 = c_1  →  2b·q_1 = a − c_1 − b·q_2  →  q_1 = (a − c_1 − b·q_2)/(2b)"
+    ]
+   },
+   {
+    "t": "**Different costs:** find firm 2's best response with **its own** MC c_2.",
+    "m": [
+     "a − b·q_1 − 2b·q_2 = c_2  →  q_2 = (a − c_2 − b·q_1)/(2b)"
+    ]
+   },
+   {
+    "t": "**Different costs:** find q_1 by putting firm 2's best response into firm 1's and solving. This is firm 1's quantity.",
+    "m": [
+     "q_1 = (a − c_1 − b·(a − c_2 − b·q_1)/(2b))/(2b)",
+     "multiply by 2b:  2b·q_1 = a − c_1 − (a − c_2)/2 + (b/2)·q_1",
+     "→  (3b/2)·q_1 = (a − 2c_1 + c_2)/2  →  q_1 = (a − 2c_1 + c_2)/(3b)"
+    ]
+   },
+   {
+    "t": "**Different costs:** find q_2 by putting q_1 into firm 2's best response. This is firm 2's quantity; then Q = q_1 + q_2 and P from demand as before.",
+    "m": [
+     "q_2 = (a − c_2 − b·q_1)/(2b)   (check: = (a − 2c_2 + c_1)/(3b))"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**q_1 = q_2 only works with equal costs.** With different MCs, solve the two best responses together. The cheaper firm produces more.",
+   "**Why monopoly < Cournot < competition (total Q).** A monopolist knows that one more unit lowers the price on **all** its units, so it holds back output. A Cournot firm only counts the price drop on **its own** units, not on the rival's, so the two firms together produce more than a monopolist. A competitive firm is a price taker and ignores its effect on the price completely, so it produces until P = MC. More competition → less market power → more output and a lower price."
+  ],
+  "add_examples": [
+   {
+    "src": "Retake Jan 2013 · Q4 a (Intel vs AMD)",
+    "given": "Intel and AMD are a Cournot duopoly. Market demand Q = 1600 − 1000P. Costs C(q_I) = 0.07·q_I and C(q_A) = 0.07·q_A (so MC = 0.07 for both — equal costs).",
+    "asked": "Calculate the Cournot equilibrium quantity produced by each company and the equilibrium price. Remember to use the aggregate production to find the price.",
+    "lines": [
+     {
+      "s": "flip Q = 1600 − 1000P → P = a − b·Q",
+      "n": "1000P = 1600 − Q  →  P = 1.6 − 0.001Q  (a = 1.6, b = 0.001)"
+     },
+     {
+      "s": "MR_I = a − 2b·q_I − b·q_A = c",
+      "n": "1.6 − 0.002q_I − 0.001q_A = 0.07"
+     },
+     {
+      "s": "q_I = (a − c − b·q_A)/(2b)",
+      "n": "0.002q_I = 1.53 − 0.001q_A  →  q_I = 765 − 0.5q_A"
+     },
+     {
+      "s": "equal costs: q_I = q_A = q",
+      "n": "q = 765 − 0.5q  →  1.5q = 765  →  q = 510 each (one firm)"
+     },
+     {
+      "s": "Q = q_I + q_A",
+      "n": "Q = 1020 (market)"
+     },
+     {
+      "s": "P = a − b·Q",
+      "n": "P = 1.6 − 0.001·1020 = 0.58"
+     }
+    ],
+    "ans": "Intel and AMD each produce 510, total Q = 1020, and the price is P = 0.58 (each earns (0.58 − 0.07)·510 ≈ 260)."
+   },
+   {
+    "src": "Practice (different costs — be ready for this variant)",
+    "given": "Cournot duopoly. Inverse demand P = 15 − Q. Firm 1 has MC = 3, firm 2 has MC = 6.",
+    "asked": "Find each firm's quantity, the total quantity and the price.",
+    "lines": [
+     {
+      "s": "BR_1: 15 − 2q_1 − q_2 = 3",
+      "n": "q_1 = (12 − q_2)/2"
+     },
+     {
+      "s": "BR_2: 15 − q_1 − 2q_2 = 6",
+      "n": "q_2 = (9 − q_1)/2"
+     },
+     {
+      "s": "put BR_2 into BR_1",
+      "n": "q_1 = (12 − (9 − q_1)/2)/2  →  4q_1 = 24 − 9 + q_1  →  3q_1 = 15  →  q_1 = 5"
+     },
+     {
+      "s": "q_2 = (9 − q_1)/2",
+      "n": "q_2 = (9 − 5)/2 = 2"
+     },
+     {
+      "s": "Q = q_1 + q_2 ;  P = 15 − Q",
+      "n": "Q = 7 ;  P = 8"
+     },
+     {
+      "s": "π_i = (P − c_i)·q_i",
+      "n": "π_1 = 5·5 = 25 ;  π_2 = 2·2 = 4"
+     }
+    ],
+    "ans": "q_1 = 5, q_2 = 2, Q = 7, P = 8. The low-cost firm produces more and earns more (25 vs 4)."
+   },
+   {
+    "src": "Regular 2013 · Q4 d (in words)",
+    "given": "Teddy bears: P = 15 − Q, MC = 5. (a) Monopoly: Q = 5, P = 10. (b) Cournot: 3.33 each, Q = 6.67, P = 8.33. (c) 100 competitive firms, each q = 0.05 + 0.01P → market supply Q = 5 + P; with demand Q = 15 − P: Q = 10, P = 5.",
+    "asked": "Is the total quantity sold in the market different in part (a), (b) and (c)? Give an intuitive short reason for your answer.",
+    "lines": [
+     {
+      "s": "monopoly: MR = MC",
+      "n": "15 − 2Q = 5 → Q = 5, P = 10"
+     },
+     {
+      "s": "Cournot: Q = 2·(a − c)/(3b)",
+      "n": "Q = 6.67, P = 8.33"
+     },
+     {
+      "s": "competition: Q_D = Q_S",
+      "n": "15 − P = 5 + P → P = 5, Q = 10"
+     }
+    ],
+    "ans": "Yes. Total output rises from 5 (monopoly) to 6.67 (Cournot) to 10 (perfect competition), and the price falls from 10 to 8.33 to 5. The reason is market power. The monopolist knows that selling one more unit lowers the price on **all** its units, so it restricts output to keep the price high (MR = MC). Each Cournot firm also restricts output, but it only counts the price drop on **its own** units, not on its rival's, so together the two firms produce more than a monopolist. Perfectly competitive firms are price takers and cannot affect the price at all, so they produce until P = MC = 5. The more firms compete, the less each can hold back output to raise the price."
+   }
+  ]
+ },
+ "o-bertrand": {
+  "add_spot": [
+   "The firms have **different** marginal costs",
+   "\"What assumption distinguishes a Cournot duopolist from a Bertrand duopolist?\"",
+   "Same numbers as a Cournot question, then \"what if they engage in Bertrand competition?\""
+  ],
+  "add_steps": [
+   {
+    "t": "Find the market quantity by putting P = MC into demand. This is the **total** Q (with equal costs the firms split it, half each).",
+    "m": [
+     "P = MC  →  Q = Q_D(MC)",
+     "each firm: q = Q/2"
+    ]
+   },
+   {
+    "t": "**Different MCs (c_1 < c_2):** find the price. The low-cost firm sets its price **just below the rival's MC** — the rival cannot go lower without losing money on every unit — and takes the whole market.",
+    "m": [
+     "P = c_2 − (a tiny bit)  ≈ c_2",
+     "q_1 = Q_D(c_2) ,  q_2 = 0"
+    ]
+   },
+   {
+    "t": "**Different MCs:** find the low-cost firm's profit. It is positive; the high-cost firm sells nothing and earns 0.",
+    "m": [
+     "π_1 = (c_2 − c_1)·Q_D(c_2) ,  π_2 = 0"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**Cournot vs Bertrand = quantities vs prices.** Same two firms, same product, both move at the same time. Cournot: each firm chooses **how much to produce**, and the price follows from demand → P > MC, positive profits. Bertrand: each firm chooses **its price**, and buyers go to the cheaper firm → undercutting drives P down to MC, zero profits.",
+   "**Check the monopoly price (different MCs).** If the low-cost firm's own monopoly price is already below c_2, it simply charges that monopoly price instead of c_2."
+  ],
+  "add_examples": [
+   {
+    "src": "Retake Jan 2013 · Q4 b (Intel vs AMD)",
+    "given": "Market demand Q = 1600 − 1000P. Both firms have MC = 0.07 (C(q) = 0.07q). In part a (Cournot): 510 each, Q = 1020, P = 0.58.",
+    "asked": "What would be the total quantity produced in equilibrium and the equilibrium price if both companies engage in Bertrand competition?",
+    "lines": [
+     {
+      "s": "Bertrand, equal MC: P = MC",
+      "n": "P = 0.07"
+     },
+     {
+      "s": "Q = Q_D(MC)",
+      "n": "Q = 1600 − 1000·0.07 = 1600 − 70 = 1530 (market)"
+     },
+     {
+      "s": "each firm q = Q/2 ;  π = (P − MC)·q",
+      "n": "765 each ;  profit 0"
+     }
+    ],
+    "ans": "With Bertrand competition the price falls to P = MC = 0.07, total output is 1530 (about 765 each), and profits are zero. Compared with Cournot (Q = 1020, P = 0.58), output is much higher and the price much lower: the same result as perfect competition."
+   },
+   {
+    "src": "Regular 2011 · Q2 (explain in words)",
+    "given": "No numbers.",
+    "asked": "Explain in your own words what assumption distinguishes a Cournot duopolist from a Bertrand duopolist.",
+    "lines": [
+     {
+      "s": "Cournot: choose q_i, P = P(q_1 + q_2)",
+      "n": "P > MC, profit > 0"
+     },
+     {
+      "s": "Bertrand: choose p_i, buyers go to the cheapest",
+      "n": "P = MC, profit = 0"
+     }
+    ],
+    "ans": "In both models two firms sell the same product and decide at the same time. The assumption that distinguishes them is **what the firms choose**. A **Cournot** duopolist chooses its **quantity**, taking the rival's quantity as given; the market price then comes from the demand curve for the total quantity. A **Bertrand** duopolist chooses its **price**, taking the rival's price as given, and all buyers go to the cheaper firm.\n\nThis one assumption changes the result a lot. In Bertrand, cutting the price slightly below the rival's steals the whole market, so the firms keep undercutting each other until P = MC and profits are zero, the same as perfect competition, even with only two firms. In Cournot, a firm that produces more pushes down the price on its own units too, so each firm holds back output; the price stays above MC and both earn a profit, somewhere between monopoly and perfect competition. Cournot fits industries where firms first commit to capacity or production (e.g. CPU factories); Bertrand fits industries where firms can easily serve all buyers at the price they post."
+   },
+   {
+    "src": "Practice (different MCs)",
+    "given": "Bertrand duopoly, identical product. Inverse demand P = 15 − Q (so Q = 15 − P). Firm 1 has MC = 3, firm 2 has MC = 6.",
+    "asked": "What price is charged, who sells, and what are the profits?",
+    "lines": [
+     {
+      "s": "low-cost firm prices just below c_2",
+      "n": "P ≈ 6 (e.g. 5.99)"
+     },
+     {
+      "s": "check firm 1's monopoly price: MR = MC",
+      "n": "15 − 2Q = 3 → Q = 6, P = 9 > 6 → the limit price 6 binds"
+     },
+     {
+      "s": "q_1 = Q_D(c_2) ,  q_2 = 0",
+      "n": "q_1 = 15 − 6 = 9 ,  q_2 = 0"
+     },
+     {
+      "s": "π_1 = (c_2 − c_1)·q_1",
+      "n": "π_1 = (6 − 3)·9 = 27 ;  π_2 = 0"
+     }
+    ],
+    "ans": "Firm 1 charges just below 6, sells all 9 units and earns about 27. Firm 2 cannot match the price without making a loss on every unit, so it sells nothing and earns 0."
+   }
+  ]
+ },
+ "o-stackelberg": {
+  "add_spot": [
+   "Leader and follower have **different** costs (c_1 ≠ c_2)",
+   "Asked to **show** how the leader uses the follower's reaction (full method)"
+  ],
+  "add_steps": [
+   {
+    "t": "**Different costs / full method:** find the follower's best response with **its own** MC c_2.",
+    "m": [
+     "a − b·q_1 − 2b·q_2 = c_2  →  q_2 = (a − c_2 − b·q_1)/(2b)"
+    ]
+   },
+   {
+    "t": "Find the leader's demand by putting the follower's best response into the price. This is a demand curve in q_1 only.",
+    "m": [
+     "P = a − b·q_1 − b·q_2(q_1) = a − b·q_1 − (a − c_2 − b·q_1)/2",
+     "→  P = (a + c_2)/2 − (b/2)·q_1"
+    ]
+   },
+   {
+    "t": "Find the leader's q_1 by setting the leader's MR (double the slope of that demand) equal to the leader's MC c_1.",
+    "m": [
+     "MR_1 = (a + c_2)/2 − b·q_1 = c_1  →  q_1 = (a + c_2 − 2c_1)/(2b)"
+    ]
+   },
+   {
+    "t": "Find the follower's q_2 by putting q_1 into its best response; then P and profits as in the steps above.",
+    "m": [
+     "q_2 = (a − c_2 − b·q_1)/(2b)"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**The shortcuts q_1 = (a − c)/(2b) and q_2 = q_1/2 need equal costs.** With different costs use the full method (leader's demand from the follower's best response).",
+   "**Why the leader earns more:** by moving first it commits to a big quantity; the follower takes it as given and produces less. Being first is an advantage here."
+  ],
+  "add_examples": [
+   {
+    "src": "Retake 2014 · Q5 a–b (full method)",
+    "given": "Market demand P = 78 − 2Q. Leader: TC_1 = 10 + 2Q_1. Follower: TC_2 = 10 + 2Q_2 (equal costs, MC = 2). Part a: a monopolist with TC = 10 + 2Q.",
+    "asked": "a) If there is a monopolist with TC = 10 + 2Q, what is the profit-maximizing quantity and profit? b) Another firm enters; the first firm is a Stackelberg leader. How much does the leader produce and how much does the follower produce? What is the new market price?",
+    "lines": [
+     {
+      "s": "a) monopoly: MR = a − 2b·Q = MC",
+      "n": "78 − 4Q = 2 → Q = 19, P = 78 − 38 = 40"
+     },
+     {
+      "s": "a) π = (P − MC)·Q − FC",
+      "n": "π = 38·19 − 10 = 712"
+     },
+     {
+      "s": "b) follower: 78 − 2Q_1 − 4Q_2 = 2",
+      "n": "Q_2 = (76 − 2Q_1)/4 = 19 − 0.5Q_1"
+     },
+     {
+      "s": "leader's demand: P = 78 − 2Q_1 − 2·Q_2(Q_1)",
+      "n": "P = 78 − 2Q_1 − 38 + Q_1 = 40 − Q_1"
+     },
+     {
+      "s": "leader: MR_1 = MC",
+      "n": "40 − 2Q_1 = 2 → Q_1 = 19"
+     },
+     {
+      "s": "Q_2 = 19 − 0.5·Q_1",
+      "n": "Q_2 = 19 − 9.5 = 9.5"
+     },
+     {
+      "s": "P = 78 − 2(Q_1 + Q_2)",
+      "n": "P = 78 − 2·28.5 = 21"
+     }
+    ],
+    "ans": "a) Monopoly: Q = 19, P = 40, profit 712. b) Leader Q_1 = 19, follower Q_2 = 9.5, price P = 21 (profits 351 and 170.5). Total output rises from 19 to 28.5 and the price falls from 40 to 21."
+   },
+   {
+    "src": "Practice (different costs)",
+    "given": "Inverse demand P = 78 − 2Q. Leader MC = 2, follower MC = 6, each with FC = 10.",
+    "asked": "How much does the leader produce, how much does the follower produce, and what is the price?",
+    "lines": [
+     {
+      "s": "follower: 78 − 2q_1 − 4q_2 = 6",
+      "n": "q_2 = (72 − 2q_1)/4 = 18 − 0.5q_1"
+     },
+     {
+      "s": "leader's demand: P = 78 − 2q_1 − 2·q_2(q_1)",
+      "n": "P = 78 − 2q_1 − 36 + q_1 = 42 − q_1"
+     },
+     {
+      "s": "leader: MR_1 = c_1",
+      "n": "42 − 2q_1 = 2 → q_1 = 20"
+     },
+     {
+      "s": "q_2 = 18 − 0.5·q_1",
+      "n": "q_2 = 18 − 10 = 8"
+     },
+     {
+      "s": "P = 78 − 2(q_1 + q_2)",
+      "n": "P = 78 − 56 = 22"
+     },
+     {
+      "s": "π_i = (P − c_i)·q_i − FC",
+      "n": "π_1 = 20·20 − 10 = 390 ;  π_2 = 16·8 − 10 = 118"
+     }
+    ],
+    "ans": "Leader 20, follower 8, P = 22, profits 390 and 118. Check with the formula: q_1 = (a + c_2 − 2c_1)/(2b) = (78 + 6 − 4)/4 = 20 ✓."
+   }
+  ]
+ },
+ "ext-neg-cons": {
+  "add_traps": [
+   "**Price direction: the market price is too HIGH** compared with the social optimum (45 vs 40). Buyers ignore the harm, so demand is too big, and that extra demand pushes the price up. If buyers counted the harm, demand would shift **down**, and both Q and p would fall (35 → 30, 45 → 40). Compare the market price with p_social (40), not with the price consumers pay including a tax (60). Rule: when **demand** is the wrong curve, p moves the **same** way as Q."
+  ]
+ },
+ "ext-neg-prod": {
+  "add_traps": [
+   "**Price direction: the market price is too LOW** compared with the social optimum (45 vs 60). Firms ignore the harm, so their costs look too cheap and supply is too big; that extra supply pushes the price down. If firms counted the harm, supply would shift **up**: Q falls (35 → 30) but p **rises** (45 → 60). Rule: when **supply** is the wrong curve, p moves the **opposite** way to Q."
+  ]
+ },
+ "ext-pos-cons": {
+  "add_traps": [
+   "**Price direction: the market price is too LOW** compared with the social optimum (45 vs 50). Buyers ignore the benefit to others, so demand is too small and the price stays low. If buyers counted the benefit, demand would shift **up**, and both Q and p would rise (35 → 40, 45 → 50). Compare with p_social (50), not with the price consumers pay after a subsidy (30). Rule: when **demand** is the wrong curve, p moves the **same** way as Q."
+  ]
+ },
+ "ext-pos-prod": {
+  "add_traps": [
+   "**Price direction: the market price is too HIGH** compared with the social optimum (45 vs 30). Firms ignore the benefit they create, so they produce too little, and the small supply keeps the price high. If firms counted the benefit, supply would shift **down**: Q rises (35 → 40) but p **falls** (45 → 30). Rule: when **supply** is the wrong curve, p moves the **opposite** way to Q."
+  ]
+ },
+ "ext-words": {
+  "add_traps": [
+   "**Careful with Step 1: \"price too low\" is only true when PRODUCERS cause the harm.** When **buyers** cause the harm (flights, smoking, sugary drinks), the market price is too **HIGH** (45 vs 40), because the extra demand pushes it up. For a benefit: caused by buyers → price too low (45 vs 50); caused by producers → price too high (45 vs 30). The quantity is always too high with a harm and too low with a benefit."
+  ],
+  "add_examples": [
+   {
+    "src": "Retake 2024/25 · Q2 D (flights: negative consumption externality)",
+    "given": "In Redland consumers like to fly. Each flight creates a negative externality on everyone, and consumers do not take it into account when choosing how much to fly.",
+    "asked": "Using your intuition, explain: First, the effect of a negative consumption externality on the price and quantity in the market, relative to a case in which consumers were mindful of their impact on everyone else. Second, give two examples of tools the government could use to reduce people's consumption. Third, explain what trade-offs the government would face in terms of total welfare when deciding whether to tackle this negative externality or not.",
+    "lines": [
+     {
+      "s": "social demand = private demand − MC_E",
+      "n": "mindful consumers: demand shifts down"
+     },
+     {
+      "s": "Q_market > Q_social ,  p_market > p_social",
+      "n": "lecture numbers: Q 35 vs 30, p 45 vs 40"
+     },
+     {
+      "s": "DWL = ½·(Q_market − Q_social)·MC_E",
+      "n": "½·5·20 = 50"
+     }
+    ],
+    "ans": "**First.** Flying causes a negative **consumption** externality: every flight harms other people (CO2, noise), but flyers only count their own benefit. Their demand is therefore higher than the social demand (private benefit minus the harm to others). As a result the market trades **too many flights** compared with the social optimum, and because this extra demand pushes the price up, the ticket **price is also too high**. If consumers were mindful of their impact, demand would shift down, and both the number of flights and the price would fall (in the lecture example: Q from 35 to 30 and p from 45 to 40).\n\n**Second.** (1) A **Pigouvian tax** on each ticket equal to the external damage per flight: flyers then pay for the harm they cause, so they fly less, exactly down to the social optimum. (2) A **cap on flights**, for example a limited number of landing slots or tradable permits for airlines. (Other tools: information campaigns about the climate cost, or subsidies for trains as a substitute.)\n\n**Third.** Cutting flights removes the external damage of the flights that are cut, but it also removes the consumer and producer surplus those flights created: people lose trips they valued, and airlines lose sales and profit. It is only worth cutting a flight while the damage avoided is bigger than the surplus lost, which is true up to the social optimum and not beyond. If the government does nothing, there is a deadweight loss from too many flights. If it acts too hard (for example a tax set too high, because the true damage is hard to measure), it creates a new deadweight loss from too few flights. Collecting and checking the tax also costs money, but the tax revenue can be used for something useful, such as cutting other taxes."
+   }
+  ]
+ },
+ "mono-lerner": {
+  "add_spot": [
+   "\"Calculate the price markup and give a verbal interpretation\"",
+   "\"The same monopolist operates in a new market … more or less market power?\""
+  ],
+  "add_steps": [
+   {
+    "t": "Find the **price markup** by dividing the price by MC at Q*. This is a ratio (how many times MC the price is) — not the Lerner index.",
+    "m": [
+     "markup = P*/MC(Q*)",
+     "(markup − 1)·100 = how many % the price is above MC"
+    ]
+   },
+   {
+    "t": "Compare market power across two markets: the market with the smaller |ε| at its optimum has the bigger Lerner index, so the monopolist has **more** market power there.",
+    "m": [
+     "|ε_new| < |ε_old|  ⇔  L_new > L_old  →  more market power"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**Markup ≠ Lerner index.** In the course the **price markup** is P/MC: 23/20 = 1.15 means the price is 115% of MC, i.e. 15% above MC. The **Lerner index** (P − MC)/P = 0.13 is the share of the price that is above MC. If unsure, give both and say which is which.",
+   "**Elasticity in words:** ε = −7.7 means a 1% rise in the price lowers the quantity demanded by about 7.7%. |ε| > 1 = elastic (buyers react a lot) → little market power."
+  ],
+  "add_examples": [
+   {
+    "src": "Retake 2023/24 · Q2 B–D (in words + new market)",
+    "given": "Monopolist: TC = 3q² + 2q (MC = 6q + 2). Market 1: demand q = 26 − p; from part A: q = 3, p = 23. Market 2 (part D): demand q = 26 − ½p.",
+    "asked": "B: Calculate the elasticity of demand at the equilibrium and explain in words what it means. Does the monopolist have a lot or little market power? C: Calculate the price markup and interpret it. D: In the new market q = 26 − ½p, calculate the new equilibrium price and quantity. Does the monopolist have more or less market power than in the previous market?",
+    "lines": [
+     {
+      "s": "B: ε = (dq/dp)·p/q",
+      "n": "ε = −1·23/3 ≈ −7.67"
+     },
+     {
+      "s": "C: markup = p/MC(q*)",
+      "n": "MC(3) = 6·3 + 2 = 20 → 23/20 = 1.15"
+     },
+     {
+      "s": "C: Lerner L = (p − MC)/p",
+      "n": "(23 − 20)/23 ≈ 0.13 = 1/7.67 ✓"
+     },
+     {
+      "s": "D: flip q = 26 − ½p → p = a − b·q",
+      "n": "½p = 26 − q → p = 52 − 2q"
+     },
+     {
+      "s": "D: MR = a − 2b·q = MC",
+      "n": "52 − 4q = 6q + 2 → 50 = 10q → q = 5"
+     },
+     {
+      "s": "D: p = P(q*)",
+      "n": "p = 52 − 2·5 = 42"
+     },
+     {
+      "s": "D: ε = (dq/dp)·p/q",
+      "n": "ε = −½·42/5 = −4.2"
+     },
+     {
+      "s": "D: L = (p − MC)/p ;  markup = p/MC",
+      "n": "MC(5) = 32 → L = 10/42 ≈ 0.24 ;  markup = 42/32 ≈ 1.31"
+     }
+    ],
+    "ans": "**B.** ε = (dq/dp)·p/q = −1·23/3 ≈ −7.7. If the monopolist raised its price by 1%, the quantity demanded would fall by about 7.7%. Demand is very **elastic** (|ε| > 1): buyers react strongly to the price, for example because they have good substitutes. So the monopolist has **little market power**: it cannot raise the price much above cost without losing many customers.\n\n**C.** The price markup is p/MC = 23/20 = 1.15: the price is 115% of the marginal cost, i.e. 15% above the cost of the last unit. That is a small markup for a monopolist (Lerner index (23 − 20)/23 ≈ 0.13, close to 0), which confirms little market power.\n\n**D.** Flip the demand: p = 52 − 2q, so MR = 52 − 4q. MR = MC: 52 − 4q = 6q + 2 → q = 5 and p = 52 − 10 = 42. Here ε = −½·42/5 = −4.2, so demand is **less elastic** than before (4.2 < 7.7): a price increase loses fewer customers (only ½ unit per 1 kr instead of 1 unit). The monopolist therefore has **more market power** in the new market: the Lerner index rises from 0.13 to (42 − 32)/42 ≈ 0.24, and the markup from 1.15 to 42/32 ≈ 1.31."
+   }
+  ],
+  "write": "**Find the elasticity, the markup and the Lerner index, and say what they mean for market power.**\n\n1. Use the monopoly solution (MR = MC): q = 3, p = 23.\n2. MC at q = 3: MC = 6·3 + 2 = 20.\n3. Elasticity: ε = (dq/dp)·p/q = −1·23/3 ≈ −7.7. A 1% price rise cuts the quantity demanded by about 7.7%, so demand is very elastic.\n4. Price markup: p/MC = 23/20 = 1.15. The price is 115% of MC, i.e. 15% above the cost of the last unit.\n5. Lerner index: L = (p − MC)/p = (23 − 20)/23 ≈ 0.13. Check with elasticity: 1/|ε| = 1/7.7 ≈ 0.13 ✓.\n\n**Answer:** ε ≈ −7.7, markup 1.15 (price 15% above MC), Lerner index ≈ 0.13. The firm has little market power, because demand is very elastic: if it raised the price, buyers would cut their purchases a lot."
+ },
+ "mono-uniform": {
+  "add_spot": [
+   "Two **types of buyers** with Q = … demands and one monopolist (one price for everybody)"
+  ],
+  "add_steps": [
+   {
+    "t": "Also try the case where **only the market with the higher top price buys**: set MR = MC on that market's demand alone. Keep this candidate only if its price is **at or above** the other market's top price.",
+    "m": [
+     "MR_big(Q) = MC → Q_only , P_only = P_big(Q_only)",
+     "valid only if P_only ≥ top_small"
+    ]
+   },
+   {
+    "t": "If both candidates are valid, find each profit and keep the one with the **bigger profit**.",
+    "m": [
+     "π = (P − MC)·Q − FC  for each candidate → pick the larger"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**Both candidates can be valid.** Regular 2019/20: serving only the UK gives Q = 9, P = 55 (≥ 50, so valid) and π = 45·9 = 405; serving both gives π = (42.5 − 10)·13 = 422.5. 422.5 > 405, so both markets are served."
+  ],
+  "add_examples": [
+   {
+    "src": "Regular 2016/17 · Q3 D",
+    "given": "Monopolist with TC = 4Q (MC = 4). Denmark: P_DK = 160 − 2Q_DK. Sweden: P_S = 100 − Q_S. It cannot price discriminate.",
+    "asked": "Assume the monopolist operates in both Denmark and Sweden but is not able to price discriminate. What is the optimal price, quantity sold and profit?",
+    "lines": [
+     {
+      "s": "Q_i(P): flip each demand",
+      "n": "Q_DK = 80 − P/2 ,  Q_S = 100 − P"
+     },
+     {
+      "s": "Q(P) = Q_DK + Q_S (both buy when P < 100)",
+      "n": "Q = 180 − 1.5P"
+     },
+     {
+      "s": "P(Q): flip",
+      "n": "1.5P = 180 − Q → P = 120 − (2/3)Q"
+     },
+     {
+      "s": "MR(Q) = MC",
+      "n": "120 − (4/3)Q = 4 → (4/3)Q = 116 → Q = 87"
+     },
+     {
+      "s": "P* = P(Q*)  (check < both tops)",
+      "n": "P = 120 − 58 = 62 (< 100 ✓)"
+     },
+     {
+      "s": "only-Denmark check: MR_DK = MC",
+      "n": "160 − 4Q = 4 → Q = 39, P = 82 < 100 → Swedes would buy too → not valid"
+     },
+     {
+      "s": "π = (P − MC)·Q",
+      "n": "π = (62 − 4)·87 = 5046"
+     },
+     {
+      "s": "split: Q_DK(62), Q_S(62)",
+      "n": "Denmark 80 − 31 = 49, Sweden 100 − 62 = 38"
+     }
+    ],
+    "ans": "One price P = 62, total Q = 87 (49 in Denmark, 38 in Sweden), profit 5046. That is less than the 5346 the firm earns with price discrimination (Denmark Q = 39, P = 82; Sweden Q = 48, P = 52)."
+   },
+   {
+    "src": "Retake Jan 2013 · Q2 c (two buyer types, long run)",
+    "given": "Bicycle market. Type 1 buyers: Q_1 = 100 − 5P. Type 2 buyers: Q_2 = 200 − 5P. Production Q = K^{½}L^{½}, price of capital r = 1, price of labour w = 4. Now one monopolist serves the market in the long run.",
+    "asked": "Suppose the market is now served by a monopolist. In the long run, what is the optimal quantity produced and the price it charges to consumers? (Use the aggregate demand.)",
+    "lines": [
+     {
+      "s": "long run: MP_L/MP_K = w/r → K/L = 4",
+      "n": "K = 4L"
+     },
+     {
+      "s": "Q = K^{½}L^{½}",
+      "n": "Q = √(4L·L) = 2L → L = Q/2, K = 2Q"
+     },
+     {
+      "s": "TC = r·K + w·L",
+      "n": "TC = 2Q + 4·(Q/2) = 4Q → MC = 4"
+     },
+     {
+      "s": "aggregate demand, P < 20 (both types buy)",
+      "n": "Q = 300 − 10P → P = 30 − 0.1Q"
+     },
+     {
+      "s": "aggregate demand, 20 ≤ P ≤ 40 (only type 2)",
+      "n": "Q = 200 − 5P → P = 40 − 0.2Q"
+     },
+     {
+      "s": "both buy: MR = MC",
+      "n": "30 − 0.2Q = 4 → Q = 130, P = 30 − 13 = 17 (< 20 ✓) ;  π = 13·130 = 1690"
+     },
+     {
+      "s": "only type 2: MR = MC",
+      "n": "40 − 0.4Q = 4 → Q = 90, P = 40 − 18 = 22 (≥ 20 ✓) ;  π = 18·90 = 1620"
+     },
+     {
+      "s": "pick the bigger profit",
+      "n": "1690 > 1620 → Q = 130, P = 17"
+     }
+    ],
+    "ans": "The long-run cost is TC = 4Q (MC = 4). Both candidates are valid, but serving both types gives the higher profit (1690 vs 1620), so the monopolist produces Q = 130 at P = 17 (type 1 buys 15, type 2 buys 115)."
+   }
+  ]
+ },
+ "mono-welfare": {
+  "add_traps": [
+   "**Social welfare = CS + PS** (plus tax revenue, minus what a subsidy costs the government). With two markets, compute it market by market and compare."
+  ],
+  "add_examples": [
+   {
+    "src": "Regular 2019/20 · Q2 D (welfare per market)",
+    "given": "Monopolist with TC = 10Q (MC = 10) price discriminates. Denmark: P_DK = 50 − 5Q_DK → Q = 4, P = 30. UK: P_UK = 100 − 5Q_UK → Q = 9, P = 55.",
+    "asked": "Derive social welfare in the two markets under third-degree price discrimination. Is social welfare higher in Denmark or the United Kingdom?",
+    "lines": [
+     {
+      "s": "DK: CS = ½·(top − P*)·Q* ;  PS = (P* − MC)·Q*",
+      "n": "CS = ½·(50 − 30)·4 = 40 ;  PS = (30 − 10)·4 = 80"
+     },
+     {
+      "s": "DK: W = CS + PS",
+      "n": "W_DK = 120"
+     },
+     {
+      "s": "UK: CS ;  PS",
+      "n": "CS = ½·(100 − 55)·9 = 202.5 ;  PS = (55 − 10)·9 = 405"
+     },
+     {
+      "s": "UK: W = CS + PS",
+      "n": "W_UK = 607.5"
+     }
+    ],
+    "ans": "Social welfare is 120 in Denmark (CS 40 + PS 80) and 607.5 in the UK (CS 202.5 + PS 405), so it is higher in the UK, mainly because UK demand is much bigger (top price 100 vs 50)."
+   },
+   {
+    "src": "Regular 2016/17 · Q3 E (DWL with one price, two markets)",
+    "given": "Monopolist with TC = 4Q (MC = 4), no price discrimination: P = 62, Q_DK = 49, Q_S = 38. Denmark: Q_DK = 80 − P/2. Sweden: Q_S = 100 − P.",
+    "asked": "What is the welfare loss of monopolistic pricing in question D compared to a situation with perfect competition?",
+    "lines": [
+     {
+      "s": "competition: P = MC",
+      "n": "P = 4 → Q_DK = 80 − 2 = 78 ,  Q_S = 100 − 4 = 96"
+     },
+     {
+      "s": "DWL_DK = ½·(P* − MC)·(Q_c − Q*)",
+      "n": "½·(62 − 4)·(78 − 49) = ½·58·29 = 841"
+     },
+     {
+      "s": "DWL_S = ½·(P* − MC)·(Q_c − Q*)",
+      "n": "½·58·(96 − 38) = ½·58·58 = 1682"
+     },
+     {
+      "s": "DWL = DWL_DK + DWL_S",
+      "n": "841 + 1682 = 2523  (check on the combined demand: ½·58·(174 − 87) = 2523 ✓)"
+     }
+    ],
+    "ans": "The deadweight loss is 2523 (841 in Denmark and 1682 in Sweden): the monopoly sells 87 units instead of the competitive 174."
+   }
+  ]
+ },
+ "mono-vs-comp": {
+  "add_examples": [
+   {
+    "src": "Retake 2022/23 · Q2 D",
+    "given": "Monopolist with TC = 2Q², so MC = 4Q. Market 1: p_1 = 30 − 2q_1. Market 2: p_2 = 80 − 2q_2. Now the two markets are perfectly competitive, with supply equal to the monopolist's MC curve.",
+    "asked": "Assume now that the two markets are perfectly competitive, with supply equal to the same marginal cost function of the monopolist. What is the quantity sold and price in each market?",
+    "lines": [
+     {
+      "s": "supply in each market = MC: p = 4q",
+      "n": "market 1: p_1 = 4q_1 ;  market 2: p_2 = 4q_2"
+     },
+     {
+      "s": "market 1: P_D(q) = P_S(q)",
+      "n": "30 − 2q_1 = 4q_1 → 6q_1 = 30 → q_1 = 5"
+     },
+     {
+      "s": "p_1 = P_S(q_1)",
+      "n": "p_1 = 4·5 = 20"
+     },
+     {
+      "s": "market 2: P_D(q) = P_S(q)",
+      "n": "80 − 2q_2 = 4q_2 → 6q_2 = 80 → q_2 ≈ 13.33"
+     },
+     {
+      "s": "p_2 = P_S(q_2)",
+      "n": "p_2 = 4·13.33 ≈ 53.33"
+     }
+    ],
+    "ans": "Market 1: q = 5 at p = 20. Market 2: q ≈ 13.33 at p ≈ 53.33. Unlike the monopolist (which served only market 2, q = 10 at p = 60), competition serves both markets, sells more and charges less. (If you instead read it as one supply p = 4Q for both markets together, the price must be the same everywhere: market 1 then buys nothing and market 2 gets q ≈ 13.33 at p ≈ 53.33. State which reading you use.)"
+   }
+  ]
+ }
+}

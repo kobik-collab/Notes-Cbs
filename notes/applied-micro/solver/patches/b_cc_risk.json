@@ -1,0 +1,1289 @@
+{
+ "cc-subs": {
+  "add_spot": [
+   "\"Draw the indifference curve for Ū = …\", \"label the intercepts\", \"draw the curve through the optimum\" with U = a·x + b·y",
+   "\"Calculate the MRS\" for U = a·x + b·y",
+   "Two people with different substitutes utilities (e.g. 4x + 2y vs 4x + 4y): \"will she consume more, less or the same?\""
+  ],
+  "add_steps": [
+   {
+    "t": "Find the MRS by dividing MU_x by MU_y. With perfect substitutes MU_x = a and MU_y = b, so the MRS is the constant a/b — the same at every bundle.",
+    "m": [
+     "MU_x = a,  MU_y = b",
+     "MRS = MU_x / MU_y = a / b"
+    ]
+   },
+   {
+    "t": "Find the end points of the indifference curve for a given utility Ū: set y = 0 and solve for x, then set x = 0 and solve for y. Join the two points with a straight line.",
+    "m": [
+     "a·x + b·y = Ū",
+     "y = 0:  a·x = Ū  →  x = Ū / a",
+     "x = 0:  b·y = Ū  →  y = Ū / b"
+    ]
+   },
+   {
+    "t": "Find the utility at the optimum (U*) by putting x* and y* into U. U* is a utility level, not a quantity.",
+    "m": [
+     "U* = a·x* + b·y*"
+    ]
+   },
+   {
+    "t": "Draw the indifference curve through the optimum: it is the straight line a·x + b·y = U*, with end points U*/a and U*/b. At a corner optimum it touches the budget line only at that corner.",
+    "m": [
+     "a·x + b·y = U*",
+     "x-end = U* / a,  y-end = U* / b"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**Which corner? Compare the slopes.** The indifference curve has slope −a/b, the budget line has slope −p_x/p_y. If a/b > p_x/p_y (curve steeper than the budget line) → buy only x. If a/b < p_x/p_y (curve flatter) → buy only y. This is the same answer as the bang-per-buck test.",
+   "**Comparing two people (e.g. Claire vs Anna).** Solve each person at each price, then compare their x numbers. If one of them has a tie, her x can be anything on the budget line, so the answer is a range (\"the same or less\"), not one number."
+  ],
+  "add_examples": [
+   {
+    "src": "Retake 2020/21 · Q2 A–B",
+    "given": "U = 4x + y, M = 100, p_x = 2, p_y = 1",
+    "asked": "A: Carefully draw Larry's budget constraint, labelling the values at the axes' intercepts. Carefully draw the indifference curve corresponding to Ū = 100 (label the intercepts).\nB: Calculate the MRS. Find the optimal consumption bundle for Larry (x*, y*). Draw in the previous graph the indifference curve corresponding to the optimal consumption bundle.",
+    "lines": [
+     {
+      "s": "budget end points: M/p_x and M/p_y",
+      "n": "100/2 = 50 units of x,  100/1 = 100 units of y"
+     },
+     {
+      "s": "indifference curve Ū = 100:  4x + y = 100",
+      "n": "y = 0: x = 100/4 = 25;  x = 0: y = 100/1 = 100"
+     },
+     {
+      "s": "MRS = MU_x / MU_y = 4 / 1",
+      "n": "MRS = 4 (constant)"
+     },
+     {
+      "s": "bang per buck: a/p_x vs b/p_y",
+      "n": "4/2 = 2 > 1/1 = 1 → spend everything on x"
+     },
+     {
+      "s": "x* = M/p_x,  y* = 0",
+      "n": "x* = 100/2 = 50,  y* = 0"
+     },
+     {
+      "s": "U* = 4·x* + y*",
+      "n": "U* = 4·50 + 0 = 200"
+     },
+     {
+      "s": "curve through the optimum: 4x + y = 200",
+      "n": "x-end = 200/4 = 50,  y-end = 200/1 = 200"
+     }
+    ],
+    "ans": "A: The budget line goes from y = 100 on the vertical axis to x = 50 on the horizontal axis. The indifference curve Ū = 100 is the straight line 4x + y = 100, from y = 100 to x = 25. It is steeper than the budget line (slope −4 against −2).\n\nB: MRS = MU_x/MU_y = 4/1 = 4, the same at every bundle. Good x gives 4/2 = 2 utility per krone and good y gives 1/1 = 1, so Larry spends everything on x: x* = 50, y* = 0 (a corner solution). His utility there is U* = 4·50 + 0 = 200. The indifference curve through the optimum is 4x + y = 200, from y = 200 to x = 50. It touches the budget line only at the corner (50, 0) and lies above the budget line everywhere else, so no other affordable bundle reaches U = 200."
+   },
+   {
+    "src": "Regular 2024/25 · Q1 C",
+    "given": "Claire: U = 4x + 4y, budget 100. Regime A: p_x = 1, p_y = 1. Regime B: p_x = 1.5, p_y = 1. Anna (U = 4x + 2y) bought x = 100 in A and x = 66.67 in B.",
+    "asked": "Will Claire consume more, less, or the same amount of junk food than Anna under each of the two different price regimes from point A and B? Motivate your answer numerically.",
+    "lines": [
+     {
+      "s": "A: a/p_x vs b/p_y",
+      "n": "4/1 = 4 = 4/1 → a tie"
+     },
+     {
+      "s": "A: any bundle with x + y = 100",
+      "n": "x can be anything from 0 to 100"
+     },
+     {
+      "s": "B: a/p_x vs b/p_y",
+      "n": "4/1.5 = 2.67 < 4/1 = 4 → only y"
+     },
+     {
+      "s": "B: x* = 0,  y* = M/p_y",
+      "n": "x* = 0,  y* = 100/1 = 100"
+     }
+    ],
+    "ans": "Regime A: Claire gets the same utility per krone from both goods (4/1 = 4/1), so she is indifferent between all bundles on x + y = 100. Her junk food can be anything from 0 to 100, so she eats **the same or less** junk food than Anna (Anna: 100). We cannot say one exact number.\n\nRegime B: junk food now gives 4/1.5 = 2.67 utility per krone, healthy food still 4. So Claire spends everything on healthy food: x = 0, y = 100. She eats **less** junk food than Anna (0 < 66.67)."
+   },
+   {
+    "src": "Regular 2019/20 · Q3 B",
+    "given": "U = 3B + S, P_B = 60, P_S = 30, budget 120",
+    "asked": "What is his optimal demand for burgers and slices of pizza?",
+    "lines": [
+     {
+      "s": "bang per buck: 3/P_B vs 1/P_S",
+      "n": "3/60 = 0.05 > 1/30 = 0.033 → only burgers"
+     },
+     {
+      "s": "B* = M/P_B,  S* = 0",
+      "n": "B* = 120/60 = 2,  S* = 0"
+     }
+    ],
+    "ans": "B* = 2 burgers and S* = 0 slices. A burger gives 3/60 = 0.05 utility per krone and a slice gives 1/30 = 0.033, so David spends the whole 120 on burgers (corner solution)."
+   },
+   {
+    "src": "Regular 2022/23 · Q2 A",
+    "given": "U = x + 0.2y, M = 140, p_x = 10, p_y = 10",
+    "asked": "How many videogames and books does Mike purchase?",
+    "lines": [
+     {
+      "s": "bang per buck: 1/p_x vs 0.2/p_y",
+      "n": "1/10 = 0.1 > 0.2/10 = 0.02 → only x"
+     },
+     {
+      "s": "x* = M/p_x,  y* = 0",
+      "n": "x* = 140/10 = 14,  y* = 0"
+     }
+    ],
+    "ans": "14 videogames and 0 books. A videogame gives 0.1 utility per krone, a book only 0.02, so he spends everything on videogames."
+   },
+   {
+    "src": "Regular 2015 · Q2 B–C (the U = X + Y part)",
+    "given": "U = X + Y, M = 100, P_X = 1, P_Y = 2; then P_Y falls to 1",
+    "asked": "B: What is the optimal level of consumption? C: The price of Y falls to P_Y = 1. What is the optimal level of consumption now?",
+    "lines": [
+     {
+      "s": "B: 1/P_X vs 1/P_Y",
+      "n": "1/1 = 1 > 1/2 = 0.5 → only X"
+     },
+     {
+      "s": "B: X* = M/P_X,  Y* = 0",
+      "n": "X* = 100/1 = 100,  Y* = 0"
+     },
+     {
+      "s": "C: 1/P_X vs 1/P_Y",
+      "n": "1/1 = 1 = 1/1 → a tie"
+     },
+     {
+      "s": "C: any bundle with X + Y = 100",
+      "n": "e.g. (100, 0), (50, 50), (0, 100)"
+     }
+    ],
+    "ans": "B: X* = 100, Y* = 0 — X gives more utility per krone (1 > 0.5). C: now both give 1 per krone, so the consumer is indifferent: every bundle with X + Y = 100 is optimal."
+   }
+  ]
+ },
+ "cc-comp": {
+  "add_spot": [
+   "\"What is the MRS\" for U = min(X, Y)",
+   "\"Derive her demand\" for U = min{ } with letters (M or prices)"
+  ],
+  "add_steps": [
+   {
+    "t": "If they ask for the MRS of perfect complements: say it is **not defined at the kink**, and give its value on each arm of the L.",
+    "m": [
+     "U = min{X, Y}: kink where X = Y",
+     "vertical arm (Y > X): MU_X = 1, MU_Y = 0 → MRS = MU_X / MU_Y = 1/0 = ∞",
+     "horizontal arm (X > Y): MU_X = 0, MU_Y = 1 → MRS = 0/1 = 0",
+     "at the kink (X = Y): the L has no single slope → MRS not defined"
+    ]
+   },
+   {
+    "t": "If they want the demand as a formula: keep M and the prices as letters in the same two steps (ratio, then budget).",
+    "m": [
+     "a·x = b·y  →  y = (a/b)·x",
+     "p_x·x + p_y·(a/b)·x = M  →  x* = M / (p_x + (a/b)·p_y)",
+     "y* = (a/b)·x*"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**MRS of min{ } in plain words.** On the vertical part of the L she has more Y than she can use, so extra Y is worth nothing to her: she would give up any amount of Y for one more X (MRS = ∞). On the horizontal part she has spare X, so she would give up no Y at all for more X (MRS = 0). At the corner the slope jumps, so there is no single MRS — that is why you cannot use MRS = price ratio here."
+  ],
+  "add_examples": [
+   {
+    "src": "Regular 2015 · Q2 A–C (the U = min(X, Y) part)",
+    "given": "U = min(X, Y), M = 100, P_X = 1, P_Y = 2; then P_Y = 1",
+    "asked": "A: What is the marginal rate of substitution between X and Y? B: What is the optimal level of consumption? C: P_Y falls to 1. What is the optimal level of consumption now?",
+    "lines": [
+     {
+      "s": "A: vertical arm (Y > X)",
+      "n": "MU_X = 1, MU_Y = 0 → MRS = ∞"
+     },
+     {
+      "s": "A: horizontal arm (X > Y)",
+      "n": "MU_X = 0, MU_Y = 1 → MRS = 0"
+     },
+     {
+      "s": "A: kink X = Y",
+      "n": "MRS not defined"
+     },
+     {
+      "s": "B: X = Y,  P_X·X + P_Y·X = M",
+      "n": "1·X + 2·X = 100 → 3X = 100 → X* = Y* = 33.33"
+     },
+     {
+      "s": "C: X = Y,  P_X·X + P_Y·X = M",
+      "n": "1·X + 1·X = 100 → 2X = 100 → X* = Y* = 50"
+     }
+    ],
+    "ans": "A: The MRS is not defined at the kink (X = Y). On the vertical arm of the L it is ∞ (extra Y is useless, so she would give up any amount of Y for one more X); on the horizontal arm it is 0 (extra X is useless). B: X* = Y* = 33.33. C: X* = Y* = 50 — the cheaper Y lets her buy more of **both** goods, still in the ratio 1 : 1."
+   },
+   {
+    "src": "Retake 2021/22 · Q2 E",
+    "given": "U = min{2x, y}, Y = 120, p_x = 4, p_y = 8",
+    "asked": "What type of preferences does Anna have over goods x, y? Calculate her optimal consumption.",
+    "lines": [
+     {
+      "s": "2x = y",
+      "n": "she always buys 2 units of y per unit of x"
+     },
+     {
+      "s": "p_x·x + p_y·(2x) = M",
+      "n": "4x + 8·2x = 120 → 20x = 120 → x* = 6"
+     },
+     {
+      "s": "y* = 2·x*",
+      "n": "y* = 2·6 = 12"
+     }
+    ],
+    "ans": "Anna has **perfect complements** preferences (L-shaped indifference curves): she consumes the goods in the fixed ratio y = 2x. Her optimum is x* = 6, y* = 12 (check: 4·6 + 8·12 = 24 + 96 = 120 ✓)."
+   },
+   {
+    "src": "Regular 2016/17 · Q2 E",
+    "given": "U = min{F, 3D}, M = 1000, P_F = 150, P_D = 50",
+    "asked": "Derive her demand for food and drinks, respectively.",
+    "lines": [
+     {
+      "s": "F = 3D",
+      "n": "3 units of food per drink"
+     },
+     {
+      "s": "P_F·(3D) + P_D·D = M  →  D* = M / (3P_F + P_D)",
+      "n": "D* = 1000 / (450 + 50) = 1000/500 = 2"
+     },
+     {
+      "s": "F* = 3·D*  =  3M / (3P_F + P_D)",
+      "n": "F* = 3·2 = 6"
+     }
+    ],
+    "ans": "Demand: D* = M/(3P_F + P_D) and F* = 3M/(3P_F + P_D). At these prices D* = 2 drinks and F* = 6 units of food (check: 150·6 + 50·2 = 900 + 100 = 1000 ✓)."
+   }
+  ]
+ },
+ "cc-mu": {
+  "add_spot": [
+   "\"elasticity of substitution\"",
+   "\"MRS for each of the three utility functions\" (substitutes, Cobb-Douglas, min)"
+  ],
+  "add_steps": [
+   {
+    "t": "If they ask for the **elasticity of substitution** (σ): it measures how easily the person swaps one good for the other when the price ratio changes. It is the % change in the ratio y/x divided by the % change in the MRS (= the price ratio at the optimum). Read it from the shape of U.",
+    "m": [
+     "σ = %Δ(y/x) / %Δ(MRS)",
+     "perfect substitutes U = a·x + b·y: MRS = a/b never changes → σ = ∞",
+     "Cobb-Douglas U = x^{a}·y^{b}: MRS = (a/b)·(y/x) → y/x = (b/a)·MRS → 1% more MRS gives 1% more y/x → σ = 1",
+     "perfect complements U = min{a·x, b·y}: y/x = a/b always → σ = 0"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**MRS of the other two shapes.** Perfect substitutes U = a·x + b·y: MRS = a/b, a constant. Perfect complements U = min{x, y}: not defined at the kink, ∞ on the vertical arm, 0 on the horizontal arm (see the perfect complements page).",
+   "**Elasticity of substitution in words.** σ = ∞ (perfect substitutes): a tiny change in prices can make him switch completely from one good to the other. σ = 0 (perfect complements): he never changes the mix, whatever the prices. σ = 1 (Cobb-Douglas): in between — if the price ratio p_x/p_y rises by 1%, he raises the ratio y/x by 1%."
+  ],
+  "add_examples": [
+   {
+    "src": "Regular 2019/20 · Q3 A",
+    "given": "U(B, S) = 3B + S",
+    "asked": "What is the marginal rate of substitution (MRS) and the elasticity of substitution between burgers and slices of pizza?",
+    "lines": [
+     {
+      "s": "MU_B = ∂U/∂B,  MU_S = ∂U/∂S",
+      "n": "MU_B = 3,  MU_S = 1"
+     },
+     {
+      "s": "MRS = MU_B / MU_S",
+      "n": "MRS = 3/1 = 3 (the same at every bundle)"
+     },
+     {
+      "s": "MRS constant → σ = ∞",
+      "n": "perfect substitutes"
+     }
+    ],
+    "ans": "MRS = MU_B/MU_S = 3/1 = 3. David is always willing to give up 3 slices of pizza for one more burger, no matter how many he already has.\n\nThe elasticity of substitution is **infinite** (σ = ∞). Because the MRS never changes, burgers and pizza are perfect substitutes: even a tiny change in prices can make him switch completely from one good to the other, so he ends at a corner (only burgers or only pizza)."
+   },
+   {
+    "src": "Regular 2015 · Q2 A",
+    "given": "(i) U = X + Y  (ii) U = X·Y  (iii) U = min(X, Y)",
+    "asked": "What is the marginal rate of substitution between X and Y for each of the three utility functions?",
+    "lines": [
+     {
+      "s": "(i) MU_X = 1, MU_Y = 1",
+      "n": "MRS = 1/1 = 1 (constant)"
+     },
+     {
+      "s": "(ii) MU_X = Y, MU_Y = X",
+      "n": "MRS = Y/X"
+     },
+     {
+      "s": "(iii) vertical arm (Y > X): MU_X = 1, MU_Y = 0",
+      "n": "MRS = ∞"
+     },
+     {
+      "s": "(iii) horizontal arm (X > Y): MU_X = 0, MU_Y = 1",
+      "n": "MRS = 0"
+     },
+     {
+      "s": "(iii) kink X = Y",
+      "n": "MRS not defined"
+     }
+    ],
+    "ans": "(i) MRS = 1: she always swaps one X for one Y (perfect substitutes, straight-line indifference curves). (ii) MRS = Y/X: it falls as she gets more X (convex curves). (iii) Perfect complements: the MRS is not defined at the kink X = Y. On the vertical arm (more Y than X) it is ∞, because extra Y is useless and she would give up any amount of Y for one more X. On the horizontal arm (more X than Y) it is 0, because extra X is useless."
+   }
+  ]
+ },
+ "cc-cd": {
+  "add_spot": [
+   "\"The MRS at the new optimum is 1 — has the price gone up or down?\" or \"should she consume more or less of X and Y?\"",
+   "\"Illustrate your answer in a graph\" (old and new optimal bundle)"
+  ],
+  "add_steps": [
+   {
+    "t": "If they tell you the **new MRS at the optimum**, read the new price ratio from it. At the optimum the MRS always equals p_x/p_y.",
+    "m": [
+     "optimum:  MRS = p_x / p_y",
+     "new MRS = k  →  new p_x / p_y = k"
+    ]
+   },
+   {
+    "t": "Find the price that changed by putting the price that stayed the same into p_x/p_y = k and solving. Compare it with the old price (up or down).",
+    "m": [
+     "p_x unchanged:  p_x / p_y,new = k  →  p_y,new = p_x / k",
+     "p_y,new < p_y,old → p_y went down;  p_y,new > p_y,old → up"
+    ]
+   },
+   {
+    "t": "Find the direction of consumption from the MRS formula. For Cobb-Douglas MRS = (a/b)·(y/x), so a higher MRS needs a higher ratio y/x: she moves along her indifference curve to **less x and more y**. A lower MRS → more x and less y.",
+    "m": [
+     "MRS = (a/b)·(y/x)",
+     "MRS ↑ → y/x ↑ → less x, more y",
+     "MRS ↓ → y/x ↓ → more x, less y"
+    ]
+   },
+   {
+    "t": "Draw the old and new optimum if they say \"illustrate\": both budget lines with their end points, and one indifference curve just touching each line at its optimum.",
+    "m": [
+     "budget end points: (M/p_x, 0) and (0, M/p_y)",
+     "p_x rises → the line turns inward around the y end point (M/p_y stays the same)",
+     "A = old optimum on the curve U = U_A;  B = new optimum on the curve U = U_B",
+     "price rise → U_B < U_A → B's curve lies closer to the origin"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**Graph checklist.** Label both axes (good x on the horizontal axis), write the end points of both budget lines, mark A and B with their numbers, draw one indifference curve touching each line (not crossing it), and put an arrow from A to B.",
+   "**MRS = 1 questions.** The MRS at the optimum tells you the price ratio, not the prices themselves. Say which price stayed fixed before you conclude that the other one went up or down."
+  ],
+  "add_examples": [
+   {
+    "src": "Retake 2014 · Q2 a–c",
+    "given": "U(X, Y) = 100·X^{1/2}·Y^{1/4}, M = 150, p_X = 1, p_Y = 10. Later only p_Y changes, and the MRS at the new optimum is 1.",
+    "asked": "a) What is Maja's MRS_XY if X is on the horizontal axis? b) How many units of X and Y does she consume to maximize utility? c) With the new prices, Maja's MRS at the optimal bundle is 1. Does this imply that the price of good Y has gone up or gone down? Explain your answer.",
+    "lines": [
+     {
+      "s": "MU_X = 100·½·X^{−1/2}·Y^{1/4}",
+      "n": "MU_X = 50·X^{−1/2}·Y^{1/4}"
+     },
+     {
+      "s": "MU_Y = 100·¼·X^{1/2}·Y^{−3/4}",
+      "n": "MU_Y = 25·X^{1/2}·Y^{−3/4}"
+     },
+     {
+      "s": "MRS_XY = MU_X / MU_Y",
+      "n": "= (50/25)·(Y^{1/4}·Y^{3/4}) / (X^{1/2}·X^{1/2}) = 2Y / X"
+     },
+     {
+      "s": "X* = [a/(a+b)]·M/p_X = [(1/2)/(3/4)]·150/1",
+      "n": "X* = (2/3)·150 = 100"
+     },
+     {
+      "s": "Y* = [b/(a+b)]·M/p_Y = [(1/4)/(3/4)]·150/10",
+      "n": "Y* = (1/3)·15 = 5"
+     },
+     {
+      "s": "old MRS = 2Y*/X*",
+      "n": "2·5/100 = 0.1 = p_X/p_Y = 1/10 ✓"
+     },
+     {
+      "s": "new MRS = p_X / p_Y,new = 1",
+      "n": "1 / p_Y,new = 1 → p_Y,new = 1"
+     },
+     {
+      "s": "compare p_Y,new with p_Y,old",
+      "n": "1 < 10 → p_Y went down"
+     }
+    ],
+    "ans": "a) MRS_XY = 2Y/X. b) X* = 100, Y* = 5.\n\nc) The price of Y has gone **down**. At the optimum the MRS equals the price ratio p_X/p_Y. Before the change the MRS was 2·5/100 = 0.1, which equals 1/10. Now the MRS is 1, so the new price ratio is p_X/p_Y = 1. Only p_Y changed and p_X is still 1, so 1/p_Y = 1, which gives p_Y = 1 — down from 10.\n\nIntuition: MRS = 2Y/X went up, so she now buys relatively more Y per unit of X (at p_Y = 1 she buys Y* = (1/3)·150/1 = 50 and still X* = 100). She only does that because Y has become cheaper."
+   },
+   {
+    "src": "Retake Jan 2013 · Q3 c",
+    "given": "Same Maja: MRS_XY = 2Y/X, optimum X* = 100, Y* = 5. Relative prices change so that the MRS at the new optimum is 1.",
+    "asked": "Use your answers in parts a and b to calculate Maja's MRS_XY. At the new prices the MRS is equal to 1. Fill in \"more\" or \"less\": Given that MRS is now equal to 1, Maja should consume ___ of X and ___ of Y with respect to part b.",
+    "lines": [
+     {
+      "s": "old MRS = 2Y*/X*",
+      "n": "2·5/100 = 0.1"
+     },
+     {
+      "s": "old p_X/p_Y = old MRS",
+      "n": "= 1/10"
+     },
+     {
+      "s": "new p_X/p_Y = new MRS",
+      "n": "= 1 → X is now relatively 10 times dearer"
+     },
+     {
+      "s": "2Y/X = 1  →  Y/X = ½",
+      "n": "Y/X goes from 5/100 = 0.05 to 0.5"
+     }
+    ],
+    "ans": "Her MRS at the part-b bundle is 2·5/100 = 0.1. Maja should consume **less** of X and **more** of Y.\n\nAt the optimum the MRS equals the price ratio p_X/p_Y. Before, the price ratio was 0.1; now it is 1, so X has become relatively more expensive compared with Y. Because MRS = 2Y/X, a higher MRS needs a higher ratio Y/X (from 0.05 to 0.5). So she substitutes away from the relatively dearer good X towards Y: she moves up and to the left along her indifference curve, to less X and more Y."
+   },
+   {
+    "src": "Regular 2012 · Q3 c (draw old and new optimum)",
+    "given": "U = C·S (Cola C on the horizontal axis, Shawarma S on the vertical axis), income 160, p_S = 40, p_C rises from 20 to 40. Old optimum (4, 2).",
+    "asked": "When a new tax raises the price of Cola to 40 DKK, what is his new optimal bundle? Illustrate your answer in a graph (show the original optimal bundle from b and the new optimal bundle after the tax).",
+    "lines": [
+     {
+      "s": "old end points: M/p_C and M/p_S",
+      "n": "160/20 = 8 Colas,  160/40 = 4 Shawarmas"
+     },
+     {
+      "s": "new end points (p_C = 40)",
+      "n": "160/40 = 4 Colas,  Shawarma end stays 4"
+     },
+     {
+      "s": "old optimum A: C = ½·160/20, S = ½·160/40",
+      "n": "A = (4, 2), U_A = 4·2 = 8 → curve S = 8/C"
+     },
+     {
+      "s": "new optimum B: C = ½·160/40, S = ½·160/40",
+      "n": "B = (2, 2), U_B = 2·2 = 4 → curve S = 4/C"
+     }
+    ],
+    "ans": "New bundle: 2 Colas and 2 Shawarmas.\n\nGraph: Cola on the horizontal axis, Shawarma on the vertical axis. The old budget line goes from 4 Shawarmas (vertical axis) to 8 Colas (horizontal axis). The tax turns it inward around the Shawarma end point: the new line goes from 4 Shawarmas to 4 Colas. Mark A = (4, 2), where the indifference curve C·S = 8 just touches the old line, and B = (2, 2), where the lower curve C·S = 4 just touches the new line. Draw an arrow from A to B: he buys fewer Colas, the same number of Shawarmas, and ends on a lower indifference curve, so he is worse off."
+   },
+   {
+    "src": "Retake 2020/21 · Q2 D–E",
+    "given": "U = 3·x^{5}·y^{5}, M = 100, p_x = 2, p_y = 1",
+    "asked": "D: Calculate the marginal utility for each of the two goods. Calculate the MRS for John. E: Find the optimal consumption bundle (x*, y*) for John.",
+    "lines": [
+     {
+      "s": "MU_x = 3·5·x^{4}·y^{5}",
+      "n": "MU_x = 15·x^{4}·y^{5}"
+     },
+     {
+      "s": "MU_y = 3·5·x^{5}·y^{4}",
+      "n": "MU_y = 15·x^{5}·y^{4}"
+     },
+     {
+      "s": "MRS = MU_x / MU_y",
+      "n": "= (15·x^{4}·y^{5}) / (15·x^{5}·y^{4}) = y / x"
+     },
+     {
+      "s": "shares: 5/(5+5) and 5/(5+5)",
+      "n": "½ and ½ (the 3 in front changes nothing)"
+     },
+     {
+      "s": "x* = ½·M/p_x",
+      "n": "x* = ½·100/2 = 25"
+     },
+     {
+      "s": "y* = ½·M/p_y",
+      "n": "y* = ½·100/1 = 50"
+     },
+     {
+      "s": "check: p_x·x* + p_y·y* = M",
+      "n": "2·25 + 1·50 = 100 ✓"
+     }
+    ],
+    "ans": "D: MU_x = 15·x^{4}·y^{5}, MU_y = 15·x^{5}·y^{4}, MRS = y/x. E: x* = 25, y* = 50. (Check with the tangency: MRS = 50/25 = 2 = p_x/p_y ✓.)"
+   },
+   {
+    "src": "Retake 2021/22 · Q2 A–D",
+    "given": "Frank: U = x^{0.5}·y^{0.5}, Y = 120, p_x = 4, p_y = 8; in B p_x = 8. Matilde: U = x^{0.25}·y^{0.75}, Y = 120, p_x = 4, p_y = 8.",
+    "asked": "A: Clearly write down the budget constraint of Frank. Calculate the optimal consumption x*, y*. B: p_x increases to 8. Calculate the new optimal consumption. C: Explicitly calculate Matilde's marginal utility for both goods. D: Calculate the optimal consumption of Matilde.",
+    "lines": [
+     {
+      "s": "A: budget p_x·x + p_y·y = Y",
+      "n": "4x + 8y = 120"
+     },
+     {
+      "s": "A: x* = 0.5·120/4,  y* = 0.5·120/8",
+      "n": "x* = 15,  y* = 7.5"
+     },
+     {
+      "s": "B: x* = 0.5·120/8,  y* = 0.5·120/8",
+      "n": "x* = 7.5,  y* = 7.5 (y does not change)"
+     },
+     {
+      "s": "C: MU_x = 0.25·x^{−0.75}·y^{0.75}",
+      "n": "MU_y = 0.75·x^{0.25}·y^{−0.25}"
+     },
+     {
+      "s": "D: x* = 0.25·120/4,  y* = 0.75·120/8",
+      "n": "x* = 7.5,  y* = 11.25"
+     }
+    ],
+    "ans": "A: Budget 4x + 8y = 120; x* = 15, y* = 7.5. B: x* = 7.5, y* = 7.5 — only x falls; with Cobb-Douglas a price change of x does not change y*. C: MU_x = 0.25·x^{−0.75}·y^{0.75}, MU_y = 0.75·x^{0.25}·y^{−0.25}. D: x* = 7.5, y* = 11.25."
+   },
+   {
+    "src": "Regular 2022/23 · Q2 C",
+    "given": "Budget 140 = 10x + 10y, U = x^{0.9}·y^{0.1}",
+    "asked": "What is Matilde's optimal consumption of x and y (do not round decimals)?",
+    "lines": [
+     {
+      "s": "x* = 0.9·M/p_x",
+      "n": "x* = 0.9·140/10 = 12.6"
+     },
+     {
+      "s": "y* = 0.1·M/p_y",
+      "n": "y* = 0.1·140/10 = 1.4"
+     }
+    ],
+    "ans": "x* = 12.6, y* = 1.4 (check: 10·12.6 + 10·1.4 = 126 + 14 = 140 ✓)."
+   },
+   {
+    "src": "Regular 2015 · Q2 B–C (the U = X·Y part)",
+    "given": "U = X·Y, M = 100, P_X = 1, P_Y = 2; then P_Y = 1",
+    "asked": "B: What is the optimal level of consumption? C: P_Y falls to 1. What is the optimal level of consumption now?",
+    "lines": [
+     {
+      "s": "B: X* = ½·100/1,  Y* = ½·100/2",
+      "n": "X* = 50,  Y* = 25"
+     },
+     {
+      "s": "C: X* = ½·100/1,  Y* = ½·100/1",
+      "n": "X* = 50,  Y* = 50"
+     }
+    ],
+    "ans": "B: X* = 50, Y* = 25. C: X* = 50, Y* = 50 — only Y rises; X does not react to the price of Y (Cobb-Douglas)."
+   },
+   {
+    "src": "Regular 2013 · Q2 a–b",
+    "given": "U(B, F) = B^{3/4}·F^{1/4}, income 400, P_F = 100, P_B = 30 (B on the x-axis)",
+    "asked": "a) What is his MRS_BF if we put B on the X-axis and F on the Y-axis? b) What will be Peter's optimal consumption bundle?",
+    "lines": [
+     {
+      "s": "MU_B = ¾·B^{−1/4}·F^{1/4}",
+      "n": "MU_F = ¼·B^{3/4}·F^{−3/4}"
+     },
+     {
+      "s": "MRS_BF = MU_B / MU_F",
+      "n": "= (¾·F) / (¼·B) = 3F / B"
+     },
+     {
+      "s": "B* = ¾·400/30",
+      "n": "B* = 300/30 = 10"
+     },
+     {
+      "s": "F* = ¼·400/100",
+      "n": "F* = 100/100 = 1"
+     }
+    ],
+    "ans": "a) MRS_BF = 3F/B. b) B* = 10 root beers, F* = 1 sandwich (check: 30·10 + 100·1 = 400 ✓; MRS = 3·1/10 = 0.3 = 30/100 ✓)."
+   },
+   {
+    "src": "Regular 2016/17 · Q2 C",
+    "given": "U(F, D) = F^{0.75}·D^{0.25}, M = 1000, P_F = 150, P_D = 50",
+    "asked": "What is her optimal demand for food and drinks?",
+    "lines": [
+     {
+      "s": "F* = 0.75·M/P_F",
+      "n": "F* = 750/150 = 5"
+     },
+     {
+      "s": "D* = 0.25·M/P_D",
+      "n": "D* = 250/50 = 5"
+     }
+    ],
+    "ans": "F* = 5, D* = 5."
+   }
+  ]
+ },
+ "cc-demandfn": {
+  "add_examples": [
+   {
+    "src": "Regular 2016/17 · Q2 D",
+    "given": "U(F, D) = F^{0.75}·D^{0.25}, M = 1000, prices P_F = 150, P_D = 50",
+    "asked": "Derive Lisa's demand curves for food and drinks. What is her price elasticity of demand for food and drinks at the prices given above (P_F = 150 and P_D = 50)?",
+    "lines": [
+     {
+      "s": "F* = 0.75·M/P_F",
+      "n": "F* = 0.75·1000/P_F = 750/P_F"
+     },
+     {
+      "s": "D* = 0.25·M/P_D",
+      "n": "D* = 0.25·1000/P_D = 250/P_D"
+     },
+     {
+      "s": "dF*/dP_F = −750/P_F^{2}",
+      "n": "at P_F = 150: −750/22,500 = −0.0333"
+     },
+     {
+      "s": "ε_F = (dF*/dP_F)·(P_F/F*)",
+      "n": "= −0.0333·(150/5) = −1"
+     },
+     {
+      "s": "ε_D = (−250/P_D^{2})·(P_D/D*) = −250/(P_D·D*)",
+      "n": "= −250/(50·5) = −1"
+     }
+    ],
+    "ans": "Demand curves: F = 750/P_F and D = 250/P_D. At P_F = 150 and P_D = 50 she buys F = 5 and D = 5, and both price elasticities are −1: she always spends the same amount (750 on food, 250 on drinks), so a 1% higher price cuts the quantity by exactly 1%."
+   }
+  ]
+ },
+ "cc-axioms": {
+  "add_spot": [
+   "\"Which assumption implies that indifference curves slope downward?\""
+  ],
+  "add_examples": [
+   {
+    "src": "Regular 2011 · Q4",
+    "given": "No numbers",
+    "asked": "(a) Which assumption about rational preferences implies that indifference curves are downward sloping? (b) Explain why an upward sloping indifference curve would violate this assumption.",
+    "lines": [],
+    "ans": "(a) **More is better (monotonicity).**\n\n(b) On an upward-sloping indifference curve, moving along the curve gives more of **both** goods. More is better says a bundle with more of both goods must be strictly preferred, so it cannot give the same utility. Two such bundles therefore cannot lie on the same indifference curve. To stay equally happy when you get more of one good, you must have less of the other — so indifference curves must slope downward."
+   }
+  ]
+ },
+ "r-attitude": {
+  "add_spot": [
+   "U = exp(W) (= e^{W}), U = ln(W), U = W — \"risk averse, risk seeking or risk neutral?\"",
+   "\"Derive the first- and second-order derivatives\" of U(Y)",
+   "Old exams say \"risk taker\" or \"risk seeking\" — that means risk loving"
+  ],
+  "add_steps": [
+   {
+    "t": "For exp, ln and straight-line U: find U′ and U″ with the derivative rules, then read the sign of U″.",
+    "m": [
+     "rule: the derivative of e^{W} is e^{W} itself",
+     "U = e^{W}:  U′ = e^{W} > 0,  U″ = e^{W} > 0 → **risk loving (seeking)**",
+     "rule: the derivative of ln W is 1/W = W^{−1};  the derivative of W^{−1} is −1·W^{−2} = −1/W^{2}",
+     "U = ln W:  U′ = 1/W > 0,  U″ = −1/W^{2} < 0 → **risk averse**",
+     "U = W (or c·W):  U′ = 1 (or c),  U″ = 0 → **risk neutral**"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**A number in front changes nothing.** U = 3·Y², U = 10·Y, U = 3√Y have the same attitude as Y², Y and √Y: only the sign of U″ matters.",
+   "**e^{W} is always positive**, so U″ = e^{W} > 0 for every W. **1/W² is always positive**, so U″ = −1/W² < 0 for every W > 0. Say this in one sentence."
+  ],
+  "add_examples": [
+   {
+    "src": "Regular 2015 · Q3 A",
+    "given": "(i) U(W) = exp(W)  (ii) U(W) = ln(W)  (iii) U(W) = W",
+    "asked": "For each of the three utility functions assess whether a person with these preferences is risk averse, risk seeking or risk neutral.",
+    "lines": [
+     {
+      "s": "(i) U′ = e^{W},  U″ = e^{W}",
+      "n": "U″ > 0 for every W → risk seeking"
+     },
+     {
+      "s": "(ii) U′ = 1/W = W^{−1},  U″ = −1·W^{−2} = −1/W^{2}",
+      "n": "U″ < 0 for every W > 0 → risk averse"
+     },
+     {
+      "s": "(iii) U′ = 1,  U″ = 0",
+      "n": "risk neutral"
+     }
+    ],
+    "ans": "(i) U = exp(W): U′ = e^{W} > 0 and U″ = e^{W} > 0, so U is convex and the person is **risk seeking** — each extra krone adds more utility than the one before. (ii) U = ln(W): U′ = 1/W > 0 and U″ = −1/W² < 0, so U is concave and the person is **risk averse** — each extra krone adds less utility. (iii) U = W: U′ = 1 and U″ = 0, a straight line, so the person is **risk neutral** — only the expected value matters."
+   },
+   {
+    "src": "Regular 2020/21 · Q2 A",
+    "given": "U(Y) = Y²",
+    "asked": "Calculate the first and second order derivatives of the Utility function. Based on these calculations, is Emma risk averse, risk neutral, or risk loving?",
+    "lines": [
+     {
+      "s": "U′ = 2·Y^{2−1}",
+      "n": "U′ = 2Y > 0"
+     },
+     {
+      "s": "U″ = derivative of 2Y",
+      "n": "U″ = 2 > 0"
+     }
+    ],
+    "ans": "U′ = 2Y > 0 (more money is always better) and U″ = 2 > 0 (the marginal utility of money rises as she gets richer). U is convex, so Emma is **risk loving**: a big win adds a lot of utility, so she likes gambles."
+   },
+   {
+    "src": "Regular 2017/18 · Q1 C",
+    "given": "U(Y) = Y^{r}",
+    "asked": "Derive the first- and second order derivatives with respect to income Y for this utility function. For what values of r is Eric risk neutral, risk averse and risk seeking?",
+    "lines": [
+     {
+      "s": "U′ = r·Y^{r−1}",
+      "n": "> 0 for r > 0"
+     },
+     {
+      "s": "U″ = r·(r − 1)·Y^{r−2}",
+      "n": "sign = sign of (r − 1), since r > 0 and Y > 0"
+     },
+     {
+      "s": "r = 1 → U″ = 0",
+      "n": "risk neutral"
+     },
+     {
+      "s": "0 < r < 1 → U″ < 0",
+      "n": "risk averse"
+     },
+     {
+      "s": "r > 1 → U″ > 0",
+      "n": "risk seeking"
+     }
+    ],
+    "ans": "U′ = r·Y^{r−1} and U″ = r(r − 1)·Y^{r−2}. Eric is risk neutral for r = 1, risk averse for 0 < r < 1, and risk seeking for r > 1."
+   },
+   {
+    "src": "Retake 2014 · Q3 a",
+    "given": "U(M) = M^{1/2}",
+    "asked": "Is Ray risk-averse or risk-loving? Explain your answer using a graph or using equations.",
+    "lines": [
+     {
+      "s": "U′ = ½·M^{−1/2}",
+      "n": "> 0"
+     },
+     {
+      "s": "U″ = ½·(−½)·M^{−3/2} = −¼·M^{−3/2}",
+      "n": "< 0 → concave"
+     }
+    ],
+    "ans": "Ray is **risk averse**. U′ = ½·M^{−1/2} > 0 and U″ = −¼·M^{−3/2} < 0, so U is concave: each extra dollar adds less utility than the one before. Graph: draw M on the horizontal axis and the curve √M bending down. For any lottery, the straight line between the two outcomes lies **below** the curve, so the expected utility is lower than the utility of the expected value for sure: EU < U(EV)."
+   },
+   {
+    "src": "Regular 2012 · Q4 a",
+    "given": "U(x) = x², x = money",
+    "asked": "Are you a risk taker or a risk lover? Give an intuitive explanation.",
+    "lines": [
+     {
+      "s": "U′ = 2x,  U″ = 2",
+      "n": "U″ > 0 → convex"
+     }
+    ],
+    "ans": "You are a **risk lover** (\"risk taker\" means the same thing). U″ = 2 > 0, so each extra krone adds more utility than the one before. A big gain therefore counts more than an equally big loss hurts, and you prefer a gamble to getting its expected value for sure (EU > U(EV))."
+   }
+  ]
+ },
+ "r-eu": {
+  "add_spot": [
+   "\"Will he buy this lottery ticket?\" with an initial wealth and a ticket price",
+   "\"Will she invest?\" — a risky investment vs keeping the money",
+   "\"What is the mean and standard deviation of the lottery?\""
+  ],
+  "add_steps": [
+   {
+    "t": "If they ask whether someone **takes a gamble** (buys a ticket, invests), write the final wealth in each case first: start wealth, minus the price, plus the prize.",
+    "m": [
+     "win:  W − price + prize",
+     "lose:  W − price (+ 0)"
+    ]
+   },
+   {
+    "t": "Find EU of taking the gamble by adding up probability · U(final wealth). Then find the utility of NOT taking it: U(W) for sure.",
+    "m": [
+     "EU(take) = p·U(W − price + prize) + (1 − p)·U(W − price)",
+     "U(don't take) = U(W)"
+    ]
+   },
+   {
+    "t": "Compare the two numbers: take the gamble only if EU(take) > U(W).",
+    "m": [
+     "EU(take) > U(W) → take it;  EU(take) < U(W) → don't"
+    ]
+   },
+   {
+    "t": "Find the **variance** of the lottery: for each prize take (prize − mean), square it, multiply by its probability, and add up. The mean is the EV.",
+    "m": [
+     "Var = Σ p_i·(Y_i − EV)^{2}"
+    ]
+   },
+   {
+    "t": "Find the **standard deviation** (SD) by taking the square root of the variance. The SD is in money (kroner) and measures how far the prizes are spread around the mean — how risky the lottery is.",
+    "m": [
+     "SD = √Var"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**Use final wealth, not just the prize.** If they give an initial wealth, the person keeps it: put W − price + prize into U, not only the prize.",
+   "**Unfair bet.** If the ticket's EV (p·prize) is below its price, a risk averse or risk neutral person never buys. A risk lover may still buy, because a big win counts a lot for him.",
+   "**Risk loving ≠ taking every gamble.** If the gamble's EV is far below the sure amount, even a risk lover says no — always compute EU and compare.",
+   "**Prizes × k** (e.g. all quadrupled): mean × k and SD × k."
+  ],
+  "add_examples": [
+   {
+    "src": "Retake 2014 · Q3 b–c",
+    "given": "U(M) = M^{1/2}; initial wealth M_0 = 9; ticket costs 5; pays 12 with probability 1/3 and 0 with probability 2/3. In c: U(M) = M².",
+    "asked": "b) Will Ray buy this lottery? Why or why not? c) Now suppose Ray's utility function is U(M) = M². Will Ray buy the lottery mentioned in part (b) now? Why or why not?",
+    "lines": [
+     {
+      "s": "final wealth: win = 9 − 5 + 12,  lose = 9 − 5",
+      "n": "win = 16,  lose = 4"
+     },
+     {
+      "s": "b: U(don't buy) = √9",
+      "n": "= 3"
+     },
+     {
+      "s": "b: EU(buy) = (1/3)·√16 + (2/3)·√4",
+      "n": "= (1/3)·4 + (2/3)·2 = 4/3 + 4/3 = 8/3 ≈ 2.67"
+     },
+     {
+      "s": "b: compare",
+      "n": "2.67 < 3 → does not buy"
+     },
+     {
+      "s": "ticket EV = (1/3)·12 + (2/3)·0",
+      "n": "= 4 < price 5 (expected loss 1)"
+     },
+     {
+      "s": "c: U(don't buy) = 9²",
+      "n": "= 81"
+     },
+     {
+      "s": "c: EU(buy) = (1/3)·16² + (2/3)·4²",
+      "n": "= (1/3)·256 + (2/3)·16 = 85.33 + 10.67 = 96"
+     },
+     {
+      "s": "c: compare",
+      "n": "96 > 81 → buys"
+     }
+    ],
+    "ans": "b) **No.** Without the ticket Ray has 9 for sure: U = √9 = 3. With the ticket he ends with 16 (prob. 1/3) or 4 (prob. 2/3), so EU = (1/3)·4 + (2/3)·2 = 2.67. Since 2.67 < 3, he does not buy. Two reasons: the ticket is worth only 4 on average but costs 5, and Ray is risk averse (U″ < 0), so he dislikes the risk as well.\n\nc) **Yes.** Now U(9) = 81 and EU(buy) = (1/3)·256 + (2/3)·16 = 96 > 81, so he buys. With U = M² Ray is risk loving: the chance of ending with 16 counts a lot (16² = 256), so he buys even though the ticket loses 1 on average."
+   },
+   {
+    "src": "Regular 2023/24 · Q3 D",
+    "given": "U(Y) = Y², has 33,000. If she invests: 0 with 90% probability, 100,000 with 10% probability.",
+    "asked": "Mette is risk seeking. She could invest her 33,000, knowing that with 90% probability she will make 0 DKK, but with 10% probability she will earn 100,000 DKK. Will she invest?",
+    "lines": [
+     {
+      "s": "U(don't invest) = 33,000²",
+      "n": "= 1,089,000,000"
+     },
+     {
+      "s": "EU(invest) = 0.9·0² + 0.1·100,000²",
+      "n": "= 0.1·10,000,000,000 = 1,000,000,000"
+     },
+     {
+      "s": "compare",
+      "n": "1,000,000,000 < 1,089,000,000 → does not invest"
+     },
+     {
+      "s": "EV(invest) = 0.9·0 + 0.1·100,000",
+      "n": "= 10,000 (far below 33,000)"
+     }
+    ],
+    "ans": "**No, she does not invest.** Keeping the money gives U(33,000) = 33,000² = 1,089,000,000. Investing gives EU = 0.9·0 + 0.1·100,000² = 1,000,000,000, which is lower. Even though Mette is risk seeking, the investment is worth only 10,000 on average against 33,000 for sure, and that gap is too big for her love of risk to make up. (Her certainty equivalent of the investment is √1,000,000,000 ≈ 31,623 < 33,000.)\n\nState your reading in the exam: here \"make 0\" means she ends with 0 and \"earn 100,000\" means she ends with 100,000. If you read it as keeping the 33,000 on top in the good case (133,000), EU = 0.1·133,000² = 1,768,900,000 > 1,089,000,000 and she would invest."
+   },
+   {
+    "src": "Regular 2011 · Q6 a–b",
+    "given": "Invests 180 in a risky stock: 80% chance of 25% interest (→ 225), 20% chance it doubles (→ 360). U(M) = M².",
+    "asked": "(a) What is the expected value of investing the 180 kroner in the risky stock? (b) If Henrik's utility is U(M) = M², what is the expected utility of investing the 180 kroner in the risky stock?",
+    "lines": [
+     {
+      "s": "outcomes: 180·1.25 and 180·2",
+      "n": "225 and 360"
+     },
+     {
+      "s": "EV = 0.8·225 + 0.2·360",
+      "n": "= 180 + 72 = 252"
+     },
+     {
+      "s": "EU = 0.8·225² + 0.2·360²",
+      "n": "= 0.8·50,625 + 0.2·129,600 = 40,500 + 25,920 = 66,420"
+     }
+    ],
+    "ans": "(a) EV = 252 kroner. (b) EU = 66,420. (Part c is on the certainty-equivalent page.)"
+   },
+   {
+    "src": "Regular 2019/20 · Q3 E",
+    "given": "U(Y) = Y^{0.5}; lottery pays 40,000 (1%), 400 (10%), 0 (89%). The old lottery (Q3 D) paid 10,000 / 100 / 0 and had CE = 4.",
+    "asked": "What is the mean (i.e., expected value) and standard deviation of the lottery? How much more is Anne willing to pay for this lottery compared to the lottery in Question 3D?",
+    "lines": [
+     {
+      "s": "mean = EV = 0.01·40,000 + 0.10·400 + 0.89·0",
+      "n": "= 400 + 40 + 0 = 440"
+     },
+     {
+      "s": "Var = 0.01·(40,000 − 440)² + 0.10·(400 − 440)² + 0.89·(0 − 440)²",
+      "n": "= 15,649,936 + 160 + 172,304 = 15,822,400"
+     },
+     {
+      "s": "SD = √Var",
+      "n": "= √15,822,400 ≈ 3,977.7"
+     },
+     {
+      "s": "EU = 0.01·√40,000 + 0.10·√400 + 0.89·√0",
+      "n": "= 0.01·200 + 0.10·20 = 2 + 2 = 4"
+     },
+     {
+      "s": "CE: √CE = 4",
+      "n": "CE = 4² = 16"
+     },
+     {
+      "s": "extra willingness to pay = 16 − 4",
+      "n": "= 12 (4 times as much)"
+     }
+    ],
+    "ans": "The mean is 440 and the standard deviation is about 3,977.7 (both 4 times the old lottery's 110 and 994.4, because every prize was multiplied by 4). Anne would now pay her certainty equivalent CE = 16 instead of 4, so **12 kroner more** — 4 times as much. Her risk premium also grows 4 times, from 106 to 440 − 16 = 424: a bigger, riskier lottery costs her more utility."
+   },
+   {
+    "src": "Regular 2020/21 · Q2 D",
+    "given": "U_L(Y) = 4·Y; ticket pays 10 (80%) and 2000 (20%), EV = 408",
+    "asked": "Is Lily risk neutral, risk averse, or risk loving? Calculate the expected utility of Lily from this lottery (EU). Calculate the utility for Lily from having an amount equal to the expected value (U(EV)).",
+    "lines": [
+     {
+      "s": "U′ = 4,  U″ = 0",
+      "n": "straight line → risk neutral"
+     },
+     {
+      "s": "EU = 0.8·4·10 + 0.2·4·2000",
+      "n": "= 32 + 1,600 = 1,632"
+     },
+     {
+      "s": "U(EV) = 4·408",
+      "n": "= 1,632"
+     }
+    ],
+    "ans": "Lily is **risk neutral** (U″ = 0). EU = 1,632 and U(EV) = 1,632: they are equal, so she only cares about the expected value and neither likes nor dislikes the risk."
+   }
+  ]
+ },
+ "r-ce": {
+  "add_spot": [
+   "\"What amount should he offer for her to consider the offer?\"",
+   "\"What risk profile should the buyer have to make that exchange?\"",
+   "\"Is it optimal for John to offer …?\"",
+   "\"He is risk averse and chose the risky stock — the safe bond must pay less than what?\""
+  ],
+  "add_steps": [
+   {
+    "t": "If U has a number in front (U = c·Y² or U = c·Y), divide EU by c first, then undo the power.",
+    "m": [
+     "U = c·Y²:  c·CE² = EU  →  CE = √(EU / c)",
+     "U = c·Y:  c·CE = EU  →  CE = EU / c  (= EV for a straight line)"
+    ]
+   },
+   {
+    "t": "Find the least the seller accepts (the offer that makes her \"consider\" selling): her own CE. An offer ≥ CE gives her at least as much utility as keeping the ticket.",
+    "m": [
+     "seller accepts if offer ≥ CE_seller",
+     "check: U(offer) ≥ EU_seller"
+    ]
+   },
+   {
+    "t": "Find the buyer's risk profile by comparing the price he pays with the ticket's EV. A buyer pays at most his own CE.",
+    "m": [
+     "price > EV → his CE > EV → only a **risk lover**",
+     "price = EV → fits a risk neutral buyer",
+     "price < EV → even a risk averse buyer can gain"
+    ]
+   },
+   {
+    "t": "Check if an offer is optimal for the buyer: the cheapest offer the seller accepts is (just) her CE. Anything above it is overpaying.",
+    "m": [
+     "best offer ≈ CE_seller",
+     "overpaid = offer − CE_seller"
+    ]
+   },
+   {
+    "t": "If a **risk averse** person chose the risky option over a safe one, find the limit for the safe option: it must pay less than his CE, and his CE is below the EV.",
+    "m": [
+     "risk averse → CE < EV",
+     "chose the risky option → safe payoff < CE < EV",
+     "so: safe payoff < EV of the risky option"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**Number in front of U.** With U = 3·Y², CE = √(EU/3), not √EU. With U = 10·Y, CE = EU/10 = EV.",
+   "**Paying more than the EV only makes sense for a risk lover.** A risk neutral buyer values the ticket at its EV, a risk averse buyer at less than the EV.",
+   "**Sell or not: compare the offer with the seller's CE, not with the EV.** A risk lover's CE is above the EV, so he can turn down an offer that is above the EV."
+  ],
+  "add_examples": [
+   {
+    "src": "Regular 2020/21 · Q2 C",
+    "given": "Emma: U = Y², ticket pays 10 (80%) and 2000 (20%); EV = 408, EU = 800,080",
+    "asked": "Daniel is thinking of offering Emma some money in exchange for the lottery ticket. (a) What amount of money should Daniel offer Emma for her to consider the offer? (b) What risk profile do you think Daniel should have in order for him to be willing to make that exchange with Emma?",
+    "lines": [
+     {
+      "s": "CE: CE² = EU",
+      "n": "CE² = 800,080 → CE = √800,080 ≈ 894.47"
+     },
+     {
+      "s": "compare CE with EV",
+      "n": "894.47 > 408 (Emma is risk loving)"
+     },
+     {
+      "s": "Daniel pays ≥ 894.47 for a ticket with EV = 408",
+      "n": "his CE ≥ 894.47 > EV → risk lover"
+     }
+    ],
+    "ans": "(a) Daniel must offer at least Emma's certainty equivalent, CE = √800,080 ≈ 894.47 dkk. With any lower offer she gets less utility than from keeping the ticket (U(offer) < EU = 800,080), so she would refuse.\n\n(b) Daniel must be **risk loving** — strongly enough that the ticket is worth at least 894.47 to him. The ticket's expected value is only 408. A risk neutral person would pay at most 408 for it, and a risk averse person even less. Only a person whose certainty equivalent is above the expected value, a risk lover, would pay about 894 for it."
+   },
+   {
+    "src": "Regular 2020/21 · Q2 E",
+    "given": "Lily: U = 4·Y, same ticket, EU = 1,632",
+    "asked": "What amount of money should Daniel offer this time to Lily for her to consider the offer?",
+    "lines": [
+     {
+      "s": "CE: 4·CE = EU",
+      "n": "4·CE = 1,632 → CE = 408"
+     },
+     {
+      "s": "compare with EV",
+      "n": "CE = EV = 408 (risk neutral)"
+     }
+    ],
+    "ans": "Daniel must offer at least **408 dkk**, Lily's certainty equivalent. She is risk neutral, so her CE equals the expected value of the ticket — much less than the 894.47 Emma asked for."
+   },
+   {
+    "src": "Regular 2021/22 · Q3 D–E",
+    "given": "Ticket pays 0 (50%) and 200 (50%). Francis: U = Y². Laura: U = 10·Y. John offers 130.",
+    "asked": "D: What are the EV and EU for Francis from this lottery? Will Francis sell the ticket to John? E: Laura has U = 10·Y. What is Laura's EU and CE? Is it optimal for John to offer to buy the ticket for 130 dkk?",
+    "lines": [
+     {
+      "s": "D: EV = 0.5·0 + 0.5·200",
+      "n": "= 100"
+     },
+     {
+      "s": "D: EU = 0.5·0² + 0.5·200²",
+      "n": "= 0.5·40,000 = 20,000"
+     },
+     {
+      "s": "D: CE = √EU",
+      "n": "= √20,000 ≈ 141.42"
+     },
+     {
+      "s": "D: offer vs CE",
+      "n": "130 < 141.42 → Francis does not sell"
+     },
+     {
+      "s": "E: EU = 0.5·10·0 + 0.5·10·200",
+      "n": "= 1,000"
+     },
+     {
+      "s": "E: 10·CE = EU",
+      "n": "CE = 1,000/10 = 100 (= EV)"
+     },
+     {
+      "s": "E: overpaid = offer − CE",
+      "n": "130 − 100 = 30"
+     }
+    ],
+    "ans": "D: EV = 100 and EU = 20,000. Francis's certainty equivalent is √20,000 ≈ 141.42: as a risk lover he values the ticket above its EV. John offers only 130 < 141.42 (U(130) = 16,900 < 20,000), so Francis **does not sell**.\n\nE: Laura's EU = 1,000 and CE = 100. **No, 130 is not optimal for John.** Laura is risk neutral, so she already accepts any offer of at least 100 (her CE = EV). Offering 130 means paying 30 more than needed; John should offer (just) 100. Paying 130 for a ticket worth 100 on average would also only make sense if John himself were a risk lover."
+   },
+   {
+    "src": "Retake 2021/22 · Q2 E",
+    "given": "U(Y) = 3·Y²; ticket pays 10 (50%) and 130 (50%)",
+    "asked": "Calculate the expected value (EV) of the lottery ticket, the expected utility (EU), and the certainty equivalent (CE).",
+    "lines": [
+     {
+      "s": "EV = 0.5·10 + 0.5·130",
+      "n": "= 5 + 65 = 70"
+     },
+     {
+      "s": "EU = 0.5·3·10² + 0.5·3·130²",
+      "n": "= 150 + 25,350 = 25,500"
+     },
+     {
+      "s": "CE: 3·CE² = EU",
+      "n": "CE² = 25,500/3 = 8,500"
+     },
+     {
+      "s": "CE = √8,500",
+      "n": "≈ 92.20"
+     }
+    ],
+    "ans": "EV = 70, EU = 25,500, CE ≈ 92.20. Mike is risk loving, so his CE is above the EV (92.20 > 70)."
+   },
+   {
+    "src": "Regular 2016/17 · Q2 A–B",
+    "given": "U(Y) = Y²; ticket pays 1,000 (20%) and 0 (80%)",
+    "asked": "A: What is the expected value and the expected utility of the lottery? B: How much is Lisa willing to pay for the lottery ticket? What is the risk premium in this case?",
+    "lines": [
+     {
+      "s": "EV = 0.2·1,000 + 0.8·0",
+      "n": "= 200"
+     },
+     {
+      "s": "EU = 0.2·1,000² + 0.8·0²",
+      "n": "= 200,000"
+     },
+     {
+      "s": "CE = √EU",
+      "n": "= √200,000 ≈ 447.21"
+     },
+     {
+      "s": "RP = EV − CE",
+      "n": "= 200 − 447.21 = −247.21"
+     }
+    ],
+    "ans": "EV = 200, EU = 200,000. Lisa would pay up to her CE ≈ 447.21. The risk premium is 200 − 447.21 = −247.21: negative, because she is risk loving and pays 247.21 more than the EV for the chance of winning."
+   },
+   {
+    "src": "Regular 2017/18 · Q1 E",
+    "given": "U(Y) = Y^{0.5}; lottery pays 10,000 (20%) and 2,500 (80%). In D (prizes 100 / 25): CE = 36, RP = 4.",
+    "asked": "How much is Eric willing to pay for a lottery that now pays 10,000 with 20 percent probability and 2,500 with 80 percent probability? What is Eric's risk premium? How much higher is the risk premium compared to the lottery in Question D?",
+    "lines": [
+     {
+      "s": "EV = 0.2·10,000 + 0.8·2,500",
+      "n": "= 2,000 + 2,000 = 4,000"
+     },
+     {
+      "s": "EU = 0.2·√10,000 + 0.8·√2,500",
+      "n": "= 0.2·100 + 0.8·50 = 20 + 40 = 60"
+     },
+     {
+      "s": "CE: √CE = 60",
+      "n": "CE = 60² = 3,600"
+     },
+     {
+      "s": "RP = EV − CE",
+      "n": "= 4,000 − 3,600 = 400"
+     },
+     {
+      "s": "compare with D",
+      "n": "400 − 4 = 396 higher (100 times as big)"
+     }
+    ],
+    "ans": "Eric would pay CE = 3,600. His risk premium is 400, which is 396 higher than in D (4), i.e. 100 times as big. All prizes were multiplied by 100, so EV, CE and RP are all multiplied by 100: the bigger the amounts at stake, the more a risk averse person pays to avoid the risk."
+   },
+   {
+    "src": "Regular 2019/20 · Q3 D",
+    "given": "U(Y) = Y^{0.5}; lottery pays 10,000 (1%), 100 (10%), 0 (89%)",
+    "asked": "How much is Anne willing to pay (i.e., her certainty equivalent) for this bet? What is Anne's risk premium on this bet?",
+    "lines": [
+     {
+      "s": "EV = 0.01·10,000 + 0.10·100 + 0.89·0",
+      "n": "= 100 + 10 = 110"
+     },
+     {
+      "s": "EU = 0.01·√10,000 + 0.10·√100 + 0.89·√0",
+      "n": "= 0.01·100 + 0.10·10 = 1 + 1 = 2"
+     },
+     {
+      "s": "CE: √CE = 2",
+      "n": "CE = 2² = 4"
+     },
+     {
+      "s": "RP = EV − CE",
+      "n": "= 110 − 4 = 106"
+     }
+    ],
+    "ans": "Anne would pay at most CE = 4 kroner for the bet, and her risk premium is 110 − 4 = 106. She is very risk averse here: the lottery is worth 110 on average, but almost all of that comes from a 1% chance of 10,000, which she values little."
+   },
+   {
+    "src": "Regular 2011 · Q6 c",
+    "given": "Henrik invests 180. Risky stock: 225 (80%) or 360 (20%), EV = 252. Safe bond pays 180·(1 + i).",
+    "asked": "Now assume Henrik is risk averse and he has decided to invest in the risky stock. Given that he has invested in the risky stock, the interest rate on the risk-free government bond must be less than what number?",
+    "lines": [
+     {
+      "s": "risk averse → CE < EV",
+      "n": "CE < 252"
+     },
+     {
+      "s": "chose the stock → bond payoff < CE < EV",
+      "n": "180·(1 + i) < 252"
+     },
+     {
+      "s": "1 + i < 252/180",
+      "n": "1 + i < 1.4 → i < 0.40"
+     }
+    ],
+    "ans": "The bond's interest rate must be **less than 40%**. A risk averse investor values the risky stock at less than its expected value of 252 (his CE < 252). If the bond paid 40% or more, he would get at least 180·1.4 = 252 for sure — more than the stock is worth to him — so he would choose the bond. Since he chose the stock, the bond must pay less than 252, i.e. an interest rate below 252/180 − 1 = 40%. No utility function is needed for this."
+   }
+  ]
+ },
+ "r-insurance": {
+  "add_spot": [
+   "A security service / guard / protection with a given price: \"would you buy it?\""
+  ],
+  "add_steps": [
+   {
+    "t": "If they give the price and only ask \"would he buy?\": compare the utility with protection, U(W − price), directly with EU without protection.",
+    "m": [
+     "buy if U(W − price) > EU(no protection)"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**Risk lover and insurance.** A risk lover pays less than the expected loss to remove a risk (he enjoys the gamble), so he usually does not insure. A risk averse person pays more than the expected loss; the extra is the risk premium."
+  ],
+  "add_examples": [
+   {
+    "src": "Regular 2012 · Q4 b–c",
+    "given": "U(x) = x²; bicycle worth 1000; stolen (→ 0) with 25%, kept with 75%; security service costs 150 (→ 850 for sure)",
+    "asked": "b) What is the expected value of your bicycle? c) Campus security offers a service for 150 DKK that removes the risk (net worth 850 for sure). Would you buy the service?",
+    "lines": [
+     {
+      "s": "EV = 0.75·1000 + 0.25·0",
+      "n": "= 750"
+     },
+     {
+      "s": "EU(no service) = 0.75·1000² + 0.25·0²",
+      "n": "= 750,000"
+     },
+     {
+      "s": "U(service) = U(1000 − 150) = 850²",
+      "n": "= 722,500"
+     },
+     {
+      "s": "compare",
+      "n": "722,500 < 750,000 → do not buy"
+     },
+     {
+      "s": "max WTP: (1000 − X)² = 750,000",
+      "n": "1000 − X = √750,000 ≈ 866.03 → X ≈ 133.97 < 150"
+     }
+    ],
+    "ans": "b) EV = 750 DKK.\n\nc) **No.** Without the service EU = 0.75·1000² = 750,000. With it you have 850 for sure: U(850) = 722,500, which is lower. You are a risk lover (U = x²), so you would pay at most about 134 to remove the risk — less than the expected loss of 250 and less than the price of 150."
+   },
+   {
+    "src": "Regular 2015 · Q3 B–E",
+    "given": "U(W) = W^{0.5}; income 500,000; car worth 250,000 written off with 10% (E: 1%); insurance 25,000 (E: price 2,500)",
+    "asked": "B: What is David's expected utility of buying and not buying the insurance? Will he buy at 25,000? C: How much is he willing to pay? D: What is the risk premium? E: He believes the chance is 1%. How much is he willing to pay? Will he buy at 2,500?",
+    "lines": [
+     {
+      "s": "B: EU(no) = 0.9·√500,000 + 0.1·√250,000",
+      "n": "= 0.9·707.11 + 0.1·500 = 636.40 + 50 = 686.40"
+     },
+     {
+      "s": "B: U(buy) = √(500,000 − 25,000)",
+      "n": "= √475,000 = 689.20 > 686.40 → buys"
+     },
+     {
+      "s": "C: 500,000 − X = 686.40²",
+      "n": "= 471,140 → X ≈ 28,860"
+     },
+     {
+      "s": "D: expected loss = 0.1·250,000",
+      "n": "= 25,000 → RP = 28,860 − 25,000 = 3,860"
+     },
+     {
+      "s": "E: EU(no) = 0.99·707.11 + 0.01·500",
+      "n": "= 700.04 + 5 = 705.04"
+     },
+     {
+      "s": "E: 500,000 − X = 705.04²",
+      "n": "≈ 497,075 → X ≈ 2,925 > 2,500 → buys"
+     }
+    ],
+    "ans": "B: EU without insurance = 686.40, with insurance = 689.20, so he buys at 25,000. C: He would pay at most about 28,860. D: The risk premium is 28,860 − 25,000 = 3,860 (what he pays on top of the expected loss to be rid of the risk). E: With a 1% belief he would pay at most about 2,925 (expected loss 2,500 + risk premium ≈ 425). The price 2,500 is below that, so he still buys."
+   }
+  ]
+ },
+ "r-redis": {
+  "add_spot": [
+   "\"Calculate the expression for the marginal utility\" of money and compare it at two incomes"
+  ],
+  "add_steps": [
+   {
+    "t": "Find MU(Y) by taking the derivative of U, then put in each income. MU is utility per extra krone.",
+    "m": [
+     "U = 3√Y = 3·Y^{1/2}",
+     "MU = U′ = 3·½·Y^{−1/2} = 3 / (2√Y)",
+     "Y = 9:  3 / (2·3) = 0.5;   Y = 25:  3 / (2·5) = 0.3"
+    ]
+   }
+  ],
+  "add_traps": [
+   "**Why is MU higher for the poorer person?** U = 3√Y is concave (U″ < 0), so each extra krone adds less utility than the one before. With 9 DKK an extra krone buys something important; with 25 DKK the most important needs are already covered, so the extra krone adds less (0.5 vs 0.3). That is why moving 1 DKK from rich to poor raises total utility."
+  ]
+ }
+}
