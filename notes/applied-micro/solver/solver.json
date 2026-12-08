@@ -132,27 +132,27 @@
    "goal": "How much x and y the person buys (x*, y*).",
    "steps": [
     {
-     "t": "The shortcut: the powers tell you the **share of money** spent on each good.",
+     "t": "Read the **share of money** spent on each good from the powers. That is the shortcut.",
      "m": [
       "share on x = a / (a + b)",
       "share on y = b / (a + b)"
      ]
     },
     {
-     "t": "Money on each good = share × budget. Then divide by the price.",
+     "t": "Find the money spent on each good as share × budget M. Then divide by that good's price to get x* and y*.",
      "m": [
       "x* = [a/(a+b)] · M / p_x",
       "y* = [b/(a+b)] · M / p_y"
      ]
     },
     {
-     "t": "Check: p_x·x* + p_y·y* = M. If yes, you're done.",
+     "t": "Check that p_x·x* + p_y·y* = M. If it does, you're done.",
      "m": [
       "p_x·x* + p_y·y* = M"
      ]
     },
     {
-     "t": "If they want you to **show the method**: set MRS = p_x / p_y, solve for y in terms of x, put it in the budget.",
+     "t": "**Show the method** if they ask for it: set the MRS ⟨= marginal rate of substitution — how much y you'd give for one more x⟩ equal to the price ratio p_x / p_y, solve for y in terms of x, and put that into the budget.",
      "m": [
       "MRS = MU_x / MU_y = (a·y) / (b·x)",
       "(a·y)/(b·x) = p_x/p_y  →  y = (b/a)·(p_x/p_y)·x  →  into budget",
@@ -334,20 +334,20 @@
      "m": "power on y in Cobb-Douglas, or the weight on y (b·y)"
     },
     {
-     "s": "x*",
-     "m": "optimal amount of good x"
-    },
-    {
      "s": "M",
      "m": "the budget (money to spend)"
     },
     {
-     "s": "p_x",
-     "m": "price of good x"
+     "s": "x*",
+     "m": "optimal amount of good x"
     },
     {
      "s": "y*",
      "m": "optimal amount of good y"
+    },
+    {
+     "s": "p_x",
+     "m": "price of good x"
     },
     {
      "s": "p_y",
@@ -390,20 +390,20 @@
    "goal": "Which good they buy (usually only one!) and how much.",
    "steps": [
     {
-     "t": "Find the **bang per buck** ⟨= extra utility per krone spent⟩ of each good = MU ⟨= marginal utility⟩ / price. Here MU is just the number in front.",
+     "t": "Find the **bang per buck** ⟨= extra utility per krone spent⟩ of each good by dividing its MU ⟨= marginal utility⟩ by its price. Here MU is just the number in front (a for x, b for y).",
      "m": [
       "x: a / p_x",
       "y: b / p_y"
      ]
     },
     {
-     "t": "The good with the **bigger** bang per buck wins. Spend **all** the money on it.",
+     "t": "Pick the good with the **bigger** bang per buck and spend **all** the money on it. The other good gets 0.",
      "m": [
       "winner = M / its price,  loser = 0"
      ]
     },
     {
-     "t": "If they are **equal**: any bundle on the budget line ⟨= all bundles that cost exactly your money⟩ is optimal. Say that.",
+     "t": "Check if the two bang-per-buck numbers are **equal**. If they are, say that any bundle on the budget line ⟨= all bundles that cost exactly your money⟩ is optimal.",
      "m": [
       "a/p_x = b/p_y → any (x, y) with p_x·x + p_y·y = M"
      ]
@@ -518,12 +518,12 @@
      "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
     },
     {
-     "s": "p_x",
-     "m": "price of good x"
-    },
-    {
      "s": "b",
      "m": "power on y in Cobb-Douglas, or the weight on y (b·y)"
+    },
+    {
+     "s": "p_x",
+     "m": "price of good x"
     },
     {
      "s": "p_y",
@@ -562,7 +562,7 @@
    "goal": "The bundle where they buy the goods in a fixed ratio.",
    "steps": [
     {
-     "t": "Set the two parts inside min equal. That is the ratio they always buy in.",
+     "t": "Set the two parts inside min equal (a·x = b·y). That gives the ratio they always buy in.",
      "m": [
       "a·x = b·y  →  y = (a/b)·x"
      ],
@@ -574,7 +574,7 @@
      ]
     },
     {
-     "t": "Put that ratio into the budget and solve.",
+     "t": "Put that ratio (y = (a/b)·x) into the budget and solve for x*. Then find y* from the ratio.",
      "m": [
       "p_x·x + p_y·y = M",
       "p_x·x + p_y·(a/b)·x = M",
@@ -673,6 +673,14 @@
      "m": "power on y in Cobb-Douglas, or the weight on y (b·y)"
     },
     {
+     "s": "x*",
+     "m": "optimal amount of good x"
+    },
+    {
+     "s": "y*",
+     "m": "optimal amount of good y"
+    },
+    {
      "s": "p_x",
      "m": "price of good x"
     },
@@ -683,14 +691,6 @@
     {
      "s": "M",
      "m": "the budget (money to spend)"
-    },
-    {
-     "s": "x*",
-     "m": "optimal amount of good x"
-    },
-    {
-     "s": "y*",
-     "m": "optimal amount of good y"
     },
     {
      "s": "U",
@@ -710,7 +710,7 @@
    "goal": "MU_x ⟨= marginal utility of x — extra happiness from one more x⟩, MU_y (formulas) and MRS = MU_x / MU_y.",
    "steps": [
     {
-     "t": "MU_x: take the derivative of U with respect to x. Treat y like a number.",
+     "t": "Find MU_x by taking the derivative of U with respect to x. Treat y like a number.",
      "m": [
       "MU_x = ∂U/∂x",
       "power rule: x^{a} → a·x^{a−1}"
@@ -727,19 +727,19 @@
      ]
     },
     {
-     "t": "MU_y: same, with respect to y.",
+     "t": "Find MU_y the same way, by taking the derivative of U with respect to y.",
      "m": [
       "MU_y = ∂U/∂y"
      ]
     },
     {
-     "t": "MRS = MU_x / MU_y. Cancel what you can.",
+     "t": "Find the MRS by dividing MU_x by MU_y. Cancel what you can.",
      "m": [
       "for U = x^{a}·y^{b}:  MRS = (a·y) / (b·x)"
      ]
     },
     {
-     "t": "Say what it means: MU_x = extra happiness from one more x. MRS = how many y they'd give up for one more x.",
+     "t": "Say what MU_x and the MRS mean: MU_x = extra happiness from one more x. MRS = how many y they'd give up for one more x.",
      "m": []
     }
    ],
@@ -894,7 +894,7 @@
    "goal": "Two checks: (1) does it cost exactly the budget? (2) does MRS = p_x ⟨= price of good x⟩ / p_y ⟨= price of good y⟩?",
    "steps": [
     {
-     "t": "Cost of the bundle = p_x·x + p_y·y. Compare with M.",
+     "t": "Find the cost of the bundle, p_x·x + p_y·y, and compare it with M.",
      "m": [
       "< M: money left over (not optimal)",
       "> M: can't afford it",
@@ -902,7 +902,7 @@
      ]
     },
     {
-     "t": "Compute MRS at that bundle and compare with p_x / p_y.",
+     "t": "Compute the MRS at that bundle and compare it with the price ratio p_x / p_y.",
      "m": [
       "MRS = p_x / p_y → optimal",
       "MRS < p_x / p_y → x is too expensive for what it gives → buy less x, more y",
@@ -1009,13 +1009,13 @@
    "goal": "The price where the other good's bang per buck ⟨= extra utility per krone spent⟩ becomes bigger.",
    "steps": [
     {
-     "t": "Write: they switch to x when x's bang per buck beats y's.",
+     "t": "Write the switch condition: they switch to x when x's bang per buck (a / p_x ⟨= price of good x⟩) beats y's (b / p_y ⟨= price of good y⟩).",
      "m": [
       "a / p_x > b / p_y"
      ]
     },
     {
-     "t": "Put in the numbers you know and solve for the unknown price.",
+     "t": "Put the numbers you know into a/p_x = b/p_y and solve for the unknown price.",
      "m": [
       "a/p_x = b/p_y → solve for the unknown price",
       "tie:  a/p_x = b/p_y  →  p_y = b·p_x / a",
@@ -1029,7 +1029,7 @@
      ]
     },
     {
-     "t": "At exact equality they are indifferent ⟨= both options give the same⟩. If they ask for \"only x\" in integers, go one step past the tie.",
+     "t": "Note that at the exact tie they are indifferent ⟨= both options give the same⟩. If they ask for \"only x\" in integers, go one step past the tie.",
      "m": [
       "only x: a/p_x > b/p_y (strict) → next integer"
      ]
@@ -1092,7 +1092,7 @@
    ],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the smallest whole-number p_y ⟨= price of good y⟩ that makes Jacob buy only x.**\n\n1. He buys only x when x has the bigger bang per buck: a / p_x ⟨= price of good x⟩ > b / p_y.\n2. Put in the numbers: 1/4 > 3/p_y.\n3. Solve for p_y: p_y > 12.\n4. At p_y = 12 it is a tie (1/4 = 3/12), so he is indifferent. We need one step past the tie.\n\n**Answer:** p_y = 13 is the smallest whole-number price that makes him buy only x.",
+   "write": "**Find the smallest whole-number p_y that makes Jacob buy only x.**\n\n1. He buys only x when x has the bigger bang per buck: a / p_x > b / p_y.\n2. Put in the numbers: 1/4 > 3/p_y.\n3. Solve for p_y: p_y > 12.\n4. At p_y = 12 it is a tie (1/4 = 3/12), so he is indifferent. We need one step past the tie.\n\n**Answer:** p_y = 13 is the smallest whole-number price that makes him buy only x.",
    "freq": {
     "recent": 2,
     "old": 0,
@@ -1180,7 +1180,7 @@
    "goal": "Five formulas.",
    "steps": [
     {
-     "t": "**FC** = the part of TC with no q in it.",
+     "t": "Find **FC**: it is the part of TC with no q in it.",
      "m": [
       "TC = q² + 4q + 16 → FC = 16"
      ],
@@ -1192,20 +1192,20 @@
      ]
     },
     {
-     "t": "**VC** = the rest (everything with q).",
+     "t": "Find **VC**: it is the rest of TC (everything with q).",
      "m": [
       "VC = q² + 4q"
      ]
     },
     {
-     "t": "**AC** = TC / q.  **AVC** = VC / q.",
+     "t": "Find **AC** ⟨= average cost⟩ by dividing TC by q, and **AVC** ⟨= average variable cost⟩ by dividing VC by q.",
      "m": [
       "AC = q + 4 + 16/q",
       "AVC = q + 4"
      ]
     },
     {
-     "t": "**MC** = derivative of TC.",
+     "t": "Find **MC** ⟨= marginal cost⟩ by taking the derivative of TC.",
      "m": [
       "MC = 2q + 4"
      ],
@@ -1217,13 +1217,13 @@
      ]
     },
     {
-     "t": "**AFC** ⟨= average fixed cost⟩ and the link between the averages.",
+     "t": "Find **AFC** ⟨= average fixed cost⟩ by dividing FC by q. Then link the averages: ATC = AVC + AFC.",
      "m": [
       "AFC = FC/q ,  ATC = AVC + AFC"
      ]
     },
     {
-     "t": "MC through labour.",
+     "t": "Find MC through labour by dividing the wage w by MP_L ⟨= marginal product of labour — extra output from one more worker⟩.",
      "m": [
       "MC = w / MP_L"
      ]
@@ -1354,7 +1354,7 @@
    "goal": "q*, profit, and whether the firm keeps producing.",
    "steps": [
     {
-     "t": "Price taker ⟨= too small to change the price, takes it as given⟩ → set **p = MC** ⟨= marginal cost⟩ and solve for q.",
+     "t": "Set **p = MC** ⟨= marginal cost⟩ and solve for q, because the firm is a price taker ⟨= too small to change the price, takes it as given⟩.",
      "m": [
       "p = MC → q*",
       "if MC = c + d·q:  p = c + d·q  →  q* = (p − c) / d"
@@ -1367,7 +1367,7 @@
      ]
     },
     {
-     "t": "Profit = p·q − TC(q).",
+     "t": "Find profit by subtracting TC(q*) from revenue p·q*.",
      "m": [
       "π = p·q* − TC(q*)"
      ],
@@ -1379,14 +1379,14 @@
      ]
     },
     {
-     "t": "Shut down ⟨= stop producing⟩ only if **p < min AVC** ⟨= average variable cost⟩. Losing money is OK in the short run if price covers AVC (you lose less than FC ⟨= fixed cost⟩).",
+     "t": "Check whether to shut down: shut down only if **p < min AVC** ⟨= average variable cost⟩. Losing money is OK in the short run if price covers AVC (you lose less than FC ⟨= fixed cost⟩).",
      "m": [
       "shut down if p < min AVC",
       "min AVC: dAVC/dq = 0"
      ]
     },
     {
-     "t": "Profit as a rectangle.",
+     "t": "Find profit as a rectangle: height (p − AC ⟨= average cost⟩) times width q.",
      "m": [
       "π = (p − AC)·q"
      ],
@@ -1527,7 +1527,7 @@
    "goal": "n = market quantity ÷ quantity per firm.",
    "steps": [
     {
-     "t": "Put the price into market demand → total Q.",
+     "t": "Find total Q by putting the price into market demand.",
      "m": [
       "Q = Q_D(p̂)   (p̂ = the price given in the question)"
      ],
@@ -1539,7 +1539,7 @@
      ]
     },
     {
-     "t": "Divide by one firm's q.",
+     "t": "Find the number of firms n by dividing total Q by one firm's q.",
      "m": [
       "n = Q / q"
      ]
@@ -1593,12 +1593,12 @@
      "m": "a price given in the question"
     },
     {
-     "s": "q",
-     "m": "quantity of ONE firm"
-    },
-    {
      "s": "n",
      "m": "number of firms"
+    },
+    {
+     "s": "q",
+     "m": "quantity of ONE firm"
     }
    ]
   },
@@ -1614,13 +1614,13 @@
    "goal": "Long-run price = **min AC** ⟨= average cost⟩, profit = 0.",
    "steps": [
     {
-     "t": "Direction: short-run profit > 0 → firms **enter**. Profit < 0 → firms **leave**.",
+     "t": "Find the direction first: short-run profit > 0 → firms **enter**. Profit < 0 → firms **leave**.",
      "m": [
       "π_SR > 0 → enter ,  π_SR < 0 → leave"
      ]
     },
     {
-     "t": "Find min AC: set **MC = AC** (or dAC/dq = 0) and solve for q.",
+     "t": "Find min AC by setting **MC = AC** (or dAC/dq = 0) and solving for q.",
      "m": [
       "MC = AC → q_LR",
       "TC = f·q² + e·q + F  →  AC = f·q + e + F/q ,  MC = 2f·q + e",
@@ -1642,7 +1642,7 @@
      ]
     },
     {
-     "t": "Long-run price = AC at that q.",
+     "t": "Find the long-run price by putting q_LR into AC.",
      "m": [
       "p_LR = AC(q_LR)"
      ],
@@ -1654,7 +1654,7 @@
      ]
     },
     {
-     "t": "Total Q from market demand ⟨= everyone's demand added up⟩ at that price. n = Q / q_LR. Profit = 0 (check it).",
+     "t": "Find total Q by putting that price into market demand ⟨= everyone's demand added up⟩. Then find n = Q / q_LR. Check that profit = 0.",
      "m": [
       "Q = Q_D(p_LR)",
       "n = Q / q_LR",
@@ -1863,7 +1863,7 @@
    "goal": "Q*, P*, profit.",
    "steps": [
     {
-     "t": "MR: same start as demand, **double** the slope.",
+     "t": "Find MR ⟨= marginal revenue⟩ from demand: keep the same start and **double** the slope.",
      "m": [
       "p = a − b·Q  →  MR = a − 2b·Q"
      ],
@@ -1875,7 +1875,7 @@
      ]
     },
     {
-     "t": "MC = derivative of TC.",
+     "t": "Find MC by taking the derivative of TC.",
      "m": [
       "TC = 14Q → MC = 14"
      ],
@@ -1887,7 +1887,7 @@
      ]
     },
     {
-     "t": "Set MR = MC, solve for Q*.",
+     "t": "Set MR equal to MC and solve for Q*.",
      "m": [
       "MR(Q) = MC(Q) → Q*",
       "flat MC = c:  a − 2b·Q = c  →  2b·Q = a − c  →  Q* = (a − c) / (2b)",
@@ -1912,19 +1912,19 @@
      ]
     },
     {
-     "t": "Profit = P*·Q* − TC(Q*).",
+     "t": "Find profit by subtracting TC(Q*) from revenue P*·Q*.",
      "m": [
       "π = P*·Q* − TC(Q*)"
      ]
     },
     {
-     "t": "General MR rule (any demand).",
+     "t": "Write MR with the general rule (it works for any demand).",
      "m": [
       "MR = p + (Δp/ΔQ)·Q"
      ]
     },
     {
-     "t": "Show it is a **maximum**: the second derivative of profit is negative (MR cuts MC from above).",
+     "t": "Show that Q* is a **maximum**: the second derivative of profit is negative (MR cuts MC from above).",
      "m": [
       "π″(Q) = R″(Q) − C″(Q) < 0"
      ]
@@ -2137,7 +2137,7 @@
      ]
     },
     {
-     "t": "In each: MR = MC ⟨= marginal cost⟩ → Q, then demand → P, then profit.",
+     "t": "In each market, set MR = MC ⟨= marginal cost⟩ to find Q. Then put Q into that market's demand to find P. Then find profit.",
      "m": [
       "market 1: MR_1 = MC_1",
       "market 2: MR_2 = MC_2",
@@ -2151,19 +2151,19 @@
      ]
     },
     {
-     "t": "Total profit = sum of the two (if asked).",
+     "t": "Add the two markets' profits to get total profit (if asked).",
      "m": [
       "π = π_1 + π_2"
      ]
     },
     {
-     "t": "Sanity check: the **more inelastic** ⟨= quantity barely reacts to price⟩ market gets the **higher** price (when MC is the same).",
+     "t": "Check that the **more inelastic** ⟨= quantity barely reacts to price⟩ market gets the **higher** price (when MC is the same).",
      "m": [
       "|ε_1| < |ε_2| → P_1 > P_2"
      ]
     },
     {
-     "t": "MC rises with **total** output (e.g. TC = 2Q²)? Set MR₁ = MR₂ = MC(q₁ + q₂). If one q comes out **negative**, that market isn't served: set it to 0 and redo with the other.",
+     "t": "If MC rises with **total** output (e.g. TC = 2Q²), set MR₁ = MR₂ = MC(q₁ + q₂). If one q comes out **negative**, that market isn't served: set that q to 0 and redo with the other market.",
      "m": [
       "MR_1(q_1) = MR_2(q_2) = MC(q_1 + q_2)",
       "q_i < 0 → set q_i = 0"
@@ -2309,7 +2309,7 @@
    "goal": "Three areas on the graph.",
    "steps": [
     {
-     "t": "**CS** = triangle under demand, above P*.",
+     "t": "Find **CS** ⟨= consumer surplus⟩ as the triangle under demand and above P*.",
      "m": [
       "CS = ½ · (top of demand − P*) · Q*"
      ],
@@ -2321,19 +2321,19 @@
      ]
     },
     {
-     "t": "**PS** = area above MC ⟨= marginal cost⟩, below P*. With flat MC it's a rectangle (= profit if no FC ⟨= fixed cost⟩).",
+     "t": "Find **PS** ⟨= producer surplus⟩ as the area above MC ⟨= marginal cost⟩ and below P*. With flat MC it's a rectangle (= profit if no FC ⟨= fixed cost⟩).",
      "m": [
       "PS = (P* − MC) · Q*"
      ]
     },
     {
-     "t": "**DWL**: first find the competitive Q (where demand = MC).",
+     "t": "Find the competitive Q first (where demand = MC). You need it for the **DWL** ⟨= deadweight loss⟩.",
      "m": [
       "P = MC → Q_c"
      ]
     },
     {
-     "t": "DWL = triangle between Q* and Q_c.",
+     "t": "Find the DWL as the triangle between Q* and Q_c.",
      "m": [
       "DWL = ½ · (P* − MC) · (Q_c − Q*)"
      ]
@@ -2558,7 +2558,7 @@
    "goal": "What the monopolist does under the cap, and what happens to CS ⟨= consumer surplus⟩.",
    "steps": [
     {
-     "t": "Under the cap, demand becomes **flat** at the cap. For those units, MR = the cap.",
+     "t": "Treat demand as **flat** at the cap. For those units, MR = the cap.",
      "m": [
       "p ≤ p̄ → MR = p̄ for Q up to Q_D(p̄)"
      ],
@@ -2570,19 +2570,19 @@
      ]
     },
     {
-     "t": "**Cap below the competitive price** → the firm makes Q where MC = cap (flat MC below the cap: nothing). Shortage ⟨= people want more than is sold⟩, some DWL ⟨= deadweight loss⟩.",
+     "t": "If the **cap is below the competitive price**, find Q where MC = cap (with flat MC below the cap, the firm makes nothing). There is a shortage ⟨= people want more than is sold⟩ and some DWL ⟨= deadweight loss⟩.",
      "m": [
       "Q = MC⁻¹(p̄) ,  shortage = Q_D(p̄) − Q"
      ]
     },
     {
-     "t": "**Cap between MC and old price** → it sells the Q from demand at the cap → more Q, more CS.",
+     "t": "If the **cap is between MC and the old price**, find Q from demand at the cap. This gives more Q and more CS.",
      "m": [
       "MC ≤ p̄ < P* → Q = Q_D(p̄)"
      ]
     },
     {
-     "t": "**Best cap for consumers = MC** (the competitive price). Q from demand at p = MC.",
+     "t": "Set the cap at MC for the **best cap for consumers** (the competitive price). Then find Q from demand at p = MC.",
      "m": [
       "p̄ = MC → Q = Q_D(MC)",
       "CS = ½·(top − p̄)·Q",
@@ -2678,6 +2678,10 @@
      "m": "marginal cost = dTC/dq (extra cost of one more unit)"
     },
     {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
      "s": "DWL",
      "m": "deadweight loss"
     },
@@ -2692,10 +2696,6 @@
     {
      "s": "c",
      "m": "constant marginal cost (MC = c)"
-    },
-    {
-     "s": "a",
-     "m": "where demand hits the price axis (p = a − b·Q)"
     },
     {
      "s": "b",
@@ -2726,13 +2726,13 @@
    "goal": "The per-unit subsidy ⟨= the government pays per unit⟩ s, its cost, and the welfare ⟨= total surplus, CS + PS⟩ effect.",
    "steps": [
     {
-     "t": "Find the competitive Q_c (demand = MC ⟨= marginal cost⟩).",
+     "t": "Find the competitive Q_c by setting demand equal to MC ⟨= marginal cost⟩.",
      "m": [
       "P(Q_c) = MC → Q_c"
      ]
     },
     {
-     "t": "With a subsidy the firm gets p + s per unit, so it sets **MR ⟨= marginal revenue⟩ + s = MC**. Put in Q_c, solve for s.",
+     "t": "Set **MR ⟨= marginal revenue⟩ + s = MC**, because with a subsidy the firm gets p + s per unit. Put Q_c into MR + s = MC and solve for s.",
      "m": [
       "MR(Q_c) + s = MC",
       "s = MC − MR(Q_c) = c − (a − 2b·Q_c)"
@@ -2749,13 +2749,13 @@
      ]
     },
     {
-     "t": "Cost to government = s · Q_c.",
+     "t": "Find the cost to government as s · Q_c.",
      "m": [
       "Cost = s·Q_c"
      ]
     },
     {
-     "t": "Welfare = CS ⟨= consumer surplus⟩ + PS ⟨= producer surplus⟩ − subsidy cost. Compare with no subsidy.",
+     "t": "Find welfare as CS ⟨= consumer surplus⟩ + PS ⟨= producer surplus⟩ − subsidy cost. Compare it with welfare with no subsidy.",
      "m": [
       "W = CS + PS − s·Q_c"
      ]
@@ -2814,16 +2814,16 @@
      "m": "marginal cost = dTC/dq (extra cost of one more unit)"
     },
     {
+     "s": "s",
+     "m": "subsidy per unit"
+    },
+    {
      "s": "a",
      "m": "where demand hits the price axis (p = a − b·Q)"
     },
     {
      "s": "p",
      "m": "price"
-    },
-    {
-     "s": "s",
-     "m": "subsidy per unit"
     },
     {
      "s": "MR",
@@ -2871,13 +2871,13 @@
      ]
     },
     {
-     "t": "Elasticity = slope · P/Q. Slope alone is **not** elasticity.",
+     "t": "Find elasticity by multiplying the slope by P/Q. Slope alone is **not** elasticity.",
      "m": [
       "ε = (ΔQ/ΔP)·P/Q"
      ]
     },
     {
-     "t": "Compare at the **same price** P (or at each market's chosen price). Smaller |ε| = more inelastic.",
+     "t": "Compare |ε| of the two markets at the **same price** P (or at each market's chosen price). Smaller |ε| = more inelastic.",
      "m": [
       "compare |ε_1(P)| and |ε_2(P)| at the same P"
      ]
@@ -2951,14 +2951,14 @@
    "goal": "P* and Q*.",
    "steps": [
     {
-     "t": "**No supply curve given, only TC or MC?** In a competitive market the supply curve **is** MC (firms produce where p = MC). Get MC = dTC/dq; with n identical firms, market supply adds them up.",
+     "t": "If **no supply curve is given, only TC or MC**, use MC as the supply curve. In a competitive market the supply curve **is** MC (firms produce where p = MC). Find MC = dTC/dq; with n identical firms, add up the n firms to get market supply.",
      "m": [
       "MC = dTC/dq  →  supply: p = MC(q)",
       "n identical firms:  q(p) from p = MC  →  Q_S(p) = n·q(p)"
      ]
     },
     {
-     "t": "Make both curves the **same form**: both p = … or both Q = …",
+     "t": "Write demand and supply in the **same form**: both p = … or both Q = …",
      "m": [
       "Q_D(p) and Q_S(p)   (or P_D(Q) and P_S(Q))",
       "write demand as p = a − b·Q and supply as p = e + f·Q",
@@ -2976,7 +2976,7 @@
      ]
     },
     {
-     "t": "Set them equal, solve.",
+     "t": "Set demand equal to supply and solve for p* (or Q* if both curves are p = …).",
      "m": [
       "Q_D(p) = Q_S(p) → p*",
       "inverse:  a − b·Q = e + f·Q  →  (b + f)·Q = a − e  →  Q* = (a − e)/(b + f) ,  p* = a − b·Q*",
@@ -2990,7 +2990,7 @@
      ]
     },
     {
-     "t": "Put the answer back into either curve.",
+     "t": "Put p* back into demand or supply to find Q* (or put Q* in to find p*).",
      "m": [
       "Q* = Q_D(p*)"
      ]
@@ -3196,19 +3196,19 @@
      ]
     },
     {
-     "t": "Multiply by P/Q at the point.",
+     "t": "Find ε by multiplying ΔQ/ΔP by P/Q at the point.",
      "m": [
       "ε = (ΔQ/ΔP) · P / Q"
      ]
     },
     {
-     "t": "Name it: |ε| > 1 elastic ⟨= quantity reacts a lot to price⟩, |ε| < 1 inelastic ⟨= quantity barely reacts to price⟩, |ε| = 1 unit elastic.",
+     "t": "Name the elasticity: |ε| > 1 elastic ⟨= quantity reacts a lot to price⟩, |ε| < 1 inelastic ⟨= quantity barely reacts to price⟩, |ε| = 1 unit elastic.",
      "m": [
       "|ε| > 1 elastic · |ε| < 1 inelastic · |ε| = 1 unit elastic"
      ]
     },
     {
-     "t": "Revenue: if |ε| < 1, raising the price **raises** revenue. If |ε| > 1, it lowers revenue.",
+     "t": "Use |ε| to say what happens to revenue: if |ε| < 1, raising the price **raises** revenue. If |ε| > 1, raising the price lowers revenue.",
      "m": [
       "|ε| < 1: p↑ → revenue p·Q ↑"
      ]
@@ -3338,20 +3338,20 @@
    "goal": "New Q, price buyers pay (p_b ⟨= price buyers pay⟩), price sellers keep (p_s ⟨= price sellers keep⟩).",
    "steps": [
     {
-     "t": "The trick: **p_b = p_s + t**. Who is taxed doesn't matter for the answer.",
+     "t": "Write the tax as **p_b = p_s + t** (the trick). Who is taxed doesn't matter for the answer.",
      "m": [
       "p_b = p_s + t",
       "tax: buyer pays more → p_b > p_s  (check: candies 26 = 18 + 8)"
      ]
     },
     {
-     "t": "Demand uses p_b, supply uses p_s. Put p_b = p_s + t into demand, set = supply.",
+     "t": "Put p_b = p_s + t into demand and set demand equal to supply. Demand uses p_b, supply uses p_s.",
      "m": [
       "demand(p_s + t) = supply(p_s)"
      ]
     },
     {
-     "t": "Solve for p_s. Then p_b = p_s + t. Then Q.",
+     "t": "Solve for p_s. Then find p_b = p_s + t. Then find Q.",
      "m": [
       "p_s → p_b = p_s + t → Q = Q_S(p_s)",
       "inverse:  (a − b·Q) − t = e + f·Q  →  Q* = (a − e − t)/(b + f) ,  p_b = a − b·Q* ,  p_s = p_b − t",
@@ -3373,7 +3373,7 @@
      ]
     },
     {
-     "t": "Tax revenue = t · Q.",
+     "t": "Find tax revenue as t · Q.",
      "m": [
       "Revenue = t·Q"
      ]
@@ -3546,14 +3546,14 @@
    "goal": "New Q, price consumers pay, price producers pocket, cost to government.",
    "steps": [
     {
-     "t": "The trick: **p_s = p_b ⟨= price buyers pay⟩ + s** (sellers get more than buyers pay).",
+     "t": "Write the subsidy as **p_s = p_b ⟨= price buyers pay⟩ + s** (the trick): sellers get more than buyers pay.",
      "m": [
       "p_s = p_b + s",
       "subsidy: seller gets more → p_s > p_b  (check: vaccines 130 = 70 + 60)"
      ]
     },
     {
-     "t": "Put it in, set demand = supply, solve.",
+     "t": "Put p_s = p_b + s in, set demand equal to supply, and solve for Q*.",
      "m": [
       "inverse curves: demand(Q) = supply(Q) − s",
       "a − b·Q = (e + f·Q) − s  →  (b + f)·Q = a − e + s  →  Q* = (a − e + s)/(b + f)",
@@ -3571,13 +3571,13 @@
      ]
     },
     {
-     "t": "Government cost = s · Q.",
+     "t": "Find the government cost as s · Q.",
      "m": [
       "Cost = s·Q"
      ]
     },
     {
-     "t": "Target Q given? The subsidy = demand price − supply price **at that Q**.",
+     "t": "If a target Q is given, find the subsidy as demand price − supply price **at that Q**.",
      "m": [
       "s = P_D(Q_target) − P_S(Q_target)"
      ],
@@ -3651,6 +3651,10 @@
      "m": "quantity (whole market)"
     },
     {
+     "s": "Q*",
+     "m": "the optimal / equilibrium quantity (a number you find)"
+    },
+    {
      "s": "a",
      "m": "where demand hits the price axis (p = a − b·Q)"
     },
@@ -3665,10 +3669,6 @@
     {
      "s": "f",
      "m": "slope of supply (p = e + f·Q)"
-    },
-    {
-     "s": "Q*",
-     "m": "the optimal / equilibrium quantity (a number you find)"
     },
     {
      "s": "P_D",
@@ -3704,7 +3704,7 @@
      ]
     },
     {
-     "t": "CS = ½ · (top − price) · Q. Do it before and after the tax.",
+     "t": "Find CS = ½ · (top − price) · Q. Do this before and after the tax.",
      "m": [
       "CS = ½·(top − p_b)·Q",
       "CS lost = CS_before − CS_after"
@@ -3717,13 +3717,13 @@
      ]
     },
     {
-     "t": "DWL = ½ · t · (Q before − Q after).",
+     "t": "Find the DWL as ½ · t · (Q before − Q after).",
      "m": [
       "DWL = ½·t·(Q_before − Q_after)"
      ]
     },
     {
-     "t": "Check: what buyers and sellers lose = tax revenue + DWL.",
+     "t": "Check that what buyers and sellers lose = tax revenue + DWL.",
      "m": [
       "ΔCS + ΔPS = Revenue + DWL"
      ]
@@ -3924,7 +3924,7 @@
    "goal": "An explanation, not a number.",
    "steps": [
     {
-     "t": "Under perfect competition: **it doesn't matter who is legally taxed**. Same prices, same Q.",
+     "t": "Say that under perfect competition **it doesn't matter who is legally taxed**. Same prices, same Q.",
      "m": []
     },
     {
@@ -3932,13 +3932,13 @@
      "m": []
     },
     {
-     "t": "Who pays more: the **more inelastic** ⟨= quantity barely reacts to price⟩ side (it can't escape).",
+     "t": "Say who pays more: the **more inelastic** ⟨= quantity barely reacts to price⟩ side (it can't escape).",
      "m": [
       "consumer share = ε_S / (ε_S + |ε_D|)"
      ]
     },
     {
-     "t": "To break the equivalence: relax an assumption ⟨= say it no longer holds, and see what changes⟩, e.g. consumers don't notice a tax hidden in the price (not full information / salience), or there are transaction costs.",
+     "t": "Relax an assumption ⟨= say it no longer holds, and see what changes⟩ to break the equivalence, e.g. consumers don't notice a tax hidden in the price (not full information / salience), or there are transaction costs.",
      "m": []
     },
     {
@@ -4024,13 +4024,13 @@
    "goal": "Social optimum ⟨= the amount that is best for society as a whole⟩ Q and the right tax.",
    "steps": [
     {
-     "t": "Social cost = private supply + MC_E. (Or: demand − MC_E if buyers cause it.)",
+     "t": "Find social cost by adding MC_E to private supply. (Or: subtract MC_E from demand if buyers cause it.)",
      "m": [
       "p = MC + MC_E"
      ]
     },
     {
-     "t": "Social optimum: demand = social cost → Q_social.",
+     "t": "Find Q_social by setting demand equal to social cost.",
      "m": [
       "P_D(Q) = P_S(Q) + MC_E → Q_social",
       "a − b·Q = e + f·Q + MC_E  →  Q_social = (a − e − MC_E)/(b + f)"
@@ -4043,13 +4043,13 @@
      ]
     },
     {
-     "t": "Optimal tax t = MC_E. It gives exactly Q_social.",
+     "t": "Set the optimal tax t = MC_E. This tax gives exactly Q_social.",
      "m": [
       "t* = MC_E"
      ]
     },
     {
-     "t": "If they compare with a monopoly: solve MR = MC ⟨= marginal cost⟩ and compare Q.",
+     "t": "If they compare with a monopoly, solve MR = MC ⟨= marginal cost⟩ and compare the monopoly Q with Q_social.",
      "m": [
       "MR(Q) = MC(Q) → Q_monopoly",
       "a − 2b·Q = MC(Q)  →  Q_monopoly  (see the monopoly page)"
@@ -4192,7 +4192,7 @@
    "goal": "Social optimum ⟨= the amount that is best for society as a whole⟩ Q, and whether a given subsidy was too high/low.",
    "steps": [
     {
-     "t": "Social demand = private demand + MB_E.",
+     "t": "Find social demand by adding MB_E to private demand.",
      "m": [
       "P_social(Q) = P_D(Q) + MB_E"
      ],
@@ -4204,20 +4204,20 @@
      ]
     },
     {
-     "t": "Set = supply → Q_social.",
+     "t": "Find Q_social by setting social demand equal to supply.",
      "m": [
       "P_social(Q) = P_S(Q) → Q_social",
       "(a + MB_E) − b·Q = e + f·Q  →  Q_social = (a + MB_E − e)/(b + f) ,  p = e + f·Q_social"
      ]
     },
     {
-     "t": "Optimal subsidy s = MB_E. Compare with the subsidy they used: bigger Q than Q_social → too high.",
+     "t": "Set the optimal subsidy s = MB_E. Compare it with the subsidy they used: if their subsidy gives a bigger Q than Q_social, it is too high.",
      "m": [
       "s* = MB_E"
      ]
     },
     {
-     "t": "Spending difference = (old s · old Q) − (MB_E · Q_social).",
+     "t": "Find the spending difference as (old s · old Q) − (MB_E · Q_social).",
      "m": [
       "difference = s_old·Q_old − MB_E·Q_social"
      ]
@@ -4329,25 +4329,25 @@
    "goal": "The socially best action, what happens without a deal, and the deal.",
    "steps": [
     {
-     "t": "Social best = the action with the **highest total** payoff (add both).",
+     "t": "Find the social best: add both people's payoffs and pick the action with the **highest total**.",
      "m": [
       "W = U_A + U_B for each action → pick the biggest"
      ]
     },
     {
-     "t": "Without a deal: the person with the right does what's best **for them**.",
+     "t": "Find the outcome without a deal: the person with the right does what's best **for them**.",
      "m": [
       "actor picks max U_actor"
      ]
     },
     {
-     "t": "Gains from trade = how much the other side gains − how much the actor loses. If positive → a deal exists.",
+     "t": "Find the gains from trade as how much the other side gains − how much the actor loses. If positive → a deal exists.",
      "m": [
       "gain = ΔU_other − ΔU_actor > 0 → a deal exists"
      ]
     },
     {
-     "t": "Deal: pay them **between** their loss and your gain. With no transaction costs you reach the social best (Coase).",
+     "t": "Set the payment for the deal **between** the actor's loss and the other side's gain. With no transaction costs you reach the social best (Coase).",
      "m": [
       "ΔU_actor ≤ payment ≤ ΔU_other"
      ]
@@ -4411,19 +4411,19 @@
    "goal": "An explanation: total amount, who gets them, why trading helps.",
    "steps": [
     {
-     "t": "Total permits = the target (e.g. the water limit ÷ water per cycle).",
+     "t": "Set the total number of permits equal to the target (e.g. the water limit ÷ water per cycle).",
      "m": []
     },
     {
-     "t": "A rule to hand them out: e.g. per person in the unit, or past use.",
+     "t": "Choose a rule to hand out the permits, e.g. per person in the unit, or by past use.",
      "m": []
     },
     {
-     "t": "A fixed handout is usually **not** cheapest: people value the last cycle differently.",
+     "t": "Explain that a fixed handout is usually **not** cheapest: people value the last cycle differently.",
      "m": []
     },
     {
-     "t": "Fix: let people **trade** permits. Those who value them most buy them → same total, lower total cost.",
+     "t": "Fix this by letting people **trade** permits. Those who value them most buy them → same total, lower total cost.",
      "m": []
     }
    ],
@@ -4455,6 +4455,10 @@
     {
      "s": "e",
      "m": "where supply hits the price axis (p = e + f·Q)"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
     }
    ]
   },
@@ -4469,15 +4473,15 @@
    "goal": "3 short points.",
    "steps": [
     {
-     "t": "Effect: negative externality ⟨= an effect on people outside the deal⟩ → market Q **too high**, price **too low** vs. the social optimum ⟨= the amount that is best for society as a whole⟩. (Positive → Q too low.)",
+     "t": "Describe the effect: negative externality ⟨= an effect on people outside the deal⟩ → market Q **too high**, price **too low** vs. the social optimum ⟨= the amount that is best for society as a whole⟩. (Positive → Q too low.)",
      "m": []
     },
     {
-     "t": "Tools: tax (Pigouvian ⟨= a tax or subsidy equal to the external effect⟩), quota ⟨= a cap on how much can be sold⟩/cap, tradable permits, regulation, information campaigns.",
+     "t": "Name the tools: tax (Pigouvian ⟨= a tax or subsidy equal to the external effect⟩), quota ⟨= a cap on how much can be sold⟩/cap, tradable permits, regulation, information campaigns.",
      "m": []
     },
     {
-     "t": "Trade-off: cutting Q removes the external damage, but also removes some consumer + producer surplus ⟨= what sellers get minus their minimum⟩. Act only while the damage avoided is bigger.",
+     "t": "Explain the trade-off: cutting Q removes the external damage, but also removes some consumer + producer surplus ⟨= what sellers get minus their minimum⟩. Act only while the damage avoided is bigger.",
      "m": []
     }
    ],
@@ -4511,25 +4515,25 @@
    "goal": "Every cell where nobody wants to switch.",
    "steps": [
     {
-     "t": "Row player: in each **column**, underline the biggest **first** number.",
+     "t": "Find the row player's best replies: in each **column**, underline the biggest **first** number.",
      "m": [
       "BR_row(column j) = the row with the biggest u_row in column j"
      ]
     },
     {
-     "t": "Column player: in each **row**, underline the biggest **second** number.",
+     "t": "Find the column player's best replies: in each **row**, underline the biggest **second** number.",
      "m": [
       "BR_col(row i) = the column with the biggest u_col in row i"
      ]
     },
     {
-     "t": "A cell with **both** numbers underlined = Nash equilibrium ⟨= nobody gains by changing their own choice⟩. Ties: underline both.",
+     "t": "Find the cells with **both** numbers underlined: each one is a Nash equilibrium ⟨= nobody gains by changing their own choice⟩. With ties, underline both numbers.",
      "m": [
       "NE: a* = BR(b*) and b* = BR(a*)"
      ]
     },
     {
-     "t": "None found? Say \"no pure NE\" and go to mixed.",
+     "t": "If you find no such cell, say \"no pure NE\" and go to mixed.",
      "m": []
     }
    ],
@@ -4611,7 +4615,7 @@
    ],
    "fig": "g-pure.png",
    "figCaption": "Blue underline = row player's best reply, orange = column player's. Both underlined = Nash equilibrium.",
-   "write": "**Find all pure-strategy Nash equilibria in the Ron/Chris game.**\n\n1. Ron (first number): if Chris plays Left, Ron's best reply ⟨= the best move given what the other does⟩ is Up (9 > 7).\n2. If Chris plays Right, Ron's best reply is Down (8 > 0).\n3. Chris (second number): if Ron plays Up, Chris's best reply is Left (9 > 7).\n4. If Ron plays Down, Chris's best reply is Right (8 > 0).\n5. Underline the best replies. Cells with both numbers underlined: (Up, Left) and (Down, Right).\n\n**Answer:** Two pure NE: (Up, Left) with payoffs (9, 9) and (Down, Right) with payoffs (8, 8). In these cells nobody wants to switch.",
+   "write": "**Find all pure-strategy Nash equilibria in the Ron/Chris game.**\n\n1. Ron (first number): if Chris plays Left, Ron's best reply is Up (9 > 7).\n2. If Chris plays Right, Ron's best reply is Down (8 > 0).\n3. Chris (second number): if Ron plays Up, Chris's best reply is Left (9 > 7).\n4. If Ron plays Down, Chris's best reply is Right (8 > 0).\n5. Underline the best replies. Cells with both numbers underlined: (Up, Left) and (Down, Right).\n\n**Answer:** Two pure NE: (Up, Left) with payoffs (9, 9) and (Down, Right) with payoffs (8, 8). In these cells nobody wants to switch.",
    "freq": {
     "recent": 12,
     "old": 0,
@@ -4640,13 +4644,13 @@
    "goal": "The actions that survive.",
    "steps": [
     {
-     "t": "A strategy is **strictly dominated** if another one is **better in every** column (or row). Remove it.",
+     "t": "Remove any **strictly dominated** strategy. A strategy is strictly dominated if another one is **better in every** column (or row).",
      "m": [
       "A strictly dominated by B: u(A, ·) < u(B, ·) in every case"
      ]
     },
     {
-     "t": "Look at the smaller matrix. Something new may now be dominated. Remove it.",
+     "t": "Look at the smaller matrix and remove any strategy that is now dominated. Something new may now be dominated.",
      "m": []
     },
     {
@@ -4775,7 +4779,7 @@
      ]
     },
     {
-     "t": "Answer: row plays Up with p, column plays Left with q.",
+     "t": "Write the answer: row plays Up with p, column plays Left with q.",
      "m": [
       "(Up: p, Down: 1 − p) ,  (Left: q, Right: 1 − q)"
      ]
@@ -4962,19 +4966,19 @@
    "goal": "Which action is best, and why it isn't an equilibrium ⟨= where nobody wants to change⟩.",
    "steps": [
     {
-     "t": "Expected payoff of each action = probability · payoff, summed.",
+     "t": "Find the expected payoff of each action: multiply each probability by its payoff and add them up.",
      "m": [
       "E[u(Up)] = q·u(Up, L) + (1 − q)·u(Up, R)"
      ]
     },
     {
-     "t": "Pick the bigger one.",
+     "t": "Pick the action with the bigger expected payoff — that is the best response ⟨= the best move given what the other does⟩.",
      "m": [
       "choose the action with the biggest E[u]"
      ]
     },
     {
-     "t": "Not an equilibrium: the other player would then switch to beat that action — so 50-50 isn't stable unless it makes the opponent indifferent ⟨= both options give the same⟩.",
+     "t": "Explain why this is not an equilibrium: the other player would then switch to beat that action — so 50-50 isn't stable unless it makes the opponent indifferent ⟨= both options give the same⟩.",
      "m": [
       "BR_other(your best action) ≠ the given mix → not an equilibrium"
      ]
@@ -5032,7 +5036,7 @@
    "next": [],
    "fig": "g-br.png",
    "figCaption": "Put the given mix (q = ½) on the axis and read off the higher line.",
-   "write": "**Camilla plays Left/Right 50-50. What should Ralf play, and is this an equilibrium?**\n\n1. Expected payoff of Up: 0.5·4 + 0.5·2 = 3.\n2. Expected payoff of Down: 0.5·2 + 0.5·3 = 2.5.\n3. 3 > 2.5, so Ralf's best response ⟨= the best move given what the other does⟩ is Up.\n4. If Ralf plays Up, Camilla's best reply is Right (4 > 1).\n5. So Camilla would leave 50-50. A 50-50 mix only works if it makes Ralf indifferent, and it does not.\n\n**Answer:** Ralf plays Up. It is not an equilibrium, because Camilla would switch to Right.",
+   "write": "**Camilla plays Left/Right 50-50. What should Ralf play, and is this an equilibrium?**\n\n1. Expected payoff of Up: 0.5·4 + 0.5·2 = 3.\n2. Expected payoff of Down: 0.5·2 + 0.5·3 = 2.5.\n3. 3 > 2.5, so Ralf's best response is Up.\n4. If Ralf plays Up, Camilla's best reply is Right (4 > 1).\n5. So Camilla would leave 50-50. A 50-50 mix only works if it makes Ralf indifferent, and it does not.\n\n**Answer:** Ralf plays Up. It is not an equilibrium, because Camilla would switch to Right.",
    "freq": {
     "recent": 4,
     "old": 0,
@@ -5090,7 +5094,7 @@
    "goal": "3–5 short sentences with one concept named.",
    "steps": [
     {
-     "t": "**Answer first** in one line (yes/no, bigger/smaller).",
+     "t": "Give the **answer first** in one line (yes/no, bigger/smaller).",
      "m": []
     },
     {
@@ -5098,19 +5102,19 @@
      "m": []
     },
     {
-     "t": "**Mechanism**: \"because … so …\".",
+     "t": "Explain the **mechanism**: \"because … so …\".",
      "m": []
     },
     {
-     "t": "**Example or number** from the question if there is one.",
+     "t": "Give an **example or number** from the question if there is one.",
      "m": []
     },
     {
-     "t": "If asked \"what assumptions ⟨= what the model takes as true⟩\": say what must be true for your story (e.g. people care about fairness).",
+     "t": "Say what must be true for your story if they ask \"what assumptions ⟨= what the model takes as true⟩\" (e.g. people care about fairness).",
      "m": []
     },
     {
-     "t": "**Positive vs normative**: say what **will** happen (positive), not what **should** happen (normative) — unless they ask for your opinion.",
+     "t": "Say what **will** happen (positive), not what **should** happen (normative) — unless they ask for your opinion.",
      "m": []
     }
    ],
@@ -5418,7 +5422,7 @@
      "m": []
     },
     {
-     "t": "One line each: argument → why it raises/lowers profit.",
+     "t": "Write one line for each argument: say why it raises or lowers profit.",
      "m": []
     }
    ],
@@ -5467,15 +5471,15 @@
      "m": []
     },
     {
-     "t": "Ask: who decides? A consumer (maximise U), a price-taking firm (p = MC ⟨= marginal cost⟩), a monopolist (MR = MC), players (best responses).",
+     "t": "Ask who decides. A consumer (maximise U), a price-taking firm (p = MC ⟨= marginal cost⟩), a monopolist (MR = MC), players (best responses).",
      "m": []
     },
     {
-     "t": "No supply curve but TC given? MC from TC **is** the supply (competition) or the cost side (monopoly).",
+     "t": "If there is no supply curve but TC is given, find MC from TC. That MC **is** the supply (competition) or the cost side (monopoly).",
      "m": []
     },
     {
-     "t": "Direct demand (Q = …) when you need inverse? Flip it.",
+     "t": "If you have direct demand (Q = …) but need inverse demand ⟨= written as p = …⟩, flip it.",
      "m": [],
      "tools": [
       {
@@ -5485,7 +5489,7 @@
      ]
     },
     {
-     "t": "Still stuck: draw the graph. Label curves and the point they ask about.",
+     "t": "If you are still stuck, draw the graph. Label the curves and the point they ask about.",
      "m": []
     },
     {
@@ -5536,13 +5540,13 @@
    "goal": "x* written with M (or p_x ⟨= price of good x⟩) still in it.",
    "steps": [
     {
-     "t": "Use the Cobb-Douglas shortcut but **keep the letter** you don't know.",
+     "t": "Use the Cobb-Douglas shortcut for x*, but **keep the letter** you don't know.",
      "m": [
       "x* = [a/(a+b)] · M / p_x"
      ]
     },
     {
-     "t": "Income rises → x* rises → normal good ⟨= you buy more when richer⟩.",
+     "t": "Check how x* reacts to income: if income rises and x* rises, x is a normal good ⟨= you buy more when richer⟩.",
      "m": [
       "∂x*/∂M > 0 → normal good"
      ],
@@ -5554,13 +5558,13 @@
      ]
     },
     {
-     "t": "Price elasticity of a Cobb-Douglas demand = **−1** (spending on x never changes).",
+     "t": "Find the price elasticity of the Cobb-Douglas demand: it is always **−1** (spending on x never changes).",
      "m": [
       "x* = [a/(a+b)]·M/p_x → ε = (∂x*/∂p_x)·p_x/x* = −1"
      ]
     },
     {
-     "t": "Build the demand curve: solve the optimum at several prices and plot the (q, p) pairs.",
+     "t": "Build the demand curve by solving the optimum at several prices and plotting the (q, p) pairs.",
      "m": [
       "(p_1, q_1*) , (p_2, q_2*) , …"
      ],
@@ -5651,19 +5655,19 @@
    "goal": "Two prices.",
    "steps": [
     {
-     "t": "Optimum needs MRS = p_x / p_y ⟨= price of good y⟩. Compute MRS at the target bundle.",
+     "t": "Compute the MRS ⟨= marginal rate of substitution — how much y you'd give for one more x⟩ at the target bundle and set it equal to p_x / p_y ⟨= price of good y⟩. The optimum needs MRS = p_x / p_y.",
      "m": [
       "MRS(x_target, y_target) = p_x / p_y"
      ]
     },
     {
-     "t": "That gives p_y in terms of p_x.",
+     "t": "Write p_y in terms of p_x from that equation.",
      "m": [
       "p_y = p_x / MRS"
      ]
     },
     {
-     "t": "Put both into the budget p_x·x + p_y·y = M and solve.",
+     "t": "Put p_y (in terms of p_x) and the target bundle into the budget p_x·x + p_y·y = M and solve for p_x and p_y.",
      "m": [
       "p_x·x + p_y·y = M → p_x, p_y",
       "p_y = p_x / MRS  →  p_x·x + (p_x / MRS)·y = M",
@@ -5757,7 +5761,7 @@
      "m": []
     },
     {
-     "t": "Price of x falls → budget line pivots out. New optimum C.",
+     "t": "Pivot the budget line out, because the price of x falls. Mark the new optimum C.",
      "m": []
     },
     {
@@ -5765,11 +5769,11 @@
      "m": []
     },
     {
-     "t": "A → B = **substitution effect** (x got relatively cheaper, always more x).",
+     "t": "Read the **substitution effect** as the move A → B (x got relatively cheaper, always more x).",
      "m": []
     },
     {
-     "t": "B → C = **income effect** (you feel richer: more x if normal, less if inferior).",
+     "t": "Read the **income effect** as the move B → C (you feel richer: more x if normal, less if inferior).",
      "m": []
     }
    ],
@@ -5876,7 +5880,7 @@
    "goal": "One demand curve, usually with a kink.",
    "steps": [
     {
-     "t": "Write each as **Q = …** (direct). You add quantities, not prices.",
+     "t": "Write each demand curve as **Q = …** (direct). You add quantities, not prices.",
      "m": [
       "p = 30 − 2q → q = 15 − p/2"
      ],
@@ -5888,31 +5892,31 @@
      ]
     },
     {
-     "t": "Each group only buys **below its top price** ⟨= price where nobody buys (Q = 0)⟩.",
+     "t": "Set each group's quantity to 0 at or above its **top price** ⟨= price where nobody buys (Q = 0)⟩. Each group only buys below its top price.",
      "m": [
       "q_i = 0 if p ≥ top_i"
      ]
     },
     {
-     "t": "Above the lower top price: only the bigger group buys. Below it: add both.",
+     "t": "Use only the bigger group's demand above the lower top price. Below it, add both demands.",
      "m": [
       "Q(p) = q_1(p) + q_2(p) for p below both tops"
      ]
     },
     {
-     "t": "So it is **not** linear — it kinks at the lower top price.",
+     "t": "Mark the kink: market demand is **not** linear — it kinks at the lower top price.",
      "m": [
       "kink at p = min(top_1, top_2)"
      ]
     },
     {
-     "t": "Many identical buyers: multiply quantities, not prices.",
+     "t": "For many identical buyers, multiply one buyer's quantity by N. Multiply quantities, not prices.",
      "m": [
       "Q = N·q_i(p)"
      ]
     },
     {
-     "t": "Market **supply** of several firms: add quantities the same way.",
+     "t": "Find market **supply** of several firms by adding their quantities the same way.",
      "m": [
       "Q_S(p) = Σ q_j(p)"
      ],
@@ -6070,7 +6074,7 @@
      ]
     },
     {
-     "t": "Consumer share = (p_b − P*) / t.",
+     "t": "Find the consumer share by dividing (p_b − P*) by t.",
      "m": [
       "consumer share = (p_b − P*) / t",
       "producer share = 1 − consumer share"
@@ -6198,7 +6202,7 @@
    "goal": "Compare revenue and CS ⟨= consumer surplus⟩ loss.",
    "steps": [
     {
-     "t": "Do the tax in each market (p_b = p_s ⟨= price sellers keep⟩ + t).",
+     "t": "Put the tax into each market (p_b = p_s ⟨= price sellers keep⟩ + t) and find the new Q.",
      "m": [
       "P_D(Q) − t = P_S(Q) in each market"
      ],
@@ -6210,13 +6214,13 @@
      ]
     },
     {
-     "t": "Revenue = t · Q_new. CS loss = CS before − CS after.",
+     "t": "Find revenue as t · Q_new. Find the CS loss as CS before − CS after.",
      "m": [
       "Rev = t·Q_new ;  CS lost = CS_before − CS_after"
      ]
     },
     {
-     "t": "Rule: **inelastic** ⟨= quantity barely reacts to price⟩ market → more revenue (Q barely falls). **Elastic** ⟨= quantity reacts a lot to price⟩ market → buyers dodge it.",
+     "t": "Pick by elasticity: the **inelastic** ⟨= quantity barely reacts to price⟩ market gives more revenue (Q barely falls). In the **elastic** ⟨= quantity reacts a lot to price⟩ market buyers dodge the tax.",
      "m": [
       "|ε| small → Q falls little → revenue big"
      ]
@@ -6269,12 +6273,12 @@
      "m": "tax per unit"
     },
     {
-     "s": "P_D",
-     "m": "demand written as price: p = …"
-    },
-    {
      "s": "Q",
      "m": "quantity (whole market)"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
     },
     {
      "s": "P_S",
@@ -6310,7 +6314,7 @@
    "goal": "New Q, shortage ⟨= people want more than is sold⟩/surplus, CS ⟨= consumer surplus⟩, PS ⟨= producer surplus⟩, DWL ⟨= deadweight loss⟩.",
    "steps": [
     {
-     "t": "Ceiling **below** P* → sellers decide: Q = supply at the ceiling. Shortage = demand − supply.",
+     "t": "For a ceiling **below** P*, find Q from supply at the ceiling (sellers decide). Find the shortage as demand − supply.",
      "m": [
       "p̄ < P* → Q = Q_S(p̄) ;  shortage = Q_D(p̄) − Q_S(p̄)",
       "inverse supply p = e + f·Q:  p̄ = e + f·Q  →  Q = (p̄ − e)/f"
@@ -6327,13 +6331,13 @@
      ]
     },
     {
-     "t": "Floor **above** P* → buyers decide: Q = demand at the floor. Surplus = supply − demand.",
+     "t": "For a floor **above** P*, find Q from demand at the floor (buyers decide). Find the surplus as supply − demand.",
      "m": [
       "p_floor > P* → Q = Q_D(p_floor) ;  surplus = Q_S − Q_D"
      ]
     },
     {
-     "t": "CS and PS: areas up to the **new** Q. DWL = triangle between new Q and old Q*.",
+     "t": "Find CS and PS as areas up to the **new** Q. Find DWL as the triangle between the new Q and the old Q*.",
      "m": [
       "DWL = ½·(P_D(Q) − P_S(Q))·(Q* − Q)"
      ],
@@ -6345,7 +6349,7 @@
      ]
     },
     {
-     "t": "A ceiling also **moves money** from sellers to buyers.",
+     "t": "Find the transfer from sellers to buyers. A ceiling also **moves money** from sellers to buyers.",
      "m": [
       "transfer = (P* − p̄)·Q_new"
      ]
@@ -6438,6 +6442,10 @@
    },
    "symbols": [
     {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
      "s": "P*",
      "m": "the optimal / equilibrium price"
     },
@@ -6512,7 +6520,7 @@
      ]
     },
     {
-     "t": "Flip back to p = … for the part where both buy.",
+     "t": "Flip the combined demand back to p = … for the part where both markets buy.",
      "m": [
       "P(Q) = inverse of Q(P)"
      ],
@@ -6524,7 +6532,7 @@
      ]
     },
     {
-     "t": "MR = MC ⟨= marginal cost⟩ → Q, then P from that combined demand.",
+     "t": "Set MR = MC ⟨= marginal cost⟩ to find Q, then find P from that combined demand.",
      "m": [
       "MR(Q) = MC → Q* → P* = P(Q*)",
       "P = A − B·Q:  A − 2B·Q = c  →  Q* = (A − c)/(2B) ,  P* = A − B·Q*"
@@ -6668,19 +6676,19 @@
    "goal": "New Q, price consumers pay, price the firm keeps.",
    "steps": [
     {
-     "t": "Tax on consumers: the firm keeps demand price − t. So shift demand **down** by t.",
+     "t": "Shift demand **down** by t for a tax on consumers. The firm keeps the demand price − t.",
      "m": [
       "p_firm = (a − bQ) − t"
      ]
     },
     {
-     "t": "New MR ⟨= marginal revenue⟩ from that: same start (a − t), double slope.",
+     "t": "Find the new MR ⟨= marginal revenue⟩ from the shifted demand: same start (a − t), double slope.",
      "m": [
       "MR = (a − t) − 2b·Q"
      ]
     },
     {
-     "t": "MR = MC ⟨= marginal cost⟩ → Q. Consumers pay the demand price at Q; the firm keeps that minus t.",
+     "t": "Set MR = MC ⟨= marginal cost⟩ to find Q. Consumers pay the demand price at Q; the firm keeps that minus t.",
      "m": [
       "MR = MC → Q* ;  p_consumer = a − b·Q* ;  p_firm = p_consumer − t"
      ]
@@ -6769,7 +6777,7 @@
    "goal": "L = (P − MC ⟨= marginal cost⟩)/P, and what it says.",
    "steps": [
     {
-     "t": "Solve the monopoly (MR = MC) → P, MC at that Q.",
+     "t": "Solve the monopoly (MR = MC) to find Q, P and MC at that Q.",
      "m": [
       "MR(Q) = MC(Q) → Q*, P*, MC(Q*)",
       "linear demand, MC = c + d·Q:  Q* = (a − c)/(2b + d) ,  P* = a − b·Q*"
@@ -6786,13 +6794,13 @@
      ]
     },
     {
-     "t": "Lerner = (P − MC) / P. It also equals 1 / |ε| at that point.",
+     "t": "Find the Lerner index ⟨= markup as a share of price⟩ as (P − MC) / P. It also equals 1 / |ε| at that point.",
      "m": [
       "L = (P − MC)/P = 1/|ε|"
      ]
     },
     {
-     "t": "Big L (close to 1) = a lot of market power. Elastic ⟨= quantity reacts a lot to price⟩ demand → small L.",
+     "t": "Interpret L: big L (close to 1) = a lot of market power. Elastic ⟨= quantity reacts a lot to price⟩ demand → small L.",
      "m": [
       "L → 1: lots of power · L → 0: like competition"
      ]
@@ -6825,7 +6833,7 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Find the Lerner index ⟨= markup as a share of price⟩ and say what it means for market power.**\n\n1. Use the monopoly solution (MR = MC): q = 3, p = 23.\n2. MC at q = 3: MC = 6·3 + 2 = 20.\n3. Lerner index: L = (p − MC)/p = (23 − 20)/23 ≈ 0.13.\n4. Check with elasticity: ε = (dq/dp)·p/q = −1·23/3 ≈ −7.7, and 1/7.7 ≈ 0.13 ✓.\n\n**Answer:** L ≈ 0.13, a markup of about 13%. The firm has little market power, because demand is very elastic.",
+   "write": "**Find the Lerner index and say what it means for market power.**\n\n1. Use the monopoly solution (MR = MC): q = 3, p = 23.\n2. MC at q = 3: MC = 6·3 + 2 = 20.\n3. Lerner index: L = (p − MC)/p = (23 − 20)/23 ≈ 0.13.\n4. Check with elasticity: ε = (dq/dp)·p/q = −1·23/3 ≈ −7.7, and 1/7.7 ≈ 0.13 ✓.\n\n**Answer:** L ≈ 0.13, a markup of about 13%. The firm has little market power, because demand is very elastic.",
    "freq": {
     "recent": 1,
     "old": 0,
@@ -6908,7 +6916,7 @@
      ]
     },
     {
-     "t": "MC = derivative of TC.",
+     "t": "Find MC by taking the derivative of TC.",
      "m": [
       "MC = dTC/dq"
      ],
@@ -6920,13 +6928,13 @@
      ]
     },
     {
-     "t": "Min AVC: derivative of AVC = 0.",
+     "t": "Find min AVC by setting the derivative of AVC to 0.",
      "m": [
       "dAVC/dq = 0 → q_min → min AVC"
      ]
     },
     {
-     "t": "Supply: P = MC for prices **above** min AVC. Below it: Q = 0.",
+     "t": "Write supply as P = MC for prices **above** min AVC. Below min AVC, set Q = 0.",
      "m": [
       "p = MC(q) for p ≥ min AVC ;  q = 0 below"
      ],
@@ -6938,7 +6946,7 @@
      ]
     },
     {
-     "t": "Market supply of n firms: write q = … and multiply by n.",
+     "t": "Find market supply of n firms by writing q = … and multiplying by n.",
      "m": [
       "Q_S(p) = n·q(p)"
      ]
@@ -7044,7 +7052,7 @@
    "goal": "Depends on the question — pick the line below.",
    "steps": [
     {
-     "t": "**MP**: derivative of Q w.r.t. L (MP_L ⟨= marginal product of labour — extra output from one more worker⟩) or K (MP_K ⟨= marginal product of capital⟩).",
+     "t": "Find the **MP** by taking the derivative of Q w.r.t. L (MP_L ⟨= marginal product of labour — extra output from one more worker⟩) or K (MP_K ⟨= marginal product of capital⟩).",
      "m": [
       "MP_L = ∂Q/∂L ,  MP_K = ∂Q/∂K"
      ],
@@ -7056,43 +7064,43 @@
      ]
     },
     {
-     "t": "**MRTS** = MP_L / MP_K. For Cobb-Douglas: (b·K)/(a·L).",
+     "t": "Find the **MRTS** ⟨= how much K can replace one L⟩ by dividing MP_L by MP_K. For Cobb-Douglas: (b·K)/(a·L).",
      "m": [
       "MRTS = MP_L / MP_K"
      ]
     },
     {
-     "t": "**Cheapest inputs** for a given Q: MRTS = w / r → K in terms of L → put into Q.",
+     "t": "Find the **cheapest inputs** for a given Q: set MRTS = w / r, write K in terms of L, and put it into Q.",
      "m": [
       "MP_L / MP_K = w / r → K(L) → Q(K(L), L) = Q̄"
      ]
     },
     {
-     "t": "**Returns to scale**: add the powers. > 1 increasing, = 1 constant, < 1 decreasing.",
+     "t": "Find **returns to scale** by adding the powers. > 1 increasing, = 1 constant, < 1 decreasing.",
      "m": [
       "a + b > 1 increasing · = 1 constant · < 1 decreasing"
      ]
     },
     {
-     "t": "**Supply with K fixed**: write L from Q, VC = w·L, MC = VC′, then P = MC.",
+     "t": "Find **supply with K fixed**: write L from Q, find VC = w·L and MC = VC′, then set P = MC.",
      "m": [
       "L(Q) → VC = w·L(Q) → MC = dVC/dQ → p = MC"
      ]
     },
     {
-     "t": "Total cheapest cost.",
+     "t": "Find the total cheapest cost by putting L* and K* into the cost w·L + r·K.",
      "m": [
       "C = w·L* + r·K*"
      ]
     },
     {
-     "t": "Not Cobb-Douglas? Doubling test.",
+     "t": "If it is not Cobb-Douglas, use the doubling test: compare f(2L, 2K) with 2·f(L, K).",
      "m": [
       "f(2L, 2K) vs 2·f(L, K)"
      ]
     },
     {
-     "t": "Isocost ⟨= input mixes that cost the same⟩ line.",
+     "t": "Draw the isocost ⟨= input mixes that cost the same⟩ line: end points C/r and C/w, slope −w/r.",
      "m": [
       "K = C/r − (w/r)·L   (end points C/r and C/w, slope −w/r)"
      ]
@@ -7320,7 +7328,7 @@
      ]
     },
     {
-     "t": "A threat is **not credible** if carrying it out would hurt the player making it.",
+     "t": "Check each threat: it is **not credible** if carrying it out would hurt the player making it.",
      "m": []
     }
    ],
@@ -7391,25 +7399,25 @@
    "goal": "q for each firm, total Q, P.",
    "steps": [
     {
-     "t": "Firm 1's MR ⟨= marginal revenue⟩ treats q₂ as fixed: P = a − b(q₁ + q₂) → MR₁ = a − 2b·q₁ − b·q₂.",
+     "t": "Find firm 1's MR ⟨= marginal revenue⟩, treating q₂ as fixed: P = a − b(q₁ + q₂) → MR₁ = a − 2b·q₁ − b·q₂.",
      "m": [
       "P = a − b(q_1 + q_2) → MR_1 = a − 2b·q_1 − b·q_2"
      ]
     },
     {
-     "t": "MR₁ = MC ⟨= marginal cost⟩ → q₁ in terms of q₂ (best response ⟨= the best move given what the other does⟩).",
+     "t": "Set MR₁ = MC ⟨= marginal cost⟩ and solve for q₁ in terms of q₂ (the best response ⟨= the best move given what the other does⟩).",
      "m": [
       "MR_1 = c → q_1 = (a − c − b·q_2) / (2b)"
      ]
     },
     {
-     "t": "Same firms → q₁ = q₂. Shortcut: q = (a − c) / (3b) each.",
+     "t": "Set q₁ = q₂ because the firms are the same. Shortcut: q = (a − c) / (3b) each.",
      "m": [
       "q_1 = q_2 = (a − c) / (3b)"
      ]
     },
     {
-     "t": "**Full method** (if they ask for best-response / reaction functions): write firm 1's profit, take the derivative w.r.t. q_1, solve for q_1(q_2); do the same for firm 2; solve the two together.",
+     "t": "For the **full method** (if they ask for best-response / reaction functions), write firm 1's profit, take the derivative w.r.t. q_1, and solve for q_1(q_2). Do the same for firm 2, then solve the two together.",
      "m": [
       "π_1 = (a − b(q_1 + q_2))·q_1 − c·q_1 → ∂π_1/∂q_1 = 0 → q_1(q_2)"
      ],
@@ -7513,19 +7521,19 @@
    "goal": "Leader q, follower q, price, profits.",
    "steps": [
     {
-     "t": "Follower's best response (as in Cournot): q₂ = (a − c − b·q₁)/(2b).",
+     "t": "Find the follower's best response (as in Cournot): q₂ = (a − c − b·q₁)/(2b).",
      "m": [
       "q_2 = (a − c − b·q_1) / (2b)"
      ]
     },
     {
-     "t": "Put it into the leader's demand, then leader does MR = MC ⟨= marginal cost⟩. Shortcut (same costs): q₁ = (a − c)/(2b), q₂ = half of that.",
+     "t": "Put the follower's best response into the leader's demand, then set the leader's MR = MC ⟨= marginal cost⟩. Shortcut (same costs): q₁ = (a − c)/(2b), q₂ = half of that.",
      "m": [
       "q_1 = (a − c) / (2b) ,  q_2 = q_1 / 2"
      ]
     },
     {
-     "t": "Price from demand. Profit = (P − MC)·q − FC ⟨= fixed cost⟩.",
+     "t": "Find the price from demand. Find each profit as (P − MC)·q − FC ⟨= fixed cost⟩.",
      "m": [
       "P = a − b(q_1 + q_2) ;  π_i = (P − c)·q_i − FC"
      ]
@@ -7693,7 +7701,7 @@
      ]
     },
     {
-     "t": "Formal: U″ < 0 averse, = 0 neutral, > 0 loving.",
+     "t": "For the formal test, find U″: U″ < 0 averse, = 0 neutral, > 0 loving.",
      "m": [
       "U = Y^{r}: U″ = r(r − 1)·Y^{r−2} → r < 1 averse, r = 1 neutral, r > 1 loving"
      ]
@@ -7734,13 +7742,13 @@
    "goal": "Three numbers and a comparison.",
    "steps": [
     {
-     "t": "EV = Σ probability · money.",
+     "t": "Find EV by adding up probability · money.",
      "m": [
       "EV = Σ p_i·Y_i"
      ]
     },
     {
-     "t": "EU = Σ probability · U(money). Apply U **before** averaging.",
+     "t": "Find EU ⟨= expected utility⟩ by adding up probability · U(money). Apply U **before** averaging.",
      "m": [
       "EU = Σ p_i·U(Y_i)"
      ],
@@ -7752,13 +7760,13 @@
      ]
     },
     {
-     "t": "U(EV) = U of the average.",
+     "t": "Find U(EV) by putting the average (EV) into U.",
      "m": [
       "U(EV)"
      ]
     },
     {
-     "t": "EU < U(EV) → averse. EU = U(EV) → neutral. EU > U(EV) → loving.",
+     "t": "Compare EU with U(EV): EU < U(EV) → averse. EU = U(EV) → neutral. EU > U(EV) → loving.",
      "m": [
       "EU < U(EV) averse · EU = U(EV) neutral · EU > U(EV) loving"
      ]
@@ -7832,7 +7840,7 @@
    "goal": "CE ⟨= certainty equivalent⟩ and RP ⟨= risk premium⟩.",
    "steps": [
     {
-     "t": "Compute EU ⟨= expected utility⟩.",
+     "t": "Compute EU ⟨= expected utility⟩ by adding up probability · U(money).",
      "m": [
       "EU = Σ p_i·U(Y_i)"
      ],
@@ -7844,7 +7852,7 @@
      ]
     },
     {
-     "t": "CE: solve U(CE) = EU.",
+     "t": "Find the CE by solving U(CE) = EU.",
      "m": [
       "√: CE = EU²   ·   Y²: CE = √EU"
      ],
@@ -7856,7 +7864,7 @@
      ]
     },
     {
-     "t": "Risk premium = EV ⟨= expected value⟩ − CE (negative for a risk lover).",
+     "t": "Find the risk premium as EV ⟨= expected value⟩ − CE (negative for a risk lover).",
      "m": [
       "RP = EV − CE"
      ]
@@ -7967,7 +7975,7 @@
    "goal": "The biggest sure payment that still beats taking the risk.",
    "steps": [
     {
-     "t": "EU ⟨= expected utility⟩ without protection = Σ p · U(wealth in each case).",
+     "t": "Find EU ⟨= expected utility⟩ without protection by adding up p · U(wealth in each case).",
      "m": [
       "EU = Σ p_i·U(W_i)"
      ],
@@ -7979,13 +7987,13 @@
      ]
     },
     {
-     "t": "With protection you're certain: U(W − X).",
+     "t": "Write your utility ⟨= how happy a choice makes you⟩ with protection as U(W − X). With protection you're certain.",
      "m": [
       "U(W − X)"
      ]
     },
     {
-     "t": "Max WTP: U(W − X) = EU → solve X.",
+     "t": "Find the max WTP ⟨= willingness to pay⟩ by setting U(W − X) = EU and solving for X.",
      "m": [
       "U(W − X) = EU → X_max",
       "U = √W:  √(W − X) = EU  →  W − X = EU²  →  X_max = W − EU²"
@@ -8093,19 +8101,19 @@
    "goal": "Does total utility ⟨= how happy a choice makes you⟩ rise?",
    "steps": [
     {
-     "t": "MU ⟨= marginal utility⟩ of money is higher for the poorer person (concave U).",
+     "t": "Compare the MU ⟨= marginal utility⟩ of money: it is higher for the poorer person (concave U).",
      "m": [
       "MU(Y) = U′(Y) is bigger when Y is small"
      ]
     },
     {
-     "t": "Moving 1 kr poor ← rich: the poor gain more than the rich lose → total rises.",
+     "t": "Move 1 kr from the rich person to the poor person: the poor gain more than the rich lose → total rises.",
      "m": [
       "gain ≈ MU_poor − MU_rich > 0"
      ]
     },
     {
-     "t": "Check with numbers: total U before vs after.",
+     "t": "Check with numbers: compare total U before and after.",
      "m": [
       "U(Y_A + 1) + U(Y_B − 1)  vs  U(Y_A) + U(Y_B)"
      ],
@@ -8857,7 +8865,7 @@
    "goal": "Three numbers: total effect = substitution effect + income effect.",
    "steps": [
     {
-     "t": "Old optimum: solve with the old prices.",
+     "t": "Find the old optimum by solving with the old prices.",
      "m": [
       "x_old, y_old, U_old = U(x_old, y_old)",
       "Cobb-Douglas: x_old = [a/(a+b)]·M / p_x ,  y_old = [b/(a+b)]·M / p_y"
@@ -8874,13 +8882,13 @@
      ]
     },
     {
-     "t": "New optimum: solve with the new prices.",
+     "t": "Find the new optimum by solving with the new prices.",
      "m": [
       "x_new = [a/(a+b)]·M / p_x'"
      ]
     },
     {
-     "t": "**Compensated ⟨= given just enough money to stay as happy as before⟩ point**: new prices, but keep the **old utility** ⟨= how happy a choice makes you⟩. Set MRS = new price ratio and U(x, y) = U_old.",
+     "t": "Find the **compensated ⟨= given just enough money to stay as happy as before⟩ point**: use the new prices, but keep the **old utility** ⟨= how happy a choice makes you⟩. Set MRS = new price ratio and U(x, y) = U_old.",
      "m": [
       "MRS(x, y) = p_x' / p_y",
       "U(x, y) = U_old  → x_comp",
@@ -8888,7 +8896,7 @@
      ]
     },
     {
-     "t": "Split it.",
+     "t": "Split the total change in x into the substitution effect and the income effect.",
      "m": [
       "substitution effect = x_comp − x_old",
       "income effect = x_new − x_comp",
@@ -9106,13 +9114,13 @@
      ]
     },
     {
-     "t": "Budget: everything you could earn plus other income V.",
+     "t": "Write the budget: spending on consumption and leisure equals everything you could earn plus other income V.",
      "m": [
       "C + w·N = w·T + V"
      ]
     },
     {
-     "t": "Solve like any bundle. Cobb-Douglas ⟨= U = x^a·y^b type utility⟩ shortcut works with **full income** w·T + V.",
+     "t": "Solve it like any bundle. The Cobb-Douglas ⟨= U = x^a·y^b type utility⟩ shortcut works with **full income** w·T + V.",
      "m": [
       "N* = [b/(a+b)]·(w·T + V) / w ,  H* = T − N*"
      ],
@@ -9124,13 +9132,13 @@
      ]
     },
     {
-     "t": "Wage ↑: substitution effect → **less** leisure (work more). Income effect → **more** leisure (work less). Net = which is bigger.",
+     "t": "Split a wage rise into two effects. Substitution effect → **less** leisure (work more). Income effect → **more** leisure (work less). Net = which is bigger.",
      "m": [
       "w↑ → substitution: N↓ (H↑)   ·   income: N↑ (H↓)"
      ]
     },
     {
-     "t": "Income tax: the take-home wage falls to w·(1 − t). Use that as the wage.",
+     "t": "Use the take-home wage w·(1 − t) as the wage when there is an income tax.",
      "m": [
       "w_net = w·(1 − t)"
      ]
@@ -9228,7 +9236,7 @@
    "goal": "The demand functions, with every step shown.",
    "steps": [
     {
-     "t": "**Substitution method**: solve the budget for y, put it into U, take the derivative w.r.t. x, set it to 0.",
+     "t": "For the **substitution method**, solve the budget for y, put it into U, take the derivative w.r.t. x and set it to 0.",
      "m": [
       "y = (M − p_x·x) / p_y",
       "dU/dx = 0 → x*"
@@ -9245,7 +9253,7 @@
      ]
     },
     {
-     "t": "**Lagrangian**: add the budget to U with a λ ⟨= extra utility from one more krone of budget⟩.",
+     "t": "Write the **Lagrangian** by adding the budget to U with a λ ⟨= extra utility from one more krone of budget⟩.",
      "m": [
       "𝓛 = U(x, y) + λ·(M − p_x·x − p_y·y)"
      ],
@@ -9257,7 +9265,7 @@
      ]
     },
     {
-     "t": "Three conditions: derivative w.r.t. x, y and λ all = 0.",
+     "t": "Set the three derivatives (w.r.t. x, y and λ) all = 0.",
      "m": [
       "∂𝓛/∂x = MU_x − λ·p_x = 0",
       "∂𝓛/∂y = MU_y − λ·p_y = 0",
@@ -9265,7 +9273,7 @@
      ]
     },
     {
-     "t": "Divide the first two → MRS = p_x ⟨= price of good x⟩/p_y ⟨= price of good y⟩. Put into the budget → x*, y*.",
+     "t": "Divide the first two conditions to get MRS = p_x ⟨= price of good x⟩/p_y ⟨= price of good y⟩. Put that into the budget to find x*, y*.",
      "m": [
       "MU_x / MU_y = p_x / p_y"
      ],
@@ -9277,7 +9285,7 @@
      ]
     },
     {
-     "t": "λ = MU_x ⟨= marginal utility of x — extra happiness from one more x⟩ / p_x = **marginal utility ⟨= extra happiness from one more unit⟩ of one more euro** of income.",
+     "t": "Read λ = MU_x ⟨= marginal utility of x — extra happiness from one more x⟩ / p_x as the **marginal utility ⟨= extra happiness from one more unit⟩ of one more euro** of income.",
      "m": [
       "λ = MU_x / p_x"
      ]
@@ -9418,13 +9426,13 @@
    "goal": "The cheapest bundle that reaches Ū, and its cost E.",
    "steps": [
     {
-     "t": "Same tangency as always.",
+     "t": "Set the MRS ⟨= marginal rate of substitution — how much y you'd give for one more x⟩ equal to the price ratio and solve for y in terms of x (same tangency as always).",
      "m": [
       "MRS = p_x / p_y → y in terms of x"
      ]
     },
     {
-     "t": "But now the constraint is the **utility level**, not the budget.",
+     "t": "Put y in terms of x into the **utility level** U(x, y) = Ū and solve for x and y. The constraint is now the utility level, not the budget.",
      "m": [
       "U(x, y) = Ū → x, y"
      ],
@@ -9436,13 +9444,13 @@
      ]
     },
     {
-     "t": "Cost of that bundle.",
+     "t": "Find the cost of that bundle: E = p_x·x + p_y·y.",
      "m": [
       "E = p_x·x + p_y·y"
      ]
     },
     {
-     "t": "**Lagrangian ⟨= a way to maximise with a constraint⟩ version** (if asked): minimise spending with the utility level as the constraint.",
+     "t": "For the **Lagrangian ⟨= a way to maximise with a constraint⟩ version** (if asked), minimise spending with the utility level as the constraint.",
      "m": [
       "𝓛 = p_x·x + p_y·y + λ·(Ū − U(x, y))",
       "∂𝓛/∂x = 0 , ∂𝓛/∂y = 0 , ∂𝓛/∂λ = 0 → same tangency y(x), then U = Ū"
@@ -9560,13 +9568,13 @@
    "goal": "Which curve shifts, which way, and the new P and Q.",
    "steps": [
     {
-     "t": "Ask: does it change **buyers'** plans (demand) or **sellers'** costs (supply)?",
+     "t": "Ask whether the shock changes **buyers'** plans (demand) or **sellers'** costs (supply).",
      "m": [
       "demand shifters: Y, p_other, tastes   ·   supply shifters: input costs, technology, weather"
      ]
     },
     {
-     "t": "Which way at a given price? Put the new value into the curve.",
+     "t": "Find which way the curve moves: put the new value into the curve at a given price.",
      "m": [
       "Q_D(p; Y_new) or Q_S(p; cost_new)"
      ],
@@ -9578,7 +9586,7 @@
      ]
     },
     {
-     "t": "Solve the new equilibrium ⟨= where nobody wants to change⟩.",
+     "t": "Solve the new equilibrium ⟨= where nobody wants to change⟩ by setting demand equal to supply, using the shifted curve.",
      "m": [
       "Q_D(p) = Q_S(p) → p_new, Q_new",
       "same algebra as equilibrium:  c' − d·p = g + h·p  →  p_new = (c' − g)/(d + h)"
@@ -9591,11 +9599,11 @@
      ]
     },
     {
-     "t": "Two shifts at once: one of P or Q is certain, the other **depends on which shift is bigger**.",
+     "t": "If both curves shift at once, read off which of P or Q is certain. The other **depends on which shift is bigger**.",
      "m": []
     },
     {
-     "t": "General demand: every factor except the own price sits in the intercept. Own price → move along; anything else → shift.",
+     "t": "Write general demand with every factor except the own price in the intercept. A change in the own price → move along the curve; a change in anything else → shift the curve.",
      "m": [
       "Q_D = a − b·p + α·Y − β·p_c + γ·p_s − δ·τ"
      ]
@@ -9694,7 +9702,7 @@
    "goal": "The number and what its sign means.",
    "steps": [
     {
-     "t": "From % changes: just divide.",
+     "t": "From % changes, find the elasticity by dividing the % change in Q by the % change in p_B (or in I).",
      "m": [
       "ε_cross = %ΔQ_A / %Δp_B",
       "ε_I = %ΔQ / %ΔI"
@@ -9707,14 +9715,14 @@
      ]
     },
     {
-     "t": "From a demand function: number in front of the letter × (that letter / Q).",
+     "t": "From a demand function, find the elasticity by multiplying the number in front of the letter (p_B or I) by (that letter / Q).",
      "m": [
       "ε_cross = (ΔQ_A/Δp_B)·p_B / Q_A",
       "ε_I = (ΔQ/ΔI)·I / Q"
      ]
     },
     {
-     "t": "Read the sign.",
+     "t": "Read the sign of ε_cross and ε_I ⟨= income elasticity — % change in quantity when income rises 1%⟩ to classify the goods.",
      "m": [
       "ε_cross > 0 substitutes · < 0 complements · ≈ 0 unrelated",
       "ε_I > 0 normal (> 1 luxury) · < 0 inferior"
@@ -9772,12 +9780,12 @@
    },
    "symbols": [
     {
-     "s": "ε_I",
-     "m": "income elasticity"
-    },
-    {
      "s": "Q",
      "m": "quantity (whole market)"
+    },
+    {
+     "s": "ε_I",
+     "m": "income elasticity"
     },
     {
      "s": "a",
@@ -9798,19 +9806,19 @@
    "goal": "Whether revenue rises with price, and the revenue-maximising point.",
    "steps": [
     {
-     "t": "Compute ε ⟨= elasticity⟩ at the current point.",
+     "t": "Compute the price elasticity ⟨= % change in quantity when price changes 1%⟩ ε ⟨= elasticity⟩ at the current point (P, Q).",
      "m": [
       "ε = (ΔQ/ΔP)·P/Q"
      ]
     },
     {
-     "t": "|ε| < 1 (inelastic ⟨= quantity barely reacts to price⟩) → raising the price **raises** revenue. |ε| > 1 → it **lowers** revenue.",
+     "t": "Compare |ε| with 1. If |ε| < 1 (inelastic ⟨= quantity barely reacts to price⟩), raising the price **raises** revenue. If |ε| > 1, it **lowers** revenue.",
      "m": [
       "|ε| < 1: p↑ → R = p·Q ↑   ·   |ε| > 1: p↑ → R ↓"
      ]
     },
     {
-     "t": "Revenue is highest where MR = 0, which is where |ε| = 1 — the **middle** of a straight demand line.",
+     "t": "Find the highest revenue by setting MR = 0. This is where |ε| = 1 — the **middle** of a straight demand line.",
      "m": [
       "p = a − bQ → MR = a − 2bQ = 0 → Q = a/(2b), p = a/2"
      ]
@@ -9886,13 +9894,13 @@
    "goal": "The two prices, the quota rent ⟨= extra money for whoever holds the quota⟩, CS ⟨= consumer surplus⟩ and the DWL ⟨= deadweight loss⟩.",
    "steps": [
     {
-     "t": "Quantity is fixed at the quota.",
+     "t": "Fix the quantity at the quota Q̄.",
      "m": [
       "Q = Q̄"
      ]
     },
     {
-     "t": "Buyers pay what demand says at Q̄; sellers' cost is what supply says.",
+     "t": "Find what buyers pay (p_b ⟨= price buyers pay⟩) by putting Q̄ into demand, and the sellers' cost (p_s ⟨= price sellers keep⟩) by putting Q̄ into supply.",
      "m": [
       "p_b = P_D(Q̄) ,  p_s = P_S(Q̄)"
      ],
@@ -9904,13 +9912,13 @@
      ]
     },
     {
-     "t": "The gap is the **quota rent** — it goes to whoever holds the licences.",
+     "t": "Find the **quota rent** by multiplying the gap (p_b − p_s) by Q̄. It goes to whoever holds the licences.",
      "m": [
       "rent = (p_b − p_s)·Q̄"
      ]
     },
     {
-     "t": "DWL = triangle between Q̄ and Q*.",
+     "t": "Find the DWL as the triangle between Q̄ and Q*.",
      "m": [
       "DWL = ½·(p_b − p_s)·(Q* − Q̄)"
      ],
@@ -9973,12 +9981,12 @@
      "m": "the price buyers pay"
     },
     {
-     "s": "P_D",
-     "m": "demand written as price: p = …"
-    },
-    {
      "s": "p_s",
      "m": "the price sellers keep"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
     },
     {
      "s": "P_S",
@@ -10015,13 +10023,13 @@
    "goal": "MP_L ⟨= marginal product of labour — extra output from one more worker⟩ and whether it falls as L rises.",
    "steps": [
     {
-     "t": "Put the fixed K into Q.",
+     "t": "Put the fixed K̄ into the production function Q.",
      "m": [
       "Q = f(K̄, L)"
      ]
     },
     {
-     "t": "MP_L = derivative w.r.t. L.",
+     "t": "Find MP_L by taking the derivative of Q with respect to L.",
      "m": [
       "MP_L = ∂Q/∂L"
      ],
@@ -10039,7 +10047,7 @@
      ]
     },
     {
-     "t": "Average product, if asked.",
+     "t": "Find the average product, if asked, by dividing Q by L.",
      "m": [
       "AP_L = Q / L"
      ]
@@ -10082,10 +10090,6 @@
    },
    "symbols": [
     {
-     "s": "K",
-     "m": "capital (machines)"
-    },
-    {
      "s": "Q",
      "m": "quantity (whole market)"
     },
@@ -10096,14 +10100,6 @@
     {
      "s": "MP_L",
      "m": "marginal product of labour (extra output from one more worker)"
-    },
-    {
-     "s": "w",
-     "m": "the wage (price of labour)"
-    },
-    {
-     "s": "r",
-     "m": "the rental price of capital"
     }
    ]
   },
@@ -10121,31 +10117,31 @@
    "goal": "The long-run supply curve as an equation (usually p = min AC ⟨= average cost⟩, a flat line) and the number of firms.",
    "steps": [
     {
-     "t": "**Find min AC** of one firm: set dAC/dq = 0 (or MC = AC).",
+     "t": "**Find min AC** of one firm by setting dAC/dq = 0 (or MC = AC).",
      "m": [
       "AC = TC/q ,  dAC/dq = 0 → q* ,  min AC = AC(q*)"
      ]
     },
     {
-     "t": "**Long run, identical firms, free entry**: firms enter or leave until p = min AC. At any higher price new firms enter; at a lower price firms leave. So the long-run supply curve is **flat** at that price — for **any** Q.",
+     "t": "Draw the long-run supply curve as a **flat** line at p = min AC (**long run, identical firms, free entry** ⟨= firms can join the market freely⟩). Firms enter or leave until p = min AC: at any higher price new firms enter; at a lower price firms leave. So the curve is flat at that price — for **any** Q.",
      "m": [
       "long-run supply:  p = min AC   (a horizontal line)"
      ]
     },
     {
-     "t": "**Quantity and number of firms** come from demand: put p = min AC into demand, then divide by one firm's q*.",
+     "t": "Find the **quantity and number of firms** by putting p = min AC into demand, then dividing that Q by one firm's q*.",
      "m": [
       "Q = Q_D(min AC) ,  n = Q / q*"
      ]
     },
     {
-     "t": "**Compare with the short run**: short-run market supply adds the firms' MC curves (n fixed), so it slopes up.",
+     "t": "**Compare with the short run**. Short-run market supply adds the firms' MC curves (n fixed), so it slopes up.",
      "m": [
       "short run:  Q_S(p) = n·q(p)  with q(p) from p = MC(q)"
      ]
     },
     {
-     "t": "**When it is NOT flat**: firms differ, entry is limited, or input prices rise as the industry grows (increasing-cost) → slopes **up**; input prices fall (decreasing-cost) → slopes **down**."
+     "t": "Check **when it is NOT flat**. If firms differ, entry is limited, or input prices rise as the industry grows (increasing-cost) → it slopes **up**. If input prices fall (decreasing-cost) → it slopes **down**."
     },
     {
      "t": "**Why one firm is a price taker**: its own demand is far more elastic ⟨= quantity reacts a lot to price⟩ than the market's.",
@@ -10292,7 +10288,7 @@
    "goal": "The real cost of a choice, or the best amount.",
    "steps": [
     {
-     "t": "Opportunity cost = what you give up by choosing it — **including time** (hours × wage).",
+     "t": "Find the opportunity cost by adding up what you give up by choosing it — **including time** (hours × wage).",
      "m": [
       "OC = money cost + hours × wage"
      ]
@@ -10304,7 +10300,7 @@
      ]
     },
     {
-     "t": "How much? Keep going while the next unit's benefit beats its cost.",
+     "t": "Find how much to do by continuing while the next unit's benefit (MB) beats its cost (MC ⟨= marginal cost⟩).",
      "m": [
       "MB = MC → optimum"
      ]
@@ -10383,7 +10379,7 @@
    "goal": "Q, CS ⟨= consumer surplus⟩, PS ⟨= producer surplus⟩, DWL ⟨= deadweight loss⟩.",
    "steps": [
     {
-     "t": "Every unit is sold at its WTP ⟨= willingness to pay⟩, so the firm keeps selling until demand = MC ⟨= marginal cost⟩.",
+     "t": "Find Q_PD by setting demand equal to MC ⟨= marginal cost⟩. Every unit is sold at its WTP ⟨= willingness to pay⟩, so the firm keeps selling until demand = MC.",
      "m": [
       "P_D(Q) = MC → Q_PD (= competitive Q)"
      ],
@@ -10395,7 +10391,7 @@
      ]
     },
     {
-     "t": "CS = 0. All surplus is the firm's.",
+     "t": "Find PS as the whole surplus. CS = 0, so all surplus is the firm's.",
      "m": [
       "PS = ½·(top − MC)·Q_PD   (flat MC)"
      ],
@@ -10407,13 +10403,13 @@
      ]
     },
     {
-     "t": "DWL = 0 — efficient, but consumers get nothing.",
+     "t": "Note that DWL = 0 — efficient, but consumers get nothing.",
      "m": [
       "CS = 0 ,  DWL = 0"
      ]
     },
     {
-     "t": "With perfect discrimination the **demand curve becomes the MR ⟨= marginal revenue⟩ curve**.",
+     "t": "Treat the **demand curve as the MR ⟨= marginal revenue⟩ curve**. With perfect discrimination the two become the same.",
      "m": [
       "MR(Q) = P_D(Q)"
      ]
@@ -10487,12 +10483,12 @@
      "m": "quantity (whole market)"
     },
     {
-     "s": "CS",
-     "m": "consumer surplus"
-    },
-    {
      "s": "PS",
      "m": "producer surplus"
+    },
+    {
+     "s": "CS",
+     "m": "consumer surplus"
     },
     {
      "s": "DWL",
@@ -10529,7 +10525,7 @@
      ]
     },
     {
-     "t": "Fee = each buyer's whole CS ⟨= consumer surplus⟩ at that price.",
+     "t": "Set the fee equal to each buyer's whole CS ⟨= consumer surplus⟩ at that price.",
      "m": [
       "fee = ½·(top − MC)·q"
      ],
@@ -10541,7 +10537,7 @@
      ]
     },
     {
-     "t": "Profit = number of buyers × fee (unit sales only cover MC).",
+     "t": "Find profit by multiplying the number of buyers by the fee (unit sales only cover MC).",
      "m": [
       "π = n·fee"
      ]
@@ -10625,19 +10621,19 @@
    "goal": "Revenue sold separately vs as a bundle.",
    "steps": [
     {
-     "t": "Separately: for each product try each buyer's WTP ⟨= willingness to pay⟩ as the price; keep the best.",
+     "t": "Find the revenue from selling separately: for each product, try each buyer's WTP ⟨= willingness to pay⟩ as the price and keep the best.",
      "m": [
       "R_sep = best price × buyers who pay it, per product"
      ]
     },
     {
-     "t": "Bundle: price = the **lowest** total WTP (so everyone buys).",
+     "t": "Set the bundle price equal to the **lowest** total WTP (so everyone buys).",
      "m": [
       "p_bundle = min(WTP_1 + WTP_2)"
      ]
     },
     {
-     "t": "Compare. Bundling wins when WTPs are **negatively correlated** (one loves A, the other loves B).",
+     "t": "Compare the bundle revenue with the separate revenue. Bundling wins when WTPs are **negatively correlated** (one loves A, the other loves B).",
      "m": [
       "R_bundle = p_bundle × buyers"
      ]
@@ -10695,7 +10691,7 @@
    "goal": "Why it pays, or the 3 conditions.",
    "steps": [
     {
-     "t": "Three conditions: (1) market power ⟨= able to set a price above marginal cost⟩, (2) the firm can tell groups / WTPs apart, (3) **no resale** (arbitrage).",
+     "t": "Check the three conditions: (1) market power ⟨= able to set a price above marginal cost⟩, (2) the firm can tell groups / WTPs apart, (3) **no resale** (arbitrage).",
      "m": []
     },
     {
@@ -10703,7 +10699,7 @@
      "m": []
     },
     {
-     "t": "Profit with blocks = sum of (price − MC ⟨= marginal cost⟩) over units, vs. the best single price.",
+     "t": "Find profit with blocks as the sum of (price − MC ⟨= marginal cost⟩) over units, and compare it with the best single price.",
      "m": [
       "π = Σ (p_k − MC)"
      ]
@@ -10769,7 +10765,7 @@
    "goal": "Q, P and profit under: no rule, P = MC ⟨= marginal cost⟩, P = AC ⟨= average cost⟩.",
    "steps": [
     {
-     "t": "No rule: MR = MC.",
+     "t": "With no rule, set MR = MC to find Q_m.",
      "m": [
       "MR(Q) = MC → Q_m"
      ],
@@ -10781,13 +10777,13 @@
      ]
     },
     {
-     "t": "P = MC: efficient Q, but the firm loses its fixed cost.",
+     "t": "With a P = MC rule, set demand equal to MC. This gives the efficient Q, but the firm loses its fixed cost.",
      "m": [
       "P_D(Q) = MC → profit = −F"
      ]
     },
     {
-     "t": "P = AC: zero profit, Q a bit below efficient.",
+     "t": "With a P = AC rule, set demand equal to AC and solve for Q (take the larger Q). This gives zero profit, with Q a bit below efficient.",
      "m": [
       "P_D(Q) = AC(Q) = c + F/Q → take the larger Q",
       "a − b·Q = c + F/Q  →  ×Q:  a·Q − b·Q² = c·Q + F",
@@ -10801,7 +10797,7 @@
      ]
     },
     {
-     "t": "**Prove** it's a natural monopoly: one firm is cheaper than several.",
+     "t": "**Prove** it's a natural monopoly by showing that one firm is cheaper than several.",
      "m": [
       "C(Q) < C(q_1) + C(q_2) with q_1 + q_2 = Q"
      ]
@@ -10854,12 +10850,16 @@
      "m": "marginal cost = dTC/dq (extra cost of one more unit)"
     },
     {
+     "s": "Q_m",
+     "m": "the monopoly quantity"
+    },
+    {
      "s": "Q",
      "m": "quantity (whole market)"
     },
     {
-     "s": "Q_m",
-     "m": "the monopoly quantity"
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
     },
     {
      "s": "P_D",
@@ -10872,10 +10872,6 @@
     {
      "s": "AC",
      "m": "average cost = TC / q"
-    },
-    {
-     "s": "a",
-     "m": "where demand hits the price axis (p = a − b·Q)"
     },
     {
      "s": "c",
@@ -11000,7 +10996,7 @@
      ]
     },
     {
-     "t": "Winner's gain.",
+     "t": "Find the winner's gain by subtracting the price paid from her value.",
      "m": [
       "gain = value − price paid"
      ]
@@ -11396,19 +11392,19 @@
      ]
     },
     {
-     "t": "End points: spend everything on one good.",
+     "t": "Find the end points by spending everything on one good.",
      "m": [
       "x-axis: Y/p_1   ·   y-axis: Y/p_2"
      ]
     },
     {
-     "t": "Slope = MRT = the rate the **market** lets you trade.",
+     "t": "Read the slope as MRT = the rate the **market** lets you trade.",
      "m": [
       "MRT = −p_1/p_2"
      ]
     },
     {
-     "t": "A **price** change turns the line around the other end point. An **income** change moves it parallel.",
+     "t": "Turn the line around the other end point for a **price** change. Move it parallel for an **income** change.",
      "m": [
       "p_1↑ → Y/p_1 shrinks, Y/p_2 stays   ·   Y↑ → both end points grow"
      ]
@@ -11463,6 +11459,10 @@
     {
      "s": "MRT",
      "m": "the market's trade-off = price ratio"
+    },
+    {
+     "s": "a",
+     "m": "power on x in Cobb-Douglas, or the weight on x (a·x)"
     }
    ]
   },
@@ -11495,13 +11495,13 @@
      ]
     },
     {
-     "t": "Slope: negative → slopes down (more is better).",
+     "t": "Check the slope dq_2/dq_1. If it is negative, the curve slopes down (more is better).",
      "m": [
       "dq_2/dq_1 < 0"
      ]
     },
     {
-     "t": "Curvature: positive second derivative → convex (bowed in).",
+     "t": "Check the curvature with the second derivative. If it is positive, the curve is convex (bowed in).",
      "m": [
       "d²q_2/dq_1² > 0 convex · = 0 straight · < 0 concave"
      ],
@@ -11513,7 +11513,7 @@
      ]
     },
     {
-     "t": "Bigger Ū → the curve lies further out → preferred.",
+     "t": "Compare curves by Ū. A bigger Ū → the curve lies further out → preferred.",
      "m": []
     }
    ],
@@ -11580,13 +11580,13 @@
    "goal": "Whether the person is worse off with stamps than with the same amount in cash.",
    "steps": [
     {
-     "t": "Cash: the budget grows by the full amount on both axes.",
+     "t": "Draw the cash budget by adding the full amount S to the budget on both axes.",
      "m": [
       "p_F·F + p_G·G = M + S"
      ]
     },
     {
-     "t": "Stamps: can only be spent on food → the line is flat until F = S, then slopes down. Max G stays M.",
+     "t": "Draw the stamps budget. Stamps can only be spent on food → the line is flat until F = S, then slopes down. Max G stays M.",
      "m": [
       "G ≤ M"
      ]
@@ -11596,7 +11596,7 @@
      "m": []
     },
     {
-     "t": "If cash-optimum F < S → with stamps she is stuck at the kink (F = S, G = M) → **cash is better**.",
+     "t": "Check the case where the cash optimum has F < S. Then with stamps she is stuck at the kink (F = S, G = M) → **cash is better**.",
      "m": []
     }
    ],
@@ -11664,7 +11664,7 @@
    "goal": "Q_D and Q_S at that price, the gap, and which way the price moves.",
    "steps": [
     {
-     "t": "Put the price into both curves.",
+     "t": "Put the price p̂ into both demand and supply.",
      "m": [
       "Q_D(p̂) and Q_S(p̂)"
      ],
@@ -11676,13 +11676,13 @@
      ]
     },
     {
-     "t": "Q_D > Q_S → excess demand (shortage) → price rises. Q_S > Q_D → excess supply → price falls.",
+     "t": "Compare Q_D and Q_S. Q_D > Q_S → excess demand (shortage) → price rises. Q_S > Q_D → excess supply → price falls.",
      "m": [
       "gap = |Q_D(p̂) − Q_S(p̂)|"
      ]
     },
     {
-     "t": "It keeps moving until p* (where nobody wants to change).",
+     "t": "Note that the price keeps moving until p* (where nobody wants to change).",
      "m": []
     }
    ],
@@ -11721,12 +11721,12 @@
    },
    "symbols": [
     {
-     "s": "Q_D",
-     "m": "quantity demanded (demand written as Q = …)"
-    },
-    {
      "s": "p̂",
      "m": "a price given in the question"
+    },
+    {
+     "s": "Q_D",
+     "m": "quantity demanded (demand written as Q = …)"
     },
     {
      "s": "Q_S",
@@ -11754,7 +11754,7 @@
    "goal": "ε ⟨= elasticity⟩ from the two points, and what it means.",
    "steps": [
     {
-     "t": "% change in Q, using the **starting** values.",
+     "t": "Find the % change in Q, using the **starting** values.",
      "m": [
       "%ΔQ = (Q_new − Q_old) / Q_old"
      ],
@@ -11766,19 +11766,19 @@
      ]
     },
     {
-     "t": "% change in P.",
+     "t": "Find the % change in P, also from the starting value.",
      "m": [
       "%ΔP = (P_new − P_old) / P_old"
      ]
     },
     {
-     "t": "Divide.",
+     "t": "Find ε by dividing %ΔQ by %ΔP.",
      "m": [
       "ε = %ΔQ / %ΔP = (ΔQ/ΔP)·(P_old/Q_old)"
      ]
     },
     {
-     "t": "Read it: \"a 1% price rise changes Q by ε%\".",
+     "t": "Interpret ε as \"a 1% price rise changes Q by ε%\".",
      "m": []
     }
    ],
@@ -11837,13 +11837,13 @@
    "goal": "New prices, quantity and revenue.",
    "steps": [
     {
-     "t": "The seller keeps a fraction of what the buyer pays.",
+     "t": "Write the seller's price p_s ⟨= price sellers keep⟩ as the fraction (1 − α) of what the buyer pays (p_b ⟨= price buyers pay⟩). The seller keeps only that fraction.",
      "m": [
       "p_s = (1 − α)·p_b"
      ]
     },
     {
-     "t": "Demand at p_b = supply at (1 − α)·p_b. Solve for p_b.",
+     "t": "Set demand at p_b equal to supply at (1 − α)·p_b and solve for p_b.",
      "m": [
       "Q_D(p_b) = Q_S((1 − α)·p_b)",
       "direct:  c − d·p_b = g + h·(1 − α)·p_b  →  p_b = (c − g) / (d + h·(1 − α))"
@@ -11864,7 +11864,7 @@
      ]
     },
     {
-     "t": "Revenue.",
+     "t": "Find the tax revenue by multiplying the gap (p_b − p_s) by Q.",
      "m": [
       "R = α·p_b·Q = (p_b − p_s)·Q"
      ]
@@ -11908,10 +11908,6 @@
    },
    "symbols": [
     {
-     "s": "a",
-     "m": "where demand hits the price axis (p = a − b·Q)"
-    },
-    {
      "s": "p_s",
      "m": "the price sellers keep"
     },
@@ -11946,7 +11942,7 @@
    "goal": "CS ⟨= consumer surplus⟩, PS ⟨= producer surplus⟩ and W = CS + PS at the equilibrium.",
    "steps": [
     {
-     "t": "Solve the equilibrium.",
+     "t": "Find the equilibrium P*, Q* by setting demand equal to supply.",
      "m": [
       "P_D(Q) = P_S(Q) → P*, Q*",
       "a − b·Q = e + f·Q  →  Q* = (a − e)/(b + f) ,  P* = a − b·Q*"
@@ -11963,7 +11959,7 @@
      ]
     },
     {
-     "t": "CS = triangle under demand, above P*.",
+     "t": "Find CS as the triangle under demand and above P*.",
      "m": [
       "CS = ½·(P_D(0) − P*)·Q*"
      ],
@@ -11975,19 +11971,19 @@
      ]
     },
     {
-     "t": "PS = triangle above supply, below P*. Supply may start above 0.",
+     "t": "Find PS as the triangle above supply and below P*. Supply may start above 0.",
      "m": [
       "PS = ½·(P* − P_S(0))·Q*"
      ]
     },
     {
-     "t": "Total welfare — the largest possible in competition.",
+     "t": "Find total welfare by adding CS and PS. It is the largest possible in competition.",
      "m": [
       "W = CS + PS"
      ]
     },
     {
-     "t": "Step (unit) tables: add up the gap for each unit bought / sold.",
+     "t": "With step (unit) tables, add up the gap for each unit bought / sold.",
      "m": [
       "CS = Σ (WTP_i − p) ,  PS = Σ (p − MC_i)"
      ]
@@ -12049,24 +12045,24 @@
    },
    "symbols": [
     {
-     "s": "P_D",
-     "m": "demand written as price: p = …"
+     "s": "P*",
+     "m": "the optimal / equilibrium price"
     },
     {
      "s": "Q",
      "m": "quantity (whole market)"
     },
     {
-     "s": "P_S",
-     "m": "supply written as price: p = …"
-    },
-    {
-     "s": "P*",
-     "m": "the optimal / equilibrium price"
-    },
-    {
      "s": "Q*",
      "m": "the optimal / equilibrium quantity (a number you find)"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
     },
     {
      "s": "a",
@@ -12117,7 +12113,7 @@
    "goal": "New P, Q and the welfare ⟨= total surplus, CS + PS⟩ loss.",
    "steps": [
     {
-     "t": "Market supply = number of firms × one firm's supply.",
+     "t": "Find market supply by multiplying the number of firms by one firm's supply.",
      "m": [
       "Q_S(p) = n·q(p)"
      ],
@@ -12129,7 +12125,7 @@
      ]
     },
     {
-     "t": "Fewer firms → supply shifts left. Solve the new equilibrium ⟨= where nobody wants to change⟩.",
+     "t": "Set demand equal to the new market supply (n_new·q(p)) and solve for the new equilibrium ⟨= where nobody wants to change⟩. Fewer firms → supply shifts left.",
      "m": [
       "Q_D(p) = n_new·q(p)",
       "if each firm supplies q = k·p:  c − d·p = n·k·p  →  p = c / (d + n·k) ,  Q = c − d·p"
@@ -12142,7 +12138,7 @@
      ]
     },
     {
-     "t": "Welfare loss = W before − W after (it includes the higher cost of fewer, bigger firms).",
+     "t": "Find the welfare loss as W before − W after. It includes the higher cost of fewer, bigger firms.",
      "m": [
       "DWL = W_before − W_after"
      ]
@@ -12237,19 +12233,19 @@
    "goal": "C(q), then MC ⟨= marginal cost⟩, AC ⟨= average cost⟩.",
    "steps": [
     {
-     "t": "Cheapest mix: MRTS = w/r → K in terms of L.",
+     "t": "Find the cheapest mix by setting MRTS = w/r, and solve for K in terms of L.",
      "m": [
       "MP_L / MP_K = w / r → K(L)"
      ]
     },
     {
-     "t": "Put it into Q = q → L(q), K(q).",
+     "t": "Put K(L) into Q = q and solve for L(q), then K(q).",
      "m": [
       "f(L, K(L)) = q → L(q), K(q)"
      ]
     },
     {
-     "t": "Cost.",
+     "t": "Find the cost function by putting L(q) and K(q) into C = w·L + r·K.",
      "m": [
       "C(q) = w·L(q) + r·K(q) ,  MC = C′(q) ,  AC = C/q"
      ],
@@ -12261,13 +12257,13 @@
      ]
     },
     {
-     "t": "Lagrangian version: λ = w/MP_L = r/MP_K = MC.",
+     "t": "Or use the Lagrangian instead. Then λ = w/MP_L = r/MP_K = MC.",
      "m": [
       "𝓛 = wL + rK + λ·(q − f(L, K))"
      ]
     },
     {
-     "t": "The line K(L) from step 1 is the firm's **expansion path** (cheapest mix for every output level).",
+     "t": "Read the line K(L) from step 1 as the firm's **expansion path** (cheapest mix for every output level).",
      "m": []
     }
    ],
@@ -12431,25 +12427,25 @@
    "goal": "All the cost columns, and what they show.",
    "steps": [
     {
-     "t": "Totals.",
+     "t": "Find the total cost by adding VC ⟨= variable cost⟩ and FC ⟨= fixed cost⟩.",
      "m": [
       "TC = VC + FC"
      ]
     },
     {
-     "t": "Averages.",
+     "t": "Find the averages by dividing each total by Q.",
      "m": [
       "ATC = TC/Q ,  AVC = VC/Q ,  AFC = FC/Q = ATC − AVC"
      ]
     },
     {
-     "t": "Marginal: change in TC ⟨= total cost⟩ per extra unit of output.",
+     "t": "Find MC ⟨= marginal cost⟩ as the change in TC ⟨= total cost⟩ per extra unit of output.",
      "m": [
       "MC = ΔTC / ΔQ = w / MP_L"
      ]
     },
     {
-     "t": "Read it: MC ⟨= marginal cost⟩ lowest where MP is highest. MC < ATC ⟨= average total cost⟩ → ATC falling. Produce while MC ≤ p.",
+     "t": "Read the table. MC is lowest where MP is highest. MC < ATC ⟨= average total cost⟩ → ATC falling. Produce while MC ≤ p.",
      "m": []
     }
    ],
@@ -12484,7 +12480,7 @@
    "next": [],
    "fig": null,
    "figCaption": null,
-   "write": "**Fill in the cost table and decide how much to produce at p = 0.75.**\n\n1. TC = VC ⟨= variable cost⟩ + FC ⟨= fixed cost⟩, where VC = 72 × number of workers.\n2. MC = ΔTC/ΔQ. From 100 to 207: MC = 72/107 ≈ 0.67. The lowest MC is 0.585, at 444.\n3. AVC = VC/Q. The lowest AVC is ≈ 0.645, at 558.\n4. ATC = TC/Q. At 854: (576 + 200)/854 ≈ 0.91, and ATC is still falling.\n5. At p = 0.75, produce while MC ≤ p: up to Q = 762.\n6. Profit: π = p·Q − TC = 571.5 − 704 = −132.5.\n\n**Answer:** Produce 762. The loss 132.5 is less than FC = 200, so keep producing.",
+   "write": "**Fill in the cost table and decide how much to produce at p = 0.75.**\n\n1. TC = VC + FC, where VC = 72 × number of workers.\n2. MC = ΔTC/ΔQ. From 100 to 207: MC = 72/107 ≈ 0.67. The lowest MC is 0.585, at 444.\n3. AVC = VC/Q. The lowest AVC is ≈ 0.645, at 558.\n4. ATC = TC/Q. At 854: (576 + 200)/854 ≈ 0.91, and ATC is still falling.\n5. At p = 0.75, produce while MC ≤ p: up to Q = 762.\n6. Profit: π = p·Q − TC = 571.5 − 704 = −132.5.\n\n**Answer:** Produce 762. The loss 132.5 is less than FC = 200, so keep producing.",
    "freq": {
     "recent": 0,
     "old": 0,
@@ -12492,16 +12488,16 @@
    },
    "symbols": [
     {
-     "s": "TC",
-     "m": "total cost"
-    },
-    {
      "s": "VC",
      "m": "variable cost"
     },
     {
      "s": "FC",
      "m": "fixed cost"
+    },
+    {
+     "s": "TC",
+     "m": "total cost"
     },
     {
      "s": "Q",
@@ -12544,11 +12540,11 @@
    "goal": "Profit/loss, fixed cost ⟨= cost that doesn't change with output⟩, produce or shut down ⟨= stop producing⟩.",
    "steps": [
     {
-     "t": "q where p = MC.",
+     "t": "Find q where the price line crosses MC (p = MC).",
      "m": []
     },
     {
-     "t": "Profit (or loss) as a rectangle.",
+     "t": "Find profit (or loss) as a rectangle: height p − AC, width q.",
      "m": [
       "π = (p − AC)·q"
      ],
@@ -12560,7 +12556,7 @@
      ]
     },
     {
-     "t": "Fixed cost from the two averages.",
+     "t": "Find the fixed cost from the gap between the two averages (AC − AVC), times q.",
      "m": [
       "FC = (AC − AVC)·q"
      ]
@@ -12611,28 +12607,28 @@
      "m": "quantity of ONE firm"
     },
     {
-     "s": "p",
-     "m": "price"
-    },
-    {
      "s": "MC",
      "m": "marginal cost = dTC/dq (extra cost of one more unit)"
     },
     {
-     "s": "π",
-     "m": "profit = revenue − total cost"
+     "s": "p",
+     "m": "price"
     },
     {
      "s": "AC",
      "m": "average cost = TC / q"
     },
     {
-     "s": "FC",
-     "m": "fixed cost"
+     "s": "π",
+     "m": "profit = revenue − total cost"
     },
     {
      "s": "AVC",
      "m": "average variable cost = VC / q"
+    },
+    {
+     "s": "FC",
+     "m": "fixed cost"
     },
     {
      "s": "e",
@@ -12652,7 +12648,7 @@
    "goal": "PS ⟨= producer surplus⟩ and profit.",
    "steps": [
     {
-     "t": "q from p = MC ⟨= marginal cost⟩.",
+     "t": "Find q by setting p = MC ⟨= marginal cost⟩.",
      "m": [
       "p = MC(q)"
      ],
@@ -12664,7 +12660,7 @@
      ]
     },
     {
-     "t": "PS = revenue − variable cost (area above MC, below p).",
+     "t": "Find PS as revenue − variable cost (the area above MC, below p).",
      "m": [
       "PS = p·q − VC(q)"
      ],
@@ -12676,7 +12672,7 @@
      ]
     },
     {
-     "t": "Profit = PS − FC ⟨= fixed cost⟩. In the long run FC = 0 → PS = profit.",
+     "t": "Find profit by subtracting FC ⟨= fixed cost⟩ from PS. In the long run FC = 0 → PS = profit.",
      "m": [
       "π = PS − FC"
      ]
@@ -12758,25 +12754,25 @@
    "goal": "Short-run price and profit, then the long-run price and number of firms.",
    "steps": [
     {
-     "t": "Short run: n fixed. Market supply from p = MC ⟨= marginal cost⟩.",
+     "t": "Find short-run market supply from p = MC ⟨= marginal cost⟩, with n fixed.",
      "m": [
       "Q_S = n·q(p)"
      ]
     },
     {
-     "t": "New SR equilibrium ⟨= where nobody wants to change⟩ with the new demand.",
+     "t": "Find the new SR equilibrium ⟨= where nobody wants to change⟩ by setting the new demand equal to short-run market supply.",
      "m": [
       "Q_D,new(p) = n·q(p) → p_SR"
      ]
     },
     {
-     "t": "Profit > 0 → entry (< 0 → exit).",
+     "t": "Find profit at p_SR. Profit > 0 → entry (< 0 → exit).",
      "m": [
       "π = (p_SR − AC)·q"
      ]
     },
     {
-     "t": "Long run: price back to min AC ⟨= average cost⟩. New n.",
+     "t": "Set the long-run price back to min AC ⟨= average cost⟩, then find the new n by dividing new demand at that price by one firm's q.",
      "m": [
       "p_LR = min AC ,  n_new = Q_D,new(p_LR) / q_minAC"
      ]
@@ -12821,16 +12817,16 @@
    },
    "symbols": [
     {
-     "s": "n",
-     "m": "number of firms"
-    },
-    {
      "s": "p",
      "m": "price"
     },
     {
      "s": "MC",
      "m": "marginal cost = dTC/dq (extra cost of one more unit)"
+    },
+    {
+     "s": "n",
+     "m": "number of firms"
     },
     {
      "s": "Q_S",
@@ -12874,7 +12870,7 @@
    "goal": "The price, the markup ⟨= how far price is above marginal cost⟩ and the Lerner index ⟨= markup as a share of price⟩.",
    "steps": [
     {
-     "t": "MR ⟨= marginal revenue⟩ in elasticity form.",
+     "t": "Write MR ⟨= marginal revenue⟩ in elasticity form: MR = p·(1 + 1/ε ⟨= elasticity⟩).",
      "m": [
       "MR = p·(1 + 1/ε)"
      ]
@@ -12893,13 +12889,13 @@
      ]
     },
     {
-     "t": "Lerner index.",
+     "t": "Find the Lerner index as (p − MC)/p, which equals −1/ε.",
      "m": [
       "L = (p − MC)/p = −1/ε"
      ]
     },
     {
-     "t": "|ε| < 1 → MR < 0 → a monopolist never produces there. ε ⟨= elasticity⟩ → −∞ → p = MC (competition).",
+     "t": "|ε| < 1 → MR < 0 → a monopolist never produces there. ε → −∞ → p = MC (competition).",
      "m": []
     }
    ],
@@ -12975,19 +12971,19 @@
    "goal": "Profit (and CS ⟨= consumer surplus⟩) with each single price and with group prices.",
    "steps": [
     {
-     "t": "Try each group's WTP ⟨= willingness to pay⟩ as **the** single price. Who buys? Profit = (p − MC ⟨= marginal cost⟩)·buyers.",
+     "t": "Try each group's WTP ⟨= willingness to pay⟩ as **the** single price. Count who buys, and find profit = (p − MC ⟨= marginal cost⟩)·buyers.",
      "m": [
       "π(p) = (p − MC)·#buyers(p)"
      ]
     },
     {
-     "t": "Group prices: charge each group its WTP.",
+     "t": "Charge each group its own WTP (group prices).",
      "m": [
       "π = Σ (WTP_g − MC)·n_g"
      ]
     },
     {
-     "t": "CS per group = (WTP − price paid)·n.",
+     "t": "Find CS per group as (WTP − price paid)·n.",
      "m": [
       "CS_g = (WTP_g − p)·n_g"
      ]
@@ -13710,7 +13706,7 @@
    "goal": "The optimal bundle, with every step of the method shown.",
    "steps": [
     {
-     "t": "Marginal utilities: take the derivative of U for each good.",
+     "t": "Find the marginal utilities by taking the derivative of U with respect to x, then with respect to y.",
      "m": [
       "MU_x = ∂U/∂x ,  MU_y = ∂U/∂y"
      ],
@@ -13722,7 +13718,7 @@
      ]
     },
     {
-     "t": "MRS: divide them and cancel.",
+     "t": "Find the MRS ⟨= marginal rate of substitution — how much y you'd give for one more x⟩ by dividing MU_x ⟨= marginal utility of x — extra happiness from one more x⟩ by MU_y ⟨= marginal utility of y⟩ and cancelling.",
      "m": [
       "MRS = MU_x / MU_y = (a·y) / (b·x)"
      ],
@@ -13734,7 +13730,7 @@
      ]
     },
     {
-     "t": "Tangency: at the optimum the MRS equals the price ratio. Solve for y in terms of x.",
+     "t": "Set the MRS equal to the price ratio and solve for y in terms of x.",
      "m": [
       "MRS = p_x / p_y  →  y = (b/a)·(p_x/p_y)·x"
      ],
@@ -13746,7 +13742,7 @@
      ]
     },
     {
-     "t": "Put that y into the budget and solve for x.",
+     "t": "Put that y into the budget and solve for x*.",
      "m": [
       "p_x·x + p_y·y = M  →  x*",
       "p_x·x + p_y·(b/a)·(p_x/p_y)·x = M",
@@ -13754,14 +13750,14 @@
      ]
     },
     {
-     "t": "Find y* from step 3. Check with the shortcut: you should get the same numbers.",
+     "t": "Find y* by putting x* into the equation from step 3. Check with the shortcut: you should get the same numbers.",
      "m": [
       "y* = (b/a)·(p_x/p_y)·x*"
      ]
     }
    ],
    "traps": [
-    "If they say **\"substitution method\"**: write y = (M − p_x·x)/p_y, put it into U, set dU/dx = 0. Same answer.",
+    "Some teachers mean another version by **\"substitution method\"**: write y = (M − p_x·x)/p_y, put it into U, set dU/dx = 0. Same answer. If the question asks for the MRS, use the steps above.",
     "If they say **\"Lagrangian ⟨= a way to maximise with a constraint⟩\"**: use the Lagrangian page (λ = MU_x/p_x).",
     "**Also called the \"substitution method\".** On past exams (e.g. Regular 2023/24 Q2 A) \"use the substitution method, show the MRS\" means THIS page: MRS = price ratio, solve for y, then substitute that y into the budget."
    ],
@@ -13869,12 +13865,12 @@
      "m": "price of good y"
     },
     {
-     "s": "M",
-     "m": "the budget (money to spend)"
-    },
-    {
      "s": "x*",
      "m": "optimal amount of good x"
+    },
+    {
+     "s": "M",
+     "m": "the budget (money to spend)"
     },
     {
      "s": "y*",
@@ -13932,13 +13928,13 @@
      ]
     },
     {
-     "t": "Total revenue = price × quantity, as a formula of Q.",
+     "t": "Find total revenue TR ⟨= total revenue = p·Q⟩ by multiplying price by quantity, written as a formula of Q.",
      "m": [
       "TR(Q) = P(Q)·Q"
      ]
     },
     {
-     "t": "MR = derivative of TR ⟨= total revenue = p·Q⟩. MC = derivative of TC ⟨= total cost⟩.",
+     "t": "Find MR by taking the derivative of TR, and MC ⟨= marginal cost⟩ by taking the derivative of TC ⟨= total cost⟩.",
      "m": [
       "MR = dTR/dQ ,  MC = dTC/dQ"
      ],
@@ -13950,7 +13946,7 @@
      ]
     },
     {
-     "t": "Set MR = MC → Q*. Price from demand.",
+     "t": "Set MR equal to MC and solve for Q*. Then find the price by putting Q* into demand.",
      "m": [
       "MR(Q) = MC(Q) → Q* ,  P* = P(Q*)"
      ],
@@ -13962,7 +13958,7 @@
      ]
     },
     {
-     "t": "Profit, and check it's a maximum.",
+     "t": "Find profit as TR − TC, and check that it's a maximum.",
      "m": [
       "π = TR − TC ,  π″ = R″ − C″ < 0"
      ]
@@ -14026,12 +14022,12 @@
      "m": "quantity (whole market)"
     },
     {
-     "s": "a",
-     "m": "where demand hits the price axis (p = a − b·Q)"
-    },
-    {
      "s": "TR",
      "m": "total revenue = p·Q"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
     },
     {
      "s": "MR",
@@ -14091,25 +14087,25 @@
    "goal": "The algebra move, done right.",
    "steps": [
     {
-     "t": "**Q = … → p = …** (direct → inverse): move the number to the other side, then divide by the number in front of p.",
+     "t": "Turn **Q = … → p = …** (direct → inverse) by moving the number to the other side, then dividing by the number in front of p.",
      "m": [
       "Q = c − d·p  →  d·p = c − Q  →  p = c/d − (1/d)·Q"
      ]
     },
     {
-     "t": "**p = … → Q = …** (inverse → direct): same moves, the other way.",
+     "t": "Turn **p = … → Q = …** (inverse → direct) with the same moves, the other way: move the number to the other side, then divide by the number in front of Q.",
      "m": [
       "p = a − b·Q  →  b·Q = a − p  →  Q = a/b − (1/b)·p"
      ]
     },
     {
-     "t": "Supply works the same (the sign in front of Q / p stays **+**).",
+     "t": "Flip supply the same way (the sign in front of Q / p stays **+**).",
      "m": [
       "Q = g + h·p  →  p = −g/h + (1/h)·Q"
      ]
     },
     {
-     "t": "Check: put one point (p, Q) into both versions — they must agree.",
+     "t": "Check by putting one point (p, Q) into both versions of the curve — they must agree.",
      "m": []
     }
    ],
@@ -14168,31 +14164,31 @@
    "goal": "The algebra move, done right.",
    "steps": [
     {
-     "t": "**Power rule**: bring the power down, lower it by 1.",
+     "t": "Use the **power rule**: bring the power down in front, then lower the power by 1.",
      "m": [
       "d/dx (k·x^{n}) = k·n·x^{n−1}"
      ]
     },
     {
-     "t": "A number alone (fixed cost ⟨= cost that doesn't change with output⟩) → 0. A sum → take each part.",
+     "t": "Drop a number on its own (like fixed cost ⟨= cost that doesn't change with output⟩) — its derivative is 0. For a sum, take the derivative of each part.",
      "m": [
       "d/dq (q² + 4q + 16) = 2q + 4"
      ]
     },
     {
-     "t": "Roots and fractions are powers too.",
+     "t": "Write roots and fractions as powers first, then use the power rule.",
      "m": [
       "√x = x^{1/2} → ½·x^{−1/2}   ·   16/q = 16·q^{−1} → −16/q²"
      ]
     },
     {
-     "t": "**Partial derivative** (∂): treat the other letter like a number.",
+     "t": "Take a **partial derivative** (∂) by treating the other letter like a number.",
      "m": [
       "∂/∂x (x^{0.5}·y^{0.5}) = 0.5·x^{−0.5}·y^{0.5}"
      ]
     },
     {
-     "t": "Logs.",
+     "t": "Take the derivative of a log: a·ln x becomes a/x.",
      "m": [
       "d/dx (a·ln x) = a/x"
      ]
@@ -14251,25 +14247,25 @@
    "goal": "The algebra move, done right.",
    "steps": [
     {
-     "t": "**One unknown**: letters to one side, numbers to the other, divide.",
+     "t": "Solve for **one unknown** by moving the letters to one side and the numbers to the other, then dividing by the number in front of the letter.",
      "m": [
       "a − b·x = c + d·x  →  a − c = (b + d)·x  →  x = (a − c)/(b + d)"
      ]
     },
     {
-     "t": "**Fractions**: multiply both sides by the bottom number first.",
+     "t": "Clear **fractions** first by multiplying both sides by the bottom number.",
      "m": [
       "½P = 11  →  P = 22"
      ]
     },
     {
-     "t": "**Two unknowns**: write one in terms of the other, put it into the second equation.",
+     "t": "Solve for **two unknowns** by writing one unknown in terms of the other, then putting that into the second equation.",
      "m": [
       "y = 2x and x + 2y = 100  →  x + 4x = 100  →  x = 20, y = 40"
      ]
     },
     {
-     "t": "Check: put the answer back into **both** original equations.",
+     "t": "Check by putting the answer back into **both** original equations.",
      "m": []
     }
    ],
@@ -14313,25 +14309,25 @@
    "goal": "The algebra move, done right.",
    "steps": [
     {
-     "t": "**x² = number**: take the square root. In economics keep the **positive** one.",
+     "t": "Solve **x² = number** by taking the square root. In economics keep the **positive** one.",
      "m": [
       "q² = 16  →  q = 4"
      ]
     },
     {
-     "t": "**x = k/x**: multiply by x first.",
+     "t": "Solve **x = k/x** by multiplying both sides by x first.",
      "m": [
       "q = 16/q  →  q² = 16  →  q = 4"
      ]
     },
     {
-     "t": "**a·x² + b·x + c = 0**: use the formula.",
+     "t": "Solve **a·x² + b·x + c = 0** with the formula.",
      "m": [
       "x = [−b ± √(b² − 4ac)] / (2a)"
      ]
     },
     {
-     "t": "Two answers? Pick the one that makes sense (positive, inside the range, usually the larger Q).",
+     "t": "Pick the answer that makes sense when you get two (positive, inside the range, usually the larger Q).",
      "m": []
     }
    ],
@@ -14376,25 +14372,25 @@
    "goal": "The algebra move, done right.",
    "steps": [
     {
-     "t": "**Triangle** = ½ × base × height. (CS ⟨= consumer surplus⟩, DWL ⟨= deadweight loss⟩, PS ⟨= producer surplus⟩ with a straight supply from the origin.)",
+     "t": "Find a **triangle** area as ½ × base × height. (CS ⟨= consumer surplus⟩, DWL ⟨= deadweight loss⟩, PS ⟨= producer surplus⟩ with a straight supply from the origin.)",
      "m": [
       "A = ½·b·h"
      ]
     },
     {
-     "t": "**Rectangle** = base × height. (Tax revenue, PS with flat MC ⟨= marginal cost⟩, quota ⟨= a cap on how much can be sold⟩ rent ⟨= extra money for whoever holds the quota⟩.)",
+     "t": "Find a **rectangle** area as base × height. (Tax revenue, PS with flat MC ⟨= marginal cost⟩, quota ⟨= a cap on how much can be sold⟩ rent ⟨= extra money for whoever holds the quota⟩.)",
      "m": [
       "A = b·h"
      ]
     },
     {
-     "t": "**Trapezoid** = big rectangle minus the triangle you don't want. (PS with rising MC.)",
+     "t": "Find a **trapezoid** area as the big rectangle minus the triangle you don't want. (PS with rising MC.)",
      "m": [
       "A = p·Q − ½·Q·(MC(Q) − MC(0))"
      ]
     },
     {
-     "t": "Base is always a **quantity**, height a **price** gap. Draw it first.",
+     "t": "Draw the area first. The base is always a **quantity**, the height a **price** gap.",
      "m": []
     }
    ],
@@ -14451,19 +14447,19 @@
    "goal": "The algebra move, done right.",
    "steps": [
     {
-     "t": "% change: new minus old, divided by **old**.",
+     "t": "Find a % change by taking new minus old and dividing by the **old** value.",
      "m": [
       "%Δ = (new − old) / old × 100%"
      ]
     },
     {
-     "t": "Elasticity from %: divide the two % changes.",
+     "t": "Find the elasticity from percentages by dividing %ΔQ by %ΔP.",
      "m": [
       "ε = %ΔQ / %ΔP   ·   %ΔQ = ε × %ΔP"
      ]
     },
     {
-     "t": "Share of a total.",
+     "t": "Find a share of a total by dividing the part by the total.",
      "m": [
       "share = part / total"
      ]
@@ -14518,25 +14514,25 @@
    "goal": "The algebra move, done right.",
    "steps": [
     {
-     "t": "Multiply → **add** the powers. Divide → **subtract**.",
+     "t": "**Add** the powers when you multiply. **Subtract** them when you divide.",
      "m": [
       "x^{a}·x^{b} = x^{a+b}   ·   x^{a} / x^{b} = x^{a−b}"
      ]
     },
     {
-     "t": "Power of a power → **multiply**.",
+     "t": "**Multiply** the powers when you take a power of a power.",
      "m": [
       "(x^{a})^{b} = x^{a·b}"
      ]
     },
     {
-     "t": "Negative power = 1 over it. Half = square root.",
+     "t": "Write a negative power as 1 over the positive power, and a half power as a square root.",
      "m": [
       "x^{−a} = 1/x^{a}   ·   x^{1/2} = √x"
      ]
     },
     {
-     "t": "Power of a product → each part.",
+     "t": "Take a power of a product by raising each part to that power.",
      "m": [
       "(4L²)^{0.25} = 4^{0.25}·L^{0.5} = √2·√L"
      ]
@@ -14636,7 +14632,7 @@
    "goal": "Market Q vs socially best Q, the deadweight loss ⟨= value of trades that no longer happen⟩, and the tax / subsidy ⟨= the government pays per unit⟩ that fixes it.",
    "steps": [
     {
-     "t": "Market (externality ⟨= an effect on people outside the deal⟩ ignored): demand = supply as usual.",
+     "t": "Find the market outcome (externality ⟨= an effect on people outside the deal⟩ ignored) by setting demand equal to supply as usual.",
      "m": [
       "P_D(Q) = P_S(Q) → Q_market, p_market"
      ],
@@ -14648,13 +14644,13 @@
      ]
     },
     {
-     "t": "Buyers internalise ⟨= take it into account in their own decision⟩ the harm → **demand shifts down** by MC_E (the extra harm to other people from each unit).",
+     "t": "Shift **demand down** by MC_E (the extra harm to other people from each unit), because buyers internalise ⟨= take it into account in their own decision⟩ the harm.",
      "m": [
       "p = P_D(Q) − MC_E"
      ]
     },
     {
-     "t": "Socially best Q: set the shifted curve equal to the other one.",
+     "t": "Find the socially best Q by setting the shifted demand equal to supply.",
      "m": [
       "→ Q_social"
      ],
@@ -14666,7 +14662,7 @@
      ]
     },
     {
-     "t": "DWL = triangle between Q_social and Q_market. Height = gap between the shifted curve and the other curve at Q_market.",
+     "t": "Find the DWL ⟨= deadweight loss⟩ as the triangle between Q_social and Q_market. Its height is the gap between the shifted demand and supply at Q_market.",
      "m": [
       "DWL = ½·|Q_market − Q_social|·(height at Q_market)"
      ],
@@ -14678,7 +14674,7 @@
      ]
     },
     {
-     "t": "Fix: tax (harm) or subsidy (benefit) **= the external effect per unit**, on the same side that causes it.",
+     "t": "Fix the externality with a tax (harm) or a subsidy (benefit) **= the external effect per unit**, put on the same side that causes it.",
      "m": [
       "t* = MC_E   ·   s* = MB_E",
       "why: a tax t shifts the market like subtracting t from the curve → t = MC_E lands exactly on Q_social"
@@ -14770,6 +14766,10 @@
      "m": "deadweight loss"
     },
     {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
      "s": "t",
      "m": "tax per unit"
     },
@@ -14780,10 +14780,6 @@
     {
      "s": "MB_E",
      "m": "marginal external benefit: benefit to OTHER people per unit"
-    },
-    {
-     "s": "a",
-     "m": "where demand hits the price axis (p = a − b·Q)"
     }
    ]
   },
@@ -14799,7 +14795,7 @@
    "goal": "Market Q vs socially best Q, the deadweight loss ⟨= value of trades that no longer happen⟩, and the tax / subsidy ⟨= the government pays per unit⟩ that fixes it.",
    "steps": [
     {
-     "t": "Market (externality ⟨= an effect on people outside the deal⟩ ignored): demand = supply as usual.",
+     "t": "Find the market outcome (externality ⟨= an effect on people outside the deal⟩ ignored) by setting demand equal to supply as usual.",
      "m": [
       "P_D(Q) = P_S(Q) → Q_market, p_market"
      ],
@@ -14811,13 +14807,13 @@
      ]
     },
     {
-     "t": "Producers internalise ⟨= take it into account in their own decision⟩ the harm → **supply shifts up** by MC_E (the extra harm to other people from each unit).",
+     "t": "Shift **supply up** by MC_E (the extra harm to other people from each unit), because producers internalise ⟨= take it into account in their own decision⟩ the harm.",
      "m": [
       "p = P_S(Q) + MC_E"
      ]
     },
     {
-     "t": "Socially best Q: set the shifted curve equal to the other one.",
+     "t": "Find the socially best Q by setting the shifted supply equal to demand.",
      "m": [
       "→ Q_social"
      ],
@@ -14829,7 +14825,7 @@
      ]
     },
     {
-     "t": "DWL = triangle between Q_social and Q_market. Height = gap between the shifted curve and the other curve at Q_market.",
+     "t": "Find the DWL ⟨= deadweight loss⟩ as the triangle between Q_social and Q_market. Its height is the gap between the shifted supply and demand at Q_market.",
      "m": [
       "DWL = ½·|Q_market − Q_social|·(height at Q_market)"
      ],
@@ -14841,7 +14837,7 @@
      ]
     },
     {
-     "t": "Fix: tax (harm) or subsidy (benefit) **= the external effect per unit**, on the same side that causes it.",
+     "t": "Fix the externality with a tax (harm) or a subsidy (benefit) **= the external effect per unit**, put on the same side that causes it.",
      "m": [
       "t* = MC_E   ·   s* = MB_E",
       "why: a tax t shifts the market like subtracting t from the curve → t = MC_E lands exactly on Q_social"
@@ -14933,6 +14929,10 @@
      "m": "deadweight loss"
     },
     {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
      "s": "t",
      "m": "tax per unit"
     },
@@ -14943,10 +14943,6 @@
     {
      "s": "MB_E",
      "m": "marginal external benefit: benefit to OTHER people per unit"
-    },
-    {
-     "s": "a",
-     "m": "where demand hits the price axis (p = a − b·Q)"
     }
    ]
   },
@@ -14962,7 +14958,7 @@
    "goal": "Market Q vs socially best Q, the deadweight loss ⟨= value of trades that no longer happen⟩, and the tax / subsidy ⟨= the government pays per unit⟩ that fixes it.",
    "steps": [
     {
-     "t": "Market (externality ⟨= an effect on people outside the deal⟩ ignored): demand = supply as usual.",
+     "t": "Find the market outcome (externality ⟨= an effect on people outside the deal⟩ ignored) by setting demand equal to supply as usual.",
      "m": [
       "P_D(Q) = P_S(Q) → Q_market, p_market"
      ],
@@ -14974,13 +14970,13 @@
      ]
     },
     {
-     "t": "Buyers internalise ⟨= take it into account in their own decision⟩ the benefit → **demand shifts up** by MB_E (the extra benefit to other people from each unit).",
+     "t": "Shift **demand up** by MB_E (the extra benefit to other people from each unit), because buyers internalise ⟨= take it into account in their own decision⟩ the benefit.",
      "m": [
       "p = P_D(Q) + MB_E"
      ]
     },
     {
-     "t": "Socially best Q: set the shifted curve equal to the other one.",
+     "t": "Find the socially best Q by setting the shifted demand equal to supply.",
      "m": [
       "→ Q_social"
      ],
@@ -14992,7 +14988,7 @@
      ]
     },
     {
-     "t": "DWL = triangle between Q_social and Q_market. Height = gap between the shifted curve and the other curve at Q_market.",
+     "t": "Find the DWL ⟨= deadweight loss⟩ as the triangle between Q_social and Q_market. Its height is the gap between the shifted demand and supply at Q_market.",
      "m": [
       "DWL = ½·|Q_market − Q_social|·(height at Q_market)"
      ],
@@ -15004,7 +15000,7 @@
      ]
     },
     {
-     "t": "Fix: tax (harm) or subsidy (benefit) **= the external effect per unit**, on the same side that causes it.",
+     "t": "Fix the externality with a tax (harm) or a subsidy (benefit) **= the external effect per unit**, put on the same side that causes it.",
      "m": [
       "t* = MC_E   ·   s* = MB_E",
       "why: a subsidy s shifts the market like adding s to the curve → s = MB_E lands exactly on Q_social"
@@ -15163,6 +15159,10 @@
      "m": "deadweight loss"
     },
     {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
      "s": "t",
      "m": "tax per unit"
     },
@@ -15173,10 +15173,6 @@
     {
      "s": "s",
      "m": "subsidy per unit"
-    },
-    {
-     "s": "a",
-     "m": "where demand hits the price axis (p = a − b·Q)"
     },
     {
      "s": "p_b",
@@ -15204,7 +15200,7 @@
    "goal": "Market Q vs socially best Q, the deadweight loss ⟨= value of trades that no longer happen⟩, and the tax / subsidy ⟨= the government pays per unit⟩ that fixes it.",
    "steps": [
     {
-     "t": "Market (externality ⟨= an effect on people outside the deal⟩ ignored): demand = supply as usual.",
+     "t": "Find the market outcome (externality ⟨= an effect on people outside the deal⟩ ignored) by setting demand equal to supply as usual.",
      "m": [
       "P_D(Q) = P_S(Q) → Q_market, p_market"
      ],
@@ -15216,13 +15212,13 @@
      ]
     },
     {
-     "t": "Producers internalise ⟨= take it into account in their own decision⟩ the benefit → **supply shifts down** by MB_E (the extra benefit to other people from each unit).",
+     "t": "Shift **supply down** by MB_E (the extra benefit to other people from each unit), because producers internalise ⟨= take it into account in their own decision⟩ the benefit.",
      "m": [
       "p = P_S(Q) − MB_E"
      ]
     },
     {
-     "t": "Socially best Q: set the shifted curve equal to the other one.",
+     "t": "Find the socially best Q by setting the shifted supply equal to demand.",
      "m": [
       "→ Q_social"
      ],
@@ -15234,7 +15230,7 @@
      ]
     },
     {
-     "t": "DWL = triangle between Q_social and Q_market. Height = gap between the shifted curve and the other curve at Q_market.",
+     "t": "Find the DWL ⟨= deadweight loss⟩ as the triangle between Q_social and Q_market. Its height is the gap between the shifted supply and demand at Q_market.",
      "m": [
       "DWL = ½·|Q_market − Q_social|·(height at Q_market)"
      ],
@@ -15246,7 +15242,7 @@
      ]
     },
     {
-     "t": "Fix: tax (harm) or subsidy (benefit) **= the external effect per unit**, on the same side that causes it.",
+     "t": "Fix the externality with a tax (harm) or a subsidy (benefit) **= the external effect per unit**, put on the same side that causes it.",
      "m": [
       "t* = MC_E   ·   s* = MB_E",
       "why: a subsidy s shifts the market like adding s to the curve → s = MB_E lands exactly on Q_social"
@@ -15347,6 +15343,10 @@
      "m": "deadweight loss"
     },
     {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
      "s": "t",
      "m": "tax per unit"
     },
@@ -15357,10 +15357,6 @@
     {
      "s": "s",
      "m": "subsidy per unit"
-    },
-    {
-     "s": "a",
-     "m": "where demand hits the price axis (p = a − b·Q)"
     }
    ]
   },
@@ -15526,13 +15522,13 @@
      ]
     },
     {
-     "t": "The planner's **preferred cell** is the one with the biggest W.",
+     "t": "Pick the cell with the biggest W — that is the planner's **preferred cell**.",
      "m": [
       "planner's choice = the cell with max W"
      ]
     },
     {
-     "t": "**New matrix**: both players now get W in every cell (the same number twice).",
+     "t": "Write the **new matrix** by giving both players W in every cell (the same number twice).",
      "m": [
       "new payoffs in each cell: (W, W)"
      ]
@@ -15544,7 +15540,7 @@
      ]
     },
     {
-     "t": "**Only NE?** If another cell is also a NE, the plan fails — players can get stuck in a worse cell because nobody can improve by moving **alone**.",
+     "t": "Check that the planner's cell is the **only NE**. If another cell is also a NE, the plan fails — players can get stuck in a worse cell because nobody can improve by moving **alone**.",
      "m": [
       "unique ⇔ no other cell is a best reply for both"
      ]
@@ -15635,7 +15631,7 @@
      ]
     },
     {
-     "t": "Look at the **other player**: when you play your part of the target, what does he get from his **best alternative** action?",
+     "t": "Find the gap for the **other player**: when you play your part of the target, compare what he gets from his **best alternative** action with what he gets in the target cell.",
      "m": [
       "gap = u_other(best alternative) − u_other(target)"
      ]
@@ -15757,25 +15753,25 @@
    "goal": "The smallest C, the new matrix and the NE — and what happens when both commit.",
    "steps": [
     {
-     "t": "**Goal**: make your unwanted action **strictly worse** than your other action **in every case**, so the other player knows you'll never play it.",
+     "t": "Make your unwanted action **strictly worse** than your other action **in every case**, so the other player knows you'll never play it.",
      "m": [
       "u_you(bad, b) − C < u_you(good, b) for every action b of the other player"
      ]
     },
     {
-     "t": "For each action b of the other player, compute the gap between your bad and good action.",
+     "t": "Find the gap between your bad and your good action for each action b of the other player.",
      "m": [
       "gap_b = u_you(bad, b) − u_you(good, b)"
      ]
     },
     {
-     "t": "C must beat the **largest** gap (strictly). Integer: the next whole number.",
+     "t": "Choose C bigger than the **largest** gap (strictly). If C must be an integer, take the next whole number.",
      "m": [
       "C > max_b gap_b  →  C_min = max gap + 1"
      ]
     },
     {
-     "t": "**New matrix**: subtract C from all your payoffs of that action. The other player now best-responds to your committed action.",
+     "t": "Write the **new matrix** by subtracting C from all your payoffs of the bad action. The other player now best-responds to your committed action.",
      "m": [
       "u_you(bad, ·) − C"
      ]
@@ -16081,25 +16077,25 @@
      ]
     },
     {
-     "t": "**Plain letter inside** (Q, q, p, x) = still unknown → keep the formula and **solve**.",
+     "t": "Keep the formula and **solve** when there's a **plain letter inside** (Q, q, p, x) — it is still unknown.",
      "m": [
       "P_D(Q) = P_S(Q)  →  200 − 2Q = 2Q  →  Q = 50"
      ]
     },
     {
-     "t": "**Letter with a mark** (Q*, Q_c, q_LR, p̄, p_LR …) = a number you already found → **put it in**.",
+     "t": "**Put in** the number when the letter has a mark (Q*, Q_c, q_LR, p̄, p_LR …) — it's a number you already found.",
      "m": [
       "P* = P_D(Q*) with Q* = 65  →  200 − 2·65 = 70"
      ]
     },
     {
-     "t": "**A number inside** → put it in straight away.",
+     "t": "Put **a number inside** the brackets straight into the formula.",
      "m": [
       "TC = q² + 4q + 16  →  TC(3) = 9 + 12 + 16 = 37"
      ]
     },
     {
-     "t": "**Value given in the question** (\"the price is 10\") → that's known too; the solver writes it as p̂ (a hat) — put it in.",
+     "t": "Put in a **value given in the question** (\"the price is 10\") too — it's known; the solver writes it as p̂ (a hat).",
      "m": [
       "Q_D(p̂) with p̂ = 10:  Q = 40 − 10 = 30"
      ]
@@ -16111,7 +16107,7 @@
      ]
     },
     {
-     "t": "Two letters: U(x, y) → put in both.",
+     "t": "Put in both numbers when there are two letters, as in U(x, y).",
      "m": [
       "U = x^{0.5}·y^{0.5}  →  U(4, 9) = 2·3 = 6"
      ]
@@ -16214,31 +16210,31 @@
      ]
     },
     {
-     "t": "**Competition**: demand meets supply (= MC). Price = MC.",
+     "t": "Find the **competition** outcome by setting demand equal to supply (= MC) to get Q_c. Price = MC.",
      "m": [
       "P_D(Q) = MC(Q) → Q_c ,  p_c = P_D(Q_c)"
      ]
     },
     {
-     "t": "**Monopoly**: the same MC, but MR = MC. Price read from demand.",
+     "t": "Find the **monopoly** outcome with the same MC, but set MR = MC to get Q_m. Read the price from demand.",
      "m": [
       "MR(Q) = MC(Q) → Q_m ,  p_m = P_D(Q_m)"
      ]
     },
     {
-     "t": "**Competition → monopoly** (you're given supply): use the inverse supply as MC, build MR from demand, set MR = MC.",
+     "t": "Go from **competition → monopoly** (you're given supply) by using the inverse supply as MC, building MR from demand and setting MR = MC.",
      "m": [
       "MC(Q) = P_S(Q)"
      ]
     },
     {
-     "t": "**Monopoly → competition** (you're given the monopolist's TC ⟨= total cost⟩): MC = dTC/dQ is the supply curve; set demand = MC.",
+     "t": "Go from **monopoly → competition** (you're given the monopolist's TC ⟨= total cost⟩) by finding MC = dTC/dQ, which is the supply curve, and setting demand = MC.",
      "m": [
       "MC = dTC/dQ → P_D(Q) = MC(Q)"
      ]
     },
     {
-     "t": "**Compare**: the monopoly sells **less** at a **higher** price; CS ⟨= consumer surplus⟩ falls, PS ⟨= producer surplus⟩ rises, and the lost trades are the DWL ⟨= deadweight loss⟩.",
+     "t": "Compare monopoly with competition. The monopoly sells **less** at a **higher** price; CS ⟨= consumer surplus⟩ falls, PS ⟨= producer surplus⟩ rises, and the lost trades are the DWL ⟨= deadweight loss⟩.",
      "m": [
       "Q_m < Q_c ,  p_m > p_c ,  DWL = area between demand and MC from Q_m to Q_c"
      ]
@@ -16344,16 +16340,16 @@
      "m": "where demand hits the price axis (p = a − b·Q)"
     },
     {
+     "s": "Q_c",
+     "m": "the competitive quantity (where price = MC)"
+    },
+    {
      "s": "P_D",
      "m": "demand written as price: p = …"
     },
     {
      "s": "Q",
      "m": "quantity (whole market)"
-    },
-    {
-     "s": "Q_c",
-     "m": "the competitive quantity (where price = MC)"
     },
     {
      "s": "p_c",
@@ -16418,37 +16414,37 @@
    "goal": "Short run (q, profit, number of firms) → direction (entry or exit) → long run (price, q, number of firms) → comparison.",
    "steps": [
     {
-     "t": "**Short run** (n fixed, price given): each firm sets p = MC ⟨= marginal cost⟩.",
+     "t": "Find each firm's short-run output q_SR by setting p = MC (**short run**: n fixed, price given).",
      "m": [
       "p_SR = MC(q) → q_SR"
      ]
     },
     {
-     "t": "Short-run profit — and keep producing only if p ≥ min AVC ⟨= average variable cost⟩.",
+     "t": "Find short-run profit as revenue minus TC ⟨= total cost⟩. Keep producing only if p ≥ min AVC ⟨= average variable cost⟩.",
      "m": [
       "π_SR = p_SR·q_SR − TC(q_SR)"
      ]
     },
     {
-     "t": "Short-run number of firms from market demand ⟨= everyone's demand added up⟩.",
+     "t": "Find the short-run number of firms by dividing market demand ⟨= everyone's demand added up⟩ at p_SR by each firm's q_SR.",
      "m": [
       "n_SR = Q_D(p_SR) / q_SR"
      ]
     },
     {
-     "t": "**Direction**: profit > 0 → firms **enter** (price falls). Profit < 0 → firms **leave** (price rises). Profit = 0 → nothing changes.",
+     "t": "Read the **direction** from profit: profit > 0 → firms **enter** (price falls). Profit < 0 → firms **leave** (price rises). Profit = 0 → nothing changes.",
      "m": [
       "π_SR > 0 → entry ,  π_SR < 0 → exit"
      ]
     },
     {
-     "t": "**Long run**: entry/exit stops when profit = 0, i.e. at the bottom of AC ⟨= average cost⟩.",
+     "t": "Find the **long run** at the bottom of AC: entry/exit stops there because profit = 0.",
      "m": [
       "dAC/dq = 0 → q_LR ,  p_LR = min AC"
      ]
     },
     {
-     "t": "Long-run quantity and number of firms.",
+     "t": "Find the long-run quantity by putting p_LR into market demand, then the number of firms by dividing Q_LR by q_LR.",
      "m": [
       "Q_LR = Q_D(p_LR) ,  n_LR = Q_LR / q_LR ,  π_LR = 0"
      ]
@@ -16542,8 +16538,8 @@
    },
    "symbols": [
     {
-     "s": "n",
-     "m": "number of firms"
+     "s": "q_SR",
+     "m": "one firm's output in the short run"
     },
     {
      "s": "p",
@@ -16554,6 +16550,10 @@
      "m": "marginal cost = dTC/dq (extra cost of one more unit)"
     },
     {
+     "s": "n",
+     "m": "number of firms"
+    },
+    {
      "s": "p_SR",
      "m": "the short-run price"
     },
@@ -16562,16 +16562,12 @@
      "m": "quantity of ONE firm"
     },
     {
-     "s": "q_SR",
-     "m": "one firm's output in the short run"
+     "s": "TC",
+     "m": "total cost"
     },
     {
      "s": "AVC",
      "m": "average variable cost = VC / q"
-    },
-    {
-     "s": "TC",
-     "m": "total cost"
     },
     {
      "s": "n_SR",
@@ -16580,10 +16576,6 @@
     {
      "s": "Q_D",
      "m": "quantity demanded (demand written as Q = …)"
-    },
-    {
-     "s": "e",
-     "m": "the number in front of q in TC"
     },
     {
      "s": "AC",

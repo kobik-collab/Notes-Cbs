@@ -2629,12 +2629,12 @@ N["cc-cd"]["spot"].append("The question **only** asks for the optimal bundle —
 recipe("cc-cd-full", "Consumer choice", "Cobb-Douglas — the full method / \"substitution method\" (MRS = price ratio)", short="Cobb-Douglas full method",
  spot=["U = x^{a}·y^{b} **and** the question says \"show all steps\", \"derive the MRS\", \"use the tangency condition\" or \"use the substitution method\""],
  goal="The optimal bundle, with every step of the method shown.",
- steps=[("Marginal utilities: take the derivative of U for each good.", "MU_x = ∂U/∂x ,  MU_y = ∂U/∂y"),
-        ("MRS: divide them and cancel.", "MRS = MU_x / MU_y = (a·y) / (b·x)"),
-        ("Tangency: at the optimum the MRS equals the price ratio. Solve for y in terms of x.", "MRS = p_x / p_y  →  y = (b/a)·(p_x/p_y)·x"),
-        ("Put that y into the budget and solve for x.", "p_x·x + p_y·y = M  →  x*"),
-        ("Find y* from step 3. Check with the shortcut: you should get the same numbers.", "y* = (b/a)·(p_x/p_y)·x*")],
- traps=["If they say **\"substitution method\"**: write y = (M − p_x·x)/p_y, put it into U, set dU/dx = 0. Same answer.",
+ steps=[("Find the marginal utilities by taking the derivative of U with respect to x, then with respect to y.", "MU_x = ∂U/∂x ,  MU_y = ∂U/∂y"),
+        ("Find the MRS by dividing MU_x by MU_y and cancelling.", "MRS = MU_x / MU_y = (a·y) / (b·x)"),
+        ("Set the MRS equal to the price ratio and solve for y in terms of x.", "MRS = p_x / p_y  →  y = (b/a)·(p_x/p_y)·x"),
+        ("Put that y into the budget and solve for x*.", "p_x·x + p_y·y = M  →  x*"),
+        ("Find y* by putting x* into the equation from step 3. Check with the shortcut: you should get the same numbers.", "y* = (b/a)·(p_x/p_y)·x*")],
+ traps=["Some teachers mean another version by **\"substitution method\"**: write y = (M − p_x·x)/p_y, put it into U, set dU/dx = 0. Same answer. If the question asks for the MRS, use the steps above.",
         "If they say **\"Lagrangian\"**: use the Lagrangian page (λ = MU_x/p_x)."],
  examples=[("Retake 2025/26 · Q1 A (full method)", "U = x^{1/4}·y^{3/4}, M = 80, p_x = 4, p_y = 2.",
    [L("MU_x = ∂U/∂x ,  MU_y = ∂U/∂y", "MU_x = ¼·x^{−3/4}·y^{3/4} ,  MU_y = ¾·x^{1/4}·y^{−1/4}"),
@@ -3750,6 +3750,22 @@ for o in N["start"]["options"]:
     if o["to"] == "risk": o["note"] = "Will probably not be on the exam"
 
 N["d-dictator"].pop("freq", None)
+# ============================================================ STEP WORDING: every step starts with what you DO ("Find X by…", "Set A equal to B and solve for…")
+_swdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "step_wording")
+if os.environ.get("DUMP_STEPS"):
+    json.dump({f"{k}#{i}": dict(title=n["title"], t=st["t"], m=st.get("m", [])) for k, n in N.items() if n["type"] == "recipe" for i, st in enumerate(n["steps"])},
+              open(os.environ["DUMP_STEPS"], "w"), ensure_ascii=False, indent=1)
+if os.path.isdir(_swdir):
+    _sw = {}
+    for f in sorted(os.listdir(_swdir)):
+        if f.endswith(".json"): _sw.update(json.load(open(os.path.join(_swdir, f))))
+    _miss = 0
+    for key, txt in _sw.items():
+        k, i = key.rsplit("#", 1); i = int(i)
+        if k in N and i < len(N[k]["steps"]): N[k]["steps"][i]["t"] = txt
+        else: _miss += 1
+    print("step wording overrides:", len(_sw), "missing:", _miss)
+
 # ============================================================ GLOSSARY: explain each term the first time it is used on a page
 # Rendered as a small grey "(= …)" after the term. Marker syntax: ⟨= gloss⟩ (both renderers turn it into a span).
 GLOSS = [
