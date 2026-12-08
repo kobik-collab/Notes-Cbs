@@ -9283,7 +9283,9 @@
      ]
     }
    ],
-   "traps": [],
+   "traps": [
+    "**Two meanings of \"substitution method\".** If the question also says \"derive the MRS\" / \"show the MRS\", use the page **Cobb-Douglas — the full method** instead (Consumer choice → Cobb-Douglas) (MRS = price ratio, then substitute into the budget). This page's version puts the budget into U."
+   ],
    "examples": [
     {
      "src": "Practice (not from an exam)",
@@ -13700,7 +13702,7 @@
   "cc-cd-full": {
    "type": "recipe",
    "tag": "Consumer choice",
-   "title": "Cobb-Douglas — the full method (MRS = price ratio)",
+   "title": "Cobb-Douglas — the full method / \"substitution method\" (MRS = price ratio)",
    "short": "Cobb-Douglas full method",
    "spot": [
     "U = x^{a}·y^{b} **and** the question says \"show all steps\", \"derive the MRS\", \"use the tangency condition\" or \"use the substitution method\""
@@ -13760,7 +13762,8 @@
    ],
    "traps": [
     "If they say **\"substitution method\"**: write y = (M − p_x·x)/p_y, put it into U, set dU/dx = 0. Same answer.",
-    "If they say **\"Lagrangian ⟨= a way to maximise with a constraint⟩\"**: use the Lagrangian page (λ = MU_x/p_x)."
+    "If they say **\"Lagrangian ⟨= a way to maximise with a constraint⟩\"**: use the Lagrangian page (λ = MU_x/p_x).",
+    "**Also called the \"substitution method\".** On past exams (e.g. Regular 2023/24 Q2 A) \"use the substitution method, show the MRS\" means THIS page: MRS = price ratio, solve for y, then substitute that y into the budget."
    ],
    "examples": [
     {
@@ -13892,7 +13895,7 @@
      "stars": 5
     },
     {
-     "label": "Full method (MRS = price ratio)",
+     "label": "Full method = \"substitution method\" (MRS = price ratio)",
      "cue": "\"Show all steps\", \"derive the MRS\", \"use the substitution method\" → show MU ⟨= marginal utility⟩, MRS ⟨= marginal rate of substitution — how much y you'd give for one more x⟩, tangency, budget.",
      "to": "cc-cd-full",
      "stars": 2

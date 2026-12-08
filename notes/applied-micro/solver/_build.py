@@ -2626,7 +2626,7 @@ print("recipes with a write-up:", sum(1 for n in N.values() if n["type"] == "rec
 # --- Cobb-Douglas
 N["cc-cd"]["title"] = "Cobb-Douglas — the shortcut (budget shares)"; N["cc-cd"]["short"] = "Cobb-Douglas shortcut"
 N["cc-cd"]["spot"].append("The question **only** asks for the optimal bundle — it does **not** say \"show all steps\", \"derive the MRS\" or \"use the substitution method\"")
-recipe("cc-cd-full", "Consumer choice", "Cobb-Douglas — the full method (MRS = price ratio)", short="Cobb-Douglas full method",
+recipe("cc-cd-full", "Consumer choice", "Cobb-Douglas — the full method / \"substitution method\" (MRS = price ratio)", short="Cobb-Douglas full method",
  spot=["U = x^{a}·y^{b} **and** the question says \"show all steps\", \"derive the MRS\", \"use the tangency condition\" or \"use the substitution method\""],
  goal="The optimal bundle, with every step of the method shown.",
  steps=[("Marginal utilities: take the derivative of U for each good.", "MU_x = ∂U/∂x ,  MU_y = ∂U/∂y"),
@@ -2659,7 +2659,7 @@ N["cc-cd-full"]["write"] = """**Find Anna's optimal bundle, showing all steps.**
 choice("cc-cd-choose", "Cobb-Douglas: shortcut or full method?", short="Cobb-Douglas", help=
 "**Rule:** use the shortcut unless the question tells you to show the method. If it says \"show\", \"derive\", \"tangency\", \"substitution method\" or \"Lagrangian\", use the full method — the shortcut alone won't get full marks.", options=[
  ("Shortcut (budget shares)", "The question just asks for the optimal bundle. Shares a/(a+b) → done in 3 lines.", "cc-cd"),
- ("Full method (MRS = price ratio)", "\"Show all steps\", \"derive the MRS\", \"use the substitution method\" → show MU, MRS, tangency, budget.", "cc-cd-full"),
+ ("Full method = \"substitution method\" (MRS = price ratio)", "\"Show all steps\", \"derive the MRS\", \"use the substitution method\" → show MU, MRS, tangency, budget.", "cc-cd-full"),
  ("Lagrangian", "\"Use the Lagrangian\" → set up 𝓛 and its three conditions.", "cc-lagrange"),
 ])
 for o in N["cc-best"]["options"]:
@@ -3973,6 +3973,10 @@ for k, n in N.items():
     found.sort()
     if found: n["symbols"] = [dict(s=sy, m=me) for _, sy, me in found]
 print("pages with a symbol legend:", sum(1 for n in N.values() if n.get("symbols")))
+
+# ---- "substitution method" naming (Jakob agreed, Dec 8)
+add_trap("cc-cd-full", "**Also called the \"substitution method\".** On past exams (e.g. Regular 2023/24 Q2 A) \"use the substitution method, show the MRS\" means THIS page: MRS = price ratio, solve for y, then substitute that y into the budget.")
+add_trap("cc-lagrange", "**Two meanings of \"substitution method\".** If the question also says \"derive the MRS\" / \"show the MRS\", use the page **Cobb-Douglas — the full method** instead (Consumer choice → Cobb-Douglas) (MRS = price ratio, then substitute into the budget). This page's version puts the budget into U.")
 
 out = dict(title="Exam question solver", start="start", nodes=N)
 p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "solver.json")
