@@ -4063,7 +4063,7 @@
     {
      "t": "Find Q_social by setting demand equal to social cost.",
      "m": [
-      "P_D(Q) = P_S(Q) + MC_E → Q_social",
+      "a − b·Q = (e + MC_E) + f·Q → Q_social",
       "a − b·Q = e + f·Q + MC_E  →  Q_social = (a − e − MC_E)/(b + f)"
      ],
      "tools": [
@@ -4121,7 +4121,7 @@
        "n": "Market: 1200 − 4Q = 2Q → Q = 200"
       },
       {
-       "s": "P_D(Q) = P_S(Q) + MC_E → Q_social",
+       "s": "a − b·Q = (e + MC_E) + f·Q → Q_social",
        "n": "Social: 1200 − 4Q = 2Q + 480 → Q = 120"
       },
       {
@@ -4166,24 +4166,16 @@
      "m": "the quantity that is best for society"
     },
     {
-     "s": "P_D",
-     "m": "demand written as price: p = …"
-    },
-    {
-     "s": "Q",
-     "m": "quantity (whole market)"
-    },
-    {
-     "s": "P_S",
-     "m": "supply written as price: p = …"
-    },
-    {
      "s": "a",
      "m": "where demand hits the price axis (p = a − b·Q)"
     },
     {
      "s": "b",
      "m": "slope of demand (p = a − b·Q)"
+    },
+    {
+     "s": "Q",
+     "m": "quantity (whole market)"
     },
     {
      "s": "e",
@@ -4200,6 +4192,14 @@
     {
      "s": "MR",
      "m": "marginal revenue (extra revenue from one more unit)"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
     },
     {
      "s": "Q_market",
@@ -4225,7 +4225,7 @@
     {
      "t": "Find social demand by adding MB_E to private demand.",
      "m": [
-      "P_social(Q) = P_D(Q) + MB_E"
+      "New demand:  p = (a + MB_E) − b·Q"
      ],
      "tools": [
       {
@@ -4271,7 +4271,7 @@
        "n": "\"the marginal externality benefit … is actually MB_E = 40\" → the benefit to OTHER people per vaccine"
       },
       {
-       "s": "P_D(Q) + MB_E = P_S(Q) → Q_social",
+       "s": "(a + MB_E) − b·Q = e + f·Q → Q_social",
        "n": "240 − 2Q = 2Q → Q = 60, price = 120"
       },
       {
@@ -4307,20 +4307,8 @@
      "m": "marginal external benefit: benefit to OTHER people per unit"
     },
     {
-     "s": "Q",
-     "m": "quantity (whole market)"
-    },
-    {
-     "s": "P_D",
-     "m": "demand written as price: p = …"
-    },
-    {
-     "s": "Q_social",
-     "m": "the quantity that is best for society"
-    },
-    {
-     "s": "P_S",
-     "m": "supply written as price: p = …"
+     "s": "p",
+     "m": "price"
     },
     {
      "s": "a",
@@ -4331,6 +4319,18 @@
      "m": "slope of demand (p = a − b·Q)"
     },
     {
+     "s": "Q",
+     "m": "quantity (whole market)"
+    },
+    {
+     "s": "Q_social",
+     "m": "the quantity that is best for society"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
+    },
+    {
      "s": "e",
      "m": "where supply hits the price axis (p = e + f·Q)"
     },
@@ -4339,12 +4339,12 @@
      "m": "slope of supply (p = e + f·Q)"
     },
     {
-     "s": "p",
-     "m": "price"
-    },
-    {
      "s": "s",
      "m": "subsidy per unit"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
     }
    ]
   },
@@ -14665,7 +14665,9 @@
     {
      "t": "Find the market outcome (externality ⟨= an effect on people outside the deal⟩ ignored) by setting demand equal to supply as usual.",
      "m": [
-      "P_D(Q) = P_S(Q) → Q_market, p_market"
+      "Demand p = a − b·Q ,  supply p = e + f·Q",
+      "Set them equal:  a − b·Q = e + f·Q  →  (b + f)·Q = a − e  →  Q_market = (a − e)/(b + f)",
+      "p_market = a − b·Q_market   (put Q_market into demand)"
      ],
      "tools": [
       {
@@ -14675,15 +14677,18 @@
      ]
     },
     {
-     "t": "Shift **demand down** by MC_E (the extra harm to other people from each unit), because buyers internalise ⟨= take it into account in their own decision⟩ the harm.",
+     "t": "Shift **demand down** by MC_E (the extra harm to other people from each unit), because buyers internalise ⟨= take it into account in their own decision⟩ the harm. **You don't set anything equal and you don't solve here.** You just write a NEW demand formula: take the demand formula and subtract MC_E to the number at the front.",
      "m": [
-      "p = P_D(Q) − MC_E"
+      "Old demand:  p = a − b·Q",
+      "New demand:  p = (a − MC_E) − b·Q",
+      "Example with MC_E = 6:  demand p = 90 − 2Q  →  new demand p = 84 − 2Q"
      ]
     },
     {
      "t": "Find the socially best Q by setting the shifted demand equal to supply.",
      "m": [
-      "→ Q_social"
+      "(a − MC_E) − b·Q = e + f·Q  →  (b + f)·Q = a − MC_E − e  →  Q_social = (a − MC_E − e)/(b + f)",
+      "p_social = e + f·Q_social   (put Q_social into supply)"
      ],
      "tools": [
       {
@@ -14727,7 +14732,7 @@
        "n": "150 − 3Q = 10 + Q → 4Q = 140 → Q_market = 35, p = 45"
       },
       {
-       "s": "p = P_D(Q) − MC_E",
+       "s": "New demand:  p = (a − MC_E) − b·Q",
        "n": "p = 150 − 3Q − 20 = 130 − 3Q"
       },
       {
@@ -14765,16 +14770,28 @@
    },
    "symbols": [
     {
-     "s": "P_D",
-     "m": "demand written as price: p = …"
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "b",
+     "m": "slope of demand (p = a − b·Q)"
     },
     {
      "s": "Q",
      "m": "quantity (whole market)"
     },
     {
-     "s": "P_S",
-     "m": "supply written as price: p = …"
+     "s": "e",
+     "m": "where supply hits the price axis (p = e + f·Q)"
+    },
+    {
+     "s": "f",
+     "m": "slope of supply (p = e + f·Q)"
     },
     {
      "s": "Q_market",
@@ -14785,20 +14802,12 @@
      "m": "marginal external cost: harm to OTHER people per unit"
     },
     {
-     "s": "p",
-     "m": "price"
-    },
-    {
      "s": "Q_social",
      "m": "the quantity that is best for society"
     },
     {
      "s": "DWL",
      "m": "deadweight loss"
-    },
-    {
-     "s": "a",
-     "m": "where demand hits the price axis (p = a − b·Q)"
     },
     {
      "s": "t",
@@ -14811,6 +14820,14 @@
     {
      "s": "MB_E",
      "m": "marginal external benefit: benefit to OTHER people per unit"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
     }
    ]
   },
@@ -14828,7 +14845,9 @@
     {
      "t": "Find the market outcome (externality ⟨= an effect on people outside the deal⟩ ignored) by setting demand equal to supply as usual.",
      "m": [
-      "P_D(Q) = P_S(Q) → Q_market, p_market"
+      "Demand p = a − b·Q ,  supply p = e + f·Q",
+      "Set them equal:  a − b·Q = e + f·Q  →  (b + f)·Q = a − e  →  Q_market = (a − e)/(b + f)",
+      "p_market = a − b·Q_market   (put Q_market into demand)"
      ],
      "tools": [
       {
@@ -14838,15 +14857,18 @@
      ]
     },
     {
-     "t": "Shift **supply up** by MC_E (the extra harm to other people from each unit), because producers internalise ⟨= take it into account in their own decision⟩ the harm.",
+     "t": "Shift **supply up** by MC_E (the extra harm to other people from each unit), because producers internalise ⟨= take it into account in their own decision⟩ the harm. **You don't set anything equal and you don't solve here.** You just write a NEW supply formula: take the supply formula and add MC_E to the number at the front.",
      "m": [
-      "p = P_S(Q) + MC_E"
+      "Old supply:  p = e + f·Q",
+      "New supply:  p = (e + MC_E) + f·Q",
+      "Example with MC_E = 6:  supply p = 10 + 3Q  →  new supply p = 16 + 3Q"
      ]
     },
     {
      "t": "Find the socially best Q by setting the shifted supply equal to demand.",
      "m": [
-      "→ Q_social"
+      "a − b·Q = (e + MC_E) + f·Q  →  (b + f)·Q = a − e − MC_E  →  Q_social = (a − e − MC_E)/(b + f)",
+      "p_social = a − b·Q_social   (put Q_social into demand)"
      ],
      "tools": [
       {
@@ -14890,7 +14912,7 @@
        "n": "150 − 3Q = 10 + Q → 4Q = 140 → Q_market = 35, p = 45"
       },
       {
-       "s": "p = P_S(Q) + MC_E",
+       "s": "New supply:  p = (e + MC_E) + f·Q",
        "n": "p = 10 + Q + 20 = 30 + Q"
       },
       {
@@ -14928,16 +14950,28 @@
    },
    "symbols": [
     {
-     "s": "P_D",
-     "m": "demand written as price: p = …"
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "b",
+     "m": "slope of demand (p = a − b·Q)"
     },
     {
      "s": "Q",
      "m": "quantity (whole market)"
     },
     {
-     "s": "P_S",
-     "m": "supply written as price: p = …"
+     "s": "e",
+     "m": "where supply hits the price axis (p = e + f·Q)"
+    },
+    {
+     "s": "f",
+     "m": "slope of supply (p = e + f·Q)"
     },
     {
      "s": "Q_market",
@@ -14948,20 +14982,12 @@
      "m": "marginal external cost: harm to OTHER people per unit"
     },
     {
-     "s": "p",
-     "m": "price"
-    },
-    {
      "s": "Q_social",
      "m": "the quantity that is best for society"
     },
     {
      "s": "DWL",
      "m": "deadweight loss"
-    },
-    {
-     "s": "a",
-     "m": "where demand hits the price axis (p = a − b·Q)"
     },
     {
      "s": "t",
@@ -14974,6 +15000,14 @@
     {
      "s": "MB_E",
      "m": "marginal external benefit: benefit to OTHER people per unit"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
     }
    ]
   },
@@ -14991,7 +15025,9 @@
     {
      "t": "Find the market outcome (externality ⟨= an effect on people outside the deal⟩ ignored) by setting demand equal to supply as usual.",
      "m": [
-      "P_D(Q) = P_S(Q) → Q_market, p_market"
+      "Demand p = a − b·Q ,  supply p = e + f·Q",
+      "Set them equal:  a − b·Q = e + f·Q  →  (b + f)·Q = a − e  →  Q_market = (a − e)/(b + f)",
+      "p_market = a − b·Q_market   (put Q_market into demand)"
      ],
      "tools": [
       {
@@ -15001,15 +15037,18 @@
      ]
     },
     {
-     "t": "Shift **demand up** by MB_E (the extra benefit to other people from each unit), because buyers internalise ⟨= take it into account in their own decision⟩ the benefit.",
+     "t": "Shift **demand up** by MB_E (the extra benefit to other people from each unit), because buyers internalise ⟨= take it into account in their own decision⟩ the benefit. **You don't set anything equal and you don't solve here.** You just write a NEW demand formula: take the demand formula and add MB_E to the number at the front.",
      "m": [
-      "p = P_D(Q) + MB_E"
+      "Old demand:  p = a − b·Q",
+      "New demand:  p = (a + MB_E) − b·Q",
+      "Example with MB_E = 6:  demand p = 90 − 2Q  →  new demand p = 96 − 2Q"
      ]
     },
     {
      "t": "Find the socially best Q by setting the shifted demand equal to supply.",
      "m": [
-      "→ Q_social"
+      "(a + MB_E) − b·Q = e + f·Q  →  (b + f)·Q = a + MB_E − e  →  Q_social = (a + MB_E − e)/(b + f)",
+      "p_social = e + f·Q_social   (put Q_social into supply)"
      ],
      "tools": [
       {
@@ -15074,7 +15113,7 @@
        "n": "\"the marginal externality benefit … is actually MB_E = 40\" → the benefit to OTHER people per vaccine"
       },
       {
-       "s": "p = P_D(Q) + MB_E",
+       "s": "New demand:  p = (a + MB_E) − b·Q",
        "n": "p = 200 − 2Q + 40 = 240 − 2Q"
       },
       {
@@ -15111,7 +15150,7 @@
        "n": "150 − 3Q = 10 + Q → 4Q = 140 → Q_market = 35, p = 45"
       },
       {
-       "s": "p = P_D(Q) + MB_E",
+       "s": "New demand:  p = (a + MB_E) − b·Q",
        "n": "p = 150 − 3Q + 20 = 170 − 3Q"
       },
       {
@@ -15158,16 +15197,28 @@
    },
    "symbols": [
     {
-     "s": "P_D",
-     "m": "demand written as price: p = …"
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "b",
+     "m": "slope of demand (p = a − b·Q)"
     },
     {
      "s": "Q",
      "m": "quantity (whole market)"
     },
     {
-     "s": "P_S",
-     "m": "supply written as price: p = …"
+     "s": "e",
+     "m": "where supply hits the price axis (p = e + f·Q)"
+    },
+    {
+     "s": "f",
+     "m": "slope of supply (p = e + f·Q)"
     },
     {
      "s": "Q_market",
@@ -15178,20 +15229,12 @@
      "m": "marginal external benefit: benefit to OTHER people per unit"
     },
     {
-     "s": "p",
-     "m": "price"
-    },
-    {
      "s": "Q_social",
      "m": "the quantity that is best for society"
     },
     {
      "s": "DWL",
      "m": "deadweight loss"
-    },
-    {
-     "s": "a",
-     "m": "where demand hits the price axis (p = a − b·Q)"
     },
     {
      "s": "t",
@@ -15204,6 +15247,14 @@
     {
      "s": "s",
      "m": "subsidy per unit"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
     },
     {
      "s": "p_b",
@@ -15233,7 +15284,9 @@
     {
      "t": "Find the market outcome (externality ⟨= an effect on people outside the deal⟩ ignored) by setting demand equal to supply as usual.",
      "m": [
-      "P_D(Q) = P_S(Q) → Q_market, p_market"
+      "Demand p = a − b·Q ,  supply p = e + f·Q",
+      "Set them equal:  a − b·Q = e + f·Q  →  (b + f)·Q = a − e  →  Q_market = (a − e)/(b + f)",
+      "p_market = a − b·Q_market   (put Q_market into demand)"
      ],
      "tools": [
       {
@@ -15243,15 +15296,18 @@
      ]
     },
     {
-     "t": "Shift **supply down** by MB_E (the extra benefit to other people from each unit), because producers internalise ⟨= take it into account in their own decision⟩ the benefit.",
+     "t": "Shift **supply down** by MB_E (the extra benefit to other people from each unit), because producers internalise ⟨= take it into account in their own decision⟩ the benefit. **You don't set anything equal and you don't solve here.** You just write a NEW supply formula: take the supply formula and subtract MB_E to the number at the front.",
      "m": [
-      "p = P_S(Q) − MB_E"
+      "Old supply:  p = e + f·Q",
+      "New supply:  p = (e − MB_E) + f·Q",
+      "Example with MB_E = 6:  supply p = 10 + 3Q  →  new supply p = 4 + 3Q"
      ]
     },
     {
      "t": "Find the socially best Q by setting the shifted supply equal to demand.",
      "m": [
-      "→ Q_social"
+      "a − b·Q = (e − MB_E) + f·Q  →  (b + f)·Q = a − e + MB_E  →  Q_social = (a − e + MB_E)/(b + f)",
+      "p_social = a − b·Q_social   (put Q_social into demand)"
      ],
      "tools": [
       {
@@ -15295,7 +15351,7 @@
        "n": "150 − 3Q = 10 + Q → 4Q = 140 → Q_market = 35, p = 45"
       },
       {
-       "s": "p = P_S(Q) − MB_E",
+       "s": "New supply:  p = (e − MB_E) + f·Q",
        "n": "p = 10 + Q − 20 = −10 + Q"
       },
       {
@@ -15342,16 +15398,28 @@
    },
    "symbols": [
     {
-     "s": "P_D",
-     "m": "demand written as price: p = …"
+     "s": "p",
+     "m": "price"
+    },
+    {
+     "s": "a",
+     "m": "where demand hits the price axis (p = a − b·Q)"
+    },
+    {
+     "s": "b",
+     "m": "slope of demand (p = a − b·Q)"
     },
     {
      "s": "Q",
      "m": "quantity (whole market)"
     },
     {
-     "s": "P_S",
-     "m": "supply written as price: p = …"
+     "s": "e",
+     "m": "where supply hits the price axis (p = e + f·Q)"
+    },
+    {
+     "s": "f",
+     "m": "slope of supply (p = e + f·Q)"
     },
     {
      "s": "Q_market",
@@ -15362,20 +15430,12 @@
      "m": "marginal external benefit: benefit to OTHER people per unit"
     },
     {
-     "s": "p",
-     "m": "price"
-    },
-    {
      "s": "Q_social",
      "m": "the quantity that is best for society"
     },
     {
      "s": "DWL",
      "m": "deadweight loss"
-    },
-    {
-     "s": "a",
-     "m": "where demand hits the price axis (p = a − b·Q)"
     },
     {
      "s": "t",
@@ -15388,6 +15448,14 @@
     {
      "s": "s",
      "m": "subsidy per unit"
+    },
+    {
+     "s": "P_D",
+     "m": "demand written as price: p = …"
+    },
+    {
+     "s": "P_S",
+     "m": "supply written as price: p = …"
     }
    ]
   },

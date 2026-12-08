@@ -3798,6 +3798,50 @@ if os.path.isdir(_fadir):
                     else: print("full_answers: bad index", k, fld)
     print("full answers applied:", _fa_n)
 
+# ============================================================ EXTERNALITIES: write the shifted curve explicitly (no "p = P_S(Q) + MC_E" shorthand)
+_MKT = ["Demand p = a − b·Q ,  supply p = e + f·Q",
+        "Set them equal:  a − b·Q = e + f·Q  →  (b + f)·Q = a − e  →  Q_market = (a − e)/(b + f)",
+        "p_market = a − b·Q_market   (put Q_market into demand)"]
+_EXT = {  # page: (curve, sign, E, new-curve line, set-equal line)
+ "ext-neg-cons": ("demand", "−", "MC_E", "New demand:  p = (a − MC_E) − b·Q",
+                  "(a − MC_E) − b·Q = e + f·Q  →  (b + f)·Q = a − MC_E − e  →  Q_social = (a − MC_E − e)/(b + f)"),
+ "ext-neg-prod": ("supply", "+", "MC_E", "New supply:  p = (e + MC_E) + f·Q",
+                  "a − b·Q = (e + MC_E) + f·Q  →  (b + f)·Q = a − e − MC_E  →  Q_social = (a − e − MC_E)/(b + f)"),
+ "ext-pos-cons": ("demand", "+", "MB_E", "New demand:  p = (a + MB_E) − b·Q",
+                  "(a + MB_E) − b·Q = e + f·Q  →  (b + f)·Q = a + MB_E − e  →  Q_social = (a + MB_E − e)/(b + f)"),
+ "ext-pos-prod": ("supply", "−", "MB_E", "New supply:  p = (e − MB_E) + f·Q",
+                  "a − b·Q = (e − MB_E) + f·Q  →  (b + f)·Q = a − e + MB_E  →  Q_social = (a − e + MB_E)/(b + f)"),
+}
+_EXAMPLE = {"demand": "e.g. demand p = 90 − 2Q", "supply": "e.g. supply p = 10 + 3Q"}
+for k, (curve, sg, E, newl, eql) in _EXT.items():
+    st = N[k]["steps"]
+    st[0]["m"] = list(_MKT)
+    old = "90 − 2Q" if curve == "demand" else "10 + 3Q"
+    new = {("demand", "−"): "84 − 2Q", ("demand", "+"): "96 − 2Q", ("supply", "+"): "16 + 3Q", ("supply", "−"): "4 + 3Q"}[(curve, sg)]
+    st[1]["t"] += (f" **You don't set anything equal and you don't solve here.** You just write a NEW {curve} formula: "
+                   f"take the {curve} formula and {'add' if sg == '+' else 'subtract'} {E} to the number at the front.")
+    st[1]["m"] = [f"Old {curve}:  p = " + ("a − b·Q" if curve == "demand" else "e + f·Q"), newl,
+                  f"Example with {E} = 6:  {curve} p = {old}  →  new {curve} p = {new}"]
+    st[2]["m"] = [eql, "p_social = " + ("a − b·Q_social   (put Q_social into demand)" if curve == "supply" else "e + f·Q_social   (put Q_social into supply)")]
+
+_SHIFT_RE = [("p = P_S(Q) + MC_E", "New supply:  p = (e + MC_E) + f·Q"), ("p = P_D(Q) − MC_E", "New demand:  p = (a − MC_E) − b·Q"),
+             ("p = P_D(Q) + MB_E", "New demand:  p = (a + MB_E) − b·Q"), ("p = P_S(Q) − MB_E", "New supply:  p = (e − MB_E) + f·Q"),
+             ("P_social(Q) = P_D(Q) + MB_E", "New demand:  p = (a + MB_E) − b·Q"), ("P_D(Q) = P_S(Q) + MC_E → Q_social", "a − b·Q = (e + MC_E) + f·Q → Q_social"),
+             ("P_D(Q) + MB_E = P_S(Q) → Q_social", "(a + MB_E) − b·Q = e + f·Q → Q_social")]
+_nsh = 0
+for k, n in N.items():
+    if n["type"] != "recipe": continue
+    for st in n["steps"]:
+        for i, l in enumerate(st.get("m", [])):
+            for a, b in _SHIFT_RE:
+                if a in l: st["m"][i] = l = l.replace(a, b); _nsh += 1
+    for ex in n["examples"]:
+        for l in ex["lines"]:
+            if isinstance(l, dict):
+                for a, b in _SHIFT_RE:
+                    if a in l["s"]: l["s"] = l["s"].replace(a, b); _nsh += 1
+print("shift lines made explicit:", _nsh)
+
 # ============================================================ GLOSSARY: explain each term the first time it is used on a page
 # Rendered as a small grey "(= …)" after the term. Marker syntax: ⟨= gloss⟩ (both renderers turn it into a span).
 GLOSS = [
