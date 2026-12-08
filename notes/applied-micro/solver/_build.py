@@ -3842,6 +3842,23 @@ for k, n in N.items():
                     if a in l["s"]: l["s"] = l["s"].replace(a, b); _nsh += 1
 print("shift lines made explicit:", _nsh)
 
+# ============================================================ MIN AVC explained (Jakob, Dec 8: "what is min AVC, it doesn't explain anything")
+_MINAVC = ("**What is min AVC?** It is the **lowest value AVC can reach** — the bottom point of the AVC curve. How to find it:\n"
+           "- If AVC only goes **up** as q grows (like AVC = q + 4): the lowest value is at **q = 0**. Put q = 0 into AVC: 0 + 4 = **4**.\n"
+           "- If AVC is **U-shaped** (goes down, then up): set **AVC = MC** (or dAVC/dq = 0), solve for q, then put that q into AVC.")
+N["pc-sr"]["steps"].insert(2, dict(t="Find **min AVC** = the **lowest value AVC can reach** (the bottom of the AVC curve). "
+    "If AVC only goes up as q grows (like q + 4), the lowest value is at q = 0: put q = 0 into AVC → 0 + 4 = 4. "
+    "If AVC is U-shaped, set AVC = MC, solve for q, and put that q into AVC.",
+    m=["AVC = VC / q", "AVC only rising (e.g. q + 4):  min AVC = AVC(0) = 4",
+       "AVC U-shaped:  AVC = MC → q_min → min AVC = AVC(q_min)"]))
+N["pc-sr"]["steps"][3]["m"] = ["shut down if p < min AVC  (the step above gives min AVC)"]
+N["pc-sr"]["write"] = N["pc-sr"]["write"].replace("3. Shut down only if p < min AVC. AVC = q + 4, so min AVC = 4.",
+    "3. Shut down only if p < min AVC, the lowest value AVC can reach. AVC = VC/q = (q² + 4q)/q = q + 4. AVC only rises as q grows, so its lowest value is at q = 0: min AVC = 0 + 4 = 4.")
+for k in ("pc-srlr", "pc-supply", "pc-graph"):
+    N[k]["traps"].insert(0, _MINAVC)
+N["pc-supply"]["steps"][2]["t"] = ("Find **min AVC** (the lowest value AVC can reach): set the derivative of AVC to 0 (or AVC = MC), solve for q, "
+    "and put that q into AVC. If AVC only rises (like q + 4), min AVC is just AVC at q = 0.")
+
 # ============================================================ GLOSSARY: explain each term the first time it is used on a page
 # Rendered as a small grey "(= …)" after the term. Marker syntax: ⟨= gloss⟩ (both renderers turn it into a span).
 GLOSS = [
@@ -3936,7 +3953,7 @@ GLOSS_ABBR = [  # case-sensitive abbreviations, only when standing alone
  ("MRS", "marginal rate of substitution — how much y you'd give for one more x"),
  ("MRT", "the rate the market lets you swap goods (price ratio)"),
  ("MRTS", "how much K can replace one L"),
- ("MR", "marginal revenue"), ("MC", "marginal cost"), ("MU", "marginal utility"),
+ ("min AVC", "the lowest value AVC can reach"), ("MR", "marginal revenue"), ("MC", "marginal cost"), ("MU", "marginal utility"),
  ("AC", "average cost"), ("ATC", "average total cost"), ("AVC", "average variable cost"),
  ("AFC", "average fixed cost"), ("FC", "fixed cost"), ("VC", "variable cost"), ("TC", "total cost"),
  ("CS", "consumer surplus"), ("PS", "producer surplus"), ("DWL", "deadweight loss"),

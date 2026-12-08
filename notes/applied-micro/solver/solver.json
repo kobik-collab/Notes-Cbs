@@ -1414,10 +1414,17 @@
      ]
     },
     {
-     "t": "Check whether to shut down: shut down only if **p < min AVC** ⟨= average variable cost⟩. Losing money is OK in the short run if price covers AVC (you lose less than FC ⟨= fixed cost⟩).",
+     "t": "Find **min AVC** = the **lowest value AVC can reach** (the bottom of the AVC curve). If AVC only goes up as q grows (like q + 4), the lowest value is at q = 0: put q = 0 into AVC → 0 + 4 = 4. If AVC is U-shaped, set AVC = MC, solve for q, and put that q into AVC.",
      "m": [
-      "shut down if p < min AVC",
-      "min AVC: dAVC/dq = 0"
+      "AVC = VC / q",
+      "AVC only rising (e.g. q + 4):  min AVC = AVC(0) = 4",
+      "AVC U-shaped:  AVC = MC → q_min → min AVC = AVC(q_min)"
+     ]
+    },
+    {
+     "t": "Check whether to shut down: shut down only if **p < min AVC**. Losing money is OK in the short run if price covers AVC (you lose less than FC ⟨= fixed cost⟩).",
+     "m": [
+      "shut down if p < min AVC  (the step above gives min AVC)"
      ]
     },
     {
@@ -1493,7 +1500,7 @@
    ],
    "fig": "l6-profit-max.png",
    "figCaption": null,
-   "write": "**Find the firm's quantity and profit at p = 10. Should it produce or shut down?**\n\n1. The firm is a price taker, so it sets p = MC: 10 = 2q + 4, so q = 3.\n2. Profit is revenue minus cost: π = p·q − TC(q) = 10·3 − (9 + 12 + 16) = 30 − 37 = −7.\n3. Shut down only if p < min AVC. AVC = q + 4, so min AVC = 4.\n4. Compare: p = 10 > 4, so the firm keeps producing.\n5. Shutting down would lose FC = 16; producing loses only 7.\n\n**Answer:** q = 3, profit = −7. Keep producing: the price covers AVC.",
+   "write": "**Find the firm's quantity and profit at p = 10. Should it produce or shut down?**\n\n1. The firm is a price taker, so it sets p = MC: 10 = 2q + 4, so q = 3.\n2. Profit is revenue minus cost: π = p·q − TC(q) = 10·3 − (9 + 12 + 16) = 30 − 37 = −7.\n3. Shut down only if p < min AVC, the lowest value AVC can reach. AVC = VC ⟨= variable cost⟩/q = (q² + 4q)/q = q + 4. AVC only rises as q grows, so its lowest value is at q = 0: min AVC = 0 + 4 = 4.\n4. Compare: p = 10 > 4, so the firm keeps producing.\n5. Shutting down would lose FC = 16; producing loses only 7.\n\n**Answer:** q = 3, profit = −7. Keep producing: the price covers AVC.",
    "freq": {
     "recent": 6,
     "old": 0,
@@ -1527,6 +1534,18 @@
     {
      "s": "AVC",
      "m": "average variable cost = VC / q"
+    },
+    {
+     "s": "U",
+     "m": "utility (happiness) — a formula of the goods"
+    },
+    {
+     "s": "VC",
+     "m": "variable cost"
+    },
+    {
+     "s": "e",
+     "m": "the number in front of q in TC"
     },
     {
      "s": "FC",
@@ -6938,10 +6957,10 @@
     "\"derive the supply curve\"",
     "cubic TC ⟨= total cost⟩ like Q³ − 4Q² + 5Q"
    ],
-   "goal": "Supply = the MC ⟨= marginal cost⟩ curve, above min AVC ⟨= average variable cost⟩.",
+   "goal": "Supply = the MC ⟨= marginal cost⟩ curve, above min AVC ⟨= the lowest value AVC can reach⟩.",
    "steps": [
     {
-     "t": "**Why MC = supply**: a price taker ⟨= too small to change the price, takes it as given⟩ always produces where p = MC. So for any price, the MC curve tells you how much the firm makes — that is exactly what a supply curve is. (Below min AVC the firm shuts down, so supply is 0 there.) Market supply = all firms' MC curves added sideways.",
+     "t": "**Why MC = supply**: a price taker ⟨= too small to change the price, takes it as given⟩ always produces where p = MC. So for any price, the MC curve tells you how much the firm makes — that is exactly what a supply curve is. (Below min AVC ⟨= average variable cost⟩ the firm shuts down, so supply is 0 there.) Market supply = all firms' MC curves added sideways.",
      "m": [
       "p = MC(q)  ⇔  q = q(p) = the supply curve   (for p ≥ min AVC)"
      ]
@@ -6959,7 +6978,7 @@
      ]
     },
     {
-     "t": "Find min AVC by setting the derivative of AVC to 0.",
+     "t": "Find **min AVC** (the lowest value AVC can reach): set the derivative of AVC to 0 (or AVC = MC), solve for q, and put that q into AVC. If AVC only rises (like q + 4), min AVC is just AVC at q = 0.",
      "m": [
       "dAVC/dq = 0 → q_min → min AVC"
      ]
@@ -6983,7 +7002,9 @@
      ]
     }
    ],
-   "traps": [],
+   "traps": [
+    "**What is min AVC?** It is the **lowest value AVC can reach** — the bottom point of the AVC curve. How to find it:\n- If AVC only goes **up** as q grows (like AVC = q + 4): the lowest value is at **q = 0**. Put q = 0 into AVC: 0 + 4 = **4**.\n- If AVC is **U-shaped** (goes down, then up): set **AVC = MC** (or dAVC/dq = 0), solve for q, then put that q into AVC."
+   ],
    "examples": [
     {
      "src": "Regular 2019/20 · Q1 B–D",
@@ -12593,13 +12614,15 @@
      ]
     },
     {
-     "t": "Shut down if the loss from producing > FC (i.e. p < AVC). Break-even price = min AC; shutdown price = min AVC.",
+     "t": "Shut down if the loss from producing > FC (i.e. p < AVC). Break-even price = min AC; shutdown price = min AVC ⟨= the lowest value AVC can reach⟩.",
      "m": [
       "shut down if p < min AVC"
      ]
     }
    ],
-   "traps": [],
+   "traps": [
+    "**What is min AVC?** It is the **lowest value AVC can reach** — the bottom point of the AVC curve. How to find it:\n- If AVC only goes **up** as q grows (like AVC = q + 4): the lowest value is at **q = 0**. Put q = 0 into AVC: 0 + 4 = **4**.\n- If AVC is **U-shaped** (goes down, then up): set **AVC = MC** (or dAVC/dq = 0), solve for q, then put that q into AVC."
+   ],
    "examples": [
     {
      "src": "Lecture 6 example (lime firm)",
@@ -16519,7 +16542,7 @@
      ]
     },
     {
-     "t": "Find short-run profit as revenue minus TC ⟨= total cost⟩. Keep producing only if p ≥ min AVC ⟨= average variable cost⟩.",
+     "t": "Find short-run profit as revenue minus TC ⟨= total cost⟩. Keep producing only if p ≥ min AVC ⟨= the lowest value AVC can reach⟩.",
      "m": [
       "π_SR = p_SR·q_SR − TC(q_SR)"
      ]
@@ -16554,6 +16577,7 @@
     }
    ],
    "traps": [
+    "**What is min AVC?** It is the **lowest value AVC can reach** — the bottom point of the AVC curve. How to find it:\n- If AVC only goes **up** as q grows (like AVC = q + 4): the lowest value is at **q = 0**. Put q = 0 into AVC: 0 + 4 = **4**.\n- If AVC is **U-shaped** (goes down, then up): set **AVC = MC** (or dAVC/dq = 0), solve for q, then put that q into AVC.",
     "In the short run a firm can make a loss and still produce (if p ≥ min AVC) — in the long run it leaves.",
     "Don't keep the short-run number of firms in the long run — it changes.",
     "Each firm's q usually changes too (to the q at min AC)."
