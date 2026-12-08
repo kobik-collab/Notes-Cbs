@@ -3782,6 +3782,22 @@ if os.path.isdir(_swdir):
         else: _miss += 1
     print("step wording overrides:", len(_sw), "missing:", _miss)
 
+# ============================================================ FULL COPY-READY THEORY ANSWERS (full_answers/*.json: page → write / ans#i)
+_fadir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "full_answers")
+if os.path.isdir(_fadir):
+    _fa_n = 0
+    for f in sorted(os.listdir(_fadir)):
+        if not f.endswith(".json"): continue
+        for k, d in json.load(open(os.path.join(_fadir, f))).items():
+            if k not in N: print("full_answers: unknown page", k); continue
+            for fld, txt in d.items():
+                if fld == "write": N[k]["write"] = txt; _fa_n += 1
+                elif fld.startswith("ans#"):
+                    i = int(fld[4:])
+                    if i < len(N[k]["examples"]): N[k]["examples"][i]["ans"] = txt; _fa_n += 1
+                    else: print("full_answers: bad index", k, fld)
+    print("full answers applied:", _fa_n)
+
 # ============================================================ GLOSSARY: explain each term the first time it is used on a page
 # Rendered as a small grey "(= …)" after the term. Marker syntax: ⟨= gloss⟩ (both renderers turn it into a span).
 GLOSS = [

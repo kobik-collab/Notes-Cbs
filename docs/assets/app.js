@@ -443,7 +443,7 @@ async function renderSolver(subject, ids) {
             ? `<div class="sv-exl"><div class="sv-sym">${M(l.s)}</div><div>${M(l.n)}</div></div>`
             : `<div class="sv-exl"><div>${M(l)}</div></div>`).join('')}</div>
           ${e.after ? `<div class="sv-after"><div class="sv-after-label">${M(e.afterLabel || 'New matrix')}</div>${svBlock(e.after)}</div>` : ''}
-          ${e.ans ? `<div class="sv-ans">✅ ${M(e.ans)}</div>` : ''}
+          ${e.ans ? (e.ans.includes('\n') ? `<div class="sv-ans">✅ Answer${svBlock(e.ans)}</div>` : `<div class="sv-ans">✅ ${M(e.ans)}</div>`) : ''}
         </details>
       </div>`).join('');
     const fig = node.fig ? `<figure class="sv-fig"><img src="${esc(data._base + 'fig/' + node.fig)}" alt="${esc(node.figCaption || '')}">${node.figCaption ? `<figcaption>${M(node.figCaption)}</figcaption>` : ''}</figure>` : '';

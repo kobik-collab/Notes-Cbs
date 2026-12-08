@@ -116,7 +116,7 @@ def page(i):
             h.append('<div class="box ex"><div class="src">' + m(e.get('src')) + '</div>' + (ga or block(e.get('q'))) +
                      (('<div class="mt">' + ''.join(exline(l) for l in e.get('lines')) + '</div>') if e.get('lines') else '') +
                      (f'<div class="after"><div class="al">{m(e.get("afterLabel") or "New matrix")}</div>{block(e["after"])}</div>' if e.get('after') else '') +
-                     (f'<div class="ans">✓ {m(e["ans"])}</div>' if e.get('ans') else '') + '</div>')
+                     ((f'<div class="ans">✓ {m(e["ans"])}</div>' if '\n' not in e['ans'] else f'<div class="ans">✓ Answer{block(e["ans"])}</div>') if e.get('ans') else '') + '</div>')
         if n.get('next'): h.append('<div class="related">Related: ' + ' · '.join(f'<a href="#{x["to"]}">{m(x["label"])} →</a>' for x in n['next'] if x['to'] in N) + '</div>')
     h.append('</section>'); return ''.join(h)
 
