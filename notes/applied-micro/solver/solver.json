@@ -7281,6 +7281,11 @@
    "help": null,
    "options": [
     {
+     "label": "Words & sentences for explaining (phrase bank)",
+     "cue": "Key words, sentence starters and cause → effect chains for every topic",
+     "to": "d-phrases"
+    },
+    {
      "label": "A game we played in class",
      "cue": "ultimatum · public goods · trading pit · cab drivers · prisoner's dilemma",
      "to": "disc-exp",
@@ -18097,6 +18102,11 @@
      "cue": "Definition, why it happens, the 3 conditions, rice in China.",
      "to": "cc-giffen",
      "stars": 0
+    },
+    {
+     "label": "Phrase bank: words & sentences for explaining",
+     "cue": "Key words and ready sentences for any explain answer",
+     "to": "d-phrases"
     }
    ]
   },
@@ -18116,6 +18126,11 @@
      "cue": "Read it off the shape of U.",
      "to": "r-attitude",
      "stars": 2
+    },
+    {
+     "label": "Phrase bank: words & sentences for explaining",
+     "cue": "Key words and ready sentences for any explain answer",
+     "to": "d-phrases"
     }
    ]
   },
@@ -18152,6 +18167,11 @@
      "cue": "Why entry swings around the long-run number.",
      "to": "d-entry",
      "stars": 1
+    },
+    {
+     "label": "Phrase bank: words & sentences for explaining",
+     "cue": "Key words and ready sentences for any explain answer",
+     "to": "d-phrases"
     }
    ]
   },
@@ -18182,6 +18202,11 @@
      "label": "Monopoly vs competition: why less Q and a DWL",
      "cue": "Explain the difference in words",
      "to": "mono-vs-comp"
+    },
+    {
+     "label": "Phrase bank: words & sentences for explaining",
+     "cue": "Key words and ready sentences for any explain answer",
+     "to": "d-phrases"
     }
    ]
   },
@@ -18224,6 +18249,11 @@
      "cue": "Law of demand, aggregate demand ⟨= everyone's demand added up⟩, different groups, linear approximation.",
      "to": "d-demandexp",
      "stars": 0
+    },
+    {
+     "label": "Phrase bank: words & sentences for explaining",
+     "cue": "Key words and ready sentences for any explain answer",
+     "to": "d-phrases"
     }
    ]
   },
@@ -18256,6 +18286,11 @@
      "cue": "Why contributions fall and how to raise them.",
      "to": "d-public",
      "stars": 2
+    },
+    {
+     "label": "Phrase bank: words & sentences for explaining",
+     "cue": "Key words and ready sentences for any explain answer",
+     "to": "d-phrases"
     }
    ]
   },
@@ -18304,6 +18339,11 @@
      "label": "Mixed strategies in words (penalty kicks, hunting)",
      "cue": "Why you mix, and who sets your mix",
      "to": "g-mixed"
+    },
+    {
+     "label": "Phrase bank: words & sentences for explaining",
+     "cue": "Key words and ready sentences for any explain answer",
+     "to": "d-phrases"
     }
    ]
   },
@@ -21701,6 +21741,23 @@
      "m": "fixed cost"
     }
    ]
+  },
+  "d-phrases": {
+   "type": "recipe",
+   "tag": "Explain in words",
+   "title": "Words & sentences for explaining (phrase bank)",
+   "short": "Phrase bank",
+   "spot": [
+    "Any \"explain\", \"why\", \"intuition\", \"motivate\" or \"in words\" question — you know the idea but need the words"
+   ],
+   "goal": "The right economics words and ready sentences, so your explanation sounds precise.",
+   "steps": [],
+   "traps": [],
+   "examples": [],
+   "next": [],
+   "fig": null,
+   "figCaption": null,
+   "write": "**How to build any explanation (3 parts)**\n\n1. **Claim:** answer the question directly. \"The price rises.\" / \"Consumers in B pay more.\"\n2. **Because:** give the mechanism, step by step. \"…because firms make losses, so some leave the market. With fewer firms, market supply shifts left…\"\n3. **So / therefore:** connect back to the question. \"Therefore consumers end up worse off.\"\n\n**Useful connecting words**\n\n- *because*, *since*, *due to* → giving a reason\n- *so*, *therefore*, *as a result*, *this means that* → giving a consequence\n- *compared with* / *relative to* → making a comparison (always say compared with WHAT)\n- *in the short run* / *in the long run* → time matters in competition questions\n- *at the margin* / *for one more unit* → marginal thinking\n- *all else equal* → only one thing changes\n- *however*, *on the other hand* → giving the other side (trade-offs, limits)\n\n**Supply & demand, elasticity, taxes**\n\nKey words: *shift* (the whole curve moves) vs *movement along* the curve · *elastic* (quantity reacts a lot) / *inelastic* (quantity barely reacts) · *substitutes* · *wedge* (the gap between p_b and p_s) · *tax incidence* (who really pays) · *deadweight loss* (surplus that nobody gets) · *price taker*.\n\n- \"Demand is **inelastic** because consumers have few substitutes, so they keep buying almost the same amount when the price rises.\"\n- \"The tax creates a **wedge** between the price buyers pay and the price sellers keep.\"\n- \"The **more inelastic** side pays the larger share of the tax, because it cannot easily escape by buying or selling less.\"\n- \"It does not matter who is legally taxed: the tax gives the same p_b, p_s and Q either way.\"\n- \"The tax reduces the quantity traded, so some trades that were good for both sides no longer happen. This lost surplus is the **deadweight loss**.\"\n\n**Consumer choice**\n\nKey words: *budget constraint* · *trade-off* · *marginal utility* · *MRS* (how much y you would give up for one more x) · *tangency* · *substitution effect* · *income effect* · *normal / inferior good* · *perfect substitutes / complements*.\n\n- \"At the optimum the consumer **cannot do better by moving money from one good to the other**: the MRS equals the price ratio (MU per krone is equal for both goods).\"\n- \"When the price of x rises, the **substitution effect** makes x relatively more expensive, so she buys less x. The **income effect** makes her poorer, so she buys less of normal goods.\"\n- \"With perfect complements, extra units of only one good add **no utility**, because they are only useful together with the other good.\"\n\n**Firms & perfect competition**\n\nKey words: *price taker* · *marginal cost* · *fixed cost* (paid even with zero output) · *sunk* · *shut down* (short run, p < min AVC) · *exit / entry* (long run) · *free entry* · *zero (economic) profit* · *min AC* · *market supply shifts*.\n\n- \"Each firm is a **price taker**, so it produces where p = MC.\"\n- \"In the short run the firm keeps producing even with a loss, **because** it must pay the fixed cost anyway, and the price still covers its variable cost (p > min AVC).\"\n- Chain (losses): \"Firms make **losses** → some firms **exit** → market supply **shifts left** → the price **rises** → exit stops when p = min AC and profit = 0.\"\n- Chain (profits): \"Firms make **profits** → new firms **enter** → market supply **shifts right** → the price **falls** → entry stops when p = min AC and profit = 0.\"\n- \"In the long run every firm produces at the **bottom of its AC curve**, which is the cheapest way to produce.\"\n\n**Monopoly & price discrimination**\n\nKey words: *market power* · *price maker* · *MR < p* (to sell one more unit it must lower the price on all units) · *markup* · *Lerner index* · *deadweight loss* · *price discrimination* · *arbitrage / resale* · *willingness to pay*.\n\n- \"The monopolist produces **less** and charges **more** than a competitive market, because selling one more unit lowers the price on all units (MR < p).\"\n- \"Some trades that consumers value above the cost do not happen, which creates a **deadweight loss**.\"\n- \"Price discrimination works only if the firm has **market power**, can **tell the groups apart**, and can **stop resale** between them.\"\n- \"The firm charges the **higher price in the more inelastic market**, because those consumers react less to the price.\"\n\n**Externalities & public goods**\n\nKey words: *externality* (an effect on people outside the deal) · *private vs social cost/benefit* · *internalise* · *social optimum* · *Pigouvian tax/subsidy* · *free-rider* · *non-rival / non-excludable* · *transaction costs* · *property rights* (Coase).\n\n- \"Buyers/producers **ignore the harm** they cause to others, so the market produces **more than the social optimum**.\"\n- \"A **Pigouvian tax** equal to the external cost per unit makes them **internalise** the harm, so the market moves to the social optimum.\"\n- \"Each person has an incentive to **free-ride**: they enjoy the public good without paying for it, so too little is provided.\"\n- \"With clear property rights and **low transaction costs**, the two sides can bargain to the efficient outcome (Coase), whoever holds the right.\"\n\n**Game theory & class experiments**\n\nKey words: *Nash equilibrium* (nobody wants to change alone) · *best response* · *dominant strategy* · *incentive to deviate* · *prisoner's dilemma* · *mixed strategy* · *indifferent* · *backward induction* · *commitment / credible* · *reputation* · *conditional cooperator* · *fairness / reciprocity*.\n\n- \"This is a Nash equilibrium because **no player has an incentive to deviate**, given what the other player does.\"\n- \"Both players would be better off cooperating, but each has an **individual incentive to defect** — a prisoner's dilemma.\"\n- \"In a mixed equilibrium each player mixes so that **the other player is indifferent**; so my mix is set by the other player's payoffs.\"\n- \"Theory predicts selfish play, **but** in class people were more cooperative/fair, **because** many care about fairness and reciprocate (conditional cooperators).\"\n- \"A threat only works if it is **credible**: the player must actually want to carry it out when the time comes.\"\n\n**Risk**\n\nKey words: *expected value* · *expected utility* · *certainty equivalent* · *risk premium* · *risk averse / neutral / loving* · *concave / convex utility* · *diminishing marginal utility*.\n\n- \"She is **risk averse** because her utility is concave: each extra krone adds less utility than the one before.\"\n- \"A risk-averse person prefers the **sure amount** to a gamble with the same expected value, so her certainty equivalent is **below** the expected value.\"\n- \"The **risk premium** is the most she would give up to avoid the risk: expected value − certainty equivalent.\"\n"
   }
  }
 }

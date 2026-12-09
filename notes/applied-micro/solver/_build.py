@@ -3968,6 +3968,95 @@ for _e in N["mono-lerner"]["examples"]:
 N["ext-words"]["steps"][0]["t"] = ("Describe the effect: negative externality → market Q **too high** vs. the social optimum. "
     "The price depends on who causes it: harm from **producers** → market price **too low**; harm from **buyers** (consumption) → market price **too high**.")
 
+# ============================================================ PHRASE BANK: words & sentences for explaining (Jakob, Dec 9)
+recipe("d-phrases", "Explain in words", "Words & sentences for explaining (phrase bank)", short="Phrase bank",
+ spot=["Any \"explain\", \"why\", \"intuition\", \"motivate\" or \"in words\" question — you know the idea but need the words"],
+ goal="The right economics words and ready sentences, so your explanation sounds precise.")
+N["d-phrases"]["write"] = """**How to build any explanation (3 parts)**
+
+1. **Claim:** answer the question directly. "The price rises." / "Consumers in B pay more."
+2. **Because:** give the mechanism, step by step. "…because firms make losses, so some leave the market. With fewer firms, market supply shifts left…"
+3. **So / therefore:** connect back to the question. "Therefore consumers end up worse off."
+
+**Useful connecting words**
+
+- *because*, *since*, *due to* → giving a reason
+- *so*, *therefore*, *as a result*, *this means that* → giving a consequence
+- *compared with* / *relative to* → making a comparison (always say compared with WHAT)
+- *in the short run* / *in the long run* → time matters in competition questions
+- *at the margin* / *for one more unit* → marginal thinking
+- *all else equal* → only one thing changes
+- *however*, *on the other hand* → giving the other side (trade-offs, limits)
+
+**Supply & demand, elasticity, taxes**
+
+Key words: *shift* (the whole curve moves) vs *movement along* the curve · *elastic* (quantity reacts a lot) / *inelastic* (quantity barely reacts) · *substitutes* · *wedge* (the gap between p_b and p_s) · *tax incidence* (who really pays) · *deadweight loss* (surplus that nobody gets) · *price taker*.
+
+- "Demand is **inelastic** because consumers have few substitutes, so they keep buying almost the same amount when the price rises."
+- "The tax creates a **wedge** between the price buyers pay and the price sellers keep."
+- "The **more inelastic** side pays the larger share of the tax, because it cannot easily escape by buying or selling less."
+- "It does not matter who is legally taxed: the tax gives the same p_b, p_s and Q either way."
+- "The tax reduces the quantity traded, so some trades that were good for both sides no longer happen. This lost surplus is the **deadweight loss**."
+
+**Consumer choice**
+
+Key words: *budget constraint* · *trade-off* · *marginal utility* · *MRS* (how much y you would give up for one more x) · *tangency* · *substitution effect* · *income effect* · *normal / inferior good* · *perfect substitutes / complements*.
+
+- "At the optimum the consumer **cannot do better by moving money from one good to the other**: the MRS equals the price ratio (MU per krone is equal for both goods)."
+- "When the price of x rises, the **substitution effect** makes x relatively more expensive, so she buys less x. The **income effect** makes her poorer, so she buys less of normal goods."
+- "With perfect complements, extra units of only one good add **no utility**, because they are only useful together with the other good."
+
+**Firms & perfect competition**
+
+Key words: *price taker* · *marginal cost* · *fixed cost* (paid even with zero output) · *sunk* · *shut down* (short run, p < min AVC) · *exit / entry* (long run) · *free entry* · *zero (economic) profit* · *min AC* · *market supply shifts*.
+
+- "Each firm is a **price taker**, so it produces where p = MC."
+- "In the short run the firm keeps producing even with a loss, **because** it must pay the fixed cost anyway, and the price still covers its variable cost (p > min AVC)."
+- Chain (losses): "Firms make **losses** → some firms **exit** → market supply **shifts left** → the price **rises** → exit stops when p = min AC and profit = 0."
+- Chain (profits): "Firms make **profits** → new firms **enter** → market supply **shifts right** → the price **falls** → entry stops when p = min AC and profit = 0."
+- "In the long run every firm produces at the **bottom of its AC curve**, which is the cheapest way to produce."
+
+**Monopoly & price discrimination**
+
+Key words: *market power* · *price maker* · *MR < p* (to sell one more unit it must lower the price on all units) · *markup* · *Lerner index* · *deadweight loss* · *price discrimination* · *arbitrage / resale* · *willingness to pay*.
+
+- "The monopolist produces **less** and charges **more** than a competitive market, because selling one more unit lowers the price on all units (MR < p)."
+- "Some trades that consumers value above the cost do not happen, which creates a **deadweight loss**."
+- "Price discrimination works only if the firm has **market power**, can **tell the groups apart**, and can **stop resale** between them."
+- "The firm charges the **higher price in the more inelastic market**, because those consumers react less to the price."
+
+**Externalities & public goods**
+
+Key words: *externality* (an effect on people outside the deal) · *private vs social cost/benefit* · *internalise* · *social optimum* · *Pigouvian tax/subsidy* · *free-rider* · *non-rival / non-excludable* · *transaction costs* · *property rights* (Coase).
+
+- "Buyers/producers **ignore the harm** they cause to others, so the market produces **more than the social optimum**."
+- "A **Pigouvian tax** equal to the external cost per unit makes them **internalise** the harm, so the market moves to the social optimum."
+- "Each person has an incentive to **free-ride**: they enjoy the public good without paying for it, so too little is provided."
+- "With clear property rights and **low transaction costs**, the two sides can bargain to the efficient outcome (Coase), whoever holds the right."
+
+**Game theory & class experiments**
+
+Key words: *Nash equilibrium* (nobody wants to change alone) · *best response* · *dominant strategy* · *incentive to deviate* · *prisoner's dilemma* · *mixed strategy* · *indifferent* · *backward induction* · *commitment / credible* · *reputation* · *conditional cooperator* · *fairness / reciprocity*.
+
+- "This is a Nash equilibrium because **no player has an incentive to deviate**, given what the other player does."
+- "Both players would be better off cooperating, but each has an **individual incentive to defect** — a prisoner's dilemma."
+- "In a mixed equilibrium each player mixes so that **the other player is indifferent**; so my mix is set by the other player's payoffs."
+- "Theory predicts selfish play, **but** in class people were more cooperative/fair, **because** many care about fairness and reciprocate (conditional cooperators)."
+- "A threat only works if it is **credible**: the player must actually want to carry it out when the time comes."
+
+**Risk**
+
+Key words: *expected value* · *expected utility* · *certainty equivalent* · *risk premium* · *risk averse / neutral / loving* · *concave / convex utility* · *diminishing marginal utility*.
+
+- "She is **risk averse** because her utility is concave: each extra krone adds less utility than the one before."
+- "A risk-averse person prefers the **sure amount** to a gamble with the same expected value, so her certainty equivalent is **below** the expected value."
+- "The **risk premium** is the most she would give up to avoid the risk: expected value − certainty equivalent."
+"""
+add_opt("disc", "Words & sentences for explaining (phrase bank)", "Key words, sentence starters and cause → effect chains for every topic", "d-phrases", pos=0)
+for _wm in ("cc-words", "pc-words", "mono-words", "sd-words", "ext-words-menu", "game-words", "risk-words"):
+    if _wm in N: add_opt(_wm, "Phrase bank: words & sentences for explaining", "Key words and ready sentences for any explain answer", "d-phrases")
+
+
 # ============================================================ GLOSSARY: explain each term the first time it is used on a page
 # Rendered as a small grey "(= …)" after the term. Marker syntax: ⟨= gloss⟩ (both renderers turn it into a span).
 GLOSS = [
@@ -4094,7 +4183,7 @@ def _gloss_text(t, used):
         t = t[:end] + f" ⟨= {g}⟩" + t[end:]
     return t
 for _k, _n in N.items():
-    if _n.get("tag") == "Definitions": continue
+    if _n.get("tag") == "Definitions" or _k == "d-phrases": continue
     used = set()
     if _n["type"] == "choice":
         _n["help"] = _gloss_text(_n.get("help"), used)
