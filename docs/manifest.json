@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:43:37.110Z",
+  "generatedAt": "2026-12-14T17:45:28.882Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -197,7 +197,7 @@
           "slug": "module-1-antiquity-and-the-middle-ages-greeks-and-romans",
           "title": "Module 1: Antiquity and the Middle Ages — Greeks and Romans",
           "pdf": "pdfs/political-economic-thought/module-1-antiquity-and-the-middle-ages-greeks-and-romans.pdf",
-          "sizeKB": 700,
+          "sizeKB": 701,
           "section": null
         },
         {
@@ -211,42 +211,42 @@
           "slug": "exercise-class-1-the-pros-and-cons-of-a-central-political-au",
           "title": "Exercise Class 1: The Pros and Cons of a Central Political Authority",
           "pdf": "pdfs/political-economic-thought/exercise-class-1-the-pros-and-cons-of-a-central-political-au.pdf",
-          "sizeKB": 634,
+          "sizeKB": 635,
           "section": null
         },
         {
           "slug": "module-3-the-roots-of-modern-economics-mercantilism-to-econo",
           "title": "Module 3: The Roots of Modern Economics — Mercantilism to Economic Liberalism (1500–1790)",
           "pdf": "pdfs/political-economic-thought/module-3-the-roots-of-modern-economics-mercantilism-to-econo.pdf",
-          "sizeKB": 693,
+          "sizeKB": 694,
           "section": null
         },
         {
           "slug": "module-4-enlightenment-and-political-liberalism-1660-1790",
           "title": "Module 4: Enlightenment and Political Liberalism (1660–1790)",
           "pdf": "pdfs/political-economic-thought/module-4-enlightenment-and-political-liberalism-1660-1790.pdf",
-          "sizeKB": 820,
+          "sizeKB": 821,
           "section": null
         },
         {
           "slug": "module-5-american-and-french-experiments-social-liberalism-a",
           "title": "Module 5: American and French Experiments — Social Liberalism and Liberal Democracy (1830–1873)",
           "pdf": "pdfs/political-economic-thought/module-5-american-and-french-experiments-social-liberalism-a.pdf",
-          "sizeKB": 1050,
+          "sizeKB": 1052,
           "section": null
         },
         {
           "slug": "exercise-class-3-the-pros-and-cons-of-democracy",
           "title": "Exercise Class 3: The Pros and Cons of Democracy",
           "pdf": "pdfs/political-economic-thought/exercise-class-3-the-pros-and-cons-of-democracy.pdf",
-          "sizeKB": 388,
+          "sizeKB": 389,
           "section": null
         },
         {
           "slug": "module-6-reactions-to-liberalism-conservatism-and-classical-",
           "title": "Module 6: Reactions to Liberalism — Conservatism and Classical Political Economy (1790–1830)",
           "pdf": "pdfs/political-economic-thought/module-6-reactions-to-liberalism-conservatism-and-classical-.pdf",
-          "sizeKB": 669,
+          "sizeKB": 670,
           "section": null
         },
         {
@@ -260,7 +260,7 @@
           "slug": "module-7-from-political-economy-to-micro-economics-1871-1933",
           "title": "Module 7: From Political Economy to (Micro)Economics (1871–1933)",
           "pdf": "pdfs/political-economic-thought/module-7-from-political-economy-to-micro-economics-1871-1933.pdf",
-          "sizeKB": 586,
+          "sizeKB": 587,
           "section": null
         },
         {
@@ -292,14 +292,14 @@
       "full": {
         "title": "Political Science — Full notes",
         "pdf": "pdfs/political-science/Political-Science-Notes.pdf",
-        "sizeKB": 16319
+        "sizeKB": 32251
       },
       "parts": [
         {
           "slug": "lecture-1",
           "title": "Lecture 1: Introduction — Power, Politics, and Political Science (MDJ)",
           "pdf": "pdfs/political-science/lecture-1.pdf",
-          "sizeKB": 627,
+          "sizeKB": 628,
           "section": "part-1",
           "flashcards": {
             "json": "flashcards/political-science/lecture-1.json",
@@ -310,7 +310,7 @@
           "slug": "lecture-2",
           "title": "Lecture 2: The State (AUW)",
           "pdf": "pdfs/political-science/lecture-2.pdf",
-          "sizeKB": 625,
+          "sizeKB": 626,
           "section": "part-1",
           "flashcards": {
             "json": "flashcards/political-science/lecture-2.json",
@@ -321,7 +321,7 @@
           "slug": "lecture-3",
           "title": "Lecture 3: Political Regimes (FK)",
           "pdf": "pdfs/political-science/lecture-3.pdf",
-          "sizeKB": 426,
+          "sizeKB": 427,
           "section": "part-1",
           "flashcards": {
             "json": "flashcards/political-science/lecture-3.json",
@@ -332,7 +332,7 @@
           "slug": "lecture-4",
           "title": "Lecture 4: Systems of Government",
           "pdf": "pdfs/political-science/lecture-4.pdf",
-          "sizeKB": 2443,
+          "sizeKB": 2444,
           "section": "part-1",
           "flashcards": {
             "json": "flashcards/political-science/lecture-4.json",
@@ -343,7 +343,7 @@
           "slug": "lecture-5",
           "title": "Lecture 5: Participation and Representation (FK)",
           "pdf": "pdfs/political-science/lecture-5.pdf",
-          "sizeKB": 3146,
+          "sizeKB": 3147,
           "section": "part-1",
           "flashcards": {
             "json": "flashcards/political-science/lecture-5.json",
@@ -354,7 +354,7 @@
           "slug": "lecture-6",
           "title": "Lecture 6: Institutions and Institutionalisms (AUW)",
           "pdf": "pdfs/political-science/lecture-6.pdf",
-          "sizeKB": 1086,
+          "sizeKB": 1085,
           "section": "part-1",
           "flashcards": {
             "json": "flashcards/political-science/lecture-6.json",
@@ -365,7 +365,7 @@
           "slug": "ir-i-realism-auw",
           "title": "IR I: Realism (AUW)",
           "pdf": "pdfs/political-science/ir-i-realism-auw.pdf",
-          "sizeKB": 1162,
+          "sizeKB": 1163,
           "section": "part-2",
           "flashcards": {
             "json": "flashcards/political-science/ir-i-realism-auw.json",
@@ -376,7 +376,7 @@
           "slug": "ir-ii-liberalism-auw",
           "title": "IR II: Liberalism (AUW)",
           "pdf": "pdfs/political-science/ir-ii-liberalism-auw.pdf",
-          "sizeKB": 599,
+          "sizeKB": 600,
           "section": "part-2",
           "flashcards": {
             "json": "flashcards/political-science/ir-ii-liberalism-auw.json",
@@ -387,7 +387,7 @@
           "slug": "ir-iii-constructivism-other-approaches-auw",
           "title": "IR III: Constructivism / Other Approaches (AUW)",
           "pdf": "pdfs/political-science/ir-iii-constructivism-other-approaches-auw.pdf",
-          "sizeKB": 782,
+          "sizeKB": 783,
           "section": "part-2",
           "flashcards": {
             "json": "flashcards/political-science/ir-iii-constructivism-other-approaches-auw.json",
@@ -409,7 +409,7 @@
           "slug": "foreign-policymaking-ea",
           "title": "Foreign Policymaking (EA)",
           "pdf": "pdfs/political-science/foreign-policymaking-ea.pdf",
-          "sizeKB": 471,
+          "sizeKB": 468,
           "section": "part-2",
           "flashcards": {
             "json": "flashcards/political-science/foreign-policymaking-ea.json",
@@ -420,7 +420,7 @@
           "slug": "eu-i-the-evolution-of-the-eu-auw",
           "title": "EU I: The Evolution of the EU (AUW)",
           "pdf": "pdfs/political-science/eu-i-the-evolution-of-the-eu-auw.pdf",
-          "sizeKB": 614,
+          "sizeKB": 615,
           "section": "part-3",
           "flashcards": {
             "json": "flashcards/political-science/eu-i-the-evolution-of-the-eu-auw.json",
@@ -431,7 +431,7 @@
           "slug": "eu-ii-institutions-of-the-eu-auw",
           "title": "EU II: Institutions of the EU (AUW)",
           "pdf": "pdfs/political-science/eu-ii-institutions-of-the-eu-auw.pdf",
-          "sizeKB": 2924,
+          "sizeKB": 2925,
           "section": "part-3",
           "flashcards": {
             "json": "flashcards/political-science/eu-ii-institutions-of-the-eu-auw.json",
@@ -464,7 +464,7 @@
           "slug": "eu-v-european-citizenship-and-identity-auw",
           "title": "EU V: European Citizenship and Identity (AUW)",
           "pdf": "pdfs/political-science/eu-v-european-citizenship-and-identity-auw.pdf",
-          "sizeKB": 475,
+          "sizeKB": 476,
           "section": "part-3",
           "flashcards": {
             "json": "flashcards/political-science/eu-v-european-citizenship-and-identity-auw.json",
@@ -498,6 +498,69 @@
           "pdf": "pdfs/political-science/tools-4-4-bargaining-commitment-and-political-conflict-why-d.pdf",
           "sizeKB": 523,
           "section": "part-4"
+        },
+        {
+          "slug": "tools-4-5-ideas-identity-and-political-action-em",
+          "title": "Tools 4.5: Ideas, Identity, and Political Action (EM)",
+          "pdf": "pdfs/political-science/tools-4-5-ideas-identity-and-political-action-em.pdf",
+          "sizeKB": 4591,
+          "section": "part-4"
+        },
+        {
+          "slug": "tools-review-tools-for-political-analysis-review-class-ad",
+          "title": "Tools Review: Tools for Political Analysis — Review Class (AD)",
+          "pdf": "pdfs/political-science/tools-review-tools-for-political-analysis-review-class-ad.pdf",
+          "sizeKB": 958,
+          "section": "part-4"
+        },
+        {
+          "slug": "business-5-1-regulation-and-nonmarket-strategy-business-beyo",
+          "title": "Business 5.1: Regulation and Nonmarket Strategy — Business Beyond Markets (AD)",
+          "pdf": "pdfs/political-science/business-5-1-regulation-and-nonmarket-strategy-business-beyo.pdf",
+          "sizeKB": 1599,
+          "section": "part-5"
+        },
+        {
+          "slug": "business-5-2-lobbying-interest-groups-and-political-influenc",
+          "title": "Business 5.2: Lobbying, Interest Groups, and Political Influence (AD)",
+          "pdf": "pdfs/political-science/business-5-2-lobbying-interest-groups-and-political-influenc.pdf",
+          "sizeKB": 1949,
+          "section": "part-5"
+        },
+        {
+          "slug": "business-5-3-corruption-accountability-and-bureaucratic-ince",
+          "title": "Business 5.3: Corruption, Accountability, and Bureaucratic Incentives (AD)",
+          "pdf": "pdfs/political-science/business-5-3-corruption-accountability-and-bureaucratic-ince.pdf",
+          "sizeKB": 2006,
+          "section": "part-5"
+        },
+        {
+          "slug": "business-5-4-enfranchisement-representation-and-markets-ad",
+          "title": "Business 5.4: Enfranchisement, Representation, and Markets (AD)",
+          "pdf": "pdfs/political-science/business-5-4-enfranchisement-representation-and-markets-ad.pdf",
+          "sizeKB": 2094,
+          "section": "part-5"
+        },
+        {
+          "slug": "business-5-5-political-risk-authoritarianism-and-regime-surv",
+          "title": "Business 5.5: Political Risk, Authoritarianism, and Regime Survival (AD)",
+          "pdf": "pdfs/political-science/business-5-5-political-risk-authoritarianism-and-regime-surv.pdf",
+          "sizeKB": 1706,
+          "section": "part-5"
+        },
+        {
+          "slug": "business-review-business-politics-review-class-ad",
+          "title": "Business Review: Business & Politics — Review Class (AD)",
+          "pdf": "pdfs/political-science/business-review-business-politics-review-class-ad.pdf",
+          "sizeKB": 967,
+          "section": "part-5"
+        },
+        {
+          "slug": "final-exam-instructions-midterm-feedback-exam-prep-mdj-ad",
+          "title": "Final Exam: Instructions, Midterm Feedback & Exam Prep (MDJ & AD)",
+          "pdf": "pdfs/political-science/final-exam-instructions-midterm-feedback-exam-prep-mdj-ad.pdf",
+          "sizeKB": 1213,
+          "section": "part-5"
         }
       ],
       "extras": [
@@ -505,7 +568,7 @@
           "slug": "ir-exam-case-bank",
           "title": "IR Exam Case Bank",
           "pdf": "pdfs/political-science/ir-exam-case-bank.pdf",
-          "sizeKB": 506
+          "sizeKB": 504
         }
       ],
       "hasFlashcards": true,

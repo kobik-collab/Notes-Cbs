@@ -29,10 +29,25 @@
 - **[EU III: The Internal Market (AUW)](#eu-lecture-3)** — [what is the single market?](#eu3-what) · [beyond tariffs: non-tariff barriers](#eu3-barriers) · [★ the four freedoms](#eu3-freedoms) · [why integrate? economic & political logic](#eu3-why) · [★ positive vs negative integration](#eu3-posneg) · [Cassis & mutual recognition](#eu3-cassis) · [who builds it](#eu3-who) · [★ the 1992 relaunch (Cockfield · SEA)](#eu3-1992) · [★ the evolution timeline](#eu3-timeline) · [free movement of goods](#eu3-goods) · [persons & labour](#eu3-persons) · [★ services (why harder)](#eu3-services) · [★ the Services Directive (Frankenstein→vampire)](#eu3-servicesdir) · [posted workers & Laval](#eu3-posted) · [capital](#eu3-capital) · [the state as regulator](#eu3-state) · [the digital single market](#eu3-digital) · [★ LI vs neofunctionalism](#eu3-theories) · [★ Fun facts](#ff-eu3)
 - **[EU IV: EU Competition Policy (AUW)](#eu-lecture-4)** — [competition ≠ competitiveness](#eu4-what) · [why the market needs competition rules](#eu4-why) · [exclusive competence](#eu4-competence) · [★ the toolbox (6 instruments)](#eu4-toolbox) · [★ the "economic constitution" (ordoliberalism)](#eu4-constitution) · [why so supranational? DG COMP](#eu4-supranational) · [enforcement powers](#eu4-enforcement) · [cartels (Art. 101)](#eu4-cartels) · [★ the leniency programme](#eu4-leniency) · [abuse of dominance (Art. 102)](#eu4-dominance) · [merger control](#eu4-mergers) · [★ digital markets & gatekeepers](#eu4-digital) · [Google Shopping](#eu4-google) · [★ the DMA (ex-ante)](#eu4-dma) · [state aid](#eu4-stateaid) · [Fiat & Apple (tax as state aid)](#eu4-fiat) · [foreign subsidies](#eu4-foreign) · [history & political economy](#eu4-history) · [★ three theories](#eu4-theories) · [★ Fun facts](#ff-eu4)
 - **[EU V: European Citizenship and Identity (AUW)](#eu-lecture-5)** — [the core puzzle + the chain](#eu5-puzzle) · [three lenses on citizens](#eu5-lenses) · [what EU citizenship gives you](#eu5-citizenship) · [★ the democratic deficit](#eu5-deficit) · [the knowledge deficit](#eu5-knowledge) · [how citizens are represented](#eu5-representation) · [European identity: constructed, contested, changeable](#eu5-identity) · [★ multi-level identities](#eu5-multilevel) · [civic vs exclusionary Europe](#eu5-civic) · [identity ↔ integration](#eu5-twoway) · [★ permissive consensus → constraining dissensus](#eu5-dissensus) · [★ why support or oppose? four mechanisms](#eu5-mechanisms) · [hard vs soft Euroscepticism](#eu5-euroscepticism) · [★ Euroscepticism vs anti-establishment (Szczerbiak & Taggart)](#eu5-antiestablishment) · [politicization: eurozone vs Schengen](#eu5-politicization) · [★ synthesis](#eu5-synthesis) · [★ Fun facts](#ff-eu5)
+
+**Part IV · Tools for Political Analysis**
 - **[Tools 4.1: Normative Frameworks — How Should We Evaluate Political Outcomes? (AD)](#lecture-tools-1)** — [positive vs normative questions](#nf-positive) · [what is a normative framework?](#nf-what) · [★ welfarism: utilitarianism](#nf-util) · [★ welfarism: Pareto](#nf-pareto) · [★ liberalism: where is the line?](#nf-liberalism) · [the harm principle · property · freedom](#nf-line) · [★ egalitarianism & Rawls](#nf-egal) · [equality of what? outcomes vs opportunity](#nf-equality-of-what) · [★ frameworks at a glance](#nf-glance) · [back to SyRI](#nf-syri) · [why reasonable people disagree](#nf-disagree) · [key terms](#nf-terms) · [exam pointers](#nf-exam) · [★ Fun facts](#ff-tools1)
 - **[Tools 4.2: Interests and Rational Choice — Why Do Political Actors Choose What They Choose? (AD)](#lecture-tools-2)** — [from "should" to "why"](#rc-why) · [★ the three building blocks](#rc-blocks) · [actors & preferences](#rc-prefs) · [★ what "rational" means](#rc-rational) · [why vote? the paradox](#rc-vote) · [constraints](#rc-constraints) · [incentives & the three levers](#rc-incentives) · [★ expected value: when does cheating pay?](#rc-expected) · [★ game theory & Nash equilibrium](#rc-game) · [★ the prisoner's dilemma](#rc-pd) · [criticisms of rational choice](#rc-critique) · [key terms](#rc-terms) · [exam pointers](#rc-exam) · [★ Fun facts](#ff-tools2)
 - **[Tools 4.3: Collective Action, Public Goods, and Norms — Why Do Groups Fail to Get What They All Want? (AD)](#lecture-tools-3)** — [what is a collective action problem?](#ca-what) · [two kinds: free-rider vs coordination](#ca-two) · [externalities & the ★ goods typology](#ca-goods) · [★ the free-rider problem](#ca-freerider) · [group size (Olson)](#ca-olson) · [tragedy of the commons](#ca-commons) · [coordination problems](#ca-coordination) · [★ the toolkit](#ca-toolkit) · [coercion · selective incentives · repeated interaction · expectations](#ca-tools) · [the climate case](#ca-climate) · [key terms](#ca-terms) · [exam pointers](#ca-exam) · [★ Fun facts](#ff-tools3)
 - **[Tools 4.4: Bargaining, Commitment, and Political Conflict — Why Do Actors Fail to Agree? (AD)](#lecture-tools-4)** — [from collective action to bargaining](#bg-from) · [★ sequential games & game trees](#bg-tree) · [★ backward induction](#bg-backward) · [★ outside options (Lesson 1)](#bg-outside) · [★ the spatial model: ideal points & veto players](#bg-spatial) · [the status quo matters (Lesson 2)](#bg-statusquo) · [tactics](#bg-tactics) · [fairness & the ultimatum game](#bg-fairness) · [bundling (Lesson 3)](#bg-bundling) · [★ the puzzle of costly conflict (Fearon)](#bg-conflict) · [★ why talks fail: info & commitment](#bg-why) · [the Ukraine 1994 case](#bg-ukraine) · [key terms](#bg-terms) · [exam pointers](#bg-exam) · [★ Fun facts](#ff-tools4)
+- **[Tools 4.5: Ideas, Identity, and Political Action (EM)](#lecture-tools-5)** — [why ideas & identity?](#id-why) · [★ what is a nation? the imagined community](#id-nation) · [★ ethnic vs civic boundaries](#id-boundaries) · [state before nation / nation before state](#id-statenation) · [★ why the nation emerged (Anderson's cultural roots)](#id-roots) · [religious community](#id-religious) · [dynastic realm](#id-dynastic) · [★ time, the novel & print-capitalism](#id-time) · [★ what is nationalism?](#id-nationalism) · [neither good nor bad](#id-goodbad) · [kinds of nationalism](#id-kinds) · [★ France, Canada, Ireland: the binary blurs](#id-blur) · [★ Tamir: Not So Civic (additional)](#id-tamir) · [the five acts](#id-tamir-acts) · [liberal vs illiberal & the civic panacea](#id-tamir-liberal) · [history of nationalism scholarship](#id-history) · [★ modernists vs perennialists](#id-debate) · [what it explains: macro](#id-macro) · [micro behaviour](#id-micro) · [nationalism as practice (banal nationalism)](#id-practice) · [other disciplines](#id-other) · [★ the big questions: thought experiments](#id-big) · [multiple identities & intersectionality](#id-identities) · [identity & inequality](#id-inequality) · [★ identities and politics: take-away](#id-politics) · [cases](#id-cases) · [key terms](#id-terms) · [exam pointers](#id-exam) · [★ Fun facts](#ff-tools5)
+- **[Tools Review: Tools for Political Analysis — Review Class (AD)](#lecture-tools-review)** — [Part IV in one sentence](#rv-sentence) · [★ the big picture](#rv-big) · [the small picture: L1–L5 recap & exercises](#rv-small) · [how identity connects to the other tools](#rv-identity-links) · [★ your Part IV toolkit](#rv-toolkit) · [★ mechanism chains](#rv-chains) · [★ how to analyse any case](#rv-howto) · [Case 1: NYC congestion pricing](#rv-case-nyc) · [Case 2: the Montreal Protocol](#rv-case-montreal) · [Case 3: Northern Ireland](#rv-case-ni) · [appendix practice](#rv-appendix) · [key terms](#rv-terms) · [exam pointers](#rv-exam) · [★ Fun facts](#ff-tools-review)
+
+**Part V · Business & Politics**
+- **[Business 5.1: Regulation and Nonmarket Strategy — Business Beyond Markets (AD)](#lecture-business-1)** — [Google 2007: a very good year?](#nm-google2007) · [★ two environments: market vs nonmarket](#nm-two) · [the nonmarket arenas](#nm-arenas) · [★ the four I's](#nm-four-is) · [worked example: Google's search logs](#nm-searchlogs) · [where issues come from](#nm-sources) · [★ the issue life cycle](#nm-lifecycle) · [EU AI rules](#nm-euai) · [placing issues on the cycle](#nm-placing) · [interests & interest groups](#nm-interests) · [★ why regulation? public interest vs interest group (Stigler)](#nm-why-regulate) · [who gets organized? the sugar program](#nm-organized) · [stake vs cost](#nm-stake) · [★ the paradox of collective action: concentrated vs diffuse](#nm-paradox) · [★ the Wilson–Lowi matrix](#nm-wilson-lowi) · [to act or not: the four games](#nm-act-game) · [if act, then when?](#nm-when) · [OpenAI acts early](#nm-openai) · [★ why self-regulate? a new status quo](#nm-selfreg) · [public vs self-interest](#nm-openai-why) · [regulation as a competitive weapon](#nm-weapon) · [★ integrated strategy](#nm-integrated) · [the five-step framework](#nm-framework) · [★ Google/DoubleClick](#nm-doubleclick) · [your turn: Google vs Microsoft](#nm-yourturn) · [majority vs dissent](#nm-majority-dissent) · [DoubleClick 20 years later](#nm-information) · [★ Harbour's dissent (optional)](#nm-harbour) · [key lessons](#nm-lessons) · [cases & examples](#nm-cases) · [key terms](#nm-terms) · [exam pointers](#nm-exam) · [★ Fun facts](#ff-business1)
+- **[Business 5.2: Lobbying, Interest Groups, and Political Influence (AD)](#lecture-business-2)** — [the Volcker puzzle](#lb-puzzle) · [★ what is lobbying? five offers](#lb-what) · [US vs Denmark](#lb-us-dk) · [★ structured pluralism (Baron)](#lb-baron) · [★ demand & supply of nonmarket action](#lb-demand) · [★ who gets organized? (Olson)](#lb-olson) · [how the many can win](#lb-many) · [★ business's head start](#lb-business) · [weak spot: votes](#lb-votes) · [Wilson–Lowi matrix](#lb-wilson) · [is Volcker typical? (Baumgartner)](#lb-typical) · [how big is lobbying?](#lb-size) · [★ why believe a lobbyist?](#lb-info) · [★ the AI-company game](#lb-ai) · [selective disclosure](#lb-selective) · [implications](#lb-implications) · [whom lobbyists meet](#lb-meet) · [★ Tullock's puzzle](#lb-tullock) · [PACs & limits](#lb-pac) · [★ so little money (Ansolabehere et al.)](#lb-ansolabehere) · [★ correlation ≠ causation](#lb-causal) · [★ why give at all?](#lb-whygive) · [surprisingly cheap](#lb-cheap) · [★ Round 2: regulators](#lb-round2) · [★ revolving door](#lb-revolving) · [Volcker: what is banned](#lb-volcker-ban) · [who showed up](#lb-volcker-who) · [role play](#lb-roleplay) · [★ debrief](#lb-debrief) · [Denmark: the inside track](#lb-denmark) · [Ghent system](#lb-ghent) · [cases](#lb-cases) · [key terms](#lb-terms) · [exam pointers](#lb-exam) · [★ Fun facts](#ff-business2)
+- **[Business 5.3: Corruption, Accountability, and Bureaucratic Incentives (AD)](#lecture-business-3)** — [from legal to illegal influence](#cr-where) · [★ what is corruption?](#cr-what) · [five forms](#cr-forms) · [where is the line? (facilitation payments)](#cr-line) · [the CPI](#cr-cpi) · [★ corruption as a principal–agent problem](#cr-pa) · [the Petrobras case](#cr-petrobras) · [★ rents & rent-seeking](#cr-rent) · [★ the bribe range](#cr-bribe) · [★ three ways to fight corruption](#cr-levers) · [★ Klitgaard's formula](#cr-klitgaard) · [FCC auctions](#cr-fcc) · [top-down vs bottom-up accountability](#cr-accountability) · [★ selection vs sanctioning](#cr-elections) · [Brazil's audit lottery](#cr-lottery) · [★ Ferraz & Finan 2008: audits & radio](#cr-ff2008) · [★ sanctioning needs a future: term limits (FF 2011)](#cr-ff2011) · [★ when enforcement backfires](#cr-backfire) · [design a reform](#cr-reform) · [★ why is corruption so hard to fight?](#cr-why) · [appendix: corruption as a coordination game](#cr-coordination) · [Baron ch. 10: regulation](#cr-baron) · [cases](#cr-cases) · [key terms](#cr-terms) · [exam pointers](#cr-exam) · [★ Fun facts](#ff-business3)
+- **[Business 5.4: Enfranchisement, Representation, and Markets (AD)](#lecture-business-4)** — [the opening puzzle: who feared women voters?](#ef-opening) · [★ who votes? the vote expanded step by step](#ef-who) · [★ right to vote ≠ vote: turnout](#ef-turnout) · [Mississippi & the Voting Rights Act](#ef-mississippi) · [voters on a line](#ef-line) · [★ the median voter](#ef-median) · [★ new voters move the median](#ef-newvoters) · [★ the median voter theorem](#ef-mvt) · [Downsian convergence](#ef-downs) · [do real parties converge?](#ef-converge) · [many dimensions](#ef-multidim) · [★ the Condorcet paradox](#ef-condorcet) · [when does the theorem apply?](#ef-checklist) · [what OD ch. 6 adds for business](#ef-od6) · [★ who decides who votes?](#ef-elitepuzzle) · [★ Acemoglu & Robinson: the vote as commitment](#ef-ar) · [Lizzeri & Persico: public goods](#ef-lp) · [party competition, war, movements](#ef-history) · [★ Baron's four approaches](#ef-firm) · [the brewers' case](#ef-brewers-setup) · [★ why the brewers were wrong](#ef-mistakes) · [what they could have done](#ef-adapt) · [who ended Prohibition?](#ef-repeal) · [key lessons](#ef-lessons) · [practice: Denmark 2035](#ef-denmark2035) · [cases](#ef-cases) · [key terms](#ef-terms) · [exam pointers](#ef-exam) · [★ Fun facts](#ff-business4)
+- **[Business 5.5: Political Risk, Authoritarianism, and Regime Survival (AD)](#lecture-business-5)** — [Carlsberg: stay or go?](#pr-hook) · [★ what is political risk?](#pr-risk) · [★ the six types](#pr-types) · [why invest abroad](#pr-why-abroad) · [★ the obsolescing bargain](#pr-obsolescing) · [★ the investment game tree](#pr-game) · [★ exposure & the exposure map](#pr-exposure) · [democracy ties hands](#pr-democracy) · [authoritarian regime types](#pr-regimes) · [★ the ruler as rational actor](#pr-ruler) · [★ what threatens a dictator?](#pr-threats) · [elites: a commitment problem](#pr-elites) · [citizens: the tipping point](#pr-citizens) · [firms as instruments](#pr-loyalty) · [firm as reward (Yukos)](#pr-reward) · [★ predict the ruler's move](#pr-predict) · [China's paradox](#pr-china) · [the four I's · guanxi · SOEs](#pr-fouris) · [★ managing political risk](#pr-manage) · [★ Carlsberg in Russia](#pr-carlsberg) · [OD Ch. 8: Authoritarian Institutions](#pr-od8) · [★ the dictator's dilemma](#pr-od-dilemma) · [elections & legislatures](#pr-od-elections) · [clientelism & civil society](#pr-od-clientelism) · [China · Russia · Iran compared](#pr-od-cases) · [Baron: Google in China](#pr-google) · [cases](#pr-cases) · [key terms](#pr-terms) · [exam pointers](#pr-exam) · [★ Fun facts](#ff-business5)
+- **[Business Review: Business & Politics — Review Class (AD)](#lecture-business-review)** — [Part V in one sentence](#br-sentence) · [★ the big picture](#br-big) · [the small picture: 5.1–5.5 recap & exercises](#br-small) · [Wilson–Lowi practice](#br-51-practice) · [bribe range](#br-53-practice) · [who wins? median voter](#br-54-practice) · [most exposed?](#br-55-practice) · [★ your Part V toolkit](#br-toolkit) · [★ mechanism chains](#br-chains) · [★ from case to essay plan](#br-howto) · [★ Venezuela's oil, 2007 (full essay plan)](#br-case-venezuela) · [Carlsberg in Russia](#br-case-carlsberg) · [extra case: Swiss suffrage 1971](#br-case-swiss) · [common problems: Part V edition](#br-problems) · [★ one mechanism per lecture](#br-one) · [appendix practice](#br-appendix) · [key terms](#br-terms) · [exam pointers](#br-exam) · [★ Fun facts](#ff-business-review)
+
+**Final Exam · Instructions & Preparation**
+- **[Final Exam: Instructions, Midterm Feedback & Exam Prep (MDJ & AD)](#final-exam)** — [★ the rules checklist](#fx-rules) · [what counts toward the limit](#fx-length) · [★ front page & template](#fx-template) · [grading](#fx-grading) · [★ the six learning objectives](#fx-objectives) · [theory vs concept](#fx-theory) · [★ essay structure](#fx-structure) · [paragraph & character budget](#fx-budget) · [sources & citations](#fx-sources) · [★ AI rules & declaration](#fx-ai) · [★ midterm feedback](#fx-midterm) · [show the mechanism](#fx-mechanism) · [get the facts right](#fx-facts) · [compare, don't list](#fx-compare) · [steelman](#fx-steelman) · [★ before-you-submit checklist](#fx-checklist) · [common writing problems](#fx-problems) · [how to start + week plan](#fx-start) · [★ past exam questions mapped](#fx-past) · [★ debate: lobbying](#fx-debate-lobbying) · [★ debate: trade with autocracies](#fx-debate-trade) · [key terms](#fx-terms) · [exam-week pointers](#fx-exam) · [★ Fun facts](#ff-final-exam)
 
 ---
 
@@ -4998,5 +5013,6783 @@ Each policy **alone** is vetoed (outside the other's acceptance set); the **bund
 - **"Would you accept 1 kr?"** The model says yes (1 > 0); most people say no. Fairness is a real payoff — and a smart proposer offers near 50%.
 - **War is a bargain both sides reject — and then regret.** Fighting burns value, so a deal in the bargaining range always existed. Fearon's puzzle: why rational actors still fail to find it (bluffing + broken promises).
 - **Ukraine gave up the world's 3rd-largest arsenal for a promise.** 1994's assurances weren't a binding commitment; in 2014 Russia took Crimea anyway — the textbook commitment problem.
+
+---
+
+<a id="lecture-tools-5"></a>
+# Tools 4.5: Ideas, Identity, and Political Action (EM)
+
+**Required reading:** **Benedict Anderson**, *Imagined Communities* (rev. ed., Verso 1993), **ch. 1 "Introduction" + ch. 2 "Cultural Roots," pp. 1–36** · **Harris Mylonas & Maya Tudor**, "Nationalism: What we know and what we still need to know," *Annual Review of Political Science* 24(1) 2021, pp. 109–132 · *Additional (shared by the lecturer):* **Yael (Yuli) Tamir**, "Not So Civic: Is there a difference between ethnic and civic nationalism?" *Annual Review of Political Science* 22, 2019, pp. 419–434. *(Lecturer: Emma Mateo — deck "Ideas, identity and political action.")*
+
+**Theme of the lecture.** The previous Tools lectures took actors' **interests and preferences as given** — [rational choice](#rc-prefs) asks *what* people want and how they pursue it, but not *where those wants come from* (the open box flagged in [Lecture 4.2's critique](#rc-critique)). This lecture opens that box. **Ideas, beliefs, norms and identities are socially constructed**, and they shape **who we think "we" are, what we think we owe each other, and what we are willing to do** — vote, pay taxes, fight. The lecture uses the **nation** as its main example: a category that feels ancient and natural but is in fact **modern and "imagined"** (Anderson). We ask what a nation is, why it appeared, what **nationalism** is (and why it is neither simply good nor simply bad), how ethnic and civic ideas of the nation **blur**, what studying nationalism helps political science explain (big macro questions, individual behaviour, everyday practice), and finally how national identity **overlaps and intersects** with class, gender, race and ethnicity. *It is the [constructivist](#ir3-constructivism) way of thinking, now applied inside the state.*
+
+<div class="heart">★ <strong>The heart of the lecture — identities are made, and once made they move politics.</strong>
+<br>• <strong>The nation is a social construct:</strong> "an <strong>imagined political community</strong> — imagined as both inherently <strong>limited</strong> and <strong>sovereign</strong>" (Anderson). It is <em>created</em>, it has <em>boundaries</em> (in-group/out-group), it claims the <em>right to rule itself</em> — and it can be imagined in many different ways. <strong>Imagined ≠ fake:</strong> like money or marriage, it has very real effects.
+<br>• <strong>The nation is modern:</strong> it became thinkable when <strong>religious communities</strong>, <strong>dynastic realms</strong> and <strong>sacred time</strong> lost their grip, and <strong>print-capitalism</strong> (novels, newspapers) let strangers imagine themselves moving together through "homogeneous, empty time."
+<br>• <strong>Nationalism</strong> = a collective sentiment binding people into large-scale political solidarity <em>and</em> a force "aimed at creating, legitimating or challenging states" (Marx 2005). It is <strong>neither good nor bad in itself</strong> — it powered democracy and liberation as well as genocide and war. What matters is <em>how</em> the nation is imagined (ethnic vs civic — a distinction that <strong>blurs</strong>, Tamir).
+<br>• <strong>Identities shape politics, and politics shapes identities:</strong> they shape how we vote, whom we trust, what we see as an issue; and they are themselves built and rebuilt by states, schools, elites and everyday routines. National identity is <strong>one identity among many</strong> (nested, cross-cutting, blended) and <strong>intersects</strong> with class, gender, race and ethnicity — often along lines of power and inequality.</div>
+
+**Red thread:** *(1) Who makes up "the nation" — and who decides where its boundary runs? (2) Why does a constructed identity generate such real loyalty, sacrifice and conflict? (3) How do identities (national and others) shape political action — and how does politics in turn shape identities?*
+
+**Key concepts to apply:** *social construct · imagined community (imagined · limited · sovereign · community) · "imagined ≠ fake"* · *nation vs state vs nationalism* · ***ethnic vs civic** understandings of the nation (and why the binary blurs)* · *state-before-nation vs nation-before-state* · *Anderson's cultural roots: religious community · sacred/truth-language · dynastic realm · Messianic time vs **homogeneous, empty time** · "meanwhile" · the novel & the newspaper · **print-capitalism*** · *nationalism (Marx 2005; Gellner's congruence principle)* · *kinds of nationalism (civic/ethnic · economic · liberal/illiberal · anti-colonial · religious · expansionist · cultural)* · *modernists vs perennialists/ethnosymbolists vs primordialists* · *constitutive stories · nation building · noncore groups* · *nationalism as macro force · as behaviour · as practice (everyday/**banal nationalism**)* · *social identity theory · in-group love vs out-group hate · patriotism vs nationalism* · *liberal vs illiberal nationalism · Tamir's five acts* · *nested / cross-cutting / blended identities · **intersectionality** · identity and inequality.*
+
+---
+
+<a id="id-why"></a>
+## Why ideas and identity? Nationality as an identity
+
+***Core:*** we all belong to a nation (maybe more than one). Today nationality feels as basic as **gender, age, race or sexuality** — yet identifying with a nation is a **relatively modern** phenomenon, and its emergence has big effects on **broad political processes** *and* **individual behaviour** *(deck — EM)*.
+
+- **The lecture's four parts** *(deck, slide 2):* (1) Who makes up "the nation"? (2) Nationalism: defining the concept (3) What studying nationalism can help us understand (4) Identity and politics beyond nationalism. *(It opens with a Slido poll — "What is your nationality? Drop an emoji!" — a flag emoji is itself a tiny piece of national symbolism.)*
+- **From interests to identities.** Rational choice explains behaviour from **preferences + constraints** ([Lecture 4.2](#rc-blocks)) but treats preferences as given. This lecture asks *where* they come from. In plain terms: before you can ask "what does a Dane want?", someone had to decide **who counts as a Dane** and **what being Danish means.** Those are **ideas**, not material facts.
+- **Ideas, beliefs, norms, identities** (the syllabus's four words):
+
+| Term | In plain terms | Example |
+|---|---|---|
+| **Idea / belief** | a picture of how the world is or should be | "the people should rule themselves" |
+| **Norm** | a shared expectation of how someone *with a given identity* should behave (see [IR III](#ir3-norms)) | "citizens should defend their country" |
+| **Identity** | who you understand yourself to be, *in relation to others* | "I am Danish, European, a student" |
+| **Social construct** | something that exists because people **collectively believe in it and act on it** | the nation, money, borders |
+
+- **Why the nation is the lecture's main example:** it is the identity that most clearly **links ideas to power** — it decides who gets to vote, who gets welfare, who must fight, and which territory belongs to whom.
+- **Same move as constructivism in IR.** In [IR III](#ir3-constructivism) we saw that states' **interests** come from their **identities** (who am I? who are you? friend or enemy?). This lecture applies the same logic to **groups of people inside and across states.** It also builds on [Lecture 2, OD ch. 4 "States and identity"](#od-ch-4--states-and-identity), which rejected **primordialism** (identities as natural and ancient) in favour of **constructivism** (identities as made).
+
+![Map of Europe in 1848–49: dozens of states and empires (Prussia, the Austrian Empire, the Papal States, the Ottoman Empire, the Kingdom of the Two Sicilies, many small German states) with flame symbols marking revolutionary outbreaks in Paris, Vienna, Berlin, Milan, Venice, Budapest, Prague and elsewhere, and markers for 'nationality conflicts in revolting states'.](figures/l-ideas-europe-1848.png)
+
+**How to read it (deck, slide 4).** This is Europe during the **1848–49 revolutions** ("the springtime of peoples"). Look at the **map's colours**: there is no Germany or Italy yet, only dozens of small states and large **multi-ethnic empires** (Austria, Russia, the Ottomans) ruled by **dynasties**, not nations. The **red flames** mark revolutions; the crossed symbols mark **"nationality conflicts"** — Hungarians, Czechs, Poles, Italians and others demanding their own state. *Takeaway:* the map we now take for granted (a world of nation-states) is **recent** — it was being fought into existence here, which is why "identification with a nation is a relatively modern phenomenon."
+
+#### Pair and share: what makes someone a member of your nation? *(deck — EM, slide 5)*
+***Core:*** ask people this and you get **very different answers** — which is the lecture's first clue that the nation is constructed.
+- Typical answers: being **born** there · having **parents** from there · speaking the **language** · sharing the **religion or culture** · holding **citizenship/a passport** · **living** there for years · sharing **values** (democracy, equality) · simply **feeling** that you belong.
+- Notice that these answers fall into **two families** — things you **inherit** (birth, ancestry, language, religion) and things you **choose or commit to** (citizenship, values, institutions). That is the **ethnic vs civic** split developed [below](#id-boundaries).
+
+---
+
+<a id="id-nation"></a>
+## ★ What is a nation? Anderson's "imagined community"
+
+***Core:*** the nation is a **social construct**. Anderson's definition: *the nation is "an imagined political community — and imagined as both inherently limited and sovereign."* *(deck — EM, slide 6; Anderson pp. 5–7)*
+
+Anderson proposes the definition "in an anthropological spirit": treat the nation like **kinship** or **religion** (a way people organise belonging), *not* like an ideology such as liberalism or fascism. Each word of the definition does work:
+
+| Element | Anderson's meaning | In plain terms | The deck's gloss |
+|---|---|---|---|
+| **Imagined** | members of even the smallest nation will **never know most of their fellow-members**, "yet in the minds of each lives the image of their communion" | you feel connected to millions of strangers you will never meet | **It's created** — it doesn't just exist |
+| **Limited** | even the largest nation has **finite, if elastic, boundaries**, beyond which lie other nations. "No nation imagines itself coterminous with mankind" | there is always an "us" and a "them" — no nationalist dreams that all humans will join *their* nation (unlike Christians dreaming of a wholly Christian planet) | **It has boundaries** — in-group and out-group |
+| **Sovereign** | the idea was born when the **Enlightenment and Revolution** were destroying the legitimacy of divinely-ordained dynastic rule; nations "dream of being free" — and "the gage and emblem of this freedom is the **sovereign state**" | the nation claims the right to govern itself, not to be ruled by a king or an empire | **It has a right to rule itself** |
+| **Community** | regardless of actual inequality and exploitation, the nation is conceived as a **"deep, horizontal comradeship"** | we imagine ourselves as equals and brothers/sisters, even when we are not | — |
+
+- **The deck's extra point:** *it can be imagined in many different ways!* The definition says the nation is imagined; it does **not** say what the content of that image must be. That is why "who belongs?" is always contested.
+- **Why "community" matters most — death.** Anderson: this fraternity is what has made it possible, over two centuries, "for so many millions of people, not so much to kill, as **willingly to die** for such limited imaginings." *The central problem nationalism poses:* how can such recent, "shrunken imaginings" produce **colossal sacrifices**? His answer lies in nationalism's **cultural roots** ([below](#id-roots)).
+
+#### "Imagined" does not mean "fake"
+***Core:*** **imagined ≠ fake.** Many social constructs have very real impacts: **marriage, race, money, time, gender roles** *(deck — EM, slide 10)*.
+- **Anderson vs Gellner.** Gellner wrote that nationalism "**invents** nations where they do not exist." Anderson's objection: Gellner treats "invention" as **"fabrication" and "falsity"**, as if there were "true" communities to contrast with nations. But **all communities larger than face-to-face villages are imagined** (and perhaps even those). Communities differ **not by being false or genuine, but by the *style* in which they are imagined.**
+- **Two examples of other "styles" (Anderson):** **Javanese villagers** always knew they were connected to people they had never seen — but imagined this as **endless nets of kinship and clientship**; until recently Javanese had no word for the abstraction "society." And an aristocrat of pre-1789 France was not imagined as "a member of a class" but as "**the lord of X**, the uncle of the Baronne de Y, a client of the Duc de Z" — a web of personal ties, not a horizontal group.
+- **Worked example — money.** A 100-kroner note is paper. It "works" only because everyone **believes** others will accept it. Nobody calls money "fake" — it buys real bread. The nation works the same way: because millions **act as if** Denmark exists (pay taxes to it, obey its laws, cheer its team), it has real power. *(Compare [IR III](#ir3-constructivism): borders, sovereignty and money are "social facts.")*
+- **Renan's twist** (quoted by Anderson): the essence of a nation is that its members have **much in common — and have also forgotten many things.** Shared *forgetting* (of old massacres and divisions) is part of the imagining.
+
+#### Anderson's starting puzzle: why is nationalism so powerful but so poorly theorised?
+***Core:*** "**nation-ness is the most universally legitimate value in the political life of our time**," yet theory about it is "conspicuously meagre." Anderson wants a "Copernican" re-think *(Anderson, Introduction)*.
+- **The trigger:** the **1978–79 wars between Vietnam, Cambodia and China** — the first wars between undeniably **revolutionary Marxist** regimes, none of which bothered to justify the fighting in Marxist terms ([case](#id-case-indochina)). Since WWII **every successful revolution has defined itself in national terms** (People's Republic of *China*, Socialist Republic of *Vietnam*). Hobsbawm: Marxist movements became national "not only in form but in substance."
+- **Not only socialist states:** the UN admits new members almost every year, and "old nations" face **"sub"-nationalisms** inside their borders. "The 'end of the era of nationalism' … is not remotely in sight."
+- **Theory has failed:** Seton-Watson (liberal tradition) concludes that "no scientific definition of the nation can be devised"; Nairn (Marxist tradition) calls nationalism "**Marxism's great historical failure**." Even Marx never explained the crucial adjective in "the proletariat **of each country** must … settle matters with its own bourgeoisie."
+- **Anderson's own thesis:** nationality and nationalism are **"cultural artefacts of a particular kind."** They were created **towards the end of the 18th century** from a "crossing" of separate historical forces; once created they became **"modular"** — in plain terms, a **template that could be copied** and transplanted to very different societies and merged with very different ideologies (left, right, anti-colonial).
+- **The three paradoxes that irritate theorists:**
+
+| Paradox | In plain terms |
+|---|---|
+| **Objective modernity vs subjective antiquity** | historians see nations as new (≈ 200 years); nationalists feel them as ancient |
+| **Formal universality vs concrete particularity** | everyone "has" a nationality, like a gender — yet each nationality (e.g. "Greek") claims to be unique |
+| **Political power vs philosophical poverty** | nationalism moves millions, but has produced no great thinkers — "no Hobbeses, Tocquevilles, Marxes, or Webers" |
+
+- **One more error to avoid:** we tend to treat "Nationalism-with-a-big-N" as one thing, like "Age-with-a-capital-A." But just as everyone has an age, everyone has a nationality — so treat it like **kinship and religion**, not like an ideology you sign up to. *(Tamir makes the same "no great theorists" point from the other side — [below](#id-tamir-detheorize).)*
+
+---
+
+<a id="id-boundaries"></a>
+## ★ Constructing the nation: ethnic vs civic boundaries
+
+***Core:*** because the nation is **limited**, every nation must define its **boundary** — who is in, who is out. There are two classic ways of drawing it *(deck — EM, slide 7)*.
+
+| | **Ethnic understanding** | **Civic understanding** |
+|---|---|---|
+| **What makes you a member** | heritage / **ancestry** · **language** · **religion** · **culture** · **ethnicity** | **citizenship** · shared **commitment to institutions** · shared **values** |
+| **How you get in** | **inherited** — you are born into it | **voluntary** — you can join by committing |
+| **Character (the deck's "?")** | exclusionary (?) | inclusive (?) |
+| **Citizenship rule it suggests** | *jus sanguinis* (by blood/descent) | *jus soli* (by birth on the soil) + naturalisation |
+| **Classic association (Kohn)** | "the East" | "the West" |
+
+- **Note the question marks.** The deck deliberately writes "exclusionary (?)" and "inclusive (?)". Civic nations can exclude too (you must accept *their* values, speak *their* language), and ethnic belonging can be open (you can sometimes learn a language or convert).
+- **Caveat 1 — the binary is reductive (Brubaker 2004).** "A simple ethnic/civic binary is reductive — categories can **blur, shift**." Most real nations mix both ([the France / Canada / Ireland exercise](#id-blur)).
+- **Caveat 2 — it smuggles in a value judgement.** "We often attach normative values: **'good' Western civic nation** versus **'bad' ethnic nations elsewhere**." This is exactly Tamir's critique ([below](#id-tamir-kohn)).
+- **Link:** the same split appears in [OD ch. 4](#od-ch-4--states-and-identity) as **cultural vs civic nationalism** (Germany's *jus sanguinis* vs France's *jus soli*), and in [EU V](#eu5-civic) as **civic vs exclusionary constructions of Europe.**
+
+![Cartoon titled 'Nationalism': two mirror-image castles face each other across a strait. The left side's labels read 'Our blessed homeland, our glorious leader, our great religion, our noble populace, our heroic adventurers'; the right side's read 'Their barbarous wastes, their wicked despot, their primitive superstition, their backward savages, their brutish invaders'.](figures/l-ideas-us-vs-them.png)
+
+**How to read it (deck, slide 13 — one of the "what is nationalism?" images).** The two sides are **drawn identically** — same castles, same hills, same ships. Only the **labels** differ: every "our" has a mirror "their." *Takeaway:* the boundary between in-group and out-group is **made by the words we attach**, not by real differences. That is the "**limited**" part of Anderson's definition at work, and it shows how the same imagining can slide into contempt for the out-group.
+
+<a id="id-statenation"></a>
+#### Sometimes the state comes first, sometimes the nation
+***Core:*** the order in which state and nation are built matters for conflict *(deck — EM, slide 8; from Kohn via Tamir 2019)*.
+
+| | **State before nation** | **Nation before state** |
+|---|---|---|
+| **Examples (Kohn 1944)** | the **US, UK, Netherlands, France, Switzerland** | much of Central & Eastern Europe (Poles, Czechs, Hungarians, Ukrainians…) |
+| **How the nation is built** | **guided by the interests of the state** (state schools, a state language, state symbols) | the nation existed **before** it had its own state |
+| **Result** | nation and state boundaries **coincide** | nation and state boundaries **don't align** → the nation becomes a **source of conflict within the state** |
+| **Political effect** | nation building **unifies** the state | nation building is **politically divisive** — it seeks to **undermine or divide** the existing (imperial) state |
+
+![Two photographs from Ukraine in 1991. Left: a crowd in winter coats around a man holding up a newspaper headlined 'For a Free Ukraine' in Kyiv. Right: a huge crowd in Kyiv in summer 1991 carrying an enormous blue-and-yellow Ukrainian flag and many smaller flags, celebrating independence.](figures/l-ideas-ukraine-1991.png)
+
+**How to read it (deck, slide 8).** **Ukraine in 1991** is a textbook *nation-before-state* case ([case](#id-case-ukraine)): a Ukrainian national identity existed inside the **Soviet** state, and when the USSR collapsed it became the basis for a new state. Notice the **newspaper** on the left ("For a Free Ukraine") — a perfect Anderson detail: print is how strangers learned to imagine themselves as one people ([print-capitalism](#id-time)).
+
+---
+
+<a id="id-roots"></a>
+## ★ Why did the nation emerge? Anderson's cultural roots
+
+***Core:*** the nation became **thinkable** only when three older, taken-for-granted ways of imagining the world — the **religious community**, the **dynastic realm**, and a **sacred conception of time** — lost their grip, and **print-capitalism** offered a new way to link "fraternity, power and time" *(deck — EM, slide 9; Anderson ch. 2)*.
+
+The deck's four-point summary of Anderson:
+
+| Historical change | What it did |
+|---|---|
+| **1. Older frameworks of belonging weakened** | **religion, sacred languages, "divine" monarchies** lost influence → *how to imagine community and political legitimacy in a brave new world?* |
+| **2. The printing industry** | made **new connections** possible; the **novel** offered new ways to see the world |
+| **3. Enlightenment & revolutionary movements** | **dynastic rule challenged**; people seek power → the nation = a **community entitled to freedom and self-government** |
+| **4. The nation's payoff** | creates **solidarity with people you don't know** → inspires **loyalty and sacrifice** |
+
+Anderson is careful: he does **not** say the decline of religion *produced* nationalism, nor that nationalism "replaces" religion. He says nationalism must be understood by aligning it **with the large cultural systems that came before it** — "out of which, as well as against which, it came into being."
+
+<a id="id-death"></a>
+#### Death and continuity: why the nation is like a religion
+***Core:*** nationalism is unusually concerned with **death and immortality** — which links it to **religious**, not political, imagining.
+- **Tombs of the Unknown Soldier** are the most "arresting emblems" of nationalism. They are honoured precisely because they are **empty, or no one knows who lies inside** — yet they are "saturated with ghostly *national* imaginings." Nobody needs to say the soldier's nationality: what else could he be but German, American, Argentinian…?
+- **Thought test:** imagine a "**Tomb of the Unknown Marxist**" or a "cenotaph for fallen Liberals." It sounds absurd — because Marxism and liberalism don't deal with death and immortality. Nationalism does.
+- **What religion used to do:** answer the *why* of suffering ("Why was I born blind?") and turn **fatality into continuity** (karma, original sin; links between the dead and the unborn). The 18th century was the **dawn of nationalism and the dusk of religious thought**. Suffering did not disappear with faith, so something had to turn **"fatality into continuity, contingency into meaning."** Few things did this better than the nation.
+- **The key line:** nations "**loom out of an immemorial past**" and "**glide into a limitless future**." "**It is the magic of nationalism to turn chance into destiny.**" (Debray: "Yes, it is quite accidental that I am born French; but after all, France is eternal.")
+
+<a id="id-religious"></a>
+#### The religious community: sacred languages and their decline
+***Core:*** the great pre-modern communities (Christendom, the Islamic *Ummah*, the Buddhist world, the Chinese "Middle Kingdom") were imagined through a **sacred language and script** — and they decayed as that language lost its sacredness.
+- **Community of signs, not sounds.** Muslims from the Philippines and North Africa meeting in Mecca could not *talk* to each other, but could read the **same classical Arabic** texts. Written Latin, Pali, Arabic and Chinese created communities **in principle unlimited** in extent.
+- **Truth-languages.** These scripts were not seen as arbitrary signs but as **"emanations of reality"** — the Qur'an was literally **untranslatable** for centuries. Truth was accessible only through **one privileged language** (Church Latin, Qur'anic Arabic, Examination Chinese).
+- **Hence conversion, not borders.** Because the language held the truth, outsiders could be **absorbed**: the "barbarian" who learned Chinese characters was "halfway to full absorption"; an Englishman could become Pope; a Manchu could become Son of Heaven. *Contrast the nation: it is **limited**, and does not seek to convert the whole world.*
+- **Hierarchy, not horizontal comradeship.** A tiny **literate clergy** ("literate reefs on top of vast illiterate oceans") mediated between earth and heaven. The social picture was **centripetal and hierarchical**, not **boundary-oriented and horizontal** like the nation.
+- **Decline 1 — explorations widened horizons.** **Marco Polo** (13th c.) describes the Mongol Kublai Khan honouring four religions and calls Christianity "**the truest**" — not "the true." Without noticing, he has put faiths on a **comparative scale**, an early "territorialisation" of religion. By **Montesquieu's *Persian Letters* (1721)** the relativisation is deliberate: the Pope is "an ancient idol, worshipped now from habit." *(Anderson even sees Khomeini naming the "Great Satan" as **a nation**, not a heresy, as the end-point.)*
+- **Decline 2 — the demotion of Latin.** 77% of books printed **before 1500** were in Latin; in Paris in **1501** all but 8 of 88 editions were Latin, but **after 1575** most were in **French**. Hobbes was famous across Europe because he wrote in Latin; Shakespeare, writing in English, was almost unknown across the Channel. → The sacred communities were "**fragmented, pluralized and territorialized**."
+
+<a id="id-dynastic"></a>
+#### The dynastic realm: kings, not peoples
+***Core:*** for most people, monarchy once seemed the **only imaginable** political system — and it worked in a way opposite to the nation.
+
+| | **Dynastic realm** | **Modern nation-state** |
+|---|---|---|
+| **Legitimacy from** | **divinity** (God's anointed) | **the population** (the nation) |
+| **People are** | **subjects** | **citizens** |
+| **Organised around** | a **high centre** (the court) | a legally bounded **territory** |
+| **Borders** | **porous and indistinct**; sovereignties fade into one another | sovereignty "fully, flatly and evenly" over **every square centimetre** |
+| **Population** | can be **hugely mixed** and not even connected by land | expected to be **one people** |
+| **Grows by** | **war and marriage** | (in theory) self-determination |
+
+- **Marriage politics:** the **Habsburgs** built an empire largely by marrying — "Let others wage war; you, happy Austria, marry!" Their title list ran on for lines (Emperor of Austria; King of Hungary, Bohemia, Dalmatia, Croatia…; Duke of Auschwitz; Lord of Trieste…) — "the record of the innumerable marriages, hucksterings and captures of the Habsburgs" ([case](#id-case-habsburg)).
+- **Dynasties had no nationality:** there has not been an "English" dynasty ruling in London since the 11th century; what nationality were the Bourbons?
+- **Decline:** **1649** Charles I beheaded (the first modern revolution); after **1789** legitimacy had to be **loudly defended**, and monarchy became a "semi-standardised model" (Siam's **Rama V** copied European succession rules in 1887). As late as **1914** dynastic states were still the majority — but dynasts increasingly reached for a **"national" image**: Frederick the Great's army was full of foreigners; after the reforms of Scharnhorst, Gneisenau and Clausewitz, his great-nephew's army was **exclusively "national-Prussian"** ([case](#id-case-prussia)).
+
+<a id="id-time"></a>
+#### ★ Apprehensions of time — the novel, the newspaper and print-capitalism
+***Core:*** the deepest change was in **how people experienced time**. Only when people could imagine many strangers acting **at the same moment** ("meanwhile") could they imagine a nation. The **novel** and the **newspaper** gave them the tools. *This is the longest part of Anderson's chapter (≈ 14 of 27 pages).*
+
+**Step 1 — two ideas of time.**
+
+| | **Medieval "Messianic" time** | **Modern "homogeneous, empty time"** |
+|---|---|---|
+| **How past, present and future relate** | linked **vertically through God**: Isaac's sacrifice "prefigures" Christ's; past and future are present in the instant | linked **horizontally** by cause and effect; time is an endless chain |
+| **What "simultaneous" means** | events connected by **divine plan** | events that happen at the **same clock-and-calendar moment** |
+| **Visible sign** | medieval art shows the Virgin Mary as a **Tuscan merchant's daughter** and shepherds as Burgundian peasants — no sense that the past was different | we would dress her in "first-century" costume — the past is **separate** from now |
+| **The word "meanwhile"** | has no real significance | is central — Anderson: every modern conception rests on "meanwhile" |
+
+*In plain terms:* in homogeneous, empty time, time is like an **empty ruler** marked by clocks and calendars, and anything can happen at any point on it. That lets you think: "right now, while I eat breakfast, millions of other Danes are also eating breakfast."
+
+**Step 2 — the novel as a "meanwhile" machine.** Anderson's toy plot: man **A** has wife **B** and mistress **C**, who has lover **D**:
+
+| Time | I | II | III |
+|---|---|---|---|
+| **Events** | A quarrels with B · C and D make love | A telephones C · B shops · D plays pool | D gets drunk in a bar · A dines at home with B · C has an ominous dream |
+
+- A and D **never meet** and may not know the other exists. What links them? (1) They are embedded in a **"society"** (Wessex, Lübeck, Los Angeles) so solid that they could pass each other in the street and still be connected; (2) the **reader**, like God, sees all of it at once.
+- **This is the nation in miniature:** "a sociological organism moving calendrically through homogeneous, empty time." An American will never meet more than a handful of his 240 million fellow-Americans, but has **complete confidence in their steady, anonymous, simultaneous activity.**
+- **Four fictions that show it** (all but one tied to nationalist movements — [cases](#id-case-novels)):
+
+| Fiction | What it shows |
+|---|---|
+| **José Rizal, *Noli Me Tangere* (Philippines, 1887)** | a dinner party "the subject of every conversation" among **hundreds of unnamed people** across Manila; a house described so "we" can still recognise it → readers, characters and author in **one community moving through calendar time** |
+| **Balagtas, *Florante at Laura* (1861) — the contrast** | set in a fabulous medieval Albania; told through **spoken flashbacks**, meant to be **sung**; heroes not placed in any "society" → **no** national imagining |
+| **Lizardi, *El Periquillo Sarniento* (Mexico, 1816)** | a hero travels through **hospitals, prisons, remote villages, monasteries** — **plurals**, each typical of colonial Mexico; the horizon is **bounded** (colonial Mexico, not the world) |
+| **Mas Marco Kartodikromo, *Semarang Hitam* (Indonesia, 1924)** | "**our** young man" reads in a **newspaper** about a vagrant dying by the road and blames "**the**" (not "our") social system → an embryonic Indonesian "**we**" that excludes the Dutch |
+
+**Step 3 — the newspaper as "one-day best-seller."**
+- **Why are the stories on a front page side by side** (Soviet dissidents, famine in Mali, a murder, a coup in Iraq)? They are linked only by (1) **calendrical coincidence** — the **date** at the top is "the single most important emblem" — and (2) the **market**. If Mali disappears from the paper for months, readers don't think Mali vanished; the "character" Mali is just waiting for its next appearance.
+- **The book was "the first modern-style mass-produced industrial commodity":** 20 million printed volumes by 1500, 150–200 million by 1600. Unlike a pound of sugar, each book is a distinct object, **exactly reproduced.** The newspaper is an extreme form: a book sold on a colossal scale but **obsolete tomorrow.**
+- **The mass ceremony:** each reader reads in "silent privacy" — yet knows the same ceremony is being performed **at the same time by thousands or millions** of others he will never know. (Hegel: newspapers serve modern man as a **substitute for morning prayers**.) Seeing exact copies of his paper read on the subway and in the barbershop, he is reassured the imagined world is **rooted in everyday life**. → "that remarkable **confidence of community in anonymity** which is the hallmark of modern nations."
+
+**Step 4 — Anderson's summary.** The nation became imaginable when three ancient certainties lost their grip:
+
+| Old certainty | What replaced it |
+|---|---|
+| a **script-language** gives privileged access to truth (→ Christendom, the *Ummah*) | vernacular languages, equal and interchangeable |
+| society is naturally organised under **high centres** — monarchs ruling by divine dispensation | horizontal comradeship; sovereignty of the people |
+| **cosmology and history are the same** (origins of world and men identical) | homogeneous, empty time |
+
+Economic change, discoveries and faster communications "drove a harsh wedge between cosmology and history," and the search was on for a new way of **linking fraternity, power and time.** Nothing helped more than **print-capitalism**, which let fast-growing numbers of people "think about themselves, and relate themselves to others, in profoundly new ways."
+
+> **Print-capitalism (Anderson):** the meeting of **printing technology** and **capitalist markets** — publishers selling books and newspapers to as many readers as possible in **vernacular languages**, creating reading publics who imagined themselves as one community.
+
+**Worked example — applying Anderson to Denmark today.** You will never meet most of the ~6 million Danes. But each evening many watch the same news broadcast (*a modern "newspaper ceremony"*), follow the same national team, and read about "*Danish* inflation" or "*Danish* elections." Each time, you silently assume all these strangers are doing the same thing "meanwhile." That **confidence in anonymous, simultaneous fellow-members** is the imagined community — produced daily by media markets, not by blood.
+
+---
+
+<a id="id-nationalism"></a>
+## ★ What is nationalism?
+
+***Core:*** we now know what a nation is (an imagined community, limited and sovereign). **Nationalism** is the **sentiment and political force** built on it *(deck — EM, slides 11–15; Mylonas & Tudor intro)*.
+
+> **Nationalism (Marx 2005, quoted in the deck and M&T):** both a "**collective sentiment or identity bounding and binding together those individuals who share a sense of large-scale political solidarity**" *and* a sentiment "**aimed at creating, legitimating or challenging states.**"
+
+- **Two halves, in plain terms:** (1) an **identity** — the feeling of "we" that ties millions together; (2) a **political project** — using that "we" to **found** a state (Ukraine 1991), **justify** an existing one (every government's national story), or **break** one (secessionists).
+- **Gellner's classic one-liner (M&T):** nationalism is "the **political principle which holds that the political and the national unit should be congruent**" — i.e. each nation should have its own state, and each state should be one nation. *M&T add:* the word "nation" comes from the Latin for **"birth"**, and nationalism is "a celebration of the nation" that involves a **desire for sovereignty over a territory**.
+- **Distinguish three words** (as in [Lecture 2](#od-ch-4--states-and-identity)): **state** = a territorial political organisation · **nation** = an imagined community of belonging · **nationalism** = the sentiment/project of making the nation politically sovereign.
+
+<a id="id-goodbad"></a>
+#### Not fundamentally good or bad
+***Core:*** nationalism played a role in **the development of democracy and movements for freedom** — and in **genocide, war, racism and oppression** *(deck — EM, slide 15)*. Mylonas & Tudor document both faces:
+
+| The dark face | The bright face |
+|---|---|
+| **Einstein:** nationalism is "the **measles of mankind**" | **Self-determination movements** after the American and French Revolutions overthrew absolute monarchies |
+| **Tagore:** celebrating the nation is "the greatest evil" | **Anti-colonial movements** overthrew racially and economically exploitative regimes |
+| **Arendt** linked it to chauvinism; **Martin Luther King Jr.:** a "false god" | **Gandhi** called himself a fierce nationalist, "not devised to harm any nation or individual"; **Mandela:** "a nationalist but by no means a racialist" |
+| **Macron:** nationalism erases moral values; **Arundhati Roy:** flags are cloth used "to shrinkwrap people's minds and then as ceremonial shrouds to bury the dead" | Values-based narratives: Indonesia's **Jokowi** (tolerance through *pancasila*); Canada's **Trudeau** (identity "no longer based on ethnic, religious, historical, or geographic grounds" but on **shared values**) |
+| Leaders legitimating **internal hierarchies**: Trump (white nationalism, dog-whistling), **Modi** (Hindu nationalism ranking Muslims as second-class), **Xi** (Han nationalism over Tibetans, Mongols, Uighurs) | Everyday **sacrifice for the public good** — fighting in wars, national service, even **wearing face masks** in the pandemic |
+
+- **The deck's images make the same point:** slide 13 sets a **neo-Nazi rally** beside 19th-century paintings of **national liberation** under the title "Nationalism VS Nationalism"; slide 15 pairs the **fall of the Berlin Wall (1989)** with a Union-Jack crowd holding a "**We want our country back**" banner.
+- **The key move (M&T):** "a strong sense of nationalism is a **battery** for powering a wide range of political projects" (Canovan). The battery itself is neutral; what matters is **which project it powers.**
+- **So what is the problem?** *All* nationalisms distinguish obligations to citizens from non-citizens. The worrying ones are **exclusionary** (also called **ethnic or essentialist**) nationalisms that rank citizens **within** the nation. These — not nationalism as such — are linked to **democratic breakdown** (Tudor & Slater 2020), **genocide** (Straus 2015) and **poor public goods** (Miguel 2004).
+- **Why it matters for democracy:** classic thinkers saw shared national identity as almost a **precondition** of democracy — **Mill**: "free institutions are next to impossible in a country made up of different nationalities"; **Tocqueville**: only "patriotism and religion" can make all citizens advance toward the same goal; **Dahl** and **Rustow**: national unity is the one absolute prerequisite of democracy.
+
+**Worked example — the same "battery," two projects.** In **Poland (1989)** nationalism fuelled the collapse of state socialism *and* the building of democracy and capitalism; in **Croatia (1990s)** it compromised democracy (Bunce: "nationalism is a problem for democracy, but only sometimes") ([case](#id-case-croatia-poland)). Same sentiment, different imagined boundary and different elites → opposite outcomes.
+
+<a id="id-kinds"></a>
+#### Different kinds of nationalism
+***Core:*** "nationalism" is a family of very different projects *(deck — EM, slide 16)*.
+
+| Kind | What it stresses | Example |
+|---|---|---|
+| **Civic** | membership by citizenship and shared political values | Trudeau's Canada (as he describes it) |
+| **Ethnic** | membership by descent, language, religion, culture | Kohn's "Eastern" nationalisms; Hindu or Han nationalism (M&T) |
+| **Economic** | protecting the national economy (tariffs, "buy national," control of key firms) | "America First" trade policy |
+| **Liberal vs illiberal** (Tamir 2019) | **liberal**: balances national values against liberal-democratic ones · **illiberal**: ignores other moral points of view | see [Tamir](#id-tamir-liberal) |
+| **Emancipatory / anti-colonial** | freedom from foreign or imperial rule | Gandhi's India (the deck's Gandhi image) |
+| **Religious** | the nation defined by a faith | **Christian nationalism**; Hindu nationalism |
+| **Expansionist** | enlarging the nation's territory, "redeeming" co-ethnics abroad | wars to "redeem" kin across borders (M&T) |
+| **Cultural** | protecting and promoting a national language, arts and traditions | Quebec's language laws |
+
+- The deck pairs **Gandhi** ("Non-violence is the greatest force at the disposal of mankind") with **Trump in a MAGA cap** — the same word "nationalist" covers both.
+- **Exam tip:** never say "nationalism causes X." Say **which kind** of nationalism, **imagined how**, mobilised **by whom**.
+
+<a id="id-blur"></a>
+#### ★ Complicating the ethnic/civic dichotomy: France, Canada, Ireland
+***Core:*** the deck's discussion exercise — classify each country's rules of belonging as **ethnic, civic, both, or unsure**. The point is that real cases **resist the binary** *(deck — EM, slide 17)*.
+
+| Country | The rule (deck) | Civic elements | Ethnic/cultural elements | One way to read it |
+|---|---|---|---|---|
+| **France** | naturalisation applicants must show **commitment to republican principles** *and* knowledge of French **language, history, culture and society** | republican values | language, history, culture → **cultural integration** | **both** — the "model civic nation" still asks you to become culturally French |
+| **Canada** | federal **multiculturalism** treats cultural diversity as part of national identity; people keep their heritage while participating equally; **English and French** have special official status | equal participation; diversity as identity | two **founding languages** given special status | **both / unsure** — civic and plural, yet anchored in two inherited cultures |
+| **Ireland** | someone born abroad with **a grandparent born on the island** can register as a citizen; others can **naturalise**, generally after **five years' residence** | residence-based naturalisation | **descent** (grandparent rule ≈ *jus sanguinis*) | **both** — two doors, one by blood, one by residence |
+
+- **What the exercise shows:** all three are usually called "civic" democracies, yet each has **inherited, cultural** criteria built in. This is Brubaker's point that categories **blur and shift** — and Tamir's stronger claim that **no nation is purely civic** ([below](#id-tamir)).
+- **Mylonas & Tudor agree:** the ethnic/civic distinction "remains theoretically and empirically compelling," but it is **being scrutinised**, partly because national narratives are rarely uncontested. The **US** was long seen as purely civic or "**creedal**" (a nation built on a creed), yet Rogers Smith showed it holds **competing traditions** — "liberalism, republicanism, and **ascriptive** forms of Americanism" (ascriptive = based on traits you are born with, like race).
+
+---
+
+<a id="id-tamir"></a>
+## ★ Tamir (2019), "Not So Civic" *(additional reading)*
+
+***Core:*** the ethnic/civic distinction is **more normative than descriptive** — it was built to show the **moral superiority of the West**. In reality **every nation mixes both**, states **swing back and forth** between them, and the fantasy of a purely civic, "nationless nationalism" makes politicians **ignore real conflicts.** The real choice is between **more or less *liberal*** nationalism *(Tamir 2019; the deck cites her on slides 8 and 16)*.
+
+<a id="id-tamir-detheorize"></a>
+#### Detheorising nationalism — and who benefits
+***Core:*** nationalism has been kept **outside theory** — treated as a set of events and emotions, not a doctrine. Tamir argues this serves **three functions** (abstract):
+
+| Function | In plain terms |
+|---|---|
+| **1. Frees nationalists** from universalising their arguments | if "our nation is unique," nationalists never have to grant the same rights to *other* nations |
+| **2. Lets rivals paint nationalism as morally inferior** | if it is "just emotion," liberals can dismiss it as primitive |
+| **3. Singles out one "principle-driven" form as legitimate** | civic nationalism becomes the "good," respectable kind — laying the ground for the civic/ethnic split |
+
+- **Evidence that nationalism is under-theorised:** Gellner says we learn little from nationalism's "prophets" — if one had fallen, another would have taken his place; Yack: "**No Marx, no Mill, no Machiavelli.** Only minor texts by first-rate thinkers, like Fichte, or major texts by second-rate thinkers, like Mazzini." *(Compare Anderson's "philosophical poverty" paradox [above](#id-nation).)*
+- **The "community" disguise:** in the 1980s–90s, **communitarians** (Sandel's critique of Rawls; Taylor; Kymlicka) celebrated culture, identity and community — but **never said the "N" word.** Yack, a Canadian in the US, asked how anyone could call people chanting "**U.S.A., U.S.A.**" at the 1984 Olympics "unencumbered selves." **Walzer** (1983) was the exception: states are "the political expression of a common life and (most often) of a national 'family'." After **1989–91**, Taylor tied the **politics of recognition** to nationalist movements, and the 1990s saw a brief theoretical revival (Tamir 1993, Miller 1995…) — which soon faded until recent politics brought nationalism "back with a vengeance."
+
+#### Practice before theory
+***Core:*** unlike liberalism, socialism or Marxism — where **theory came first** — theories of nationalism **lagged behind events**. So the literature is **descriptive, not prescriptive.**
+- Each wave of scholarship echoes its age: post-WWII work reflects **Nazism and fascism**; decolonisation-era work celebrates **national liberation**; globalisation-era work favours **post-nationalism**.
+- Many leading scholars (Kedourie, Kohn, Seton-Watson) were **critics**, not nationalists. About **90%** of articles in the journal *Nations and Nationalism* study a single case or compare cases.
+- **Nationalists themselves avoid theory**: they stress their **uniqueness**, so their claims rest on being *different*, not on universal principles. This makes nationalism look like "**a cry of passion, a tug of war against reason**" (Gellner) or an appeal to "**our tribal instincts**" (Popper). Woodrow Wilson said it needs no definition. *Yet* "autonomy," "freedom" and "justice" are just as vague, and theorists never stopped using them.
+- **The vagueness is a feature:** "there is little or no correlation between the clarity of a concept and its power to motivate action" — vagueness lets people **pour their own feelings** into it.
+- **Moral-development framing.** Following **Kohlberg**, **Rawls** and **Habermas** cast love of nation as a **primal, childish** feeling that mature people should outgrow in favour of universal principles:
+
+| Rawls's stage (after Kohlberg) | What motivates you |
+|---|---|
+| **Preconventional** | the rules and labels (good/bad) set by rule-makers |
+| **Conventional** | meeting the expectations of your **family, group, or nation**; loyalty to the existing order |
+| **Postconventional** | detaching from all contingencies to follow **universal principles** |
+
+→ Nationalism gets stuck at the "conventional" stage — "a childhood disease" — and is condemned to "moral and theoretical **inferiority**." Liberals then keep emotions in the **private sphere** and a **neutral state** in the public sphere. *Neat in theory, Tamir says; in real life it collapses into a "mishmash."* The few philosophers who took nationalism seriously — **Berlin** ("the strongest force in the world today"), **Taylor**, **Nussbaum** (the nation as "the largest unit we know … decently accountable to people's voices") — were the ones willing to live with inconsistency.
+
+<a id="id-tamir-kohn"></a>
+#### Civic and ethnic nationalism: Kohn's distinction and the view from the East
+***Core:*** the civic/ethnic split comes from **Hans Kohn (1944)**, and it was built as a **West = good / East = bad** hierarchy.
+
+| | **Civic ("Western")** | **Ethnic ("Eastern")** |
+|---|---|---|
+| **Kohn's description** | rational, liberal, based on **human rights and personal freedom** | mystical, religious, ethnocentric, based on **tribal feelings**, "blood and belonging" |
+| **Examples** | Netherlands, Switzerland, Great Britain, France, the US | Central & Eastern Europe |
+| **State–nation order** | **state preceded nation** → nation building followed state interests | **nation preceded state** → borders don't match → divisive |
+| **Social base** | a strong, confident **bourgeoisie** building a citizen-nation | no solid middle class; imperial autocrats, semi-feudal landowners |
+| **Gellner** | united by **high culture** | united by **local, popular** culture |
+| **Ignatieff (1993)** | "a community of **equal, rights-bearing individuals**" united by shared political practices and values | attachments **inherited, not chosen**: "the national community defines the individual" |
+
+- **Tamir's verdict:** this is "**more normative than descriptive**" — designed to establish **Western moral supremacy**, and it treats ethnic nationalism as an **early developmental stage** and civic nationalism as a **mature** one.
+- **The view from the East** reverses the story — ethnic homogeneity was **copied from the West**, not a sign of Eastern primitiveness:
+  - **Krastev (2017):** Eastern nationalism mimics a **Western** idea that states should be culturally uniform, to win legitimacy for self-rule.
+  - **Milanovic (2017):** these nations fought continuously against **imperial pressure** (assimilation of Czechs and Slovenes, partition of Poland, conquest of the Baltics and Balkans). After 1989 they saw independence as tied to homogeneity and used three strategies (mainly toward Russians moved in by Russification): **assimilate** those willing (learn the language), **drive others away**, or **block** them from political participation. "Ethnic nationalism was harnessed to the chariots of democracy" while the West watched in silence.
+  - **Kupchan (1995):** the post-Cold War vacuum legitimised ethnic claims — **German unification** "could be justified only on ethnic grounds"; the break-up of **Czechoslovakia and Yugoslavia** followed national-ethnic lines.
+- **Western blindness in 1991.** In 1991 alone, **11 states** won independence through national self-determination (Estonia, Ukraine, Moldova, Kyrgyzstan, Uzbekistan, Macedonia, Tajikistan, Armenia, Croatia, Azerbaijan, Kazakhstan). Liberals, captivated by Fukuyama's "**end of history**," read this as a **liberal** victory and saw Europe entering a **post-national** age. Brubaker saw better: Europe was entering "not a postnational but a **postmultinational** era."
+
+<a id="id-tamir-acts"></a>
+#### ★ How nationalism turns banal: the five acts
+***Core:*** drop the idea that ethnic → civic is one-way moral progress. Instead, states **oscillate** between more ethnic and more civic phases, driven by **social, economic and political conditions** — not by national character. Tamir describes a cycle in **five acts**:
+
+| Act | What happens | Ethnic ↔ civic? |
+|---|---|---|
+| **1. Birth of a nation** | democracies can't be held together by a ruler's power or dynastic marriage; they must actively build a **unifying consciousness** — a historical narrative, common language, norms, culture, symbols. **Homogenisation** creates a participatory public sphere and an open market, so **democracy and nation are born together** | strongly homogenising |
+| **2. Banal nationalism** | once identity is consolidated, nation building **relaxes** and the national-cultural background becomes **invisible** (Billig). Members still enjoy big benefits — a familiar public sphere they can command — but take them for granted | quiet |
+| **3. Multiculturalism** | minorities gain power and demand a voice; the secure majority (especially its **privileged** members) agrees to open up the public sphere | opening |
+| **4. Diversity** | homogeneity erodes; the state takes **pride** in accommodating difference and believes it has "matured" from an ethnic to a **civic** stage — forgetting that diversity **piggybacks** on the earlier homogeneity and security | looks civic |
+| **5. Post-diversity** | past a threshold, change feels **threatening**. Vulnerable majority members fear losing **status and "national capital"**, especially under **austerity** → anti-diversity, anti-immigration mood; calls to revive Act 1's tools | swings back toward ethnic |
+
+- **Why the swing?** When people feel **stressed and attacked**, they call on nationalism; in good times they **forget their dependence on it**. Nationalism never stops working — its very dominance makes it **invisible** ("trivialises its existence").
+- **Even "civic" nations were made ethnically.** The UK, US and France (three of Kohn's civic models), Italy and Spain were all created by homogenising processes that "brutally erased local identities." Yack: the "civic" **Canadian** identity is no less inherited than the "ethnic" **Québécois** one.
+- **Worked example — English in the US** ([case](#id-case-us-english)). At founding only **~40%** of people in the US spoke English as a first language; today **~87%**. That was no accident: German and French were rejected, indigenous languages eradicated, Black dialects marginalised — sometimes violently (slave-owners cutting out tongues; Blackfoot children beaten for speaking their language; WWI bans on speaking German). Then came **Act 2**: Anglophone Americans forgot they even spoke "a particular language" — English was "like the air they breathed." *The civic nation sits on an ethnic-cultural foundation laid in Act 1.*
+- **Evidence for oscillation:** **Larsen (2017)**, 44 countries over 20 years: countries **vacillate** between civic and ethnic poles, and growing diversity more often brings **instability and intolerance** than tolerance.
+- **Two reasons (Tamir hints):** (1) **national capital ↔ personal capital** — people with limited means fear that eroding the nation's shared culture will harm their **life chances**; (2) the **costs of diversity are unevenly spread** — those who may lose fear it; those protected are indifferent or supportive.
+- **Germany**, Kohn's ethnic example, moved to the civic pole after WWII (a "pure constitutional democracy") and is now, under diversity and inequality, "rediscovering its dormant nationalist past" — Merkel capping migrant numbers ([case](#id-case-germany)). **No position on the ethnic–civic continuum is permanent.**
+
+<a id="id-tamir-liberal"></a>
+#### Liberal vs illiberal nationalism — and the "civic panacea"
+***Core:*** "The real option modern states confront is **not between civic and ethnic nationalism but between a more or less liberal nationalism.**"
+- **Liberal nationalism** balances liberal-democratic values against national ones; **illiberal nationalism** ignores other moral points of view. The difference is **one of degree**. But even the most liberal nationalism goes beyond "civic friendship": it relies on cultural, linguistic and symbolic features that mark **"us and them."**
+- **The civic panacea** — civic nationalism is now sold as the cure for democratic instability. Tamir sees **two harmful mistaken assumptions:**
+
+| Mistaken assumption | Its harmful effect |
+|---|---|
+| **1. Ethnic conflict is an "Eastern" problem** | the West ignores its own racial and ethnic tensions — marginalised indigenous peoples, anti-Semitism, Islamophobia, xenophobia. "By waving the civic flag, Western democracies pretend to be more peaceful and inclusive than they really are" |
+| **2. In civic nations culture, language, religion, ethnicity and race barely matter** | identity claims are answered in thin civic terms. First minorities (and women) forced majorities to admit identity shapes "not only who we are but also what we get" (→ multiculturalism); now **less well-off majority members** raise identity claims too — and civic language pushes them to the margins |
+
+- **Macron in Marseille** ([case](#id-case-marseille)): "When I look at Marseille, I see the people of France… this is what it means to be proud to be French." But a local senator calls Marseille "**the world capital of apartheid**," and the city is also a **Front National** stronghold. *Lesson:* "When an ideal is presented as a reflection of reality it loses its reformative power" — it **promotes avoidance rather than action.**
+- **Freud to Einstein:** a community bound only by reason, with no emotional ties, is "in all probability … a **Utopian expectation**" — asking people to live "beyond their means" psychologically. So purely civic nationalism will **keep failing**.
+- **Mounk** wants to "domesticate" nationalism through **multi-ethnic democracy**; Tamir replies that multi-ethnic *empires* flourished, but **multi-ethnic democracies** have a "very poor track record."
+- **Conclusion:** nationalism "carries a **price tag** commensurate with its benefits." You can **soften** particularism, but not **repress** it. Civic ideals (constitutionalism, rights, equal membership) are "far too thin a basis" for cooperation — "this is why nationalism keeps coming back."
+
+**Worked example — Tamir's move applied.** *Claim:* "Denmark is a civic nation, so it can absorb any amount of diversity." *Tamir's critique:* Denmark's civic institutions rest on an **Act-1 homogenisation** (one language, Lutheran church, national schooling); Danes are in **Act 2** — the national background is invisible to them. When diversity is felt as threatening (**Act 5**), parties respond with stricter citizenship and language tests. So the useful question is not "civic or ethnic?" but "**how liberal** is the response — does it still weigh minorities' rights?"
+
+---
+
+<a id="id-history"></a>
+## A brief history of nationalism scholarship
+
+***Core:*** how political science came to see nations as **socially constructed and historically contingent** *(deck — EM, slides 18–20; Mylonas & Tudor "What we already know")*.
+
+| Period | Focus *(deck)* |
+|---|---|
+| **1800s–early 1900s: defining the nation** | *What makes a nation?* Scholarship **overlaps with political arguments** for national independence |
+| **1920s–1940s: nationalism as a historical phenomenon** | researchers start treating nationalism as something whose **origins need explaining** (Kohn, Hayes) |
+| **1950s–1970s: modernisation and nation-building** | *How do states turn diverse populations into a nation?* — **education, communication, urbanisation, political integration** (Deutsch) |
+| **1980s: the major modernist theories** | nationalism as a product of **modern conditions** — industrialisation, capitalism, state-building; how national communities and traditions are **created** (Gellner, Anderson, Hobsbawm & Ranger, all 1983) |
+| **1980s–1990s: historical roots and competing explanations** | how far do modern nations depend on **older ethnic identities, myths, symbols**? Challenges modernism for ignoring **continuities** (Smith) |
+| **1990s–2000s: conflict and political mobilisation** | the break-up of the **Soviet Union and Yugoslavia** → separatism, ethnic violence, citizenship, how political actors **mobilise** national identities |
+| **1990s–2010s: everyday nationalism** | how belonging is reproduced through **ordinary routines, media, language, sport and public symbols** |
+| **2010s–2020s: multiple strands** | links to **populism, immigration, race, gender, digital media, renewed geopolitical conflict**; questions how well **European theories** explain nationalism elsewhere |
+
+- **Early pioneers (M&T):** historians (Carr, Hayes, Kohn, Kedourie…) wrote first; political science only took nationalism up seriously in the second half of the 20th century. **Karl Deutsch** linked nationalism to **social mobilisation and political communication**.
+
+<a id="id-debate"></a>
+#### ★ The classic debate: modernists vs perennialists (and primordialists)
+***Core:*** **is the nation modern or ancient?** The evidence has increasingly favoured the **modernists** (M&T).
+
+| School | Claim | Key names | Example |
+|---|---|---|---|
+| **Primordialists** | nations are **natural** entities "awaiting awakening" | German Romantics (**Herder, Fichte**), nationalist intellectuals | "the nation slept for centuries and woke up" |
+| **Perennialists / ethnosymbolists** | nations are built on **pre-existing ethnic and cultural building blocks** (myths, symbols, religion); some nations predate modernity | **Anthony Smith**, Hastings, Gorski | Smith: "History is no sweetshop in which its children may 'pick and mix'" |
+| **Modernists** | nations are **products of modernisation** — industrialisation, urbanisation, print-capitalism, resistance to colonialism; not inevitable | **Gellner, Anderson, Hobsbawm & Ranger** (1983) | Gellner: industry needed a trained workforce → **standardised national education** in a "high culture" → rural hinterlands absorbed into one nation |
+
+- **The Warwick Debate (Gellner vs Smith).** Smith: deep continuity between ancient ethnic communities and modern nations — all nations are ultimately ethnic. Gellner: ethnic pasts are **neither necessary nor sufficient** — the **Estonians** had no ethnic consciousness or even a name for themselves in 1800, yet built a nation and nation-state within 100 years ([case](#id-case-estonia)).
+- **Why the modernists are winning:** perennialists struggle to explain the **timing** of national awakenings and **changes** in a nation's story. Research also shows **states actively create nations** — to secure internal legitimacy (Weber's *Peasants into Frenchmen*; Hobsbawm) and to build **mass armies** (Posen). Hobsbawm & Ranger's "**invented tradition**": many "ancient" national traditions are recent creations.
+- **The constructivist turn.** People can be organised along many overlapping identity lines — **race, tribe, religion, ethnicity, region** (Horowitz, Brubaker, Posner, Chandra). Tribes and clans existed long before nations but were not always **politically activated**; only groups seeking **political self-determination** count as nations (Hechter). → The nation-state is **one possible outcome** of contingent social processes, "rather than an entity with fixed relevance or meaning" (Brubaker). *Same logic as [OD ch. 4's constructivism](#od-ch-4--states-and-identity).*
+
+---
+
+<a id="id-macro"></a>
+## What studying nationalism helps us understand (1): the big macro questions
+
+***Core:*** nationalism helps explain **why states go to war, how states emerge or collapse, how national narratives shape domestic and foreign policy, and how democracy is consolidated or weakened** *(deck — EM, slide 21; M&T "Nationalism as a macropolitical force")*.
+
+M&T sort macro research into **three types**: (a) the **contingent rise** of national states; (b) **constitutive national stories** and when they settle or change; (c) the **effects** of those stories on other outcomes.
+
+#### (a) The rise of the nation-state
+- **Fewer than 60 states a century ago → nearly 200 today.** Empires, dynastic kingdoms, tribal confederacies and city-states gave way to the **sovereign nation-state** (Wimmer). Despite globalisation it remains "the most powerful political actor in the twenty-first century" — the main lever on climate, pandemics, poverty and inequality.
+- **Wimmer:** in Britain, the US and France, **elites and masses came to identify with each other** — citizens got participation and public goods in exchange for taxes and military service. Key ingredients: **state centralisation** + dense **voluntary associations** linking culturally different groups. These conditions **did not exist elsewhere**, so other regions got different states and nationalisms.
+- **Postcolonial nationalism was strategic, not ancient.** In Asia and Africa, nationalism arose when **urban, educated elites** found it useful to legitimate their goals and when colonial regimes **refused them rights** (Lawrence; Tudor). **Pakistan** was demanded only in **1940** ([case](#id-case-pakistan)); **Senghor** (Senegal) and **Sékou Touré** (Guinea) still wanted a pan-national **French West Africa** in 1957.
+- **Consequences of nationalism's spread:** waves of mobilisation (Beissinger); **inter- and intrastate wars**; **secessionist movements**; ethnic bargaining; **partitions**; wars to "redeem" co-ethnics abroad; and conflicts over **homelands** — territory seen as sacred and indivisible (compare Fearon's [indivisible issues](#bg-why)).
+- **War and nation-making.** Tilly: "**war made the state and the state made war.**" Sambanis et al.: interstate wars raise a state's status and make people **identify nationally**, reducing internal conflict — so leaders with nation-building problems have an incentive to **fight**. Even **World Cup participation** raises state aggression (Bertoli), and spikes in national celebrations affect disputes. Pre-colonial conflict in Africa (1400–1700) is linked to **lower trust, stronger ethnic and weaker national identity** today.
+
+#### (b) Constitutive stories — how they form, spread and stick
+> **Constitutive story** (Smith 2003): the **founding narrative** of who "the people" are — built around a core group's **ascriptive** (inherited) traits, around **values and principles**, or a mix (Brubaker).
+- Stories form at **founding moments** (through strategic interaction between colonial and local elites) and then "**settle**" or become "**quiet**."
+- **Mass schooling** transmits them (Darden): identity becomes **fixed** when the **first** round of national schooling reaches a largely illiterate population, and parents then keep children in line. **Balcells**: Catalan identity is **weaker in French Catalonia** than in Spain, because the first national schooling there was French ([case](#id-case-catalonia)). **Censuses** (by counting people into categories) and **state control of culture** also shape identity.
+- **Stories are sticky.** Changing them takes sustained leadership + strong organisation, usually amid **existential crisis** (Aktürk).
+
+#### (c) What constitutive stories cause
+- State capacity (ability to **tax**, build roads); **distributional politics** and public goods; fairness and inclusion; ideology and voting; education; **social capital**; **foreign policy**; nation-building policy; civil war dynamics; and the risk of **genocide** when excluded groups are seen as subordinate and dangerous (Straus).
+- **Democracy:** nationalism compromised democracy in **Croatia** but supported it in **Poland** (Bunce) ([case](#id-case-croatia-poland)).
+
+#### Why do states invest in nation building?
+- **External threat (Darden & Mylonas):** states facing **threats to their territory** invest in **mass schooling with national content** to homogenise their people; safe states outsource education or don't bother.
+- **Wimmer:** 19th-century **centralisation** → linguistic homogenisation + public goods + civil society that spans ethnic divides → successful nation building.
+- **Mylonas: three strategies toward a "noncore group"** (an ethnic group the ruling elite sees as **not assimilated**):
+
+| Strategy | What the state does |
+|---|---|
+| **Assimilation** | makes the group adopt the core culture (language, schooling) |
+| **Accommodation (minority rights)** | grants the group rights to keep its distinct identity |
+| **Exclusion** | pushes the group out of the state (expulsion, population exchange — at worst, cleansing) |
+
+  → Which one depends on the state's **foreign-policy goals** (revisionist vs status quo) and its relations (**rival vs ally**) with the group's **external patron** (e.g. a kin state next door). **Bulutgil:** **cross-cutting cleavages** block ethnic cleansing; **territorial conflict** raises the salience of ethnicity and makes it more likely.
+- **Blind spot:** research studies successful nation-building and **neglects the failures**.
+
+---
+
+<a id="id-micro"></a>
+## What studying nationalism helps us understand (2): individual behaviour
+
+***Core:*** nationalism is also part of **individual identity** — and it shapes **attitudes to immigration, welfare and politics, voting**, and can be **mobilised by political actors** *(deck — EM, slide 22; M&T "Nationalism as behavior")*.
+
+- **What shapes national belonging?**
+  - Ethnic groups feel more **national pride** when they have **access to power**, feel included, and face little ethnic conflict (Wimmer). Ethnic **majorities** are more attached to the state than minorities.
+  - **Sub-Saharan Africa (Green):** when the core ethnic group is **in power**, its members identify with the **nation**; when out of power, with their **ethnic group**. Koter: electing a co-ethnic raises national belonging for noncore groups too.
+  - **Urban** residence, more **education**, and **formal employment** go with putting the nation above one's ethnic group (Robinson).
+- **National identity can reduce or increase bias** — it depends on the narrative invoked:
+  - Invoking national identity can **promote civic involvement** and **reduce other in-group biases**. Violent conflict can trap groups in a "**bad equilibrium**": strong ethnic and weak national identity, and vicious cycles of conflict (Sambanis & Shayo).
+  - **Rwanda (Blouin & Mukand):** government propaganda stressing **national unity** lowered the salience of ethnicity and increased **inter-ethnic trust** ([case](#id-case-rwanda)).
+  - **National football victories** raise national identification, **trust in other ethnic groups**, and reduce violence (Depetris-Chauvin et al.).
+  - Flag-burning at football matches raises in-group favouritism and lowers favouritism toward the out-group. *Open question (M&T): do such short-term shifts last?*
+  - **But** invoking national identity can **exclude minorities** when the nation is equated with the ethnic majority. Institutionalising a **dominant ethnic culture** lowers tolerance of minorities (Weldon).
+- **Immigration:** national-identity considerations **dominate economic ones** in reactions to immigrants (Sniderman et al.). Haidt: urban elites in Europe and the US have made immigration a **cultural litmus test** of moral responsibility. How national ideas are built into **integration policy** shaped attitudes in the US and Canada (Pickus; Bloemraad). **Fouka:** discrimination against **German immigrants in WWI America** pushed them to assimilate faster, while **language bans** in schools backfired; policies giving **unconditional benefits** for integration work better than ones that demand effort for a reward ([case](#id-case-german-us)).
+- **The "new nationalisms" and voting:** **import shocks** raise support for nationalist and isolationist parties in Western Europe (Colantone & Stanig). Nationalist movements combine **anti-elite (populist)** and **anti-globalisation** themes and promise to protect ordinary citizens. **Culture and identity narratives** matter at least as much as economics (Norris & Inglehart), amid demographic change away from white majorities in Europe and the US. *(Compare [EU V](#eu5-identity): national identity as a driver of Euroscepticism.)*
+- **Worked example — identity mobilised by a political actor.** A party facing an election can either campaign on economics (where it is weak) or **prime national identity** ("they threaten *our* way of life"). If voters' national image is **ethnic**, priming it moves votes toward restriction on immigration; if it is **civic**, the same appeal falls flatter. The identity was already there; the politician **activates** it. *(In [rational-choice](#rc-prefs) terms: identity shapes which outcome voters rank first.)*
+
+---
+
+<a id="id-practice"></a>
+## What studying nationalism helps us understand (3): nationalism itself, as practice
+
+***Core:*** study nationalism **as a practice** — how belonging is **reproduced day to day**, how understandings of the nation **evolve**, and how **bottom-up** identification plays out *(deck — EM, slide 23; M&T "Nationalism as practice")*.
+
+- **Everyday nationalism** uses anthropological methods (participant observation) to see the **lived experience** of ordinary people, shifting the gaze **away from elites**. It also criticises "**methodological nationalism**" — social science's habit of taking the nation-state as the natural unit of analysis without questioning it.
+- **Elite–mass negotiation.** Elites **create and spread** the idea of the nation; ordinary people, civil society, firms, even civil servants **accept, renegotiate or reject** it (Isaacs & Polese). Elites are **constrained** by popular understandings and are **not always in control**: nationalist protests next door can show that official narratives are **vulnerable** and give people **focal points** for street action (Beissinger).
+- **Nations without (much of) a state:** **Yemen** — oral traditions and daily practices reproduced national belonging almost without a state (Wedeen) ([case](#id-case-yemen)). **Hale:** ethnic identity **reduced uncertainty** as the USSR fell apart. **Young:** once-arbitrary colonial borders in Africa have become **meaningful** parts of national identity. **Zubrzycki:** a Québécois festival shows the **secularisation** of Quebec nationalism.
+- **Shocks:** sports victories (and films about them) and comparisons with neighbours reshape everyday belonging.
+
+> **Banal nationalism (Billig 1995):** the **everyday, unnoticed reminders** of the nation — flags on buildings, "the" weather forecast map of your country, "our" team, the national currency — that quietly reproduce belonging. It **cannot explain how nationalism starts**, but it explains **how it is reproduced.**
+
+![A Christmas tree decorated with small red-and-white Danish flag (Dannebrog) pennants, alongside stockings reading 'Love' and 'Peace', a gingerbread man and baubles.](figures/l-ideas-banal-tree.png)
+
+**How to read it (deck, slide 23).** A Danish Christmas tree with **strings of little Dannebrog flags** — a family tradition nobody thinks of as "nationalist." That is exactly the point of **banal nationalism**: the nation is reproduced **without anyone noticing**, in the home, at a religious holiday. It is also Tamir's **Act 2** ([above](#id-tamir-acts)): the national background has become "transparent."
+
+- **M&T's summary:** "village squares and public streets, in addition to the capital's corridors of power, are important spaces for defining nationalism."
+
+---
+
+<a id="id-other"></a>
+## What other disciplines know (Mylonas & Tudor)
+
+***Core:*** philosophy, history and social psychology add **normative debates** and **psychological mechanisms** that political science has not yet fully absorbed.
+
+#### Philosophy — is national belonging morally valuable?
+- Two kinds of question: **descriptive** ("What is a nation?") and **normative** ("Does national membership have moral worth? How much should it count against other identities?").
+- **For** a shared national identity (Tamir 1993, Miller, Canovan): it supports the **legitimacy** of institutions, **trust and compromise** among citizens, and the **solidarity** that underpins **redistribution**.
+- **Habermas** separates nationalism based on **ethnic ties** from one based on **ideas and institutions** (a constitution as the object of attachment — "constitutional patriotism") and says only the latter is morally worthy. This **Kantian** view clashes with a **Burkean, organic** view of a people as a whole united across generations.
+- **Nation-state vs state-nation (Stepan et al.):** some states align the state with **one dominant culture** (*nation-state*); very diverse new states may need to accept strong **sub-national** cultural identities under one state (*state-nation*, e.g. India).
+- **Nationalism vs cosmopolitanism** (the view that our primary moral duties are to **all humans**). **Appiah:** no real tension — like loving New York *and* the US; everyone matters equally, but that does **not** mean we owe everyone the same ("it would be morally wrong not to favor my relatives"). **Krastev:** there **is** a structural tension, exposed by the EU **migration crisis**. *Test case:* refugees from African and Middle Eastern conflicts — a cosmopolitan and a nationalist would treat them differently.
+
+#### History — imagined orders
+- **Harari:** humans moved beyond small face-to-face groups after a "**cognitive revolution**": belief in shared **myths** ("imagined orders") made **cooperation between strangers** possible. "The very survival of rivers, trees and lions depends on the grace of imagined entities such as the United States and Google." *(Anderson's point at species scale.)*
+- Historians' normative bias: Kedourie and Kohn saw national myths as **blocking progress**; early US scholarship saw American identity as purely **creedal**, but later work shows civic and ethnic narratives **coexist** even in "a nation of immigrants."
+
+#### Social psychology — groups and bias
+| Theory | Claim | In plain terms |
+|---|---|---|
+| **Social identity theory** (Tajfel & Turner 1979) | some **in-group bias** is needed for a positive identity and self-esteem | we feel good about ourselves partly by feeling good about "our" group |
+| **Optimal distinctiveness** (Brewer 1991) | people need to be both **connected** to and **different** from others — best met by belonging to **several** groups | we want to fit in *and* stand out |
+| **In-group love vs out-group hate** (Brewer 1999) | favouring your group (trust, empathy) is distinct from **aggression and hate** toward others | loving Denmark does not automatically mean hating Sweden |
+
+- **Good vs bad nationalism is fragile.** Psychologists distinguish **patriotism** (love of one's country) from **nationalism** (denigrating others, desire for dominance). But the two are **highly correlated** and the line can be **"situationally primed away"** — under **threat**, the same person can slide from benign to malign (Li & Brewer).
+- **Hong Kong** ([case](#id-case-hongkong)): being a Hong Konger long coexisted peacefully with being Chinese; as the government aligned with Beijing, it turned from a source of loyalty into a **source of threat** — and perceived threat "often evokes out-group denigration."
+- **Evolutionary biology:** **cultural group selection** over tens of millennia may have shaped a **group-oriented** human psychology — children learn and act on norms; chimpanzees barely have any.
+
+#### Conclusion — what we still need to know
+- More **cross-disciplinary** work (test philosophy's claims empirically — e.g. does national attachment always block social justice?) and **cross-regional** work (postcolonial nationalisms often formed amid **mass illiteracy** — through **traditional clothing** and **burning colonial documents** — not mass schooling).
+- Beware **false dichotomies**: if cosmopolitan, national and local identities all coexist, polls that force a choice between "globalism" and "nationalism" may **create** the tension they claim to measure.
+
+---
+
+<a id="id-big"></a>
+## ★ The big questions: thought experiments
+
+***Core:*** the deck's two thought experiments show *why* nationalism matters for political science: remove it, or change **how** the nation is imagined, and the answers to three core questions change *(deck — EM, slides 24–27)*.
+
+**Experiment 1 — remove nationalism.** Keep families, religion, economic interests and institutions, but **no sense of belonging to a nation.** What can you still explain?
+
+| Question | What nationalism supplies *(deck, slide 26)* | Without it… |
+|---|---|---|
+| **Democracy:** who should decide a territory's political future? | one answer to **who constitutes "the people"** entitled to govern themselves | "the people" has no obvious boundary — why *these* voters on *this* territory? |
+| **Redistribution:** why pay taxes to support strangers? | national belonging creates **solidarity and obligations toward strangers** — *and* draws **boundaries around who deserves support** | self-interest and family ties explain little giving to distant strangers; welfare states are harder to explain |
+| **War:** why fight and die for a state? | national identification makes **sacrifice feel meaningful and legitimate** | soldiers' sacrifice looks irrational; you'd need coercion or pay |
+
+**Link — this is where rational choice needs identity.** In [Lecture 4.2](#rc-rational) rationality allowed preferences about **identity or duty**. In [Lecture 4.3](#ca-freerider), paying taxes and fighting are classic **free-rider problems**: each person gains if others pay or fight. National identity is one reason people **don't free-ride** — it changes the payoff by making contributing feel like **duty to "us."** Anderson's question (why millions "willingly die") is the same puzzle.
+
+**Experiment 2 — change how the nation is imagined** (ethnic: a specific group with common history, language, culture · civic: shared citizenship and common values):
+
+| Question | If the nation is imagined **ethnically** | If imagined **civically** |
+|---|---|---|
+| **Democracy** | the "true people" are the ethnic core; minorities' claims to decide are weaker; secession by other groups becomes thinkable | everyone with citizenship decides; newcomers can join the demos by naturalising |
+| **Redistribution** — why pay, who benefits? | solidarity is strong **inside** the group but welfare may be limited to "our own" (welfare chauvinism) | benefits tied to citizenship/residence; solidarity rests on shared institutions — possibly **thinner** (Tamir) |
+| **War** | fight for kin, ancestral land, co-ethnics abroad (expansionist risk) | fight for the constitution, freedom, "our values" |
+
+**Worked example (redistribution).** Two countries with the same tax system. In country A people see the nation as **ethnic**; in country B as **civic**. A large group of immigrants arrives. In A, many voters feel the newcomers are "not us" and support cutting their benefits — solidarity shrinks at the ethnic boundary. In B, newcomers who become citizens are "us," so support for including them is higher — but Tamir warns that even B may swing toward A in **Act 5** if diversity feels threatening and resources are scarce. *The economic facts are identical; the imagined boundary changes the politics.*
+
+---
+
+<a id="id-identities"></a>
+## Nationalism and other identities: one identity does not replace another
+
+***Core:*** national identity is **not the only identity that matters**, and it may be **more or less important** than others. Identities **stack, overlap and blend**, and they are **not fixed** *(deck — EM, slides 28–31; recalls [EU V](#eu5-multilevel))*.
+
+![Three diagrams of how identities combine. Nested: concentric circles, 'Me' inside 'Danish' inside 'European'. Cross-cutting: five overlapping circles labelled European, Danish, Student, Female and Business student. Blended: one circle in which the colours for European, Danish, Student, Business student and Female run into each other like a marble cake.](figures/l-ideas-identity-models.png)
+
+**How to read it (deck, slide 30 — "Remember this from a few weeks back…?").** Read left to right as three answers to "how does being Danish relate to my other identities?"
+
+| Model | Image | Meaning | What it implies |
+|---|---|---|---|
+| **Nested** | **Russian doll** | **smaller collective identities sit inside larger ones** (me ⊂ Danish ⊂ European) | no conflict: being European *includes* being Danish |
+| **Cross-cutting** | overlapping circles | **different identity markers overlap without a single hierarchy** | you share some identities with one group and others with another (a Danish female business student shares "student" with a German male) |
+| **Blended** | **marble cake** | identities **interact and change one another** | your "Danishness" is coloured by being European, a woman, a student — and vice versa |
+
+- **Identity is not fixed** — the mix shifts over your life and with political events.
+- **Why it matters politically:** **cross-cutting** identities can **reduce conflict** — Bulutgil finds cross-cutting cleavages block ethnic cleansing ([above](#id-macro)); Appiah's New York + US example is a **nested** identity.
+
+#### Intersectionality
+***Core:*** we can also "**imagine a community**" with people who share our **race, gender, economic status, age/generation, city, sexual orientation, sports team…** *(deck — EM, slide 31)*.
+
+> **Intersectionality:** the way **multiple identities intersect** — especially when thinking about **inequality and discrimination**. In plain terms: a person's experience is not just "woman" + "immigrant" + "working class" added up; the combination creates **its own** position (e.g. barriers that neither white women nor immigrant men face).
+
+- **Worked example:** a policy that improves women's pay on average and immigrants' pay on average can still leave **immigrant women** behind, if their specific barriers (language + childcare + discrimination) are not addressed. Looking at one identity at a time **hides** them.
+
+<a id="id-inequality"></a>
+#### Identity and inequality
+***Core:*** identities also decide **who is "in" and who is "out"** — so watch where **power and resources** are unevenly spread across groups *(deck — EM, slide 32)*.
+- We identify with an **ethnicity, gender, economic status, age/generation, city…** Each draws in/out lines based on **shared experiences**.
+- Where groups feel **marginalised**, they may organise to **secure their rights** — "like nations advocating for a state!"
+- **Advocacy for a group's rights** can drive **individual political participation** and **political change** (e.g. women's suffrage, civil rights).
+- **But** identity-based inequalities can also be a **source of conflict**, and can be **mobilised by political actors for their own ends** (Tamir's Act 5; M&T's ethnic outbidding and exclusionary nationalisms).
+- **Link:** this is [OD ch. 4](#od-ch-4--states-and-identity)'s debate on **individual vs group rights** — is legal equality enough, or do marginalised groups need recognition, representation and support?
+
+<a id="id-politics"></a>
+## ★ Identities and politics — the take-away
+
+***Core:*** the lecture's final slide *(deck — EM, slide 33)*:
+
+| Take-away | In plain terms |
+|---|---|
+| **Identities influence how we form loyalties, process information, and relate to others** | who we trust, which news we believe, whom we feel we owe |
+| **So they shape how we vote, how we perceive political actors and institutions, and what we view as issues** | e.g. immigration becomes an "issue" only once a national "we" exists |
+| **Identities are in flux, and can be constructed and shaped by political institutions and processes** | schools, censuses, citizenship laws, leaders' speeches, media |
+| **Our identities are both influenced by political processes, and influence them** | a **two-way** relationship — identity is both **cause** and **effect** |
+
+- **The two-way loop, worked through:** (1) a state introduces national schooling (politics → identity, Darden); (2) a generation now identifies nationally and votes for parties defending that nation (identity → politics); (3) those parties tighten citizenship rules, which redraw who belongs (politics → identity again). *Same loop as [EU V's identity ↔ integration](#eu5-identity) and [IR III's identity → interests → behaviour](#ir3-constructivism).*
+- **How this completes the Tools block:** [4.1](#lecture-tools-1) judged outcomes; [4.2](#lecture-tools-2) explained choices from preferences; [4.3](#lecture-tools-3)–[4.4](#lecture-tools-4) showed how choices aggregate. 4.5 explains **where the preferences and the "we" come from** — and why actors sometimes act on **identity and appropriateness** rather than narrow material interest.
+
+---
+
+<a id="id-cases"></a>
+## Cases & examples
+
+> **Why these cases are here.** Each case shows one of the lecture's claims at work: that the nation is **modern and constructed** (Indochina, Habsburgs, Prussia, the novels, Estonia, Pakistan), that **the order of state and nation** and **schooling** shape identity (Ukraine, Catalonia, US English), that nationalism is **neither good nor bad** but depends on how it is imagined (Croatia vs Poland, Rwanda), and that the **ethnic/civic line blurs and oscillates** (Germany, Marseille, Hong Kong). **Read each case for: (1) who imagines the nation, (2) where the boundary is drawn, (3) what political effect follows.**
+
+- <a id="id-case-indochina"></a>**Vietnam, Cambodia and China at war (1978–79)** *(Anderson)*. In December 1978 Vietnam invaded and occupied Cambodia; in February 1979 China attacked Vietnam. All three were revolutionary **Marxist** regimes, and none seriously justified the fighting in Marxist terms. → *Illustrates:* nationalism beats class ideology — "every successful revolution has defined itself in **national** terms"; the "anomaly" Anderson sets out to explain.
+- <a id="id-case-habsburg"></a>**The Habsburgs** *(Anderson)*. The Austrian dynasty expanded mainly through **marriage**, gathering a huge, mixed set of territories with no common language or culture; its emperor's title listed dozens of kingdoms, duchies and lordships. → *Illustrates:* the **dynastic realm** — legitimacy from the ruler's blood, not the people's nationality; porous, centre-defined rule.
+- <a id="id-case-prussia"></a>**The Prussian army** *(Anderson, n. 29)*. In 1806 over 1,000 of the 7,000–8,000 officers were **foreigners**, and earlier about half the privates were — "Prussia was not a country that had an army, but an army that had a country." After the Napoleonic-era reforms the army became exclusively "national-Prussian." → *Illustrates:* dynasties reaching for a **national** basis of loyalty as divine legitimacy faded.
+- <a id="id-case-novels"></a>**Rizal's *Noli Me Tangere* (1887) and *Semarang Hitam* (1924)** *(Anderson)*. Rizal's Filipino novel opens with a dinner party discussed by hundreds of strangers across Manila; Mas Marco's Indonesian story has "**our** young man" reading a newspaper about a dying vagrant and blaming "**the**" social system. Rizal became the "Father of Filipino Nationalism"; Marco died in a Dutch colonial prison camp. → *Illustrates:* how the **novel and newspaper** create a reader community moving together in calendar time — the **imagined community** before any state existed.
+- <a id="id-case-ukraine"></a>**Ukraine 1991** *(deck)*. A Ukrainian national identity existed inside the Soviet state; nationalist newspapers ("For a Free Ukraine") and mass rallies in Kyiv preceded independence in **August 1991**, one of 11 states created that year (Tamir). → *Illustrates:* **nation before state** — the nation as a force that **divides** an existing (imperial) state and founds a new one.
+- <a id="id-case-estonia"></a>**Estonia** *(M&T, Gellner)*. At the start of the 19th century Estonians had no ethnic consciousness or even a common name for themselves, yet within 100 years they built a nation, national consciousness and a nation-state. → *Illustrates:* the **modernist** case against Smith — ethnic pasts are **neither necessary nor sufficient** for nations.
+- <a id="id-case-pakistan"></a>**Pakistan** *(M&T, Tudor 2013)*. India's Muslim elite organised politically in 1906 but backed a **pan-Islamic** (khilafat) movement in the 1920s, allied with Indian nationalists. Only after the 1935 provincial elections made an Indian successor state certain did the Muslim League make a sovereign **Pakistan** its official goal (1940). → *Illustrates:* postcolonial nationalism as a **strategic elite choice** in a world where the nation-state had become the dominant form.
+- <a id="id-case-catalonia"></a>**Catalonia, Spain vs France** *(M&T, Balcells)*. Catalan identity is far less salient in **French** Catalonia than in Spain, because the first mass schooling with national content there was French. → *Illustrates:* **mass schooling** fixes national identity; constitutive stories are **sticky**.
+- <a id="id-case-croatia-poland"></a>**Croatia vs Poland after communism** *(M&T, Bunce)*. In Poland nationalism powered the end of state socialism and the building of democracy and capitalism; in Croatia it compromised democracy. → *Illustrates:* nationalism is **not inherently good or bad** — its effects depend on the kind of national narrative.
+- <a id="id-case-rwanda"></a>**Rwanda's national-unity propaganda** *(M&T, Blouin & Mukand)*. Exposure to government propaganda stressing **national unity** lowered the salience of ethnicity, raised inter-ethnic trust and willingness to meet non-co-ethnics face to face. → *Illustrates:* identities can be **reshaped by political institutions** — a superordinate national identity can soften ethnic divisions.
+- <a id="id-case-german-us"></a>**German immigrants in WWI America** *(M&T, Fouka)*. Wartime discrimination pushed German-Americans to assimilate faster, while state bans on teaching in German at school **backfired**. → *Illustrates:* nation-building policies at the **individual level** — and why coercive assimilation can fail.
+- <a id="id-case-yemen"></a>**Yemen** *(M&T, Wedeen 2008)*. National belonging was created and reproduced through oral traditions and everyday practices, in the near-absence of a functioning state. → *Illustrates:* **nationalism as practice** — bottom-up identity without state nation-building.
+- <a id="id-case-hongkong"></a>**Hong Kong** *(M&T)*. Identifying as a Hong Konger long sat comfortably beside identifying as Chinese; economic and political changes as the Hong Kong government aligned with Beijing turned it from a source of loyalty into a **source of threat**. → *Illustrates:* **threat** turns compatible (nested) identities into zero-sum ones; in-group love can become out-group hostility.
+- <a id="id-case-us-english"></a>**English in the United States** *(Tamir)*. Only ~40% spoke English as a first language at founding vs ~87% today — the result of suppressing German, French, indigenous languages and Black dialects, sometimes violently. Later, Anglophones forgot English was even "a particular language." → *Illustrates:* even "civic" nations rest on **ethnic-cultural homogenisation** (Act 1) that later turns **banal** (Act 2).
+- <a id="id-case-germany"></a>**Germany's swings** *(Tamir)*. Kohn's model **ethnic** nation became a self-described **constitutional democracy** after WWII; under growing diversity and inequality it is "rediscovering its dormant nationalist past," with Merkel capping migrant numbers. *(See also [Lecture 2's Germany case](#od-ch-4--states-and-identity): jus sanguinis → 2000 reform.)* → *Illustrates:* **oscillation** — no position on the ethnic–civic continuum is permanent.
+- <a id="id-case-marseille"></a>**Macron in Marseille (2017)** *(Tamir)*. Macron praised diverse Marseille as the image of proud French people, while a local senator called it "the world capital of apartheid" and the city is a Front National stronghold. → *Illustrates:* the **civic panacea** — civic rhetoric presented as reality hides real divisions and **promotes avoidance rather than action.**
+- **France, Canada, Ireland** *(deck)* — mixed rules of belonging; see the [exercise](#id-blur). → *Illustrates:* the ethnic/civic binary **blurs**.
+- **COVID-19 border closures** *(M&T)*. A global pandemic was fought with **national** levers: Italy, Austria, Czechia, Denmark, Poland, Spain, even France and Germany closed borders; leaders spoke in front of national flags. Farage: "we are all nationalists now." → *Illustrates:* the nation-state remains the **main locus of decision-making and loyalty**, even inside the EU.
+
+| Case | Concept it demonstrates |
+|---|---|
+| [Indochina wars](#id-case-indochina) | nationalism > class ideology; Anderson's puzzle |
+| [Habsburgs](#id-case-habsburg) · [Prussian army](#id-case-prussia) | dynastic realm and its decline |
+| [Rizal / Semarang Hitam](#id-case-novels) | print-capitalism; "meanwhile"; imagined community |
+| [Ukraine 1991](#id-case-ukraine) | nation before state |
+| [Estonia](#id-case-estonia) | modernism vs perennialism |
+| [Pakistan](#id-case-pakistan) | strategic postcolonial nationalism |
+| [Catalonia](#id-case-catalonia) · [US English](#id-case-us-english) | schooling/homogenisation fixes identity |
+| [Croatia vs Poland](#id-case-croatia-poland) | nationalism neither good nor bad |
+| [Rwanda](#id-case-rwanda) · [German-Americans](#id-case-german-us) | politics shapes individual identity |
+| [Yemen](#id-case-yemen) | nationalism as practice |
+| [Hong Kong](#id-case-hongkong) | threat turns nested identities zero-sum |
+| [Germany](#id-case-germany) · [Marseille](#id-case-marseille) | ethnic/civic oscillation; civic panacea |
+
+---
+
+<a id="id-terms"></a>
+## Key terms
+
+| Term | Meaning |
+|---|---|
+| Social construct | something that exists because people collectively believe in it and act on it (nation, money, borders) |
+| Imagined community | Anderson: the nation as "an imagined political community — imagined as both inherently limited and sovereign" |
+| Limited (nation) | has finite boundaries; other nations lie beyond; no nation includes all humanity |
+| Sovereign (nation) | claims the right to rule itself; its emblem is the sovereign state |
+| Horizontal comradeship | the nation imagined as a fraternity of equals, despite real inequality |
+| Ethnic understanding of the nation | membership by inherited traits: ancestry, language, religion, culture, ethnicity |
+| Civic understanding of the nation | membership by citizenship, commitment to institutions and shared values |
+| Nationalism | a collective sentiment binding people into large-scale political solidarity, aimed at creating, legitimating or challenging states (Marx 2005) |
+| Congruence principle | Gellner: the political and the national unit should coincide |
+| Truth-language | a sacred script seen as the only true access to reality (Church Latin, Qur'anic Arabic) |
+| Dynastic realm | pre-modern monarchy: legitimacy from God, subjects not citizens, porous borders |
+| Homogeneous, empty time | modern time measured by clock and calendar, allowing the idea of simultaneous "meanwhile" |
+| Print-capitalism | printing + markets selling vernacular books/newspapers → reading publics that imagine themselves as one community |
+| Modernism (nationalism) | nations are products of modernisation (industry, print, education) — Gellner, Anderson, Hobsbawm |
+| Perennialism / ethnosymbolism | nations build on older ethnic myths and symbols — Anthony Smith |
+| Primordialism | nations are natural and ancient, "awaiting awakening" |
+| Invented tradition | a "historic" tradition that is actually recent (Hobsbawm & Ranger) |
+| Constitutive story | a nation's founding narrative of who "the people" are |
+| Noncore group | an ethnic group the ruling elite sees as not assimilated (Mylonas) |
+| Banal nationalism | everyday, unnoticed reminders of the nation that reproduce belonging (Billig) |
+| Methodological nationalism | treating the nation-state as the natural unit of analysis without questioning it |
+| Social identity theory | in-group bias supports positive identity and self-esteem (Tajfel & Turner) |
+| Patriotism vs nationalism | love of one's country vs denigration of others / desire for dominance — correlated, and shiftable under threat |
+| Cosmopolitanism | the view that our primary moral duties are to all humans |
+| Liberal nationalism | nationalism that balances national values against liberal-democratic ones (Tamir) |
+| Civic panacea | Tamir: the illusion that a purely civic, "nationless" nationalism can solve democracy's problems |
+| Nested / cross-cutting / blended identities | identities that sit inside each other / overlap without hierarchy / mix and change one another |
+| Intersectionality | how multiple identities intersect, especially in producing inequality and discrimination |
+
+---
+
+<a id="id-exam"></a>
+## Exam pointers
+
+- **Define the nation with Anderson** and unpack **imagined · limited · sovereign · community** — then explain why **[imagined ≠ fake](#id-nation)** (Gellner vs Anderson; money/marriage).
+- **Explain [why the nation emerged](#id-roots)**: decline of the [religious community](#id-religious) and [dynastic realm](#id-dynastic), the shift to **[homogeneous, empty time](#id-time)**, and **print-capitalism** (novel + newspaper).
+- **Contrast [ethnic and civic](#id-boundaries) understandings** of the nation — and show why the binary **[blurs](#id-blur)** using France, Canada, Ireland.
+- **Use [Tamir](#id-tamir)** (additional) to critique the dichotomy: Kohn's West/East hierarchy, the **[five acts](#id-tamir-acts)**, and why the real choice is **[liberal vs illiberal](#id-tamir-liberal)** nationalism.
+- **Distinguish [state-before-nation vs nation-before-state](#id-statenation)** and say which produces conflict.
+- **Define [nationalism](#id-nationalism)** (Marx 2005; Gellner) and argue it is **[neither good nor bad](#id-goodbad)**, naming the [kinds](#id-kinds).
+- **Lay out the [modernist vs perennialist debate](#id-debate)** (Gellner vs Smith; Estonia) and the [history of scholarship](#id-history).
+- **Show what nationalism explains** at the **[macro](#id-macro)** (war, state formation, democracy, nation building), **[micro](#id-micro)** (attitudes, voting, mobilisation) and **[practice](#id-practice)** (banal/everyday nationalism) levels.
+- **Run the [thought experiments](#id-big)**: democracy, redistribution, war — with/without nationalism, and ethnic vs civic.
+- **Explain [multiple identities](#id-identities)** (nested / cross-cutting / blended), **intersectionality**, and the **[identity–inequality](#id-inequality)** link; finish with the **[two-way identity ↔ politics](#id-politics)** relationship.
+- **Use [social psychology](#id-other)** to explain why "good" patriotism can turn into "bad" nationalism under threat (Hong Kong).
+
+---
+
+<a id="ff-tools5"></a>
+## ★ Fun facts & memorable details (Tools 4.5: Ideas & Identity)
+
+> The sticky bits from the ideas-and-identity lecture.
+
+- **"A Tomb of the Unknown Marxist"?** Anderson's test: it sounds absurd — but a tomb of the Unknown Soldier needs no nationality on it. Only nationalism (like religion) deals in death and immortality. *(Anderson)*
+- **"It is the magic of nationalism to turn chance into destiny."** "It is quite accidental that I am born French; but after all, France is eternal." *(Anderson, quoting Debray)*
+- **Newspapers as morning prayers.** Hegel's line: reading the paper is a silent ritual you perform knowing millions are doing the same thing right now. *(Anderson)*
+- **"Great Brito-Irish?"** The UK and the USSR shared the rare distinction of having **no nationality in their names**. *(Anderson, n. 2)*
+- **An army that had a country.** In 1806, Prussia's officer list was full of foreigners — "not a country that had an army, but an army that had a country." *(Anderson, n. 29)*
+- **2,047 ancestors.** A 1910 family tree of Archduke Franz Ferdinand listed 1,486 Germans, 196 Italians, 124 French, 89 Spaniards, 52 Poles, 47 Danes and 20 English — dynasties had no nationality. *(Anderson, n. 24)*
+- **Hittite Bank, Sumerian Bank.** Atatürk named state banks after ancient peoples seen as "Turkish forebears"; Sukarno spoke of 350 years of colonialism in an "Indonesia" that was a 20th-century idea. Nations "loom out of an immemorial past." *(Anderson, n. 4)*
+- **"Nation" comes from the Latin for "birth."** *(M&T)*
+- **"The measles of mankind"** (Einstein) vs **"a nationalist but by no means a racialist"** (Mandela) — the two faces of one word. *(M&T)*
+- **"We are all nationalists now."** Farage on COVID-19, as even Macron and Merkel closed their borders. *(M&T)*
+- **From under 60 states to nearly 200** in a century. *(M&T)*
+- **World Cup aggression.** Taking part in the football World Cup is linked to more aggressive state behaviour; football *victories* raise inter-ethnic trust. *(M&T)*
+- **"No Marx, no Mill, no Machiavelli."** Nationalism's theorists are "minor texts by first-rate thinkers, like Fichte, or major texts by second-rate thinkers, like Mazzini." *(Tamir, quoting Yack)*
+- **11 new states in 1991** — while the West was celebrating "the end of history." *(Tamir)*
+- **English like air.** ~40% of early Americans spoke English as a first language; ~87% now — and most Anglophones forgot English was a choice at all. *(Tamir)*
+- **The deck's meme:** "Nationalism in 1848" = a muscular dog crying "I crave for my nation to be an independent state under a liberal democracy"; "Nationalism 100 years later" = a small dog reduced to racial hatred (a jab at Nazi antisemitism). Same word, opposite projects. *(EM, slide 13)*
+- **"The illogical and irrational belief that your dirt is better than other people's dirt because you were born on it"** — another of the deck's "what is nationalism?" memes, a line drawn in sand. *(EM, slide 13)*
+- **A Danish Christmas tree with Dannebrog flags** — banal nationalism hanging between the stockings. *(EM, slide 23)*
+
+---
+
+<a id="lecture-tools-review"></a>
+# Tools Review: Tools for Political Analysis — Review Class (AD)
+
+**Required reading:** *none.* The syllabus: "These classes review the previous section. There is no additional required reading." *(Lecturer: Anna Denisenko. Deck: "Tools for Political Analysis: Review Class". The review covers 4.1–4.5; Part V · Business & Politics (book: Baron) starts next with 5.1 Regulation.)*
+
+**Theme of the lecture.** This class puts the five Part IV lectures together into **one machine** that you can run on any case. Lectures 4.1–4.5 each gave you a tool: [normative frameworks](#lecture-tools-1), [rational choice](#lecture-tools-2), [collective action](#lecture-tools-3), [bargaining](#lecture-tools-4) and [ideas & identity](#lecture-tools-5). The review does three things: (1) a **big picture**: how the tools connect, from what actors want to how we judge the outcome; (2) a **small picture**: one slide and one "your turn" exercise per lecture; (3) **three exam-style cases** (NYC congestion pricing, the Montreal Protocol, Northern Ireland), each solved in the same **four steps**: question and concepts → main theory and **mechanism chain** → **two cases, one comparison** → **counter-argument and rebuttal**. The cases show you how to write an explanatory exam essay with these tools.
+
+<div class="heart">★ <strong>The heart of the review: Part IV in one sentence.</strong>
+<br><em>"<strong>Ideas</strong> shape what actors <strong>want</strong>; actors pursue their goals under <strong>constraints</strong>; their choices <strong>interact</strong>; and we <strong>judge</strong> the outcome they produce."</em>
+<br>• <strong>Want</strong> → ideas &amp; identity (L5) feed actors' preferences.
+<br>• <strong>Constraints</strong> → rational choice (L2): actors choose the best option given goals and constraints.
+<br>• <strong>Interact</strong> → at the same time (payoff matrix, Nash, L2) or in turns (game tree, backward induction, L4).
+<br>• <strong>Judge / diagnose</strong> → Could everyone be better off? (collective action, L3) · Who gets what, why no deal? (bargaining, L4) · Is it good, and for whom? (normative frameworks, L1). If there is a problem: <strong>change the game</strong>.
+<br>• <strong>The exam method:</strong> one question → one main theory → one <strong>mechanism chain</strong> (condition → mechanism → behaviour → outcome) → a <strong>comparison</strong> that tests it → a <strong>counter-theory</strong> that you rebut (and partly concede).</div>
+
+**Red thread:** *(1) Which tool fits this case: what do the actors want, what limits them, how do their choices interact, and what is wrong with the outcome? (2) How do I turn that tool into one clear causal argument (a mechanism chain), test it with a comparison, and beat the best counter-theory?*
+
+**Key concepts to apply:** *Part IV in one sentence* · *the big picture: ideas → preferences → choices (under constraints) → interaction → outcome → diagnosis* · *Pareto improvement vs Pareto efficient · utilitarian · liberal · egalitarian (Rawls)* · *rational = complete + transitive* · *best response · Nash equilibrium* · *free-rider vs coordination problem · the goods typology* · *backward induction · outside option · acceptance set · bundling* · *asymmetric information · commitment problem · indivisibility* · *social construction · imagined community · nationalism · logic of appropriateness* · ***the toolkit (core argument · mechanism · typical counter)*** · ***mechanism chain*** · *thesis · comparison · counter-theory · rebuttal · concession · **counterfactual test**.*
+
+---
+
+<a id="rv-sentence"></a>
+## Part IV in one sentence
+
+***Core:*** the whole of Part IV fits into one sentence. Each clause is one step of an analysis and points to one lecture.
+
+> *"Ideas shape what actors want; actors pursue their goals under constraints; their choices interact; and we judge the outcome they produce."* *(from the lecture — AD)*
+
+| Clause | What it means in plain terms | Lecture / tool |
+|---|---|---|
+| **Ideas** shape what actors **want** | Identity, values and shared beliefs decide what people care about in the first place. | [L5 Ideas & identity](#lecture-tools-5) |
+| Actors pursue goals under **constraints** | Given what they want, actors pick the best option they can, limited by resources, institutions and information. | [L2 Rational choice](#rc-blocks) |
+| Their choices **interact** | My best move depends on yours. Simultaneous moves: [payoff matrix & Nash](#rc-game). Moves in turn: [game tree & backward induction](#bg-tree). | [L2](#rc-game) + [L4](#bg-backward) |
+| We **judge** the outcome | Is the result good, and for whom? Could everyone be better off? Who got what? | [L1 frameworks](#nf-glance), [L3](#ca-what), [L4](#bg-from) |
+
+**Why it matters for the exam.** It tells you the **order of questions** to ask about any case: *Who are the actors and what do they want? What limits them? How do their choices interact? What outcome results, and what is wrong with it?*
+
+<a id="rv-big"></a>
+## ★ The big picture: all ideas on one slide
+
+***Core:*** one flow diagram links all five lectures. It runs from **what actors want** (left) to **the outcome** (right), and then to the **diagnosis** of that outcome (bottom). The diagnosis can send you back to **change the game**.
+
+![The Big Picture: Ideas & identity (L5) feeds Actors & preferences, which feeds Choices (L2); Constraints & incentives also push into Choices. Choices interact either at the same time (payoff matrix, Nash equilibrium, L2) or in turns (game tree, backward induction, L4), "with 1, 2, or many actors", and lead to an Outcome (equilibrium). The outcome goes down into a dashed "diagnose the outcome" box with three questions: Could everyone be better off? → collective action L3; Who gets what? Why no deal? → bargaining L4; Is it good, and for whom? → frameworks L1. A dashed red arrow "problem? change the game" leads from the diagnosis back up to Constraints & incentives.](figures/l-review-big-picture.png)
+
+**How to read it.** Follow the arrows **left to right, then down**. The slide was built up in this order:
+
+1. **Ideas & identity → Actors & preferences** ([L5](#lecture-tools-5)). Where wants come from. In L2 identity and values were just arrows *into* preferences; L5 asks where those arrows come from.
+2. **Actors & preferences → Choices ← Constraints & incentives** ([L2](#rc-blocks)). An actor chooses the best option, given its goals **and** its constraints (resources, institutions, information).
+3. **Choices interact**, "with 1, 2, or many actors":
+   - **Same time** → draw a **payoff matrix**, find the **Nash equilibrium** ([L2](#rc-game)).
+   - **In turns** → draw a **game tree**, solve by **backward induction** ([L4](#bg-tree)).
+4. **→ Outcome (equilibrium).** The result when everyone is playing their best response. Nobody wants to change alone.
+5. **Diagnose the outcome** (dashed box). Ask three questions:
+
+| Diagnostic question | If the answer is "yes, there's a problem" … | Tool |
+|---|---|---|
+| **Could everyone be better off?** | A Pareto improvement exists, but individual choices don't reach it. | → [collective action (L3)](#ca-what) |
+| **Who gets what? Why no deal?** | Actors fight over the split, or fail to agree even though a deal would help both. | → [bargaining (L4)](#bg-from) |
+| **Is it good, and for whom?** | Judge the outcome by total wellbeing, efficiency, rights or equality. | → [normative frameworks (L1)](#nf-glance) |
+
+6. **"Problem? → change the game"** (dashed red arrow back to *Constraints & incentives*). If the diagnosis finds a problem, the fix is almost never "make people nicer". You **change the rules, payoffs or options** so that a different choice becomes the best one: a fine, a toll, a selective incentive, a treaty with trade penalties, or a power-sharing institution. *(This is L2's lesson: [to change behaviour, change incentives or available actions](#rc-incentives).)*
+
+**Worked example (from the cases below).** Manhattan traffic: **actors** = drivers; **preference** = get to work fast and cheaply; **constraint** = road space is free. Each driver's best choice is to drive. Many choices interact → **outcome** = gridlock. **Diagnose:** could everyone be better off? Yes. It's a [common-pool resource](#ca-commons) problem (L3). **Change the game:** a toll makes driving cost something → fewer cars. → See [Case 1](#rv-case-nyc).
+
+---
+
+<a id="rv-small"></a>
+## The small picture: concepts, lecture by lecture
+
+***Core:*** one recap slide per lecture, plus a "your turn" exercise for L1–L3 and a slide on how identity (L5) connects to the other tools. The worked answers below come from the animated build deck. Each block links back to the full lecture notes.
+
+<a id="rv-l1"></a>
+### L1 · Normative frameworks
+
+***Core:*** a normative framework is a set of criteria for judging whether an outcome is **good**. Four frameworks, four key questions. *(Full lecture: [Tools 4.1](#lecture-tools-1).)*
+
+| Framework | Core value | Key question | Full notes |
+|---|---|---|---|
+| **Utilitarian** | total wellbeing | Does it **raise the sum**? | [utilitarianism](#nf-util) |
+| **Pareto** | efficiency | Is someone better off and **nobody worse off**? | [Pareto](#nf-pareto) |
+| **Liberal** | liberty, rights | Does it **enter the private sphere**? | [liberalism](#nf-liberalism) |
+| **Egalitarian** | equality | Does it help the **worst off**? (Rawls) | [egalitarianism & Rawls](#nf-egal) |
+
+- **Pareto improvement:** at least one person is better off and **nobody** is worse off.
+- **Pareto efficient:** **no** Pareto improvement is possible any more. You can't help anyone without hurting someone.
+- **People disagree** for three reasons: **information** (different facts), **self-interest** (different stakes) or **values** (different frameworks). → [why reasonable people disagree](#nf-disagree)
+
+<a id="rv-l1-practice"></a>
+#### Your turn: policies d, e, f (worked)
+
+Wellbeing of Ann and Bob. Today (current policy): Ann 2, Bob 2.
+
+| | current | policy d | policy e | policy f |
+|---|---|---|---|---|
+| **Ann** | 2 | 5 | 9 | 2 |
+| **Bob** | 2 | 3 | 1 | 4 |
+| **Total** | 4 | 8 | 10 | 6 |
+
+| Question | Answer | Why |
+|---|---|---|
+| 1. Which are **Pareto improvements** over current? | **d and f** | Nobody loses. In e, Bob falls from 2 to 1. |
+| 2. Which would a **utilitarian** choose? | **e** | Highest total (10), even though Bob loses. |
+| 3. Which are **Pareto efficient** (among these four)? | **d, e and f** | None of them can be improved on without hurting someone. Only "current" is not (d beats it for both). |
+| 4. Which would **Rawls** choose? | **d** | The worst-off person gets 3, more than under any other option (e → 1, f → 2, current → 2). |
+
+> **Lesson:** Pareto rules out "current" but **cannot choose** among d, e, f. The other frameworks **can, and they disagree.** *(from the lecture — AD)*
+
+<a id="rv-l2"></a>
+### L2 · Rational choice
+
+***Core:*** actors pursue goals under constraints. "Rational" only means the preferences are **consistent**. *(Full lecture: [Tools 4.2](#lecture-tools-2).)*
+
+- Actors pursue goals under **constraints**: resources, institutions, information. → [constraints](#rc-constraints)
+- **Preferences rank outcomes:** x ≻ y means "x is preferred to y". → [actors & preferences](#rc-prefs)
+- **Rational = complete + transitive.** It does **not** mean selfish, all-knowing or "smart". → [what "rational" means](#rc-rational)
+- **To change behaviour, change incentives or available actions.** The fine example: **expected fine = 0.1 × 5 million = 0.5 million < 1 million profit → the firm cheats.** → [expected value](#rc-expected)
+- **Strategic situations:** find each actor's **best response**. A **Nash equilibrium** is where **everyone** best-responds at the same time. → [game theory & Nash](#rc-game)
+
+<a id="rv-l2-voter"></a>
+#### Your turn: is this voter rational? (worked)
+
+| Voter | What they do | Rational? | Why |
+|---|---|---|---|
+| **Mette** | carbon tax ≻ green subsidies; green subsidies ≻ do nothing; do nothing ≻ carbon tax | **No** | **Not transitive.** Her ranking goes in a circle, so no option is "best". |
+| **Jonas** | likes a small party best, but votes for a big party he ranks 2nd, because the small one can't win in his district | **Yes** | He picks the best **outcome**, given his **beliefs** (preferences rank outcomes, not ballot options). |
+| **Sofie** | knows her vote almost surely won't decide the election, votes anyway out of civic duty | **Yes** | **Rational ≠ selfish.** Duty and identity are part of her preferences. → [the paradox of voting](#rc-vote) |
+
+<a id="rv-l2-standoff"></a>
+#### Your turn: a budget standoff (worked)
+
+Two parties must pass a budget. Each can **Give in** or **Stand firm**. If both stand firm, the government **shuts down**.
+
+| | B: Give in | B: Stand firm |
+|---|---|---|
+| **A: Give in** | 3, 3 | **2, 4** |
+| **A: Stand firm** | **4, 2** | 1, 1 |
+
+1. **A's best responses:** if B gives in → **stand firm** (4 > 3); if B stands firm → **give in** (2 > 1). **B's are the mirror image.**
+2. **Nash equilibria: two**, (Give in, Stand firm) and (Stand firm, Give in). In each, the side that gives in would rather give in than cause a shutdown, and the side that stands firm gets its best result.
+- In plain terms: each side wants to be the one that **doesn't** blink. Neither equilibrium is "both give in" (3, 3). *(This kind of game is often called "chicken".)*
+
+> **Lesson:** **whoever commits first to standing firm wins.** Commitment comes back in [Case 3 (Northern Ireland)](#rv-case-ni). *(from the lecture — AD)* · See also the appendix variant [add a norm to the standoff](#rv-app-norm).
+
+<a id="rv-l3"></a>
+### L3 · Collective action
+
+***Core:*** a **collective action problem** = a Pareto improvement exists, but **individual choices do not get the group there.** First diagnose which kind; the fixes differ. *(Full lecture: [Tools 4.3](#lecture-tools-3).)*
+
+| | **Free-rider problem** → [notes](#ca-freerider) | **Coordination problem** → [notes](#ca-coordination) |
+|---|---|---|
+| **Logic** | **Not contributing is best whatever others do** (a dominant strategy) | **I join if I expect you to join** |
+| **Equilibria** | one (bad) equilibrium | **two** equilibria, one good and one bad |
+| **Source** | comes from **externalities** | comes from **expectations** |
+| **Group size** | **worse in large groups** ([Olson](#ca-olson)) | — |
+| **Examples** | public goods, the climate, fish stocks | [Leipzig 1989](#ca-coordination), which side of the road to drive on |
+| **Fix** | **change payoffs** | **change expectations** |
+| **The fixes** | **coercion**, **selective incentives**, **repeated interaction** (+ norms, **Ostrom's self-governance**) | **communication**, **focal points**, **leaders** and **public signals** |
+
+→ Full toolkit: [the toolkit](#ca-toolkit) · [coercion · selective incentives · repeated interaction · expectations](#ca-tools).
+
+<a id="rv-l3-goods"></a>
+#### Your turn: classify these goods (worked)
+
+Recall the [goods typology](#ca-goods): **rival** = my use leaves less for you; **excludable** = you can keep non-payers out.
+
+| | Rival | Non-rival |
+|---|---|---|
+| **Excludable** | Private good | Club good |
+| **Non-excludable** | Common-pool resource | Public good |
+
+| Good | Type | Why |
+|---|---|---|
+| 1. A seat on the Copenhagen Metro at rush hour | **private (-ish)** | You need a ticket (excludable), and my seat is not yours (rival). |
+| 2. Spotify Premium | **club good** | Subscribers only (excludable), but my listening doesn't block yours (non-rival). |
+| 3. Cod in the North Sea | **common-pool resource** | Rival (a fish I catch is gone), hard to exclude. → over-fishing ([tragedy of the commons](#ca-commons)) |
+| 4. Clean air over Copenhagen | **public good** | Non-rival and non-excludable. |
+| 5. Road space in central Manhattan at rush hour | **common-pool resource** | Rival (my car slows yours) and open to all. **A toll would make it excludable.** → [Case 1](#rv-case-nyc) |
+
+<a id="rv-l4"></a>
+### L4 · Bargaining
+
+***Core:*** actors fight over **how to split** the gains from a deal. The split depends on outside options and the status quo. Talks fail for three reasons. *(Full lecture: [Tools 4.4](#lecture-tools-4).)*
+
+- **Sequential games** are drawn as **trees** and solved by **backward induction**: *think ahead, reason back.* → [game trees](#bg-tree), [backward induction](#bg-backward)
+- **The proposer gets everything above the responder's outside option.** → [outside options (Lesson 1)](#bg-outside)
+- **With a status quo:** the proposer gets the point **closest to its ideal inside the veto player's acceptance set.** → [spatial model](#bg-spatial), [status quo (Lesson 2)](#bg-statusquo) · practice: [find the outcome](#rv-app-spatial)
+- **Bundling** issues can create deals that no single issue allows. → [bundling (Lesson 3)](#bg-bundling)
+- **Conflict is costly, so a deal range always exists.** → [the bargaining range](#bg-conflict). Talks still fail because of:
+
+| # | Reason talks fail | In plain terms | Full notes |
+|---|---|---|---|
+| 1 | **Asymmetric information** | Each side knows its own strength and has a reason to bluff, so only **costly signals** are believed. | [information](#bg-why) |
+| 2 | **Commitment problems** | "I can't credibly promise to keep the deal later." Incentives change after the other side has acted. | [commitment](#bg-why), [Ukraine 1994](#bg-ukraine) |
+| 3 | **Indivisible issues** | The thing at stake can't be split. **Rarer than it looks.** | [indivisibility](#bg-why) |
+
+<a id="rv-l5"></a>
+### L5 · Ideas and identity
+
+***Core:*** L2 drew identity and values as **arrows into preferences**; L5 asks **where those arrows come from.** *(Full lecture: [Tools 4.5](#lecture-tools-5).)*
+
+- **Social construction:** categories such as "nation", "worker" or "European" are **made and kept alive** by shared understandings, language and symbols. They are real because people act as if they are real.
+- **Anderson: a nation is an imagined community.** You will never meet most other Danes, yet you feel you belong with them.
+- **Nationalism** (Mylonas & Tudor): the idea that the **nation and the state should match**, and the movements that act on it.
+- **Identities overlap:** class, gender, race and ethnicity **intersect** and shape who acts together.
+
+<a id="rv-identity-links"></a>
+#### How identity connects to the other tools
+
+***Core:*** identity is not a separate world. It enters **every** other tool at a specific point.
+
+| Tool | Where identity enters | Example |
+|---|---|---|
+| **Frameworks** ([L1](#nf-glance)) | **Who counts** as "the people" whose wellbeing or rights we weigh? | Whose welfare is summed: citizens only, or migrants too? |
+| **Rational choice** ([L2](#rc-prefs)) | **Shapes preferences:** some outcomes are ruled out ("not for sale") | Sofie votes from civic duty ([above](#rv-l2-voter)). |
+| **Collective action** ([L3](#ca-tools)) | Shared identity is a **selective incentive and a norm:** people join because "people like us" join | Union members or protesters joining out of solidarity |
+| **Bargaining** ([L4](#bg-why)) | Can make an issue **feel indivisible** (a homeland, a holy site) | Sovereignty in [Northern Ireland](#rv-case-ni) |
+
+---
+
+<a id="rv-toolkit"></a>
+## ★ Your Part IV toolkit
+
+***Core:*** four **explanatory** theories you can use as a **main theory** or as a **counter-theory**. For each one, know its **core argument**, its **mechanism** (how the cause produces the effect) and the **typical counter** (what its critics say). *(L1's frameworks are for **judging**, not explaining. In an explanatory essay they only define the puzzle; see [Case 1 debrief](#rv-nyc-debrief).)*
+
+| | **Rational choice** ([L2](#lecture-tools-2)) | **Collective action** ([L3](#lecture-tools-3)) | **Bargaining** ([L4](#lecture-tools-4)) | **Constructivism** ([L5](#lecture-tools-5)) |
+|---|---|---|---|---|
+| **Core argument** | Actors pick the **best option given their goals and constraints** | Groups fail to get what all want, because **each prefers others to pay** | Actors **fight over the split**; talks fail because of **information, commitment, indivisibility** | **Shared ideas and identities shape what actors want** |
+| **Mechanism** | **change incentives → change behaviour** | **free riding**, unless payoffs or expectations change | **outside options and credible threats and promises** decide the split | **logic of appropriateness:** "people like us don't …" |
+| **Typical counter** | preferences come from **identity**, not only incentives | **norms** can sustain cooperation without material rewards | some issues are **indivisible because of identity** | **material incentives explain more;** identity can be a **strategic tool** |
+
+**How to read it.** Read **down a column** to get a theory's full argument in three lines. Read **across the "Typical counter" row** and you see that the theories **criticise each other**: the counter to rational choice comes from constructivism, and the counter to constructivism comes from rational choice. That is why any one of them can be your **main theory** and another your **counter-theory**. In plain terms, the **logic of appropriateness** means actors ask "what is the right thing for someone like me to do here?" instead of "what pays best?".
+
+<a id="rv-chains"></a>
+## ★ Practise causal arguments: mechanism chains
+
+***Core:*** a good explanation is a **chain**: **condition → mechanism → behaviour → outcome.**
+
+> **A chain shows *how* one factor leads to another, not just *that* they go together.** *(from the lecture — AD)*
+
+In plain terms: the **condition** is the situation; the **mechanism** is what goes on in the actors' heads or incentives; the **behaviour** is what they actually do; the **outcome** is the political result. If one link is missing, you have a correlation, not an explanation.
+
+| Theory | Condition | → Mechanism | → Behaviour | → Outcome |
+|---|---|---|---|---|
+| **Rational choice** | election near | politician weighs lost votes | delays an unpopular policy | a welfare-improving policy is postponed |
+| **Collective action** | non-excludable good | each prefers others to pay | free riding | the good is under-provided |
+| **Bargaining** | war is costly, but promises cannot be enforced | each fears the other will cheat once it disarms | fighting continues | no settlement |
+| **Constructivism** | shared national identity | land seen as part of "who we are" | material offers refused | the issue is treated as indivisible |
+
+**Template you can reuse:** *"When [condition], [actor] [mechanism: weighs / fears / believes …], so it [behaviour], which produces [outcome]."* Each of the three cases below builds exactly one such chain.
+
+<a id="rv-howto"></a>
+## ★ How to analyse any case with the Part IV toolkit
+
+***Core:*** all three cases are solved with the **same four steps**. Add a **diagnosis** before you start (from the [big picture](#rv-big)) and the **debrief lessons** as quality checks, and you have a checklist for any exam case. *(Built from the deck's Step 1–4 slides and the three debriefs.)*
+
+**Step 0 · Diagnose (big picture).** Who are the **actors**? What do they **want** (and why, ideas/identity)? What **constraints** do they face? Do they move **at the same time or in turns**? What is the **outcome**, and which question does it raise: *could everyone be better off* (L3), *who gets what / why no deal* (L4), or *is it good* (L1)? **Diagnose the problem type precisely.** Free-rider ≠ coordination, information ≠ commitment. *"The wrong diagnosis means the wrong fixes."*
+
+**Step 1 · The question and the concepts.**
+- **Define the key terms** in the question, using the Part IV concepts (e.g. "welfare-improving" = raises the sum but is not a Pareto improvement).
+- **Answer the question you were asked.** An explanatory question ("why do …?") needs an **explanation**, not a recommendation. Normative claims ("X is good", "Y should not have …") answer a **different question**.
+- **Say why the question is harder than it looks** (the puzzle). E.g. war is costly, so a deal always exists. Why wasn't it taken?
+- **Pick one mechanism** (e.g. one of Fearon's three). The others become counter-arguments or context.
+
+**Step 2 · Main theory and mechanism chain.**
+- Choose **one main theory** from the [toolkit](#rv-toolkit).
+- Write the **chain**: condition → mechanism → behaviour → outcome.
+- Write a **one-sentence thesis**: *"This essay argues, from a [theory] perspective, that [outcome] happens when [condition], because [mechanism]."*
+- **Avoid the laundry list.** Many facts are not many reasons. Group them under **one mechanism**.
+
+**Step 3 · Two cases, one comparison.**
+- One case is just one case. Add **contrasting cases** to turn it into a **comparison** ("range").
+- Ask: **what pattern does the theory predict? Do the cases fit?**
+- Best design: hold the problem **constant** and let the explanatory factor **vary** (same problem, different payoffs; same country, different institutions).
+- **Make the link explicit:** *"The [case] supports [theory] because [the factor] was [present/absent], and the outcome was [X]."*
+
+**Step 4 · Counter-argument and rebuttal.**
+- Present the **strongest counter-theory** (usually the "typical counter" column of the toolkit).
+- Ask **which evidence favours which theory**: where do the two make **different predictions**?
+- **Rebut** by showing what the counter-theory **misses**. It is "not wrong, it explains less."
+- **Concede** something fair (e.g. "shared beliefs brought states to the table, but payoffs explain why they stayed").
+- Run a **counterfactual test:** remove the key factor. What does each theory predict? If both predict the same, use evidence where they **disagree**.
+- Use the **comparison as rebuttal:** a contrasting case is the strongest answer to a counter-theory.
+
+| Debrief lesson | From case |
+|---|---|
+| Use L1 (Pareto, utilitarian) to **define the puzzle**, never to give advice, in an explanatory essay | [Case 1](#rv-nyc-debrief) |
+| **Range:** one case is one case; add others to make a comparison | [Case 1](#rv-nyc-debrief) |
+| **Rebuttal:** the counter-theory is not wrong, it explains less. Say what it misses | [Case 1](#rv-nyc-debrief) |
+| **Diagnose first:** free-rider, not coordination. Wrong diagnosis → wrong fixes | [Case 2](#rv-montreal-debrief) |
+| **One mechanism:** many facts, one argument | [Case 2](#rv-montreal-debrief) |
+| **Comparison as rebuttal:** a contrasting case beats a counter-theory | [Case 2](#rv-montreal-debrief) |
+| **Pick one mechanism:** information, commitment *or* indivisibility, not all three as equals | [Case 3](#rv-ni-debrief) |
+| **Same-country comparison** holds a lot constant | [Case 3](#rv-ni-debrief) |
+| **Several valid answers:** a different main theory is fine if argued well | [Case 3](#rv-ni-debrief) |
+
+---
+
+<a id="rv-cases"></a>
+## Cases & examples
+
+**Why these cases are here.** Each case is a **model exam answer** for one tool. It shows the [four-step method](#rv-howto) applied to a real puzzle. Read each one for: **(1) the question** and the concepts it needs, **(2) the main theory and its mechanism chain**, **(3) the comparison** that tests it, and **(4) the counter-theory**, with rebuttal and concession.
+
+| Case | Question | Main theory → mechanism | Comparison | Counter-theory |
+|---|---|---|---|---|
+| [NYC congestion pricing](#rv-case-nyc) | Why do elected politicians delay welfare-improving policies? | **Rational choice** → office-seeking politicians fear concentrated, visible costs before an election | NYC 2024 · [London 2003](#rv-case-london) · [Edinburgh 2005](#rv-case-edinburgh) · [Stockholm 2006](#rv-case-stockholm) | Collective action (Olson: organised drivers) |
+| [Montreal Protocol](#rv-case-montreal) | Why do states cooperate on global public goods in some cases but not others? | **Collective action** → treaty changes the payoffs so contributing beats free riding | Ozone vs [climate (Kyoto, Paris)](#rv-case-climate) | Constructivism (science + norms) |
+| [Northern Ireland](#rv-case-ni) | Why do some violent conflicts end in negotiated settlements while others persist? | **Bargaining** → commitment problem solved by credible institutions | [Sunningdale 1973–74](#rv-case-sunningdale) vs Good Friday 1998 (+ [Cyprus 2004](#rv-case-cyprus)) | Constructivism (identity, indivisibility) |
+
+<a id="rv-case-nyc"></a>
+### Case 1 · New York City's congestion pricing
+
+**What happened.** Every car entering central Manhattan slows the others down (an **externality**), yet most commuters come by transit. A **2019** New York state law allowed a toll, with the money going to the subway and buses. In **March 2024** the transit authority (MTA) approved a **$15 daily toll** to start on **30 June 2024**. On **5 June 2024** Governor **Kathy Hochul paused it**, citing the cost for working- and middle-class New Yorkers. In **November 2024** there were elections with **close House races in New York's suburbs**, and **nine days later** the plan was revived at **$9**. The toll started in **January 2025**: about **11% less traffic** and about **$550 million** for transit. A federal attempt to cancel it was ruled **unlawful (March 2026)**; the government appeals. *(Sources on slide: CRS; MTA; AP; U.S. District Court S.D.N.Y.)*
+
+→ **Illustrates:** **rational choice** (office-seeking politicians and the electoral calendar) explaining why a **welfare-improving** policy is **delayed**. Manhattan road space is a [common-pool resource](#rv-l3-goods); the toll "changes the game" by making it excludable.
+
+<a id="rv-nyc-step1"></a>
+#### Step 1 · The question and the concepts
+
+> **Question:** *Why do elected politicians delay policies that would raise overall welfare?*
+
+- **Which terms must you define?** **"Welfare-improving":** the policy **raises the sum** of wellbeing ([utilitarian](#nf-util)) but is **not a [Pareto improvement](#nf-pareto)**, since **some drivers lose.** *That gap is the puzzle.* If nobody lost, nobody would resist. Because a group loses, a politician may have reasons to delay.
+- **Which answer addresses a different question?**
+  - (a) "Congestion pricing is a good policy because …" → **normative**, wrong question.
+  - (b) "Hochul should not have paused the toll" → **normative**, wrong question.
+  - (c) "Politicians delay such policies because the losers vote and the winners don't notice" → **the only one that explains.**
+
+<a id="rv-nyc-step2"></a>
+#### Step 2 · Main theory and mechanism chain
+
+**Main theory (one option): rational choice.** Politicians are **office-seeking**: they choose policies that maximise their chance of **re-election**.
+
+| Condition | → Mechanism | → Behaviour | → Outcome |
+|---|---|---|---|
+| costs are **visible** and fall on **a group of voters**; an **election is near** | the politician **weighs votes lost now** against **benefits that arrive later** | **delays or softens** the policy until after the vote | a welfare-improving policy is **postponed** |
+
+> **Thesis:** "This essay argues, from a rational choice perspective, that elected politicians delay welfare-improving policies when the costs are **concentrated** on voters and an **election is close**."
+
+**Applied to NYC:** the toll was due **months before** an election with close House races in the suburbs, where many of the commuters who drive in, and would pay the toll, live. Hochul paused it in June, and it came back **nine days after** the vote, cheaper ($9, i.e. "softened").
+
+<a id="rv-nyc-step3"></a>
+#### Step 3 · Two cases, one comparison
+
+| Case | Timing | Outcome |
+|---|---|---|
+| **New York, 2024** | toll due months **before an election** | **paused**, revived after the vote |
+| <a id="rv-case-london"></a>**London, 2003** | introduced **early in the mayor's first term**, after he **campaigned on it** | **introduced; mayor re-elected** |
+| <a id="rv-case-edinburgh"></a>**Edinburgh, 2005** | put to a **referendum before anyone had felt the benefits** | about **3 in 4 voted no** |
+| <a id="rv-case-stockholm"></a>**Stockholm, 2006** | a **trial first**, then a referendum **once traffic had fallen** | **narrow yes**; support grew later |
+
+- **What pattern does the theory predict? Do the cases fit?** → **Yes. Tolls pass when their electoral cost is low:** **early in a term**, or **after voters have seen the benefits.** They **stall when voters must judge the cost first.**
+- **Make the link explicit:** *"The London case supports rational choice because the toll was introduced early in the electoral cycle, when the mayor faced the smallest risk of losing votes over it."*
+- Read each case against the chain: **Edinburgh** = voters judged a **visible cost** with **no felt benefit** → rejected. **Stockholm** = the trial made the **benefit visible first** → the cost–benefit balance in voters' minds flipped → yes.
+
+<a id="rv-nyc-step4"></a>
+#### Step 4 · Counter-argument and rebuttal
+
+**Counter-theory (one option): collective action theory.** It wasn't voters but **organised drivers, businesses and New Jersey officials** who blocked the toll. **Small groups with high stakes organise; millions of transit riders, each gaining a little, do not.** *[recall: [Olson](#ca-olson)]*
+
+**Which evidence favours which theory?**
+- **If organised groups decide:** the policy stalls **whenever lobbying and lawsuits are strongest, whatever the election calendar.**
+- **If voters decide:** pause and revival **track the election.** → The evidence: the **New Jersey lawsuit was still open** when the toll was revived, **and the toll went ahead.** The lobbying hadn't stopped, but the election had passed.
+
+> **Rebuttal:** "Collective action theory explains **who protested**, but not **when the governor changed course**: the timing follows the **election**, not the lobbying."
+
+**Counterfactual test:** *with no election near, what does each theory predict?* *(The deck leaves this open; worked answer:)* Rational choice → **no pause** (no votes to lose right now). Collective action → **still a pause**, because the organised groups are still there and still lobbying. The real timing (revival nine days after the vote, lawsuit still open) fits rational choice.
+
+<a id="rv-nyc-debrief"></a>
+#### Debrief: Case 1
+
+- **L1 in an explanatory essay:** use **Pareto and utilitarian** criteria to **define the puzzle**, **never to give advice.**
+- **Range:** New York alone is one country, one case. **London, Edinburgh and Stockholm turn it into a comparison.**
+- **Rebuttal:** the counter-theory is **not wrong, it explains less.** Say what it misses.
+
+**Exam-ready skeleton.** *Intro:* define welfare-improving (sum ↑, not Pareto) → puzzle → thesis (office-seeking + concentrated costs + close election). *Body 1:* the chain, applied to Hochul's pause and revival. *Body 2:* comparison NYC/London/Edinburgh/Stockholm → the electoral-cost pattern. *Body 3:* Olson counter → timing evidence (NJ lawsuit still open) → rebuttal "explains who, not when" → counterfactual. *Conclusion:* restate the conditions under which delay happens.
+
+<a id="rv-case-montreal"></a>
+### Case 2 · The Montreal Protocol
+
+**What happened.** From **1974–85** scientists showed that **CFCs** (gases used in fridges and spray cans) destroy the **ozone layer**, which blocks harmful UV rays, and an **"ozone hole"** was found over **Antarctica**. In **1987** the **Montreal Protocol** committed countries to **phase out CFCs**, with **no trade in these gases with countries outside the treaty.** In **1990** a **Multilateral Fund** was set up: **rich countries pay poor countries' extra costs**. **China and India** joined soon after, and poorer countries also got **extra time**. Since **2009** it is the **first UN treaty ratified by every country**. Ozone-destroying gases are down **about 99%**, and the ozone layer is on track to **recover by mid-century**. *(Sources on slide: UNEP Ozone Secretariat; WMO/UNEP Scientific Assessment 2022.)*
+
+→ **Illustrates:** **collective action theory.** A global public good is a **free-rider problem**, and cooperation happens when an agreement **changes the payoffs** (trade penalties, side payments, cheap substitutes) so that contributing beats free riding.
+
+<a id="rv-montreal-step1"></a>
+#### Step 1 · The question and the concepts
+
+> **Question:** *Why do states cooperate to protect global public goods in some cases but not others?*
+
+- **Define:** **public good** (non-rival, non-excludable → [goods typology](#ca-goods)), **free-rider problem** ([notes](#ca-freerider)), **selective incentive / side payment** ([notes](#ca-tools)).
+- **Diagnose with a payoff matrix:**
+
+| | Rest of the world: Cut | Rest of the world: Keep |
+|---|---|---|
+| **Your country: Cut** | 3, 3 | 1, 4 |
+| **Your country: Keep** | 4, 1 | **2, 2** |
+
+- **Keep is dominant**: whatever the rest of the world does, your country does better by keeping its CFCs (4 > 3, 2 > 1). Equilibrium (Keep, Keep) = (2, 2), although (Cut, Cut) = (3, 3) is better for all. → a **free-rider problem (a [prisoner's dilemma](#rc-pd)), not a coordination problem.**
+- **"Some cases but not others"** asks **what changes these payoffs.** That points you to the mechanism.
+
+<a id="rv-montreal-step2"></a>
+#### Step 2 · Main theory and mechanism chain
+
+**Main theory (one option): collective action theory.** Cooperation happens when an agreement **changes the payoffs** so that **contributing beats free riding.**
+
+| Condition | → Mechanism | → Behaviour | → Outcome |
+|---|---|---|---|
+| a **non-excludable** good; contributing is **costly** | **trade rules, side payments and cheap substitutes change the payoffs** | states **join and comply** | **near-universal cooperation** (ozone), **not climate** |
+
+> **Thesis:** "This essay argues, drawing on collective action theory, that states cooperate on global public goods when agreements **make contributing cheaper and free riding more costly**."
+
+**Avoid the laundry list.** The fund, trade rules, science, DuPont (the big CFC producer that developed substitutes), the ozone hole, norms … are **not six reasons.** Group them under **one mechanism**: they all **changed the payoffs.**
+- **Trade restrictions** → staying out becomes **costly** (Keep loses its advantage). That is **coercion / a selective cost**.
+- **Multilateral Fund + extra time** → joining becomes **cheaper** for poor states (a **side payment / selective incentive**).
+- **Cheap substitutes** → the **cost of cutting** falls for everyone.
+
+<a id="rv-montreal-step3"></a>
+#### Step 3 · Two cases, one comparison
+
+<a id="rv-case-climate"></a>
+
+| | **Ozone (Montreal)** | **Climate (Kyoto, Paris)** |
+|---|---|---|
+| Free-rider problem? | yes | yes |
+| Cost of contributing | **low:** substitutes were ready | **high**, though falling |
+| Penalty for staying out | **trade restrictions** | **none:** national pledges |
+| Help for poorer states | **Multilateral Fund** | climate finance, **always disputed** |
+| Outcome | **every country joined** | the **US never ratified Kyoto**; **Canada withdrew** |
+
+- **Same problem, different payoffs, different outcome.** The contrast **holds the free-rider problem constant** and shows **what explains the difference.**
+- **Make the link explicit:** *"The contrast supports collective action theory because both cases share the free-rider problem, but only the Montreal Protocol changed the payoffs of staying out."*
+- Links to the [climate case in Tools 4.3](#ca-climate): there, Danish green industry profits changed Denmark's payoffs. Here, the treaty changed **everyone's**.
+
+<a id="rv-montreal-step4"></a>
+#### Step 4 · Counter-argument and rebuttal
+
+**Counter-theory (one option): constructivism.** Cooperation came from **shared beliefs and norms**: scientists agreed on the cause, the **ozone hole made the danger visible**, and protecting the ozone layer became the **"appropriate"** thing to do.
+
+- **Rebut with the comparison:** climate change **also** has strong scientific agreement and strong norms, **yet cooperation is much weaker.** Shared beliefs **cannot explain the difference; payoffs can.**
+- **Concede something (a fair rebuttal):** *"Shared scientific beliefs brought states **to the table**, but the payoffs explain why they **stayed**."*
+- **Counterfactual test:** no trade restrictions, no fund, no cheap substitutes. Prediction? → **A small group of rich countries that gain anyway, not a universal treaty.**
+
+<a id="rv-montreal-debrief"></a>
+#### Debrief: Case 2
+
+- **Diagnose first:** **free-rider, not coordination.** The wrong diagnosis means the wrong fixes. A coordination fix (just talk, set a focal point) would not have worked, because "Keep" stays dominant until the payoffs change.
+- **One mechanism:** many facts, **one argument** (payoffs changed).
+- **Comparison as rebuttal:** a **contrasting case** is the strongest way to answer a counter-theory.
+
+**Exam-ready skeleton.** *Intro:* define public good, free riding, side payment → the 2×2 shows Keep is dominant → puzzle "why cooperation here?" → thesis. *Body 1:* chain: trade penalties + fund + substitutes = one mechanism (payoffs). *Body 2:* ozone vs climate table → same problem, different payoffs. *Body 3:* constructivist counter → climate has science and norms too → concede "to the table / stayed" → counterfactual. *Conclusion:* cooperation follows payoffs.
+
+<a id="rv-case-ni"></a>
+### Case 3 · Northern Ireland
+
+**What happened.** Since **1921** Northern Ireland has been part of the **UK**. Mostly **Protestant unionists** want to stay; mostly **Catholic nationalists** want a **united Ireland**. There was unionist-majority rule until **1972**, with **discrimination against Catholics**. In **1968–98**, during **the Troubles**, the IRA, loyalist paramilitaries and the British army fought, and about **3,500 people were killed**. In **1973–74** the **Sunningdale** agreement set up a first **power-sharing** deal, which **collapsed within months** after a **loyalist general strike**. The **1998 Good Friday Agreement** brought **power sharing**, the right to be **British, Irish, or both**, and a **united Ireland only by majority vote**. It was **approved by referendum, North and South**. From **2005** to today the **IRA has disarmed** and **hard-line parties share power**. The institutions have been **suspended several times**, most recently over the **post-Brexit trade border (2022–24)**, **but the peace holds.** *(Sources on slide: GOV.UK; CAIN archive, Ulster University.)*
+
+→ **Illustrates:** **bargaining theory**, with the **commitment problem** as the mechanism. Conflicts end when **institutions make promises credible**.
+
+<a id="rv-ni-step1"></a>
+#### Step 1 · The question and the concepts
+
+> **Question:** *Why do some violent conflicts end in negotiated settlements while others persist?*
+
+1. **Define:** **[bargaining range](#bg-conflict)** (deals both sides prefer to fighting), **[commitment problem](#bg-why)**, **power sharing** (both communities hold office together, so neither can rule the other alone).
+2. **Why is this question harder than it looks?** **War is costly, so a deal both sides prefer always exists** *[recall: L4]*. You must explain **why they did not take it, and what changed.**
+3. **Which of the three reasons for failure is your main mechanism?**
+
+| Reason | Applied to Northern Ireland |
+|---|---|
+| **Information** | each side thought it could win |
+| **Commitment** | no one could trust promises |
+| **Indivisibility** | sovereignty seen as either/or (UK *or* Ireland) |
+
+→ **Pick one;** the others become **counter-arguments or context.**
+
+<a id="rv-ni-step2"></a>
+#### Step 2 · Main theory and mechanism chain
+
+**Main theory (one option): bargaining theory, with the commitment problem as the mechanism.**
+
+| Condition | → Mechanism | → Behaviour | → Outcome |
+|---|---|---|---|
+| fighting is **costly**, but **no one can enforce a deal** | each side **fears the other will exploit it once it disarms or gives up power** | **both keep fighting** | conflict **persists until institutions make promises credible** |
+
+> **Thesis:** "This essay argues, using bargaining theory, that conflicts end in settlements when **institutions make the parties' promises credible**, as the contrast between **Sunningdale** and the **Good Friday Agreement** shows."
+
+In plain terms: the IRA won't hand in its weapons if unionists could then go back to majority rule. Unionists won't share power if the IRA could go back to the gun. Each promise is only worth something if something **outside** the promise enforces it. This is the same logic as [Ukraine 1994](#bg-ukraine), and the same solutions apply (tie hands, third-party enforcement, share power, stage the deal).
+
+<a id="rv-ni-step3"></a>
+#### Step 3 · Two cases, one comparison
+
+<a id="rv-case-sunningdale"></a>
+
+| | **Sunningdale (1973–74)** | **Good Friday (1998)** |
+|---|---|---|
+| Parties linked to armed groups at the table? | **no** | **yes** |
+| Approved by voters? | **no** | **referendums, North and South** |
+| Outside guarantors | **weak** | **UK, Ireland, the US** |
+| Disarmament, police reform | **no** | **yes, with international checks** |
+| Outcome | **collapsed within months** | **held** |
+
+- **A same-country comparison:** the communities and the dispute **stay the same**; what changed is **whether promises could be trusted.**
+- Read each row as a **commitment device**: armed groups at the table → **the actors able to break the deal are bound by it**. Referendums → popular backing makes reneging costly. Guarantors → **third-party enforcement**. Disarmament with checks → **staged, verifiable steps**.
+- <a id="rv-case-cyprus"></a>**Optional third case: Cyprus, 2004.** A **UN reunification plan** was **rejected by about three in four Greek Cypriots**. **Doubts that security promises would be kept were central** → no credible commitment, no settlement.
+- **Link:** *"The contrast supports bargaining theory because the 1998 deal **bound the actors able to break it**."*
+
+<a id="rv-ni-step4"></a>
+#### Step 4 · Counter-argument and rebuttal
+
+**Counter-theory (one option): constructivism.** **Identity made sovereignty feel indivisible.** The deal worked because **"British, Irish, or both"** **changed what the conflict meant.**
+
+- **Rebut:** **identities changed little.** **"Peace walls" still stand** and **most people vote along community lines**, **yet the violence ended.** **Credible institutions explain more of the change.**
+- **Concede:** **recognising both identities made the issue divisible**, which made a deal **possible in the first place.**
+- **Counterfactual test:** if the deal had required one community to accept the other's identity, what would each theory predict? → **Both predict failure.** **When theories agree, use evidence where they disagree** (here: **identities stayed, violence stopped**).
+
+<a id="rv-ni-debrief"></a>
+#### Debrief: Case 3
+
+- **Pick one mechanism:** information, commitment, **or** indivisibility, **not all three as equals.**
+- **Same-country comparison:** Sunningdale vs 1998 **holds a lot constant.**
+- **Several valid answers:** **constructivism as the main theory, with bargaining as the counter, is just as good if argued well.** (Then the chain is the constructivist one: shared identity → land as "who we are" → material offers refused → indivisible. The rebuttal would show that "British, Irish, or both" changed the *meaning*.)
+
+**Exam-ready skeleton.** *Intro:* define bargaining range, commitment problem, power sharing → puzzle "war is costly, so why no deal for 30 years?" → pick commitment → thesis. *Body 1:* the chain, applied to IRA disarmament and unionist power-sharing. *Body 2:* Sunningdale vs Good Friday table (+ Cyprus) → the 1998 deal bound those able to break it. *Body 3:* constructivist counter → peace walls and community voting persist → concede divisibility → counterfactual where both agree. *Conclusion:* settlements follow credible commitment.
+
+---
+
+<a id="rv-appendix"></a>
+## Appendix practice (from the build deck)
+
+***Core:*** three extra drills at the end of the build deck. One N-player Nash game, one norm added to the standoff, and one spatial-model exercise.
+
+<a id="rv-app-board"></a>
+#### Practice: the board vote (3 actors)
+
+Three board members vote **Yes** or **No** on **cutting the CEO's bonus**. **Majority (2 of 3) wins.** If the cut passes, **each member gets +2** (shareholders reward them). **Voting Yes costs 1** (the CEO will remember).
+
+| Profile | Nash equilibrium? | Why |
+|---|---|---|
+| **All three vote Yes** | **No** | Any one member can switch to No, the cut **still passes**, and she **saves 1** (2 > 1). |
+| **Exactly two vote Yes** | **Yes** | A Yes voter who switches makes the cut **fail**: she loses 2 and saves 1 (−2 + 1). The No voter (already getting 2 for free) has no reason to switch. |
+| **Nobody votes Yes** | **Yes** | One Yes alone **cannot pass** the cut and **only costs 1**. |
+
+→ **Four equilibria:** three "two Yes" profiles (who is the No?) and "all No". Free riding (**who will be the No?**) and coordination (**will anyone start?**) in one game. *[recall: [L2](#rc-game), [L3](#ca-two)]*
+
+<a id="rv-app-norm"></a>
+#### Practice: add a norm to the standoff
+
+Both parties feel **shame worth 2** if a shutdown happens. Subtract 2 from (Stand firm, Stand firm) in the [budget standoff](#rv-l2-standoff):
+
+| | B: Give in | B: Stand firm |
+|---|---|---|
+| **A: Give in** | 3, 3 | **2, 4** |
+| **A: Stand firm** | **4, 2** | −1, −1 |
+
+- **Do the equilibria change? No.** Still (Give in, Stand firm) and (Stand firm, Give in). **Making the crash worse does not decide who gives in.**
+- **What would? A commitment:** if one side can **credibly tie its hands first**, the other gives in. *[recall: [L4](#bg-why)]*
+
+<a id="rv-app-spatial"></a>
+#### Practice: status quo and veto player (find the outcome)
+
+The **proposer's** ideal is **9**; the **veto player's** ideal is **4**. The **status quo** is **2**.
+
+![Number line from 0 to 10: status quo (SQ) at 2, the veto player's ideal at 4, the proposer's ideal at 9; the veto player's acceptance set runs from 2 to 6, and the outcome 6 is circled.](figures/l-review-spatial-practice.png)
+
+**How to read it.** The veto player accepts any policy **at least as close to 4 as the status quo is**. The SQ (2) is **2 units** from 4, so the acceptance set is **4 ± 2 = 2 to 6** (green bar). The proposer wants to go as far right (toward 9) as the veto allows → the circled point **6**.
+
+1. **Veto player's acceptance set?** 2 is 2 away from 4, so **2 to 6.**
+2. **What is proposed and passed?** **6**: the closest point to 9 that the veto player still accepts.
+3. **Now the status quo is 5. Outcome?** Acceptance set **3 to 5** (5 is 1 away from 4). The proposer wants to move right, but **5 is the edge: nothing changes (gridlock).**
+
+→ Same lesson as [the status quo matters](#bg-statusquo): a status quo the veto player **likes** shrinks the acceptance set and blocks the agenda setter.
+
+---
+
+<a id="rv-terms"></a>
+## Key terms
+
+| Term | Meaning |
+|---|---|
+| Part IV in one sentence | ideas shape wants; actors choose under constraints; choices interact; we judge the outcome |
+| Diagnose the outcome | ask: could everyone be better off (L3)? who gets what / why no deal (L4)? is it good (L1)? |
+| Change the game | fix a diagnosed problem by changing constraints, payoffs or available actions |
+| Mechanism chain | condition → mechanism → behaviour → outcome; shows *how*, not just *that* |
+| Thesis | one sentence: theory + outcome + the conditions/mechanism that produce it |
+| Laundry list | listing many facts as separate reasons instead of grouping them under one mechanism |
+| Counter-theory | the strongest rival explanation, which you present and rebut |
+| Rebuttal | showing what the counter-theory misses ("not wrong, explains less") |
+| Concession | granting the counter-theory a fair point (e.g. it explains who came to the table) |
+| Counterfactual test | remove the key factor: what does each theory predict? |
+| Same-country comparison | comparing two episodes in one place to hold context constant (Sunningdale vs 1998) |
+| Office-seeking | a politician's goal is to win/keep office, so policies are chosen to maximise re-election |
+| Concentrated vs diffuse costs | costs falling hard on a few (drivers) vs thinly on many; the few notice and react |
+| Congestion pricing | a toll for entering a crowded zone; makes road space excludable |
+| Montreal Protocol | 1987 treaty phasing out CFCs, with trade restrictions on non-members; universal since 2009 |
+| Multilateral Fund | 1990 fund through which rich states pay poor states' extra compliance costs (a side payment) |
+| Sunningdale | 1973–74 Northern Ireland power-sharing deal; collapsed within months |
+| Good Friday Agreement | 1998 deal: power sharing, "British, Irish, or both", unity only by majority vote; held |
+| Power sharing | both communities hold government office together, so neither can rule the other alone |
+| Gridlock | the status quo is inside/at the edge of what the veto player accepts, so no change passes |
+
+---
+
+<a id="rv-exam"></a>
+## Exam pointers
+
+- **Recite [Part IV in one sentence](#rv-sentence)** and map each clause to a lecture.
+- **Draw and explain [the big picture](#rv-big)**, including the three diagnostic questions and "change the game".
+- **Solve the four L1 frameworks on a table** ([policies d, e, f](#rv-l1-practice)): Pareto rules out only the dominated option; utilitarian → highest sum; Rawls → highest minimum.
+- **Judge rationality** ([Mette, Jonas, Sofie](#rv-l2-voter)): intransitive = irrational; strategic or duty-driven voting = rational.
+- **Find the Nash equilibria** of the [budget standoff](#rv-l2-standoff) and the [board vote](#rv-app-board), and explain why a [norm](#rv-app-norm) doesn't pick the winner but a commitment does.
+- **Classify goods** ([metro seat, Spotify, cod, clean air, Manhattan roads](#rv-l3-goods)) and say how a toll changes a good's type.
+- **Solve a spatial model** with a moving status quo ([find the outcome](#rv-app-spatial)).
+- **Fill in [the toolkit](#rv-toolkit)** for any theory: core argument, mechanism, typical counter.
+- **Write a [mechanism chain](#rv-chains)** for each of the four theories.
+- **Run the [four-step method](#rv-howto)** on a new case: define, thesis + chain, comparison, counter + rebuttal + concession + counterfactual.
+- **Use the three model cases:** [NYC congestion pricing](#rv-case-nyc) (rational choice vs Olson; timing evidence), [Montreal vs climate](#rv-case-montreal) (collective action vs constructivism; same problem, different payoffs), [Northern Ireland](#rv-case-ni) (commitment vs identity; Sunningdale vs 1998).
+
+---
+
+<a id="ff-tools-review"></a>
+## ★ Fun facts & memorable details (Tools Review)
+
+> The sticky bits from the review class.
+
+- **Nine days.** NYC's congestion toll was paused in June 2024 and revived **nine days after** the November election, at $9 instead of $15. The best single piece of evidence for the office-seeking story. *(AD)*
+- **The lawsuit was still open.** New Jersey's legal challenge hadn't gone away when the toll was revived. Lobbying stayed the same; only the election calendar had changed. *(AD)*
+- **11% and $550 million.** The NYC toll's first results: about 11% less traffic and about $550 million for transit. *(AD)*
+- **3 in 4 said no in Edinburgh, but Stockholm said yes.** Same policy, but Stockholm let people **feel** the benefits first (a trial) before asking them. *(AD)*
+- **Every country on Earth.** The Montreal Protocol is the **first UN treaty ratified by every country**. Ozone-destroying gases are down about 99%. *(AD)*
+- **Six facts, one reason.** Fund, trade rules, science, DuPont, the ozone hole, norms: "not six reasons". They all changed the payoffs. *(AD)*
+- **Peace walls still stand.** Northern Ireland's identities barely changed after 1998, yet the violence stopped. That is the evidence against a purely identity-based explanation. *(AD)*
+- **Same country, two deals.** Sunningdale collapsed within months; Good Friday held. The communities were the same. The difference was whether promises could be trusted. *(AD)*
+- **Making the crash worse doesn't end the standoff.** Adding shame to a shutdown leaves both equilibria in place. Only a credible commitment decides who blinks. *(AD)*
+- **Rational ≠ selfish.** Sofie votes out of civic duty, and that's perfectly rational. Mette's circular ranking isn't. *(AD)*
+
+---
+
+<div class="part" id="part-5">Part V · Business &amp; Politics</div>
+
+<a id="lecture-business-1"></a>
+# Business 5.1: Regulation and Nonmarket Strategy — Business Beyond Markets (AD)
+
+**Required reading:** **Baron, David P.**, *Business and Its Environment*, **ch. 1–2** · *Optional:* **Pamela Jones Harbour**, *Dissenting Statement in the Matter of Google/DoubleClick* (FTC File No. 071-0170, Dec. 2007), 13 pp. *(Lecturer: Anna Denisenko — deck "Regulation and Nonmarket Strategy: Business Beyond Markets," Part V Lecture 1. Part V uses Baron.)*
+
+> **(Baron ch. 1–2 text not yet added — section built from the lecture deck.)** Everything marked *(deck)* comes from the slides, including the in-class answers. Baron's terms (nonmarket environment, the four I's, the issue life cycle, integrated strategy) are explained as the deck defines them. Where I add a common textbook definition the deck does not give, it is marked *(standard definition)*.
+
+**Theme of the lecture.** Part IV gave us the tools: [rational choice](#lecture-tools-2), [collective action](#lecture-tools-3) and [bargaining](#lecture-tools-4). Part V uses them on **business.** The claim of this first lecture: **business strategy is not only about customers, suppliers and competitors.** A firm also lives among **institutions** (regulators, legislators, courts), **interests** (activists, rivals, investors) and **public opinion.** Baron calls this the **nonmarket environment.** A firm cannot opt out of it. It can, however, **play** in it — by acting early, picking its arena, and fitting its political moves to its business plan. The running case is **Google in 2007**: a great market year, but a crowded nonmarket one, above all the fight over its **$3.1bn purchase of DoubleClick.**
+
+<div class="heart">★ <strong>The heart of the lecture — firms are players in politics, not just targets of it.</strong>
+<br>• <strong>Two environments:</strong> the <strong>market</strong> environment (voluntary exchange, prices: customers, suppliers, competitors) and the <strong>nonmarket</strong> environment (rules, votes, opinion: regulators, legislators, courts, media, activists). Performance depends on <strong>both</strong>, and the nonmarket side is <em>often not voluntary.</em>
+<br>• <strong>The four I's</strong> analyse any nonmarket issue: <strong>Issues</strong> (what must be addressed), <strong>Interests</strong> (who has a stake, what they want), <strong>Institutions</strong> (the arenas and their rules), <strong>Information</strong> (what actors know or believe).
+<br>• <strong>Act early:</strong> along the <strong>issue life cycle</strong> (identification → interest groups → legislation → administration → enforcement) the firm's <strong>room to shape</strong> the outcome <strong>falls</strong> and the <strong>cost of acting rises.</strong>
+<br>• <strong>Why regulation?</strong> The <strong>public-interest view</strong> says it fixes market failures (why rules <em>should</em> exist). The <strong>interest-group view</strong> (Stigler) says it is supplied to organized interests (which rules <em>will</em> exist). <strong>Concentrated</strong> interests organize; <strong>diffuse</strong> ones often don't (Olson), so the <strong>Wilson–Lowi matrix</strong> predicts who wins.
+<br>• <strong>Integrated strategy:</strong> design the market and nonmarket plans <strong>together</strong>, and pick the <strong>arena</strong> where your argument is strongest. <strong>Google/DoubleClick:</strong> the FTC majority saw a competition case; <strong>Harbour's dissent</strong> said privacy and data <em>were</em> the competition issue.</div>
+
+**Red thread:** *(1) Who besides customers and rivals can make or break this firm, and in which arena? (2) Who gains, who pays, and which side will actually organize? (3) When and where should the firm act, and how does that fit its market plan?* — the deck's four questions: **what is the nonmarket environment · how do nonmarket issues evolve · why do governments regulate and how does regulation shape strategy · how can firms manage their nonmarket environment strategically?**
+
+**Key concepts to apply:** *market vs **nonmarket environment** · the nonmarket arenas (regulators, legislators, courts, media, activists/NGOs, investors/rivals)* · ***the four I's**: issues · interests · institutions · information* · *sources of nonmarket issues* · ***the issue life cycle**: identification · interest-group formation · legislation · administration · enforcement; latitude vs cost of action* · *interest group* · ***public-interest vs interest-group view of regulation** · market failures · Stigler · regulatory capture* · *stake vs cost of acting · **paradox of collective action** (Olson) · **concentrated vs diffuse** interests* · ***the Wilson–Lowi matrix**: interest-group · entrepreneurial · client · majoritarian politics* · *timing: early vs late action* · ***self-regulation as setting a new status quo*** · *regulation as a competitive weapon* · ***market · nonmarket · integrated strategy*** · *the 5-step nonmarket analysis* · *framing & arena choice* · *Harbour: potential competition · network effects · "data merger" · privacy as a competition issue · binding commitments vs self-regulation.*
+
+---
+
+<a id="nm-google2007"></a>
+## Opening puzzle: Google, 2007 — a very good year?
+
+***Core:*** on the **market** side Google had a superb year. On the **nonmarket** side it was attacked from every direction at once. *Which side matters more for its future?* *(deck)*
+
+| Side | What happened in 2007 *(deck)* |
+|---|---|
+| **Market** | dominant search engine · fast-growing ad revenue · new apps (**Maps, YouTube, Android**) |
+| **Nonmarket** | the **FTC**, the **EU** and the **US Senate** scrutinise its **$3.1bn bid for DoubleClick** · publishers and authors **sue over Google Books**; a **Belgian court rules against Google News** · **EU data-protection officials** question how long it stores search data · **Congress grills it on censorship in China**; **pension funds file shareholder resolutions** · it **lobbies the FCC** over how to design a wireless **spectrum auction** |
+
+- **In plain terms:** the market side is about *selling things.* The nonmarket side is about *rules, courts, votes and reputation.* Notice that the nonmarket list is longer — and some items (a blocked merger, a privacy law) could change the business more than any new app.
+- **How to answer the in-class question:** you can't rank them in the abstract. The nonmarket side **sets the rules** the market side plays by. The [DoubleClick debrief](#nm-information) shows it: the 2007 merger review shaped Google's ad business for **20 years** and led to court cases in 2025–26.
+- Full case: [Google 2007](#nm-case-google2007).
+
+<a id="nm-two"></a>
+## ★ Two environments of business
+
+***Core:*** every firm faces **two environments.** The market one is **voluntary** and runs on **prices.** The nonmarket one runs on **rules, votes and opinion**, and is **often not voluntary.** *(deck — Baron's definitions)*
+
+> **Market environment:** interactions between the firm and other parties that are **mediated by markets or private agreements.** They are **voluntary**, involve **economic exchange and prices.** → suppliers, customers, competitors.
+>
+> **Nonmarket environment:** the **social, political and legal arrangements** that structure interactions **outside of, but in conjunction with, markets.** Mediated by the **public, stakeholders, government, the media and public institutions.** **Often not voluntary**: *a firm cannot opt out of a regulation or a lawsuit.*
+
+![The firm's two environments: on the grey left (Market) the firm is linked to customers, competitors and suppliers, labelled 'voluntary exchange, prices'; on the pink right (Nonmarket) it is linked to regulators, legislators, courts, and media & activists, labelled 'rules, votes, opinion: often not voluntary'.](figures/l-nonmarket-two-environments.png)
+
+**How to read it.** The **firm** sits in the middle. **Left (grey) = market:** customers, competitors, suppliers — relations you *choose* and that run on prices. **Right (pink) = nonmarket:** regulators, legislators, courts, media & activists — relations you *can't* walk away from, run on rules, votes and opinion. *Example (deck):* Google's customers and rivals are on the left; the **FTC, Congress, the EU and privacy NGOs** on the right.
+
+- **"In conjunction with" markets** is key. The two are not separate worlds. A privacy rule (nonmarket) changes what ads Google can sell (market). A rival (market) can complain to a regulator (nonmarket) — see [regulation as a weapon](#nm-weapon).
+- **Why "not voluntary" matters:** in a market, if you dislike a supplier's price you buy elsewhere. If you dislike a court ruling, there is no "elsewhere." So the firm must **manage** this environment, not just react to it.
+
+<a id="nm-arenas"></a>
+## Who is in the nonmarket environment?
+
+***Core:*** the nonmarket environment is made of **arenas** — places where issues are decided — and the actors in them. *(deck, with the Google-2007 examples)*
+
+| Arena | Examples from the Google case *(deck)* |
+|---|---|
+| **Regulators** | FTC, European Commission, EU data-protection officers, FCC |
+| **Legislators** | Senate antitrust subcommittee; House hearings on China |
+| **Courts** | Authors Guild lawsuit, Belgian court, DOJ subpoena, Microsoft consent decree |
+| **Media** | *Wall Street Journal* editorial; a cat in a Street View window |
+| **Activists, NGOs** | EPIC, Privacy International, BEUC, Reporters Without Borders |
+| **Investors, rivals** | NYC pension funds; Microsoft and AT&T |
+
+- **In plain terms:** an **arena** is a "room" where a decision is made, and each room has its own rules. A regulator decides by law and evidence. A legislature decides by votes. A court by precedent. The media "decides" public opinion.
+- **Rivals appear on both sides.** Microsoft is a *market* competitor and also a *nonmarket* actor when it lobbies the FTC against Google. *(The "cat in a Street View window" stands for a viral media story: Street View photos accidentally showing private life — a privacy story told by the press.)*
+
+<a id="nm-four-is"></a>
+## ★ Analyzing the nonmarket environment: the four I's
+
+***Core:*** Baron's checklist for any nonmarket issue — **Issues, Interests, Institutions, Information.** *(deck)*
+
+| I | What it asks *(deck)* | In plain terms |
+|---|---|---|
+| **Issues** | what the firm must address | the problem on the table (e.g. "how long may Google keep search logs?") |
+| **Interests** | who has a stake in the issue, and what they want | everyone who wins or loses, and their goals |
+| **Institutions** | the arenas where issues are decided, and their rules | which "room" decides, and how that room works |
+| **Information** | what the actors know or believe about consequences and about each other | who knows what — and who doesn't |
+
+- **The firm itself is one of the interests** *(deck)*: *it is a player in the nonmarket environment, not just a target.* This is the lecture's core idea in one line.
+- **Link to Part IV:** the four I's map onto the [rational-choice building blocks](#rc-blocks) — interests ≈ **preferences**, institutions ≈ the **rules of the game / constraints**, information ≈ **beliefs.** And "information" echoes [asymmetric information in bargaining](#bg-why): the side that knows more can bluff.
+
+<a id="nm-searchlogs"></a>
+## Worked example: the four I's on Google's search logs (EU, 2007)
+
+***Core:*** the deck's first application. How long may Google keep a record of every search, under EU privacy law? *(deck)*
+
+**Background — what Google records** *(deck)*: every search, including
+- the **words** typed and the **time**;
+- the user's **IP address** — a number identifying the internet connection;
+- a **cookie** — a small file in your browser that helps the site recognise you.
+
+**The EU rule:** the **1995 Data Protection Directive** — personal data may be kept **only as long as necessary** *(e.g. a shop keeps your receipt only in case you return the item)*. It is enforced by **national data-protection officers** (in Denmark: **Datatilsynet**).
+
+**The conflict** *(deck)*:
+- **Google:** the logs help fight **hackers** and **improve search**, and are made **anonymous** after a while.
+- **Privacy International:** **96%** of its 2006 complaints concerned Google.
+- **Data-protection officers** ask Google to **justify** how long it keeps logs.
+- A **new 2006 rule** set a **24-month cap for ISPs** (internet providers like TDC, Comcast). **But does it apply to search engines?** Nobody was sure.
+- Google's **pending DoubleClick purchase raises the stakes** — the EU must approve that too.
+- **US contrast:** **no general federal privacy law**; firms set their own rules.
+
+**The four I's — the deck's answer:**
+
+| I | Google's data retention in the EU |
+|---|---|
+| **Issue** | How long may Google keep users' search logs? |
+| **Interests** | **Google** (security, product improvement, ads) · **privacy NGOs** (Privacy International, BEUC) · **national data-protection officers** · **users** |
+| **Institutions** | the **EU Data Protection Directive** ("only as long as necessary") · the **data-protection officers' advisory panel** · the **pending EU merger review** |
+| **Information** | **Google knows why it needs the data; regulators do not.** It is **unclear** whether the Data Retention Directive even applies to search engines. |
+
+**Outcome:** Google **cut retention to 18 months**, citing "feedback from privacy advocates, regulators worldwide and … our users." *(deck)*
+
+- **Why did Google give in?** Read it through the I's. The *institution* that mattered most was not the privacy rule (its reach was unclear) but the **pending merger review** — a fight with EU officials could hurt the much bigger DoubleClick deal. A small concession on one issue protected a big one. → this is **integrated strategy** in practice (see [below](#nm-integrated)).
+- Full case: [Google's search logs](#nm-case-searchlogs).
+
+---
+
+<a id="nm-sources"></a>
+## Where do nonmarket issues come from?
+
+***Core:*** nonmarket issues have **four sources.** *(deck)*
+
+| Source | Example *(deck)* |
+|---|---|
+| **1. Scientific discovery and new technology** | Generative AI writes texts and makes images → **authors sue AI firms**. Deepfakes rise → **Denmark proposes giving people copyright over their own face and voice (2025)** |
+| **2. New understandings of how the world works** | Growing concern that **social media harms teenagers' mental health** → **Denmark to ban social media for under-15s** |
+| **3. Groups organize to advance interests** | **Epic Games sues Apple and Google** over app-store fees |
+| **4. Moral concerns** | Should AI be used for weapons and surveillance? **Google drops its 2018 pledge** not to build such AI **(2025)** |
+
+- **In plain terms:** an issue appears when (1) something *new* becomes possible, (2) we *learn* something new about harm, (3) somebody *organizes* to push it, or (4) people start to see it as *right or wrong.*
+- One issue can have several sources. AI and copyright is both new technology (1) and organized groups suing (3).
+
+<a id="nm-lifecycle"></a>
+## ★ The issue life cycle
+
+***Core:*** issues move through **five stages.** As an issue moves along, the firm's **room to shape it falls** and the **cost of acting rises.** *(deck)*
+
+| Stage | What happens (in plain terms) |
+|---|---|
+| **1. Issue identification** | people start to notice and talk about a problem |
+| **2. Interest-group formation** | those with a stake organize (NGOs, associations, firms) |
+| **3. Legislation** | lawmakers write and pass rules |
+| **4. Administration** | an agency turns the law into detailed rules and guidance |
+| **5. Enforcement** | regulators and courts apply the rules and punish breaches |
+
+![The issue life cycle: time on the x-axis with five stage boxes below it (issue identification, interest group formation, legislation, administration, enforcement). A purple curve, 'firm's latitude to shape the outcome', starts high and falls; a red curve, 'cost of action', starts low and rises steeply. Below: Early (+ shape how the issue is framed; − not clear the issue will grow) and Late (+ clear what the rules/opponents look like; − few options left: comply, litigate, or seek exceptions).](figures/l-nonmarket-life-cycle.png)
+
+**How to read it.** **Time** runs left to right through the five stages. The **purple** line is the firm's **latitude** (freedom) to shape the outcome: high at the start, low at the end. The **red** line is the **cost of acting**: cheap at the start, expensive at the end. They cross around **legislation** — once a law is written, changing it gets hard and costly. The notes below the graph are the trade-off of [when to act](#nm-when).
+
+<a id="nm-euai"></a>
+#### A recent case: EU rules for AI — the cycle can loop back
+
+***Core:*** real life cycles are **"quite convoluted"** — an issue can go back to an earlier stage. *(deck)*
+
+| Stage | What happened | How firms reacted |
+|---|---|---|
+| **Identification (2022–23)** | **ChatGPT** launches (Nov 2022) and makes general-purpose AI a public issue | OpenAI's CEO **Sam Altman asks the US Senate to regulate AI** (May 2023) |
+| **Legislation (2023–24)** | The EU adds rules for general-purpose AI to its **AI Act**; adopted in **2024** | **OpenAI lobbies** to keep models **out of the "high-risk" category** |
+| **Administration (2025)** | The Commission writes a **voluntary Code of Practice** explaining how to comply | **Google and OpenAI sign it; Meta refuses** |
+| **Legislation again (2025–26)** | The EU **delays its high-risk rules to Dec 2027** (law in force July 2026) | European firms (**Airbus, ASML, Mistral** and others) had asked Brussels to **"stop the clock"** |
+
+- **Read it for:** (a) firms act at *every* stage, but with different tools — asking for rules, lobbying on categories, signing or refusing a code, asking for delay; (b) the issue went **administration → back to legislation.** The cycle is a guide, not a one-way street.
+- Full case: [EU AI Act](#nm-case-euai).
+
+<a id="nm-placing"></a>
+#### Placing issues on the life cycle (in-class exercise, with the deck's answers)
+
+***Core:*** practise locating issues on the five stages. *(deck)*
+
+| Issue | Stage | Why *(deck)* |
+|---|---|---|
+| **Will AI replace entry-level jobs?** | **1 Identification** | lots of public debate and research, but **few concrete rules** proposed |
+| **One US rulebook for AI, or 50 state rulebooks?** | **2 → 3 Interest-group formation → legislation** | the **Senate voted to let states keep their AI laws**; **26 state attorneys general** oppose a federal override |
+| **AI chatbots and children (US states)** | **3 Legislation** | **14 states**, both Democratic and Republican, passed chatbot laws in **2026** |
+| **Deepfakes of people in Denmark** | **3 Legislation** | **bill introduced in the Folketing (Oct 2026)**, meant to apply from **Jan 2027** |
+| **Labeling AI-generated content in the EU** | **4 → 5 Administration → enforcement** | AI Act **transparency rules apply since Aug 2026**; **watermarks** (hidden labels showing content is AI-made) required from **Dec 2026** |
+| **Training AI on books and news without permission (US)** | **5 Enforcement, in the courts** (**legislation skipped**) | **Anthropic settled with authors for $1.5bn**; ***New York Times v. OpenAI*** awaits a ruling |
+
+- **The trick:** ask *"is there a rule yet?"* No rule, only talk → stage 1. Groups lining up → 2. A bill → 3. An agency writing details → 4. Fines, lawsuits → 5.
+- **"Legislation skipped"** (the last row) is a useful exam point: when lawmakers don't act, **courts** may decide the issue directly, using old laws (here, copyright).
+
+---
+
+<a id="nm-interests"></a>
+## Back to the second I: interests and interest groups
+
+***Core:*** **interests** = those with a stake in an issue. An **interest group** forms when interests with the **same goal organize to act together.** *(deck)*
+
+| Type | Examples *(deck — Danish)* |
+|---|---|
+| **Firms** | Maersk, Novo Nordisk |
+| **Associations** | Dansk Industri (the Confederation of Danish Industry) |
+| **Unions** | 3F, HK |
+| **NGOs, activists** | Forbrugerrådet Tænk (the Danish consumer council) |
+| **Individuals** | consumers, voters |
+
+- **Having an interest ≠ being organized.** Every Danish consumer has an interest in cheap groceries; only an organization like Forbrugerrådet Tænk can *act* on it.
+- The deck then asks two questions that drive the rest of this part: **(1) Why do interests want regulation?** → [two views](#nm-why-regulate). **(2) Which ones get organized?** → [the collective-action logic](#nm-organized).
+
+<a id="nm-why-regulate"></a>
+## ★ Why regulation? Public interest vs interest group
+
+***Core:*** two answers. The **public-interest view** says regulation **corrects market failures.** The **interest-group view** says regulation is **supplied in response to demand from organized interests.** *(deck)*
+
+**1. Public-interest view — regulation fixes market failures** *(deck)*:
+
+| Market failure | In plain terms | Regulation |
+|---|---|---|
+| **Market power** | one firm is so big it can raise prices or block rivals | **antitrust, merger review** (cf. [EU competition policy](#eu-lecture-4)) |
+| **Externalities** | my action harms others who don't get paid for it (see [4.3](#ca-goods)) | **environmental rules** |
+| **Asymmetric information** | one side knows much more than the other | **disclosure, privacy rules** |
+| **Scarce public resources** | something limited that everyone wants (e.g. radio spectrum) | **reallocation** (e.g. the FCC's spectrum auction in the [Google case](#nm-google2007)) |
+
+**2. Interest-group view — regulation is "bought" by organized interests** *(deck)*:
+- **Firms may seek protection from competition (Stigler).** *(Standard definition: George Stigler's 1971 "economic theory of regulation" — regulation is a good like any other; it is "demanded" by groups and "supplied" by politicians, and as a rule it is acquired by the industry and run for its benefit.)*
+- **Risk of regulatory capture.** *(Standard definition: **regulatory capture** = a regulator ends up serving the industry it is supposed to control, not the public — e.g. because it depends on the industry's information, or its staff come from and go back to that industry.)*
+
+**How the two fit together** *(deck)*: **both views are useful.** The **first says why rules *should* exist; the second helps *predict* which rules *will* exist.**
+- **Worked example — the sugar program.** Public-interest view: is there a market failure in sugar? No. So the view can't explain the import limits. Interest-group view: a small, rich, organized group of producers wants protection from cheap imports → predicts the rule exactly. See [the US sugar program](#nm-case-sugar).
+- **Link to EU IV:** EU competition policy is mostly defended in public-interest terms (protect competition, [why the market needs rules](#eu4-why)); the interest-group view asks who *pushes* for each rule — as in the [Microsoft/Google complaints](#nm-weapon).
+
+<a id="nm-organized"></a>
+## Who gets organized? Winners, losers and the sugar program
+
+***Core:*** every rule has **winners** (get the benefits) and **losers** (bear the costs). A rule can survive even when losers lose **far more** than winners gain — if the losers don't organize. *(deck)*
+
+**The hypothetical** *(deck)*: a regulation that gives **5 large producers $200,000 each** and costs **350 million consumers $3 each.**
+
+<div class="formula"><span class="flabel">Who gains, who loses</span>Producers gain 5 × $200,000 ≈ <strong>$1,000,000</strong>   ·   Consumers lose 350,000,000 × $3 ≈ <strong>$1,050,000,000</strong></div>
+
+*Reads:* consumers **together** lose about **1,000 times** more than producers gain — **5** = number of producers · **$200,000** = each producer's gain · **350 million** = number of consumers · **$3** = each consumer's loss. *So why don't consumers fight back?* Because each one loses only **$3** — not worth an evening of protest.
+
+<a id="nm-sugar"></a>
+**Real life: the US sugar program** *(deck)*. Since **1981** the US government (**USDA**) **limits sugar imports** and **how much each farm may sell.** Result: Americans pay about **twice the world price.**
+
+![US sugar program: bar chart of the price of refined sugar in 2024 — US 51.5 vs world 24.9 US cents per pound. Boxes: about 4,000 US sugar farms gain about $250,000 each per year; 340 million Americans lose about $9 each per year; consumers lose $2.5–3.5bn a year in total, producers gain $1.4–2.7bn. Sugar farms are 0.2% of US farms but 40% of crop industries' lobbying; reform attempts fail (e.g. the 2018 Farm Bill).](figures/l-nonmarket-sugar.png)
+
+**How to read it.** The **bars** compare the US price (**51.5 cents/lb**) with the world price (**24.9**) — about double. The **boxes** show the asymmetry: **~4,000 farms gain ~$250,000 each**, **340 million Americans lose ~$9 each.** In total consumers lose more (**$2.5–3.5bn/yr**) than producers gain (**$1.4–2.7bn/yr**) — so the program **destroys value overall.** Yet it survives: sugar farms are **0.2% of US farms** but make **40% of crop-industry lobbying**, and reform keeps failing (e.g. the **2018 Farm Bill**).
+
+<a id="nm-stake"></a>
+#### Should I act? Stake vs cost
+
+***Core:*** an interest takes nonmarket action (**lobbying, lawsuits, campaigns**) **only if what it can gain is bigger than its cost of acting.** *(deck)*
+
+| What acting **costs** | What acting is **worth** |
+|---|---|
+| **Organizing:** finding others and getting them to chip in | the **stake per member** |
+| **Acting:** lobbyists, lawyers, ads, time | × the **raised chance of winning** (more members, money and districts help) |
+
+<div class="formula"><span class="flabel">Act only if</span>stake per member × rise in the chance of winning  &gt;  cost of organizing + cost of acting</div>
+
+*Reads:* **stake** = how much one member gains or loses from the policy · **rise in the chance of winning** = how much your action changes the odds · **cost** = time, money and effort to organize and lobby. This is the [rational-choice](#rc-expected) expected-value logic from Part IV.
+
+- **Worked example (sugar):** a sugar farm's stake is **$250,000 a year.** Paying a share of a lobbyist is clearly worth it. A consumer's stake is **$9 a year.** Even one hour writing to a senator costs more than that. → the farm acts; the consumer doesn't.
+
+<a id="nm-paradox"></a>
+## ★ A paradox of collective action: concentrated vs diffuse
+
+***Core:*** **the groups that would be most powerful are the least likely to act (Olson).** *(deck)*
+
+| | **Small group** (sugar producers) | **Large group** (consumers) |
+|---|---|---|
+| **Effect if it acts** | **limited** | **huge: votes everywhere** |
+| **Stake per member** | **high** | **tiny** |
+| **Cost of organizing** | **low** | **high** |
+
+*(deck — the in-class answers)*
+
+- **Why the paradox?** 340 million consumers would be unbeatable at the ballot box — they have **votes in every district.** But each has a **tiny stake**, and getting millions to coordinate is **expensive** (and each is tempted to [free-ride](#ca-freerider)). The few farms have **a lot to gain** each, and **few people** need to agree. So the small group acts and the big one doesn't.
+- This is exactly [Olson's group-size argument](#ca-olson) from Lecture 4.3: larger groups → smaller share of the benefit per member, less noticeable contributions, harder monitoring.
+
+Two words for these two kinds of group *(deck)*:
+
+| Term | Meaning | Example |
+|---|---|---|
+| **Concentrated** | **a few members, each with a big stake** | sugar producers, a handful of big tech firms |
+| **Diffuse** | **many members, each with a small stake** | consumers, taxpayers |
+
+<a id="nm-wilson-lowi"></a>
+## ★ The typology of conflict: the Wilson–Lowi matrix
+
+***Core:*** every policy has a side that **gains** and a side that **pays.** Each side can be **concentrated** or **diffuse.** Cross the two → **four kinds of politics.** *(deck: Baron, ch. 6, after Wilson 1980 and Lowi 1964 — note this is from a later Baron chapter, not ch. 1–2)*
+
+| | **Benefits concentrated** | **Benefits diffuse** |
+|---|---|---|
+| **Costs concentrated** | **Interest-group politics** — *Spotify vs. Apple: App Store* → **a long fight; regulators and courts decide** | **Entrepreneurial politics** — *Apple, Google, Meta* → **losers usually block it** |
+| **Costs diffuse** | **Client politics** — *American Crystal Sugar / the sugar program* → **winners get the policy; it lasts for decades** | **Majoritarian politics** — *GDPR: almost every firm* → **public opinion and parties decide** |
+
+![The Wilson–Lowi matrix ('Who wins?'): rows = costs concentrated / costs diffuse; columns = benefits concentrated / benefits diffuse. Interest group (Spotify vs. Apple): a long fight, regulators and courts decide. Entrepreneurial (Apple, Google, Meta): losers usually block it. Client (the sugar program): winners get the policy, it lasts for decades. Majoritarian (GDPR): public opinion and parties decide.](figures/l-nonmarket-wilson-lowi.png)
+
+**How to read it.** First ask **"who pays?"** (row) and **"who gains?"** (column). Then read the cell's prediction. The rule behind all four cells: **the organized (concentrated) side usually wins.**
+
+The four cells, in plain terms:
+- **Interest-group politics (both concentrated).** Two organized sides with big stakes → both fight → a **long battle** settled by **regulators and courts.** *Spotify vs Apple:* Spotify (concentrated gain) wants Apple's App Store rules changed; Apple (concentrated cost) resists. See [the case](#nm-case-spotify).
+- **Entrepreneurial politics (costs concentrated, benefits diffuse).** A few firms would pay; millions would gain a little. The firms organize; the public doesn't → **the losers usually block it.** *Examples: rules on Apple, Google, Meta.* It passes only if a **"policy entrepreneur"** (a politician, NGO or regulator) speaks for the diffuse side. *(My link: the EU's [Digital Markets Act](#eu4-dma) is a case where the entrepreneur — the Commission — won.)*
+- **Client politics (benefits concentrated, costs diffuse).** A few gain a lot; everyone pays a little → the "clients" get the policy and **it lasts for decades.** *The [sugar program](#nm-case-sugar) (American Crystal Sugar is a big US sugar-beet producer).*
+- **Majoritarian politics (both diffuse).** Nobody has a big enough stake to organize → **public opinion and parties decide.** *GDPR: costs spread over almost every firm, benefits over all citizens.* See [GDPR](#nm-case-gdpr).
+
+**The deck's punchline:** *client and entrepreneurial politics are two sides of one coin: the organized side usually wins, unless someone speaks for the diffuse side.* → This is why Harbour's dissent matters: she tried to [speak for consumers](#nm-harbour-privacy), the diffuse side with "no adequate proxy."
+
+<a id="nm-act-game"></a>
+#### To act or not? The four cells as games
+
+***Core:*** the deck turns each cell into a **simultaneous game** (like the [games of Lecture 4.2](#rc-game)) and shows the matrix's predictions **follow from the payoffs.** *(deck)*
+
+**Set-up** *(deck)*: a policy **hurts group A** (the cost bearer) and **helps group B** (the beneficiary). Each chooses **Act** (lobby) or **Not.**
+
+<div class="formula"><span class="flabel">Payoffs</span><em>u</em><sub>A</sub> = − <em>s</em><sub>A</sub> × <em>p</em> − 2 (if A lobbies)   ·   <em>u</em><sub>B</sub> = <em>s</em><sub>B</sub> × <em>p</em> − 2 (if B lobbies)</div>
+
+*Reads:* each group's payoff = its stake times the chance the policy passes, minus the cost of lobbying — **u** = payoff · **s** = stake: **8 if concentrated, 2 if diffuse** · **p** = chance the policy passes: **1 if only B acts, 0 if only A acts, ½ otherwise** (both or neither) · **− 2** = the cost of lobbying (only if you act). A *loses* when the policy passes, hence the minus sign.
+
+Payoffs are written **(A, B)**; rows = A's choice, columns = B's choice. The **bold** cell is the equilibrium.
+
+| **Interest group** (s<sub>A</sub>=8, s<sub>B</sub>=8) | B: Act | B: Not |
+|---|---|---|
+| **A: Act** | **(−6, 2)** | (−2, 0) |
+| **A: Not** | (−8, 6) | (−4, 4) |
+
+→ **Both act: conflict.** *Check:* A always prefers Act (−6 > −8; −2 > −4). B always prefers Act (2 > 0; 6 > 4). Both lobby, the chance stays ½, and both pay the cost — a fight.
+
+| **Entrepreneurial** (s<sub>A</sub>=8, s<sub>B</sub>=2) | B: Act | B: Not |
+|---|---|---|
+| **A: Act** | (−6, −1) | **(−2, 0)** |
+| **A: Not** | (−8, 0) | (−4, 1) |
+
+→ **Only A acts: policy blocked.** A always acts (−6 > −8; −2 > −4). Given A acts, B's choice is −1 (act) vs 0 (not) → B stays out. p = 0.
+
+| **Client politics** (s<sub>A</sub>=2, s<sub>B</sub>=8) | B: Act | B: Not |
+|---|---|---|
+| **A: Act** | (−3, 2) | (−2, 0) |
+| **A: Not** | **(−2, 6)** | (−1, 4) |
+
+→ **Only B acts: policy passes.** B always acts (2 > 0; 6 > 4). Given B acts, A's choice is −3 (act) vs −2 (not) → A stays out. p = 1.
+
+| **Majoritarian** (s<sub>A</sub>=2, s<sub>B</sub>=2) | B: Act | B: Not |
+|---|---|---|
+| **A: Act** | (−3, −1) | (−2, 0) |
+| **A: Not** | (−2, 0) | **(−1, 1)** |
+
+→ **Neither acts: no action by the groups.** For each side, "Not" is always better. The outcome stays a coin-flip (p = ½) — decided by **public opinion and parties**, not by lobbying.
+
+- **Worked check of one payoff:** entrepreneurial, both act → p = ½. A: −8 × ½ − 2 = **−6.** B: 2 × ½ − 2 = **−1.** ✓
+- **The lesson:** with a stake of 2, lobbying (cost 2) never pays — a stake of 2 times at most a ½ rise in the odds is only 1. With a stake of 8, it always does. That is the [stake-vs-cost rule](#nm-stake) inside a game.
+
+<a id="nm-when"></a>
+## If act, then when? Early vs late
+
+***Core:*** back to the [life cycle](#nm-lifecycle). Acting **early** and acting **late** each have a plus and a minus. *(deck — in-class answers)*
+
+| | **+ (advantage)** | **− (disadvantage)** |
+|---|---|---|
+| **Early** | you can **shape how the issue is *framed*** | **not clear the issue will grow** (you may spend on a non-issue) |
+| **Late** | **clear what the rules and opponents look like** | **few options left: comply, litigate, or seek exceptions** |
+
+- **In plain terms:** *framing* = deciding what the issue is "about." If AI rules are framed as "safety," firms that test models look good. If framed as "jobs" or "copyright," the debate is different. Early movers choose the frame.
+- **Key lesson** *(deck)*: **act early in the issue life cycle, when latitude is greatest.**
+
+<a id="nm-openai"></a>
+#### Acting (way too?) early: OpenAI
+
+***Core:*** OpenAI acted **before any US AI law existed** — asking for regulation of itself. *(deck)*
+
+- **2023:** no US AI law exists yet. OpenAI's CEO **asks the Senate to create an agency to license powerful AI models**; OpenAI **signs voluntary safety commitments.**
+- **2026:** OpenAI's strategy is to **help big states (California, New York, Illinois) pass AI laws, then ask Congress to build on them.**
+- **Why would a firm ask to be regulated?** The next two sections answer with a model ([self-regulation sets the status quo](#nm-selfreg)) and a debate ([public vs self-interest](#nm-openai-why)).
+
+<a id="nm-selfreg"></a>
+## ★ Why self-regulate? Setting a new status quo
+
+***Core:*** this is the [spatial model from Lecture 4.4](#bg-spatial). If an industry **writes its own voluntary rules first**, it **moves the status quo** — and the status quo decides what the lawmakers can later pass. *(deck)*
+
+**Step 1 — the game without self-regulation** *(deck)*:
+- **Congress** writes a bill and sends it to the President (Congress = the **agenda setter**).
+- **The President** signs it or **vetoes** it (rejects it) (President = the **veto player**).
+- If vetoed, the **status quo** (the policy already in place) stays.
+- Scale: **number of AI rules, 0–10.** Status quo = **0** (no rules). President wants **2.** Congress wants **5.** Each prefers policies **closer** to what it wants.
+
+![Spatial model on a 0–10 'AI rules' line: status quo at 0 (no rules), President wants 2, Congress wants 5. The President's acceptance set ('signs anything from 0 to 4') is marked, and the outcome is circled at 4.](figures/l-nonmarket-self-regulate.png)
+
+**How to read it.** The President signs anything **at least as close to 2 as the status quo (0)** — 0 is 2 away, so anything from **0 to 4** (his acceptance set). Congress proposes the point in that set **closest to 5** → **4.** **Outcome: 4 rules.**
+
+**Step 2 — the industry moves first** *(deck)*: the **AI industry wants 0 rules.** Before Congress writes the bill, it adopts a **voluntary code** (not required by law) with **2 rules.**
+
+![The same line, now with an arrow labelled 'self-regulation' moving the status quo from 0 to 2. 'President wants 2 = new status quo'; the outcome is circled at 2. Text: the President already has 2, so he vetoes any bill that moves away from it — outcome 2, not 4. By self-regulating the industry avoids more regulation later.](figures/l-nonmarket-new-status-quo.png)
+
+**How to read it.** The new status quo **2** is **exactly** the President's ideal. Any bill moves away from 2, so he **vetoes everything.** His acceptance set shrinks to just {2}. **Outcome: 2, not 4.** **By self-regulating, the industry avoids more regulation later.**
+
+- **Why it works (Lesson 2 of [Lecture 4.4](#bg-statusquo)):** a status quo the veto player **likes** gives a **small** acceptance set, so the agenda setter gets **little.** The industry gave up 2 rules to avoid 4 — a good trade when it wants 0.
+- **Practice the logic:** what if the industry set 1 rule? The President's set would be 1–3 (anything within 1 of his ideal 2). Congress would propose 3. Outcome 3 — still better for the industry than 4, but worse than 2. → the industry does best by matching the **veto player's** ideal.
+- **Link:** this is the "**shape the status quo / move first**" tactic from [Lecture 4.4](#bg-tactics) used by a business.
+
+<a id="nm-openai-why"></a>
+#### Thinking as OpenAI: public interest or self-interest?
+
+***Core:*** why would OpenAI regulate itself and ask for rules? **Both** motives are plausible. *(deck — in-class answers)*
+
+| **Public interest** | **Self-interest** |
+|---|---|
+| **AI may cause real harm:** safety testing lowers the risk | **Sets the status quo early:** avoids stricter rules later ([the model above](#nm-selfreg)) |
+| **Builds trust** with users, investors and politicians | **Regulations are cheap for a giant, costly for a start-up:** a **barrier to entry** |
+
+**The deck's verdict:** *a combination of both — rules shaped by the leading firm tend to suit it (Stigler).*
+- **In plain terms — barrier to entry:** if every AI model needs a licence, safety tests and lawyers, OpenAI (thousands of staff) can pay; a 10-person start-up may not. The rule then **protects the leader from new rivals.** This is Stigler's [interest-group view](#nm-why-regulate) — the firm "demands" regulation.
+
+---
+
+<a id="nm-weapon"></a>
+## Nonmarket institutions: existing regulation as a competitive weapon
+
+***Core:*** firms often use **existing institutions** (the **third I**) — **regulators and courts** — to **compete with their market rivals.** *(deck)*
+
+| Year | Who vs who | What happened *(deck)* |
+|---|---|---|
+| **2007** | **Microsoft vs Google** | Microsoft and AT&T **challenge Google's acquisition of DoubleClick.** Microsoft warns: **"Google will control the economic fuel of the Internet."** |
+| **2024** | **Google vs Microsoft** | Google files an **EU antitrust complaint**, arguing that **Microsoft's licensing practices** make it costly to use **competing cloud services.** |
+
+- **In plain terms:** if you can't beat a rival on price or product, you can ask a regulator to **slow it down, block its merger, or fine it.** A competition authority is a tool for rivals too.
+- **The roles flip:** in 2007 Google was the target; in 2024 it used the same weapon on Microsoft. → firms are **players** in the nonmarket environment.
+- **Caution for analysis:** a rival's complaint is **self-interested** — but it can still be **right.** Ask both: *does the argument hold?* and *who gains if the regulator agrees?* (the [two views of regulation](#nm-why-regulate) again).
+- **Link:** the EU route Google used is [Article 102 abuse of dominance](#eu4-dominance), enforced by the Commission.
+
+<a id="nm-integrated"></a>
+## ★ Nonmarket and integrated strategy
+
+***Core:*** a firm needs a **market strategy** and a **nonmarket strategy**, and it should **design them together** — that is **integrated strategy.** *(deck)*
+
+| Strategy | Definition *(deck)* | Examples |
+|---|---|---|
+| **Market strategy** | a plan of actions to **create market value** | a better product, a lower price, a new app |
+| **Nonmarket strategy** | a plan of actions **in the nonmarket environment** to improve the firm's **overall performance** | lobbying, going to court, working with NGOs |
+| **Integrated strategy** | the two plans are **designed together, so that each supports the other** | — |
+
+![Integrated strategy framework: 'Market (Competitive) Analysis' and 'Nonmarket Analysis' both feed into 'Management'; Management and each analysis produce a 'Market Strategy' and a 'Nonmarket Strategy'; both flow into the central 'Integrated Strategy', which through 'Implementation / Positioning' acts on the Market Environment and the Nonmarket Environment.](figures/l-nonmarket-integrated-framework.png)
+
+**How to read it.** Read **top to bottom.** Two kinds of analysis (**market/competitive** on the left, **nonmarket** on the right) feed **management.** They produce two strategies, which meet in the middle as one **integrated strategy.** It is then **implemented** and the firm **positioned** in *both* environments (bottom box). The point: the arrows meet — the two plans are not made in separate departments.
+
+- **Worked example (Google 2007):** Google's **market** plan was to win display advertising by buying DoubleClick. Its **nonmarket** plan had to get the deal past the FTC and the EU. **Cutting search-log retention to 18 months** ([the search-logs case](#nm-searchlogs)) helped the merger by calming EU privacy officials. The two plans supported each other.
+
+<a id="nm-framework"></a>
+#### A framework for nonmarket analysis — five steps
+
+***Core:*** the deck's step-by-step method. *(deck)*
+
+| Step | What to do |
+|---|---|
+| **1. Screen and identify the issue** | which nonmarket issues matter for us? |
+| **2. Analyse it** | **moral concerns** — is the firm's position *defensible*? · **distributive consequences** — *who wins, who loses?* · **the four I's** |
+| **3. Formulate alternatives** | what can the firm do, **in which arena**? |
+| **4. Choose and implement** | **position** the firm on the issue |
+| **5. Integrate with market strategy** | make the nonmarket plan support the market plan |
+
+- **Step 2 uses everything above:** "who wins, who loses" = the [Wilson–Lowi matrix](#nm-wilson-lowi); the four I's = [the checklist](#nm-four-is).
+- **Step 3's "which arena"** is often the decisive choice. The same argument can win at the EU and lose at the FTC. → Key lesson *(deck)*: **pick the arena where your argument is strongest.**
+
+---
+
+<a id="nm-doubleclick"></a>
+## ★ Google/DoubleClick (2007) — the lecture's main case
+
+***Core:*** Google bought the leading online ad-serving firm. Regulators had to decide: **is privacy a competition issue?** *(deck)*
+
+**The facts** *(deck)*:
+- **Google offers $3.1bn for DoubleClick**, the **leading ad-serving firm** *(ad serving = the software that places display ads on websites and tracks them)*.
+- **Back-story:** in **2000** DoubleClick planned to **combine shoppers' offline purchases with their browsing data**; after a **public outcry** it promised not to.
+- **Big mergers need approval:** the **FTC** in the US, the **European Commission** in the EU (see [EU merger control](#eu4-mergers)).
+- **Opposed by** Microsoft, AT&T and privacy NGOs (**EPIC, BEUC**).
+- **(Spoiler)** **Dec 2007: the FTC approves 4–1**; the **EU approves in March 2008.**
+- **Key issue: is privacy a competition issue?**
+
+<a id="nm-yourturn"></a>
+#### Your turn: play Google or Microsoft
+
+***Core:*** the in-class exercise applies the [five-step framework](#nm-framework). *(deck)*
+
+1. **Analyze:** map the four I's for your actor.
+2. **Formulate:** is this a **competition** issue, a **privacy** issue, or **both**? Which **framing** helps you? Which **arena** suits you best (FTC, EU, Congress, media)?
+3. **Choose** one strategic option and your main argument.
+4. **Test:** what is the strongest reply from the other side?
+
+**One possible answer — a worked example** *(mine, built from the deck's facts and Harbour's dissent; the deck gives no model answer)*:
+
+| | **Google** | **Microsoft** |
+|---|---|---|
+| **Issue** | get the merger approved without conditions | block the merger, or attach conditions |
+| **Interests** | Google; advertisers and publishers (who like better targeting) | Microsoft, AT&T, privacy NGOs (EPIC, BEUC), consumers (diffuse) |
+| **Institutions** | FTC (US merger law = a competition test), European Commission | the same — but also Congress, data-protection officers, media |
+| **Information** | Google knows its own plans for the data; regulators don't | can raise the fear of what Google *might* do with the data |
+| **Best framing** | **competition only**: "we are not direct rivals; privacy is a separate matter" | **both**: "combining the data **is** the competition problem" |
+| **Best arena** | the **FTC** — its merger test is narrow and economic | the **media, Congress, the EU** — where privacy resonates |
+| **Main argument** | the deal brings efficiencies; no overlap; privacy is policed elsewhere | the deal removes a future rival and gives Google unmatched data (Microsoft's "economic fuel of the Internet") |
+| **Strongest reply** | "Microsoft is a rival using regulators as a [weapon](#nm-weapon)" | "Google made **no binding promise** not to combine data" (Harbour's point) |
+
+<a id="nm-majority-dissent"></a>
+#### Majority vs dissent at the FTC
+
+***Core:*** **4 commissioners** said "merger review is about competition, and privacy isn't competition." **1 commissioner, Pamela Jones Harbour,** disagreed. *(deck)*
+
+| **Majority (4 commissioners)** | **Pamela Jones Harbour (1 commissioner)** |
+|---|---|
+| Merger review is about **competition** | **Why pay $3.1bn, if not to combine the two firms' data?** |
+| **Privacy is not a competition issue** | Google was **building its own ad server**: the deal **removes a future rival** |
+| Google and DoubleClick are **not direct rivals** | **Privacy is part of what consumers value**; Google made **no binding promise** not to combine data |
+| | **Self-regulation is not enough**; **Congress may need to act** |
+
+*[Harbour, Dissenting Statement, FTC, Dec 2007 — developed in full [below](#nm-harbour).]*
+
+- **Read through the lecture's tools:** the majority **framed** the case as a market question in a narrow arena. Harbour tried to bring the **nonmarket** issue (privacy) **inside** the competition arena. Framing decided which arguments even counted.
+- **The diffuse side:** consumers whose data is collected have **no business relationship** with Google or DoubleClick, so nobody in the merger review spoke for them. Harbour played the **policy entrepreneur** role from [entrepreneurial politics](#nm-wilson-lowi) — and lost 4–1.
+
+<a id="nm-information"></a>
+## Nonmarket information: DoubleClick, 20 years later
+
+***Core:*** **the merger was approved — but the story did not end there.** What we know now is not what regulators knew in 2007 (the **fourth I**). *(deck)*
+
+| Year | What happened *(deck)* |
+|---|---|
+| **2008** | DoubleClick becomes a **cornerstone of Google's online advertising business** |
+| **2025** | A **US court finds Google illegally monopolized key ad-tech markets**; the **EU fines Google €2.95bn for favoring its own services** |
+| **2026** | A US judge **rejects breaking up** Google's ad-tech business, but **orders it to work with rivals, share data, and accept six years of monitoring** |
+
+- **The deck's question:** *knowing what we know now, was Harbour right?*
+- **How to answer:** on **competition**, later events back her forecast. Her concern was that the deal would **"tip"** ad markets to Google ([network effects](#nm-harbour-network)), and courts later found Google **monopolized ad tech.** On **remedies**, note the irony: in 2026 the court imposed **data-sharing and monitoring** — close to the **binding conditions** Harbour wanted in 2007 ([her proposal](#nm-harbour-data)). The counter-argument: in 2007 nobody could **know** this. Merger review must predict, and the majority's prediction was reasonable on the information then available.
+- **The lesson about information:** merger review is a **bet on the future** (Harbour: Section 7 is "inherently forward-looking"). This is why Information is one of the four I's — the same facts look different in 2007 and 2026.
+- **Link:** the EU fine and self-preferencing logic echo [Google Shopping](#eu4-google); the EU's answer to slow case-by-case enforcement is the [DMA](#eu4-dma).
+
+---
+
+<a id="nm-harbour"></a>
+## ★ Optional reading: Harbour's dissent in *Google/DoubleClick* (FTC, Dec 2007)
+
+**Source:** Commissioner **Pamela Jones Harbour**, *Dissenting Statement, In the matter of Google/DoubleClick*, F.T.C. File No. 071-0170 (Dec. 20, 2007), 13 pp. **Four parts:** I. horizontal overlaps · II. a broader approach (network effects, data mergers) · III. privacy · IV. conclusion.
+
+**Résumé.** The FTC closed its investigation and let Google buy DoubleClick **without conditions.** Harbour dissents. She argues the deal harms **competition** in three specific places and, more deeply, will **"tip"** the whole online-ad market to Google through **network effects** fed by **combined data.** She argues that **privacy** is the "other side of the coin" of the same data merger, and that the FTC should not accept Google's **non-binding promises.** It should have demanded **binding commitments** (e.g. a data firewall) or kept investigating.
+
+**Her opening move.** She praises the majority's detailed statement — it explains online advertising well. But merger law (**Section 7**) is **"inherently forward-looking."** *(Standard definition: **Section 7 of the Clayton Act** bans mergers whose effect "may be substantially to lessen competition" — so it asks about the future, not just today.)* She dissents because she **makes different predictions** about where the market is heading. Without conditions, **"neither the competition nor the privacy interests of consumers will have been adequately addressed."**
+
+<a id="nm-harbour-overlaps"></a>
+#### Part I — Three horizontal overlaps (even on the majority's own market definitions)
+
+***Core:*** even using the majority's own way of defining markets, Google and DoubleClick **already compete, or soon would**, in **three** places. *(In plain terms: **horizontal overlap** = the two firms sell the same kind of thing, so the merger removes a competitor.)*
+
+| Overlap | What Harbour argues |
+|---|---|
+| **A. Potential competitors in third-party ad-serving tools** | Before the deal, Google was **developing and beta-testing its own ad-serving products** (*Google for Publishers*, *Google for Advertisers*) to compete with DoubleClick's **DART** tools. **Development stopped once the deal was announced.** With a **~$207bn** market value, top engineers and wide connections, Google could surely have launched a competitive product → customers would have gained **price and innovation competition.** Building it in-house would also have produced its own synergies, so the merger's claimed **synergies aren't merger-specific.** |
+| **B. DoubleClick's entry into intermediation** | Google's **AdSense for Content** places ads in **"remnant" space** (ad slots no advertiser bought directly). DoubleClick had just launched the **DoubleClick Advertising Exchange**, placing display ads in the same remnant space → **current** head-to-head competition that the merger **eliminates.** The majority called the market fragmented and DoubleClick not special; Harbour cites DoubleClick's own marketing (integration with its dominant DART tools) and finds its position **"highly credible."** |
+| **C. Google's entry into site-specific ads** | Google's **placement targeting** lets advertisers pick specific websites (even one section of a site) for text or image ads, priced per click or per thousand views (**CPM**). An image ad bought this way **competes directly** with a display ad managed through DoubleClick. |
+
+- **The worked logic of A (potential competition):** the deal **removes a future rival** — the deck's line "Google was building its own ad server." The test is not "are they rivals today?" but "**would they have been, but for the merger?**" The majority's "not direct rivals" misses this.
+
+<a id="nm-harbour-network"></a>
+#### Part II.A — Network effects will "tip" the market
+
+***Core:*** worse than the overlaps, the merger will shape the **whole** online-ad market, because both firms' businesses run on **network effects** — and the merger adds **data** that makes them stronger.
+
+> **Network effect** (Harbour's definition): a good or service **increases in value as more people use it.** Feedback → popularity → more feedback, in a **self-reinforcing loop.** *(Her example: one fax machine is worthless; millions are very useful. Others: stock exchanges, Windows, eBay.)*
+
+- **"Tip":** the combined firm is likely to tip **both search and display** advertising in Google's favour, making it hard for anyone to challenge it.
+- **Search vs display are related**, though the majority calls them **complements** (used for different purposes, so one doesn't limit the other's price). Harbour: they are the **two main routes** for online ads, they **compete for ad budgets**, and **both** have network effects. In the **"Web 2.0"** era, "network effects from user contributions are the key to market dominance" — and in advertising, the "user contributions" are **data from searching and browsing.**
+- **The search loop:** more searches → more data → better algorithms and ad matching → better search → still more searches. Google had **~58.5–60% of US searches** (6.1bn a month in Oct 2007, more than double Yahoo's 22.9%), took **76% of search ad revenue** of the top three engines, and **~90%** of search advertisers used it. *(Example: Google's spelling suggestions come from analysing millions of misspelled searches.)*
+- **The display loop:** DoubleClick holds its own store of data on how people browse (via **cookies** tracking users across sites), which predicts where ads work best.
+- **The "Database of Intentions"** (John Battelle): the sum of every search ever made — "a massive database of desires, needs, wants, and likes" that can be "tracked, and exploited." The merged firm would be able to **dominate** it.
+- **A "case of first impression"** *(in plain terms: a new kind of case with no precedent)*: the deal merges not just products but **"vast troves of data about consumer behavior"** — where competition and consumer protection meet.
+
+Three consequences she predicts:
+
+| Consequence | In plain terms |
+|---|---|
+| **1. Search and display converge** | Google's search data + DoubleClick's browsing data = far richer targeting. *Her example:* type **"apple"** and Google will "know" if you mean fruit or computers from the sites you visited (*Cooking Light* vs *MacWorld*). *How (fn 22):* both firms' cookies sit on your computer under the **same IP address**, so the merged firm could **link the two cookies** and cross-index you — without any customer's private data. Once linked, a later IP change doesn't matter. |
+| **2. Premium and remnant space converge** | Today, ads sold directly by publishers in **premium** space get the highest prices; **remnant** space is cheap. With enough data, a **"super-intermediator"** could target remnant ads as well as (or better than) direct sales → the merged firm's algorithms become the place to buy *all* ad space. |
+| **3. Unanswered questions** | Will the merged firm face **meaningful competition**? Can **any other firm** build a dataset this big? Can anyone **overcome the network effects**? If advertisers *must* go through Google/DoubleClick for the best data, will rivals have **any ability or incentive** to compete? These are hard to answer even with full information — and harder because the parties made **"no binding commitments"** about merging their datasets. |
+
+- She grants that behavioural targeting may bring **short-run efficiencies** for advertisers and publishers — but the long-run competition questions need more inquiry.
+
+<a id="nm-harbour-data"></a>
+#### Part II.B — A future approach to "data mergers"
+
+***Core:*** data should be **central to antitrust review**, not left to the consumer-protection side.
+
+- **Her worry:** the data questions were pushed to the FTC's **consumer-protection** side, and the antitrust review **relied on the parties' own statements** about what they'd do with the data.
+- **The key line (the deck quotes it):** *"why would Google pay billions of dollars for DoubleClick, in an effort to keep DoubleClick out of the hands of competitors, if Google does not intend to combine the two firms' valuable datasets?"*
+- **For future cases:** include **data combinations** squarely in **Second Requests** *(standard definition: a **Second Request** is the FTC's in-depth demand for documents and data in a merger review — roughly the US version of the EU's Phase 2)*. One could even define a **market for data** used in behavioural targeting.
+- **What the FTC could have done instead of closing the case:**
+
+| Option | How |
+|---|---|
+| **Keep investigating** | use **compulsory process** (legally forcing documents/testimony) to study the parties' post-merger data plans — there was time, since the deal was **on hold** during the EU review |
+| **Binding commitments** | make the parties' promises legally binding in a **consent agreement** — e.g. a **firewall** between Google and DoubleClick data for some time, designed to prevent gamesmanship and allow **audits** (fn 23) |
+
+- **Link to [Lecture 4.4](#bg-why):** this is a **commitment problem.** A promise not to merge data is cheap to make before approval and tempting to break afterwards, when incentives change. The fix is the same: **tie hands** with a binding, enforceable agreement.
+
+<a id="nm-harbour-privacy"></a>
+#### Part III — Privacy: "the other side of the coin"
+
+***Core:*** privacy is the **same data merger** seen from the consumer's side. Harbour will not accept **non-binding assurances.**
+
+- **Non-binding promises:** Google and DoubleClick officials promised in public and private not to misuse data. Harbour is "uncomfortable accepting … nonbinding representations at face value." *"We really do not know what Google/DoubleClick can or will do with its trove of information."* The result is a firm with **vast knowledge of consumer preferences** and **"very little accountability."**
+- **Why normal antitrust misses it:** Google's and DoubleClick's **customers** are **publishers and advertisers**, who want **more** data (better targeting). The **consumers whose data is collected** have **no business relationship** with either firm → under the majority's approach there is **"no adequate proxy for the consumers whose privacy is at stake."** *(Lecture tie: the textbook diffuse interest with nobody to [organize](#nm-paradox) it.)*
+- **Making privacy count in antitrust (fn 25):** one theory — if network effects leave **fewer search engines**, firms have less reason to **compete on privacy** (a non-price dimension of quality). So less competition → less privacy.
+- **Beyond "personal data" (fn 24):** privacy is more than names and addresses. *Her example:* through **Google Maps**, Google might deduce your **home address** (saved places, frequent directions), then "reverse search" public directories for your name, phone number and property value — and tie it all to cookies.
+- **But a broader approach is better:** she **agrees** with the majority that one merger is the wrong place to fix privacy, since the issue affects many firms. She backs the FTC staff's proposed **behavioural-advertising principles** and Commissioner **Leibowitz's** concurring statement.
+
+Three further points:
+
+| Point | What she says |
+|---|---|
+| **A. Privacy matters to consumers** | some people share everything, and people do get free services for their data — but rules should protect the **majority who care** and want transparency. Privacy is not "passively slipping away"; it is **actively reduced by the choices we make as a society** — "constructing the information economy through the law" (Solove). |
+| **B. Privacy is about more than behavioural advertising** | principles should fit **privacy regimes in other countries** (to build international trust). Debate **self-regulation vs legislation**: **Congress** must decide whether a market solution works, given the **disconnect** between advertisers' incentive to *exploit* data and some consumers' wish to *protect* it — and whether **comprehensive privacy legislation** is needed. |
+| **C. Privacy enforcement** | meanwhile the FTC relies on **Section 5** *(standard definition: Section 5 of the FTC Act bans "unfair or deceptive acts or practices")*: firms that break their privacy promises can be charged with **deception** (e.g. **ChoicePoint**, which paid $10m in penalties + $5m redress in 2006). She urges the merged firm to state **clearly** what it will collect, how it will use it, and what **choices** consumers have. |
+
+- **Lecture tie — self-regulation:** the deck's line *"self-regulation is not enough; Congress may need to act"* comes from point B. Compare [why firms self-regulate](#nm-selfreg): voluntary codes can be a way to **avoid** stricter law, which is exactly what Harbour is wary of. Note the **US contrast** from the [search-logs case](#nm-searchlogs): the US had **no general federal privacy law**, the EU did.
+
+<a id="nm-harbour-conclusion"></a>
+#### Part IV — Conclusion
+
+***Core:*** the merger could **"profoundly alter the 21st century Internet-based economy — in ways we can imagine, and in ways we cannot."**
+
+- It may create **some efficiencies** for advertisers and publishers, but it has **greater potential to harm competition**, and it **threatens privacy.**
+- By closing the case with **no conditions or safeguards**, the FTC asks **consumers to bear too much of the risk** of both harms.
+- The FTC is **"the only federal agency with both consumer protection and competition jurisdiction."** Its two missions share one goal: consumers get truthful information and choose in a competitive market where their personal data is safeguarded. This case — where both issues meet — **"should have been a call to action."**
+
+**Why this reading is here (the bridge to the lecture):**
+- It is an **institution** (the FTC) deciding a **nonmarket issue** — and the dissent shows how much depends on **framing** (competition only, or competition + privacy).
+- It shows the **information** problem: regulators relied on the firm's own account of its plans ([Google knows, regulators don't](#nm-searchlogs)).
+- It shows **who is missing from the room**: the diffuse consumer interest ([Wilson–Lowi](#nm-wilson-lowi)).
+- And 20 years on, it is the test case for *"was the dissenter right?"* ([debrief](#nm-information)).
+
+---
+
+<a id="nm-lessons"></a>
+## Wrap-up: key lessons and the next lecture
+
+***Core:*** the deck's five take-aways. *(deck)*
+
+1. Firms operate in a **market and a nonmarket environment**; performance depends on **both** → [two environments](#nm-two).
+2. Analyse nonmarket issues with the **four I's**: issues, interests, institutions, information → [the four I's](#nm-four-is).
+3. **Act early** in the issue life cycle, when latitude is greatest → [life cycle](#nm-lifecycle), [timing](#nm-when).
+4. Regulation **corrects market failures** and **reflects organized interests**: firms are **players, not just targets** → [two views](#nm-why-regulate), [Wilson–Lowi](#nm-wilson-lowi).
+5. Effective firms **integrate** market and nonmarket strategy, and **pick the arena where their argument is strongest** → [integrated strategy](#nm-integrated), [DoubleClick](#nm-doubleclick).
+
+**Next lecture** *(deck)*: **Lobbying, Interest Groups, and Political Influence.** *Today: firms are players in the nonmarket environment.* Next: why are some interests better organized than others? How does lobbying work — **money, information, or access**? Why is there **so little money** in US politics?
+
+---
+
+<a id="nm-cases"></a>
+## Cases & examples
+
+**Why these cases are here.** The lecture argues that **firms are players in a nonmarket environment** of institutions, interests and opinion. Each case shows one tool at work. **Read each case for:** (a) **which I** it shows (issue, interest, institution, information), (b) **where on the life cycle** it sits, and (c) **who is concentrated, who is diffuse.**
+
+<a id="nm-case-google2007"></a>
+- **Google, 2007 — a very good year?** Google led search, grew ad revenue fast and launched Maps, YouTube and Android. In the same year it faced the FTC, EU and Senate over DoubleClick, lawsuits over Google Books and Google News, EU questions on search-log storage, Congressional hearings on censorship in China, shareholder resolutions, and its own lobbying of the FCC on a spectrum auction. → **Illustrates:** the [two environments](#nm-two); the nonmarket side can matter as much as the market side.
+
+<a id="nm-case-searchlogs"></a>
+- **Google's search logs in the EU (2007).** EU law said personal data may be kept only "as long as necessary"; Privacy International (96% of its 2006 complaints were about Google) and national data-protection officers pressed Google to justify keeping logs. It was unclear whether the 24-month ISP cap even applied to search engines, but with the DoubleClick deal pending in Brussels, Google cut retention to **18 months.** → **Illustrates:** the [four I's](#nm-searchlogs) in action; information asymmetry; a small concession to protect the bigger market goal ([integrated strategy](#nm-integrated)).
+
+<a id="nm-case-doubleclick"></a>
+- **Google/DoubleClick (2007–2026).** Google paid **$3.1bn** for the leading ad-serving firm. Microsoft, AT&T and privacy NGOs opposed it; the **FTC approved 4–1** (Dec 2007) and the **EU in March 2008.** Commissioner **Harbour** dissented: the deal removed a future rival and merged two huge datasets, and privacy *is* part of competition. By **2025** a US court found Google had illegally monopolized ad tech and the EU fined it **€2.95bn**; in **2026** a judge refused a break-up but ordered data-sharing, cooperation with rivals and six years of monitoring. → **Illustrates:** framing and arena choice; [regulation as a weapon](#nm-weapon) (Microsoft); the diffuse consumer interest; and [information over time](#nm-information). Full development: [the case](#nm-doubleclick) · [Harbour's dissent](#nm-harbour).
+
+<a id="nm-case-euai"></a>
+- **EU AI rules (2022–2027).** ChatGPT (Nov 2022) made AI a public issue; Altman asked the US Senate to regulate AI; the EU added general-purpose AI rules to its **AI Act** (2024) while OpenAI lobbied to stay out of "high-risk." A voluntary **Code of Practice** (2025) was signed by Google and OpenAI but refused by Meta; after Airbus, ASML, Mistral and others asked to "stop the clock," the EU **delayed high-risk rules to Dec 2027.** → **Illustrates:** the [issue life cycle](#nm-euai) can loop back; firms act at every stage.
+
+<a id="nm-case-openai"></a>
+- **OpenAI asks to be regulated (2023–2026).** With no US AI law, OpenAI's CEO asked the Senate (2023) for an agency to **license** powerful AI models and signed voluntary safety commitments; by 2026 it helped big states pass AI laws and asked Congress to build on them. → **Illustrates:** [acting early](#nm-openai); [self-regulation sets the status quo](#nm-selfreg); rules as a **barrier to entry** (Stigler) — [public vs self-interest](#nm-openai-why).
+
+<a id="nm-case-sugar"></a>
+- **The US sugar program (since 1981).** The USDA limits sugar imports and farm sales, so Americans pay about **twice the world price** (51.5 vs 24.9 cents/lb in 2024). About **4,000 farms gain ~$250,000 each**, while **340 million Americans lose ~$9 each**; consumers lose $2.5–3.5bn a year, more than producers gain. Sugar is 0.2% of US farms but 40% of crop-industry lobbying, and reform (e.g. the 2018 Farm Bill) keeps failing. → **Illustrates:** [concentrated vs diffuse](#nm-paradox) interests; **client politics** in the [Wilson–Lowi matrix](#nm-wilson-lowi); the [interest-group view](#nm-why-regulate) of regulation.
+
+<a id="nm-case-spotify"></a>
+- **Spotify vs Apple: the App Store.** Spotify (a concentrated beneficiary) wants Apple's App Store rules and fees changed; Apple (a concentrated cost-bearer) resists. *(Background, not in the deck: Spotify complained to the European Commission in 2019, and in 2024 the Commission fined Apple about €1.8bn over music-streaming app rules.)* → **Illustrates:** **interest-group politics** — a long fight settled by regulators and courts ([Wilson–Lowi](#nm-wilson-lowi)).
+
+<a id="nm-case-bigtech"></a>
+- **Rules on Apple, Google, Meta.** Rules that would cost a few giant platforms a lot while giving millions of users a small gain each. → **Illustrates:** **entrepreneurial politics** — the losers usually block it, unless a policy entrepreneur speaks for the diffuse side (cf. the EU's [DMA](#eu4-dma)).
+
+<a id="nm-case-gdpr"></a>
+- **GDPR.** The EU's data-protection law spreads its costs over **almost every firm** and its benefits over all citizens. Neither side has one concentrated group with a huge stake. → **Illustrates:** **majoritarian politics** — public opinion and parties decide ([Wilson–Lowi](#nm-wilson-lowi)).
+
+<a id="nm-case-mswar"></a>
+- **Microsoft vs Google — and back (2007, 2024).** In 2007 Microsoft and AT&T challenged the DoubleClick deal ("Google will control the economic fuel of the Internet"). In 2024 Google filed an EU antitrust complaint against Microsoft's cloud licensing. → **Illustrates:** [existing regulation as a competitive weapon](#nm-weapon) — the third I, institutions, used by rivals.
+
+<a id="nm-case-denmark"></a>
+- **Denmark on deepfakes and social media.** Denmark proposed (2025) giving people **copyright over their own face and voice** against deepfakes — a bill entered the Folketing in Oct 2026, to apply from Jan 2027 — and plans to **ban social media for under-15s** over mental-health concerns. → **Illustrates:** two [sources of issues](#nm-sources) (new technology; new understanding of harm) and the **legislation** stage of the [life cycle](#nm-placing).
+
+<a id="nm-case-aicopyright"></a>
+- **AI training on books and news (US).** Authors and publishers sued AI firms for training on their work without permission. **Anthropic settled with authors for $1.5bn**; ***New York Times v. OpenAI*** awaits a ruling. → **Illustrates:** an issue that **skipped legislation** and went straight to **enforcement in the courts** ([placing issues](#nm-placing)).
+
+<a id="nm-case-epic"></a>
+- **Epic Games vs Apple and Google.** The maker of *Fortnite* sued both over app-store fees. → **Illustrates:** a nonmarket issue created by **a group organizing to advance its interests** ([sources](#nm-sources)); courts as an arena.
+
+| Case | Main concept | Life-cycle stage / W–L cell |
+|---|---|---|
+| [Google 2007](#nm-case-google2007) | two environments | — |
+| [Search logs](#nm-case-searchlogs) | four I's · information · integrated strategy | administration/enforcement |
+| [DoubleClick](#nm-case-doubleclick) | framing · arena · Harbour's dissent · information over time | enforcement (merger review) |
+| [EU AI rules](#nm-case-euai) | issue life cycle loops back | legislation ↔ administration |
+| [OpenAI](#nm-case-openai) | acting early · self-regulation · Stigler | identification |
+| [Sugar program](#nm-case-sugar) | concentrated vs diffuse · Olson | client politics |
+| [Spotify vs Apple](#nm-case-spotify) | both sides organized | interest-group politics |
+| [Apple, Google, Meta](#nm-case-bigtech) | losers organized, winners diffuse | entrepreneurial politics |
+| [GDPR](#nm-case-gdpr) | both sides diffuse | majoritarian politics |
+| [Microsoft vs Google](#nm-case-mswar) | regulation as a weapon | institutions (third I) |
+| [Denmark](#nm-case-denmark) | sources of issues | legislation |
+| [AI copyright](#nm-case-aicopyright) | courts decide | enforcement (legislation skipped) |
+| [Epic Games](#nm-case-epic) | groups organize | sources of issues |
+
+---
+
+<a id="nm-terms"></a>
+## Key terms
+
+| Term | Meaning |
+|---|---|
+| Market environment | interactions mediated by markets or private agreements: voluntary, with prices (customers, suppliers, competitors) |
+| Nonmarket environment | the social, political and legal arrangements that structure interactions outside of, but with, markets — often not voluntary |
+| Nonmarket arena | a place where an issue is decided (regulator, legislature, court, media) — each with its own rules |
+| Four I's | Baron's checklist: issues · interests · institutions · information |
+| Issue life cycle | identification → interest-group formation → legislation → administration → enforcement; latitude falls, cost rises |
+| Latitude | the firm's room to shape an outcome (largest early in the cycle) |
+| Framing | defining what an issue is "about" (e.g. competition vs privacy) — easiest early |
+| Interest group | interests with the same goal that organize to act together |
+| Public-interest view | regulation corrects market failures (why rules *should* exist) |
+| Interest-group view | regulation is supplied to organized interests (which rules *will* exist) — Stigler |
+| Regulatory capture | a regulator ends up serving the industry it oversees *(standard definition)* |
+| Market failure | market power · externalities · asymmetric information · scarce public resources |
+| Paradox of collective action | the groups that would be most powerful (large) are the least likely to act (Olson) |
+| Concentrated interest | few members, each with a big stake |
+| Diffuse interest | many members, each with a small stake |
+| Wilson–Lowi matrix | costs × benefits, concentrated × diffuse → interest-group · entrepreneurial · client · majoritarian politics |
+| Client politics | concentrated benefits, diffuse costs → winners get the policy for decades |
+| Entrepreneurial politics | concentrated costs, diffuse benefits → losers usually block it |
+| Self-regulation | a voluntary industry code; can set a new status quo and pre-empt stricter law |
+| Barrier to entry | a cost that keeps new rivals out (e.g. rules cheap for a giant, costly for a start-up) |
+| Market strategy | a plan of actions to create market value |
+| Nonmarket strategy | a plan of actions in the nonmarket environment to improve overall performance |
+| Integrated strategy | market and nonmarket plans designed together so each supports the other |
+| Potential competition | a firm that would have entered a market but for the merger (Harbour on Google's ad server) |
+| Network effect | a product gains value as more people use it; can "tip" a market to one firm |
+| Data merger | a merger whose main asset is combining two firms' datasets (Harbour) |
+| Binding commitment | an enforceable promise (e.g. in a consent agreement), unlike a non-binding representation |
+
+---
+
+<a id="nm-exam"></a>
+## Exam pointers
+
+- **Define the [market vs nonmarket environment](#nm-two)** and name the [arenas](#nm-arenas) — with Google 2007 examples.
+- **Apply the [four I's](#nm-four-is)** to a case — model answer: [Google's search logs](#nm-searchlogs).
+- **Place an issue on the [life cycle](#nm-lifecycle)** and explain why latitude falls and cost rises; use [the AI examples](#nm-placing) and the [EU AI Act loop](#nm-euai).
+- **Contrast the [public-interest and interest-group views](#nm-why-regulate)** of regulation (Stigler, capture) — and say what each is good for.
+- **Explain why the sugar program survives** using [stake vs cost](#nm-stake) and the [paradox of collective action](#nm-paradox).
+- **Use the [Wilson–Lowi matrix](#nm-wilson-lowi)** to predict who wins — and solve the [four act-or-not games](#nm-act-game).
+- **Discuss [early vs late action](#nm-when)** and show with the spatial model [why a firm self-regulates](#nm-selfreg); weigh [public vs self-interest](#nm-openai-why) (OpenAI).
+- **Show how firms use [regulation as a competitive weapon](#nm-weapon).**
+- **Define [integrated strategy](#nm-integrated)** and run the [five-step framework](#nm-framework) — e.g. the [Google/Microsoft role-play](#nm-yourturn).
+- **Explain the [FTC majority vs Harbour](#nm-majority-dissent)** — is privacy a competition issue? Use [her three overlaps](#nm-harbour-overlaps), [network effects](#nm-harbour-network), [data mergers & binding commitments](#nm-harbour-data) and [privacy](#nm-harbour-privacy).
+- **"Was Harbour right?"** — argue both sides using [the 20-year debrief](#nm-information).
+
+---
+
+<a id="ff-business1"></a>
+## ★ Fun facts & memorable details (Business 5.1: Nonmarket strategy)
+
+> The sticky bits from the first business-and-politics lecture.
+
+- **A billion-dollar loss nobody fights.** In the deck's hypothetical, 5 producers gain $1m and 350 million consumers lose $1.05bn — yet the consumers stay home, because $3 each isn't worth an evening. *(deck)*
+- **Twice the world price.** Americans paid 51.5 cents per pound of sugar in 2024 vs 24.9 on the world market — protected by a program from 1981 that serves ~4,000 farms. *(deck)*
+- **0.2% of farms, 40% of the lobbying.** US sugar farms are a tiny share of farms but make up 40% of crop-industry lobbying. *(deck)*
+- **96%.** Of Privacy International's 2006 complaints, 96% were about one company: Google. *(deck)*
+- **A cat in a window.** One of Google's 2007 "media" problems was a Street View photo showing a cat in someone's window — privacy as a viral story. *(deck)*
+- **Outcome 2, not 4.** By writing 2 voluntary rules first, the AI industry makes the President veto anything more — self-regulation as a status-quo move. *(deck)*
+- **"Google will control the economic fuel of the Internet."** Microsoft in 2007, against DoubleClick. In 2024 Google filed an EU complaint against Microsoft — same weapon, roles reversed. *(deck)*
+- **"Why would Google pay billions … if Google does not intend to combine the two firms' valuable datasets?"** Harbour's one-line case against the merger. *(Harbour)*
+- **The "Database of Intentions."** Every search ever typed — "a massive database of desires, needs, wants, and likes." Harbour feared one firm would dominate it. *(Harbour, quoting John Battelle)*
+- **"apple" — fruit or computer?** Combine search and browsing data, and Google knows which one you mean before you click. *(Harbour)*
+- **The lone dissenter, 18 years early.** The FTC approved DoubleClick 4–1 in 2007; in 2025 a US court found Google had illegally monopolized ad tech, and in 2026 a judge ordered data-sharing and six years of monitoring. *(deck)*
+- **$1.5bn.** What Anthropic paid to settle with authors over training AI on their books — an issue decided in court, not parliament. *(deck)*
+
+---
+
+<a id="lecture-business-2"></a>
+# Business 5.2: Lobbying, Interest Groups, and Political Influence (AD)
+
+**Required reading:** **David P. Baron**, *Business and Its Environment*, **ch. 6** ("Nonmarket Analysis for Business") · **Ansolabehere, de Figueiredo & Snyder (2003)**, "Why is there so little money in US politics?", *Journal of Economic Perspectives* 17(1): 105–30 · *Optional:* *The Washington Post*, "Everything You Need to Know About the Volcker Rule." *(Lecturer: Anna Denisenko — deck "Lobbying, Interest Groups, and Political Influence", Part V: Business and Politics, Lecture 2. The Ansolabehere et al. article and the Washington Post piece were not added to the files; both are covered through what the deck says about them. The Baron scan covers pp. 132–135 and 137–138; p. 136 is missing.)*
+
+**Theme of the lecture.** [Lecture 5.1](#lecture-business-1) showed that firms are **players** in politics, not just targets. This lecture asks **how** they play, and **when they win.** The whole lecture runs on one case: the **Volcker Rule** (2010–2020), a ban on banks betting their own money. Six big banks with billions at stake fought millions of angry voters. The banks **lost the vote in Congress** but still **shaped the detailed rule** written by the agencies. To explain this we use four tools: **collective action** (who gets organized: [Olson](#ca-olson)), **information** (why anyone believes a lobbyist), **money** (why there is so *little* of it in politics: Ansolabehere et al.), and **institutions** (Congress vs regulators: "Round 1" vs "Round 2"). Baron's ch. 6 gives the framework underneath: **structured pluralism**, the **demand and supply of nonmarket action**, and the **Wilson–Lowi matrix**.
+
+<div class="heart">★ <strong>The heart of the lecture: influence depends on organization, information, access and the arena, much more than on money.</strong>
+<br>• <strong>Who gets organized (Olson):</strong> small groups with big stakes organize; big groups with small stakes free ride. Business has a <strong>head start</strong> (already organized, can lobby alone, always there). The diffuse side can still win, but only if <strong>someone pays its organizing cost</strong> (public attention, political champions, a coalition).
+<br>• <strong>What lobbyists sell is mostly information and access.</strong> Talk is cheap, so officials believe <strong>hard information</strong> (data they can check). Industry owns most of that data, which is why regulators meet industry. The risk is <strong>selective disclosure</strong>.
+<br>• <strong>Money buys few votes.</strong> Donors give to people who <em>already agree</em> with them (correlation ≠ causation). Political giving is tiny next to the stakes (<strong>Tullock's puzzle</strong>; Ansolabehere et al.: there is "so little money" in US politics). Money matters mostly for <strong>access</strong>, for <strong>blocking change</strong>, and <strong>when few are watching</strong>.
+<br>• <strong>The arena decides which asset counts.</strong> Round 1 (Congress) is loud and public, so votes and coalitions count. Round 2 (agencies) is quiet and technical, so data and meetings count. <strong>Diffuse interests won the principle; organized interests shaped the details.</strong> Capture need not be corrupt: it can come from who supplies the information and who shows up.</div>
+
+**Red thread:** *(1) Who is organized on each side of the issue, and who paid the cost of organizing? (2) What does each side offer the official: information, access, money, voters or allies? (3) In which arena is the fight, and whose asset counts there?*
+
+**Key concepts to apply:** *lobbying · the five things lobbyists offer (information · access · money · voters · allies)* · *structured pluralism · interests (actors and stakes) · distributive vs moral stakes* · *demand for nonmarket action (aggregate benefits · per capita benefits · substitutes) · supply/cost (organizing · direct costs · effectiveness)* · *[Olson](#ca-olson) · [free riding](#ca-freerider) · [selective incentives](#ca-tools) · privileged group · by-product · political entrepreneur · rent chain · associations* · *the **Wilson–Lowi matrix**: interest-group · client · entrepreneurial · majoritarian politics* · *cheap talk · soft vs hard information · selective disclosure · unravelling ("silence is informative")* · *PAC types · super PAC · contribution limits · dark money · **Tullock's puzzle** · correlation ≠ causation · giving as consumption* · *Round 1 vs Round 2 · regulatory capture without corruption · revolving door · legislative subsidy* · *pluralism vs corporatism · Ghent system.*
+
+**Roadmap (the deck's outline):** §1 [Who gets organized?](#lb-olson) · §2 [What do lobbyists sell?](#lb-info) · §3 [Does money buy votes?](#lb-tullock) · §4 [Round 2: regulators](#lb-round2) · §5 [Case: the Volcker Rule](#lb-volcker-ban) · Appendix: [Denmark](#lb-denmark), [removing a selective incentive](#lb-ghent), [whom lobbyists meet](#lb-meet), [the revolving door](#lb-revolving).
+
+---
+
+<a id="lb-puzzle"></a>
+## The opening puzzle: Main Street vs Wall Street (the Volcker Rule)
+
+***Core:*** the same interest group (big banks) **lost the vote in Congress** but still **shaped the rule** that came out of the agencies. The lecture explains how. *(from the lecture — AD)*
+
+**The set-up (2008–2010).**
+- **2008–09:** the US government **bails out** failing banks. The insurer **AIG gets $170bn**, then pays **$165m in staff bonuses.**
+- Voters of **both parties** are furious.
+- **2010:** the **Volcker Rule** proposes to ban banks from **betting their own money on markets.**
+- **At stake:** over **$5.9bn a year** for the **six largest banks**, which together made **$51bn in profit** in 2009.
+- The class question: *six banks with billions at stake vs millions of angry voters. Who wins?*
+
+**Round 1: Congress, 2010.**
+- Bank representatives held **221 recorded meetings** with members of Congress on this one rule.
+- President **Obama** warned of "**an army [...] from Wall Street.**"
+- **July 2010:** the ban becomes law, as part of the **Dodd-Frank Act**, **over the banks' objections.**
+- One sponsor, **Barney Frank:** "**public opinion will defeat big money.**"
+- *Voters 1, banks 0. Case closed?*
+
+**Round 2: the fine print, 2011–2020.**
+- The law said: **no betting**, but **hedging** and **market making** are **allowed.** Congress left the line between them **to the regulators.**
+- Before the draft rule, about **400 of 450 meetings** with regulators were with the **financial industry.**
+- The final rule (**Dec 2013**) runs to **over 900 pages**, with **many exemptions.** It was **loosened again in 2019–20.**
+- *So who won?*
+
+![Timeline of the Volcker Rule from 2008 to 2020: 2008 bailouts, Jan 2010 Obama backs the rule, July 2010 ban is law (the blue Round 1: Congress phase, loud, public, political); then 2011 draft rule, 2012 London Whale loss, Dec 2013 final rule, 2019–20 rule loosened (the pink Round 2: the agencies phase, quiet, technical, data-driven).](figures/l-lobby-puzzle-timeline.png)
+
+**How to read it.** Time runs left to right. The **blue band** is **Round 1** (Congress, 2008 to July 2010): a loud, public, political fight. The **pink band** is **Round 2** (the agencies, 2011–2020): a quiet, technical, data-driven fight. The dots are events. *The puzzle in one picture:* the banks lose at the end of the blue band, yet the pink band is much longer, and that is where the details were decided. **"How can the same interest group lose the vote and still shape the rule?"**
+
+<a id="lb-what"></a>
+## ★ What is lobbying? The five things lobbyists offer
+
+***Core:*** lobbying is **any attempt by an organized interest to influence what officials decide**: what a **law** says, how a **rule** is written, how it is **enforced.** *(from the lecture — AD)*
+
+> **Lobbying:** any attempt by an organized interest to influence what officials decide. *In plain terms:* not only bribes or famous lobbyists, but any organized effort to change a decision (a meeting, a report, a letter campaign, a donation).
+
+Note the three targets: the **law** (Congress), the **rule** (agencies) and **enforcement.** This matters for the puzzle: you can lose the law and still win the rule.
+
+**What lobbyists can offer an official:**
+
+| Offer | What it is | Volcker example | Covered in |
+|---|---|---|---|
+| **Information** | **technical** facts (what will the rule do?) and **political** facts (what do voters want?) | banks' data on which trades are hedges | [§2](#lb-info) |
+| **Access** | relationships that get you **into the room** | 221 bank meetings with members of Congress | [§2](#lb-meet), [§4](#lb-revolving) |
+| **Money** | campaign contributions that help **keep doors open** | PACs giving to committee members | [§3](#lb-tullock) |
+| **Voters** | getting constituents to call, write and vote (**grassroots**) | AFR's mass letter-writing campaign | [§1](#lb-many) |
+| **Allies** | **coalitions** that make the cause look broad, not selfish | big banks recruit community banks | [§1](#lb-votes) |
+
+*Notice:* each side of the Volcker fight was rich in **different** offers. Reformers had **voters and allies**. Banks had **information, access and money**. The rest of the lecture asks *when* each of these counts.
+
+<a id="lb-us-dk"></a>
+## US vs Denmark: the map
+
+***Core:*** most examples are from the **US**, so we need a map of US institutions and how they compare with Denmark. *(from the lecture — AD)*
+
+| | United States | Denmark |
+|---|---|---|
+| **Parliament** | **Congress:** House (435), Senate (100). Bills pass both, President signs | **Folketing** (179 seats), one chamber |
+| **Government** | **President**, elected **separately** from Congress | Prime minister and ministers, usually a **minority government** |
+| **Detailed rules** | **Agencies**, some **independent** (Federal Reserve, SEC) | Ministries and agencies (*styrelser*), e.g. **Finanstilsynet** |
+| **Elections** | Candidates run in **their own districts** and **raise their own money** | **Parties** run lists; seats by **proportional representation** |
+
+*Why it matters:* in the US the **candidate** needs money, so money flows to candidates (PACs, [§3](#lb-pac)). In Denmark **parties** run campaigns, so there is much less candidate money ([appendix](#lb-denmark)).
+
+**Do Danish firms lobby?** The deck's slide "Lobbyisme i Danmark" (Danish labels) compares how many firms lobby:
+
+![Line chart, x-axis: firm turnover in million DKK on a log scale from 300 to 1M; y-axis: percent of firms that are lobby-active. Three lines: Denmark top 1,000 firms (blue) at about 58–86%; US firms of comparable turnover (orange) rising from about 7% to 40%; US top 1,000 firms (green) at about 32–47%. Vertical bars show uncertainty.](figures/l-lobby-denmark-firms.png)
+
+**How to read it.** The **x-axis** is firm size (*virksomhedens omsætning* = turnover, in million DKK, **log scale**, so each step is ×10). The **y-axis** is the **share of firms that lobby** (*procent af lobbyaktive virksomheder*). The **blue line** = Denmark's top 1,000 firms; **orange** = US firms with the **same turnover** as the Danish ones; **green** = the US top 1,000 (much bigger firms). The vertical bars are uncertainty ranges. **Takeaway:** in both countries **bigger firms lobby more** (the orange line climbs). But **Danish big firms are lobby-active far more often (about 60–85%)** than US firms of the same size (under 40%), and even more often than the US giants. *Lobbying is not only an American thing.* *(The slide does not show the data source.)*
+
+<a id="lb-baron"></a>
+## ★ Baron's framework: structured pluralism
+
+***Core:*** policy outcomes come from **many competing private interests** (pluralism) whose actions are **shaped by government institutions** (structure). Hence **structured pluralism**. *(Baron ch. 6)*
+
+> **Structured pluralism:** "the nonmarket actions taken by diverse, pluralistic interests in the context of government institutions determine the outcomes" of public-politics issues. *In plain terms:* many groups push; the institutions (Congress, agencies, courts) set the rules of the game for that pushing; the result is the policy.
+
+**Two foundations of the analysis:**
+1. **Interests:** how individual interests are **turned into nonmarket action** (lobbying, grassroots, testimony, electoral support, public advocacy).
+2. **Institutions:** legislatures, administrative agencies, regulatory agencies, courts and international accords. Their **structures and procedures** decide how that action becomes an outcome.
+
+![Baron Figure 6-1, Structured Pluralism: Pluralistic Private Interests send nonmarket action and politically relevant information into the Institution box (Officeholders with Constituent Interests and Policy Interests); the Nonmarket Issue also feeds into it; Public Policy Analysis sends technical information about the consequences of alternatives from above; the Institution produces Public Policy, which reflects private interests, institutional features, information, and policy interests of officeholders.](figures/l-lobby-structured-pluralism.png)
+
+**How to read it.** The **unit of analysis is the issue** (bottom left). **Private interests** (top left) push with **nonmarket action** and give **politically relevant information** (who cares, how much, how many voters). **Public policy analysis** (top) gives **technical information** about what each option would do. Both kinds of information flow into the **institution**, where **officeholders** decide. Officeholders have **two kinds of interests**: their **own policy views** and, through the *constituency connection*, the **interests of their voters**. Out comes **public policy** (right). *Link to the deck:* these are exactly the deck's two kinds of [information](#lb-what) (technical and political).
+
+**"Interests" has two meanings** (Baron):
+- **the actors** with a stake in an issue (as in "interest groups"), and
+- **the size of their stakes**, which gives them the **incentive** to act.
+
+**Two kinds of stakes:**
+
+| Stake | What it is | Baron's example |
+|---|---|---|
+| **Distributive** | money gained or lost: benefits and costs, rents, profits and losses | *Tobacco Politics:* farmers, convenience stores and ad agencies each estimated what a proposed **excise tax** would do to their sales and profits |
+| **Moral** | a belief about what is right | *Repeal of the Luxury Tax:* some backers of the tax wanted "the rich" to contribute more |
+
+Moral stakes are **harder to measure**, but on some issues they matter **as much** as money.
+
+**How interest groups form and work (Baron):**
+- **The condition:** a group forms only if **the benefits of collective action exceed the costs of organizing.** Groups **form** because of aligned interests, but they are **sustained by the fruits of their efforts** (they must keep delivering).
+- **Forms:** a **single-issue** group (retailers fighting **credit-card swipe fees**, *Business versus Business*); an **ad hoc coalition** (high-tech firms and accounting firms coordinating to get **uniform national standards for securities-fraud lawsuits**); a group built by a **political entrepreneur** who mobilizes dispersed individuals; a **trade association** for an industry; a **labor union.**
+- **Acting in parallel:** groups with aligned interests can work **side by side without a formal alliance**. The **Daylight Saving Time Coalition** (business) and the **RP Foundation Fighting Blindness** (people with night blindness) both pushed to extend daylight saving time.
+- **Specialization:** aligned groups divide the work. The **Sierra Club** has a broad agenda; the **Wilderness Society** focuses on open land; **Greenpeace** uses **confrontation** to draw attention.
+- **Getting your own agency:** some groups get the government to create an agency that serves them: the **Small Business Administration**, the **Department of Agriculture**, the **Export-Import Bank**. Congress has matching committees (agriculture, small business). *But* environmental groups have **repeatedly failed** to get a cabinet department for environmental protection.
+- **Rights:** constitutions and laws give groups **rights to act**: US trade law lets firms, unions and communities **seek relief from imports**; wilderness groups use the **courts** to block **solar farms** on public land. Groups have become skilled at pressure through **direct action, standing in courts and agencies, and rights to take part** in government processes.
+
+<a id="lb-demand"></a>
+## ★ How much nonmarket action? Demand and supply (Baron)
+
+***Core:*** use **supply and demand** to predict how much a group will act. **Demand** = the **benefits** of acting; **supply** = the **cost** of acting. Higher benefits → **more** action; higher costs → **less.** *(Baron ch. 6)*
+
+**The strategy that follows:** a firm should (1) **raise the benefits** for interests on its side and **lower them** for the other side, and (2) **lower the cost** of action for its side, for example by forming a **group or coalition.**
+
+**Demand: three factors**
+
+| Factor | Meaning | Example (Baron) |
+|---|---|---|
+| **1. Aggregate benefits** | total benefit to **everyone** on one side | eliminating Boeing's tax breaks on foreign leasing: the **taxpayers' total** gain was **larger** than Boeing's |
+| **2. Per capita benefits** | benefit to **each single** member (a taxpayer, a firm) | Boeing: **$200m a year** from keeping the tax breaks. One taxpayer: **almost nothing** |
+| **3. Substitutes** | **other ways** to get the same benefit (a market move or another arena) | see below |
+
+- **Why per capita beats aggregate:** each member compares **its own** benefit with **its own** cost of taking part. If benefits are **concentrated**, per capita benefits are **high**, so members act. If benefits are **widely spread**, each member's share is **small**, so members stay home. *This is [Olson](#ca-olson) in Baron's words.*
+- **The exception: political entrepreneurship.** **Proposition 13** (a California referendum that cut property taxes) happened even though benefits per person were not large: an entrepreneur made it possible to win **just by casting enough votes.** A referendum makes action **cheap**.
+- **Substitutes lower demand.** The closer a substitute comes to giving the same benefit, the **less** reason to act.
+  - **Market substitutes:** yacht owners could **keep their old yachts**, or **register new ones offshore**, instead of fighting the luxury tax. A foreign electronics firm could fight California's **unitary taxation** (taxing profits on a worldwide basis), or simply **build its subsidiary in Oregon**, which had repealed that tax.
+  - **Nonmarket substitutes (another arena):** tobacco farmers could seek **subsidies to switch crops** instead of opposing the tobacco settlement; wineries could **sue for equal treatment** instead of lobbying state legislatures for direct interstate wine sales.
+  - *Application to Volcker (my link, not Baron's):* after losing in Congress, the banks moved to **another arena**, the agencies. Round 2 *was* the banks' substitute.
+
+**Supply (cost): three components**
+
+| Component | Meaning |
+|---|---|
+| **1. Cost of organizing** | finding, contacting, motivating and organizing people with the same interest |
+| **2. Direct cost of action** | lobbying, a **Washington office**, preparing testimony (Baron ch. 8) |
+| **3. Effectiveness** | how much the action achieves; depends on the group's **size** and its **coverage of legislative districts** |
+
+**1. Organizing costs and the free-rider problem.**
+- **Few members → cheap to organize.** Pharmaceutical companies are easy to organize. **Many, dispersed members → expensive.** Taxpayers are hard.
+- **Standing organizations cut the cost:** labor unions, the Sierra Club, the National Federation of Independent Business (NFIB).
+- **The higher the organizing cost, the worse the [free-rider problem](#ca-freerider).** In a **small** group, one extra member's contribution **matters**, and **punishment and exclusion** of free riders are **easier**. In a **large** group, each person thinks "my effort changes nothing" and free rides.
+- **Groups fight free riding by bundling** political action with **member-only services** (= Olson's [selective incentives](#ca-tools)): industry associations share **market data only with members**; the Sierra Club offers a **magazine** and **trips.**
+- **Repeated issues help:** when a group expects a **series** of issues, members have **longer-run** reasons to stay (the [shadow of the future](#ca-tools)).
+
+**2. Mobilizing members.**
+- **Ad hoc:** members act for one issue. In *Business versus Business*, **convenience-store owners flew to Washington** to lobby for lower card fees.
+- **Formal organization:** a standing body that **monitors issues** and acts when needed. Baron calls this the **readiness function**. It also tracks issues **through their life cycle** ([Lecture 5.1](#lecture-business-1)). Examples: trade and professional associations, unions, the NFIB, environmental groups.
+
+**Worked example: the Volcker stakes in Baron's terms.**
+- **Aggregate:** voters and taxpayers as a whole gain from a safer banking system; the six banks lose **$5.9bn+ a year.**
+- **Per capita:** about **$1bn a year per bank**, vs **a few dollars per voter.**
+- **Organizing cost:** 6 members (trivial) vs **300 million+** (huge).
+- **Prediction:** banks act hard; voters free ride. → This is the [Olson prediction](#lb-olson), and it was **wrong** in Round 1. The next sections explain why.
+
+<a id="lb-olson"></a>
+## ★ §1 Who gets organized? Olson's prediction
+
+***Core:*** "**Small groups with large stakes will organize; large groups with small stakes do not.**" Applied to Volcker, [Olson](#ca-olson) predicts the **banks win.** *(from the lecture — AD)*
+
+| | **Six big banks** | **Voters and taxpayers** |
+|---|---|---|
+| Members | **6** | **over 300 million** |
+| Stake per member | **about $1bn a year** | **a few dollars each** |
+| Olson predicts | **organize** | **free ride** |
+
+- Recall [Lecture 4.3](#ca-freerider): each voter thinks "my letter changes nothing, and if the rule passes I benefit anyway." So voters and taxpayers are **unlikely to solve the free-rider problem** → **banks should win.**
+- **But they did not** (Round 1). *Why?* → next section.
+
+<a id="lb-many"></a>
+## How the many can win
+
+***Core:*** **Olson is not wrong.** The diffuse side won because **someone paid its organizing cost.** *(from the lecture — AD)*
+
+Three things paid that cost in 2010:
+
+| Factor | What it did | Volcker |
+|---|---|---|
+| **Public attention** | made a dull technical issue **salient** (people notice and care) | the financial **crisis**, taxpayer **bailouts**, Wall Street **bonuses** |
+| **Political champions** | powerful insiders who **push** the issue for the public | **President Obama** and **Paul Volcker**, former Federal Reserve chair |
+| **Organized coalition** | an organization that **mobilizes** the scattered public | **Americans for Financial Reform** (AFR): **unions**, the **NAACP**, **MoveOn** mobilize public support |
+
+- *In plain terms:* the public did not overcome free riding by itself. **Events** made it cheap to care, and **champions and coalitions** did the organizing work for it.
+- **Baron's name for this:** the **political entrepreneur**, someone (a politician, an activist, a business leader) who mobilizes or **represents** those with widely spread benefits. Without one, the [status quo](#bg-statusquo) usually survives ([Wilson–Lowi: entrepreneurial politics](#lb-wilson)).
+- The coalition also used the **"voters" channel** from the [five offers](#lb-what): AFR's **mass letter-writing campaign.**
+- *Then the deck turns:* "What about the **other** side?"
+
+<a id="lb-business"></a>
+## ★ Why business has a head start
+
+***Core:*** firms skip most of the collective action problem. They are **already organized**, often big enough to **act alone**, and **always present.** *(from the lecture — AD)*
+
+| Advantage | What it means | Example |
+|---|---|---|
+| **1. Already organized** | a firm exists to **make money**; lobbying is a **by-product.** No need to recruit members | JPMorgan already has staff, money and a chain of command |
+| **2. A privileged group of one** | one member gains **enough by itself** to pay the whole cost of acting, so free riding by others doesn't stop it | JPMorgan gains enough from a softer rule to **lobby alone** |
+| **3. Always there** | firms lobby on **many** issues, so **one Washington office serves them all** (fixed cost spread over many issues) | the same office works on tax, trade and banking rules |
+
+- **Glosses.** *By-product:* the group already exists for another purpose (making money), so political action comes "for free" on top of it. (Olson used the same idea for unions and associations, whose members join for [selective incentives](#ca-tools).) *Privileged group:* Olson's term for a group where **one member's own gain is bigger than the whole cost** of providing the good; that member provides it even if everyone else free rides.
+- **The result (Drutman, 2015):** for every **$1** that **unions and public-interest groups** spend on lobbying, **large corporations spend about $34.**
+- *Link to Baron:* all three advantages are **cost** advantages on the [supply side](#lb-demand): low organizing cost (1, 2) and low direct cost per issue (3).
+
+<a id="lb-votes"></a>
+## Business's weak spot: votes (rent chain & associations)
+
+***Core:*** firms have money and data but **few votes.** The reformers had **millions** behind them. To match that, business must **find allies who have voters.** *(from the lecture — AD)*
+
+**Two ways to find voters:**
+
+| Way | What it is | Strength | Cost |
+|---|---|---|---|
+| **1. The rent chain** | everyone who **shares the firm's gains** from a policy: **employees, suppliers, towns with a plant** | they **vote in many districts** | they must be mobilized, and they only care if their own gain is visible |
+| **2. Associations** | firms **pool staff and research**, and **hide their brand** behind a shared name | cheaper; looks broader and less selfish | the association can only say **what all members agree on** |
+
+- **Rent chain, in plain terms:** a "rent" is the extra profit a policy creates. That profit flows down a **chain**: to the firm, to its workers (jobs, wages), to its suppliers (orders), to the town (taxes, shops). Everyone on the chain is a potential **ally with a vote**, spread across many electoral districts.
+- **Baron's version:** the **effectiveness** of nonmarket action depends on the group's **size** and its **coverage of legislative districts** (ch. 6, p. 134). A member of Congress listens to a group that has **voters in her district.** *(The Baron scan is missing p. 136, where this point is likely developed further.)*
+- **Associations, in plain terms:** a trade association (e.g. the American Bankers Association) speaks for many firms at once. It is cheaper and looks less self-serving than one bank. But it must find the **lowest common denominator**: if one member disagrees, the association goes quiet.
+- **Volcker, 2010:** after the bailouts, **few would stand next to the big banks.** Their rent chain was weak and the public was hostile. The big banks did **recruit community banks** (the "allies" row in the [five offers](#lb-what)), but this was not enough in Congress.
+
+<a id="lb-wilson"></a>
+## The Wilson–Lowi matrix: four kinds of politics (Baron)
+
+***Core:*** the kind of political fight depends on whether the **benefits** and the **harm** of a proposed change are **concentrated** (big per person) or **widely distributed** (small per person). *(Baron ch. 6, building on Lowi 1964 and Wilson 1980. [Lecture 5.1](#lecture-business-1) introduced it; here is the reading's full version.)*
+
+**How a competition can end (Baron):** one side **wins** and the other **loses** (NAFTA ratification: a win for **business and consumers**, a loss for **organized labor**); or a **compromise** (daylight saving time: the outcome landed in the **centre** of Congress members' preferences, which reflected their voters).
+
+![Baron Figure 6-2, the Wilson–Lowi matrix: columns are benefits from enacting the nonmarket alternative (concentrated or widely distributed); rows are harm from enacting it (concentrated or widely distributed). Concentrated benefits and concentrated harm: interest group politics. Widely distributed benefits, concentrated harm: entrepreneurial politics (converse of client politics). Concentrated benefits, widely distributed harm: client politics (converse of entrepreneurial politics). Both widely distributed: majoritarian politics. Qualifications: 1. magnitudes of costs and benefits; 2. costs of organizing and effectiveness of nonmarket action.](figures/l-lobby-wilson-lowi.png)
+
+**How to read it.** Everything is measured **relative to the status quo**: what would *change* if the new policy (the "alternative", e.g. a bill) passed. **Columns** = who **gains** from the change; **rows** = who is **harmed.** "Concentrated" = **high per capita** effect; "widely distributed" = **low per capita** effect. Find the cell → you know **who has the incentive to act**, and so what kind of fight to expect. The **qualifications** at the bottom warn: the **size** of the stakes and the **costs and effectiveness of organizing** can change the prediction.
+
+| Type | Benefits | Harm | Who acts? | Baron's examples |
+|---|---|---|---|---|
+| **Interest-group politics** | concentrated | concentrated | **both sides** organize; the outcome depends on how much and how effective each side's action is | **business vs labor** legislation; **trade policy** (business vs unions and environmentalists) |
+| **Client politics** | concentrated | widely distributed | the **beneficiaries** act and become "**clients**" of officeholders; little opposition. *Favours the change* | **ethanol subsidies**; part of the daylight-saving-time fight. *(Deck: the [sugar program](#lb-tullock))* |
+| **Entrepreneurial politics** | widely distributed | concentrated | the **harmed** few act hard; the many beneficiaries don't. *Favours the status quo* unless a **political entrepreneur** mobilizes the many | eliminating **Boeing's** tax breaks on foreign leasing. *(Deck: [Volcker Round 1](#lb-debrief))* |
+| **Majoritarian politics** | widely distributed | widely distributed | **weak** incentives on both sides; the **majority's preference** decides | **Social Security** (everyone benefits, everyone is taxed); daylight saving time "at one level" |
+
+- **Two sides of one coin:** client and entrepreneurial politics are mirror images. Which one you are in depends on **which alternative** is on the table. The organized (concentrated) side usually wins, **unless someone speaks for the diffuse side.**
+- **Strategy: change the kind of politics.** Daylight saving time was basically **majoritarian** (everyone affected). But some benefits were **concentrated** (businesses selling more; people with night blindness). The **DST Coalition** and the **RP Foundation** lowered their supporters' organizing costs and turned it into **client politics.** The opponents (people in the western edges of time zones, dark in the morning) **could not organize** and lost.
+- **Worked example: Volcker in the matrix.** *Benefits* of the ban: a safer banking system for all taxpayers → **widely distributed.** *Harm:* $5.9bn+ a year for six banks → **concentrated.** → **Entrepreneurial politics.** Prediction: the status quo wins **unless** an entrepreneur steps in. Obama, Volcker and AFR were those entrepreneurs, so the ban passed. In Round 2 attention fell and only industry showed up, so the fight drifted toward **client politics** ([debrief](#lb-debrief)).
+- *Footnote:* Heckathorn & Maser (1990) restate Lowi's typology in terms of **transaction costs.**
+
+<a id="lb-typical"></a>
+## Is the Volcker Rule typical? (Baumgartner et al. 2009)
+
+***Core:*** across **many** issues, the **richer side does not usually win.** The **status quo** usually wins, and **allies inside government** matter most. Money matters mostly in **blocking change** and **shaping details.** *(from the lecture — AD)*
+
+The class poll first: *who thinks the richer side usually wins?* Then the evidence. **Baumgartner et al. (2009)** followed **98 randomly chosen lobbying issues** in Washington for **four years**:
+
+| Finding | In plain terms |
+|---|---|
+| **About 60% saw no change** | the **status quo** (the policy already in place) **usually wins.** Changing policy is hard; blocking is easy |
+| **Money explains little of who wins** | **each side usually has rich and poor groups**, so money mostly cancels out |
+| **What mattered most: allies inside government** | having the **president** or **party leaders** on your side |
+
+- **So where does money matter?** Mostly in **blocking change** and **shaping the details**: exactly what the banks did in Round 2.
+- *Link to [Lecture 4.4](#bg-statusquo):* the status quo is the "no-deal" outcome. Whoever defends it only needs **one** veto point to hold.
+
+<a id="lb-size"></a>
+## How big is lobbying? (US, 2025)
+
+***Core:*** lobbying is a **$5 billion** industry, but **tiny** next to the federal budget, and it **peaks with big laws.** *(from the lecture — AD)*
+
+![Line chart of US federal lobbying spending in billions of dollars, 1998–2025: about $1.4bn in 1998, rising to about $3.5bn around 2009–2010 (labelled Dodd-Frank), flat or slightly lower until about 2016, then rising to $5.1bn in 2025. Source: OpenSecrets, reported spending, approximate, not adjusted for inflation.](figures/l-lobby-spending.png)
+
+**How to read it.** **x-axis** = year; **y-axis** = reported US federal lobbying spending in **$ billion** (not adjusted for inflation). The line roughly **triples** from about $1.4bn (late 1990s) to **$5.1bn (2025)**. Note the **bump at Dodd-Frank** (2009–10, the law that contained the Volcker Rule) and the sharp rise after 2020. **Takeaway: peaks come with big laws**: when a lot is being decided, groups spend more.
+
+- About **15,800 organizations** reported lobbying.
+- **Largest spender:** the **US Chamber of Commerce** (**$72m**).
+- **Largest sector:** **health care** (**$868m**).
+- **Most-lobbied bill:** the **2025 tax and spending law** (**2,354 organizations**).
+- **Compare:** the federal budget is about **$7 trillion** a year. Lobbying is **less than 0.1%** of it.
+
+<div class="formula"><span class="flabel">Lobbying vs the budget</span>$5.1bn ÷ $7,000bn ≈ <strong>0.07%</strong> (&lt; 0.1%)</div>
+
+*Reads:* total lobbying spending as a share of what the government spends each year — **$5.1bn** = all reported federal lobbying in 2025 · **$7,000bn** = the yearly federal budget. A very small input for a very large output. This already hints at [Tullock's puzzle](#lb-tullock).
+
+<a id="lb-info"></a>
+## ★ §2 What do lobbyists sell? Why believe a lobbyist?
+
+***Core:*** a lobbyist's claim is often **cheap talk**: every lobbyist would say it, true or not. Lobbying solves this with **hard information** (data the official can **check**). *(from the lecture — AD)*
+
+**The problem.** A bank tells a regulator: "*these trades are **hedges**, not bets.*" **Every** bank would say this, whether it is true or not. So the statement carries **no information.** That is **cheap talk.**
+
+> **Cheap talk:** a message that costs nothing to send and that the sender would send **whatever the truth is.** A rational listener should **ignore** it. *(Recall the [free-rider experiment](#ca-tools), where promises were cheap talk.)*
+
+**Two fixes:**
+- **In bargaining** ([Lecture 4.4](#bg-why)) the fix was a **costly signal** (a strike vote: too expensive to fake).
+- **Lobbying has a second fix: hard information.**
+
+| Type | What it is | Example |
+|---|---|---|
+| **Soft information** | claims the official **cannot check** | "this rule will cost jobs" |
+| **Hard information** | data the official **can check** | **trade records**, **audited costs** |
+
+**Other routes to credibility:**
+- **Shared goals** with the official (if we want the same thing, I have no reason to lie to you).
+- **Confirmation by a rival group** (if even your opponent agrees, it's probably true).
+- **An independent study.**
+
+<a id="lb-ai"></a>
+## ★ Worked game: believe the AI company?
+
+***Core:*** a game that shows (1) cheap talk changes nothing and (2) when hard evidence **can** be shared, **silence becomes informative.** *(from the lecture — AD; answers from the in-class slide)*
+
+**Set-up.** An AI company will release a new model. It is either **safe** or **dangerous**; **only the company knows which.** The regulator chooses a **Strict** or **Flexible** rule. The company always wants **Flexible.** The regulator believes the model is **safe with probability 40%** (so dangerous with 60%).
+
+| Regulator's payoff | Model is dangerous (60%) | Model is safe (40%) |
+|---|---|---|
+| **Strict** | **+10** | **−10** |
+| **Flexible** | 0 | 0 |
+
+**Q1. With no information, which rule?** Compare [expected values](#rc-expected):
+
+<div class="formula"><span class="flabel">Expected value of Strict</span>EV(Strict) = 0.6 × 10 + 0.4 × (−10) = 6 − 4 = <strong>2</strong>   ·   EV(Flexible) = <strong>0</strong></div>
+
+*Reads:* the regulator's average payoff from each rule, given its beliefs — **0.6** = probability the model is dangerous · **10** = payoff from Strict on a dangerous model (harm prevented) · **0.4** = probability it is safe · **−10** = payoff from Strict on a safe model (innovation blocked for nothing) · **0** = Flexible always gives 0. Since **2 > 0**, the regulator picks **Strict.**
+
+**Q2. The company says "trust us, it's safe." Does that change anything?** **No.** The company would say it **either way** (it always wants Flexible). It is cheap talk, so beliefs stay at 40% and the regulator still picks **Strict.**
+
+**Q3. The company can share safety-test results (hard information). Who shares?**
+- A **safe** model's maker **shares** the results → the regulator sees "safe" → **Flexible** (0 > −10).
+- A **dangerous** model's maker **won't share** (sharing would prove it's dangerous).
+- So **silence is informative**: a company that stays quiet is revealing that it has something to hide → the regulator chooses **Strict** for it.
+- *In plain terms:* once checkable proof is possible, "no comment" means "bad news." This is why hard information is so powerful.
+
+<a id="lb-selective"></a>
+## Real world: show the good results (selective disclosure)
+
+***Core:*** the game assumed the company shares **all** its results. In reality, firms **design and run their own tests** and can **report the ones they pass and skip the rest.** That is **selective disclosure.** *(from the lecture — AD)*
+
+**Examples:**
+- **Meta (2025):** topped a **public AI ranking** with a **special version** of its **Llama 4** model, **tuned to score well** on that ranking.
+- **Google and OpenAI (2025):** released new models **before** publishing their safety reports, **or without one.**
+- **Volkswagen (2015)** ("old but good"): wrote software that **detected emissions tests** and **cut pollution only while being tested.**
+
+**Policy responses:**
+
+| Where | Response |
+|---|---|
+| **US** | a **2023 executive order** required sharing safety-test results with the government. It was **revoked in 2025** |
+| **EU** | the **AI Act**: makers of the **most powerful models** must **document and share test results.** This **applies in Denmark** |
+
+*Link:* the EU AI Act's life cycle was the running example in [Lecture 5.1](#lecture-business-1).
+
+<a id="lb-implications"></a>
+## Implications: information is power, and industry owns it
+
+***Core:*** **persuasion runs on verifiable information, and the industry owns most of it.** That is why regulators meet industry, and why selective disclosure is the main danger. *(from the lecture — AD)*
+
+- **Why regulators meet industry:** they **need the data** to write a **workable** rule. Meeting industry is not automatically corruption.
+- **The danger: selective disclosure.** **Defences:** the regulator's **own experts**, and **rivals** who expose what was left out.
+- **Volcker, 2012 (the London Whale):** a JPMorgan trader lost about **$6bn** on a position the bank had described as a **"hedge."** The exact claim the banks used in Round 2 ("these are hedges, not bets") turned out false in a spectacular case. See the [case](#lb-case-whale).
+- **The quote** (*New York Times*, 2010, on the Volcker case): "*Regulators crave data that can be used to justify decisions… Trade groups have more money and more people, and they often produce and control the relevant information.*"
+
+<a id="lb-meet"></a>
+## Whom do lobbyists meet, and why meet your friends? *(deck appendix)*
+
+***Core:*** lobbyists mostly meet **allies and the undecided**, rarely opponents. Neither vote-buying nor persuasion explains meeting **allies**; the answer is the **legislative subsidy.** *(from the lecture appendix — AD)*
+
+**The question.** You are a bank lobbyist in **May 2010** with **five meetings** with senators. Whom do you meet? (a) the rule's **strongest supporters**, to change their minds; (b) **undecided** senators; (c) senators who **already oppose** the rule, like you.
+**Answer:** lobbyists mostly meet **(b) and (c)**: the **undecided** and **allies.** They **rarely meet opponents.** *Puzzle:* if lobbying buys votes or changes minds, **why waste time on allies?*
+
+**Three theories of what a meeting is for:**
+
+| Purpose | Whom would you meet? |
+|---|---|
+| **1. Exchange:** money for votes or favours | **opponents**, to buy their votes. *But direct vote-buying is not lobbying; it is bribery* (the [next lecture](#lb-next)'s topic) |
+| **2. Information:** evidence on the policy's effects and on voters' views | **the undecided**: new information can move them |
+| **3. Access:** relationships open doors | **whoever will see you.** Meetings are **scarce**, so **who gets one shapes what officials hear** |
+
+None of the three explains meeting **allies who already agree.** So why do it?
+
+**Why meet your friends:**
+- **A legislative subsidy:** lobbyists **do the allies' work**: **draft amendments, find co-sponsors, write speeches.** *In plain terms:* the lobbyist is free extra staff for a politician who already wants the same thing. It helps her push **harder**, not change her mind.
+- **Keep allies committed** when the other side is lobbying them too.
+- **Target the pivots:** **committee chairs**, **swing votes**, and the **agency staff who draft the rule.**
+- **Go early**, before positions harden (recall the **issue life cycle**, [Lecture 5.1](#lecture-business-1)).
+
+<a id="lb-tullock"></a>
+## ★ §3 Does money buy votes? Tullock's puzzle
+
+***Core:*** if politics pays so well, **why do firms spend so little on it?** The sugar example makes the puzzle concrete. *(from the lecture — AD; Ansolabehere, de Figueiredo & Snyder 2003, from the lecture deck; article text not added)*
+
+**Guess the number.** The **US sugar program** keeps out cheap imports. It is worth about **$2bn a year** to sugar producers.
+1. *How much do sugar interests give to campaigns to keep it?* **About $2m.** A return of about **1,000 to 1.**
+2. *How much was spent on **all** US federal elections in 2024?* **About $16bn.** The federal budget: about **$6,800bn.**
+
+<div class="formula"><span class="flabel">Return on sugar money</span>$2,000m (program value per year) ÷ $2m (campaign giving) ≈ <strong>1,000 : 1</strong></div>
+
+*Reads:* how much the sugar producers get back for each dollar they give — **$2,000m** = yearly value of the program to producers · **$2m** = what sugar interests give to campaigns. If money bought policy this cheaply, everyone would spend much more.
+
+> **Tullock's puzzle:** "If politics pays so well, why do firms spend so little on it?" *In plain terms:* the value of policy (subsidies, protection, tax breaks) is enormous, yet the money spent to get it is tiny. Either money doesn't buy much, or something else is going on.
+
+- *Connect:* the sugar program is **client politics** ([Wilson–Lowi](#lb-wilson)): **concentrated** benefits for producers, **diffuse** costs for consumers (about **$3–3.5bn a year**, Beghin & Elobeid 2015; see [below](#lb-cheap)). It was also 5.1's client-politics example ([Lecture 5.1](#lecture-business-1)).
+- **Sources on the slide:** Ansolabehere, de Figueiredo & Snyder (2003); GAO (2023); OpenSecrets (2024).
+
+<a id="lb-pac"></a>
+## First, the basics: PACs, super PACs and the limits
+
+***Core:*** US **corporations cannot give** to federal candidates from company accounts. The legal route is a **PAC**, which pools **voluntary** donations from people. **Super PACs** can raise **unlimited** money but **may not coordinate** with candidates. *(from the lecture — AD)*
+
+> **Political action committee (PAC):** an organization that **pools money from many people** and **spends it on elections.**
+
+- **Since 1907**, US **corporations** may not give from **company accounts** to federal candidates (**unions** since **1943–47**).
+- **A PAC is the legal workaround:** the company **sets it up and pays its running costs**; **employees and shareholders donate voluntarily.**
+- The PAC gives to candidates, **within limits.**
+- **Example:** an engineer at a defence company gives **$500** to her company's PAC, which gives **$5,000** to a member of the **Senate committee on the armed forces.**
+
+**Types of PACs:**
+
+| Type | What it is |
+|---|---|
+| **Connected PAC** | set up by a **firm, union or association**; funded by **its people** |
+| **Non-connected PAC** | **independent**; ideological or single-issue |
+| **Leadership PAC** | a **politician's** PAC, used to **fund other candidates** |
+| **Super PAC** | since **2010**: **unlimited** money, **also from firms**; **may not give to or coordinate with** candidates |
+
+- **Why super PACs exist:** two **2010** court decisions, **Citizens United v. FEC** and **SpeechNow.org v. FEC.** The logic: spending **independently** of a candidate **cannot corrupt her**, so it **cannot be limited.**
+
+**The limits (2025–26):**
+
+| Who gives to whom | Limit |
+|---|---|
+| Individual → candidate | **$3,500** per election |
+| Individual → PAC | **$5,000** per year |
+| PAC → candidate | **$5,000** per election |
+| Corporation → candidate | **not allowed** |
+| Anyone → super PAC | **no limit** |
+
+**Check yourself (answers from the in-class slide):**
+- *Can Apple give $1m to a senator's campaign?* **No** (corporation → candidate is not allowed).
+- *Can Apple give $1m to a super PAC that supports her?* **Yes, if there is no coordination.**
+- *Why might a firm still prefer its **own** PAC, with its tiny limits?* Because **the money goes to the candidate directly**: it **builds a relationship, and access.** Super PAC money is bigger but arm's-length; the candidate may not even know who paid. → *Money's main product is [access](#lb-whygive).*
+
+<a id="lb-ansolabehere"></a>
+## ★ Why is there so little money in US politics? (Ansolabehere, de Figueiredo & Snyder 2003)
+
+***Core:*** election money is **small**, comes **mostly from individuals**, and has **not grown** relative to the economy. Corporate money is a small slice. *(Ansolabehere, de Figueiredo & Snyder 2003, from the lecture deck; article text not added)*
+
+**Who paid for the 2000 US federal elections?** (the paper's data, as shown on the slide)
+- **Total** spent by candidates, parties and groups: **$3bn.**
+- About **80% came from individuals**, averaging about **$115 each.**
+- **40% of the 500 largest US firms had no PAC at all.**
+- **Most PACs give far less than the law allows** (they don't even hit the legal limits).
+- **Relative to the size of the economy, giving has not grown in 100 years.**
+
+**Who paid for the 2024 US federal elections?** (the deck's update)
+- **Total:** **$15.9bn** (2000: $3bn).
+- Most money **still comes from individuals**, but it is **concentrated**: the **top 1% of donors gave about half**; **small donors** (under $200) gave about **16%.**
+- Since 2010 firms may give **unlimited** sums to super PACs. Yet **direct corporate money** was only about **$274m**, **under 2%** of the total, and **44% of it came from crypto firms** alone.
+- **All PACs together** gave candidates about **$450m**: **under 3%** of total spending.
+- **Relative to the economy:** about **0.05% of GDP**. Up from about **0.03%** in 2000, but **still tiny next to the stakes.**
+- *Sources on the slide:* OpenSecrets (2024); FEC 24-month summary (2025); Public Citizen (2024).
+
+| | **2000** (Ansolabehere et al.) | **2024** (deck update) |
+|---|---|---|
+| Total election spending | $3bn | $15.9bn |
+| Share from individuals | ~80% (avg. ~$115) | "most", but top 1% gave ~half |
+| Firms / PACs | 40% of top-500 firms had no PAC; most PACs give below the limit | corporate money ~$274m (< 2%); all PACs ~$450m (< 3%) |
+| Relative to the economy | ~0.03% of GDP; flat for 100 years | ~0.05% of GDP |
+
+- **The paper's answer to its own title** *(standard summary, matching the deck's "giving as consumption" point)*: most political giving looks less like an **investment** (buying policy) and more like **consumption** or **participation**: individuals give because they **care** about politics, as they might give to a hobby or a cause. That is why the money comes mostly from individuals, why firms give little, and why giving tracks income rather than the value of policy.
+- *Exam move:* when someone says "money buys politics," answer with **the numbers** (small totals, mostly individuals, PACs under their limits) and **the causal problem** ([next section](#lb-causal)).
+
+<a id="lb-causal"></a>
+## ★ Do contributions buy votes? Correlation ≠ causation
+
+***Core:*** legislators who get industry money **do** vote for that industry more often. But donors **give to people who already agree with them**, so this correlation **does not prove** that money changed the vote. *(from the lecture — AD)*
+
+![Causal diagram: a box 'legislator's beliefs, party, voters' at the top with arrows down to both 'contributions' and 'votes'; a dashed red arrow labelled 'causal?' runs from contributions to votes. Text: donors give to people who already agree with them; therefore correlation is not causation.](figures/l-lobby-correlation.png)
+
+**How to read it.** The top box (**beliefs, party, voters**) is a **common cause**: it drives **both** who gets money **and** how the legislator votes. So contributions and votes move together **even if money has no effect.** The **dashed red arrow** is the question: is there **also** a direct causal effect of money on votes? You can only answer it by **holding the common cause fixed.**
+
+**Worked example.** A senator from a farm state who grew up on a farm votes for farm subsidies. Farm PACs give her money. Did the money buy the vote? Probably not: she would have voted that way anyway, and the PACs gave **because** she votes that way.
+
+**What careful studies find:**
+- Once we account for **party, beliefs and voters**, **money changes few votes.**
+- Votes depend mainly on legislators' **own views**, their **voters** and their **party.**
+- **Firms gain almost nothing when a candidate they funded narrowly wins** (Fowler, Garro & Spenkuch, *JOP* 2020). *In plain terms:* compare firms whose candidate **just** won with firms whose candidate **just** lost. Close races are close to a coin flip, so this works like an experiment. If money bought favours, the "just won" firms should do much better. They don't.
+
+<a id="lb-whygive"></a>
+## ★ So why give at all?
+
+***Core:*** if money buys few votes, why give? Four reasons: **outside (dark) money**, **participation**, **votes when few are watching**, and **access.** *(from the lecture — AD)*
+
+| Reason | What it means |
+|---|---|
+| **1. Outside money** | the law allows some money we **cannot attribute** to a source: **dark money**, about **$1.9bn in 2024** (Brennan Center, 2025). We can't measure its effect well, so the "little money" picture may miss some |
+| **2. Participation** | giving as **consumption**: people give because they **care**, like supporting a team ([Ansolabehere et al.](#lb-ansolabehere)) |
+| **3. Votes, but only when few are watching** | money can move a vote on **low-salience** issues: technical details, amendments, primaries, where voters and media don't look |
+| **4. Access** | **money opens doors**: a donor's call gets returned, and [meetings are scarce](#lb-meet) |
+
+**But money does affect who wins elections.** Major donors matter: **losing a top donor reduces a candidate's probability of winning by about 2.8 percentage points** (Battaglini et al., 2026, NBER). *So money matters more for **who is in office** than for **how they vote** once there.*
+
+**Example: Montana Senate election, 2026.** See the [case](#lb-case-montana).
+- **Progressive Vet PAC** spent **over $3 million** helping **Alani Bankhead**, a **little-known Democrat**, win her **primary.**
+- She won. **The PAC then withdrew its support**, and its **treasurer backed her independent opponent, Seth Bodnar.**
+- In November Bankhead got **just 12%** of the vote. **Republican Kurt Alme won.**
+- The class question: *why support a candidate in the primary, only to abandon her in the general election?* *(The slide leaves this open. One reading, my interpretation: primaries are **low-attention** contests where a few million dollars go far, the "only when few are watching" channel. Money there can decide **who is on the ballot**, for example clearing the way for the candidate the donors really preferred.)*
+
+<a id="lb-cheap"></a>
+## Still: surprisingly cheap
+
+***Core:*** election spending is **rising** and sets records, but it is **still small next to what is at stake.** *(from the lecture — AD)*
+
+- The **2024** federal elections cost about **$15.9bn** (OpenSecrets).
+- The **2026 midterms** set a **new record**: **$11.87bn** on political **advertising**, more than even the 2024 presidential cycle (**$11.2bn**) (AdImpact, 3 Nov 2026; all races). *(The condensed deck version still said "on track… projected $11.6bn".)*
+- **Small next to the stakes:** the **sugar program alone costs consumers about $3–3.5bn a year** (Beghin & Elobeid, 2015).
+- **The open question:** *why don't interest groups spend far more?* Pulling the lecture together (my synthesis of the deck's points):
+  - money **buys few votes** once you control for beliefs, party and voters ([§3](#lb-causal));
+  - **each side has rich groups**, so money cancels out, and the **status quo** usually wins anyway ([Baumgartner](#lb-typical));
+  - what firms need most, **information and access**, is relatively **cheap** ([§2](#lb-info));
+  - most election money is **individuals' participation**, not firms' investment ([Ansolabehere et al.](#lb-ansolabehere)).
+
+<a id="lb-round2"></a>
+## ★ §4 Round 2: regulators — a different game
+
+***Core:*** **laws are often short and vague; agencies write the detailed rules.** The agency arena rewards **technical data**, gets **little public attention**, and is attended **mostly by industry.** *(from the lecture — AD)*
+
+| | **Congress (Round 1)** | **Agencies (Round 2)** |
+|---|---|---|
+| **What persuades** | **public opinion, votes** | **technical data** |
+| **Public attention** | **high** | **low** |
+| **Who shows up** | **everyone** | **mostly industry** |
+| **Kind of politics** ([Wilson–Lowi](#lb-wilson)) | **entrepreneurial** | **close to client** |
+
+- **Why it differs:** a voter can follow "ban banks from gambling." Nobody outside the industry can follow page 600 of a rule on what counts as "market making." So the **diffuse public drops out**, the **free-rider problem returns**, and the side with the **data** (industry) dominates.
+- **Independent regulators are a commitment device**, protected from politicians (recall [Lecture 4.4](#bg-ukraine): "tie your hands", e.g. independent central banks). **But protection from voters is not protection from industry.** Independence cuts the regulator off from voters' pressure, not from lobbyists' meetings.
+- **Regulatory capture** (recall **Stigler**, [Lecture 5.1](#lecture-business-1)): an agency ends up serving the industry it regulates. **Today's addition: capture need not be corrupt.** It can come from **who supplies the hard information**, and **who shows up.** *In plain terms:* if 400 of 450 meetings are with banks, the regulator mostly hears the banks' view and the banks' data, with no bribe needed.
+
+<a id="lb-revolving"></a>
+## ★ The revolving door *(deck appendix)*
+
+***Core:*** people move between **government jobs and lobbying or industry**, often both ways. Is what they sell **expertise** or **connections**? The evidence says: largely **access.** *(from the lecture appendix — AD)*
+
+> **Revolving door:** people moving between government jobs and lobbying or industry, often in **both directions.**
+
+| View | Argument |
+|---|---|
+| **Benign: expertise** | **regulators learn the industry**; **lobbyists know how government works.** Movement spreads useful knowledge |
+| **Concerning: connections and future jobs** | **officials may go easy on future employers**; **former staff sell access to old colleagues** |
+
+**How could we tell expertise from connections in the data?** The trick: **if ex-staffers sell expertise, their value should not depend on whether their old boss is still in office.** Expertise stays in your head; a connection vanishes when the boss leaves.
+
+![Bar chart of a lobbyist's revenue: 100 when the former boss is still in the Senate, 76 when the boss has left.](figures/l-lobby-revolving-door.png)
+
+**How to read it.** Revenue is indexed to **100** while the senator the lobbyist used to work for is **still in the Senate**. When that senator **leaves**, revenue falls to **76**: a **24% drop**. If the lobbyist sold only expertise, the two bars would be **equal.**
+
+**Evidence (Blanes i Vidal, Draca & Fons-Rosen, *AER* 2012):**
+- Lobbyists who worked for a US senator earn about **24% less** when that senator **leaves office.**
+- The drop is **immediate and lasting.**
+- It is **larger** when the senator was **more senior** or sat on **more powerful committees.**
+- **Conclusion:** much of what revolving-door lobbyists sell is **access.**
+
+**Denmark:** there is **no cooling-off period**; a minister can move **straight** to an interest group or lobbying firm ([appendix](#lb-denmark)).
+
+<a id="lb-volcker-ban"></a>
+## §5 Case: the Volcker Rule — what exactly is banned?
+
+***Core:*** the rule bans **proprietary trading** but allows **hedging** and **market making**. From the outside these **look the same**, and **Congress left the line to the agencies.** That is where the real fight was. *(from the lecture — AD; the optional Washington Post explainer was not added, so this follows the deck)*
+
+- **The problem:** **deposit insurance** means **the public bears the downside** of a bank's bets, so banks are **tempted to speculate.** *In plain terms:* if a bank's bet wins, the bank keeps the profit; if it loses badly, insured depositors (and so taxpayers) are protected. Heads I win, tails you lose.
+- **Banned: proprietary trading**: a bank **betting its own money on prices.** About **10% of trading revenue** at the six largest banks.
+- **Allowed:**
+
+| Activity | What it is | Why allowed |
+|---|---|---|
+| **Hedging** | trades that **reduce the risk** of what the bank **already owns** | lowers risk instead of adding it |
+| **Market making** | **buying from clients to resell to other clients** | a service to customers, not a bet |
+
+- **The hard part:** from the outside, **a hedge, a market-making trade and a bet can look the same.** Congress left the line to the agencies.
+- **Where on the issue life cycle is the real fight?** ([Lecture 5.1](#lecture-business-1)) → **Administration: the detailed rule.** The law said "no betting"; the agencies decided what counts as a bet.
+
+<a id="lb-volcker-who"></a>
+## The Volcker Rule — who showed up
+
+***Core:*** reformers dominated **Congress**; industry dominated the **agencies.** *(from the lecture — AD; Minor & Persico; Krawiec & Liu)*
+
+| **For a strict rule** | **Against, or for a soft rule** |
+|---|---|
+| **President Obama** | **Large banks** (JPMorgan, Goldman Sachs…) |
+| **Americans for Financial Reform** (AARP, unions, NAACP, MoveOn) | **Community banks**; the **American Bankers Association** |
+| **Five former Treasury secretaries** | **US Chamber of Commerce** |
+| **Public opinion** after the bailouts | |
+
+- **Congress:** **221** lobbying meetings; **the rule passed.**
+- **Agencies:** about **400 of 450 meetings** before the draft rule were **with industry**; **730+ more** before the final rule; **15,000+ written comments.**
+- **2012: the London Whale.** **Final rule Dec 2013**; **simplified in 2019–20.**
+
+<a id="lb-roleplay"></a>
+## Your turn: play JPMorgan or Americans for Financial Reform
+
+***Core:*** the in-class exercise applies all four tools (organization, arena, channel, credibility) to one actor. *(Questions from the lecture — AD; the worked answers below are built from the deck's own points, as the slide gave no answers.)*
+
+**The four questions:** (1) **Organization:** is your actor organized? What collective action problem does it face? (2) **Arena:** May 2010 (Senate) or 2011–13 (agencies)? Where do you have the advantage? (3) **Channel:** information, access, money, grassroots, coalitions? Why that one? (4) **Credibility:** what hard information do you have? *(Fed staff: what would you demand, and from whom?)*
+
+| | **JPMorgan** | **Americans for Financial Reform (AFR)** |
+|---|---|---|
+| **1. Organization** | already organized; a **privileged group of one** ([head start](#lb-business)). Its problem: **few allies with votes** after the bailouts ([weak spot](#lb-votes)) | a coalition of groups for a **diffuse** public; faces the [free-rider problem](#ca-freerider); solved by [attention, champions and member organizations](#lb-many) |
+| **2. Arena** | **agencies, 2011–13**: low attention, technical, it owns the data | **Senate, May 2010**: high attention, public opinion on its side |
+| **3. Channel** | **information and access** (meetings, trade data, comment letters) | **grassroots and coalitions** (letter-writing, broad membership) |
+| **4. Credibility** | **hard information**: trade records showing which trades are hedges; risk: [selective disclosure](#lb-selective) | allies like **five former Treasury secretaries**, independent studies, and events that confirm its claims (the [London Whale](#lb-case-whale)) |
+
+**Fed staff:** demand full **trade-level data** from the banks (hard information, not "trust us"), have it checked by the regulator's **own experts**, and ask **rival** groups (AFR, independent researchers) what the banks left out. These are the two [defences against selective disclosure](#lb-implications).
+
+<a id="lb-debrief"></a>
+## ★ Debrief: the opening puzzle solved
+
+***Core:*** **diffuse interests won the principle; organized interests shaped the details.** Each side fought **where its asset counted.** *(from the lecture — AD)*
+
+- **Round 1 was entrepreneurial politics:** a **crisis**, **media**, **champions** and a **broad coalition** vs an industry with **few allies.**
+- **Round 2 was close to client politics:** **technical**, **low salience**, **industry dominated the meetings.**
+- **Each side fought where its asset counted:** reformers used **grassroots and coalitions**; banks used **meetings and data.**
+- **Diffuse interests won the principle; organized interests shaped the details.** **Events** (the London Whale) can **reopen the fight.**
+- **The closing question:** *is this capture, or regulators learning what they need to know?* Two answers to weigh:
+  - **Capture view:** 400 of 450 meetings, 900 pages of exemptions, loosened in 2019–20 → the industry got the rule it wanted ([capture without corruption](#lb-round2)).
+  - **Learning view:** only banks have the trade data; a rule written without it could ban useful hedging and market making ([implications](#lb-implications)). The regulator **had** to meet them.
+  - *A balanced exam answer:* it depends on whether the regulator had **its own experts** and heard **rivals** (the defences against selective disclosure). Where those were weak, learning slid into capture.
+
+<a id="lb-denmark"></a>
+## Denmark: the inside track *(deck appendix)*
+
+***Core:*** the US is **pluralist** (groups lobby **from outside**). Denmark is **corporatist** (the state invites the main groups **inside**). Danish politics has **even less money**, but also **fewer lobbying rules.** *(from the lecture appendix — AD)*
+
+> **Corporatism:** the state **invites the main organized interests** (employers, unions, farmers) **inside** to negotiate policy **at one table.** *Pluralism:* many groups compete **from outside** for officials' attention.
+
+| | **US pluralism** | **Danish corporatism** |
+|---|---|---|
+| **How business gets in** | lobbying **from outside** | **invited inside** |
+| **Main currency** | **information, money** | **information, compliance** |
+| **Where opponents meet** | Congress, agencies, courts | **at one table** |
+
+- **Why the state needs the groups:** they **know the sector**, and they can **get their members to accept the deal.**
+- **The Danish groups' bargaining chip that US lobbyists lack:** **the ability to deliver, or block, implementation.** *In plain terms:* if Dansk Industri or the unions agree, their members comply; if they refuse, the policy fails in practice. (This is an [outside option](#bg-outside) in bargaining terms.)
+
+**Even less money in Danish politics:**
+- **No PACs, no super PACs**; election campaigns are **short.**
+- **Paid political ads on TV are banned.**
+- Parties get **substantial public funding**, **based on votes.**
+- **Private gifts to parties:** **no cap**, but gifts above about **DKK 20–25,000 cannot be anonymous.**
+- **Critics** (GRECO, Transparency International): donors can **split gifts** to stay under the threshold.
+- *Why even less money than in the US?* (1) **Parties, not candidates, run campaigns** (party lists, proportional representation); see the [US–DK map](#lb-us-dk). (2) **Public funding and the TV-ad ban** lower the need for [private money; the slide text is cut off here].
+
+**Fewer rules on lobbying in Denmark:**
+- **No public lobbying register:** we **do not know who lobbies whom, on what.**
+- **No cooling-off period:** a **minister can move straight** to an interest group or lobbying firm.
+
+> **Cooling-off period:** a waiting time before a former official may lobby her old colleagues. (A rule against the [revolving door](#lb-revolving).)
+
+- The **OECD**, the **Council of Europe (GRECO)** and the **European Commission** have all **recommended rules.**
+- **Yet** Denmark is ranked among the **least corrupt** countries in the world (**CPI 2025: 89/100**).
+- **The question:** *does a high-trust country need lobbying rules? Or does trust make the risk harder to see?* (OECD Anti-Corruption and Integrity Outlook 2026; more in the [next lecture](#lb-next).)
+
+**Corporatism in decline?**
+
+| View | Evidence |
+|---|---|
+| **In decline** | **fewer public committees** with interest groups at the table; groups now **lobby the Folketing and ministers directly** (Rommetvedt et al., 2013) |
+| **Changed, not gone** | the committee system shows "**remarkable stability**" 1975–2010 (Binderkrantz & Christiansen, 2015) |
+
+- **Why would lobbying parliament pay off in Denmark?** (1) **Minority governments:** today's government holds **82 of 179 seats**, so **support parties are pivotal** (recall [Lecture 4.4](#bg-spatial): pivotal veto players). (2) **More media attention**; **more groups competing** for access.
+
+<a id="lb-ghent"></a>
+## Removing a selective incentive: the Ghent system *(deck appendix)*
+
+***Core:*** Danish union membership is high because of the **Ghent system** ([Lecture 4.3](#ca-tools)). Remove or weaken that [selective incentive](#ca-tools), and membership falls. A natural test of Olson. *(from the lecture appendix — AD)*
+
+> **Ghent system:** **unemployment insurance** is run by **union-linked funds**, so **joining the union comes with insurance.** · **Union density:** the **share of workers who are union members.**
+
+| Case | What changed | What happened |
+|---|---|---|
+| **Sweden, 2007** | the government **sharply raised fees** for union-linked unemployment funds | union density **fell from 77% to 71% in two years**, the **largest fall in modern Swedish history** |
+| **Denmark, 2002** | unemployment funds may **recruit across occupations** | cheap **"yellow" unions** grew to about **387,000 members by 2023**, **one in five** union members |
+
+- *In plain terms:* make the "private reward" for joining more expensive (Sweden), or let people get it elsewhere more cheaply (Denmark), and the [free-rider problem](#ca-freerider) comes back.
+- **Why should a firm care?** Fewer members means **weaker [outside options](#bg-outside) in wage bargaining** ([Lecture 4.4](#lecture-tools-4)), and a **weaker claim to speak for "all workers"** in politics.
+
+<a id="lb-next"></a>
+## Bridge: next lecture
+
+***Core:*** today was **legal influence**: access, information and money **within the rules.** *What happens when influence **crosses the line**?* *(from the lecture — AD)*
+
+- **Next: Corruption, Accountability, and Bureaucratic Incentives.** Why does corruption persist, and why is reform so hard? Does Denmark's **high trust** protect it, or **hide the risk**?
+
+---
+
+<a id="lb-cases"></a>
+## Cases & examples
+
+**Why these cases are here.** Each case shows one of the lecture's four tools at work: **organization** (who pays the cost of acting), **information** (cheap talk vs hard data), **money** (how little it buys) and **arena** (whose asset counts where). *Read each case for: who is concentrated and who is diffuse, which channel they used, and in which arena.*
+
+<a id="lb-case-volcker"></a>
+- **The Volcker Rule (2010–2020).** After the 2008 bailouts, Congress banned banks from **proprietary trading** in the **Dodd-Frank Act** (July 2010), over the opposition of the six biggest banks, who had **$5.9bn+ a year** at stake. But Congress left the line between bets, hedges and market making to the agencies. There, industry had about **400 of 450** early meetings, the final rule ran to **900+ pages** with many exemptions, and it was loosened in 2019–20. → **Illustrates:** [Round 1 vs Round 2](#lb-round2): diffuse interests won the principle, organized interests shaped the details ([debrief](#lb-debrief)).
+
+<a id="lb-case-whale"></a>
+- **The London Whale (2012).** A JPMorgan trader in London lost about **$6bn** on a position the bank had described as a **"hedge."** It came while the agencies were writing the Volcker rule, and showed that the banks' central claim ("these are hedges, not bets") could be false. → **Illustrates:** [selective disclosure](#lb-implications) and how **events can reopen the fight.**
+
+<a id="lb-case-afr"></a>
+- **Americans for Financial Reform (2010).** A coalition of unions, the NAACP, MoveOn, AARP and others that mobilized the public for a strict rule, including a **mass letter-writing campaign.** Together with Obama and Paul Volcker, it paid the organizing cost of a diffuse public. → **Illustrates:** [how the many can win](#lb-many); the political entrepreneur in [entrepreneurial politics](#lb-wilson).
+
+<a id="lb-case-boeing"></a>
+- **Boeing's foreign-leasing tax breaks (Baron).** Removing the tax breaks would help all taxpayers a little (large in total, tiny per person) and hurt Boeing a lot (**$200m a year**). Boeing had a strong incentive to act; taxpayers did not. → **Illustrates:** [aggregate vs per capita benefits](#lb-demand) and **entrepreneurial politics** ([Wilson–Lowi](#lb-wilson)).
+
+<a id="lb-case-dst"></a>
+- **Extending daylight saving time (Baron).** Everyone is affected, so the issue was basically majoritarian. But businesses (more sales) and people with night blindness gained a lot; the **DST Coalition** and the **RP Foundation Fighting Blindness** organized them, acting in parallel. Opponents in the western parts of time zones could not organize, and the extension passed. → **Illustrates:** [changing the kind of politics](#lb-wilson) (majoritarian → client) and groups acting in parallel.
+
+<a id="lb-case-sugar"></a>
+- **The US sugar program.** Import barriers worth about **$2bn a year** to producers, costing consumers about **$3–3.5bn a year**, defended with only about **$2m** in campaign giving (a 1,000 : 1 return). → **Illustrates:** [Tullock's puzzle](#lb-tullock) and **client politics.**
+
+<a id="lb-case-ai"></a>
+- **AI safety tests (2023–2025).** AI firms run their own tests: **Meta** topped a ranking with a specially tuned **Llama 4**; **Google and OpenAI** released models before or without safety reports. The US required sharing test results in 2023 but revoked it in 2025; the **EU AI Act** requires the biggest model makers to document and share results. → **Illustrates:** [hard information and selective disclosure](#lb-ai).
+
+<a id="lb-case-vw"></a>
+- **Volkswagen "dieselgate" (2015).** VW's software detected when a car was being tested and cut emissions **only during the test.** → **Illustrates:** [selective disclosure](#lb-selective) at its extreme: the "hard" data itself was gamed.
+
+<a id="lb-case-montana"></a>
+- **Montana Senate race (2026).** **Progressive Vet PAC** spent **$3m+** to help a little-known Democrat, **Alani Bankhead**, win her primary, then dropped her; its treasurer backed the independent **Seth Bodnar.** Bankhead got **12%**, and Republican **Kurt Alme** won. → **Illustrates:** [money matters most when few are watching](#lb-whygive) (primaries), and for **who is on the ballot** rather than how officials vote.
+
+<a id="lb-case-ghent"></a>
+- **Sweden 2007 & Denmark 2002 (Ghent system).** Sweden raised fees for union-linked unemployment funds and union density fell **77% → 71%** in two years; Denmark let funds recruit across occupations and cheap "yellow" unions reached **~387,000** members. → **Illustrates:** what happens when a [selective incentive](#lb-ghent) is removed.
+
+| Case | Main concept |
+|---|---|
+| [Volcker Rule](#lb-case-volcker) | Round 1 vs Round 2; principle vs details |
+| [London Whale](#lb-case-whale) | selective disclosure; events reopen fights |
+| [AFR](#lb-case-afr) | paying the organizing cost of the many; entrepreneurial politics |
+| [Boeing tax breaks](#lb-case-boeing) | per capita vs aggregate benefits; entrepreneurial politics |
+| [Daylight saving time](#lb-case-dst) | changing majoritarian into client politics |
+| [Sugar program](#lb-case-sugar) | Tullock's puzzle; client politics |
+| [AI safety tests](#lb-case-ai) · [VW](#lb-case-vw) | hard information; selective disclosure |
+| [Montana 2026](#lb-case-montana) | money when few are watching |
+| [Sweden/Denmark Ghent](#lb-case-ghent) | selective incentives (Olson) |
+
+---
+
+<a id="lb-terms"></a>
+## Key terms
+
+| Term | Meaning |
+|---|---|
+| Lobbying | any attempt by an organized interest to influence what officials decide (law, rule, enforcement) |
+| Structured pluralism | many competing interests whose action is shaped by government institutions (Baron) |
+| Distributive vs moral stakes | money gained/lost vs beliefs about what is right |
+| Per capita benefits | the benefit to each single member; decides whether that member acts |
+| Substitutes (nonmarket) | other ways to get the same benefit: a market move or another arena |
+| Readiness function | a standing organization monitors issues and is ready to act |
+| Privileged group | a group where one member gains enough to pay the whole cost alone |
+| By-product | political action as a side activity of an organization that exists for another reason |
+| Political entrepreneur | someone who mobilizes or represents a diffuse interest |
+| Rent chain | everyone who shares a firm's gains from a policy (workers, suppliers, towns) |
+| Wilson–Lowi matrix | concentrated/diffuse benefits × concentrated/diffuse harm → four kinds of politics |
+| Interest-group politics | concentrated benefits and harm: both sides organize |
+| Client politics | concentrated benefits, diffuse harm: beneficiaries become officials' "clients" |
+| Entrepreneurial politics | diffuse benefits, concentrated harm: needs an entrepreneur to beat the status quo |
+| Majoritarian politics | diffuse benefits and harm: the majority's preference decides |
+| Cheap talk | a costless message the sender would send whatever the truth |
+| Soft vs hard information | claims the official can't check vs data the official can check |
+| Selective disclosure | reporting only the results that help you |
+| PAC | a committee that pools voluntary donations and gives to candidates within limits |
+| Super PAC | since 2010: unlimited money, may not give to or coordinate with candidates |
+| Dark money | political spending whose source cannot be attributed |
+| Tullock's puzzle | if politics pays so well, why do firms spend so little on it? |
+| Giving as consumption | donating because you care, not to buy policy (Ansolabehere et al.) |
+| Legislative subsidy | lobbyists doing allies' work (drafting, co-sponsors, speeches) |
+| Regulatory capture | an agency serving the industry it regulates; need not be corrupt |
+| Revolving door | movement between government jobs and lobbying/industry |
+| Cooling-off period | a waiting time before a former official may lobby old colleagues |
+| Corporatism | the state invites the main organized interests inside to negotiate policy |
+| Ghent system | unemployment insurance run by union-linked funds |
+| Union density | the share of workers who are union members |
+
+---
+
+<a id="lb-exam"></a>
+## Exam pointers
+
+- **Explain the [Volcker puzzle](#lb-puzzle)** and solve it with [Round 1 vs Round 2](#lb-round2) and the [debrief](#lb-debrief): diffuse interests won the principle, organized interests shaped the details.
+- **Apply [Olson](#lb-olson)** to a lobbying fight, then explain [how the many can still win](#lb-many) (attention, champions, coalition) and [why business has a head start](#lb-business) (by-product, privileged group, always there; $34 : $1).
+- **Use Baron's [demand and supply of nonmarket action](#lb-demand):** aggregate vs per capita benefits, substitutes, and the three cost components (organizing, direct, effectiveness).
+- **Place an issue in the [Wilson–Lowi matrix](#lb-wilson)** and predict who acts and who wins; show how a side can **change the kind of politics** (daylight saving time).
+- **List the [five things lobbyists offer](#lb-what)** and say which side of a fight is rich in which.
+- **Explain [why anyone believes a lobbyist](#lb-info)** (cheap talk vs hard information) and **solve the [AI-company game](#lb-ai)** (EV of Strict = 2; cheap talk changes nothing; silence is informative). Name the risk of [selective disclosure](#lb-selective) and its [defences](#lb-implications).
+- **State [Tullock's puzzle](#lb-tullock)** with the sugar numbers, and answer "why so little money?" with [Ansolabehere et al.](#lb-ansolabehere) and [why give at all](#lb-whygive).
+- **Explain why contributions-and-votes data is [correlation, not causation](#lb-causal)**, and what careful studies find.
+- **Know the [PAC types and limits](#lb-pac)** (Citizens United; why a firm prefers its own small PAC: access).
+- **Assess the [revolving door](#lb-revolving)** (expertise vs connections; the 24% drop) and [whom lobbyists meet](#lb-meet) (legislative subsidy).
+- **Compare the US and Denmark:** [pluralism vs corporatism](#lb-denmark), money rules, lobbying rules, and [the Ghent system](#lb-ghent).
+
+---
+
+<a id="ff-business2"></a>
+## ★ Fun facts & memorable details (Business 5.2: Lobbying)
+
+> The sticky bits from the lobbying lecture.
+
+- **AIG took $170bn of bailout money, then paid $165m in bonuses.** That one detail turned a technical banking rule into a public fight. *(deck)*
+- **"Public opinion will defeat big money."** Barney Frank was right about Round 1, and the banks won much of Round 2 anyway. *(deck)*
+- **400 of 450.** Before the draft Volcker rule, about 400 of 450 meetings with regulators were with the financial industry. *(deck)*
+- **$34 to $1.** For every dollar unions and public-interest groups spend on lobbying, large corporations spend about $34 (Drutman 2015). *(deck)*
+- **Sugar's 1,000 : 1 return.** About $2m in campaign giving protects a program worth about $2bn a year. Tullock's puzzle in one number. *(deck; Ansolabehere et al.)*
+- **The status quo wins 60% of the time.** In 98 random Washington issues, most saw no change at all (Baumgartner et al.). *(deck)*
+- **40% of America's 500 biggest firms had no PAC at all** in 2000, and most PACs don't even give up to the legal limit (Ansolabehere et al.). *(deck)*
+- **Crypto was 44% of all direct corporate election money in 2024.** *(deck)*
+- **The "hedge" that lost $6bn.** JPMorgan's London Whale position was described as a hedge, exactly the category the banks wanted kept out of the ban. *(deck)*
+- **Your old boss is worth 24% of your income.** Ex-Senate staffers' lobbying revenue drops by about a quarter when their senator leaves (Blanes i Vidal et al.). *(deck)*
+- **Silence is informative.** If safe AI models can prove it, a firm that won't show its tests is telling you something. *(deck game)*
+- **Volkswagen's car knew when it was being tested.** *(deck)*
+- **Danish big firms lobby more often than American ones.** About 60–85% of Denmark's top 1,000 firms are lobby-active vs under 40% of US firms the same size. *(deck chart)*
+- **Denmark: no lobby register, no cooling-off period, yet 89/100 on corruption.** Trust, or a blind spot? *(deck appendix)*
+- **Your lecturer has lobbied on Capitol Hill herself.** Slide 7, "Anna on the Hill", shows her badge from a Ukraine Action Summit. *(deck)*
+
+---
+
+<a id="lecture-business-3"></a>
+# Business 5.3: Corruption, Accountability, and Bureaucratic Incentives (AD)
+
+**Required reading:** **Baron**, *Business and Its Environment*, **ch. 10** "Regulation: Law, Economics, and Politics" (pp. 264–273 in the copy provided) · *Optional:* **Claudio Ferraz & Frederico Finan**, "Exposing corrupt politicians: the effects of Brazil's publicly released audits on electoral outcomes," *Quarterly Journal of Economics* 123(2) 2008, pp. 703–745 · *The Economist*, "Corruption in Brazil: the scam that put politicians behind bars" *(not provided — Lava Jato is covered from the deck)* · *Extra shared by the lecturer:* **Ferraz & Finan**, "Electoral accountability and corruption: evidence from the audits of local governments," *American Economic Review* 101(4) 2011, pp. 1274–1311. *(Lecturer: Anna Denisenko — deck "Corruption, Accountability, and Bureaucratic Incentives," Part V Lecture 3.)*
+
+**Theme of the lecture.** [Lecture 5.1](#lecture-business-1) showed that firms are players in the **nonmarket environment** and that regulation is often **demanded by interest groups and supplied by politicians**. Lecture 5.2 showed how firms influence policy **legally** (lobbying). This lecture asks what happens when influence is **illegal**: **corruption.** We treat it as a **principal–agent problem** (citizens delegate power and cannot watch their agents) and as a **market** (officials sell **rents** that government decisions create). We then ask how to fight it — from the top (**monitoring, penalties, smaller rents**) and from the bottom (**elections**, which only work if voters have **information** and politicians have a **future**). We use Brazil's **random audit lottery** (Ferraz & Finan 2008, 2011) as the evidence, and Brazil's **Petrobras / Lava Jato** scandal as the case. The final twist: **anti-corruption enforcement can backfire.** The guiding question is the deck's: ***why is corruption so hard to fight?***
+
+<div class="heart">★ <strong>The heart of the lecture — corruption persists when selling a decision pays more than it is expected to cost.</strong>
+<br>• <strong>Corruption = the abuse of entrusted power for private gain</strong> (Transparency International). It is a <strong>principal–agent problem</strong>: the agent (official) should act for the principal (citizens) but has <em>different goals</em> and is <em>hard to watch</em>.
+<br>• <strong>Officials sell rents.</strong> A bribe deal exists only if <strong>bribe &gt; p × penalty</strong> (the official's expected cost) and <strong>bribe &lt; rent</strong> (the firm's gain). Three levers close the deal range: <strong>monitor more (raise p), raise the penalty, shrink the rent.</strong> <strong>Klitgaard: Corruption = Monopoly + Discretion − Accountability.</strong>
+<br>• <strong>Bottom-up accountability needs information and a future.</strong> Brazil's audit lottery: voters punish corrupt mayors <em>only if they learn about it</em> (much more where <strong>local radio</strong> spreads the news — Ferraz &amp; Finan 2008), and mayors who <strong>can run again</strong> steal about <strong>27% less</strong> than term-limited ones (Ferraz &amp; Finan 2011).
+<br>• <strong>Enforcement can backfire:</strong> corruption <strong>moves</strong> to unwatched channels (displacement), honest officials <strong>stop deciding</strong> (paralysis — the "blackout of pens"), and enforcers <strong>lose credibility</strong> if they look political (Lava Jato).
+<br>• <em>Appendix:</em> corruption can also be a <strong>coordination problem</strong> with a clean and a corrupt <strong>equilibrium</strong> — then fines alone don't help; reform must change <strong>expectations</strong> and push <strong>past the tipping point</strong>.</div>
+
+**Red thread:** *(1) Who is the principal, who is the agent, and why can't the principal watch the agent? (2) What rent is being sold, and is the bribe worth more than its expected cost (p × penalty)? (3) Can voters see it, and does the politician have a future to lose? (4) Could the fix backfire?*
+
+**Key concepts to apply:** *corruption · bribery · kickback · embezzlement · bid rigging · nepotism · facilitation payment · Corruption Perception Index* · ***principal–agent problem** · delegation · chain of delegation* · *rent · **rent-seeking** (legal vs illegal) · corruption as a market* · ***the bribe range** · expected cost (p × penalty)* · ***Klitgaard's formula** (monopoly + discretion − accountability) · spectrum auctions* · *top-down vs bottom-up accountability · **selection vs sanctioning*** · ***natural experiment** · random audits · timing of release · prior beliefs · local media* · ***reelection incentives** · term limits · lame duck · regression discontinuity* · *plea bargains & the prisoner's dilemma* · ***displacement · paralysis · credibility*** · *corruption as a **coordination game** · tipping point* · *(Baron) regulation · delegation & discretion · APA · due process · "arbitrary and capricious" · market imperfections vs political economy.*
+
+---
+
+<a id="cr-where"></a>
+## Where we are: from legal to illegal influence
+
+***Core:*** Part V follows firms into politics, step by step. This lecture is the step where influence becomes **illegal**.
+
+| Lecture | Question | Firms' role |
+|---|---|---|
+| [5.1 Regulation](#lecture-business-1) | Why do governments regulate, and how does that shape strategy? | firms are **players** in the nonmarket environment |
+| 5.2 Lobbying | How do firms influence policy? | influence **legally** (information, access, contributions) |
+| **5.3 Corruption (today)** | What happens when influence is **illegal**? | firms **pay officials** for decisions |
+
+- **The question of the day:** *Why is corruption so hard to fight?* Everyone says they oppose it. Yet it survives in rich and poor countries alike.
+- **Don't mix up the three words** (the review class flagged "terminology soup" as a common exam mistake):
+
+| Term | What it is | Legal? | Example |
+|---|---|---|---|
+| **Lobbying** (5.2) | giving information, access, contributions to influence policy | **legal** (rules on disclosure) | a firm's association briefs MPs on a bill |
+| **Regulatory capture** ([5.1](#lecture-business-1)) | an agency ends up serving the industry it regulates, not the public | usually **legal** — a slow drift | a regulator staffed by ex-industry people writes industry-friendly rules |
+| **Corruption** (5.3) | an official **abuses entrusted power for private gain** | **illegal** | a director awards an overpriced contract for a kickback |
+
+→ *In plain terms:* lobbying and capture bend policy **through legal channels**; corruption **buys** a decision under the table.
+
+<a id="cr-what"></a>
+## ★ What is corruption?
+
+***Core:*** the standard definition comes from **Transparency International** (TI), the anti-corruption NGO.
+
+> **Corruption:** the **abuse of entrusted power for private gain.**
+
+- **Key idea:** the official is **supposed to act for others**, but **acts for himself**. *In plain terms:* someone was trusted with power that belongs to the public (a permit, a contract, a budget) and uses it to enrich himself or his friends.
+- Each word matters: **entrusted** (the power was handed over — it is not his own), **abuse** (used against its purpose), **private gain** (money, gifts, jobs for family, campaign cash).
+- This definition already points to the **principal–agent** frame below: "entrusted" = **delegated**.
+
+<a id="cr-forms"></a>
+## Common forms of corruption
+
+***Core:*** five forms recur. Learn them as a set — each is a different way to turn public power into private gain.
+
+| Form | What happens | Plain example |
+|---|---|---|
+| **Bribery** | paying an official **for a decision** (a permit, a contract, a lighter fine) | a builder pays the inspector to approve a building that fails safety rules |
+| **Kickback** | a **secret share of a contract's price** paid **back** to the official who awarded it | the official awards a 100m contract; the firm quietly returns 3m to him |
+| **Embezzlement** | an official **stealing public money directly** | a civil servant transfers agency funds to her own account |
+| **Bid rigging** | fixing **in advance** who wins a public contract | firms agree who will "win" each tender and the others bid high on purpose |
+| **Nepotism** | giving jobs or contracts to **family and friends** | the mayor's brother's firm gets every school-lunch contract |
+
+**These forms in the Brazilian audit data** (Ferraz & Finan 2008, 2011). The audits found three main **"corruption technologies"** in town halls, often used **together**:
+
+| Type in the audits | What it means | Real example from the reports |
+|---|---|---|
+| **Fraud in procurement** (bid rigging, nepotism) | no call for bids, too few bidders, fake bids from **"phantom firms"** that exist only on paper | **Itapetinga (Bahia):** 12 of 16 school-lunch tenders got **one** bid — each call was posted **one hour** before the deadline, and only a firm owned by the **mayor's brother** made it |
+| **Diversion of funds** (embezzlement) | money "disappears" from accounts, or goods are "bought" with **fake receipts** but never delivered | **Capelinha (Minas Gerais):** R$166,000 of fake receipts for medical goods that never reached the stock |
+| **Over-invoicing** (kickback) | paying far **above market price** | **São Francisco do Conde (Bahia):** a ~R$1m road billed at R$5m; the firm later gave the mayor's family an apartment worth R$600,000 |
+
+- Other common tricks: **unfinished public works** (paid for, never completed), restrictive tender rules that only a friendly firm can meet (**Caculé, Bahia:** a sports complex tender demanded R$100,000 capital and a specific certificate — only the one firm paying kickbacks qualified), and public projects that benefit the mayor directly (**Paranhos:** a rural electrification project that reached the mayor's own farm).
+
+<a id="cr-line"></a>
+## Where is the line? One payment, three countries
+
+***Core:*** whether a payment counts as corruption **depends on the law** — and laws differ. The deck's test case:
+
+> *At a foreign port, a customs officer demands **$50** to stamp a firm's paperwork **today rather than next month**. The firm is **entitled** to the stamp; payment only **speeds it up**.*
+
+This is a **facilitation payment** — a small payment to speed up a **routine** action the official must perform anyway.
+
+| Country | Law | Verdict on the $50 |
+|---|---|---|
+| **United States** | **FCPA** (Foreign Corrupt Practices Act) | **potentially legal** — the FCPA **exempts** payments that expedite **routine, non-discretionary** government actions |
+| **United Kingdom** | **Bribery Act** | **illegal** — **no exception** for facilitation payments |
+| **Denmark** | Danish criminal law | **legally ambiguous** — small facilitation payments may be exempt in limited cases, but the exception is **poorly defined** (OECD, 2025) |
+
+- **Why the US draws the line at "non-discretionary":** if the official has **no choice** (he must stamp valid papers), the payment buys **speed**, not a **decision**. Once the official **can decide** (who gets the permit), paying him buys the decision — that is bribery. *Keep this word **discretion** in mind — it is a term in Klitgaard's formula below.*
+- **Business lesson:** a firm operating in many countries faces the **strictest** law that applies to it. The same $50 can be routine in one office and a crime in another.
+
+<a id="cr-cpi"></a>
+## Measuring corruption: the Corruption Perception Index
+
+***Core:*** corruption is **hidden**, so it is hard to measure. The best-known index measures how corrupt a country **looks** to insiders.
+
+![Bar chart of the Corruption Perception Index 2025 (100 = very clean): Denmark 89, Sweden 80, Germany 77, UK 70, US 64, China 43, Brazil 35, Russia 22. Side note: CPI is a 0–100 score based on surveys of experts and business people; Denmark 1st of 182; US 64, down from 76 a decade ago; Brazil 35.](figures/l-corrupt-cpi.png)
+
+**How to read it.** Each bar is a country's **CPI 2025** score — **longer = cleaner** (100 = very clean, 0 = very corrupt). **Denmark (89) ranks 1st of 182**; the **US (64)** has fallen from **76** a decade ago; **Brazil (35)** — our case country — sits near **China (43)** and above **Russia (22)**.
+
+- **What the CPI is:** a score from 0 to 100, based on **surveys of experts and business people**. *In plain terms:* it measures **perceived** corruption — what informed people **believe** — not corruption actually caught.
+- **The limit:** perceptions can lag reality or follow scandals. Ferraz & Finan (2011) make exactly this criticism: most studies used **perception indices** and **cross-country comparisons**, where too many other differences between countries get in the way. Their fix was an **objective** measure: money **actually found stolen** by auditors, compared **within one country** ([see below](#cr-ff2011)).
+- **Link to [Lecture 3 (regimes)](#lecture-3):** the clean end of the chart is **liberal democracies** (Denmark, Sweden); the bottom includes **Russia**, an electoral-authoritarian regime ([regime taxonomy](#c3-taxonomy)). This fits the lecture's logic: bottom-up accountability needs **free elections and a free press** — exactly what non-democracies restrict.
+
+---
+
+<a id="cr-pa"></a>
+## ★ Corruption as a principal–agent problem
+
+***Core:*** citizens **cannot run the country themselves**, so they **delegate**. Every delegation creates a gap that corruption can use.
+
+> **Principal / agent:** the **principal** delegates a task; the **agent** does it on the principal's behalf.
+
+**Delegation has a built-in trade-off:**
+
+| | |
+|---|---|
+| **Gain** | the agent has **expertise and time** you do not have |
+| **Cost** | the agent may **want different things** |
+
+**The chain of delegation.** Voters choose politicians; politicians hire bureaucrats to run agencies and **state companies**; those officials sign contracts with firms.
+
+![A chain of boxes: Citizens/taxpayers (principal) → elect → Politicians (agent & principal) → appoint → Bureaucrats/state-firm managers (agent) → contract → Firms (third party). A dashed red arrow labelled 'bribe' runs from Firms back to the bureaucrats. A brace marks politicians and bureaucrats as 'the state'.](figures/l-corrupt-principal-agent.png)
+
+**How to read it.** Read **left to right**: each arrow is a **delegation** (elect, appoint, contract). Politicians are **both** — agents of voters and principals of bureaucrats. **Firms** are a **third party**: not part of the chain, but the dashed **bribe** arrow shows how they can pull the agent away from the principal.
+
+- **Two conditions make the problem:** at each link (1) the agent's **goals may differ** from the principal's, and (2) the agent's **actions are hard to see** (*in plain terms:* the principal can't check every decision — it's **asymmetric information**, as in [Lecture 4.4](#bg-why)).
+- **Corruption, in this frame:** an **agent uses delegated power for private gain, at the principal's expense.**
+- **Worked example.** Taxpayers (principal) fund a road. The minister (agent of voters) appoints a roads director (agent of the minister). A construction firm offers the director 2m to award it a 100m contract that a rival would do for 80m. The director gains 2m; taxpayers lose 20m. The minister and voters **can't easily see** that 80m was possible — so the agent can get away with it.
+- **Links back:** the bureaucracy's **principal–agent problem** appeared in [Lecture 4](#lecture-4) (unelected officials with expertise may expand budgets or take bribes), and principal–agent models are a core tool of **rational-choice institutionalism** in [Lecture 6](#l6-ht). The **review class** names this the lecture's theory: *"agents abuse delegated power when the principal cannot watch or punish them."*
+
+---
+
+<a id="cr-petrobras"></a>
+## Case: inside the Petrobras scheme (Operation Car Wash)
+
+***Core:*** the deck's big case shows the principal–agent chain breaking at **every** link at once — and what finally broke the scheme. *(Source in deck: Chaves & Raufflet, HEC case.)*
+
+#### How it was found
+
+- **Petrobras** is Brazil's **state-controlled oil giant** — a **state firm**, so its managers are **agents** in the chain above.
+- **2007:** huge **offshore oil discoveries**. Petrobras plans **billions** in new refineries and platforms → enormous contracts to award.
+- **2014:** federal police investigate **money laundering** (*in plain terms:* hiding where illegal money came from) by currency dealers. One dealer operates from a **petrol station with a car wash** — hence the name **Operation Car Wash (*Lava Jato*)**.
+- Following the bank transfers, police find that a dealer bought a **luxury Range Rover** for **Paulo Roberto Costa**, a **former Petrobras director**. The investigation begins.
+
+<a id="cr-triangle"></a>
+#### The "politician–government–contractor triangle"
+
+![A triangle diagram: Parties (governing coalition) 'select' Petrobras directors (appointed by parties); Petrobras directors give 'overpriced contracts' to the 'Club of 16' (construction cartel); the Club of 16 pays '1–3% of each contract' back to the Parties.](figures/l-corrupt-petrobras-triangle.png)
+
+**How to read it.** Follow the arrows **round the triangle**: the **governing parties** pick (appoint) Petrobras **directors** → the directors award **overpriced contracts** to a **cartel** of 16 construction firms (the **"Club of 16"**) → the cartel pays **1–3% of each contract** back to the **parties**. Money flows in a circle, and the **taxpayer** pays the overprice.
+
+- **The numbers:** each contract carried an **extra 10–20% margin** for the firm and a **1–3% kickback** for a party.
+- **The disguise:** much of the party share was dressed up as **"campaign contributions"** — i.e. illegal kickbacks looked like **legal** political money (the line between lobbying and corruption blurs here).
+- **All five forms at once:** **bid rigging** (the cartel decided winners), **kickbacks** (1–3%), **bribery** (the Range Rover), **nepotism/patronage** (party-appointed directors).
+- **Principal–agent reading:** **voters → politicians** failed (parties used Petrobras as a cash machine), **politicians → directors** failed (directors were chosen *for* the scheme), and **firms** paid both. The **checkers were part of the scheme** — see the wrap-up point "monitors need monitoring."
+
+<a id="cr-plea"></a>
+#### What broke the scheme: plea bargains and the prisoner's dilemma
+
+- **Plea bargains:** a **2013 law** gave **lighter sentences** to defendants who give **evidence against others**.
+- **Costa first refused** to talk. **After five months in jail**, he took a deal. **Then dozens of executives** followed.
+- **Why it worked — the prisoner's dilemma "resolved"** ([Lecture 4.2](#rc-pd)): as long as **no one** talks, everyone is safe. But once **one insider may talk**, staying silent risks the **full sentence** while someone else gets the discount. So **talking first** becomes **each insider's best choice**. *In plain terms:* the plea-bargain law turned the conspirators' loyalty into a race to confess. The same logic drives the EU's cartel **leniency programme** ([EU IV](#eu4-leniency)).
+- **The US link:** Petrobras was **listed in New York**, so it fell under the **US FCPA**, which bans bribing officials abroad. In **2018** Petrobras paid US authorities **$853 million**. → *Firms carry the anti-bribery law of every market whose capital they use.*
+
+---
+
+<a id="cr-rent"></a>
+## ★ What is being sold? Rents and rent-seeking
+
+***Core:*** before asking how to fight corruption, ask **what is for sale**. The answer: **government decisions are worth money to firms.**
+
+> **Rent:** profit **above** what a firm would earn under **normal competition** — e.g. a **licence that keeps rivals out**, or an **overpriced contract**.
+
+> **Rent-seeking:** spending resources to **get or keep a rent**.
+
+| Rent-seeking | Channels | Covered in |
+|---|---|---|
+| **Legal** | lobbying, campaign contributions | 5.2; [5.1](#lecture-business-1) (US sugar) |
+| **Illegal** | bribes, kickbacks | today |
+
+- *In plain terms:* if a decision can make a firm 100 richer than competition would, the firm will **spend up to 100** to get it — on lobbyists if that works, on bribes if that works.
+- **Baron's lens — corruption as a market.** Baron looks at regulation as a **market**: regulation is often **demanded by interest groups and supplied by politicians** (the interest-group view from [Lecture 5.1](#lecture-business-1)). Corruption is the same market with the **price paid under the table**. *The deck draws this from Baron; see the [Baron ch. 10 section](#cr-baron) for the regulation chapter itself.*
+- **Where do rents come from?** Mostly from the state's own rules: entry licences (taxi medallions, broadcast licences), public contracts, import quotas, permits. Baron's list of what regulation does ([below](#cr-baron-what)) is in effect a **list of rents** that could be sold.
+
+<a id="cr-bribe"></a>
+## ★ Deal or no deal? The bribe range
+
+***Core:*** treat a bribe as a **deal between two rational actors** ([Lecture 4.2](#rc-expected)). A deal happens **only if both sides prefer it** — exactly like the **bargaining range** of [Lecture 4.4](#bg-conflict).
+
+**The set-up (deck).** A firm earns an **extra rent of 100** if an official **rigs a tender** for it. If caught, the official **loses 500** (job, fine, prison). The chance of being caught is **p**.
+
+<div class="formula"><span class="flabel">The two conditions for a bribe deal</span>Official accepts if <strong>bribe &gt; p × 500</strong>   ·   Firm pays if <strong>bribe &lt; 100</strong></div>
+
+*Reads:* the official takes the money only if it beats his **expected cost** of being caught; the firm pays only if the bribe is **less than the rent** it gains. — **p** = probability of being caught · **500** = the official's loss if caught (penalty) · **p × 500** = his **expected cost** · **100** = the **rent** (the firm's extra profit).
+
+| p (chance of being caught) | Official's expected cost (p × 500) | Bribe range |
+|---|---|---|
+| **0.10** | 50 | **50 to 100** |
+| **0.15** | 75 | **75 to 100** |
+| **0.30** | 150 | **none: no deal** (the official wants ≥150; the firm pays ≤100) |
+
+- **Reading the table:** as **p** rises, the official demands more, and the range **shrinks**. At **p = 0.20**, expected cost = 0.20 × 500 = **100** = the rent → the range **vanishes**. Above that, **no bribe works for both.**
+- **Deck's lesson: more monitoring and higher cost make bribes more expensive** — until they price the deal out of existence.
+- **Who gets the surplus inside the range?** That is **bargaining** ([Lecture 4.4 — outside options](#bg-outside)). If the firm could go to **another** official (no monopoly), officials would undercut each other down toward the expected cost. If the official is the **only** gatekeeper, he can push the bribe toward 100. → This is why **monopoly** appears in Klitgaard's formula below.
+
+![A graph with 'penalty if caught' (0 to 1,000+) on the x-axis and 'value' (0 to 200) on the y-axis. A dashed horizontal line at 100 is the rent; a purple line rising from the origin is the official's expected cost with p = 0.10. The shaded triangle between them, left of where they cross at a penalty of 1,000, is labelled 'bribes that work for both'.](figures/l-corrupt-bribe-range.png)
+
+**How to read it.** The **x-axis** is the **penalty if caught**; the **purple line** is the official's **expected cost** (p × penalty, with p = 0.10) — it rises as the penalty rises. The **dashed line** is the **rent (100)**. A bribe works when it sits **above** the purple line (the official accepts) and **below** the dashed line (the firm pays) — the **shaded area**. The two lines **cross at a penalty of 1,000** (0.10 × 1,000 = 100): with any bigger penalty, **no bribe works**.
+
+**Try it (review class):** a permit is worth **200** extra to a firm; if caught the official loses **1,000**. Use the two conditions to find the bribe range at p = 0.05, 0.15 and 0.25 — and ask what happens to the rent line if the permit is **sold at an auction** instead.
+
+<a id="cr-levers"></a>
+## ★ Three ways to fight corruption
+
+***Core:*** the graph shows **three levers** — each one shrinks the shaded "bribe range".
+
+![The same graph after reforms: the expected-cost line is steeper (p = 0.15 instead of the faded p = 0.10); the rent line has dropped from 100 (faded) to 50; an orange arrow moves the penalty right from about 200 to about 450, past the point where the steeper line crosses the rent of 50. The remaining shaded bribe range is a small triangle. Side text: 1. Monitor more — a higher p makes the purple line steeper; 2. Shrink the rent — less to sell lowers the dashed line; 3. Raise the penalty — a bigger punishment moves us right; past the crossing, no bribe works.](figures/l-corrupt-three-ways.png)
+
+**How to read it.** Compare with the previous graph. **(1)** The purple line is **steeper** (p = 0.15) → the official's expected cost rises faster. **(2)** The dashed rent line has **dropped to 50** → there is less to pay with. **(3)** The orange arrow moves the penalty **right** (≈200 → ≈450): it crosses the point where the steeper line meets the rent of 50 (0.15 × penalty = 50 → penalty ≈ **333**). Past that crossing, the official's expected cost (0.15 × 450 ≈ **67.5**) is **above** the rent (50) → **no bribe works.**
+
+| Lever | What it changes on the graph | In practice |
+|---|---|---|
+| **1. Monitor more** | higher **p** → purple line **steeper** | auditors, inspections, whistle-blower hotlines, random audits |
+| **2. Shrink the rent** | less to sell → dashed line **lower** | auctions, competition, fewer licences, simpler rules |
+| **3. Raise the penalty** | bigger punishment → **move right** along the x-axis | prison, fines, losing pension, firm debarment |
+
+- **Same logic as [Lecture 4.2's firm problem](#rc-expected):** there, a firm cheated because the gain (1m) beat the expected fine (0.1 × 5m = 0.5m). Here, the official cheats because the bribe beats p × penalty. **Good intentions don't change behaviour; expected costs do.**
+- **Worked example of choosing a lever.** Rent 100, penalty 500, p = 0.10 → range 50–100. To kill the deal: **raise p** to above 0.20 (double the auditing); **or raise the penalty** above 1,000 (double the punishment); **or shrink the rent** below 50 (e.g. by auctioning the contract so there is little extra profit). One lever is often **cheaper** than another — the FCC case below shrank the rent to **zero**.
+
+<a id="cr-klitgaard"></a>
+## ★ Klitgaard's corruption formula
+
+***Core:*** **Robert Klitgaard's** famous formula summarises **where** corruption grows.
+
+<div class="formula"><span class="flabel">Klitgaard's corruption formula</span>Corruption = <strong>M</strong>onopoly + <strong>D</strong>iscretion − <strong>A</strong>ccountability</div>
+
+*Reads:* corruption is more likely the more **monopoly** and **discretion** an official has, and the less **accountability** he faces. — **Monopoly** = can the firm **go elsewhere** for the permit? · **Discretion** = **what the official can decide** (how much freedom he has to choose) · **Accountability** = the **chance that someone checks, and punishes**, the decision.
+
+| Term | Question to ask | Raises corruption when… | Link to the graph |
+|---|---|---|---|
+| **Monopoly (M)** | Can the firm go elsewhere? | one office, one official, one gate | **M + D create the rent** that can be sold (**dashed line**) |
+| **Discretion (D)** | What can the official decide? | vague rules, "judgement," no fixed criteria | (same — together they make the rent sellable) |
+| **Accountability (A)** | Does anyone check and punish? | no audits, no courts, no press, no elections | **A = monitoring and penalties** (**purple line**) |
+
+- **Worked example — a building permit.** One municipal office issues all permits (**monopoly**); the officer can approve or delay "as he sees fit" (**discretion**); nobody reviews his files (**low accountability**). → High corruption risk. **Fixes:** let firms apply at **any** of several offices (cut M), publish **clear criteria** and an automatic approval deadline (cut D), **random audits** of files plus **published** results (raise A).
+- **Link to the facilitation payment:** the US FCPA exempts payments for **non-discretionary** acts because **D = 0** there — the official has nothing to sell but speed.
+
+<a id="cr-fcc"></a>
+## US example: shrink the rent (FCC spectrum auctions)
+
+***Core:*** the cleanest way to stop selling a decision is to **stop having a decision to sell**.
+
+- For decades, the **Federal Communications Commission (FCC)** gave **radio spectrum licences away for free**, picking winners **by its own judgment** (high **discretion**; the licence = a big **rent** for the winner).
+- **1995:** it **switched to auctions** — the **highest bidder wins**.
+- The **first auction raised $7 billion**; by **2011**, auctions had raised **$50 billion**.
+- **Why it works:** there is **no discretion** over who wins, and the **rent goes to the public**, not to the lucky firm → **M and D are removed.** *In plain terms:* the money that firms would have spent on lobbying or bribes for a free licence now goes to the treasury as the auction price.
+- **Baron link:** auctions are one of the **"market-like mechanisms"** that the **deregulation** movement substituted for **regulatory allocation** ([Baron's periods of regulation](#cr-baron-periods)); "allocating public resources (spectrum allocations)" is on Baron's list of what regulation does.
+
+---
+
+<a id="cr-accountability"></a>
+## Fighting corruption through accountability: two ways
+
+***Core:*** accountability (the **A** in Klitgaard) comes from **above** or from **below**.
+
+| Direction | Who monitors whom | Tools | What it does |
+|---|---|---|---|
+| **Top-down** | the **state** monitors **its own agents** | auditors, police, prosecutors, courts | raises the **chance and the cost** of being caught (p and the penalty) |
+| **Bottom-up** | **citizens** monitor **politicians** | elections, media, NGOs | works **only if voters know** what politicians did |
+
+- **Weak spot of top-down:** the monitors are agents too — **"monitors need monitoring"** (Petrobras's directors and parties were part of the scheme).
+- **Weak spot of bottom-up:** voters rarely **see** corruption. The rest of this part asks whether **giving voters information** fixes that.
+- **Regime link ([Lecture 3](#lecture-3)):** bottom-up accountability assumes **free elections and media**. In an electoral-authoritarian regime like Mexico under the PRI, **clientelism and fraud** blunted the vote ([Mexico](#c3-mexico)); in a personalist regime like Abacha's Nigeria, the ruler **looted ~$3 billion** with no electoral check at all ([Nigeria](#c3-nigeria)).
+
+<a id="cr-elections"></a>
+## ★ What can elections do? Selection and sanctioning
+
+***Core:*** voters can use elections in **two** ways. Both need **information**.
+
+| Channel | How it works | What it needs |
+|---|---|---|
+| **Selection** | voters **pick good politicians** and **throw out bad ones** | voters can tell who is bad |
+| **Sanctioning** | a politician **who wants to be re-elected behaves well**, because voters will **punish** bad behaviour | voters can see behaviour **and** the politician **wants a future in office** |
+
+- *In plain terms:* **selection** = *who* holds office (filter out the crooks). **Sanctioning** = *how* office-holders behave (the threat of losing keeps them honest).
+- **Both need information.** If voters **cannot see** corruption, they **cannot select against it**, and politicians have **no reason to avoid it**.
+- **Rational-choice link ([Lecture 4.2](#rc-incentives)):** politicians as **"single-minded seekers of re-election"** (Mayhew) — sanctioning only bites if re-election is **possible and at risk**.
+- **The research question:** *if we give voters information, do they use it?* → Brazil's audit lottery.
+
+<a id="cr-lottery"></a>
+## Brazil's audit lottery (2003–2015)
+
+***Core:*** Brazil built a **random** anti-corruption audit — fair for politics, and a gift for researchers.
+
+**How the program works** (deck + Ferraz & Finan):
+- **Who:** a federal agency, the **CGU** (*Controladoria Geral da União*, the Comptroller General), audits how **towns spend money sent from the national government**. Started **May 2003** under President **Lula**.
+- **Lottery:** towns are picked by **public lottery**, drawn **together with the national lotteries**, in front of **journalists, party representatives and civil society**. First draw: **26** towns (one per state); later **50**, then **60** per lottery. Eligible: all towns under **450,000** inhabitants (≈**92%** of Brazil's ~5,500 municipalities).
+- **The audit:** **10–15 auditors** (hired by competitive exam, well paid, trained, supervised) spend **about a week** checking accounts **and visiting projects** (does the school exist? was the medicine delivered?), and meet local citizens to hear complaints.
+- **Reports** go to the federal audit court (TCU), **prosecutors**, the **town council** — and a summary goes **online and to the media**.
+
+**Why a lottery, rather than auditing the towns you suspect most?**
+
+| Reason | In plain terms |
+|---|---|
+| **Credibility** | the government **cannot target political rivals** — the draw is public, so an audit is not an attack |
+| **Bonus for researchers: a natural experiment** | **chance**, not politics, decides who gets audited, so audited and un-audited towns are **alike on average** — any difference afterwards is caused by the audit |
+
+> **Natural experiment:** a real-world situation where **chance** (here, a lottery) sorts units into "treated" and "untreated" groups, as in a scientific experiment — even though no researcher designed it.
+
+---
+
+<a id="cr-ff2008"></a>
+## ★ Ferraz & Finan (2008): do voters punish corruption when they learn about it?
+
+***Core:*** **yes — if the information reaches them.** Corrupt mayors exposed **before** the election lost votes; the effect was **much stronger where local radio** spread the news; honest mayors were **rewarded**.
+
+<a id="cr-ff2008-design"></a>
+#### The research design, in plain language
+
+- **The problem with ordinary studies:** voters usually get information about politicians **non-randomly** (better-educated places read more news; rivals leak scandals strategically). So you can't tell if the **information** changed votes or something else did.
+- **The trick — timing:** town elections were held in **October 2004**. **By chance** (the lottery date), some towns were **audited and published before** the election, others **after**.
+  - **Audited before (treatment):** voters **could know** the findings — **205** towns.
+  - **Audited after (control):** same kind of audit, but voters **could not know** before voting — **168** towns.
+- **Compare like with like:** compare mayors with the **same amount of corruption found**. A mayor with 3 violations exposed **before** the vote vs a mayor with 3 violations exposed **after**. The only difference is whether voters **knew**.
+- **Why only first-term mayors (373 towns):** only they could **run again** in 2004 (Brazil allows **two consecutive terms**). Second-term mayors can't be "punished" at the polls.
+- **Measuring corruption:** the authors read each report and **counted violations** of three kinds — **procurement fraud, diversion of funds, over-invoicing** ([forms above](#cr-forms)). **73%** of sampled towns had at least one; the average was **1.74**.
+- **Checking the lottery worked:** the two groups were **balanced** — of **90** characteristics compared, only **3** differed (by chance). Corruption levels were also similar in both groups.
+
+<a id="cr-ff2008-results"></a>
+#### Result 1: the average effect hides the story
+
+- **On average**, towns audited before the election re-elected their mayor only **3.6 points less** often — **not statistically significant**.
+- **Why so small?** Because the effect depends on **what was found** compared to what voters **already believed** (their **prior beliefs**). If voters **assumed** their mayor stole a lot and the audit found **nothing**, the news **helps** him. If the audit found **more** than they assumed, it **hurts**. Averaging the two cancels out.
+
+<a id="cr-ff2008-level"></a>
+#### Result 2: by corruption level — audits lower corrupt mayors' re-election
+
+![Line chart of re-election rates (y-axis, 0.2–0.6) against the number of corrupt violations found (x-axis: 0, 1, 2, 3, 4+). The 'postelection audit' line (circles) stays flat around 0.40–0.43. The 'preelection audit' line (triangles) starts at about 0.54 with 0 violations, crosses the flat line near 1 violation, and falls to about 0.31 at 2 and 0.20 at 3 violations, rising to about 0.30 at 4+.](figures/l-corrupt-ff2008-reelection.png)
+
+**How to read it.** The **x-axis** is how many corrupt violations auditors found; the **y-axis** is the share of mayors **re-elected**. **Circles (audited after the election)** = voters **didn't know** → the line is **flat (~40%)**: without information, corruption **doesn't affect** votes. **Triangles (audited before)** = voters **knew** → a **steep downward slope**: clean mayors do **better** (~54%), corrupt ones **much worse** (~20% at 3 violations). The lines **cross at about 1 violation** (the median) — below it, voters had **over**-estimated corruption; above it, they had **under**-estimated it.
+
+- **Headline numbers:** with **2 violations** found, a pre-election audit cut re-election by **7 percentage points — about 17%** of the control group's rate (deck: "re-election about 17% lower"). With **3 violations**, almost **14 points**. Each extra violation reduced re-election by roughly **7 points** (≈16% of the 43% baseline) once a handful of extreme outliers is set aside.
+- **Watch the units:** "**17%** lower" is a **relative** fall (7 points out of ~41%), **not** 17 percentage points. Say it precisely in an exam.
+- **Interpretation:** voters **do care** about corruption, **update their beliefs** when given credible information, and **punish** corrupt politicians.
+
+<a id="cr-ff2008-radio"></a>
+#### Result 3: the effect is stronger with information — local radio
+
+- **Why radio?** In small Brazilian towns, newspapers barely matter (Brazil has only **42 newspaper copies per 1,000 people**; low education). Since **redemocratisation in the 1980s** (the end of the military regime — [Lecture 3: Brazil](#c3-brazil)), **local AM radio** has become *the* source of local political news, with call-in shows where listeners complain about bad services and scandals. **34%** of municipalities have a local AM station; only **8%** have local TV.
+
+![Bar chart for mayors with 3 violations found and audited before the election: change in re-election chance is −3.7 points where there is no local radio, and −16 points where there is a local radio station. Side text: same audit, same violations; the difference is a local radio station that reports the findings; without radio voters barely react; with radio corrupt mayors are punished hard; information is a public good — media make it cheap for each voter.](figures/l-corrupt-radio.png)
+
+**How to read it.** Both bars are **the same audit, same 3 violations**. The **only** difference is whether a **local radio station** exists to report the findings. **No radio: −3.7 points** (voters barely react). **Local radio: −16 points** (corrupt mayors punished hard).
+
+- **The flip side:** where **no** corruption was found **and** radio existed, the audit **raised** the mayor's re-election chance by **17 points** — radio **promotes honest** politicians too (better **selection**).
+- **Why media matter — information is a public good** ([Lecture 4.3](#ca-goods)): every voter benefits from knowing what the mayor did, but **no single voter** wants to pay the cost of digging through audit reports (**free-riding**, [Lecture 4.3](#ca-freerider)). Media make the information **cheap for each voter**.
+- **Caveat:** radio stations were **not** randomly placed. So radio towns might differ in other ways (education, size, inequality). The authors **control** for these (and use the share of households owning a radio instead) — the radio effect survives.
+
+<a id="cr-ff2008-checks"></a>
+#### Could something else explain it? (the authors' checks)
+
+| Worry | Their answer |
+|---|---|
+| **Corrupt auditors** — mayors facing an election might bribe them for a clean report | auditors are well paid, hired by exam, supervised; officials report **no bribe offers**; corruption levels were **balanced** in both groups; **no** favourable treatment for mayors from the governor's or president's party, or with narrow past wins |
+| **Voters punished incompetence, not corruption** | no link between violations and re-election in the **after** group; mayor's education unrelated to corruption |
+| **The audits changed campaigns, not votes** | effects did **not** differ by how close to the election the audit came; no effect via campaign contributions |
+| **Pre-existing differences** | a **placebo** test on the **2000** election shows no "effect" — as expected, since the audits hadn't happened yet |
+
+- **Anecdote from the paper:** in **Viçosa (Alagoas)**, the challenger broadcast the audit report on **pamphlets and a big TV screen downtown**; the corrupt mayor **lost by 200 votes** and blamed the CGU.
+- **The bigger lesson (conclusion):** an **informed electorate** strengthens accountability, and **local media** help **screen out bad politicians and promote good ones**.
+
+<a id="cr-ff2011"></a>
+## ★ Sanctioning needs a future: term limits (Ferraz & Finan 2011)
+
+***Core:*** the **sanctioning** channel only works if the politician **can run again**. Brazilian mayors who can seek re-election **steal about 27% less** than mayors who can't.
+
+- **Brazilian mayors** can serve **only two terms in a row**. A **first-term** mayor can run again → has a **future** to protect. A **second-term** mayor cannot → he is a **"lame duck"** (*in plain terms:* someone still in office but with no re-election to win, so voters' threat no longer reaches him).
+- **Deck's question:** *Danish MPs face no term limits. What does this predict?* → **The incentive channel is always "on":** every politician has a **future election to protect.**
+
+<a id="cr-ff2011-theory"></a>
+#### The theory: a corrupt politician pretends to be honest — while he has a future
+
+Ferraz & Finan use a simple **political agency model** (from Besley). There are **honest** and **corrupt** politicians, and voters **can't tell them apart** directly — they only see results. A corrupt mayor in his **first** term faces a choice:
+
+<div class="formula"><span class="flabel">When a corrupt first-term mayor behaves</span>stay clean if  <strong>r₁ ≤ δ × (μ + E)</strong></div>
+
+*Reads:* a corrupt mayor **behaves well** in term 1 if what he could steal **now** is **smaller** than what a **second term** is worth to him. — **r₁** = the rent he could grab in term 1 · **δ** = how much he values the future (a discount factor below 1) · **μ** = the rent he expects to grab in term 2 · **E** = **"ego rents"** — the pleasure, status and perks of simply holding office.
+
+- **Tiny worked example:** he could steal **100** now. If he behaves, he expects to steal **80** in term 2 and enjoy office worth **40**; he values the future at **0.9**. Future value = 0.9 × (80 + 40) = **108 > 100** → he **behaves** in term 1, wins re-election… and in term 2 (no future left) he **steals**.
+- **Prediction:** **second-term (lame-duck) mayors are more corrupt** than first-term mayors. Also: the gap should be **bigger** where voters would **notice** (visible corruption) and where elections are **competitive**.
+
+<a id="cr-ff2011-design"></a>
+#### The research design, in plain language
+
+- **Data:** the same CGU audits — **476** towns audited **before** the 2004 elections (first 11 lotteries), covering spending in **2001–2003**: **270** with a first-term mayor, **206** with a second-term mayor. Re-election for mayors was only **allowed from 1997** (a constitutional amendment), so the 2001–2004 term mixes both types.
+- **New measure:** **the share of audited money involved in corruption** (diversion, procurement fraud, over-invoicing) — an **objective**, money-based measure, not a perception.
+- **Comparison:** first-term vs second-term mayors, audited **at the same time in the same state**, with many controls.
+
+<a id="cr-ff2011-results"></a>
+#### The main result: 27% less stealing with a future
+
+- Corruption = **5.5%** of audited funds under first-term mayors vs **7.4%** under second-term mayors → a **1.9-point** gap = **27% less** corruption when the mayor can be re-elected.
+- **In money:** with average transfers of R$5.5m audited, lame ducks steal about **R$150,000 more**. Nationally, local corruption costs about **US$550 million a year**; re-election incentives **save roughly US$160 million** — almost **half** of what Brazil spent in 2002 on its biggest cash-transfer programme (*Bolsa Escola*).
+- **Where the gap comes from:** mostly **illegal procurement** (rigged tenders).
+
+<a id="cr-ff2011-threats"></a>
+#### Three worries — and how they test them
+
+Term limits are **not** randomly assigned, so the authors must rule out other explanations:
+
+| Worry | In plain terms | Their test | Result |
+|---|---|---|---|
+| **1. Different towns** | towns that re-elect mayors may simply be different (voter tastes, patronage) | **regression discontinuity**: compare towns where the incumbent **barely won** re-election in 2000 (→ second-term mayor) with towns where he **barely lost** (→ new first-term mayor). Near 50–50, who won is close to a **coin flip** | gap of **≈3–5 points** — same story |
+| **2. Ability** | re-elected (second-term) mayors may be more "able" — including at stealing | compare second-termers with first-termers who **went on to be re-elected in 2004** (similarly able) | gap **remains** (≈3–4 points) |
+| **3. Experience / learning** | second-termers may just have **learned how** to steal | compare with first-termers who had **held office before** (as mayor or councillor) | gap **remains** (≈2.7–3.8 points) |
+
+![Scatter plot with fitted curves: x-axis is the incumbent's margin of victory in the 2000 election (from −0.4 to 0.6); y-axis is the share of audited resources involving corruption (0 to 0.15). Left of zero (incumbent lost → a first-term mayor) the fitted line ends at about 0.05; right of zero (incumbent won → a second-term mayor) it jumps up to about 0.085. Dashed lines show 90% confidence bands.](figures/l-corrupt-ff2011-rd.png)
+
+**How to read it.** The **x-axis** is the incumbent's **winning margin in 2000**: **left of 0** he **lost** (so the town got a **new, first-term** mayor); **right of 0** he **won** (so the town has a **second-term, lame-duck** mayor). The **y-axis** is **corruption** (share of audited money stolen). Right at **0**, the towns are nearly identical — the election was a toss-up. The **jump** in the black line at 0 (≈0.05 → ≈0.085) is the effect of **losing the re-election incentive**.
+
+> **Regression discontinuity (RD):** compare cases **just above** and **just below** a cut-off (here: winning or losing by a hair). Near the cut-off, which side you land on is nearly **random**, so the jump at the cut-off is the **causal effect**.
+
+<a id="cr-ff2011-checks"></a>
+#### Two extra tests that only the accountability story passes
+
+- **Visible vs invisible wrongdoing.** If lame ducks steal more because **voters no longer matter**, the gap should appear only for things **voters can see** (unfinished roads, missing school lunches). For **mismanagement** that voters don't notice (e.g. too few bidders but the good still delivered, medicine stored badly), there should be **no** gap. **That's what they find.** A pure "learning to steal" story would predict a gap in **both**.
+- **Effort on visible projects.** Mayors who can run again should also **work harder** at things voters reward. They do: first-termers attract **more federal matching grants** for visible public works as the election nears — in **2004** they were **14 points more likely** to land a grant than second-termers (though **less** likely in their **first** year, when they lacked experience).
+- **Do second-termers really have "no future"?** Mostly yes: only **12%** of 2001–04 second-term mayors were re-elected in 2008, and only **9%** ran for higher office.
+
+<a id="cr-ff2011-context"></a>
+#### Local context: when do re-election incentives matter most?
+
+| Local condition | Gap between first- and second-term mayors | Why |
+|---|---|---|
+| **No local media** | **large** (~10 points ≈ R$525,000) | the re-election threat is the **main** check |
+| **Local media (radio/newspaper)** | **small** (~1.4 points) | voters spot corrupt types **anyway**, so they rarely reach a second term (better **selection**) |
+| **Local prosecutor/judge** | **small** | the **courts** already raise the cost of stealing (top-down accountability) |
+| **Competitive elections** (mayor's party holds ~9% of council) | **large** (~8.8 points) | re-election is **at risk** → discipline |
+| **Dominant mayor** (party holds ~55% of council) | **none** | re-election is **safe** → no need to behave |
+
+→ *In plain terms:* the vote disciplines politicians **only where the threat is real** — re-election must be **possible** (no term limit), **uncertain** (competition), and the misbehaviour **visible**.
+
+- **The authors' caveats on term limits:** the study shows that a two-term limit **raises** corruption in the second term — but it does **not** show that term limits should be **abolished**. Term limits can also **help**: they stop politicians **pandering** to voters before elections, and prevent **entrenchment** (incumbents who never leave and keep newcomers out). And the study can't say how a **third** term would look.
+
+---
+
+<a id="cr-backfire"></a>
+## ★ When enforcement backfires
+
+***Core:*** officials are **strategic**. Fight corruption carelessly and you get **three** unintended consequences.
+
+| Backfire | What happens | Case |
+|---|---|---|
+| **1. Displacement** | watch one channel → corruption **moves** to channels nobody watches | **Chile** |
+| **2. Paralysis** | officials **refuse to decide**, for fear of being blamed | **Brazil's "blackout of pens"** |
+| **3. Credibility** | enforcers look **political** → every case looks political | **Lava Jato's fallout** |
+
+<a id="cr-displacement"></a>
+#### 1. Displacement: corruption moves
+
+- **Chile:** audited agencies **switched from open tenders to direct contracts**, which have **fewer steps to check** (Gerardino, Litschig & Pomeranz 2024).
+- *In plain terms:* the audit raised **p** on one route, so officials took **another** route where p stayed low. Like squeezing a balloon.
+- **Lesson:** monitoring must cover **all** the channels, or it only **relocates** the problem.
+
+<a id="cr-paralysis"></a>
+#### 2. Paralysis: the "blackout of pens"
+
+- **Brazil after Lava Jato:** the ***apagão das canetas*** — "blackout of pens." Officials **refuse to sign contracts**, for fear of being **blamed later**.
+- **Survey of 2,560 federal officials:** **57%** said **fear of auditors** stops them from buying **new, innovative solutions**.
+- **2018 reform:** officials can be punished **only for intent or serious error** — not for honest mistakes.
+- **The trade-off:** a system that **punishes every mistake** stops corruption — **and stops decisions**. *"A road that is never built appears in no audit report."* *In plain terms:* the cost of over-enforcement is **invisible** (projects that never happen), while its benefit (no scandal) is visible — so it is easy to overdo.
+
+<a id="cr-credibility"></a>
+#### 3. Credibility: Lava Jato's political fallout
+
+| Year | Event |
+|---|---|
+| **2017–18** | former President **Lula** convicted and jailed; **barred** from the **2018** election |
+| **2018** | **Jair Bolsonaro** wins; the lead Lava Jato judge, **Sergio Moro**, becomes his **justice minister** |
+| **2019** | leaked messages suggest **Moro coordinated with prosecutors** |
+| **2021** | the **Supreme Court annuls Lula's convictions** |
+| **2022** | **Lula wins** the presidential election |
+
+- **Principle:** anti-corruption institutions **work only if their neutrality is credible.**
+- **What happened to that credibility?** Once the **judge joined a government that gained from his verdicts**, **every case looked political, whatever the evidence.**
+- **Link to [Lecture 4.4](#bg-ukraine):** an independent judiciary is a way to **"tie hands"** — to make rules credible. If the judge is seen as a player, the hands look **untied**, and the commitment collapses. Compare [Lecture 4](#lecture-4): Brazil's Supreme Court (STF) gained enough confidence to drive Lava Jato — and later to annul its biggest verdict.
+
+<a id="cr-reform"></a>
+## Your turn: design a reform
+
+***Core:*** the deck's exercise ties everything together. *You advise the board of a **state-owned company** after a scandal like Petrobras. You can propose **one** reform:* **A** random audits with results published · **B** stricter oversight · **C** tougher prosecution. *Answer three questions:* (1) **how and why** it lowers corruption risk; (2) its **risks** (displacement, paralysis, credibility); (3) which **normative framework** speaks **for** it and which **against** ([Lecture 4.1](#lecture-tools-1)).
+
+**A way to structure an answer** (one row per reform):
+
+| Reform | (1) Mechanism | (2) Main risk | (3) For / against |
+|---|---|---|---|
+| **A. Random audits, published** | raises **p** (monitoring) **and** feeds **bottom-up** accountability (information to the public/board); random = **credible**, can't be aimed at rivals (Brazil) | **displacement** to unaudited channels (Chile) | **for:** [utilitarian](#nf-util) (big gain, cheap — audit a sample, not everyone); **against:** [liberal](#nf-liberalism) worry about privacy/publicly naming people before any court ruling |
+| **B. Stricter oversight** | raises **p** and cuts **discretion** (more sign-offs, clear rules) | **paralysis** — managers stop signing (blackout of pens) | **for:** liberal (rule-bound, predictable); **against:** utilitarian (delays and lost projects cost more than they save) |
+| **C. Tougher prosecution** | raises the **penalty**; plea deals break the **prisoner's dilemma** of insiders (Petrobras) | **credibility** — prosecutions can look political (Lava Jato) | **for:** [egalitarian](#nf-egal) (the powerful are not above the law); **against:** liberal (due-process concerns about pressure and plea bargains) |
+
+- **Worked example of a full answer for A.** *Mechanism:* random audits raise the chance of being caught from, say, p = 0.10 to 0.25; with a 500 loss and a 100 rent, the official's expected cost goes from 50 to 125 > 100 → the bribe range disappears ([bribe range](#cr-bribe)). Publishing results lets the board and the public **see** misconduct, as Ferraz & Finan show voters do ([radio result](#cr-ff2008-radio)). *Risk:* managers shift purchases to channels the audit doesn't cover → audit **all** procurement types, not just open tenders. *Normative:* a [Pareto](#nf-pareto) improvement for honest managers and taxpayers; a [liberal](#nf-liberalism) objection to publishing names of people not yet convicted.
+- **Exam tip:** a strong answer names the **lever** (p, penalty, rent / M, D, A), gives **one number or one case**, and names **one backfire** honestly.
+
+---
+
+<a id="cr-why"></a>
+## ★ Wrap-up: so, why is corruption so hard to fight?
+
+***Core:*** the deck's four answers — each maps to a part of the lecture.
+
+| Reason | Meaning | Where in the notes |
+|---|---|---|
+| **It pays** | government **creates rents**, and **discretion** lets officials sell them. **Big rents survive a lot of monitoring** | [rents](#cr-rent) · [bribe range](#cr-bribe) · [Klitgaard](#cr-klitgaard) |
+| **Monitors need monitoring** | checks fail when the **checkers are part of the scheme** | [Petrobras](#cr-petrobras) |
+| **Information is scarce** | voters punish corruption **only when they see it**, and **only politicians with a future** fear them | [FF 2008](#cr-ff2008) · [FF 2011](#cr-ff2011) |
+| **Anti-corruption can backfire** | enforcement can **displace** corruption, **freeze** decisions, and **lose credibility** | [backfire](#cr-backfire) |
+
+**Mechanism chain** (the review class's format: condition → mechanism → behaviour → outcome):
+> **Decisions are hard to observe and audits are rare** → the **expected cost of a bribe is below the rent** → **officials sell contracts** → **corruption persists** (Petrobras).
+
+**Where 5.3 sits in the Part V toolkit** (review class): **principal–agent theory** — *agents abuse delegated power when the principal cannot watch or punish them*; main mechanism: *low p × penalty < rent → the agent sells the decision*; typical counter-argument: *corruption as a coordination equilibrium ("everyone pays")* — see the appendix below.
+
+- **Next lecture (5.4):** today, voters can hold politicians accountable **if they know** what politicians do. Next: what happens when the **electorate itself changes** (women's suffrage, the size of government, and why firms care who votes).
+
+---
+
+<a id="cr-coordination"></a>
+## Appendix: corruption as a coordination problem
+
+***Core:*** another reason corruption persists — **coordination**. Whether one official is corrupt depends on **what the others do**.
+
+- **If most officials are honest:** a corrupt one **stands out**, **gets caught**, and **no firm trusts him**.
+- **If most officials are corrupt:** auditors are **overwhelmed**, the honest one is **left out**, and refusing **changes nothing**.
+
+**The game.** Two officials in the same agency. Each chooses: **Fight** (refuse bribes, report others) or **Go along**.
+
+| | **Fight** | **Go along** |
+|---|---|---|
+| **Fight** | **3, 3** | 0, 1 |
+| **Go along** | 1, 0 | **2, 2** |
+
+- **Best replies:** if the other **fights**, fight (3 > 1). If the other **goes along**, go along (2 > 0).
+- **Two Nash equilibria** ([Lecture 4.2](#rc-game)): **(Fight, Fight)** and **(Go along, Go along)**. **Both** officials **prefer the clean one** (3 > 2) — but **no one wants to fight alone** (0 is the worst payoff).
+- **Which equilibrium do we end up in?** It depends on **what each official expects the other to do.** That is why reform must **change expectations**.
+- **Same structure as [Lecture 4.3's protest game](#ca-coordination)** — literally the same payoffs (3,3 / 0,1 / 1,0 / 2,2). Joining a protest alone gets you arrested; fighting corruption alone gets you frozen out.
+
+![A horizontal line labelled 'share of officials who are corrupt', with a 'clean equilibrium' dot at the left end, a 'corrupt equilibrium' dot at the right end, and a 'tipping point' mark in the middle. An arrow from the tipping point to the left says 'few corrupt: cheaters stand out'; an arrow to the right says 'many corrupt: honesty is useless'. Text below: small reforms do not move a system far — it slides back; reform must push past the tipping point, all at once. Denmark sits far on the left; one Britta Nielsen does not tip it, but 25 years unnoticed shows the checks were not automatic.](figures/l-corrupt-tipping.png)
+
+**How to read it.** The line is the **share of corrupt officials**. Left of the **tipping point**, the system **slides back to clean** (cheaters stand out); right of it, it **slides to corrupt** (honesty is useless). Both ends are **stable**. A **small** reform moves a corrupt system a little left — and it **slides back**. Reform must push **past the tipping point, all at once**.
+
+- **Denmark** sits **far on the left**. One **Britta Nielsen** — a civil servant at the National Board of Social Services who embezzled roughly **DKK 117 million** of welfare funds — does **not tip** the system. But that she went **25 years unnoticed** shows the **checks were not automatic**: even a clean equilibrium needs monitoring.
+
+<a id="cr-two-remedies"></a>
+#### Two problems, two remedies
+
+| If corruption is a… | The honest official is made by… | Remedy |
+|---|---|---|
+| **Principal–agent problem** | **incentives** | better **monitoring and sanctions**; take **discretion** away if necessary |
+| **Collective action (coordination) problem** | **others** (what everyone else does) | **fines might not help** — need a change in **what everyone expects others to do** (a big, visible, simultaneous push) |
+
+→ This is the toolkit rule from [Lecture 4.3](#ca-toolkit): **diagnose first.** Free-rider problems need **changed payoffs**; coordination problems need **changed expectations.**
+
+---
+
+<a id="cr-baron"></a>
+## Baron ch. 10: Regulation — law, economics, and politics
+
+**Book:** David P. Baron, *Business and Its Environment*, ch. 10 "Regulation: Law, Economics, and Politics," pp. 264–273 (the pages provided; the scan ends inside the "Market imperfections" section).
+
+**Chapter résumé.** Baron explains **what regulation is**, how it **grew** in the US, its **legal basis**, **who** regulates (commissions and agencies), **how** they make rules (delegation, rule making, due process, discretion), the **pressures** on regulators (president, Congress, courts, states, private interests), and **why** regulation exists — to fix **market imperfections**, or because **interest groups demand it**. For this lecture it matters because regulation is the **source of most rents** and the place where officials hold **discretion** — Klitgaard's **M** and **D** — while the procedures and overseers Baron describes are the **A**.
+
+<div class="heart">★ <strong>The heart of the chapter:</strong> <strong>regulation is a political as well as an economic instrument.</strong> It can correct market imperfections (natural monopoly, externalities…), but because it is created by statute and run by agencies with <em>delegated discretion</em> under pressure from many actors, it can also serve other purposes — including handing <strong>rents</strong> to organised interests.</div>
+
+**Red thread:** *Who decides (which agency, under what procedure), who can influence or check that decision, and is the rule fixing a market failure or serving an interest group?*
+
+**Key concepts to use:** regulation · four periods of regulatory change · economic vs social regulation · "affected with a public interest" · due process · independent commissions vs executive agencies · delegation · APA rule making (informal/formal) · ex parte rules · "arbitrary and capricious" · regulatory impact analysis · market-imperfection vs political-economy explanations · natural monopoly & deadweight loss · pecuniary vs nonpecuniary externalities.
+
+<a id="cr-baron-what"></a>
+#### What is regulation?
+
+*Core:* **regulation = government intervention in economic activity using commands, controls, and incentives.**
+
+- **Why intervene?** Markets and property rights let people gain from trade, and prices carry information. But under some conditions markets are **inefficient**; then intervention **could** improve them — through the **courts** (e.g. antitrust) or **regulatory agencies**.
+- **Why it's political:** regulation rests on **statutes** passed by legislators, so it **can be used for purposes other than efficiency**.
+- **Open process:** regulation runs through a relatively **open, public** process with participation by interested parties — run by **commissions and agencies**, not courts (though courts interpret statutes and check due process).
+- **It matters to firms:** in a survey of **180 interest groups**, **two-thirds** saw taking part in **regulatory rule making** as **at least as important as lobbying Congress** (Kerwin 1994).
+- **What regulation does** (Baron's list, grouped):
+
+| Group | Examples from Baron's list |
+|---|---|
+| **Prices** | controlling prices (retail electricity, local phone); price floors (crops, minimum wages) |
+| **Entry & market structure** | controlling the number of participants (broadcast licences, **taxi medallions**); limiting ownership (media, airlines); service territories; industry boundaries (insurance, banking) |
+| **Products & safety** | premarket approval (chemicals, drugs); product safety (drugs, toys, food); mandated characteristics (car safety); performance standards (emissions) |
+| **Environment & resources** | toxic emissions (SO₂ trading); **allocating public resources (spectrum)**; rationing common-pool resources (fisheries) |
+| **Labour** | equal opportunity; employment practices (overtime); occupational licensing |
+| **Finance & information** | solvency (banks, insurance, pensions); disclosure & credit-card terms; labelling; consumer credit; derivatives risk |
+| **Trade & standards** | antidumping; technical standards (telecom interconnection) |
+
+→ *Read the "entry & market structure" row through today's lens:* each licence or medallion that **keeps rivals out** is a **rent** — something an official could sell.
+
+<a id="cr-baron-periods"></a>
+#### Four periods of regulatory change (US)
+
+*Core:* US regulation came in **four waves**, each driven by different interests.
+
+| Period | What happened | Who pushed |
+|---|---|---|
+| **1. Populist era (late 1800s)** | states regulate **grain elevators and railroads**; **Interstate Commerce Act 1887** creates the **ICC** to regulate rail rates | **farmers** (interest-group action) |
+| **2. Progressive era & New Deal** | regulation extends to labour markets, electricity, food, drugs, trucking, air transport, securities, communications — **industry-specific**: prices, entry, service | reformers; industries |
+| **3. Social regulation (1960s–70s)** | **externalities and hazards**: consumer products, environment, workplace — **cuts across industries** | **new groups**: safety, health and environmental activists |
+| **4. Economic deregulation (from 1970s)** | electricity, gas transmission, telecoms, airlines, surface transport deregulated; **market-like mechanisms** (auctions, pollution-permit trading) replace controls; the **ICC closes on 1 Jan 1996** | analysts, regulators, executive officials who saw regulation **raising** costs and prices |
+
+- **The change in politics:** in **economic** regulation, politics was dominated by **industry** (e.g. **railroads used the ICC to limit competition from trucking** — regulation as protection, a classic rent). **Social** regulation brought **new interest groups** into the game.
+- **Two movements at once (last five decades):** **social** regulation **expanded** (e.g. the EPA's authority) while **economic** regulation **retreated** — and the two meet where market-like tools (tradable pollution allowances) replace commands.
+
+<a id="cr-baron-law"></a>
+#### The constitutional basis for regulation
+
+*Core:* the state's right to regulate is **very broad**, but **due process** limits it.
+
+- **Roots:** from the **1100s**, the English monarchy granted rights (e.g. stage-line routes) and kept the right to regulate their prices → **private property committed to a public use** became subject to controls.
+- **US Constitution:** Congress may "regulate Commerce … among the several States" (Art. I §8). The **Fifth Amendment** (and the **Fourteenth** for states): no deprivation of property "without **due process** of law," and no **taking** for public use "without just compensation."
+- **Key court cases:**
+
+| Case | Ruling | Why it matters |
+|---|---|---|
+| ***Munn v. Illinois* (1877)** | upheld regulating grain-elevator prices — property "**affected with a public interest**" must "submit to be controlled by the public for the common good" | established the **right to regulate**; and warned that against abuse "**the people must resort to the polls, not to the courts**" — i.e. **electoral accountability** is the check |
+| ***Nebbia v. New York* (1934)** | upheld minimum milk prices even for businesses **not** "affected with a public interest" | the authority to regulate is **extremely broad** |
+| ***Smyth v. Ames* (1898)** | a company is entitled to "a **fair return**" on what it employs for public use | led to **cost-of-service** regulation of utilities |
+
+<a id="cr-baron-agencies"></a>
+#### Regulatory commissions and agencies
+
+*Core:* two forms — **independent commissions** and **executive-branch agencies**.
+
+| Form | How it's run | Examples |
+|---|---|---|
+| **Independent commission** | several commissioners, appointed by the president + Senate-confirmed, fixed terms, party balance; decide by **majority vote** and formal rule making. *FCC: 5 commissioners, 5-year terms, at most 3 from one party* | FCC, FTC, Federal Reserve, SEC, NLRB, FERC, CPSC, NRC, ITC |
+| **Executive agency** | a **single administrator** appointed by the president or a cabinet secretary; usually **inside a cabinet department** | FAA, NHTSA, OSHA, FDA (EPA: independent, not in a department) |
+
+- **States** have their own commissions too (local phone and electricity are state-regulated), and federal law **delegates** some implementation to states (e.g. clean-air plans).
+
+<a id="cr-baron-discretion"></a>
+#### Delegation, rule making, due process, and discretion
+
+*Core:* Congress **delegates** policy-making to agencies — which gives them **discretion** — and then builds **procedures** so that discretion can be checked.
+
+- **Delegation:** the Constitution gives Congress **sole** law-making power and says nothing about delegating it. Courts struck down delegation **once (1935)**, and **never since**; instead they check that agencies use delegated power **consistently with due process**. → *This is the principal–agent chain again:* Congress (principal) → agency (agent).
+- **The Administrative Procedure Act (APA, 1946)** requires **public notice and comment** before agency action. Two models:
+
+| Model | Steps | Checks on discretion |
+|---|---|---|
+| **Informal rule making** | publish a **Notice of Proposed Rule Making (NPRM)** in the *Federal Register* → invite **comments** (maybe hearings) → revise → publish final rule, effective **≥30 days** later | transparency: anyone can see and comment |
+| **Formal rule making** | a **quasi-judicial** process: hearings before an **administrative law judge**, evidence, cross-examination, a formal **record** courts can review | **ex parte rules** — no contacts with interested parties **outside** the proceedings |
+
+- **Judicial review** — the APA lets parties **sue**:
+  - **Procedural due process:** did the agency **follow its procedures**? If not, courts can overturn.
+  - **"Arbitrary, capricious, an abuse of discretion":** does the action exceed the agency's mandate or lack a basis in the **evidence**? *Airbag case:* NHTSA required passive restraints (airbags or automatic belts) in **1977**; the Reagan administration **revoked** the rule in **1981** without new evidence. The insurance industry sued; the **Supreme Court (1983)** ruled the revocation **arbitrary and capricious** — an agency "must cogently explain why it has exercised its discretion."
+  - **Substantive due process:** a rule must bear a **reasonable relation to a proper public purpose** (*Nebbia*) — but courts are reluctant to second-guess the **wisdom** of a policy.
+- **Rule making is the most important activity** of most agencies. Interested parties take part **and** lobby outside the proceedings, but contacts must usually be **disclosed in advance** (ex parte notification) → a **relatively open** process.
+- **Through today's lens:** notice-and-comment, ex parte disclosure and judicial review are **accountability (A)** tools that **limit discretion (D)** — the formal-procedure answer to Klitgaard.
+
+<a id="cr-baron-environment"></a>
+#### The nonmarket environment of regulatory agencies
+
+*Core:* even "independent" agencies sit in a **web of influences**.
+
+![Baron Figure 10-2, 'Influences on Regulatory Agencies': a regulatory agency in the centre, surrounded by Private Interests (testimony, lobbying, petitions; nonmarket action toward the president/executive and Congress; lawsuits), the President/Executive Branch (appointments, policy), Congress (mandate, oversight, budget; statutes), the Courts (due process, constitutionality; Administrative Procedure Act; Constitution), and State Regulators (pressure on Congress, lawsuits, two-way link with the agency).](figures/l-corrupt-baron-agency-influences.png)
+
+**How to read it.** The **regulatory agency** is in the middle; every arrow is a **channel of influence** on it. **Top-left:** private interests act **directly** (testimony, lobbying, petitions) and **indirectly** (through the president and Congress, or by **suing** in court). **Top-right:** the **president/executive** shapes the agency through **appointments and policy**. **Bottom-left:** **Congress** controls its **mandate, oversight and budget**. **Right:** the **courts** police **due process and constitutionality** under the APA. **Bottom:** **state regulators** push back via Congress and lawsuits. → Many principals, one agent.
+
+| Actor | How it influences agencies | Baron's examples |
+|---|---|---|
+| **President** | **appointments**; policy expertise of cabinet agencies; **review of regulations** | Carter gave the ICC a **4–3 pro-deregulation majority** and **left four seats empty** → the ICC began to deregulate. Carter: analysis of all new rules; **Reagan's Executive Order 12291**: no rule unless **benefits outweigh costs** + a **Regulatory Impact Analysis**, reviewed by **OMB/OIRA**; Clinton narrowed reviews to "significant" rules and added qualitative effects. OMB estimate: benefits **$96–484bn** vs costs **$40–46bn** |
+| **Congress** | **budget**, **oversight hearings**, writing/reauthorising **mandates**, blocking spending | refused Reagan's bid to abolish the **CPSC**; ordered the CPSC to set standards for **garage-door openers** (1990); barred DOE from new **energy-efficiency** rules (1990s). Members write and call — "**the agencies always answer**" |
+| **State regulators** | pressure via their congressional delegations; lawsuits | state utility commissioners attacked the energy-efficiency moratorium |
+| **Private interests** | hearings, **petitions**, **lobbying** (disclosed ex parte), **lawsuits** | activists sue to force enforcement; **Fox TV** won an appeal against an FCC order blocking station purchases |
+| **Courts** | review for constitutionality and consistency with statutes | many **EPA** rules are appealed |
+
+- **Box — rule making under George W. Bush:** aim = **less burdensome** rules and better science (the **Data Quality Act**); OIRA led reviews. Examples: relaxed rules that had made hospitals close **emergency rooms**; **brownfields** sites sold to private buyers who take on clean-up; new **overtime** rules (+1.3m workers covered, but unions said 6m could lose pay); tradable **mercury** permits; hatchery salmon counted in endangered-species decisions; governors could ask to allow **logging** in "roadless areas."
+
+<a id="cr-baron-explanations"></a>
+#### Explanations for regulation: two theories
+
+*Core:* where is regulation imposed, and why?
+
+| Theory | Prediction | Baron's example |
+|---|---|---|
+| **Market imperfections** (economic theory) | regulation appears **to correct** market failures: **natural monopoly, externalities, public goods, asymmetric information, moral hazard** | natural-monopoly price regulation; pollution rules |
+| **Political economy** (interest groups) | regulation is **provided in response to pressure from interest groups** | *Munn*: grain-price regulation let **farmers**, not elevator owners, capture the profits; the same interests pushed the Interstate Commerce Act and the Sherman Act |
+
+- This is the **public-interest vs interest-group** debate from [Lecture 5.1](#lecture-business-1). *Both are useful:* the first says why rules **should** exist; the second predicts which rules **will** exist — and which **rents** will be up for grabs.
+
+<a id="cr-baron-monopoly"></a>
+#### Market imperfection 1: natural monopoly
+
+*Core:* a monopoly is **natural** if **one firm** can produce at **lower cost** than any larger number of firms — because costs **fall with scale** (or scope).
+
+![Baron Figure 10-3, 'Monopoly and Deadweight Loss': price p on the vertical axis, quantity q on the horizontal axis; a downward-sloping demand line D and falling average-cost (AC) and marginal-cost (MC) curves. The monopolist produces q2 at price p2 (point A); marginal-cost pricing gives q0 at p0 (point C); average-cost pricing gives q1 at p1. The shaded triangle ABC is the deadweight loss (DWL); FAHG is the monopolist's profit.](figures/l-corrupt-baron-natural-monopoly.png)
+
+**How to read it.** **Price** (up) vs **quantity** (across). **D** = demand; **AC** and **MC** both **fall** (economies of scale). The **monopolist** restricts output to **q₂** and charges **p₂** (point A) → profit **FAHG**. Consumers who would pay more than the cost of producing extra units are shut out → the shaded **deadweight loss (DWL) = ABC** (*in plain terms:* gains from trade that simply never happen). Setting **price = MC (p₀)** expands output to **q₀** and removes the DWL — but because AC is above MC, the firm then **loses money**, so regulators usually set **price = AC (p₁)** or add **fixed charges**.
+
+- **Price = MC** removes the DWL **and** transfers the monopoly profit to consumers — but needs a **subsidy** (taxes distort; subsidies weaken incentives). So in practice: **average-cost pricing**, or **fixed monthly charges** that cover fixed costs (cost-of-service regulation with a **fair return**, *Smyth v. Ames*).
+- **Two questions before regulating:** (1) **Are there really natural monopolies?** Scale economies are often **exhausted** at sizes that allow several suppliers (big US power plants; small efficient gas turbines). Some remain — e.g. **local electricity wires** (avoid duplicate networks) — but not telecoms (cable, wireless). Network effects can also create monopolies (Microsoft). (2) **Is the inefficiency big?** Maybe not: **easy entry** disciplines the incumbent; **nonlinear pricing** (fixed fee + low unit price near p₀) can help both firm and consumers; **competitive bidding for the right to be the monopolist** lowers the price (e.g. towns own the wires and **auction** supply). → Competition keeps **replacing** regulation in power and telecoms.
+- **Through today's lens:** competitive bidding for a monopoly right is the same idea as the [FCC auctions](#cr-fcc) — **remove discretion** and let the rent go to the public.
+
+<a id="cr-baron-externalities"></a>
+#### Market imperfection 2: externalities
+
+*Core:* two kinds — only one justifies regulation on efficiency grounds.
+
+| Type | What it is | Justifies regulation? | Example |
+|---|---|---|---|
+| **Pecuniary externality** | one agent's action affects others **through prices** | **No** — prices still come from supply and demand | a new plant drives up **local wages** |
+| **Nonpecuniary externality** | one agent's action **directly** affects others' well-being or production | **Yes** — private cost ≠ social cost | car **pollution**; one firm's waste site pollutes another's water |
+
+- **But pecuniary externalities change rents — so they trigger politics.** After the **1970s oil shocks**, politicians imposed **oil price controls** to cut the rents of US crude-oil owners. The controls **dampened** the search for new oil and **raised** demand and imports; the inefficiency was so costly that controls ended by the early **1980s**. (Later price spikes in 2007–08 and 2010–11 brought **no** controls.)
+- **Nonpecuniary externalities** give an **efficiency rationale** for regulation (aligning private and social costs) — e.g. **energy-efficiency rules** for appliances, since power generation emits greenhouse gases. Baron notes such rules are only **second-best** compared with incentive-based tools.
+- *Not in the provided pages:* the remaining market imperfections (**public goods, asymmetric information, moral hazard**), Baron's **political-economy** section and the electric-power deregulation case. The interest-group logic is covered in [Lecture 5.1](#lecture-business-1); see [Lecture 4.3](#ca-goods) for public goods.
+
+**Bridge to the lecture.** Baron explains **where rents and discretion come from** (regulation, licences, allocation of public resources) and **what holds agencies accountable** (procedures, courts, Congress, the president, the "polls" of *Munn*). The lecture adds what happens when those checks **fail** and the rent is sold **under the table**.
+
+---
+
+<a id="cr-cases"></a>
+## Cases & examples
+
+**Why these cases are here.** Each case illustrates one step of the lecture's argument: **what corruption looks like** (forms, the legal line), **why it pays** (rents, the bribe range), **how to fight it** (levers, accountability, information, a future), and **how fighting it can backfire**. *Read each case for: (a) who is principal and agent, (b) which Klitgaard term (M, D, A) is at work, (c) which lever or backfire it shows.*
+
+- <a id="cr-case-facilitation"></a>**The $50 customs stamp — one payment, three countries.** A customs officer asks a firm for $50 to stamp papers today rather than next month; the firm is entitled to the stamp anyway. The **US FCPA** may allow it (routine, non-discretionary act), the **UK Bribery Act** forbids it, and **Danish** law is ambiguous (OECD 2025). → **Illustrates:** corruption is defined by **law and discretion**; firms must follow the strictest rule that applies. [Details](#cr-line).
+- <a id="cr-case-petrobras"></a>**Petrobras / Operation Car Wash (Lava Jato), Brazil, 2014–.** After 2007's offshore oil finds, party-appointed directors of state oil firm Petrobras gave **overpriced contracts** (10–20% extra margin) to a **cartel of 16 construction firms**, which paid **1–3% kickbacks** to governing parties, often disguised as campaign contributions. A money-laundering probe at a petrol station with a car wash found a Range Rover bought for director **Paulo Roberto Costa**; a **2013 plea-bargain law** led Costa (after five months in jail) and dozens of executives to talk; Petrobras paid **$853m** to US authorities in 2018 under the **FCPA**. → **Illustrates:** a **principal–agent chain failing at every link**, "monitors need monitoring," and plea bargains breaking the insiders' **prisoner's dilemma**. [Details](#cr-petrobras).
+- <a id="cr-case-fcc"></a>**FCC spectrum auctions, USA, 1995.** The FCC used to give radio-spectrum licences away **free**, choosing winners by judgment; in **1995** it switched to **auctions** (first one: **$7bn**; **$50bn** by 2011). → **Illustrates:** **shrinking the rent** and removing **monopoly and discretion** (Klitgaard's M and D). [Details](#cr-fcc).
+- <a id="cr-case-lottery"></a>**Brazil's audit lottery (CGU), 2003–2015.** Towns are drawn **at random**, in public, for a week-long audit of federal funds by 10–15 auditors; reports go online and to the media. Corrupt mayors audited **before** the 2004 election were re-elected less often (−7 points / **17%** with 2 violations), much more so where **local radio** reported it (−16 vs −3.7 points with 3 violations); clean mayors with radio gained **17 points**. → **Illustrates:** **bottom-up accountability needs information**; a **natural experiment**; information as a **public good**. [Details](#cr-ff2008).
+- <a id="cr-case-termlimits"></a>**Brazilian mayors and the two-term limit (Ferraz & Finan 2011).** First-term mayors, who can run again, had **5.5%** of audited funds tied to corruption vs **7.4%** for term-limited second-termers (**27% less**), confirmed by close-election comparisons; the gap vanishes where media, prosecutors or a dominant mayor already make the threat irrelevant. → **Illustrates:** **sanctioning needs a future** — and a credible threat. [Details](#cr-ff2011).
+- <a id="cr-case-municipal"></a>**Town-hall schemes in the audit reports.** **Itapetinga:** tenders posted one hour before the deadline, won by the mayor's brother's firm. **São Francisco do Conde:** a ~R$1m road billed at R$5m; the mayor's family got a R$600,000 apartment. **Capelinha:** R$166,000 of fake receipts for medicine never delivered. → **Illustrates:** the **forms** of corruption (bid rigging, over-invoicing/kickbacks, embezzlement) in practice. [Details](#cr-forms).
+- <a id="cr-case-chile"></a>**Chile's audited agencies (Gerardino, Litschig & Pomeranz 2024).** After audits, agencies moved purchases from **open tenders** to **direct contracts**, which have fewer steps to check. → **Illustrates:** **displacement** — corruption moves to unwatched channels. [Details](#cr-displacement).
+- <a id="cr-case-blackout"></a>**Brazil's "blackout of pens" (apagão das canetas).** After Lava Jato, officials refused to sign contracts for fear of later blame; **57%** of 2,560 surveyed federal officials said fear of auditors stops them buying innovative solutions; a **2018 reform** limited punishment to **intent or serious error**. → **Illustrates:** **paralysis** — over-enforcement stops decisions. [Details](#cr-paralysis).
+- <a id="cr-case-lavajato-fallout"></a>**Lava Jato's political fallout, 2017–2022.** Lula was convicted and barred from the 2018 election; judge **Sergio Moro** then became Bolsonaro's justice minister; leaks suggested he coordinated with prosecutors; the Supreme Court **annulled** Lula's convictions (2021) and Lula won in 2022. → **Illustrates:** **credibility** — anti-corruption works only if enforcers look **neutral**. [Details](#cr-credibility).
+- <a id="cr-case-britta"></a>**Britta Nielsen, Denmark.** A civil servant at the Danish National Board of Social Services embezzled roughly DKK 117 million over about **25 years** before being caught. → **Illustrates:** even a **clean equilibrium** (CPI 89) needs real checks; one case doesn't tip the system. [Details](#cr-coordination).
+- <a id="cr-case-airbags"></a>**The airbag rule, USA, 1977–1983 (Baron).** NHTSA required passive restraints in 1977; the Reagan administration revoked the rule in 1981 without new evidence; the Supreme Court found the revocation **arbitrary and capricious**. → **Illustrates:** **judicial review** as a check on agency **discretion**. [Details](#cr-baron-discretion).
+- <a id="cr-case-icc"></a>**Carter and the ICC (Baron).** To deregulate surface transport, Carter appointed a chairman who gave deregulators a **4–3 majority**, then **left four seats empty**; the ICC began to deregulate (and closed in 1996). → **Illustrates:** **appointments** as the president's lever over "independent" agencies. [Details](#cr-baron-environment).
+
+| Case | Concept it demonstrates |
+|---|---|
+| [$50 customs stamp](#cr-case-facilitation) | legal line; discretion |
+| [Petrobras / Lava Jato](#cr-case-petrobras) | principal–agent chain; kickbacks; plea bargains vs prisoner's dilemma |
+| [FCC auctions](#cr-case-fcc) | shrink the rent; remove M and D |
+| [Audit lottery](#cr-case-lottery) | information; selection; natural experiment; media |
+| [Term limits](#cr-case-termlimits) | sanctioning needs a future |
+| [Town-hall schemes](#cr-case-municipal) | forms of corruption |
+| [Chile](#cr-case-chile) | displacement |
+| [Blackout of pens](#cr-case-blackout) | paralysis |
+| [Lava Jato fallout](#cr-case-lavajato-fallout) | credibility |
+| [Britta Nielsen](#cr-case-britta) | coordination / clean equilibrium still needs checks |
+| [Airbag rule](#cr-case-airbags) | judicial review of discretion |
+| [Carter & the ICC](#cr-case-icc) | political control of agencies |
+
+---
+
+<a id="cr-terms"></a>
+## Key terms
+
+| Term | Meaning |
+|---|---|
+| Corruption | the abuse of entrusted power for private gain (Transparency International) |
+| Bribery | paying an official for a decision |
+| Kickback | a secret share of a contract's price paid back to the official who awarded it |
+| Embezzlement | an official stealing public money directly |
+| Bid rigging | fixing in advance who wins a public contract |
+| Nepotism | giving jobs or contracts to family and friends |
+| Facilitation payment | a small payment to speed up a routine, non-discretionary act |
+| Corruption Perception Index (CPI) | 0–100 score of *perceived* corruption from expert and business surveys (100 = clean) |
+| Principal–agent problem | the agent's goals differ from the principal's and its actions are hard to see |
+| Rent | profit above what normal competition would give |
+| Rent-seeking | spending resources to get or keep a rent (legal or illegal) |
+| Bribe range | bribes above the official's expected cost (p × penalty) and below the rent |
+| Klitgaard's formula | Corruption = Monopoly + Discretion − Accountability |
+| Discretion | how much an official can decide by his own judgment |
+| Top-down accountability | the state monitors its own agents (auditors, police, courts) |
+| Bottom-up accountability | citizens monitor politicians (elections, media, NGOs) |
+| Selection (elections) | voters pick good politicians and remove bad ones |
+| Sanctioning (elections) | the threat of losing re-election makes politicians behave |
+| Natural experiment | chance, not design or politics, sorts cases into treated and untreated groups |
+| Lame duck | an office-holder who cannot run again |
+| Ego rents | the non-monetary value of holding office |
+| Regression discontinuity | comparing cases just above and just below a cut-off (e.g. barely won vs barely lost) |
+| Plea bargain | a lighter sentence in exchange for evidence against others |
+| Displacement | corruption moving to channels nobody watches |
+| Paralysis ("blackout of pens") | officials refusing to decide for fear of blame |
+| Tipping point | the share of corrupt officials beyond which a system slides to the corrupt equilibrium |
+| Regulation | government intervention in economic activity using commands, controls, and incentives (Baron) |
+| Administrative Procedure Act (APA) | 1946 US law requiring notice and comment before agency rules; allows judicial review |
+| Arbitrary and capricious | the APA standard for striking down an agency action without a basis in evidence |
+| Natural monopoly | one firm can supply the market at lower cost than several |
+| Deadweight loss | gains from trade lost because output is restricted |
+| Pecuniary externality | an effect on others through prices (no efficiency case for regulation) |
+
+---
+
+<a id="cr-exam"></a>
+## Exam pointers
+
+- **Define corruption** (TI) and **frame it as a [principal–agent problem](#cr-pa)** — name principal, agent, why goals differ and why actions are hard to see; use the [Petrobras triangle](#cr-triangle).
+- **Distinguish [lobbying, capture and corruption](#cr-where)** — don't use them as synonyms.
+- **Compute a [bribe range](#cr-bribe):** official accepts if bribe > p × penalty; firm pays if bribe < rent; find the p or penalty at which no deal exists.
+- **Explain the [three levers](#cr-levers)** on the graph and link them to **[Klitgaard](#cr-klitgaard)** (M + D = the rent; A = monitoring and penalties); use the [FCC auctions](#cr-fcc) for "shrink the rent."
+- **Explain [selection vs sanctioning](#cr-elections)** and why both need information.
+- **Explain the [Ferraz & Finan 2008 design](#cr-ff2008-design)** (random audits + timing relative to the October 2004 election) and its [results](#cr-ff2008-level), including the [radio](#cr-ff2008-radio) effect and why information is a public good.
+- **Explain why [sanctioning needs a future](#cr-ff2011)** — term limits, the agency model, the 27% result, and how [regression discontinuity](#cr-ff2011-threats) and the [visible-vs-invisible test](#cr-ff2011-checks) rule out other stories; apply it to Danish MPs.
+- **Name the [three backfires](#cr-backfire)** with a case each (Chile; blackout of pens; Lava Jato fallout).
+- **Design a reform** using the [reform table](#cr-reform): mechanism → risk → normative framework for/against.
+- **Model corruption as a [coordination game](#cr-coordination)** (two equilibria, tipping point) and choose the right [remedy](#cr-two-remedies).
+- **Use Baron:** [regulation's two explanations](#cr-baron-explanations), [how agency discretion is checked](#cr-baron-discretion), and [who influences agencies](#cr-baron-environment).
+- **Answer the big question** — [why is corruption so hard to fight?](#cr-why) — with the four reasons and the mechanism chain.
+
+---
+
+<a id="ff-business3"></a>
+## ★ Fun facts & memorable details (Business 5.3: Corruption)
+
+> The sticky examples, surprising numbers and quotable lines from the corruption lecture.
+
+- **The scandal named after a car wash.** Brazil's biggest corruption probe began with a currency dealer working out of a **petrol station with a car wash** — hence *Lava Jato*, "Car Wash." *(deck)*
+- **A Range Rover undid a cartel.** Police following laundered money found a luxury Range Rover bought for ex-Petrobras director Paulo Roberto Costa; five months in jail later, he talked — and dozens of executives followed. *(deck)*
+- **"Campaign contributions" with a 1–3% price tag.** The Petrobras cartel's kickbacks to parties were dressed up as legal donations. *(deck)*
+- **$50 at the port: legal in the US, a crime in the UK, unclear in Denmark.** The same facilitation payment gets three verdicts. *(deck)*
+- **The FCC used to give spectrum away for free.** Its first auction in 1995 raised **$7 billion**; by 2011, **$50 billion** — money that used to be a gift to lucky firms. *(deck)*
+- **The anti-corruption lottery is drawn with the national lottery.** Brazilian towns learn they'll be audited the same way people learn they've won millions — in public, with journalists watching. *(FF 2008)*
+- **The mayor who lost by 200 votes.** In Viçosa, the challenger projected the audit report on a **big screen downtown**; the corrupt mayor lost by 200 votes and blamed the auditors. *(FF 2008)*
+- **One-hour tenders.** In Itapetinga, school-lunch tenders were posted **one hour** before the deadline — and only the mayor's brother's firm made it in time. *(FF 2011)*
+- **Radio beats the audit itself.** Same audit, same 3 violations: **−3.7** points without local radio, **−16** with it. And honest mayors with radio **gained 17 points**. *(FF 2008)*
+- **Lame ducks steal 27% more.** Brazilian mayors who can't run again divert noticeably more money — about US$160m a year in Brazil is saved just because first-termers want a second term. *(FF 2011)*
+- **The program that audited mayors was launched by Lula** (2003) — the same Lula later convicted and jailed under Lava Jato, whose convictions the Supreme Court annulled in 2021, and who was re-elected in 2022. *(FF 2008; deck)*
+- **"A road that is never built appears in no audit report."** The hidden cost of over-enforcement — Brazil's "blackout of pens." *(deck)*
+- **Denmark ranks 1st of 182** on the CPI — yet Britta Nielsen's embezzlement went unnoticed for **25 years**. *(deck)*
+- **"The people must resort to the polls, not to the courts."** The US Supreme Court in *Munn v. Illinois* (1877) — electoral accountability as the check on regulatory abuse. *(Baron)*
+- **"The agencies always answer."** Baron on what happens when a member of Congress writes to a regulator. *(Baron)*
+
+---
+
+<a id="lecture-business-4"></a>
+# Business 5.4: Enfranchisement, Representation, and Markets (AD)
+
+**Required reading:** **Orvis & Drogus (OD)**, *Introducing Comparative Politics*, **ch. 6** (already covered in full under [Lecture 5](#lecture-5) → [OD ch. 6](#od-ch-6--institutions-of-participation-and-representation); this section adds only the **business and market angle**, see [What OD ch. 6 adds](#ef-od6)) · ***Financial Times***, "The Women's March: How the Suffragettes Changed Britain" · *Optional:* **Lott & Kenny (1999)**, "Did women's suffrage change the size and scope of government?" *Journal of Political Economy* 107(6). *(Lecturer: Anna Denisenko — deck "Enfranchisement, Representation, and Markets," Part V lecture 4. The FT article and Lott & Kenny were not provided; the FT topic is covered through the deck's British suffrage slides, and Lott & Kenny through a flagged background note in [Did suffrage change policy?](#ef-lottkenny).)*
+
+**Theme of the lecture.** [5.1](#lecture-business-1) showed that firms live in a **nonmarket environment**; [5.2](#lecture-business-2) showed them **lobbying legislators**; 5.3 asked how voters hold officials to account. This lecture takes **one step back**: *who chooses the legislators in the first place?* Policy is chosen by **those who vote**, through **rules that turn votes into power**. So if you **change who votes**, you can change **taxes, public goods, labour rules, and which products are legal.** That is why a business might care, a lot, about voting rights. The running case: **American brewers in the 1910s**, who secretly fought **women's suffrage** because they believed women would vote "solid for Prohibition."
+
+<div class="heart">★ <strong>The heart of the lecture — change who votes, and you can change policy. But only under conditions, and only if you diagnose the cause right.</strong>
+<br>• <strong>Who votes?</strong> The <strong>right</strong> to vote is not the same as <strong>voting</strong>. Politicians respond to those who actually <strong>turn out</strong>, not to everyone who may vote. Rules (poll taxes, literacy tests) can keep a group's "slice" tiny even when it has the vote on paper.
+<br>• <strong>What do voters want?</strong> Put voters on a line: the <strong>median voter</strong> decides (<strong>median voter theorem</strong>), and parties <strong>converge</strong> on her (Downs). <strong>New voters move the median</strong> → policy moves. But this holds only with <strong>one issue, single-peaked preferences and majority rule</strong>; otherwise <strong>Condorcet cycles</strong> appear and the <strong>agenda setter</strong> decides.
+<br>• <strong>Who decides who votes?</strong> Those who already vote must agree. Elites extend the vote <strong>when it pays</strong>: as a <strong>commitment device</strong> under threat (Acemoglu &amp; Robinson), to get <strong>public goods</strong> (Lizzeri &amp; Persico), or under pressure from <strong>party competition, war and social movements</strong>.
+<br>• <strong>What should the firm do?</strong> <strong>Diagnose what drives a policy; don't fight the groups linked to it.</strong> The brewers fought suffrage, but suffrage did not cause Prohibition: a broad dry coalition drove both. They lost money, reputation and the battle.</div>
+
+**Red thread** *(the deck's four outline questions — use them on any case)*: *(1) **Who votes?** How big is the new group, and will it turn out? (2) **What do they want?** Does it move the median on the issue that matters to us? (3) **Who decides who votes?** Who backs the change, and why? (4) **What should the firm do?***
+
+**Key concepts to apply:** *enfranchisement · the electorate · turnout · "right to vote ≠ vote" · poll taxes & literacy tests* · *policy dimension · ideal point · **single-peaked preferences** · **median voter** · **median voter theorem** (3 conditions) · open agenda · **Downsian convergence** · multiple dimensions · **Condorcet paradox** · agenda setter* · *the elite's puzzle · **the vote as a commitment device** (Acemoglu & Robinson) · **public goods vs favours** (Lizzeri & Persico) · party competition · war · social movements* · *Wilson–Lowi matrix · **entrepreneurial politics** · political entrepreneur · **Baron's four approaches** (wait · limit damage · anticipate · be proactive) · rent chain · misdiagnosis (necessary condition vs one force among several).*
+
+---
+
+<a id="ef-opening"></a>
+## The opening puzzle: who feared women voters?
+
+***Core:*** a business can care intensely about **who is allowed to vote**, because new voters can change which products are legal. *(from the lecture — AD)*
+
+- **United States, early 1900s.** The **temperance movement** (a campaign to reduce or ban alcohol) is gaining ground. The **US Brewers' Association** declares: *"When woman has the ballot (the vote), she will vote solid for Prohibition."*
+- So the brewers make **opposing women's suffrage** (suffrage = the right to vote) their **official policy**, and **secretly fund anti-suffrage campaigns.**
+- **Were the brewers right?** In **1914–1919**, **nine western states where women voted** banned alcohol: Colorado, Washington, Oregon, Arizona, Idaho, Montana, Utah, Nevada and Wyoming.
+
+![An early-1900s map of the United States titled "Map of the United States showing status of woman's suffrage legislation": four western states (Wyoming, Colorado, Utah, Idaho) shaded black for equal suffrage with men; other states hatched for partial (school, tax-paying or municipal) suffrage; most of the South blank.](figures/l-enfranch-suffrage-map.png)
+
+**How to read it.** A period map (drawn when only **four** states had full women's suffrage). **Solid black = women vote on equal terms with men** (Wyoming, Colorado, Utah, Idaho), all in the **West**. The **hatched patterns** are partial rights (only school boards, only tax-payers, only city elections); **blank** = no vote for women. *Takeaway:* women's suffrage started in the West — the same region where several states later went **dry**. That pattern is what made the brewers' fear look reasonable.
+
+- **The national timeline:** **1919** — national **Prohibition** (a nationwide ban on making and selling alcohol) enters the US Constitution as the **18th Amendment** (an amendment = a change to the constitution). **1920** — **women's suffrage**, the **19th Amendment**, follows.
+- **Today's argument (deck):** *Why would a business care so much about who is allowed to vote?* Because **policy is chosen by those who vote, through rules that turn votes into power.** Change who votes, and you can change taxes, public goods, labour rules, and which products are legal.
+
+<a id="ef-partv"></a>
+### Where we are in Part V
+
+| Lecture | Question |
+|---|---|
+| [5.1](#lecture-business-1) | Firms face a **nonmarket environment** (politics, law, media, activists) |
+| [5.2](#lecture-business-2) | Firms **lobby legislators** |
+| 5.3 | **Corruption**, and how voters hold officials to account |
+| **5.4 (today)** | **One step back: who chooses the legislators in the first place?** |
+
+The lecture follows four questions — **Who votes? · What do voters want? · Who decides who votes? · What should the firm do?** — and they are also the method for the practice case at the end ([Denmark 2035](#ef-denmark2035)).
+
+---
+
+<a id="ef-who"></a>
+## ★ Who votes? The vote expanded step by step
+
+***Core:*** the vote was not given all at once. It was extended **group by group**, over more than a century, in every democracy.
+
+> **Enfranchisement:** giving a group the right to vote. **The electorate:** everyone who may vote.
+
+*In plain terms:* "franchise" is an old word for the right to vote. To **en**franchise is to give it; to **dis**enfranchise is to take it away.
+
+| United States | United Kingdom | Denmark |
+|---|---|---|
+| **1870:** 15th Amendment bans racial exclusion (but blocked in the South) | **1832, 1867, 1884:** Reform Acts lower the **property requirement** | **1849:** first constitution; men over 30 with their own household |
+| **1920:** 19th Amendment (women) | **1918:** all men 21+, women 30+ with property | **1915:** women and servants get the vote |
+| **1965:** Voting Rights Act ends literacy tests | **1928:** women vote on equal terms (21+) | **1953–1978:** voting age lowered in steps to 18 |
+| **1971:** 26th Amendment (voting age 18) | **1969:** voting age 18 | **1981:** foreign residents vote in **local** elections |
+
+- **How to read the table:** each row is one **step** that added a new group (poorer men, women, racial minorities, the young, foreign residents) to the electorate. Each step **changed the median voter** (see [below](#ef-newvoters)) — which is why each was fought over.
+- **OD adds (UK case, ch. 3):** before 1832, fewer than **5%** of Britons could vote; the 1832 Act raised it only to about **7%** (all men). In OD's words, **none of these expansions happened easily** — "large-scale pressure from civil society was necessary to achieve each reform." *(This is the "social movements" force in [From models to history](#ef-history).)*
+
+<a id="ef-turnout"></a>
+## ★ Right to vote ≠ vote: turnout
+
+***Core:*** having the vote on paper is not the same as using it. **Politicians respond to those who actually vote**, not to everyone who may.
+
+> **Turnout:** the share of eligible citizens who actually vote.
+
+- **US presidential election 2024:** of all eligible citizens, **64% voted** and **36% did not.** Think of the eligible citizens as a **whole pie**; the actual voters are one **slice**, and the size of that slice is set by **turnout.** Politicians respond to the **slice**, not the pie.
+- **Today (deck chart):**
+
+![Bar chart of turnout: Denmark general election 2026 84%, Danish local elections 2025 69%, Danish local elections 2021 among non-citizens 29%, US presidential election 2024 64%.](figures/l-enfranch-turnout.png)
+
+**How to read it.** Each bar = the **share of eligible people who voted.** Denmark's national turnout (**84%**) is very high; local elections are lower (**69%**). The grey bar is the striking one: **foreign residents** have had the local vote in Denmark since **1981**, yet only **29%** used it in 2021. *Takeaway:* **a right on paper ≠ a voice in policy.** A group that doesn't turn out barely moves the median.
+
+<a id="ef-whynot"></a>
+### Why don't people vote? Two kinds of reasons
+
+***Core:*** low turnout comes either from people's **own choice** or from **rules designed to make voting harder.**
+
+| Reason | How it works | Example |
+|---|---|---|
+| **1. Their own choice** | Voting costs **time and effort** (registering, finding the polling station, time off work). And **one vote almost never decides the result.** **Civic duty** gets many to vote anyway — but not everyone. | the [paradox of voting](#rc-vote) from Tools 4.2 |
+| **2. Rules that make voting harder on purpose** | The group has the vote **on paper**, but barriers keep it from the ballot box. | after **1870**, Black men in the US South had the vote on paper only |
+
+- **Reason 1 is a collective action problem** ([Tools 4.3](#ca-freerider)). OD ch. 6 puts it the same way (Downs 1957): for most people, voting is "irrational" because each vote has almost no effect. **OD's business-relevant twist:** this problem hits ordinary citizens harder than **elites**, who have **direct access** to decision-makers and so a **bigger incentive to participate.** Left alone, that would make democracy elite-controlled (**elite theory**). People vote anyway for **expressive/solidaristic** reasons, charismatic leaders, or to avoid **guilt and social exclusion**; and **institutions** can raise or lower the cost (complex systems deter less-educated voters; PR raises turnout). → see [Lecture 5: why participate?](#od-ch-6--institutions-of-participation-and-representation)
+- **Reason 2 — the two classic barriers (US South):**
+  - **Poll taxes:** a **fee** you had to pay before you could vote. *In plain terms:* the poor (disproportionately Black) were priced out.
+  - **Literacy tests:** reading tests, **applied selectively** by local (white) officials. *In plain terms:* the official decided who "passed" — so the test excluded whom he wanted to exclude.
+
+<a id="ef-mississippi"></a>
+### Mississippi 1964–1967: the slice can grow fast
+
+***Core:*** remove the barriers and the voting "slice" can explode — **without** changing who has the right on paper.
+
+![Two pie charts: in 1964 only 7% of Black adults in Mississippi were registered to vote; after the Voting Rights Act of 1965, by 1967 60% were registered.](figures/l-enfranch-mississippi.png)
+
+**How to read it.** Each pie = **all Black adults in Mississippi.** The pink slice = those **registered to vote.** **1964: 7%** → the **Voting Rights Act (1965)** → **1967: 60%.** *The pie stayed the same, but the slice grew almost 9×.*
+
+- **What changed:** the **Voting Rights Act** banned **literacy tests** and sent **federal officials** to register voters; **poll taxes** were banned in **federal** elections (1964) and in **state** elections (1966).
+- **Why it matters for policy:** OD ch. 6 notes that the **enfranchisement of African Americans** (plus immigration) **reshaped America's party coalitions**: southern whites moved to the Republicans from the 1960s to the 1980s, and the parties became **ideologically "sorted"** (Abramowitz). That is one root of the **polarisation** in the [convergence chart](#ef-converge) below. → *New voters changed not just one policy, but the party system.*
+
+---
+
+<a id="ef-line"></a>
+## Putting voters on a line
+
+***Core:*** to predict what a (new) electorate will choose, place every voter on **one policy line** — the same tool as the [spatial model of Tools 4.4](#bg-spatial), but now with **many** voters.
+
+- **Recall Tools 4.4:** the governor had an **ideal point** on the wage line; the closer a wage was to it, the better for her.
+- **Today:** many voters, each with her **own ideal point** on **one policy dimension.**
+
+> **Policy dimension:** one issue on which positions can be **ordered from one end to the other** (e.g. tax rate: low ↔ high).
+> **Single-peaked preferences:** each voter has **one** ideal point, and the **farther** a policy is from it, the **worse** (on both sides). *(This is what we quietly assumed in Tools 4.4.)*
+
+*Example:* a voter with ideal tax rate **40** likes 45 better than 60, and 35 better than 10. Her "happiness" has **one peak** at 40 and falls off on each side.
+
+<a id="ef-median"></a>
+## ★ Who wins? The median voter
+
+***Core:*** with voters on a line and majority rule, the voter **in the middle** decides.
+
+**The exercise (deck "Your turn").** Five voters, single-peaked preferences, majority rule. Issue: *how freely should alcohol be sold?* (**0** = total ban, **100** = no limits). The **status quo (SQ)** is **100.**
+
+![A line from 0 (total ban) to 100 (alcohol freedom) with voters A (about 10), B (about 25), C (70), D (80) and E (90), the status quo SQ at 100, the outcome marked in red at 40, and a grey band from 40 to 100.](figures/l-enfranch-median-five.png)
+
+**How to read it.** Dots = each voter's **ideal point.** Grey **SQ** at 100 = what stays if nothing passes. The **grey band (40–100)** = the proposals the median voter accepts. The **red dot (40)** = the outcome.
+
+**Step by step:**
+1. **Who is the median voter?** **C (at 70)** — two voters to her left (A, B), two to her right (D, E).
+2. **Can the anti-alcohol coalition (A, B) get a total ban?** **No.** A and B vote "ban"; **C, D and E vote for the SQ.** 2 vs 3.
+3. **Which proposals will the median voter accept?** Any proposal **at least as close to 70 as the SQ is.** SQ is 30 away (100 − 70), so she accepts **40 to 100.**
+4. **What is the best the anti-alcohol coalition can do?** Propose the point in C's acceptance set **closest to its own ideal** → **40.** A, B and C vote yes (3 of 5).
+
+<div class="formula"><span class="flabel">Median voter's acceptance set</span>accept any proposal <em>p</em> with |<em>p</em> − <em>m</em>| ≤ |SQ − <em>m</em>|  →  here |<em>p</em> − 70| ≤ 30  →  <strong>40 ≤ <em>p</em> ≤ 100</strong></div>
+
+*Reads:* the median voter says yes to any proposal that is **no farther from her ideal than the status quo is.** — ***p*** = the proposal · ***m*** = the median voter's ideal point (**70**) · **SQ** = the status quo (**100**) · **| |** = distance on the line. **30** = how far the SQ is from her ideal, so she accepts anything within 30 of 70.
+
+*Same logic as Tools 4.4:* the median voter plays the role of the **veto player**, her acceptance set is the [governor's acceptance set](#bg-spatial), and the anti-alcohol coalition is the **agenda setter**. As in [Lesson 2](#bg-statusquo), **where the status quo sits** decides how far the setter can get.
+
+<a id="ef-newvoters"></a>
+## ★ New voters move the median — and the outcome
+
+***Core:*** this is the business link. **Add voters, and you can change who the median voter is → the outcome changes.** This is exactly the brewers' fear.
+
+**Two new voters join:** X at **0** and Y at **5** (both want a total ban).
+
+![The same alcohol line with seven voters: new voters X at 0 and Y at 5 in grey, then A, B, C, D, E and the status quo at 100; the outcome is now marked in red at 0 and the grey band covers the whole line.](figures/l-enfranch-median-seven.png)
+
+**How to read it.** Now there are **seven** voters. The **grey band covers the whole line** (the new median accepts anything from 0 to 100). The **red dot at 0** = the new outcome: a total ban.
+
+1. **Who is the new median voter?** With 7 voters, the median is the **4th**: **B** (≈25). Three to her left (X, Y, A), three to her right (C, D, E).
+2. **Which proposals will she accept?** SQ is 75 away from 25, so anything within 75 of 25: **the whole range, from 0 to 100.**
+3. **Best for the anti-alcohol coalition?** Propose a **total ban (0).** **X, Y, A and B** vote yes — 4 of 7, a majority.
+
+→ **Two new voters moved the outcome from 40 to a total ban.** Nobody changed their mind; the **electorate** changed. *That is why a firm should care who votes.*
+
+<a id="ef-mvt"></a>
+## ★ The median voter theorem
+
+***Core:*** the formal statement. The median voter wins — **but only if three conditions hold.**
+
+> **Median voter:** the voter with **as many voters on her left as on her right** (voter C above).
+
+**Median voter theorem:** *if* all three conditions hold, the **median voter's preferences beat all other preferences:**
+
+| # | Condition | In plain terms |
+|---|---|---|
+| **1** | The choice is on **one policy dimension** | only one issue is being decided (e.g. alcohol freedom only) |
+| **2** | Every voter has **single-peaked preferences** | each voter has one favourite and likes options less the farther they are from it |
+| **3** | **Open agenda**, votes **in pairs**, by **majority rule** | any proposal can be put up, each vote is "this vs that," and the majority wins |
+
+<a id="ef-why-strong"></a>
+**Why is the median voter so strong?** Any move **away from the median** loses the median voter **and everyone on the other side of her** — and that is a **majority.** *Example:* in the 5-voter case, a proposal at 60 (left of C) loses C, D and E to anything at 70. **Useful for prediction:** you only need to know **one voter's** ideal point, not everyone's, to predict the outcome.
+
+<a id="ef-downs"></a>
+## Parties chase the median: Downsian convergence
+
+***Core:*** if two parties care **only about winning**, both should offer the **median voter's ideal point.**
+
+> **Platform:** a party's policy promise. **Downsian convergence** (after Anthony Downs): competing parties move their platforms toward the median until both sit on it.
+
+![A policy line with Party L on the left, the median voter in the middle and Party R on the right; arrows show both parties moving towards the median voter.](figures/l-enfranch-downs.png)
+
+**How to read it.** Voters prefer the **nearer** party. **If L stays left**, R can step to just **left of centre** and win **the middle and everything to its right** → a majority. L then has to answer by moving in too. **Each party gains by moving closer**, until both are **at the median** (the arrows). *Business translation:* under these conditions, both parties end up offering roughly what the median voter wants — so **who the median voter is** matters more than which party wins.
+
+<a id="ef-converge"></a>
+## Do real parties converge?
+
+***Core:*** sometimes, but often **not**. The theory gives a benchmark; the data show its limits.
+
+![Two charts. Left, US House party averages 1950–2025 on a conservatism scale (DW-NOMINATE): Republicans rise from about 0.3 to above 0.5, Democrats drift from about −0.25 to −0.4; the gap widens from 0.58 in 1977 to 0.91 in 2025. Right, Danish party positions on immigration 2006–2019 (CHES, 0–10): DF about 9–10, Venstre about 7.5, Social Democrats dip to 5.5 in 2014 then rise to about 6.9 in 2019, Radikale Venstre about 2.](figures/l-enfranch-converge.png)
+
+**How to read it.** **Left (US House):** the y-axis = how **conservative** each party's average member votes (Voteview, DW-NOMINATE scores; up = more conservative). The **gap** between the parties grew from **0.58 (1977)** to **0.91 (2025)** — they moved **apart**, Republicans more than Democrats. That is the **opposite** of convergence. **Right (Denmark):** the y-axis = how **strict on immigration** each party is (CHES expert survey, 0–10). The **Social Democrats (S, purple)** moved **1.4 points towards Venstre (V)** between 2014 and 2019 — convergence on the issue where the median had moved. But **Radikale Venstre (RV)** did **not** move.
+
+**Why parties don't always converge (deck):**
+- Parties also **care about policy**, not only about winning.
+- They need **activists and donors**, who usually sit **away** from the median.
+- They face **primaries** (US: candidates are chosen by party members, who are more extreme than the median voter).
+- And voters care about **several dimensions at once** (next section).
+
+<a id="ef-multidim"></a>
+## From one policy dimension to many
+
+***Core:*** real voters care about **more than one issue**. Then "the middle" is no longer well defined.
+
+![Two-dimensional map, Denmark 2026: horizontal axis 'higher taxes, more welfare' (economic), vertical axis 'stricter on immigration' (cultural); three example positions marked: right on both (top-left), left on economy but strict on immigration (top-right), left on both (bottom-right).](figures/l-enfranch-two-dimensions.png)
+
+**How to read it.** **Two issues, Denmark 2026.** The **horizontal axis = economic** (cost of living, taxes, pensions, welfare; right = higher taxes, more welfare). The **vertical axis = cultural** (immigration, defence and Greenland, environment; up = stricter on immigration). A voter (or party) is now a **point in the square**, not on a line. *Example:* "left on economy, strict on immigration" is a real Danish position that no single left–right line can capture. This is the same idea as OD's **two-axis party map** (economic left–right × GAL–TAN) in [Lecture 5](#od-ch-6--institutions-of-participation-and-representation).
+
+- **The question:** with one dimension, the theorem predicts convergence. **Does it still work with many?** → No — see the Condorcet paradox.
+
+<a id="ef-condorcet"></a>
+## ★ The Condorcet paradox: when there is no winner
+
+***Core:*** with **more than one dimension** (or preferences that are not single-peaked), **every option can lose to another.** Majority rule then **cycles**, and **whoever sets the order of votes decides.**
+
+**The example.** Three voters, three policies (A, B, C) that differ on several dimensions. Each **pair** goes to a majority vote.
+
+![Left: a table of three voters' rankings — V1 ranks A, B, C; V2 ranks B, C, A; V3 ranks C, A, B. Right: a triangle of arrows — A beats B (V1, V3), B beats C (V1, V2), C beats A (V2, V3) — with 'no winner' in the middle.](figures/l-enfranch-condorcet.png)
+
+**How to read it.** **Left:** each column is one voter's ranking (1st to 3rd choice). **Right:** each arrow points from the **winner** to the **loser** of a head-to-head vote, with the two voters who form the majority in brackets. **A beats B** (V1 and V3 prefer A to B); **B beats C** (V1, V2); **C beats A** (V2, V3). The arrows go **round in a circle** → **no winner.**
+
+> **Condorcet paradox:** individual voters each have a clear, consistent ranking, yet the **majority** prefers A to B, B to C, **and** C to A. The group's preference **cycles.**
+
+<a id="ef-whynowinner"></a>
+### Why no winner?
+
+***Core:*** the voters' preferences **cannot be single-peaked on any one line**, so there is **no "middle" voter** and the theorem doesn't apply.
+
+Try putting A, B, C on a single line. Whatever order you pick, **one voter ranks the middle policy last** — which a single-peaked voter never does (the middle is always closer to her peak than one end):
+
+| Line order | Middle policy | Who ranks it last → not single-peaked |
+|---|---|---|
+| A – B – C | B | **V3** (C > A > B) |
+| B – C – A | C | **V1** (A > B > C) |
+| C – A – B | A | **V2** (B > C > A) |
+
+**Who gains? The agenda setter** — whoever picks the **order of votes.**
+- **Wants C?** First vote **A vs B** (A wins), then **A vs C** → **C wins.**
+- **Wants A?** First **B vs C** (B wins), then **B vs A** → **A wins.**
+- **Wants B?** First **C vs A** (C wins), then **C vs B** → **B wins.**
+→ The same voters with the same preferences can produce **any** outcome. Agenda power is real power — the same lesson as the [agenda setter in Tools 4.4](#bg-statusquo).
+
+<a id="ef-checklist"></a>
+## When does the median voter theorem apply? A three-question check
+
+***Core:*** before predicting "the median decides," check the theorem's three conditions. Each failure has a different consequence.
+
+| Ask | If **no** … |
+|---|---|
+| **1. Is there only one issue?** | every policy can lose to another (**Condorcet paradox**) → the **order of votes (the agenda)** decides the winner |
+| **2. Are voters' preferences single-peaked?** (one favourite; likes options less the further they are from it) | a **cycle can appear even on a single issue** |
+| **3. Do voters pick the policy directly by majority rule?** | often **not**: voters elect **representatives** through **different electoral rules in different countries** (→ [OD ch. 6 electoral systems](#c6-electoral)) |
+
+*Worked use (brewers):* alcohol was **one issue among several** for most voters (wages, war, taxes, party loyalty — see [the brewers' misreading](#ef-misread)), and Americans chose **legislators**, not alcohol policy directly. So conditions 1 and 3 were shaky — a warning that "women will move the median on alcohol" was far from certain.
+
+<a id="ef-od6"></a>
+## What OD ch. 6 adds — the business and market angle
+
+***Core:*** OD ch. 6 is covered in full under [Lecture 5](#od-ch-6--institutions-of-participation-and-representation). This lecture re-reads it through one lens: **the rules that turn votes into power decide which voters a firm's policy environment responds to.** Below, only what is new for business.
+
+| OD ch. 6 idea (full notes in Lecture 5) | What it means for a firm |
+|---|---|
+| **Why participate? — Downs & the collective action problem** | Turnout is **unequal**: elites (and organised business) have **direct access** and **stronger incentives** to participate than ordinary citizens. So **who actually votes** is skewed — and policy follows the voters, not the population (→ [turnout](#ef-turnout)). |
+| **Electoral systems turn votes into seats** ([electoral systems](#c6-electoral)) | Condition 3 of the theorem: voters don't pick policy directly. **SMD/FPTP** squeezes politics into **two big parties** (closer to the two-party [Downs](#ef-downs) story); **PR** gives **many parties** and **coalitions** (more veto players, more bargaining). The same electorate can produce different policy under different rules. |
+| **PR → higher turnout, more women and minorities** (OD Fig. 6.3; Orellana 2014) | PR countries have **higher turnout**, elect **more women and minorities**, offer a **wider range of party positions**, and are **more likely to adopt policies reducing inequality** (and, per Iversen & Soskice, to redistribute more). → A firm in a PR system faces a **broader, more redistributive** electorate. |
+| **Pitkin — what is representation?** ([Pitkin](#c6-pitkin)) | The brewers assumed **descriptive** representation would become **substantive**: "women voters will act for a women's (dry) agenda." But women **split** like men did ([below](#ef-misread)). Descriptive ≠ substantive. |
+| **Enfranchisement reshapes the party system** (Boix 2007) | When the **working class** got the vote in the late 1800s, **socialist parties** emerged; where SMD was entrenched (UK) they displaced an old party, elsewhere they and religious parties **demanded PR**. → New voters can change **the rules and the parties**, not just one policy. |
+| **Enfranchisement reshapes coalitions** (US, Abramowitz) | After the Voting Rights Act, party coalitions **sorted** by race and ideology → today's **polarisation** ([convergence chart](#ef-converge)). |
+| **Business is privileged** (Lindblom 1977) & **pluralism vs neocorporatism** ([civil society](#c6-civilsociety)) | In any market economy government pays **extra attention to business**, because the economy depends on it. But that privilege works **through** elected politicians — who answer to the median voter. Votes are business's weak spot (→ [5.2's rent chain](#lecture-business-2)). |
+| **The Powell trade-off** ([trade-off](#c6-tradeoff)) | Broad **representation** (PR, many parties) vs clear **accountability** (SMD, two parties): more inclusive systems are harder for a firm to predict but less likely to swing wildly. |
+
+---
+
+<a id="ef-elitepuzzle"></a>
+## ★ Who decides who votes? The elite's puzzle
+
+***Core:*** to extend the vote, **those who already vote** must agree. But new voters **move the median against them.** So why would they ever agree?
+
+> **The elite:** the few who hold power (here: those who already vote). **The excluded / the masses:** those who don't yet vote.
+
+**Two answers from formal theory** (models built with simple maths, like our games in Part IV):
+
+| # | Answer | Authors | One-line logic |
+|---|---|---|---|
+| **1** | **Commitment** | **Acemoglu & Robinson** | the vote is the **only promise the excluded will believe** |
+| **2** | **Public goods** | **Lizzeri & Persico** | the elite **itself may gain** from a larger electorate |
+
+<a id="ef-ar"></a>
+## ★ Acemoglu & Robinson: the vote as a commitment device
+
+***Core:*** under threat of revolution, the elite would **prefer to promise** redistribution rather than share power. But the masses know a promise will be **broken once the threat passes**. Only **giving them the vote** is believable. *(A [commitment problem](#bg-why), solved by [backward induction](#bg-backward) — Tools 4.4.)*
+
+> **Redistribution:** taxing the rich to give money or services to others. **Renege:** break a promise.
+
+**The game.** A crisis: the excluded **masses threaten revolution.** The **elite** can **extend the vote**, or **promise redistribution.** Payoffs are written **(elite, masses).**
+
+![Game tree: the Elite first chooses Extend vote (payoffs 2, 3) or Promise; after Promise the Masses choose Revolt (0, 1) or Accept; after Accept the Elite chooses Keep (3, 2) or Renege (4, 0). Red arrows mark the backward-induction choices: Renege, Revolt, Extend vote.](figures/l-enfranch-game-tree.png)
+
+**How to read it.** Read **top to bottom**: a **dot** = a decision (the label says whose); **arrows** = choices; numbers at the bottom = payoffs (**green = elite, orange = masses**). **Red arrows** = what each player actually chooses.
+
+**Solve it by backward induction ("think ahead, reason back"):**
+1. **Last move — the elite after the masses accept.** The threat has passed (crowds went home). **Keep (3) or renege (4)?** → **Renege** (4 > 3).
+2. **Middle — the masses.** They **know** the elite will renege, so accepting the promise gives them **0**. Revolting gives **1**. → **Revolt** (1 > 0).
+3. **First move — the elite.** A promise leads to revolt → **0**. Extending the vote → **2**. → **Extend the vote** (2 > 0). **Outcome: (2, 3).**
+
+**The key insight.** The elite would **prefer** to keep its promise (**3**) rather than share power (**2**). But the promise is **not credible** — it can't commit to keeping it later. That is a **commitment problem** [(recall: Ukraine 1994)](#bg-ukraine). So the elite ends up giving away **more** than it wanted.
+
+<a id="ef-why-vote-works"></a>
+### Why the vote solves the problem
+
+***Core:*** a promise is a **word**; the vote is an **institution.** It changes **who holds power tomorrow.**
+
+- **A promise lasts only as long as the threat.** Crowds go home; the elite keeps power — and can renege.
+- **The vote changes who holds power tomorrow:** the **median voter moves, and stays moved.** Future policy (taxes, redistribution) is now chosen by a poorer median.
+- **The vote works as a commitment device:** an **institution** (a lasting rule of the game) that makes **today's promise binding tomorrow.** *(Like [tying your hands](#bg-ukraine) in Tools 4.4.)*
+- **Prediction:** the vote is extended **in moments of threat** — riots, strikes, revolutions abroad.
+- **Evidence (deck):** **Britain's 1832 Reform Act** came after riots; **Denmark's 1849 constitution** came after the **revolutions of 1848** across Europe. → see [cases](#ef-case-reform1832).
+
+<a id="ef-lp"></a>
+## Lizzeri & Persico: the elite gains too (public goods)
+
+***Core:*** you don't need a revolution. **A larger electorate changes how politicians win** — from **favours** for a few to **public goods** for all — and the elite **benefits from those public goods too.**
+
+| Electorate | How a politician wins | What gets supplied |
+|---|---|---|
+| **Few voters** | hand out **favours** (jobs, tax breaks, money) to a **small group** of supporters | private benefits, targeted |
+| **Many voters** | buying each vote becomes **too expensive** → win with **public goods**, which help **everyone at once** | clean water, sewers, roads, schools |
+
+*In plain terms:* with 1,000 voters you can bribe 501 of them. With 1,000,000 voters, it's cheaper to build a sewer system everyone benefits from. (Public goods = non-excludable and non-rival — see [the goods typology, Tools 4.3](#ca-goods).)
+
+- **Why the elite agrees:** the elite **also lives in the cities, drinks the water**, and **needs healthy, skilled workers.** Under a narrow franchise those goods were under-supplied (each politician bought loyalty with favours instead).
+- So **a majority of the elite can gain** from a larger electorate, **even with no threat of revolution.**
+- **Evidence:** **19th-century Britain** — after the Reform Acts, government spending **shifted towards public health and infrastructure.**
+
+<a id="ef-history"></a>
+## From models to history: three forces that changed the payoffs
+
+***Core:*** both models share **one rule: the elite extends the vote when extending pays more than excluding.** In real history, three forces changed those payoffs.
+
+| Force | What it changed | Which model it fits |
+|---|---|---|
+| **Party competition** | **part of the elite gains** (a party expects the new voters to vote for it) | Lizzeri & Persico (elite gains) |
+| **War** | the **excluded gain bargaining power** (the state needs them) | Acemoglu & Robinson |
+| **Social movements** | **excluding becomes costly** (organised pressure) | Acemoglu & Robinson |
+
+<a id="ef-party-war"></a>
+### Party competition and war
+
+- **Party competition:** one party gives the vote to **groups it expects to win.** *Example:* the **UK Conservatives passed the 1867 Reform Act** hoping for **grateful urban voters** — and then **lost the next election.** → Like **Lizzeri & Persico**: part of the elite expects to gain from new voters (even if, as here, it guesses wrong). → [case](#ef-case-1867)
+- **War:** states needed **mass armies** and **women's war work**, so exclusion became **hard to defend.** *Example:* **US President Wilson backed women's suffrage in 1918 as a war measure.** → Like **Acemoglu & Robinson**: the excluded gain **bargaining power** because the state **needs** them (their **outside option** — refusing to fight or work — becomes valuable; [Tools 4.4](#bg-outside)). → [case](#ef-case-wilson)
+
+<a id="ef-movements"></a>
+### Social movements: suffragists and suffragettes
+
+> **Social movement:** organised pressure from the excluded.
+
+| Group | Methods | Period |
+|---|---|---|
+| **Suffragists** (British) | **peaceful**: petitions and marches | from the mid-1800s |
+| **Suffragettes** (British, from **1903**) | **militant**: window smashing, arson, hunger strikes | 1903 → WWI |
+
+- → Like **Acemoglu & Robinson**: pressure **raises the cost of excluding.** Each broken window and hunger strike made "keep women out" more expensive for the government. *(This is the story of the FT reading, "The Women's March: How the Suffragettes Changed Britain": the result was the **1918** vote for women 30+ with property and **equal terms in 1928** — see the [UK row of the table](#ef-who).)*
+- **Collective action angle** ([Tools 4.3](#ca-olson)): the excluded are many and diffuse; a movement solves their free-rider problem by giving members **solidarity** and **expressive** rewards. → [case](#ef-case-suffragettes)
+
+**Normative bridge** *(my link to [Tools 4.1](#lecture-tools-1), not on the slides)*: the models explain enfranchisement by **payoffs to the elite**, not by **justice**. A [liberal](#nf-liberalism) or [egalitarian](#nf-egal) framework would say excluded groups had a **right** to the vote regardless of whether it "paid." Note also that in Acemoglu & Robinson, extending the vote is **not a [Pareto improvement](#nf-pareto)** for the elite (it prefers the unkeepable promise: 3 > 2) — which is why it happens only under threat.
+
+---
+
+<a id="ef-firm"></a>
+## ★ What should the firm do? Baron's four approaches
+
+***Core:*** a firm facing change in its **nonmarket environment** (politics, law, media, activists — [5.1](#lecture-business-1)) can respond in **four** ways, from passive to active.
+
+| # | Approach | What it means | Comment |
+|---|---|---|---|
+| **1** | **Wait** | act only when the issue **forces** you to | cheapest now, riskiest later |
+| **2** | **Limit damage** | respond **once you have been challenged** | reactive; fights each threat as it arrives |
+| **3** | **Anticipate** | prepare **early**, before the issue becomes a problem | debates over **who votes** last **decades**, so there **is time** to prepare |
+| **4** | **Be proactive** | **shape which issues arise and how they are framed** | **the most effective, but the hardest** |
+
+*The question for the brewers:* which approach did they use — and was it the right one? (→ [they mostly limited damage](#ef-adapt).)
+
+<a id="ef-brewers-setup"></a>
+## The brewers' case (1): American brewers, 1910
+
+***Core:*** the setting. A growing **dry** movement, a growing **suffrage** movement, and one big organisation **linking the two.**
+
+- **The temperance movement's goal was Prohibition:** a law against making and selling alcohol.
+- **By 1910, several states had already gone dry.** The **Anti-Saloon League** wanted a **national** ban.
+- **The Women's Christian Temperance Union (WCTU)** — the **largest women's organisation** in the country — **linked two causes:** votes for women **and** a ban on alcohol.
+- **Women could vote in only a handful of western states** (see the [map](#ef-opening)), but the **suffrage movement was growing.**
+
+<a id="ef-wilsonlowi"></a>
+### Which kind of politics? The Wilson–Lowi matrix
+
+***Core:*** classify the issue by **who pays** and **who benefits** — this predicts **who organises** (recall [5.1](#lecture-business-1)).
+
+| | **Benefits concentrated** | **Benefits spread widely** |
+|---|---|---|
+| **Costs concentrated** | interest group politics | **entrepreneurial politics** ← Prohibition |
+| **Costs spread widely** | client politics | majoritarian politics |
+
+- **Prohibition's costs** fall on **a few** (brewers, saloons); its **benefits** (as supporters saw them) **spread over many families.** → **entrepreneurial politics.**
+- **The many are hard to organise** (a [collective action problem](#ca-olson): each family hopes others will do the work). So they need a **political entrepreneur** — someone who organises the diffuse side. Here: the **WCTU** and the **Anti-Saloon League.**
+- *Normally* the concentrated side (brewers) has the organising advantage. **Entrepreneurial politics is the case where that advantage can be beaten** — if an entrepreneur mobilises the many.
+
+<a id="ef-brewers-strategy"></a>
+## The brewers' case (2): what the brewers did
+
+***Core:*** the brewers **anticipated** a threat early, then fought it with **hidden** methods aimed at the vote itself, not at the alcohol rule.
+
+<a id="ef-anticipation"></a>
+### Anticipation: "suffrage → Prohibition"
+
+***Core:*** the brewers **anticipated** (Baron's approach 3) — but anticipated the **wrong** causal link.
+
+- The **WCTU linked** votes for women and a ban on alcohol.
+- The **brewers accepted this link.** They concluded that **suffrage and Prohibition were one threat.**
+- They anticipated that **new voters (women) would change who is the median voter** — exactly the [new-voters logic](#ef-newvoters).
+- So they **opposed suffrage "everywhere and always,"** not only in states where a ban was on the ballot.
+
+<a id="ef-hidden"></a>
+### Hidden methods
+
+***Core:*** the brewers fought **covertly** — and in public denied taking a side.
+
+- **Buying a messenger:** they **paid Phoebe Couzins**, a well-known **suffragist** and **one of the first women lawyers in the US**, to **switch sides.** She then **toured the country giving speeches against votes for women.** → [case](#ef-case-couzins)
+- **Planted editorials:** they placed **anti-suffrage editorials in small-town newspapers**, **without revealing who paid** for them.
+- **Public denial:** their methods were **mostly hidden.** In public, their **trade association said it took no position** on women's votes.
+- *Why this matters:* hidden campaigns carry a **reputation risk** — when exposed, they make the firm look like it fights **democracy itself**, not just a policy (→ see [5.2](#lecture-business-2) on lobbying and legitimacy).
+
+<a id="ef-mistakes"></a>
+## ★ The brewers' case (3): why they were wrong
+
+***Core:*** four errors — the **dates** don't fit, they **misdiagnosed the cause**, they **misread the new voters**, and they **underestimated the political entrepreneurs** (plus taxes and war).
+
+<a id="ef-timeline"></a>
+### Look at the dates
+
+***Core:*** **the ban on alcohol came *before* most women could vote.** So suffrage cannot have been what caused it.
+
+![Timeline 1910–1930: 1913 federal income tax; December 1917 Congress passes the ban; January 1919 Prohibition ratified; August 1920 women vote nationwide.](figures/l-enfranch-timeline.png)
+
+**How to read it.** Read **left to right**. **1913:** federal income tax (grey — why it matters is [below](#ef-entrepreneurs)). **Dec 1917:** Congress passes the ban (orange). **Jan 1919:** Prohibition **ratified** (red). **Aug 1920:** women vote **nationwide** (pink). The red dot is **left** of the pink one: the ban was locked in by **existing (male) voters and legislators**, before women nationally had any vote.
+
+<a id="ef-central"></a>
+### The central mistake: misdiagnosing the threat
+
+***Core:*** the brewers thought **suffrage caused Prohibition.** In fact **a third force — a broad, organised dry coalition — pushed both.**
+
+![Two diagrams. Left, 'What they thought': women's suffrage → causes → Prohibition. Right, 'What was happening': a broad, organised dry coalition with arrows to both suffrage and Prohibition.](figures/l-enfranch-mistake.png)
+
+**How to read it.** **Left = the brewers' model:** one arrow, suffrage → Prohibition. **Right = reality:** a **common cause** (the dry coalition) pushes **both** outcomes, so they **rise together** without one causing the other. *In plain terms:* it's like thinking umbrellas cause wet streets because they appear together — both are caused by rain. **Stopping one (suffrage) would not stop the other (Prohibition).**
+
+<a id="ef-misread"></a>
+### The brewers misread their voters
+
+***Core:*** new voters move policy **only if three things hold.** The brewers **assumed all three were true** — and none was certain.
+
+| Condition for new voters to move the policy | What actually happened |
+|---|---|
+| **1. Women want something different** (from current voters) | **Many women were dry, but many were not.** Women often **split like the men in their own communities** (city vs countryside, immigrant background, etc.) |
+| **2. Women turn out** | In the first elections after 1920, **women voted at much lower rates than men** (→ [right to vote ≠ vote](#ef-turnout)) |
+| **3. Alcohol decides their vote** | Voters care about **many issues**: wages, war, taxes, party loyalty. **Alcohol was one issue among several** (→ the [one-dimension condition](#ef-checklist) fails) |
+
+→ **The brewers treated a possibility as a certainty.** This three-row table is a reusable checklist: it is the lecture's **first two questions** ([who votes?](#ef-turnout) + [what do they want?](#ef-median)) applied to a new group.
+
+<a id="ef-wrongbattle"></a>
+### They fought the wrong battle
+
+***Core:*** the decisive arena was **existing voters and legislators** — and they were **already willing** to ban alcohol.
+
+- The **WCTU supported both causes**, but the **two movements were not the same.** **Many suffragists didn't care about alcohol; many drys didn't want women to vote.**
+- **The decisive arena was existing voters and legislators**, and they were **already** willing to ban alcohol (see the [dates](#ef-timeline)).
+- So the brewers **spent money and reputation on a fight that did not decide the outcome.**
+
+<a id="ef-entrepreneurs"></a>
+### They underestimated political entrepreneurs — and other forces
+
+***Core:*** Prohibition was **entrepreneurial politics** ([Wilson–Lowi](#ef-wilsonlowi)), and the **Anti-Saloon League** was a brilliant entrepreneur. Meanwhile **taxes** and **war** removed the brewers' old protections.
+
+- **The collective action problem:** supporters spread across **millions of families** each hope **others will do the work** ([free-riding, Tools 4.3](#ca-freerider)).
+- **The Anti-Saloon League solved it.** Unlike the WCTU (many causes), it **focused on one issue**: it **rewarded or punished legislators only on how they voted on alcohol.** *In plain terms:* a legislator knew that one "wet" vote would bring the League's whole machine against him, whatever else he did. A **single-issue** group makes one issue **decisive** for politicians even if it isn't decisive for most voters.
+- **Taxes (Okrent 2010):** before **1913**, **alcohol taxes paid a large share of federal revenue** — the government **needed** the brewers. The new **income tax** (a tax on what people earn) meant the government **no longer needed them.** → the brewers' **[outside option](#bg-outside) collapsed.**
+- **War:** in **1917–18**, many brewers had **German names**, and drys called beer **unpatriotic.**
+
+<a id="ef-adapt"></a>
+## The brewers' case (4): what else could they have done?
+
+***Core:*** they mostly **limited damage** (Baron's approach 2) — **reacting to each threat.** Three better options existed.
+
+| Option | How it works | Link |
+|---|---|---|
+| **Separate the two issues** | **stay neutral on suffrage**, and **speak openly to women voters** (many of whom were not dry) | don't make an enemy of a whole new electorate |
+| **Use the rent chain** | **workers, barley farmers, bottle makers and bar owners** speak **in public** for the industry | the [rent chain from 5.2](#lecture-business-2): allies who have **votes** in many districts |
+| **Offer moderate regulation** | **change the SQ** so the **median voter's demand is met without a full ban** (e.g. licensing, saloon hours) | [Tools 4.4 Lesson 2](#bg-statusquo): moving the status quo shrinks the reformers' room; in the [median model](#ef-median), a SQ closer to the median shrinks her acceptance set |
+
+*Worked example of the third option (using the [5-voter line](#ef-median)):* with SQ at **100**, the median (C at 70) accepts anything from **40** to 100, so the drys can push policy to **40**. If the brewers had **themselves** moved the SQ to **75** (moderate regulation), C would accept only **65–75** — the drys could get **65 at most.** Giving a little early protects a lot later.
+
+<a id="ef-fair"></a>
+### To be fair to the brewers
+
+***Core:*** their fear was **not irrational** — their mistake was treating suffrage as a **necessary condition**.
+
+- **Recall the nine western states:** where women voted, **many states did go dry.** So suffrage **did strengthen the dry coalition** in some places.
+- **Their mistake:** they treated suffrage as a **necessary condition** for Prohibition (*"no women's vote, no ban"*). In fact it was **one of several forces pushing in the same direction.**
+
+> **Necessary condition:** something without which the outcome **cannot** happen. **One force among several:** something that makes the outcome **more likely**, but the outcome can happen without it. *Prohibition happened without national women's suffrage → suffrage was not necessary.*
+
+<a id="ef-lottkenny"></a>
+### Did women's suffrage change policy at all? (Lott & Kenny, optional)
+
+*Background note — the paper was not provided and the deck does not summarise it; this is the paper's published headline finding, so check it against the text if you cite it.* **Lott & Kenny (1999)** studied US states that gave women the vote and found that suffrage was followed by **higher state government spending and revenue**, and **more liberal voting** by the states' representatives in Congress — and that these effects **grew over time as more women actually turned out.**
+- **How it fits the lecture:** suffrage **can** change policy — the brewers' general logic was not crazy. But the effect works on **broad** issues (the **size and scope of government**: spending, public goods — cf. [Lizzeri & Persico](#ef-lp)), and **only as turnout rises** ([right to vote ≠ vote](#ef-turnout)) — not as an instant "solid" bloc on one issue like alcohol.
+
+<a id="ef-repeal"></a>
+## The brewers' case (5): who ended Prohibition?
+
+***Core:*** **repeal** was voted by an electorate **with women in it.** So "suffrage → Prohibition" was wrong: women did **not** make the median voter dry.
+
+- **1929:** **Pauline Sabin**, a **Republican party leader**, founds the **Women's Organization for National Prohibition Reform.** Its argument: Prohibition had brought **crime and corruption.** → [case](#ef-case-sabin)
+- **In the Great Depression**, the government also **needed jobs and tax revenue again** (the [tax logic](#ef-entrepreneurs) now ran the other way).
+- **1933:** the **21st Amendment repeals** (cancels) Prohibition.
+- **Repeal was ratified by state conventions elected by all voters, women included.**
+- **Verdict: Suffrage → Prohibition? No.** Adding women **did not make the median voter dry.** Women were **split.**
+
+---
+
+<a id="ef-lessons"></a>
+## Key lessons (deck) & the next step
+
+***Core:*** the four take-aways — one per outline question.
+
+| Question | Lesson |
+|---|---|
+| **Who votes?** | **Politicians respond to those who vote:** rights on paper matter only if people **turn out.** |
+| **What do voters want?** | **The median voter decides — but only under the theorem's conditions:** one issue, single-peaked preferences, majority rule. |
+| **Who decides who votes?** | **Elites extend the vote when it pays:** as a **commitment device**, to gain **public goods**, or under pressure from **parties, war and movements.** |
+| **What should the firm do?** | **Firms should diagnose what drives a policy, not fight the groups linked to it.** |
+
+- **Today:** firms should care **who votes**, because voters choose the **legislators who write the rules.**
+- **Next lecture (5.5):** *what if voters do **not** choose the legislators?* (political risk and authoritarian regimes).
+
+<a id="ef-denmark2035"></a>
+## Practice: Denmark 2035 (deck appendix)
+
+***Core:*** apply the four questions to a new case — this is the template for an exam answer.
+
+**The scenario.** The Folketing proposes to **lower the voting age in local elections from 18 to 16.** At the same time, a party proposes **raising the age for buying beer from 16 to 18.** **You advise a Danish brewer.**
+
+| Question | Deck answer | Why (linking the tools) |
+|---|---|---|
+| **1. Who votes?** How big is the new group? Will it turn out? | about **3% of the local electorate**; **turnout is uncertain** | a small group that may not vote → small effect on the median ([turnout](#ef-turnout); recall the 29% foreign-resident turnout) |
+| **2. What do they want?** Does it move the median on beer? | **probably a little, and only on this one issue.** 16-year-olds also care about **schools, transport, climate** | [multiple dimensions](#ef-multidim): beer is one issue among several, as alcohol was for women in 1920 ([misread voters](#ef-misread)) |
+| **3. Who decides who votes?** Who would back the change, and why? | **parties that expect young voters to support them** | [party competition](#ef-party-war) — the Lizzeri & Persico / 1867 logic |
+| **4. What should the firm do?** | **Learn from 1919: do not fight the vote.** Engage **openly** on the **alcohol rule itself**, **early**, and **with the rent chain** | [anticipate](#ef-firm), [separate the issues, rent chain, moderate regulation](#ef-adapt) |
+
+---
+
+<a id="ef-cases"></a>
+## Cases & examples
+
+**Why these cases are here.** Each one shows a step in the lecture's chain: **who gets the vote → who actually votes → how the median and parties move → why the elite agreed → how a firm reacted.** Read each case for: *(a) which group was added or kept out, (b) whether it changed the median, (c) what a firm should learn.*
+
+| Case | Concept it illustrates |
+|---|---|
+| [US brewers vs suffrage](#ef-case-brewers) | new voters & the median; misdiagnosis; Baron's approaches |
+| [Nine western states](#ef-case-nine) | suffrage *correlated* with going dry — why the fear looked reasonable |
+| [Anti-Saloon League](#ef-case-asl) | political entrepreneur; entrepreneurial politics |
+| [Phoebe Couzins](#ef-case-couzins) | hidden methods; reputation risk |
+| [Pauline Sabin & repeal](#ef-case-sabin) | women split → median not dry |
+| [Mississippi & the Voting Rights Act](#ef-case-mississippi) | right to vote ≠ vote; barriers |
+| [Foreign residents in Danish local elections](#ef-case-dkforeign) | right on paper ≠ voice in policy |
+| [US party polarisation](#ef-case-uspolar) | parties don't always converge |
+| [Danish Social Democrats on immigration](#ef-case-dks) | convergence on one dimension |
+| [Britain 1832 & Denmark 1849](#ef-case-reform1832) | vote as commitment device under threat (A&R) |
+| [UK Conservatives, 1867 Reform Act](#ef-case-1867) | party competition (L&P logic) |
+| [Wilson 1918](#ef-case-wilson) | war raises the excluded's bargaining power |
+| [Suffragists & suffragettes](#ef-case-suffragettes) | social movements raise the cost of excluding |
+| [Britain's public-health spending](#ef-case-publichealth) | public goods with a larger electorate (L&P) |
+
+- <a id="ef-case-brewers"></a>**US brewers vs women's suffrage (1900s–1920).** The US Brewers' Association believed women would "vote solid for Prohibition," so it made opposing suffrage official policy and secretly funded anti-suffrage campaigns everywhere. Congress passed the ban in 1917 and it was ratified in January 1919 — before women voted nationwide in August 1920 — because a broad dry coalition, the income tax and wartime anti-German feeling drove it. → **Illustrates:** a firm **anticipating** that new voters will move the median, but **misdiagnosing** the cause; the cost of [limiting damage](#ef-adapt) instead of separating issues.
+- <a id="ef-case-nine"></a>**The nine western states (1914–1919).** Colorado, Washington, Oregon, Arizona, Idaho, Montana, Utah, Nevada and Wyoming — all states where women voted — banned alcohol in these years. → **Illustrates:** a real **correlation** between suffrage and going dry, which made the brewers' fear [not irrational](#ef-fair) — but correlation, with a common cause, is not proof that suffrage was **necessary.**
+- <a id="ef-case-asl"></a>**The Anti-Saloon League.** Unlike the many-cause WCTU, the League focused on one issue and rewarded or punished legislators only by their alcohol votes. It turned millions of scattered dry families into a force legislators feared. → **Illustrates:** a **political entrepreneur** solving the collective action problem in [entrepreneurial politics](#ef-wilsonlowi).
+- <a id="ef-case-couzins"></a>**Phoebe Couzins.** A well-known suffragist and one of the first women lawyers in the US, she was paid by the brewers to switch sides and toured the country speaking against votes for women — while the brewers' trade association publicly "took no position." → **Illustrates:** the brewers' [hidden methods](#ef-hidden), and the reputation risk of fighting a vote covertly.
+- <a id="ef-case-sabin"></a>**Pauline Sabin and repeal (1929–1933).** A Republican party leader, Sabin founded the Women's Organization for National Prohibition Reform, arguing Prohibition had brought crime and corruption. With the Depression creating a need for jobs and tax revenue, the 21st Amendment repealed Prohibition in 1933, ratified by conventions elected by all voters, women included. → **Illustrates:** [women were split](#ef-misread); adding them did not make the median voter dry.
+- <a id="ef-case-mississippi"></a>**Mississippi and the Voting Rights Act (1964–1967).** Black men had the vote on paper since 1870, but poll taxes and selectively applied literacy tests kept registration of Black adults at 7% in 1964. The 1965 Act banned literacy tests and sent federal registrars; by 1967, 60% were registered. → **Illustrates:** [right to vote ≠ vote](#ef-mississippi): the "pie" stayed the same, the "slice" grew almost 9×. OD adds that this enfranchisement reshaped US party coalitions.
+- <a id="ef-case-dkforeign"></a>**Foreign residents in Danish local elections.** Denmark has let foreign residents vote locally since 1981, yet only 29% of non-citizens voted in the 2021 local elections (vs 69% overall in 2025). → **Illustrates:** a right on paper is not a voice in policy; low [turnout](#ef-turnout) means little pull on the median.
+- <a id="ef-case-uspolar"></a>**US party polarisation (1950–2025).** In the US House, the ideological gap between the average Republican and Democrat grew from 0.58 (1977) to 0.91 (2025), with Republicans moving further. → **Illustrates:** parties [don't always converge](#ef-converge) — they also care about policy, depend on activists and donors, and face primaries; OD links it to post-1965 "sorting."
+- <a id="ef-case-dks"></a>**Danish Social Democrats on immigration (2014–2019).** The Social Democrats moved 1.4 points towards Venstre's stricter immigration position on the CHES scale, while Radikale Venstre stayed put. → **Illustrates:** [Downsian convergence](#ef-downs) on one dimension when a party chases the median — and that not every party does.
+- <a id="ef-case-reform1832"></a>**Britain's 1832 Reform Act and Denmark's 1849 constitution.** Britain lowered the property requirement for voting after riots; Denmark's first constitution, giving the vote to men over 30 with their own household, came after the 1848 revolutions across Europe. → **Illustrates:** [Acemoglu & Robinson](#ef-ar): the vote is extended at moments of threat, as a **commitment device.**
+- <a id="ef-case-1867"></a>**UK Conservatives and the 1867 Reform Act.** The Conservatives extended the vote to urban working men, hoping these voters would reward them — and then lost the next election. → **Illustrates:** [party competition](#ef-party-war): part of the elite expects to gain from new voters (the Lizzeri & Persico logic), though the bet can fail.
+- <a id="ef-case-wilson"></a>**President Wilson and women's suffrage (1918).** With mass armies and women's war work needed in World War I, Wilson backed women's suffrage as a "war measure"; the 19th Amendment followed in 1920. → **Illustrates:** [war](#ef-party-war) raises the excluded group's bargaining power because the state needs them.
+- <a id="ef-case-suffragettes"></a>**British suffragists and suffragettes.** Suffragists campaigned peacefully with petitions and marches; from 1903 the suffragettes turned to window smashing, arson and hunger strikes. Women 30+ with property won the vote in 1918 and equal terms (21+) in 1928. → **Illustrates:** [social movements](#ef-movements) raise the cost of excluding (Acemoglu & Robinson).
+- <a id="ef-case-publichealth"></a>**19th-century British public spending.** After the Reform Acts widened the electorate, British spending shifted towards public health and infrastructure (water, sewers, roads). → **Illustrates:** [Lizzeri & Persico](#ef-lp): with many voters, politicians win with public goods instead of favours, and the elite benefits too.
+
+---
+
+<a id="ef-terms"></a>
+## Key terms
+
+| Term | Meaning |
+|---|---|
+| Enfranchisement | giving a group the right to vote |
+| Electorate | everyone who may vote |
+| Turnout | the share of eligible citizens who actually vote |
+| Poll tax | a fee you had to pay before you could vote |
+| Literacy test | a reading test for voters, applied selectively by local officials |
+| Policy dimension | one issue on which positions can be ordered from one end to the other |
+| Single-peaked preferences | one ideal point; the farther a policy is from it, the worse |
+| Median voter | the voter with as many voters on her left as on her right |
+| Median voter theorem | with one dimension, single-peaked preferences and open pairwise majority voting, the median voter's ideal point beats all others |
+| Platform | a party's policy promise |
+| Downsian convergence | two office-seeking parties both move to the median voter's ideal point |
+| Condorcet paradox | majority preferences cycle (A beats B, B beats C, C beats A), so there is no winner |
+| Agenda setter | whoever picks the order of votes (or the proposal); decisive when majorities cycle |
+| Redistribution | taxing the rich to give money or services to others |
+| Renege | break a promise |
+| Commitment device | an institution that makes today's promise binding tomorrow (here: the vote) |
+| Political entrepreneur | an organiser who mobilises the diffuse many (e.g. the Anti-Saloon League) |
+| Entrepreneurial politics | concentrated costs, widely spread benefits (Wilson–Lowi) |
+| Baron's four approaches | wait · limit damage · anticipate · be proactive |
+| Rent chain | everyone who shares a firm's gains from a policy (workers, suppliers, towns) |
+| Necessary condition | something without which the outcome cannot happen |
+| Suffragists / suffragettes | peaceful vs militant (from 1903) campaigners for women's votes in Britain |
+
+---
+
+<a id="ef-exam"></a>
+## Exam pointers
+
+- **Explain why [right to vote ≠ vote](#ef-turnout)** — turnout, the [two kinds of non-voting](#ef-whynot), and [Mississippi 1964–67](#ef-mississippi).
+- **Solve a [median voter exercise](#ef-median)**: find the median, her acceptance set, and the agenda setter's best proposal; then show how [new voters move the median](#ef-newvoters).
+- **State the [median voter theorem](#ef-mvt) and its three conditions**, and use the [three-question check](#ef-checklist) on a case.
+- **Explain [Downsian convergence](#ef-downs)** and [why real parties often don't converge](#ef-converge) (US vs Denmark).
+- **Show a [Condorcet cycle](#ef-condorcet)** and [why it has no winner](#ef-whynowinner); show how the agenda setter picks the outcome.
+- **Solve the [Acemoglu & Robinson game](#ef-ar)** by backward induction and explain [why the vote is a commitment device](#ef-why-vote-works).
+- **Contrast [Lizzeri & Persico](#ef-lp)** (public goods) with Acemoglu & Robinson, and map [party competition, war and movements](#ef-history) onto the two models.
+- **Apply [Baron's four approaches](#ef-firm)** and analyse the brewers: [the dates](#ef-timeline), [the central mistake](#ef-central), [the three conditions they misread](#ef-misread), [political entrepreneurs](#ef-entrepreneurs), and [what they should have done](#ef-adapt).
+- **Run the four questions on a new case** like [Denmark 2035](#ef-denmark2035).
+- **Link to OD ch. 6:** [how electoral rules, turnout and representation shape a firm's policy environment](#ef-od6).
+
+---
+
+<a id="ff-business4"></a>
+## ★ Fun facts & memorable details (Business 5.4: Enfranchisement)
+
+> The sticky bits from the enfranchisement lecture.
+
+- **"When woman has the ballot, she will vote solid for Prohibition."** The US Brewers' Association's prediction — wrong on the timing, and wrong on women, who split like men. *(deck)*
+- **The ban beat the ballot.** Congress passed Prohibition in December 1917; women voted nationwide only in August 1920. The brewers fought the wrong battle. *(deck)*
+- **The paid defector.** The brewers paid Phoebe Couzins — a famous suffragist and one of the first US women lawyers — to tour the country speaking *against* votes for women. *(deck)*
+- **Two voters, total ban.** In the class exercise, adding just two anti-alcohol voters moved the outcome from 40 to a complete ban — nobody changed their mind; the electorate changed. *(deck)*
+- **7% → 60% in three years.** Black voter registration in Mississippi after the 1965 Voting Rights Act: "the pie stayed the same, but the slice grew almost 9×." *(deck)*
+- **29%.** Turnout among foreign residents in Denmark's 2021 local elections, despite having the local vote since 1981. *(deck)*
+- **The thank-you that never came.** The UK Conservatives gave urban workers the vote in 1867, hoping for gratitude — and lost the next election. *(deck)*
+- **The income tax killed the brewers' leverage.** Before 1913, alcohol taxes were a big share of federal revenue; once income tax arrived, Washington no longer needed beer money (Okrent 2010). *(deck)*
+- **Beer became "German."** In 1917–18, drys called beer unpatriotic because so many brewers had German names. *(deck)*
+- **Women ended it too.** Pauline Sabin's women's organisation helped repeal Prohibition in 1933 — repeal was ratified by conventions elected by women and men alike. *(deck)*
+- **Rock-paper-scissors voting.** In a Condorcet cycle A beats B, B beats C, C beats A — so whoever sets the voting order can make any option win. *(deck)*
+
+---
+
+<a id="lecture-business-5"></a>
+# Business 5.5: Political Risk, Authoritarianism, and Regime Survival (AD)
+
+**Required reading:** **Orvis & Drogus (OD)**, *Introducing Comparative Politics*, **ch. 8** (*Authoritarian Institutions*) · **Baron**, *Business and Its Environment*, **ch. 16** (China; the excerpt we have is the end-of-chapter case **"Google in China"**) · *Optional:* *Financial Times*, "'Blood in the water': How Carlsberg lost its Russian business." *(Lecturer: Anna Denisenko. Deck: "Political Risk, Authoritarianism, and Regime Survival", Part V · Business & Politics, Lecture 5.)*
+
+**Theme of the lecture.** The earlier Part V lectures (from [5.1](#lecture-business-1) on) looked at business and politics **in democracies**: there, voters, courts, parliaments and the press limit what a government can do to a firm. This lecture goes back to **authoritarianism** (first met in [Lecture 3](#lecture-3)) and looks at it **through a firm's eyes**. In a dictatorship those limits are **weak**. So a firm's property, and the rules it works under, depend on **what the ruler needs to stay in power**. The lecture builds this in four steps: (1) **what political risk is** and why a firm that has built a plant loses bargaining power (the **obsolescing bargain**, a [commitment problem](#bg-why)); (2) **the ruler's survival problem**: what threatens a dictator (mainly **elites** and **citizens**) and how firms become **tools** for paying for loyalty and controlling information; (3) **doing business in China**: an open economy inside a closed political system (the four I's, **guanxi**, **SOEs**), and how firms **manage** risk; (4) the full **Carlsberg in Russia** case, from the DKK 57 billion purchase in 2008 to a forced sale for DKK 2.3 billion in 2024.
+
+<div class="heart">★ <strong>The heart of the lecture: in an autocracy, a firm's risk follows the ruler's risk.</strong>
+<br>• <strong>Political risk</strong> = the chance that political decisions or events <strong>reduce the value of a firm's business</strong>. It comes in six types: direct and creeping <strong>expropriation</strong>, <strong>regulatory discretion</strong>, <strong>transfer risk</strong>, <strong>political violence</strong> and <strong>home-country risk</strong>. It exists everywhere; what differs is <em>how predictable</em> it is and <em>whether you can appeal</em> to anyone.
+<br>• <strong>The obsolescing bargain (Vernon):</strong> <em>before</em> it invests, the firm can walk away, so the government offers good terms. <em>After</em>, the money is sunk and the factory cannot move, so the government can change the terms. Its promise is a <strong>commitment problem</strong>. <strong>Exposure</strong> depends on two outside options: <em>can your assets leave?</em> and <em>can the state run the business without you?</em>
+<br>• <strong>Democracy ties hands</strong> (courts, parliament, press, voters); an autocrat <strong>can promise but cannot easily commit</strong>.
+<br>• <strong>The ruler is a rational actor</strong> whose first goal is <strong>to stay in power</strong>. Threats come from <strong>elites</strong> (a commitment problem: most dictators fall to their own inner circle), <strong>citizens</strong> (a collective action problem kept below the tipping point by <strong>repression and censorship</strong>), bureaucrats, foreign actors and economic shocks. <strong>Firms are instruments</strong>: they supply money (rents for elites), control information (censorship) and can themselves be <strong>handed out as rewards</strong>.
+<br>• <strong>Firms can limit, insure, share and plan for risk, but no tool removes it.</strong> <a href="#pr-carlsberg">Carlsberg</a> shows every step: the bargain obsolesced, regime survival drove the seizure, and timing decided the price.</div>
+
+**Red thread:** *(1) What does the ruler need to survive right now, and how could my firm help or threaten that? (2) How exposed am I: can my assets leave, and can the state run the business without me? (3) What can I do before and after investing to limit the damage?*
+
+**Key concepts to apply:** *political risk · macro vs micro risk* · ***six types**: direct expropriation · creeping expropriation · regulatory discretion · transfer risk · political violence · home-country risk* · *motives for FDI (resources · tariff-jumping · new customers · good deal)* · ***obsolescing bargain** · sunk cost · commitment problem* · *exposure: asset mobility × can the state run it without you* · *democracy ties hands (North & Weingast)* · *authoritarian regime types (one-party · military · personalist · theocracy · electoral authoritarian)* · ***the ruler as rational actor** · five threats* · *elite commitment problem (Svolik) · citizens' collective action & the tipping point · repression · censorship* · *firms as instruments: paying for loyalty · controlling information · firm as reward* · *small winning coalition → private rewards* · *China's paradox · the four I's · client politics · due process · **guanxi** · **SOEs** · soft budget constraint* · ***five risk-management strategies** (limit · insure · share · be useful · exit early)* · *from OD ch. 8: **the dictator's dilemma** · repression / co-optation / legitimation · supreme leader · institutionalization · politics of survival · succession · electoral authoritarianism · clientelism · authoritarian public sphere · state corporatism · consultative authoritarianism.*
+
+---
+
+<a id="pr-hook"></a>
+## Copenhagen, 24 February 2022: stay or go?
+
+***Core:*** the lecture opens with a real decision. On the night Russia invaded Ukraine, Carlsberg's executives met late into the night. Should they stay in Russia or leave? *(from the lecture — AD)*
+
+- Through its brand **Baltika**, Carlsberg was **Russia's biggest brewer: 27% of the beer market.**
+- **8,400 employees** in Russia: **one in five** of all Carlsberg workers.
+- Russia was **9.8% of global sales**, with assets worth about **DKK 19 billion**.
+- **Pressure to leave:** Danish media, a Danish politician and Ukraine's ambassador demanded that Carlsberg leave. **Russia's ambassador warned** that departing firms might be put under **"external management"** (in plain terms: the state takes over running them).
+- The whole lecture builds the tools to answer this question. The full case and what happened is in [Carlsberg in Russia](#pr-carlsberg).
+
+<a id="pr-argument"></a>
+## Today's argument: when the rules depend on the ruler
+
+***Core:*** in a democracy, **voters and rules** constrain what governments do to firms. In an authoritarian regime **those constraints are weak**, so **a firm's property and its rules depend on what the ruler needs to stay in power.**
+
+- **Last lectures** ([5.1](#lecture-business-1) onward): firms deal with regulators, lobby, face voters and courts. If the government treats a firm badly, the firm can **appeal**: go to court, lobby parliament, go to the press.
+- **Today:** what happens when those appeal routes are missing or controlled by the ruler? Then the key question for a firm becomes: **what does the ruler need, and does my business help or threaten that?**
+- **Outline of the lecture** *(deck)*: What is political risk? → The ruler's survival problem → Doing business in autocracy → Carlsberg in Russia → Wrap-up.
+
+---
+
+<a id="pr-risk"></a>
+## ★ What is political risk?
+
+***Core:*** **political risk** is the chance that **political decisions or events reduce the value of a firm's business.**
+
+> **Political risk:** the chance that political decisions or events reduce the value of a firm's business. *(deck)*
+
+In plain terms: you built something worth money, and politics (not your customers or competitors) makes it worth less.
+
+There are two scales of political risk:
+
+| Scale | Who is hit | Examples |
+|---|---|---|
+| **Macro risk** | **all firms** in a country | war, revolution, coup · a currency collapse · a **ban on moving money abroad** |
+| **Micro risk** | **one firm or one industry** | a **licence is withdrawn** · a **tax aimed at one sector** · a **rival with political friends** |
+
+- **Political risk exists everywhere**, also in democracies. What differs between countries is (1) **how predictable** it is and (2) **whether the firm can appeal to anyone** (a court, a parliament, the press).
+- **Even in the US:** on **2 April 2025** sweeping new tariffs were announced, and they were **largely paused a week later.** Firms could not plan. → Political risk is not only a "dictatorship thing"; but in a democracy firms could at least sue, lobby Congress and complain publicly.
+
+<a id="pr-types"></a>
+## ★ The six types of political risk
+
+***Core:*** political risk comes in **six forms**. Learn the six names and one example each. *(deck)*
+
+| Type | What happens (in plain terms) | Example |
+|---|---|---|
+| **Direct expropriation** | the state **takes ownership** of your business (**nationalisation**) | **Venezuela** takes control of foreign oil projects, **2007** |
+| **Creeping expropriation** | taxes and rules **slowly take the value**, step by step, without a formal takeover | **repeated beer tax rises in Russia** |
+| **Regulatory discretion** | officials **change rules without notice or appeal** | **Russia bans TV advertising for beer, 2012** |
+| **Transfer risk** | profits **cannot be changed into foreign currency** or **sent home** | **Argentina's limits on buying dollars** |
+| **Political violence** | **war, terrorism, riots** damage or close the business | **Carlsberg's Ukrainian breweries, 2022** |
+| **Home-country risk** | **your own government's** sanctions, or public opinion at home, hurt you | **EU sanctions block cash transfers to Russia** |
+
+- **Direct vs creeping expropriation.** Direct is a single visible act: one day the state owns your company. Creeping is slow: a tax here, an advertising ban there. No single step looks like a takeover, but together they can wipe out most of the value. *(In the [Carlsberg](#pr-carlsberg) case, 2008–2022 was creeping risk and 2022–2024 was direct risk.)*
+- **Regulatory discretion** means the official has **room to decide** ("discretion") and nobody can overrule them. The problem is not only the rule itself, but that it can come **without warning** and **without appeal**.
+- **Transfer risk** is a trap: your business can be profitable on paper, but if you cannot convert roubles or pesos into euros and send them home, the profit is stuck.
+- **Home-country risk** is the surprise item on the list: the danger can come from **your own** government (sanctions) or **your own** customers (boycotts, media pressure). In 2022 Carlsberg faced it from both sides.
+
+<a id="pr-why-abroad"></a>
+## Why run a business abroad at all?
+
+***Core:*** if it is so risky, why invest abroad? Because the rewards can be large. The deck gives **four motives**: *(deck)*
+
+| Motive | In plain terms | Example |
+|---|---|---|
+| **Chasing resources** | some inputs exist only in certain places | oil is only where it is → **ExxonMobil and Chevron** drilled in **Venezuela's** oil fields |
+| **Jumping trade barriers** | if you can't export into a market, build inside it | the US limited Japanese car imports (**1981**) → **Toyota and Honda built plants in the US** |
+| **New customers** | the home market is too small | **Denmark has 6 million people; Russia has over 140 million** |
+| **A good deal** | the host country's rules are attractive | until **2011** Russian law counted **beer as food**: low taxes, sold **24 hours a day in street kiosks**, **TV ads allowed** |
+
+- **At its peak, Russia brought in almost half of Carlsberg's operating profit.** That is why leaving was such a hard question.
+- Notice the "good deal" motive is itself **political**: the rules that made Russia attractive (beer = food) were made by the government, so they could be **unmade** by the government. That is exactly what happened in 2011–13.
+
+<a id="pr-obsolescing"></a>
+## ★ Should you build a plant? The obsolescing bargain
+
+***Core:*** **before** a firm invests it has the power; **after** it invests the government has the power. The government's promise of good terms is a **commitment problem**. *(deck; Vernon)*
+
+![A line graph of bargaining power over time: the foreign firm's power starts high and falls, the host government's starts low and rises; the two lines cross at a dashed line marked "factory built".](figures/l-polrisk-obsolescing-bargain.png)
+
+**How to read it.** The **x-axis is time**, the **y-axis is bargaining power**. The **red line** is the foreign firm, the **orange line** the host government. **Left of the dashed line** ("factory built"), the firm is strong: it can still choose another country, so the government must offer good terms. **At the dashed line** the firm builds; **to the right**, the lines cross. The firm's power falls and the government's rises. *The takeaway: the deal that looked good on signing day gets worse for the firm as time passes.*
+
+- **Before investing:** the firm **can walk away**. Its [outside option](#bg-outside) is strong (it can build in another country). So the government **offers good terms**: low taxes, permits, promises.
+- **After investing:** the money is spent. Economists call this a **sunk cost**: money already spent that you can't get back. And a factory **cannot move**. Now the firm's outside option is weak, and the government **can change the terms**.
+- This is called the **obsolescing bargain** (Raymond **Vernon**). "Obsolescing" means "becoming out of date": the original bargain slowly stops matching the real balance of power, so the stronger side rewrites it.
+- **Why it is a commitment problem** ([Lecture 4.4](#bg-why)): the government *wants* to promise good terms forever, because that brings investment. But **once the factory is built, it has an incentive to break that promise.** The firm knows this. So the promise is **not credible**. It is the same structure as [Ukraine 1994](#bg-ukraine): one side gives up its power first (Ukraine its weapons, the firm its mobility), and the other side's promise is only as good as its later incentives.
+
+<a id="pr-game"></a>
+## ★ Same game, new players: the investment game tree
+
+***Core:*** we can draw the investment decision as the same kind of [game tree](#bg-tree) used in Lecture 4.4 and solve it by [backward induction](#bg-backward). *(deck)*
+
+![A game tree: Carlsberg first chooses Invest or Don't invest (payoffs 0, 0). After Invest, the Kremlin chooses Keep terms (2, 2) or Change terms (−1, 3). Side notes: last move, the Kremlin changes the terms (3 > 2); first move, Carlsberg should not invest (0 > −1); both would gain from (Invest, Keep) but the promise is not credible.](figures/l-polrisk-game-tree.png)
+
+**How to read it.** Read **top to bottom**. **Carlsberg** moves first (Invest / Don't invest). If it invests, the **Kremlin** moves second (Keep terms / Change terms). Payoffs are written **(Carlsberg, Kremlin)**. Green numbers are Carlsberg's, orange numbers the Kremlin's.
+
+**Solve it by backward induction ("think ahead, reason back"):**
+1. **Last move first.** The Kremlin compares *Keep terms* (it gets **2**) with *Change terms* (it gets **3**). **3 > 2**, so it **changes the terms.**
+2. **Step back.** Carlsberg foresees this. So *Invest* really means "Invest → terms changed" = **−1** for Carlsberg. *Don't invest* = **0**. **0 > −1**, so Carlsberg **does not invest.**
+3. **Outcome: (0, 0).** But **(Invest, Keep) = (2, 2)** would be better for **both**. They miss it because the Kremlin's promise to keep the terms is **not credible.** This is a commitment problem in game form.
+
+**The puzzle the slide leaves you with:** *Carlsberg did invest, and earned well for 15 years.* So the real payoffs must depend on something else. **What?** The hint is from [Lecture 4.4](#bg-outside): **bargaining power comes from outside options.** If changing the terms costs the government something (the firm leaves and takes something valuable with it), then "Change terms" is no longer worth 3 to the Kremlin, and keeping the promise becomes the government's best move. The next section shows what decides this.
+
+<a id="pr-exposure"></a>
+## ★ What decides exposure? Two outside options
+
+***Core:*** how exposed a firm is depends on **two outside options**: the **firm's** (can its valuable assets leave?) and the **government's** (can it run the business without you?). *(deck)*
+
+| Question | Compare | Answer *(deck)* |
+|---|---|---|
+| **The firm's outside option: can its valuable assets leave?** | a **software firm** with remote programmers vs a **brewery** using local water and barley | **More exposed: the brewery.** Software's assets are **people and code, which can leave.** A brewery's tanks, buildings and local suppliers cannot. |
+| **The government's outside option: can it run the business without you?** | a **car factory** needing imported parts and foreign technology vs the **brewery** | **Easier to take: the brewery.** Local workers can keep brewing with local inputs. A car plant without foreign parts stops. |
+
+- **Why this answers the game-tree puzzle.** If the government seizes a car factory that depends on foreign parts, it gets a **dead factory**. So "Change terms" is worth little to it, and its promise is credible. If it seizes a brewery that runs on local inputs, it gets a **working business**. So "Change terms" pays, and the promise is weak.
+- **In plain terms:** you are safest when (a) your valuable stuff can walk out the door, or (b) the business is worthless without you.
+
+<a id="pr-russia2022"></a>
+**Russia after 2022: the two outside options in action.** *(deck)*
+- **Cars:** sanctions cut off imported parts, and **Russian car plants had to stop production.** The state could not run them without the foreign owners.
+- **Beer:** in **2023 the state took control of Carlsberg's Baltika, and the breweries kept running.** The state could run it without Carlsberg.
+
+<a id="pr-exposure-map"></a>
+**The exposure map.** Put the two questions on two axes and every investment gets a place.
+
+![The exposure map: x-axis "assets can leave the country", y-axis "state can run it without you". Top-left red box "most exposed" holds US copper mine (Chile), Maersk port and Carlsberg (Russia). Bottom-right green box "least exposed" holds a Danish app firm. Bottom-left holds a car factory (imported parts) and Vestas (China), with an arrow showing Vestas moving up over time.](figures/l-polrisk-exposure-map.png)
+
+**How to read it.** The **x-axis** asks *can your assets leave the country?* (further right = more mobile). The **y-axis** asks *can the state run the business without you?* (higher = yes). **Top-left (red) = most exposed**: immobile assets that the state can run alone. **Bottom-right (green) = least exposed**: mobile assets the state could not use anyway. Filled dots are the deck's examples; open orange circles are the two "your turn" cases.
+
+**Worked placements** *(the slide's exercise, with its answers)*:
+- **US copper mine in Chile** → top-left. The mine can't move and digging copper needs no foreign secrets. *(A classic expropriation target.)*
+- **Carlsberg in Russia** → top-left. Breweries can't move; local water, barley and workers keep them running.
+- **Car factory with imported parts** → bottom-left. It can't move, but the state can't run it without foreign parts.
+- **Danish app firm** → bottom-right. Code and programmers can leave; the state gains little by seizing an office.
+- **1. Vestas (wind turbines) in China:** the factory can't move, but it **needs Danish designs and parts** → **bottom left, moving up over time**. As local engineers learn the technology and local suppliers grow, the state needs Vestas less and less. *Lesson: exposure is not fixed; it rises as your know-how leaks.*
+- **2. A Maersk port terminal:** **cranes can't move, and local workers can run a port** → **top left.** Real example: **Djibouti seized a foreign-run port terminal in 2018.**
+
+<a id="pr-democracy"></a>
+## Democracy ties hands
+
+***Core:*** in a democracy, a government that breaks its promises to firms faces **courts, a parliament and opposition, a free press and voters**. These **tie its hands**, so its promises become credible. In an autocracy these constraints are weak: **the ruler can promise, but cannot easily commit.** *(deck)*
+
+A democratic government that breaks a promise to a firm faces three checks:
+
+| Check | How it stops broken promises |
+|---|---|
+| **Courts** | can **overturn** the government's decision |
+| **Parliament & opposition parties** | can **block** the measure |
+| **Free press & voters** | can **expose** it and **punish** the government at the next election |
+
+- **North & Weingast (the 1688 example):** after the **Glorious Revolution of 1688**, England's **Parliament could check the king.** The king could no longer simply refuse to repay loans or seize property. So lenders trusted the Crown more, and **it could borrow more, and more cheaply.** *Being constrained made the government stronger*, because its promises were now believable.
+- **This is "tying your hands"** from the [commitment-problem toolkit](#bg-ukraine) in Lecture 4.4: constitutions, courts and independent institutions make a promise credible by making it **hard to break.**
+- **In an autocracy** there is no independent court to sue in, no opposition to lobby, no free press to complain to. So the obsolescing bargain bites **harder**.
+
+<a id="pr-china-puzzle"></a>
+## Puzzle: why so much investment in authoritarian China?
+
+***Core:*** if autocrats cannot commit, why has **so much foreign investment gone to authoritarian China**? To answer, we must first look at **what the ruler wants.** *(deck)*
+
+- The puzzle sets up the second part of the lecture. The short answer (developed in [China's paradox](#pr-china)) is: the ruler's survival depends on growth, and growth needs foreign investors. So **the ruler's own interest** can do some of the work that courts do in a democracy, **as long as** your business serves what the ruler needs.
+
+---
+
+<a id="pr-regimes"></a>
+## Types of authoritarian regimes (OD ch. 8)
+
+***Core:*** authoritarian regimes differ in **who rules**. The deck uses OD's five subtypes; many real regimes **combine** several. *(deck; OD ch. 8)*
+
+| Type | Who rules | Example *(deck)* |
+|---|---|---|
+| **One-party** | a **single party** controls the state | **China** |
+| **Military** | the **armed forces** | **Myanmar** |
+| **Personalist** | **one leader and their personal network** | **North Korea** |
+| **Theocracy** | **religious leaders** | **Iran** |
+| **Electoral authoritarian** | elections are held, **but are not free or fair** | **Russia, Venezuela** |
+
+- **Electoral authoritarian regimes mix democratic institutions with authoritarian practice**: there are parties, a parliament and elections, but the ruling group makes sure it never really loses.
+- **Many regimes combine several types.** OD calls Iran both a **theocracy and electoral authoritarian**, and China **one-party and modernizing authoritarian**.
+- **Link back to Lecture 3.** [Lecture 3's taxonomy](#c3-taxonomy) sorted regimes by **ideology** (*what* they claim to stand for: communism, fascism, theocracy…). OD ch. 8 sorts them by **institutions** (*how* power is actually organised and kept). The same country can appear in both lists, e.g. [Mexico's PRI](#c3-mexico) or [Iran](#c3-iran). The full reading is covered in [OD ch. 8 below](#pr-od8).
+
+<a id="pr-ruler"></a>
+## ★ The ruler as a rational actor
+
+***Core:*** use the [three building blocks from Lecture 4.2](#rc-blocks) (actor, preference, constraints). **To predict what a ruler does to firms, ask what keeps the ruler in power.** *(deck)*
+
+| Building block | Applied to a dictator *(deck)* |
+|---|---|
+| **Actor** | **the ruler** (and the **small group** around them) |
+| **Preference** | **above all, stay in power**; then get rich, pursue other goals |
+| **Constraints** | **not courts and voters**, but the **threats that could remove the leader** |
+
+- In plain terms: don't ask "is this policy good for the economy?" Ask "**does this policy help the ruler survive?**" A ruler may hurt the economy, and even his own revenue, if that removes a threat.
+- **Worked example:** jailing Russia's richest man and taking his oil company ([Yukos](#pr-reward)) scared investors and cost Russia money. It still made sense for the ruler, because the man was **funding the opposition**. Survival beats profit.
+
+<a id="pr-threats"></a>
+## ★ What threatens a dictator?
+
+***Core:*** five sources of threat point at the ruler. **The two biggest are elites and citizens.** *(deck)*
+
+![A diagram with "Ruler" in the centre and five boxes pointing at it: Elites (coups, palace revolts), Citizens (protests, revolution), Bureaucrats (shirking, hiding information), Foreign actors (sanctions, war), Economic shocks (oil price, inflation).](figures/l-polrisk-threats.png)
+
+**How to read it.** Each box is a **source of threat**, with the **typical form** the threat takes underneath. The arrows all point **inward** at the ruler: everything the ruler does (to citizens, elites, and firms) is an attempt to block one of these arrows. *Use it as a checklist: when you analyse a dictator's move, ask which arrow it is meant to block.*
+
+| Threat | What it looks like | Link to course tools |
+|---|---|---|
+| **Elites** | **coups, palace revolts** | a [commitment problem](#pr-elites) |
+| **Citizens** | **protests, revolution** | a [collective action problem](#pr-citizens) |
+| **Bureaucrats** | **shirking** (not doing the job) and **hiding information** | a **principal–agent problem** (see [Lecture 5.3](#lecture-business-3) and OD's [dictator's dilemma](#pr-od-dilemma)) |
+| **Foreign actors** | **sanctions, war** | home-country risk for firms from those countries |
+| **Economic shocks** | **oil price** falls, **inflation** | less money to pay for loyalty |
+
+<a id="pr-elites"></a>
+## ★ Elites: a commitment problem
+
+***Core:*** the ruler and the elites **need each other**, but **neither side's promise is credible**, because each would break it once it got stronger. That is why **most dictators fall to their own inner circle, not to the masses.** *(deck; Svolik)*
+
+- **Elites** = the generals, party leaders, oligarchs and security chiefs whose support keeps the ruler in office.
+- **The deal between them:**
+  - The **ruler promises**: *"I will share power and rents with you."* (**Rents** = income you get because of your position, not because you produced something: contracts, licences, a slice of oil money.)
+  - The **elites promise**: *"We will not remove you."*
+- **Neither is credible.** If the ruler gets stronger, he can stop sharing (or purge them). If the elites get stronger, they can remove him. Each knows this about the other. Same logic as [Fearon's commitment problem](#bg-why): incentives change *after* the other side has acted.
+- **The evidence (Svolik):** of the dictators who lost power by **non-constitutional means** between **1946 and 2008**, about **two in three were removed by their own ruling group**, not by the masses.
+- **What this means for firms:** a ruler who fears his elites must keep **paying** them. Your business may become part of that payment (see [Firm as a reward](#pr-reward)).
+- *OD adds the institutional side:* when the leader and the elites are roughly **balanced**, they create **rules that limit the leader** (a ruling party, fixed succession), which makes the regime more stable. See [supreme leader vs elites](#pr-od-elites).
+
+<a id="pr-citizens"></a>
+## ★ Citizens: collective action and the tipping point
+
+***Core:*** removing a bad ruler is a **public good** for citizens, so protest suffers from the [free-rider problem](#ca-freerider). The ruler's goal is to **keep citizens below the tipping point**: make protest **costly** (repression) and stop people **learning that others are unhappy** (censorship). *(deck)*
+
+- **Why citizens rarely revolt.** Getting rid of the ruler helps **everyone**, protesters or not (a [public good](#ca-goods)). But **protest is risky** (arrest, violence) and **one person makes little difference**. So each person is tempted to stay home and let others take the risk.
+- **The tipping point.** Each person protests **only if enough others do**: in a big crowd you are safer and more likely to win. This makes protest a [coordination problem](#ca-coordination). Once people **see that everyone is unhappy**, protest can grow very fast, like an avalanche.
+- **So the ruler has two levers:**
+
+| Lever | What it does | In plain terms |
+|---|---|---|
+| **Repression** | makes protest **costly** | arrests, beatings, prison: raise the price of joining |
+| **Censorship** | stops people **learning that others are unhappy** | if nobody knows how many others are angry, nobody dares to go first |
+
+- **Where do firms enter?** Repression costs **money** (paid partly by firms) and censorship needs **information channels** (run partly by firms). The next two sections show both.
+- **Baron's Google case makes this concrete.** A Chinese blogger explained where the line was: *"If you talk every day online and criticize the government, they don't care… But if you organize, even if it's just three or four people, that's what they crack down on. It's not speech; it's organizing."* ([Google in China](#pr-google)). The regime is not afraid of complaints. It is afraid of **coordination**, the step that pushes people over the tipping point.
+
+<a id="pr-loyalty"></a>
+## Firms as instruments (1): paying for loyalty
+
+***Core:*** the ruler needs money to keep **elites loyal (rent)** and **citizens quiet (performance**, i.e. jobs, growth, services). **Much of it comes from firms.** *(deck)*
+
+- **Oil and gas provide about a third of Russia's federal budget revenue.**
+- **State-linked firms** hire **officials' relatives** and **fund projects the regime wants.**
+- **Why would a ruler rather collect money from a few big firms than from millions of citizens?** *(deck's answer)*
+  1. **A few firms are easier to watch and pressure** than millions of taxpayers. This is [Olson's small-group logic](#ca-olson) from Lecture 4.3, used by the ruler: a small group is easy to monitor.
+  2. **Citizens see less of the bill**, so they are **less likely to protest.** A tax on your income makes you angry; a tax hidden inside an oil company's accounts does not.
+- **Business angle:** if you are one of the "few big firms", you are a natural **target** for "voluntary contributions", special taxes and requests to fund the ruler's projects.
+
+<a id="pr-info"></a>
+## Firms as instruments (2): controlling information
+
+***Core:*** to keep citizens below the tipping point, authoritarian governments make **firms do the censoring**. *(deck)*
+
+Firms are often required to:
+
+| Requirement | Why the regime wants it |
+|---|---|
+| **remove content and block searches** | citizens can't see criticism or news of protests |
+| **store user data inside the country** | the police can get the data |
+| **register users under their real names** | no anonymous criticism; organisers can be found |
+
+- **Apple in China removed all VPN apps in 2017.** (A **VPN** lets users get around censorship by hiding where their internet traffic goes.)
+- **Russia blocked LinkedIn in 2016** for **not storing users' data in Russia.**
+- *From OD:* China's **2016 cybersecurity law** requires internet providers to **give data to the government on request** and users to **register accounts with real names**; Russia in **2018** blocked **Telegram** and required internet companies to **store users' communications for six months** and give the security service (FSB) access ([China case](#pr-case-china), [Russia case](#pr-case-russia)).
+- **The firm's dilemma:** comply and you help repression (and face criticism at home: **home-country risk**); refuse and you lose the market. [Google in China](#pr-google) is the textbook example.
+
+<a id="pr-selectorate"></a>
+## The enfranchisement lecture turned upside down: small coalitions buy private rewards
+
+***Core:*** in a democracy many people vote, so governments win with **public goods**. An autocrat needs only a **small group**, so it is **cheaper to buy them with private rewards**, and **your factory can become one of those rewards.** *(deck; Bueno de Mesquita, "selectorate vs electorate")*
+
+- **Recall [Lectures 5.3–5.4](#lecture-business-4):** who votes shapes policy. When the **franchise** (the right to vote) expanded, governments **spent more on public goods for the many** (schools, roads, health), because they needed millions of votes.
+- **Turn it upside down.** An autocrat needs the support of a **small group**: generals, party leaders, oligarchs. Bueno de Mesquita calls the people who choose the leader the **selectorate** and the small group whose support is essential the **winning coalition**.
+- **Why private rewards?** With 20 key supporters, giving each a contract, a licence or a company is **cheaper** than building public goods for 140 million people. And a private reward **buys loyalty directly**, because the supporter loses it if the ruler falls.
+- **For a foreign firm:** *your factory is a possible private reward for someone the ruler needs.* This turns the obsolescing bargain into something worse: it's not only that the state *can* take your plant; someone close to the ruler may **want** it.
+
+<a id="pr-reward"></a>
+## Firm as a reward: the Yukos case
+
+***Core:*** **a firm's risk rises when the ruler's risk rises**, either because the firm becomes a **threat** or because the ruler needs **new rewards** for supporters. *(deck)*
+
+- **Russia, 2003:** **Mikhail Khodorkovsky**, owner of the oil company **Yukos** and then **Russia's richest man**, **funded opposition parties.** He was **arrested and spent ten years in prison.**
+- **2004:** Yukos's **main oil unit was auctioned** to an **unknown shell company**, which was **bought days later by the state oil company Rosneft**, chaired by **Igor Sechin, Putin's closest ally.**
+- **Two triggers that raise a firm's risk in any autocracy:**
+
+| Trigger | What happens | Yukos |
+|---|---|---|
+| **The firm becomes a threat** | it funds rivals, gains independent power | Khodorkovsky funded the opposition |
+| **The ruler needs new rewards for supporters** | e.g. in **war**, or when elites must be kept loyal | the oil unit ended up with Putin's closest ally |
+
+- *OD fits this exactly:* Putin "attempted to co-opt the 'oligarchs'… but when he couldn't, he used his control over the judiciary to **jail them or force them into exile**… His allies or the state itself would then take ownership of key industries, especially **natural resources, a key source of patronage and revenue**" ([Russia case](#pr-case-russia)).
+
+<a id="pr-predict"></a>
+## ★ Predict the ruler's move
+
+***Core:*** apply the logic: **for each threat, ask what the ruler needs, then what that means for firms.** Note that **in every case the trigger is something the firm does not control.** *(deck, with its answers)*
+
+| Threat | What the ruler might do *(deck)* | Which arrow / tool |
+|---|---|---|
+| **1. The price of oil, the main export, falls by half** | **Less money to reward supporters** → **higher taxes, fines or "voluntary" contributions from firms** | economic shock → paying for loyalty |
+| **2. The ruler fears a coup by the army** | **Reward the military**, e.g. with **business stakes, contracts and protected markets.** **Firms may become a reward** | elites → private rewards |
+| **3. Mass protests are organised on social media** | **Censorship: firms are told to remove content** | citizens → controlling information |
+| **4. The foreign firm's home country imposes sanctions** | **Retaliation.** Russia, **2023**: assets of firms from **"unfriendly" countries** can be placed under **"temporary management"** | foreign actors → direct expropriation |
+
+- **The pattern to remember:** a firm can do everything right (pay taxes, obey rules) and still be hit, because the **trigger is the ruler's survival problem, not the firm's behaviour.** The China examples ([Lotte, H&M, Mintz](#pr-party-needs)) show the same thing.
+- **How to use this in an exam:** name the threat → name the ruler's goal → derive the move → say what it does to firms. That is a mechanism chain.
+
+---
+
+<a id="pr-china"></a>
+## China's paradox: open economy, closed politics (Baron ch. 16)
+
+***Core:*** China combines an **open economy** with a **closed political system**. *(deck; Baron ch. 16)*
+
+| Open economy | Closed political system |
+|---|---|
+| Since the **1978 reforms**, **real growth averaged about 9% a year** | **One party (the CCP)** rules |
+| Foreign firms invited in, first to **Special Economic Zones** (areas with **low taxes and few rules**, built to attract investors) | **Courts are not independent** |
+| **2001: China joins the WTO** (the World Trade Organization, which sets the rules for trade between countries) | **Civil rights are restricted** |
+
+<a id="pr-why-china"></a>
+**So why invest?** *(deck)*
+- **A huge market** and, for a long time, **low costs.**
+- **The party's legitimacy rests on growth**, so it **wants foreign investors to stay.** In plain terms: the CCP does not win elections; it justifies its rule by making people richer. Foreign firms help with that, so the party has its own reason to treat them well. *(OD calls this a **modernizing authoritarian** regime: legitimacy from development. Surveys found **over 80% satisfaction** with the central government in 2011.)*
+- **The catch:** *you are welcome as long as you serve what the party needs today.* This answers the [China puzzle](#pr-china-puzzle): the ruler's need for growth partly replaces the courts as a guarantee, but only while your firm's interests and the party's line up.
+- *From OD:* China's courts were strengthened mainly **for civil and economic law**, to attract **foreign investors who lack political connections** (Wong 2013), and **only when organised investors could credibly threaten to take their assets elsewhere.** → The same outside-option logic as the [exposure map](#pr-exposure).
+
+<a id="pr-party-needs"></a>
+**When the party's needs change.** *(deck; press reports)* Three firms that **broke no business rule** but were hit anyway:
+
+| Firm | What it did | What happened |
+|---|---|---|
+| [**Lotte**](#pr-case-lotte) (South Korea), **2017** | gave land to the **Korean government** for a **US missile-defence system** | Chinese inspectors **closed most Lotte Mart stores over "fire safety."** Lotte **left Chinese retail.** |
+| [**H&M**](#pr-case-hm) (Sweden), **2021** | said it would **not use Xinjiang cotton** because of **forced-labour concerns** | its stores **vanished from China's main shopping apps and maps** |
+| [**Mintz Group**](#pr-case-mintz) (US), **2023** | its business: **researching companies for investors** | police **raided its Beijing office** and **detained five local staff** |
+
+- **The trigger was political each time:** a **home government's decision** (Lotte), a **public statement** (H&M), **foreign access to information** (Mintz). Note how Lotte was punished through a **regulatory** tool ("fire safety"): that is **regulatory discretion** used as a political weapon.
+
+<a id="pr-fouris"></a>
+## China and the four I's
+
+***Core:*** Baron's **four I's** (from [Lecture 5.1](#lecture-business-1): the tool for mapping a firm's nonmarket environment) look very different in China. *(deck; Baron ch. 16)*
+
+| The four I's | In China *(deck)* | What it means for a firm |
+|---|---|---|
+| **Institutions** | **provinces and cities keep part of local taxes**, so they **compete for firms and bargain.** E.g. **a tax break in exchange for hiring local workers** | you negotiate with **local officials**, not only Beijing; you can play cities against each other |
+| **Interests** | **no independent unions or open lobbying.** Instead **client politics: private deals with officials on narrow issues** | influence happens **behind closed doors**, one deal at a time |
+| **Information** | **rules are unclear and can change without due process** (due process = **fair, predictable legal procedures**). **Personal contacts** are how you find out what's going on | you need networks (**guanxi**) to know the rules |
+| **Issues** | **weak protection of intellectual property** (patents, brands, designs), **corruption, product safety, workers' rights** | your technology can leak; your brand can be copied |
+
+- "**Client politics**" here means the narrow, private deal-making that Lecture 5.1's Wilson–Lowi matrix called by the same name: a small group gets a concentrated benefit, quietly.
+
+<a id="pr-guanxi"></a>
+## Guanxi to replace courts
+
+***Core:*** where courts are weak, **personal connections replace them.** *(deck; Baron ch. 16)*
+
+> **Guanxi:** personal relationships built **over years** through a **long-term exchange of favours**, not formal contracts.
+
+- **Why it matters:** where courts are weak, connections bring **information, licences and protection.** In plain terms: if you can't sue, you need a friend who can make a phone call.
+- **The risks** *(deck)*:
+  1. it can **slide into favouritism and corruption**;
+  2. **your local partner or rival may have stronger guanxi** and use it **against you**;
+  3. **ties are with people, not institutions: if your patron falls, you may fall too.** (Think of China's anticorruption purges: when a powerful official is removed, his network goes with him.)
+- *From OD:* guanxi is old. Under Mao, when the state allocated jobs and housing, "relatives and friends in the system could help get you a better job or apartment or keep you out of trouble with local authorities." Reforms changed the system, but **guanxi have not disappeared.**
+- **Link to Lecture 4.3:** guanxi works like **repeated interaction** (the [shadow of the future](#ca-toolkit)): you keep your promises because you want the relationship to continue. It is a private substitute for a court.
+
+<a id="pr-soe"></a>
+## State-owned enterprises (SOEs)
+
+***Core:*** in China the state is **both the referee and a player**. *(deck; Baron ch. 16)*
+
+- **In 2008 China still had 154,000 SOEs**, holding **44% of industrial assets.**
+- **State banks lent to loss-making SOEs with no real expectation of repayment.** This is a **soft budget constraint**: the firm is **always rescued, so it never goes bankrupt.**
+  - In plain terms: a normal firm has a **hard** budget constraint: if it keeps losing money, it dies. An SOE with a soft budget constraint knows the state will always save it, so it can sell below cost for years.
+- **What this means for a foreign firm** *(deck)*:
+  - **Your rival may have cheap credit and political protection.**
+  - **The state is both the referee and a player**: the same state that writes and enforces the rules also owns your competitor. Guess whose side it takes in a dispute.
+
+---
+
+<a id="pr-manage"></a>
+## ★ How to manage political risk: five strategies
+
+***Core:*** firms can **limit, insure, share** and **plan for** political risk, and make themselves **useful**. **Every strategy has a cost: less growth, control or profit.** *(deck)*
+
+| Strategy | What you do | Example | The cost |
+|---|---|---|---|
+| **Limit exposure** | **invest in stages**; **keep technology and cash at home** | build small first, expand once trust exists | slower growth |
+| **Insure** | buy **political risk insurance** | the World Bank's **MIGA**; Denmark's **EIFO** | insurance premiums |
+| **Share the risk** | bring in **co-owners the regime won't want to anger** | **Carlsberg bought a Belarusian brewery in 2006 with the EBRD** (European Bank for Reconstruction and Development) | you share profit and control |
+| **Be useful** | tie your business to **the regime's goals: jobs, exports, skills** | [Novo Nordisk in China](#pr-novo) | you depend on the regime's goals staying the same |
+| **Exit early** | **set exit triggers before you invest** | see [Carlsberg](#pr-carlsberg) | you may leave a profitable market too soon |
+
+- **How each one connects to the theory:**
+  - *Limit exposure* keeps your **outside option** strong (move left/right on the [exposure map](#pr-exposure-map)): if the key technology stays in Denmark, the state can't run the business without you.
+  - *Share the risk* raises the **cost of breaking the promise**: seizing a plant co-owned by an international bank angers many governments, not just Denmark. It is a form of **third-party enforcement** from the [Lecture 4.4 toolkit](#bg-ukraine).
+  - *Be useful* makes your survival part of **the ruler's survival**: if your factory provides jobs and solves a health problem, hurting you hurts the regime's performance.
+  - *Exit early* is a **pre-commitment**: you decide your red lines *before* you are trapped by sunk costs and hope.
+
+<a id="pr-novo"></a>
+**Managing risk well: what Novo Nordisk did in China** *(deck; company reports, press)*
+- **Became useful:** diabetes was rising fast and was **a health priority for the government.** Novo **helped train Chinese doctors** to treat it.
+- **Went local:** built a **factory in Tianjin (1990s)** and an **R&D centre in Beijing (2002)**, creating **local jobs.**
+- **Built ties with institutions:** worked with **health ministries and medical associations** (institutions, not just individuals; compare the [guanxi risk](#pr-guanxi) "if your patron falls…").
+- **Result:** China became **one of Novo's largest markets**, and Novo became **its leading insulin supplier.**
+- **The limit:** **after 2021, state bulk-buying of insulin pushed prices down sharply.** The regime's goal moved from **more treatment → cheaper treatment.** *Being useful protects you only while you are useful in the way the regime currently wants.*
+
+---
+
+<a id="pr-carlsberg"></a>
+## ★ Carlsberg in Russia: the full case
+
+***Core:*** the case puts every tool together: the **obsolescing bargain**, **creeping then direct expropriation**, **home-country risk**, **regime survival**, and **timing**. *(deck; optional reading: FT, "'Blood in the water': How Carlsberg lost its Russian business" — not provided, so this follows the deck.)*
+
+<a id="pr-carlsberg-timeline"></a>
+#### The timeline
+
+| Year | What happened *(deck)* | Which kind of risk |
+|---|---|---|
+| **1991** | Swedish and Finnish brewers set up **BBH** and create the **Baltika** brand | (the good-deal years begin) |
+| **2008** | **Carlsberg takes full control of BBH: DKK 57 billion**, then **the largest acquisition ever by a Danish company** | the firm sinks its money: **bargaining power shifts** |
+| **2011–13** | **Higher beer taxes; ban on TV ads; ban on sales from street kiosks.** Critics say **vodka makers lobbied** for the rules | **creeping expropriation** + **regulatory discretion** (and a rival with political friends) |
+| **2014** | Russia **annexes Crimea**. **EU sanctions**; Russia **bans EU food imports**. **The rouble falls** | **home-country risk** + currency (macro) risk |
+| **2015** | Carlsberg **stays**, but **closes two breweries**, cutting production capacity by **15%** | the firm adapts instead of leaving |
+| **2016** | The Russian beer market has **shrunk by about 40% since 2008** | creeping risk adds up |
+| **2021** | **27% market share**; Russia is **9.8% of sales** but still **19% of long-term assets** | the firm is **more exposed than its sales suggest** |
+| **2022** | **Full-scale invasion** of Ukraine | political violence + home-country risk explode |
+
+- **Note the 2021 numbers:** only 9.8% of sales but 19% of long-term assets. In plain terms: the money tied up in Russia (immobile breweries) was twice as big as what Russia brought in. That gap is the obsolescing bargain in numbers.
+- **The 2011–13 rules** reversed the "beer = food" deal that had made Russia attractive ([why invest abroad](#pr-why-abroad)). And the claim that vodka makers lobbied for them is the micro-risk "**a rival with political friends**."
+
+<a id="pr-carlsberg-dilemma"></a>
+#### The dilemma, March 2022
+
+| Pressure to leave *(deck)* | Arguments against a quick exit *(deck)* |
+|---|---|
+| **Danish media**; a **pub owner announces a boycott** of Carlsberg | **Dansk Industri** (the Danish industry association): **handing DKK 20 billion of assets to Putin's allies could help his war more than staying** |
+| A **Danish MP** warns against modern "**gullaschbaroner**" (goulash barons: war profiteers, a Danish term from WWI) who **profit on both sides of a new Iron Curtain** | **8,400 employees** would lose their jobs; **sanctions block paying them from Denmark** |
+| **Ukraine's ambassador:** leave now, **before Russia seizes the breweries** | the **likely buyers are oligarchs close to the regime** |
+
+- **The options on the table:** **symbolic steps** (donations, stop marketing) · **stop investing** · **sell** · **shut down.**
+- **Why it is hard:** leaving fast satisfies home-country pressure, but selling in a hurry to regime-linked buyers could **reward the very elites** the sanctions target. Staying protects workers and value, but brings boycotts and the risk of seizure anyway.
+
+<a id="pr-carlsberg-next"></a>
+#### What happened next
+
+| Date | Event *(deck)* |
+|---|---|
+| **March 2022** | Carlsberg announces it will **leave Russia completely** |
+| **June 2023** | it **agrees a sale to a buyer** |
+| **July 2023** | a **decree places Baltika under "temporary management"** by a **state property agency**, "as a response to Western sanctions" |
+| **Late 2023** | Carlsberg **cancels Baltika's licences** (Baltika can no longer use Carlsberg's brands) |
+| **December 2024** | Baltika is **sold to a company owned by two of its managers**, for about **DKK 2.3 billion in cash**, **a fraction of its earlier book value** |
+
+- **Compare McDonald's:** it **sold its Russian restaurants to a local licensee in May 2022, before any decree.** Early sellers got out **before the rules changed.**
+- The July 2023 decree is exactly what slide 25 predicted: **home country imposes sanctions → retaliation → "temporary management"** of assets from "unfriendly" countries ([predict the ruler's move](#pr-predict), row 4). And it is exactly what Russia's ambassador had warned of in February 2022.
+
+<a id="pr-carlsberg-value"></a>
+#### What the Russian business was worth
+
+![A bar chart in DKK billion: 57 in 2008 (bought BBH), 19 in 2022 (Russian assets), 2.3 in December 2024 (sale price). Notes: 2008 to 2022 = years of taxes, rules, sanctions and a shrinking market (creeping risk); 2022 to 2024 = seizure and a forced sale (direct risk).](figures/l-polrisk-carlsberg-value.png)
+
+**How to read it.** Three bars, in **DKK billion** (approximate, from case and press reports). **57** = what Carlsberg paid for BBH in 2008. **19** = what the Russian assets were worth in 2022. **2.3** = what Carlsberg got in December 2024. The **first drop (57 → 19)** is **creeping risk**: 14 years of taxes, rules, sanctions and a shrinking market. The **second drop (19 → 2.3)** is **direct risk**: seizure and a forced sale. *Takeaway: creeping risk destroyed about two-thirds of the value slowly; direct risk wiped out almost all of the rest in two years.*
+
+<a id="pr-carlsberg-debrief"></a>
+#### Debrief: the three lessons of the case *(deck)*
+
+| Lesson | Explanation | Tool |
+|---|---|---|
+| **The obsolescing bargain came due** | **local breweries, local inputs, no need for Copenhagen** → top-left of the exposure map | [obsolescing bargain](#pr-obsolescing), [exposure](#pr-exposure) |
+| **Regime survival drove the seizure** | the **Kremlin needed to answer sanctions, reward elites, and keep beer on shelves** | [threats](#pr-threats), [firm as reward](#pr-reward) |
+| **Timing** | **early sellers (McDonald's) got out before the rules changed** | [exit early](#pr-manage) |
+
+- Note the three motives for the seizure line up with three arrows of the threat diagram: **answer sanctions** (foreign actors), **reward elites** (elites), **keep beer on shelves** (citizens: keep daily life normal and the public calm). The state could keep beer on shelves only because a brewery can be run without its foreign owner.
+
+<a id="pr-carlsberg-2014"></a>
+#### The open question: should Carlsberg have left after Crimea in 2014?
+
+***Core:*** the deck asks: *what did Carlsberg need to predict in 2014?* There is no single right answer; a strong answer **weighs both sides with the lecture's tools.**
+
+| What to weigh | Points toward leaving in 2014 | Points toward staying |
+|---|---|---|
+| **Exposure** | immobile, local inputs → **top-left** of the map; it would only get worse | — |
+| **Trend of creeping risk** | taxes and bans since 2011, market down sharply; the "good deal" was gone | still **27%** market share and real profits for years after |
+| **The ruler's risk** | sanctions meant **foreign pressure on the regime** → higher retaliation risk for firms from sanctioning countries | in 2014 the regime still wanted foreign investment and beer on shelves |
+| **Exit price** | selling while relations were "only" strained would fetch more than a forced sale later | buyers in 2014–15 would also be **regime-linked**, and the price already low after the rouble fell |
+| **Home-country risk** | EU sanctions showed Denmark/EU could turn against Russian business | no boycott pressure at home in 2014 comparable to 2022 |
+
+- **What Carlsberg needed to predict** was not "will there be a war?" but **"will the ruler's survival needs turn against firms like mine, and how exposed am I if they do?"** Answering that is the point of the [exit-trigger](#pr-manage) strategy: decide in advance which events (e.g. sanctions between your home country and the host) mean you go.
+
+<a id="pr-lessons"></a>
+## Key lessons *(deck)*
+
+1. **Political risk comes in many forms:** expropriation, regulatory discretion, transfer limits, violence, and **your own government**. → [six types](#pr-types)
+2. **The obsolescing bargain:** once a firm has invested, its power falls. **Immobile assets are the most exposed.** → [obsolescing bargain](#pr-obsolescing), [exposure map](#pr-exposure-map)
+3. **Dictators face threats from elites, citizens, bureaucrats, foreign actors and shocks. What they do to firms follows from what they need to survive.** → [threats](#pr-threats), [predict the move](#pr-predict)
+4. **Firms can limit, insure, share and plan for risk, but no tool removes it.** → [five strategies](#pr-manage)
+
+---
+
+<a id="pr-od8"></a>
+## OD Ch. 8: Authoritarian Institutions (the reading, section by section)
+
+**Book:** Orvis & Drogus, *Introducing Comparative Politics: Concepts and Cases in Context*, 5th ed. (CQ Press, 2020), ch. 8.
+
+**Chapter résumé.** [Lecture 3](#lecture-3) (OD ch. 3) sorted regimes by **ideology**. Chapter 8 asks how authoritarian regimes **actually work**: who really rules, what limits the dictator, and why most of them now hold elections. Its central idea is the **dictator's dilemma**: repression makes people afraid to say what they think, so the dictator **does not know how much support he really has**, and he responds by over-buying loyalty. Regimes differ above all in **how institutionalized** they are (how far rules, not whims, govern who gets power). The chapter then explains why dictators allow **elections, parties and legislatures**, why **clientelism** is so central, and how **civil society** survives under an "authoritarian public sphere." It ends with three long cases: **China**, **Russia** and **Iran**. *Business relevance:* every mechanism in the chapter decides **how predictable** the rules are for a firm, which is what [political risk](#pr-risk) is about.
+
+<div class="heart">★ <strong>The heart of the chapter:</strong> all dictators rule by a mix of <strong>repression, co-optation and legitimation</strong>, and all face the <strong>dictator's dilemma</strong> (repression → fear → bad information → overspending on loyalty). What separates stable from fragile autocracies is <strong>institutionalization</strong>: when the supreme leader and the other elites are <strong>roughly balanced</strong>, they build rules (a ruling party, fixed succession, limited courts, elections) that <strong>limit the leader</strong>, give better information, and make the regime <strong>last longer</strong>. "Dictators need to be saved from themselves."</div>
+
+**Red thread:** *(1) Who really rules, and what (if anything) limits the supreme leader? (2) How does this regime try to solve the dictator's dilemma: with which mix of repression, co-optation, legitimation and institutions?*
+
+**Key concepts:** *institutionalization · the dictator's dilemma (Wintrobe) · repression / co-optation / legitimation · supreme leader · balance of power between leader and elites (Svolik) · personalization · politics of survival (Migdal) · kleptocracy · succession · principal–agent problem · electoral authoritarianism · "banality of power" · clientelism · authoritarian public sphere · totalitarianism · state corporatism · consultative authoritarianism · GONGOs.*
+
+<a id="pr-od-trends"></a>
+#### Who rules? Trends in authoritarian rule
+
+***Core:*** after the Cold War, authoritarian regimes became **fewer** and **more electoral**: most now allow some legislature and opposition. The question is **why**.
+
+- **Who rules is not obvious.** Authoritarian regimes usually arise in **weak states with weak formal institutions**, so **informal** rules matter more. The key difference between them is **institutionalization**: how far government processes are **established, predictable and routine** (defined in OD ch. 5). In plain terms: do rules decide things, or does one man's mood?
+  - **Least institutionalized:** **personalist** regimes, where decisions can be made "at the whim of the dictator."
+  - **More institutionalized:** the leader's power is still large but **curtailed by checks, usually controlled by other elites.**
+- **Numbers:** authoritarian regimes fell from about **75% of all countries in the late 1970s to about 40% by 2008** (Svolik). In the last decade their number has **risen slightly** again.
+- **Institutions changed:** **one-party** regimes dropped sharply at the end of the Cold War and were replaced by **multi-party** systems. Today **over 80%** of authoritarian regimes have **elected legislatures**; about **60%** allow **multiple candidates per seat** (a sign of electoral authoritarianism); in about **40%** the ruling party holds **less than three-quarters** of the seats.
+- **The chapter's open question:** given weak institutions, do the **subtypes** (one-party, military, personalist, theocratic, electoral authoritarian) really explain behaviour? Is one type always more repressive? (Answered in the [conclusion](#pr-od-conclusion).)
+- *Country and Concept table (examples):* the **Soviet** regime had **7 leaders in 74 years**; Mexico's modernizing authoritarian regime (1924–2000) had **15 leaders** averaging **4.5 years**; China's communist regime since 1949 has had **6** supreme leaders.
+
+<a id="pr-od-dilemma"></a>
+#### ★ The dictator's dilemma: repression, co-optation, legitimation
+
+***Core:*** all dictators combine **three tools**. Repression, the universal one, creates the **dictator's dilemma**: frightened people hide their real views, so the ruler **doesn't know who supports him** and **overspends** to buy loyalty.
+
+| Tool | What it is | Its limit |
+|---|---|---|
+| **Repression** | force: police, prison, violence | **expensive**, and it **breeds fear and misinformation** |
+| **Co-optation** | buying support with **material rewards and official positions** (often with **corruption**) | you never know **how much** is enough |
+| **Legitimation** | getting people to **believe** in the regime (ideology, performance, religion) | hard to create; communist parties use ideology most |
+
+> **Dictator's dilemma** (Wintrobe 1998): an authoritarian ruler's repression creates **fear**, which breeds **uncertainty** about how much support the ruler has; in response, the ruler **spends more resources than is rational** to co-opt the opposition. *(OD definition)*
+
+- **Step by step:** (1) the ruler represses → (2) people are afraid to criticise → (3) everyone *says* they love the ruler → (4) the ruler can't tell real supporters from fake ones → (5) to be safe, he **over-pays** the groups he thinks are dangerous (often parts of the **military**, or his **own ethnic group**). **The more repression, the bigger the dilemma.**
+- **The roads example:** in several African regimes in the 1970s–80s, "you could tell who was in power by how well paved the roads were." The dictator built roads, schools and hospitals mainly in **his home region**; driving between regions you "could literally see who ruled."
+- **Institutions can reduce the dilemma** (they give better **information** about who supports the regime, and some **legitimacy** through services). **But** strong institutions also strengthen the **rival elites who lead them**, so dictators rarely create them willingly (Migdal 1988). How institutionalized a regime becomes depends on the **power balance among elites**.
+- **Business angle:** the dilemma explains why autocrats tolerate some **courts, local elections, local media criticism and local protests**: they are **information channels**. It also explains why they **squeeze firms** for co-optation money ([paying for loyalty](#pr-loyalty)).
+
+<a id="pr-od-elites"></a>
+#### The supreme leader vs the elites: who limits whom?
+
+***Core:*** almost every autocracy has **one supreme leader**, but **no dictator gains power alone**. When the leader and the other elites are **balanced**, they create **formal institutions that limit the leader**; when the elites are **divided**, the leader **personalizes** power.
+
+> **Supreme leader:** the individual who wields executive power with few formal limits in an authoritarian regime (in Iran, the formal title of the top cleric). *(OD definition)*
+
+- **The tension:** the group that brought the leader to power picks him; he then tries to **maximise his own power** and fears they'll remove him (as they removed the last ruler). They fear he'll **take all power**, so they try to limit him. *This is the deck's [elite commitment problem](#pr-elites) seen from inside.*
+- **Svolik (2012):** a **balance of power** between leader and elites → **formalised institutions** limiting the leader. Balance is most likely when the elites are **united**, because unity makes a **credible threat** to overthrow him. If the elites are **factionalised**, the leader escapes the limits → **personalist** regime → possibly very weak institutions (Geddes, Wright & Frantz 2018).
+- **Geddes et al. (2018):** regimes born from **disciplined militaries** or **long-standing parties** become **more institutionalized**, because their elites are united by the institution they came from. *Example:* Brazil's military regime from **1964** had **strict limits on and rotation of the supreme leader** ([Brazil, Lecture 3](#c3-brazil)). Communist-party regimes are often institutionalized too, though China's history shows variation.
+- **Why it matters:** "Ironically, a balance of power among the supreme leader and his key allies is more likely to result in institutionalized and therefore more enduring regimes. **Dictators need to be saved from themselves.**"
+
+<a id="pr-od-security"></a>
+#### Security, spies and surveillance
+
+***Core:*** security is every regime's **top priority**, especially for autocracies with little legitimacy. **How** the ruler secures the army tells you how personalist the regime is.
+
+- **Institutionalized regimes** rely on the **regular military**, controlled directly (military junta) or through the **party** inside the army (communist regimes).
+- **Personalist regimes** put **close supporters, family, their own ethnic group or hometown** in charge of security. *Saddam Hussein* (Iraq, 1979–2003) used fellow Sunni Arabs and people from **his home village**. They also create **new security forces loyal only to them** (*Qaddafi* in Libya). **A militia loyal to the leader rather than to the regime is a "tell-tale sign" of personalization.**
+- **Spy networks** gather information on opponents to ease the dictator's dilemma: for the leader, the targets are the **elites around him**; for the regime, lower-level and regional elites.
+- **AI and electronic surveillance** can now follow masses of people and spot patterns; **China is the leading example** (200 million cameras, social credit; see [China case](#pr-case-china)).
+
+<a id="pr-od-succession"></a>
+#### Succession: the classic weak point
+
+***Core:*** most autocracies have **no standard way to change leaders**, so **succession** is a major threat. The more institutionalized the regime, the safer the handover.
+
+- **Communist regimes** pick the next leader from **contenders in the politburo**; everyone knows a pool of successors exists. *(The Soviet regime: 7 leaders in 74 years.)*
+- **Personalist rulers** often rule **for life** and groom a successor, often a **son**: the **Somoza dynasty** in Nicaragua (1936–79: father, son, then the other son); **"Papa Doc"** (1957–71) and **"Baby Doc" Duvalier** (1971–86) in Haiti; Baby Doc was **19** when he took over. **The death of a personalist leader often creates a crisis.**
+- **Trend:** during the Cold War, **military coups** were the most common way leaders changed; since then, **nonviolent, internal means, including elections**, are most common (Frantz 2018). Electoral authoritarianism made succession crises less likely.
+- **Business angle:** succession is a **macro political risk**. A firm whose protection rests on one ruler or one patron is exposed when that person goes (the [guanxi](#pr-guanxi) warning).
+
+<a id="pr-od-courts"></a>
+#### Courts and bureaucracy
+
+***Core:*** autocracies **always curtail the rule of law**, but some allow courts limited freedom in **non-political** (especially economic) cases, because it brings legitimacy, information and **investment**. Bureaucracies are often kept **weak on purpose** as a source of **patronage**.
+
+- **Courts.** Letting citizens get basic personal security through courts gives the regime **some legitimacy**; citizens suing local government also tells leaders **where the state isn't working** (less dictator's dilemma).
+- **Courts and investors:** "allowing courts to enforce **property rights and contracts** encourages domestic and foreign investment." But research on China found judicial autonomy on economic issues came **only when organised investors could demand it and credibly threaten to take their assets elsewhere** (Wong 2013). → In the lecture's terms: **courts follow outside options.** Mobile investors get courts; trapped investors don't.
+- **But in the end** leaders "do not submit to the limitations of the rule of law": they use courts **against opponents** and remove judges. In personalist regimes courts become **corrupt**, and once bribing judges starts, it spreads.
+- **Bureaucracy.** Every leader faces the **principal–agent problem** (OD ch. 5; [Lecture 5.3](#lecture-business-3)): the agents (officials) may not do what the principal (leader) wants. In an autocracy, a **weak, corrupt bureaucracy** has an upside for the leader: **jobs and bribery opportunities to reward loyalists.** If this is informally predictable, officials stay loyal hoping to rise. *Business angle:* this is where **regulatory discretion** comes from: the official who can change your licence is often being paid, in effect, through that power.
+- **Bottom line:** more institutionalized regimes **regularise careers and succession** and **last longer**; personalist ones make everything **uncertain** and are likelier to be overthrown from within or collapse at succession.
+
+<a id="pr-od-mobutu"></a>
+#### Box: the "politics of survival" in Mobutu's Zaire
+
+***Core:*** the textbook **personalist kleptocracy**: Mobutu survived 32 years by **destroying every institution** that could produce a rival, but this left the regime hollow, and it fell once outside support ended. *(full write-up: [Mobutu case](#pr-case-mobutu))*
+
+- **Politics of survival** (Migdal 1988): a personalist ruler fears **anyone** who leads an institution well, because solving people's problems builds a following. So he **weakens institutions** and **reshuffles subordinates** so no one can build a base.
+- **Kleptocracy** = "rule by theft": a government job was **"a license to steal."**
+
+<a id="pr-od-elections"></a>
+#### ★ Elections, parties and legislatures: why do dictators allow them?
+
+***Core:*** even weak legislatures and unfair elections **help the dictator**: they provide **information**, **co-opt** potential opponents and give a **sheen of legitimacy**. But opposition success must stay **limited**, so regimes manipulate the contest.
+
+**What these institutions do for the regime:**
+
+| Function | How it works | Example |
+|---|---|---|
+| **Patronage** | parties and legislatures supply **offices** to reward local and regional elites; elections spread **benefits** more widely | Mexico's **PRI**: rural voters knew PRI votes brought material benefits; **communist party membership** is a precondition for many jobs |
+| **Policy implementation & control** | party **cells** in agencies, communities and **state-run companies** monitor loyalty and implementation | communist regimes |
+| **Information** | **competition** pushes local leaders to serve voters; opposition parties **voice grievances** local officials would hide; opposition wins show leaders where problems are | solves the leader's **principal–agent problem** with local officials |
+| **Co-optation of local elites** | legislators win local support, lobby for their region, and gain personal benefits | **Kenya's** one-party state (1960s–70s) |
+| **Legitimacy & bargaining space** | a democratic look at home and abroad; opposition can make demands with less confrontation; the dictator can **compromise without seeming to capitulate** | post–Cold War electoral regimes |
+| **Showing strength** | big rallies and landslides warn rivals that the regime is strong | PRI supporters **trucked in for free food and drink**; Mbembe's "**banality of power**"; Svolik: they signal strength |
+
+- **Ruling parties appear** when there is a **balance of power** between leader and elites (Reuter 2017); if either side is much stronger, it resists the party's limits. Even uncompetitive elections **raise government spending** (Geddes et al. 2018).
+- **Electoral authoritarian regimes behave better** than closed ones: they **spend less on the military**, show **more respect for human rights** (Gandhi 2008), **spend more on health** and have **lower child mortality** (Geddes et al. 2018).
+- **Kenya, start to finish:** in the one-party era, MPs from local ethnic groups won competitive elections inside the party, criticised a little, got resources for home areas, and took benefits through corruption: the parliament was a **co-optation machine**. When MPs criticised too much, the rulers **clamped down**, stability fell: a **coup attempt** in the 1980s, forced opening to opposition parties in the 1990s, and the opposition **won power by election in 2002**.
+
+**How regimes keep competition "safe":**
+- Allow competition for the **legislature but not the executive**.
+- **Fraud** if needed, but sophisticated regimes rarely need it. Instead: a **majoritarian electoral system** (favours the big ruling party), **gerrymandering**, **vote buying**, **controlling media access**, **restricting civil liberties**, **using state resources for the party**, **jailing opponents**.
+  - *Kenya, 1990s:* civil servants campaigned for the ruling party **during work hours**; candidates handed out **cash or food**; opposition rallies were **denied permits** or harassed.
+  - *Rwanda, 2010:* **three opposition candidates were in jail** by election day; **Paul Kagame** won **93%**.
+- **Who allows how much?** Regimes with **another source of legitimacy (monarchies)** or **oil wealth** have **less need for elections at all**. Strong, rooted ruling parties can afford fairly open elections; weak ones must manipulate (Morse 2018). Strong, united oppositions can force more competition.
+- **Durability:** electoral authoritarian regimes were once seen as **temporary**, but they are **here to stay**. Svolik: regimes with **strong ruling parties survive longer** than those without. *(OD Figure 8.3, Frantz 2018, shows the rising share of autocracies with elections and their link to staying in power; the figure image is missing from our PDF copy.)*
+
+<a id="pr-od-clientelism"></a>
+#### ★ Clientelism and civil society
+
+***Core:*** with real participation blocked, citizens take part in politics mainly as **clients of a patron**. Civil society exists only inside an **authoritarian public sphere**, often under **state corporatism**, and frequently **cooperates** with the regime rather than resisting it.
+
+**Clientelism.** Patronage to co-opt elites is central to survival, so **clientelism** (the citizen becomes the **client** of a powerful **patron**, and gets access to resources in return for loyalty) is the main way citizens participate. Following a patron may be **the best option available**: the patron represents your immediate interests before the state. **Two problems:**
+1. **It is informal**, so **no client is guaranteed anything**; you have no recourse unless you can switch patrons (slow and hard).
+2. **It discourages collective organising**: if a personal patron is the best route, people have **little reason to organise** to change policy. *(Link: it keeps citizens divided, i.e. below the [tipping point](#pr-citizens).)*
+
+**Civil society under authoritarianism** (in plain terms: independent groups such as unions, NGOs, churches, clubs):
+
+| Form | What it is | Example |
+|---|---|---|
+| **Authoritarian public sphere** (Dukalskis 2017) | a public space the regime **tightly controls and monitors**, using it to look **all-powerful, inevitable and beneficial**, and limiting negative images; critics use underground media, rumour, protests, the internet | all autocracies; it boosts stability "simply by limiting alternative ideas" |
+| **Totalitarian elimination** | civil society is **wiped out**; unions and youth/women's groups exist only as **party organisations**, so they are not truly civil society | USSR and China at their height; **North Korea** today |
+| **State corporatism** | the state **legally mandates one organisation per interest** and **chooses which to recognise** | Mexico's **PRI**: one labour, one peasant and one "popular" organisation inside the party (they became corrupt and controlled from the top; yet real wages rose for most of PRI rule) |
+| **Cooperation for survival** | groups support the regime to **get resources** for members; principled opposition may achieve nothing (Jamal 2007) | **religious organisations**, e.g. the **Russian Orthodox Church** (Koesel 2014) |
+| **Consultative authoritarianism** (Teets 2014) | the regime **lets groups operate** to improve governance and provide services, but keeps them **within bounds** with rewards and penalties | **China**; better daily governance, little chance of democratisation |
+
+- **Signal of change:** the rise of **truly independent social movements** is often **one of the first signs of a democratic opening** (e.g. Latin American labour movements outside the official unions in the 1970s).
+- **Business angle:** in a clientelist system, **firms are clients too**. That is the deck's "**client politics**" and **guanxi**: you get licences and protection through a patron, with no guarantee and no appeal.
+
+<a id="pr-od-cases"></a>
+#### The three country cases: China, Russia, Iran
+
+***Core:*** the second half of the chapter (about 55 of its 88 pages) applies the theory to three regimes. Each case is organised under the same headings: **origins → governing (how it tries to solve the dictator's dilemma) → parties and elections → civil society.** Short write-ups are in [Cases](#pr-case-china); this table compares them heading by heading.
+
+| OD heading | **China** (one-party, modernizing authoritarian) | **Russia** (electoral authoritarian) | **Iran** (theocracy + electoral authoritarian) |
+|---|---|---|---|
+| **Origins** | communist since **1949**; under Mao a **personality cult**, the Cultural Revolution (1966–76) wrecked institutions; under 10% were party members, so most people used **patron–client** ties | Yeltsin's 1990s: a **very strong presidency on paper** but a weak president, dependent on **oligarchs** who grabbed firms in privatisation; no ruling party; Yeltsin picked **Putin** in 1999 | **1979 revolution**; Khomeini created the office of **supreme leader** (a cleric, legal and spiritual guide) |
+| **Institutionalization** | **greatly increased** after 1978: 1982 constitution, party organs parallel to state organs, real power in the **Politburo Standing Committee**; two balanced **factions** (youth league vs "Shanghai gang") act as informal checks; **civilian control** of the army; but **re-personalization under Xi** | formal rules **manipulated**: governors appointed, upper house a rubber stamp, revenue shared by **political loyalty**; **selective anticorruption** against rivals | **theocratic institutions always beat elected ones**: the leader appoints armed-forces and judiciary heads and 6 of 12 **Guardian Council** members; the Council vets **all laws and candidates**; the **Expediency Council** (1989) settles disputes; the **Assembly of Experts** (elected clerics) picks the leader |
+| **Succession** | regularised and **signalled years ahead** (Deng → Jiang → Hu → Xi); Xi named **no successor** in 2017 and **term limits were removed** | Putin respected the two-term limit by **swapping** with Medvedev (2008), returned in 2012 with **six-year terms** | Khomeini's heir **Khamenei** was a mid-level cleric raised **overnight to ayatollah**; weak clerical support → he built up the **Revolutionary Guard**; his own succession unclear |
+| **Co-optation** | party opened to **technocrats, lawyers, entrepreneurs** (2001); "90% of millionaires are children of high officials"; corruption (**maiguan maiguan**: buying and selling posts) is both glue and threat | oligarchs **co-opted or jailed/exiled**; resource industries to allies; regime-approved **business associations** | oil money: government spending is a **majority of the economy**; **bonyads** (foundations) share wealth with supporters; the **Guard's business empire (≥25% of GDP)** |
+| **Parties & elections** | no opposition party; **village elections** competitive in about **half** the country (**48%** of elected village officials not party members) → **information** on local problems (Manion 2015) | a "**party of power**" (Russia's Choice → Our Home Is Russia → Unity → **United Russia**); fraud in 2011 cut UR from **70% to 53%** of seats; rule changes gave a **343/450** supermajority in 2016; Navalny **barred** in 2018 | parties weak (banned 1987, re-legalised 1998); elections real but **candidates banned** (2013: 40 applied, **8 approved**); reformists won the majlis in 2000 (80%) but their laws were **vetoed** |
+| **Civil society** | **state corporatism** (one official union, ACFTU; NGO registration), **GONGOs**, Civil Society I (tolerated, non-political) vs II (political, repressed); 2016 foreign-NGO law; party cells in all NGOs; **mass incidents** rose from **8,700 (1993) to 180,000 (2010)**; Hong Kong 2019 | weak organisations; **Nashi** youth GONGO; nationalism + Orthodox Church; independent media forced out; **2011–12** protests (largest since USSR) answered with fines and NGO limits | grows fast when allowed (1997–2004), repressed after **2009** (Green Movement, over 1 million marched); women **62%** of university students; **45 million** Facebook accounts despite a ban |
+| **Repression & surveillance** | Tiananmen 1989; Uyghur camps; **200m cameras**; **social credit**; Great Firewall; 2016 real-name law | Telegram blocked (2018); data stored six months for the **FSB**; "fake news" jail terms (2019) | cyberpolice; Telegram blocked (2018); up to **5,000** arrested after 2009 |
+| **What it shows** | institutionalization makes a regime **durable and predictable**; local participation solves the dictator's dilemma **without** national democracy | why a ruler keeps the **trappings of democracy**: legitimacy, information, patronage, while never risking defeat | elections can give **voice** and **information**, but appointed clerics can **always override** |
+
+- **Factions in Iran** (Mohseni 2016): two dimensions, **theocracy vs republicanism** (is legitimacy from God or from the people?) and **left vs right** (state vs market in economics). Each political era is an alliance of two factions.
+- **Business links across the three:** in China, courts for **economic** law exist to attract investors; in Russia, natural-resource firms are **patronage**; in Iran, the military **owns a quarter of the economy**. In all three, **who you know** (guanxi, regime-approved associations, clientelist factions) shapes what a firm can do.
+
+<a id="pr-od-conclusion"></a>
+#### Conclusion: do the subtypes matter?
+
+***Core:*** all dictators face the **dictator's dilemma** and all use **repression, co-optation and legitimation**, but **in different mixes**, and some of the variation follows the **subtype**. The decisive factor is the **relationship between the supreme leader and the rest of the elite**.
+
+| Subtype | Participation | Typical mix *(OD's conclusion)* |
+|---|---|---|
+| **One-party** and **electoral authoritarian** | **more** participation via formal institutions | less need for pure repression; institutions give information |
+| **Military** | **less** (dissent is "foreign to professional military culture") | relies more on **repression**, given its control of force |
+| **Personalist** | weak institutions everywhere | mostly **co-optation via patronage**; repression is **less institutionalized, less effective** (e.g. rival military agencies loyal to individuals; the **splits in Libya's military in 2011**) |
+
+- **The logic:** regimes that allow **less participation** need **more repression and co-optation** (dictator's dilemma). Personalist regimes that manage to build institutions (thanks to a leader–elite balance) are more likely to **avoid Libya's fate.**
+- **Ruling by repression alone is hard:** "Holding a gun to every citizen's head, as well as maintaining the loyalty of those holding the guns, is not easy." So all regimes seek **legitimacy** or **buy support**, and limiting the leader to give elites influence achieves both.
+- **Theories:** early work focused on **individual leaders' psychology** or **national culture**; today **rational choice** and **historical institutionalism** dominate: dictators and their rivals respond rationally to **relative strength and resources**. Institutionalist theories lead the debate but have "not definitively proven their case."
+
+---
+
+<a id="pr-google"></a>
+## Baron ch. 16: Google in China (the case)
+
+**Book:** Baron, *Business and Its Environment*, ch. 16 ("China: History, Culture, and Political Economy"), end-of-chapter case **"Google in China"** (pp. 472–476). *(Our copy contains only this case; the deck's Baron slides on the four I's, guanxi and SOEs are covered [above](#pr-fouris) from the deck.)*
+
+**Case résumé.** Google must decide whether to **enter China** (host a site inside the country, which means **censoring** its search results by law) or **stay outside** (and keep losing to Baidu because its site is slow and blocked). It chooses a **compromise**: censored **Google.cn**, but with **no e-mail or blogs**, and a **notice** telling users when results were removed. It is attacked from **every side**: by Chinese state media for doing too little censoring and by activists and the US Congress for doing too much. → The case is the deck's **[firms as instruments (2)](#pr-info)** plus **home-country risk**, seen from inside one company.
+
+> *"It's an imperfect world, we had to make an imperfect choice."* (Elliot Schrage, Google VP)
+
+<a id="pr-google-decision"></a>
+#### The decision: enter and censor, or stay out?
+
+***Core:*** Google could not succeed in China from abroad, but entering meant obeying censorship laws. Its motto was "**Don't Be Evil**."
+
+- **2000:** Google offers a Chinese-language Google.com from **US servers**. It is often **slow or unavailable** because of Chinese censoring, and it lags **Baidu** (Baidu **46.5%** of searches, Google **26.9%**).
+- After long internal debate, cofounder **Sergey Brin**: *"We gradually came to the realization that we were hurting not just ourselves but the Chinese people."* (by giving them no service at all).
+- **Google.cn's design choices** (to limit harm):
+  - **No e-mail, no blogs**: user content could be **seized** and users **arrested**. *"We thought it was very important to keep our users out of jail"* (Peter Norvig).
+  - **A notice at the bottom of the page** when results were censored (as it did in **France and Germany** for Nazi items).
+  - **Self-censorship list** built by studying what the government's filters blocked.
+  - **No search logs kept in China**; IP data kept in the **US**, reachable only via the **US State Department**.
+- Google's argument: *removing results is inconsistent with our mission, but "providing no information… is more inconsistent with our mission."*
+
+<a id="pr-google-censorship"></a>
+#### How China's censorship works
+
+***Core:*** censorship relies on **firms policing themselves**, guessing the line from vague signals. *In plain terms, the state outsources much of the censoring to business.*
+
+- **The pledge and the licence:** internet firms were pressured to sign the **"Public Pledge on Self-Discipline for the Chinese Internet Industry"**; a licence requires not spreading anything that "**may jeopardize state security and disrupt social stability**."
+- **No official list:** firms **infer** forbidden topics by watching what the censors remove. Weekly **"wind-blowing meetings"** with the State Council Information Office tell them "which way the wind is blowing" (a party conference, a foreign visit). → **Regulatory discretion** in its purest form.
+- **Firms comply:** **Microsoft's MSN** closed blogger **Zhao Jing's** blog after he called for a newspaper boycott (Dec 2005). **Yahoo!** gave the government information that led to journalist **Shi Tao** getting **10 years** in prison (2004); Yahoo said its Chinese staff could otherwise have been arrested. **Baidu** let the government oversee its site and in return avoided disruptions.
+- **The machine:** **30,000** people monitor e-mail, websites, blogs, chat rooms; internet cafés must log users; bloggers must **register**; phone companies censor texts. The **Great Firewall**: routers at China's **nine internet gateways** block content. Blocked: **BBC, Voice of America, Amnesty, Wikipedia, Falun Gong**; searches like "Tiananmen Massacre," "Tibet," "Dalai Lama."
+- **What the regime fears:** Zhao Jing: *"It's not speech; it's organizing."* → see [citizens & the tipping point](#pr-citizens).
+- **The cat-and-mouse race:** tools like **FreeGate** (DIT, UltraReach) create proxy sites; censors close them within days.
+- **The government's defence:** official **Liu Zhengrong** said China's practices are "**completely consistent with international practices**", and "No one in China has been arrested simply because he or she said something on the Internet." Reporters Without Borders counted **62** Chinese in prison for online posts.
+- **Do Chinese users care?** Google China head **Kai-Fu Lee** thought most didn't ("as long as I get to go to my favorite Web site, see my friends, live happily"); a student said "it's easy to bypass the firewalls."
+
+<a id="pr-google-pressure"></a>
+#### Pressure from both sides: home-country risk
+
+***Core:*** entering China exposed Google to **home-country risk**: hearings, proposed laws and NGO campaigns in the US.
+
+- **From China:** two government-run papers attacked Google within a month for **not blocking enough** and for **telling users** it censored; they also claimed Google lacked a proper **licence**.
+- **From activists:** Reporters Without Borders: "**a black day for freedom of expression in China**"; Google "defends the rights of U.S. Internet users before the U.S. government, but fails to defend its Chinese users against theirs."
+- **From Washington:** the State Department set up a **Global Internet Task Force**. Rep. **Chris Smith** proposed the **Global Internet Freedom Act** (e-mail servers outside China; export licences for censorship technology) and grilled Cisco, Google, Microsoft and Yahoo!: "a tragic collaboration." Rep. **Tom Lantos**: they "**enthusiastically volunteered for the censorship brigade.**" **Amnesty International** launched a campaign (July 2006).
+- **Google's defences:** CEO **Eric Schmidt**: "it's **arrogant** for us to walk into a country… and tell that country how to run itself"; Norvig: users also need information about **bird flu**, so "more important to give them this information… even if we have to compromise"; Google asked the **US government and industry** for common rules: "We feel we can't do it alone."
+- **A contrast:** in 2006 Google **refused a US Justice Department request** for search data on **privacy** grounds; a judge cut the request to **50,000** random web addresses. (Critics asked why it resisted Washington but obeyed Beijing.)
+- **Brin's later doubt (June 2006):** "**Perhaps now the principled approach makes more sense.**"
+- *Postscript (not in the reading):* in **2010**, after cyberattacks traced to China, Google **stopped censoring** and moved its Chinese search to **Hong Kong**; it has been largely shut out of mainland China since.
+
+<a id="pr-google-questions"></a>
+#### Baron's preparation questions (use them as practice)
+
+1. What principles matter for Google's decision to enter China? Is censorship consistent with its core values? Should compromises be made?
+2. **Why does the Chinese government censor so aggressively?** *(Hint: [citizens & the tipping point](#pr-citizens); the dictator's need to stop **organising**.)*
+3. Should Google have entered China?
+4. Having entered, should it have offered e-mail and blogs? Restricted more?
+5. Are Google's practices sufficient? What else should it do?
+6. Should Google lobby the Chinese government to change its censorship?
+7. Should Google lobby the US government for a policy to guide US internet firms in China?
+
+---
+
+<a id="pr-cases"></a>
+## Cases & examples
+
+**Why these cases are here.** Every case shows **one step of the lecture's chain**: *ruler's threat → ruler's need → what happens to the firm*, or how a firm can **reduce its exposure**. Read each case for **(1) which type of political risk**, **(2) which threat to the ruler triggered it**, and **(3) how exposed the firm was** (could its assets leave? could the state run it without them?).
+
+| Case | Type of risk / concept | Trigger |
+|---|---|---|
+| [Carlsberg in Russia](#pr-case-carlsberg) | creeping → direct expropriation; obsolescing bargain; home-country risk | sanctions, elite rewards |
+| [McDonald's in Russia](#pr-case-mcdonalds) | timing: exit early | (sold before any decree) |
+| [Yukos / Khodorkovsky](#pr-case-yukos) | firm as threat → firm as reward | funding the opposition |
+| [Venezuela oil 2007](#pr-case-venezuela) | direct expropriation | resource nationalism |
+| [Argentina's dollar limits](#pr-case-argentina) | transfer risk | currency shortage |
+| [US tariffs, April 2025](#pr-case-tariffs) | unpredictability even in a democracy | policy whiplash |
+| [Russian car plants vs Baltika after 2022](#pr-case-cars-beer) | can the state run it without you? | sanctions |
+| [Djibouti port 2018 / Maersk](#pr-case-djibouti) | immobile assets locals can run | — |
+| [Vestas in China](#pr-case-vestas) | exposure rises as know-how leaks | — |
+| [England after 1688](#pr-case-england) | constraints make promises credible | — |
+| [Apple VPNs / LinkedIn](#pr-case-apple) | firms as censorship instruments | control of information |
+| [Lotte](#pr-case-lotte) · [H&M](#pr-case-hm) · [Mintz](#pr-case-mintz) | regulatory discretion used politically | home-government decision · statement · information |
+| [Novo Nordisk in China](#pr-case-novo) | "be useful" strategy and its limit | regime goals change |
+| [Carlsberg & EBRD in Belarus](#pr-case-belarus) | "share the risk" strategy | — |
+| [Google in China](#pr-case-google) | censorship compliance + home-country risk | control of information |
+| [Mobutu's Zaire](#pr-case-mobutu) | personalist regime, politics of survival | — |
+| [Kenya](#pr-case-kenya) · [Rwanda 2010](#pr-case-rwanda) | legislatures as co-optation; managed elections | — |
+| [China (OD)](#pr-case-china) | institutionalized one-party, modernizing authoritarian | — |
+| [Russia (OD)](#pr-case-russia) | building electoral authoritarianism | — |
+| [Iran (OD)](#pr-case-iran) | theocratic electoral authoritarianism | — |
+
+**Deck cases: firms under authoritarian (and democratic) political risk**
+
+- <a id="pr-case-carlsberg"></a>**Carlsberg in Russia (1991–2024).** Carlsberg paid **DKK 57 billion** in 2008 for BBH/Baltika, then saw taxes, ad bans and kiosk bans (2011–13), sanctions and a rouble crash (2014) and a **~40%** market shrink erode the value to about **DKK 19 billion** by 2022. After it announced its exit (March 2022) and agreed a sale (June 2023), a **July 2023 decree** put Baltika under **state "temporary management"**, and in **Dec 2024** it was sold to two of its managers for about **DKK 2.3 billion**. → *Illustrates: the [obsolescing bargain](#pr-obsolescing) coming due for an immobile, locally-runnable asset; creeping then direct expropriation; regime survival (answer sanctions, reward elites, keep beer on shelves) driving a seizure. Full analysis: [Carlsberg section](#pr-carlsberg).*
+- <a id="pr-case-mcdonalds"></a>**McDonald's in Russia (2022).** McDonald's **sold its Russian restaurants to a local licensee in May 2022**, months before Russia's "temporary management" decrees. It accepted a loss but avoided a seizure. → *Illustrates: **timing**: early sellers got out before the rules changed ([exit early](#pr-manage)).*
+- <a id="pr-case-yukos"></a>**Yukos and Khodorkovsky (2003–04).** Russia's richest man, owner of the oil company Yukos, **funded opposition parties**; he was arrested and jailed for **ten years**. Yukos's main oil unit was auctioned to an unknown shell company and **bought days later by Rosneft**, chaired by Putin's ally **Igor Sechin**. → *Illustrates: [firm as reward](#pr-reward): a firm's risk rises when it becomes a threat to the ruler, and seized assets go to the ruler's supporters.*
+- <a id="pr-case-venezuela"></a>**Venezuela takes foreign oil projects (2007).** Firms like **ExxonMobil and Chevron** went to Venezuela because oil "is only where it is." In 2007 the state **took control of foreign oil projects.** → *Illustrates: **direct expropriation**; resource-seeking investment is the most exposed (oil fields can't move, and locals can pump oil).*
+- <a id="pr-case-argentina"></a>**Argentina's limits on buying dollars.** Argentina has repeatedly restricted how many dollars people and firms could buy. A profitable foreign subsidiary could earn pesos but **not convert or send them home**. → *Illustrates: **transfer risk**: profits trapped by currency rules.*
+- <a id="pr-case-tariffs"></a>**US tariffs, April 2025.** Sweeping new tariffs were announced on **2 April 2025** and **largely paused a week later**, so firms could not plan. → *Illustrates: political risk **exists in democracies too**; the difference is predictability and the chance to appeal.*
+- <a id="pr-case-cars-beer"></a>**Russian car plants vs Baltika (after 2022).** Sanctions cut off imported parts and **Russian car plants had to stop**; but when the state **took control of Baltika in 2023, the breweries kept running.** → *Illustrates: the government's outside option ([can it run the business without you?](#pr-exposure)) decides which firms get seized.*
+- <a id="pr-case-djibouti"></a>**Djibouti and the port terminal (2018); Maersk.** **Djibouti seized a foreign-run port terminal in 2018.** A port's cranes can't move and local workers can run it, so a **Maersk** port terminal sits **top-left** on the exposure map. → *Illustrates: immobile assets that locals can operate are the most exposed.*
+- <a id="pr-case-vestas"></a>**Vestas in China.** Vestas's wind-turbine factory can't move, but it **needs Danish designs and parts**, so for now it sits **bottom-left**. Over time, as local firms learn the technology, it **moves up** the map. → *Illustrates: exposure is **dynamic**; know-how transfer raises it.*
+- <a id="pr-case-england"></a>**England after 1688 (North & Weingast).** After the Glorious Revolution, **Parliament could check the king**, so the Crown could no longer easily default or seize property. Lenders trusted it more, and it **borrowed more, more cheaply**. → *Illustrates: [democracy ties hands](#pr-democracy): constraints make a government's promises credible.*
+- <a id="pr-case-apple"></a>**Apple's VPNs (China, 2017) and LinkedIn (Russia, 2016).** Apple **removed all VPN apps** from its Chinese App Store in 2017; Russia **blocked LinkedIn** in 2016 for **not storing user data in Russia**. → *Illustrates: [firms as instruments of information control](#pr-info): comply, or lose the market.*
+- <a id="pr-case-lotte"></a>**Lotte (South Korea), 2017.** Lotte gave land to the **Korean government** for a **US missile-defence system (THAAD)**. Chinese inspectors then **closed most Lotte Mart stores over "fire safety,"** and Lotte **left Chinese retail.** → *Illustrates: punishment for a **home government's** decision, delivered through **regulatory discretion** ([when the party's needs change](#pr-party-needs)).*
+- <a id="pr-case-hm"></a>**H&M (Sweden), 2021.** H&M said it would **not use Xinjiang cotton** over **forced-labour** concerns. Its stores **vanished from China's main shopping apps and maps.** → *Illustrates: a firm's **public statement** at odds with the party line becomes a political trigger; caught between home-country and host-country pressure.*
+- <a id="pr-case-mintz"></a>**Mintz Group (US), 2023.** Police **raided its Beijing office** and **detained five local staff**. Mintz's business was **researching companies for investors.** → *Illustrates: in an autocracy, **information itself is political**; a due-diligence firm threatens the regime's control of information.*
+- <a id="pr-case-novo"></a>**Novo Nordisk in China (1990s–).** Novo trained Chinese doctors in diabetes care (a **government health priority**), built a **factory in Tianjin** and an **R&D centre in Beijing (2002)**, and worked with **health ministries**. It became China's **leading insulin supplier**, until **state bulk-buying after 2021** pushed prices down sharply. → *Illustrates: the ["be useful"](#pr-manage) strategy works, but only as long as the regime's goals stay the same (more treatment → cheaper treatment).*
+- <a id="pr-case-belarus"></a>**Carlsberg and the EBRD in Belarus (2006).** Carlsberg bought a Belarusian brewery **together with the EBRD**, an international development bank owned by many governments. → *Illustrates: ["share the risk"](#pr-manage): a regime thinks twice before seizing an asset co-owned by a partner it doesn't want to anger.*
+- <a id="pr-case-google"></a>**Google in China (2006).** Google launched censored **Google.cn** (no e-mail or blogs; a notice when results were removed) to compete with Baidu. China's state media attacked it for not censoring enough, while the US Congress and NGOs attacked it for "collaboration"; Brin later doubted the choice. → *Illustrates: [firms as instruments](#pr-info) of censorship and **home-country risk**. Full case: [Baron ch. 16](#pr-google).*
+
+**OD ch. 8 cases: how authoritarian regimes survive**
+
+- <a id="pr-case-mobutu"></a>**Mobutu's Zaire (1965–97).** Mobutu took power in a **US-backed coup**, built a one-party façade but ruled personally, with a militia from his home area. He ran a **kleptocracy** and constantly reshuffled officials: **Nguza Karl-i-Bond** went from foreign minister to prison and torture (1977), back to office (1978), into exile denouncing Mobutu (1981), and back as **ambassador to the US** (1986). Roads decayed to almost nothing (*"Your problem is you built roads. They are coming down those roads to get you,"* he allegedly told Rwanda's president); when the Cold War ended and Western support stopped, rebels drove him out. → *Illustrates: the **politics of survival**: a personalist ruler survives by destroying institutions, which leaves the regime hollow.*
+- <a id="pr-case-kenya"></a>**Kenya (1960s–2002).** In the one-party state, local ethnic leaders won competitive elections **inside the ruling party**, got resources for their regions and personal benefits: the parliament **co-opted** regional elites. When rulers clamped down on criticism, stability fell (a coup attempt in the 1980s); in the 1990s the regime had to allow parties but used civil servants, cash and police harassment to win, until the opposition **won in 2002**. → *Illustrates: why [legislatures and elections help dictators](#pr-od-elections), and the tools used to keep them safe.*
+- <a id="pr-case-rwanda"></a>**Rwanda, 2010.** By election day **three opposition candidates were in jail**, and **Paul Kagame** (in power since the 1994 genocide) won **93%**. → *Illustrates: managing elections by **jailing opponents** rather than outright vote fraud.*
+- <a id="pr-case-china"></a>**China: from communist to modernizing authoritarian rule.** After Mao's personality cult and the Cultural Revolution, **Deng Xiaoping** (from 1978) **institutionalized** rule: a 1982 constitution, real power in the **Politburo Standing Committee**, regular successions (Deng → Jiang 1989 → Hu 2003 → **Xi 2012**), ~60% new Central Committee members each congress, civilian control of the army, stronger courts for **economic law** (to attract foreign investors). It **co-opts** new elites (entrepreneurs allowed into the party from **2001**; **40%** of entrepreneurs were members by 2011) and allows **competitive village elections in about half the country** to gather information, while repressing hard: **Tiananmen 1989** (1,000–3,000 killed), **800,000–2 million Uyghurs** detained (2018), **200 million cameras**, a **social credit** system, the Great Firewall. Under **Xi**, repression, an **anticorruption drive** (300,000 charged by 2016) and ideology (**Xi Jinping Thought**, 2017) grew, **term limits were removed (2017)**, and analysts fear re-personalization; yet satisfaction with the central government is **over 80%**. → *Illustrates: how institutionalization solves the dictator's dilemma and makes a regime durable, and why **foreign firms are welcome only on the party's terms** ([China's paradox](#pr-china)).*
+- <a id="pr-case-russia"></a>**Russia: creating an electoral authoritarian regime.** **Putin** (former KGB, president from 2000 with **53%**) inherited a very strong semi-presidency ([Lecture 4: Russia](#c5-russia)) and oil-fuelled growth. He appointed governors, made the upper house a rubber stamp, replaced Yeltsin's people with **security-service allies**, and **co-opted or jailed/exiled the oligarchs**, moving natural resources to allies or the state. His party of power **United Russia** has dominated the Duma since 2003 (a **343/450** supermajority in 2016 after electoral-rule changes); **2011–12** protests against election fraud were the largest since the USSR, but the regime answered with fines, NGO restrictions and limited concessions. Putin won **77%** in 2018 after **Navalny was barred**; he built **GONGOs** (e.g. the youth group **Nashi**), allied with the **Orthodox Church**, gained popularity from **Crimea (2014)**, and tightened internet control (Telegram blocked, data stored for the FSB). → *Illustrates: keeping the **trappings of democracy** for information and legitimacy while making sure you never lose; and why business in Russia depends on loyalty ([Yukos](#pr-case-yukos), [Carlsberg](#pr-case-carlsberg)).*
+- <a id="pr-case-iran"></a>**Iran: a theocratic electoral authoritarian regime.** A **supreme leader** (Khomeini, then **Khamenei** since 1989) appoints the heads of the armed forces and judiciary and **6 of 12 Guardian Council** members; the **Guardian Council vets all laws and candidates**, so elected presidents and parliaments have real but limited room. Reformists won big (Khatami 1997; **80%** in the 2000 majlis), but the Council **vetoed their laws** and later **banned thousands of candidates**; the **fraudulent 2009 election** brought **over a million** protesters onto Tehran's streets before a crackdown. The regime co-opts via oil-funded **bonyads** (foundations) and a **Revolutionary Guard** whose business empire was **at least 25% of the economy**. → *Illustrates: a regime mixing **theocratic legitimacy** and **elections**, with the clerics always able to override; a military with its own **business empire** = elites rewarded with firms ([Lecture 3: Iran](#c3-iran)).*
+
+---
+
+<a id="pr-terms"></a>
+## Key terms
+
+| Term | Meaning |
+|---|---|
+| Political risk | the chance that political decisions or events reduce the value of a firm's business |
+| Macro risk / micro risk | hits all firms in a country / hits one firm or industry |
+| Direct expropriation | the state takes ownership (nationalisation) |
+| Creeping expropriation | taxes and rules slowly take the value |
+| Regulatory discretion | officials change rules without notice or appeal |
+| Transfer risk | profits can't be converted to foreign currency or sent home |
+| Home-country risk | your own government's sanctions or public opinion hurt you |
+| Sunk cost | money already spent that can't be recovered |
+| Obsolescing bargain | (Vernon) after investing, the firm's bargaining power falls and the host government's rises |
+| Exposure | how vulnerable an investment is: can assets leave? can the state run it without you? |
+| Rents | income from position or privilege rather than production (contracts, licences, resource money) |
+| Selectorate / winning coalition | (Bueno de Mesquita) those who choose the leader / the small group whose support is essential |
+| Tipping point | the level of participation at which protest suddenly spreads, because each person joins only if enough others do |
+| Repression / censorship | making protest costly / stopping people learning that others are unhappy |
+| Special Economic Zone | an area with low taxes and few rules built to attract foreign investors |
+| Client politics | private deals with officials on narrow issues |
+| Due process | fair, predictable legal procedures |
+| Guanxi | personal relationships built over years through an exchange of favours |
+| SOE | state-owned enterprise |
+| Soft budget constraint | a firm is always rescued, so it never goes bankrupt |
+| Political risk insurance | insurance against expropriation, transfer limits, violence (e.g. MIGA, EIFO) |
+| Institutionalization | how far government processes are established, predictable and routine |
+| Dictator's dilemma | (Wintrobe) repression → fear → uncertainty about support → overspending on co-optation |
+| Co-optation | buying support with material rewards and positions |
+| Legitimation | getting citizens to believe the regime has the right to rule |
+| Supreme leader | the individual holding executive power with few formal limits |
+| Personalist regime / personalization | one leader and his network dominate; institutions weakened |
+| Politics of survival | (Migdal) a personalist ruler weakens institutions and reshuffles officials so no rival can build a base |
+| Kleptocracy | "rule by theft" |
+| Electoral authoritarianism | elections and opposition exist, but are manipulated so the ruler never loses |
+| Party of power | (Russia) the party built around the president to win Duma seats (United Russia) |
+| Clientelism | citizens trade loyalty to a patron for access to resources |
+| Authoritarian public sphere | (Dukalskis) a public space the regime controls and uses for legitimacy |
+| State corporatism | the state mandates and controls one organisation per interest |
+| Consultative authoritarianism | (Teets) the regime lets civil society operate to improve governance, within strict bounds |
+| GONGO | "government-organized nongovernmental organization" |
+| Bonyad | an Iranian state-linked foundation used to share oil wealth with regime supporters |
+
+---
+
+<a id="pr-exam"></a>
+## Exam pointers
+
+- **Define [political risk](#pr-risk)**, separate **macro vs micro**, and **name the [six types](#pr-types)** with one example each (Venezuela, Russian beer taxes, the 2012 TV-ad ban, Argentina, Ukraine 2022, EU sanctions).
+- **Explain the [obsolescing bargain](#pr-obsolescing)** as a **commitment problem**, and **solve the [investment game tree](#pr-game)** by backward induction (Kremlin changes terms 3 > 2 → Carlsberg doesn't invest 0 > −1 → the (2, 2) outcome is lost).
+- **Use the two outside options to place a firm on the [exposure map](#pr-exposure-map)** (assets can leave? state can run it without you?), with **cars vs beer in Russia after 2022** as evidence.
+- **Explain why [democracy ties hands](#pr-democracy)** (courts, parliament, press/voters; North & Weingast 1688) and why an autocrat "can promise but cannot easily commit."
+- **Model the [ruler as a rational actor](#pr-ruler)**, list the [five threats](#pr-threats), and explain the two big ones: **[elites](#pr-elites)** (commitment problem; Svolik's two-in-three) and **[citizens](#pr-citizens)** (collective action, tipping point, repression vs censorship).
+- **Show how firms become instruments:** [paying for loyalty](#pr-loyalty) (why tax a few big firms), [controlling information](#pr-info) (Apple, LinkedIn, Google), and [firms as rewards](#pr-selectorate) (small coalitions buy private goods; [Yukos](#pr-reward)).
+- **[Predict the ruler's move](#pr-predict)** for an oil shock, a coup threat, social-media protests and home-country sanctions.
+- **Explain [China's paradox](#pr-china)**, apply the [four I's](#pr-fouris) to China, and discuss [guanxi](#pr-guanxi) and [SOEs / soft budget constraints](#pr-soe) as risks for a foreign firm; use [Lotte, H&M, Mintz](#pr-party-needs).
+- **Recommend [risk-management strategies](#pr-manage)** and name each one's cost; use [Novo Nordisk](#pr-novo) for "be useful" and its limit.
+- **Analyse [Carlsberg in Russia](#pr-carlsberg)** with all the tools: timeline → creeping vs direct risk ([value chart](#pr-carlsberg-value)) → the three debrief lessons → [should it have left in 2014?](#pr-carlsberg-2014)
+- **From OD ch. 8:** explain the **[dictator's dilemma](#pr-od-dilemma)** and the three tools; why a **[leader–elite balance](#pr-od-elites)** produces institutions and durability; **[why dictators allow elections and legislatures](#pr-od-elections)** and how they keep them safe; the role of **[clientelism and civil society](#pr-od-clientelism)**; how [the subtypes differ](#pr-od-conclusion). Illustrate with [China](#pr-case-china), [Russia](#pr-case-russia), [Iran](#pr-case-iran), [Mobutu](#pr-case-mobutu).
+- **Discuss [Google in China](#pr-google)**: why the regime censors (organising, not speech), how censorship is outsourced to firms, and the home-country backlash.
+
+---
+
+<a id="ff-business5"></a>
+## ★ Fun facts & memorable details (Business 5.5: Political Risk)
+
+> The sticky numbers, quotes and stories from the political-risk lecture.
+
+**Striking numbers**
+- **57 → 19 → 2.3.** Carlsberg's Russian business in DKK billion: bought in 2008, worth in 2022, sold for in December 2024. *(deck)*
+- The 2008 Baltika deal was **the largest acquisition ever by a Danish company** at the time. *(deck)*
+- At its peak Russia brought in **almost half** of Carlsberg's operating profit; by 2021 it was **9.8% of sales but 19% of long-term assets**. *(deck)*
+- **Two in three** dictators who lost power unconstitutionally (1946–2008) were removed by **their own ruling group**, not the masses. *(Svolik, deck)*
+- Oil and gas pay for **about a third** of Russia's federal budget. *(deck)*
+- China in 2008: **154,000 SOEs** holding **44%** of industrial assets. *(deck)*
+- China has **~200 million surveillance cameras**: one for every **seven** people. *(OD)*
+- "**90 percent of China's millionaires are the children of high-ranking officials.**" *(Saich, in OD)*
+- Iran's Revolutionary Guard business empire: **at least 25%** of the economy. *(OD)*
+- Authoritarian regimes fell from **~75%** of countries (late 1970s) to **~40%** (2008). *(OD)*
+
+**Memorable stories**
+- **Until 2011, Russian law counted beer as food**: sold 24 hours a day from street kiosks, advertised on TV. Then the "good deal" was taken away. *(deck)*
+- **"Fire safety."** After Lotte gave land for a US missile-defence system, Chinese inspectors suddenly found fire hazards in most Lotte Marts. *(deck)*
+- **H&M disappeared from the map**, literally: from China's main shopping apps and digital maps. *(deck)*
+- **Russia's richest man funded the opposition**, got ten years in prison, and his oil company ended up with the state firm chaired by Putin's closest ally. *(deck)*
+- **"Your problem is you built roads. They are coming down those roads to get you."** Mobutu, allegedly, to Rwanda's president. Zaire's roads decayed to almost nothing. *(OD)*
+- **You could see who ruled by the roads.** In some African autocracies the dictator's home region had the best paved roads. *(OD)*
+- **Baby Doc Duvalier became Haiti's head of state at 19.** *(OD)*
+- **"Wind-blowing meetings."** China's censors held weekly meetings with internet firms to signal "which way the wind is blowing." *(Baron)*
+
+**Quotable lines**
+- *"It's not speech; it's organizing."* (Chinese blogger Zhao Jing, on what the censors really fear) *(Baron)*
+- *"It's an imperfect world, we had to make an imperfect choice."* (Google's Elliot Schrage) *(Baron)*
+- *"We thought it was very important to keep our users out of jail."* (Google's Peter Norvig) *(Baron)*
+- *"Dictators need to be saved from themselves."* (OD, on why balanced elites build lasting regimes)
+- *"Goulash barons"* (gullaschbaroner): a Danish MP's word for firms profiting on both sides of a new Iron Curtain. *(deck)*
+
+---
+
+<a id="lecture-business-review"></a>
+# Business Review: Business & Politics — Review Class (AD)
+
+**Required reading:** *none.* The syllabus: "These classes review the previous section. There is no additional required reading." *(Lecturer: Anna Denisenko. Deck: "Business and Politics: Review Class", 18 Nov. It reviews 5.1–5.5 (book: Baron). Next came the final-exam workshop and two exam-prep classes: see [Final Exam](#final-exam).)*
+
+**Theme of the lecture.** This class puts the five Part V lectures together into **one map** of how a firm meets politics. Each lecture gave one tool: [regulation & nonmarket strategy](#lecture-business-1), [lobbying](#lecture-business-2), [corruption](#lecture-business-3), [enfranchisement](#lecture-business-4) and [political risk](#lecture-business-5). The review does four things: (1) a **big picture**: one diagram with every Part V idea on it; (2) a **small picture**: one recap slide and one "your turn" exercise per lecture; (3) a **toolkit** of four theories (core argument · mechanism · typical counter) and practice **mechanism chains**; (4) **one exam-style case**, Venezuela's oil takeover in 2007, turned step by step into an **essay plan**: question and concepts → main theory and mechanism chain → cases with a comparison → counter-argument and rebuttal. This is the last content class before the final exam, so read it as **exam prep for Part V**.
+
+<div class="heart">★ <strong>The heart of the review: Part V in one sentence.</strong>
+<br><em>"A firm's political environment is shaped by <strong>who holds power</strong>, <strong>what they want</strong>, and <strong>what constrains them</strong>."</em>
+<br>• <strong>In a democracy</strong> power runs down a <strong>chain of principals and agents</strong>: voters → politicians → agencies → the rules firms live under. Firms push on the chain by <strong>lobbying</strong> (legal, 5.2) or <strong>bribing</strong> (illegal, 5.3); <strong>who votes</strong> (5.4) decides what politicians want.
+<br>• <strong>In a non-democracy</strong> there are few constraints. The ruler wants to <strong>stay in power</strong> (5.5); firms <strong>pay for loyalty, or are seized</strong>.
+<br>• <strong>Four theories = four lenses:</strong> interest-group theory (5.1, 5.2) · principal–agent theory (5.3) · median voter theory (5.4) · regime survival (5.5).
+<br>• <strong>The exam method:</strong> one question → one main theory → one <strong>mechanism chain</strong> (condition → mechanism → behaviour → outcome) → a <strong>comparison</strong> that tests it → a <strong>counter-theory</strong> you rebut. "At some times but not others" questions need a factor that <strong>changed</strong>.</div>
+
+**Red thread:** *(1) Who holds power over this firm's rules, what do they want, and what constrains them? (2) Which one of the four Part V theories explains the outcome best, and how do I turn it into one causal chain, test it with a comparison, and beat the strongest rival?*
+
+**Key concepts to apply:** *market vs nonmarket environment · the four I's · issue life cycle* · *public-interest vs interest-group view of regulation (Stigler) · regulatory capture · **Wilson–Lowi matrix*** · *Olson · legislative subsidy · hard information vs cheap talk · Tullock's puzzle · arenas · revolving door* · *corruption · **principal–agent problem** · rent · Klitgaard's formula · **p × penalty < rent** · three levers · selection vs sanctioning · backfire (displacement, paralysis, credibility)* · *rights on paper ≠ turnout · **median voter theorem** · Downsian convergence · Condorcet cycles · agenda setter · why elites extend the vote (commitment, public goods, history)* · *political risk · direct vs creeping expropriation · **obsolescing bargain** · exposure · **regime survival** · tipping point* · ***the Part V toolkit*** · ***mechanism chain*** · *thesis · comparison · counter-theory · rebuttal · counterfactual test.*
+
+---
+
+<a id="br-sentence"></a>
+## Part V in one sentence
+
+***Core:*** the whole of Part V fits into one sentence, and each part of it points to lectures.
+
+> *"A firm's political environment is shaped by who holds power, what they want, and what constrains them."* *(from the lecture — AD)*
+
+| Part of the sentence | What it means in plain terms | Lectures |
+|---|---|---|
+| **Who holds power** | Voters and politicians in a democracy; a ruler and his elites in a non-democracy. Also: which groups are organized enough to be heard. | [5.4](#lecture-business-4), [5.5](#lecture-business-5), [5.2](#lecture-business-2) |
+| **What they want** | Politicians want votes; bureaucrats may want bribes; rulers want to survive; organized groups want rules that pay them. | [5.1](#lecture-business-1), [5.3](#lecture-business-3), [5.5](#lecture-business-5) |
+| **What constrains them** | Elections, courts, parliament, the press, auditors, the chance of being caught. In autocracies these are weak or missing. | [5.3](#lecture-business-3), [5.5](#lecture-business-5) |
+
+**Why it matters for the exam.** It gives you the **order of questions** for any business-and-politics case: *Who decides the rule? What do they want? What stops them? How can the firm affect the decision?*
+
+<a id="br-big"></a>
+## ★ The big picture: all ideas in one slide
+
+***Core:*** one diagram links all five lectures. The **top row** is a democracy (a chain of principals and agents). The **bottom row** is a non-democracy (few constraints on the ruler). The **firm** sits on the left; the **rules** it lives under sit on the right.
+
+![The Big Picture. Top row, labelled "Democracy: a chain of principals and agents": Voters (who votes? 5.4) → elect → Politicians → delegate → Agencies, bureaucrats → Rules firms live under. Left: Firm (market + nonmarket strategy, four I's, 5.1). A solid red arrow from Firm to Politicians: "lobby: information, access, money 5.2". A dashed red arrow from Firm to Agencies: "bribe 5.3". A dashed arrow from Rules back to Firm: "regulation, risk". Bottom row, labelled "Non-democracy: few constraints on the ruler": Citizens → protest? → Ruler & elites (stay in power, 5.5) → Rules. A red arrow from Ruler & elites back to Firm: "pays for loyalty, or is seized".](figures/l-breview-big-picture.png)
+
+**How to read it.** Start at the **firm** (left) and follow each arrow. The slide was built up in this order:
+
+1. **Firm: market + nonmarket strategy** ([5.1](#lecture-business-1)). A firm competes in markets, but it also lives in a **nonmarket environment** of regulators, legislators, courts, media and activists. It analyses each issue with the **four I's**.
+2. **Voters → elect → Politicians → delegate → Agencies** ([5.3](#lecture-business-3)). Democracy is a **chain of principals and agents**: each link hands a task to the next and has to trust that it is done well.
+3. **"Who votes?"** ([5.4](#lecture-business-4)). The first link decides everything after it. Change who votes and you change what politicians want.
+4. **Firm → Politicians: "lobby: information, access, money"** ([5.2](#lecture-business-2)). The legal way in.
+5. **Firm → Agencies: "bribe"** (dashed: illegal, [5.3](#lecture-business-3)). The illegal way in, aimed at the agents who apply the rules.
+6. **Rules → Firm: "regulation, risk"** (dashed arrow back). What comes out of the chain lands on the firm as regulation and political risk.
+7. **Non-democracy: Citizens → protest? → Ruler & elites** ([5.5](#lecture-business-5)). Here the ruler is barely constrained. He wants to **stay in power**: keep elites loyal and citizens below the tipping point. The firm **pays for loyalty, or is seized**.
+
+| Arrow on the slide | The tool behind it | Theory |
+|---|---|---|
+| Firm's strategy (four I's) | nonmarket analysis | [interest-group theory](#br-toolkit) |
+| lobby: information, access, money | lobbying | interest-group theory |
+| bribe | corruption | principal–agent theory |
+| who votes? | enfranchisement | median voter theory |
+| pays for loyalty, or is seized | political risk | regime survival |
+
+**Worked example.** A Danish brewery in Russia ([Carlsberg](#br-case-carlsberg)) cannot use the top row: there is no real chain of voters and agencies to lobby. It lives on the **bottom row**. When the ruler needed to answer Western sanctions, the arrow "is seized" switched on.
+
+---
+
+<a id="br-small"></a>
+## The small picture: concepts, lecture by lecture
+
+***Core:*** one recap slide per lecture, each with a "your turn" exercise. The worked answers below come from the animated build deck. Each block links back to the full lecture notes.
+
+<a id="br-51"></a>
+### 5.1 · Regulation and nonmarket strategy
+
+***Core:*** firms play in two arenas. The nonmarket one is not voluntary, so firms must analyse it and act **early**. *(Full notes: [5.1](#lecture-business-1).)*
+
+- **Market vs nonmarket environment.** The **market** is voluntary exchange: buyers and sellers agree or walk away. The **nonmarket** environment is regulators, legislators, courts, media and activists. It is **often not voluntary**: a firm cannot opt out of a new law.
+- **The four I's** (analyse any issue with them):
+
+| I | Ask | In plain terms |
+|---|---|---|
+| **Issues** | What is the problem on the table? | the topic that politics is deciding |
+| **Interests** | Who gains, who loses, who is organized? | the players and their stakes |
+| **Institutions** | Where is it decided, under which rules? | the arena (parliament, agency, court) |
+| **Information** | What do the players know, and what can they show? | facts, data, public opinion |
+
+- **The issue life cycle:** identification → interest groups form → legislation → administration → enforcement. **Act early:** there is more room to shape the issue, at lower cost. Late in the cycle the rule is fixed and only enforcement is left.
+- **Why regulate? Two views.**
+
+| View | Says rules exist to … | Key name |
+|---|---|---|
+| **Public-interest view** | fix **market failures** (externalities, monopoly, information gaps) | — |
+| **Interest-group view** | serve the **organized groups who demand them**; politicians "supply" regulation | **Stigler** |
+
+  In plain terms, **regulatory capture** = the regulator ends up serving the industry it is meant to control.
+- **The Wilson–Lowi matrix:** every policy has a side that **gains** and a side that **pays**. Each side can be **concentrated** (few people, big stakes) or **diffuse** (many people, small stakes).
+
+<a id="br-51-practice"></a>
+**Your turn: attribute each issue to a kind of politics** *(answers from the build deck)*
+
+| | **Benefits concentrated** | **Benefits diffuse** |
+|---|---|---|
+| **Costs concentrated** | **interest-group politics** | **entrepreneurial politics** |
+| **Costs diffuse** | **client politics** | **majoritarian politics** |
+
+1. **A fuel-tax exemption for the fishing fleet** → **client politics.** A few boat owners gain a lot; every taxpayer pays a little.
+2. **A ban on single-use plastic bags** → **entrepreneurial politics.** Bag makers pay; everyone gains a little cleaner nature.
+3. **Raising the pension age for everyone** → **majoritarian politics.** Almost everyone pays and almost everyone gains.
+4. **A minimum wage for app-based drivers** → **interest-group politics.** Uber pays, drivers gain; both sides organize.
+
+> **Prediction:** the **organized side usually wins**, unless someone speaks for the diffuse side. *(AD)*
+
+In plain terms: in client politics the winners are few and motivated, the losers many and asleep, so expect the policy to **survive** ([US sugar](#br-case-sugar)). In entrepreneurial politics the losers are organized, so the policy needs a **champion** (a "policy entrepreneur") to pass.
+
+<a id="br-52"></a>
+### 5.2 · Lobbying and political influence
+
+***Core:*** influence comes from **who is organized, what they bring, and the arena.** *(Full notes: [5.2](#lecture-business-2).)*
+
+- **Olson:** small groups with big stakes **organize**; large groups with small stakes **free ride** (recall [collective action, 4.3](#lecture-tools-3)). **Business has a head start**: firms and trade associations are already organized.
+- **But the many can still win** with **attention, champions and a coalition**: the [Volcker Rule](#br-case-volcker), Round 1 (Congress, 2010).
+- **What lobbyists sell:** **information and access** more than votes. They mostly meet **allies and the undecided**, not opponents. This is a **legislative subsidy**: in plain terms, the lobbyist does unpaid staff work (data, drafts, arguments) for a politician who already leans their way.
+- **Only hard information persuades.** **Hard information** = checkable data (trade records, audited costs). **Cheap talk** = claims anyone would make, true or not ("trust us").
+- **Money:** contributions **follow positions** (they reward allies more than they buy converts). There is **little money in politics** compared with what is at stake: **Tullock's puzzle** (if politics pays so well, why do firms spend so little on it?). **PACs** (political action committees, the US legal way for firms to give) **buy access**, not votes.
+- **Arenas differ:** a **loud** Congress (public, political, voters watch) vs **quiet** agencies (technical, data-driven), where **industry dominates**. The **revolving door** (people moving between government and industry) **sells access**.
+
+<a id="br-52-practice"></a>
+**Your turn: believe the lobbyist?** *(answers from the build deck)*
+
+1. A drug company tells the Danish Medicines Agency: "our new pill is safe, trust us." Persuasive? → **No: cheap talk.** Every company would say it, safe pill or not.
+2. Same company hands over the **full results of its clinical trials**, checked by independent doctors. → **Yes: hard information** the agency can check.
+3. Same company **can choose** whether to hand over the full results. → **Yes:** a company that **stays silent reveals something too.** In plain terms: if good news would be shown, silence suggests bad news.
+
+<a id="br-53"></a>
+### 5.3 · Corruption and accountability
+
+***Core:*** agents sell decisions when nobody watches: **p × penalty < rent.** *(Full notes: [5.3](#lecture-business-3).)*
+
+- **Corruption:** the abuse of entrusted power for private gain (Transparency International).
+- **A principal–agent problem:** the **agent** (an official) is supposed to act for the **principal** (citizens). But the agent has **different goals** and is **hard to watch**.
+- **Officials sell rents.** A **rent** is profit above what a firm would earn under normal competition (a licence that keeps rivals out, an overpriced contract).
+- **Klitgaard's formula:**
+
+<div class="formula"><span class="flabel">Klitgaard</span>Corruption = <strong>M</strong>onopoly + <strong>D</strong>iscretion − <strong>A</strong>ccountability</div>
+
+*Reads:* corruption is likely when **one official controls the decision** (monopoly: the firm can't go elsewhere), **can decide as he likes** (discretion), and **nobody checks and punishes** (accountability). — Monopoly + discretion **create the rent** that can be sold; accountability is **monitoring and penalties**.
+
+- **Three levers:** **monitor more** (raise *p*, the chance of being caught) · **raise the penalty** · **shrink the rent** (e.g. [FCC auctions](#br-case-fcc)).
+- **Bottom-up accountability** (voters punish corrupt politicians) needs **information** ([Brazil's audit lottery + local radio](#br-case-audit)) and **a future** (a politician facing term limits has nothing to lose).
+- **Enforcement can backfire:** **displacement** (corruption moves to channels nobody watches), **paralysis** (officials stop deciding for fear of blame), **loss of credibility** ([Lava Jato](#br-case-petrobras)).
+
+<a id="br-53-practice"></a>
+**Your turn: is there a bribe range?** *(recall the [bargaining range, 4.4](#lecture-tools-4))*
+
+A permit is worth **200** extra to a firm. If caught, the official loses **1,000**. A deal exists only if **both** sides prefer it.
+
+<div class="formula"><span class="flabel">When a bribe works</span>official's expected cost = <em>p</em> × 1,000  ≤  bribe  ≤  rent = 200</div>
+
+*Reads:* the **official** accepts only a bribe that covers his **expected cost** of being caught (*p* = chance of being caught × 1,000 = what he loses). The **firm** pays at most the **rent** (200 = what the permit is worth to it). Any bribe in between works for both. If the expected cost is above the rent, no bribe works.
+
+![Bribe-range chart. x-axis: chance of being caught, p, from 0 to 0.3. y-axis: value, 0 to 300. A purple line rising from 0 shows the official's expected cost = p × 1000. A grey dashed horizontal line at 200 shows the rent. The shaded triangle between them, left of p = 0.2, is labelled "bribes that work for both". Blue brackets mark the range at p = 0.05 (50 to 200) and p = 0.15 (150 to 200). A red cross at p = 0.25 sits above the rent line.](figures/l-breview-bribe-range.png)
+
+**How to read it.** The **purple line** is what the official expects to lose; it rises with *p*. The **dashed line** is the rent (200). A bribe works where the **purple line is below the dashed line** (the shaded area).
+
+| *p* | Official's expected cost | Bribe range | Deal? |
+|---|---|---|---|
+| 0.05 | 0.05 × 1,000 = **50** | **50 to 200** | yes, wide range |
+| 0.15 | 0.15 × 1,000 = **150** | **150 to 200** | yes, narrow range |
+| 0.25 | 0.25 × 1,000 = **250** | 250 > 200 | **no deal** |
+
+- The lines cross at **p = 0.2** (0.2 × 1,000 = 200). **Above p = 0.2, no bribe works.**
+- **The permit is now sold at an auction. What happens to the dashed line?** → **It falls to zero.** The rent goes to the public, so there is nothing left to sell (**no monopoly, no discretion**).
+
+<a id="br-54"></a>
+### 5.4 · Enfranchisement and markets
+
+***Core:*** change who votes, change the median, change policy. *(Full notes: [5.4](#lecture-business-4).)*
+
+- **Policy is chosen by those who vote.** Rights on paper ≠ turnout: a group that has the vote but stays home does not move policy.
+- **The median voter theorem:** if there is **one dimension**, preferences are **single-peaked** (each voter has one favourite point and likes options less the further they are from it), and decisions are by **majority rule**, then **the median voter's ideal point wins.** Two office-seeking parties both move to it: **convergence (Downs)**.
+- **With many dimensions, majorities can cycle** (the **Condorcet paradox**: A beats B, B beats C, C beats A). Then the **agenda setter**, who decides the order of votes, gains power.
+- **Why would the elite extend the vote?**
+
+| Reason | Mechanism | Name |
+|---|---|---|
+| 1. **Commitment** | A promise of redistribution is not believed (the elite can renege once the threat passes). **The vote is the only promise the excluded believe.** | Acemoglu & Robinson |
+| 2. **Public goods** | The elite **gains too**: a larger electorate pushes politicians from targeted favours to public goods (schools, sanitation) that help everyone. | Lizzeri & Persico |
+| 3. **History** | **Party competition** (a party hopes the new voters will back it), **war** (mass armies earn a say), **social movements** (raise the cost of exclusion). | — |
+
+- **For firms: diagnose what drives a policy.** The [US brewers](#br-case-brewers) fought women's suffrage because they feared women would vote for Prohibition, and **still got Prohibition**.
+
+<a id="br-54-practice"></a>
+**Your turn: who wins?** Five voters on one dimension: how high should the tax on sugary drinks be? (0 = none, 10 = very high)
+
+![A number line from 0 to 10 with five voters: A at 1, B at 2, C at 6 (circled in red), D at 8, E at 9.](figures/l-breview-median-voter.png)
+
+**How to read it.** Each dot is one voter's **ideal tax**. The **median voter** is the voter in the middle: as many voters want less than she does as want more. The red circle marks her.
+
+1. **What tax does voter C want? Is C the median voter?** → C wants **6**. Yes: two voters want less (A, B), two want more (D, E).
+2. **Two parties care only about winning. What tax should they propose?** → Both propose **6**, C's ideal (**Downsian convergence**). Any party that proposes something else loses the middle voter.
+3. **Two soft-drink fans join, both wanting 0. New median voter and tax?** → Now **7 voters** (0, 0, 1, 2, 6, 8, 9); the 4th is **B**. **The tax falls to 2.**
+4. **The two new voters have the right to vote but are known to stay home. Tax?** → **Back to 6.** Politicians respond to those who **vote**.
+
+<a id="br-55"></a>
+### 5.5 · Political risk
+
+***Core:*** what the ruler needs to survive decides what happens to firms. *(Full notes: [5.5](#lecture-business-5).)*
+
+- **Political risk:** political decisions reduce the value of a firm's business. Forms:
+
+| Form | In plain terms |
+|---|---|
+| **Direct expropriation** | the state takes the firm's assets |
+| **Creeping expropriation** | the terms are changed step by step (taxes, royalties, rules) until the business is worth much less |
+| **Regulatory discretion** | officials can change or apply rules as they like |
+| **Transfer risk** | profits can't be changed into foreign currency or sent home |
+| **Violence** | war, terrorism, riots |
+| **Home-country risk** | your **own** government's sanctions or public opinion |
+
+- **The obsolescing bargain:** before investing, the firm has power (the government needs its money and know-how). **Once the plant is built** (a **sunk cost**, money spent that can't be recovered), the firm can't leave, and its power falls. The government's promise becomes a **commitment problem** (recall [Fearon, 4.4](#lecture-tools-4)).
+- **Exposure:** can the firm's **assets leave**? Can the **state run the business without the firm**? Immobile assets that locals can run are the most exposed.
+- **Democracy ties hands** (courts, parliament, a free press can stop a government breaking its word); **autocracy does not.**
+- **The ruler wants to stay in power:** keep **elites loyal** (with rents; firms as rewards) and keep **citizens below the tipping point** (each person protests only if enough others do; so the ruler uses repression and censorship).
+- **Manage risk:** limit exposure · insure · share the risk (local partners) · be useful to the ruler · exit early.
+
+<a id="br-55-practice"></a>
+**Your turn: most exposed?** For each pair, which firm is more exposed in an authoritarian country, and why? *(answers from the build deck)*
+
+1. **A video-game studio with remote programmers vs a cement plant** → **the cement plant.** It cannot leave, and local workers can run it.
+2. **A chip factory using secret foreign designs vs a chain of supermarkets** → **the supermarkets.** The state can run them without you; the chip factory needs foreign know-how.
+3. **The same supermarket chain, the year the ruler fears a coup** → **even more exposed.** The ruler needs new rewards for the army. **Risk rises when the ruler's risk rises.**
+
+> Exposure comes from **assets** and from **what the ruler needs.** This is the logic of today's case. *(AD)*
+
+---
+
+<a id="br-toolkit"></a>
+## ★ Your Part V toolkit
+
+***Core:*** four **explanatory** theories you can use as a **main theory** or as a **counter-theory**. For each, know its **core argument**, its **main mechanism** and its **typical counter**.
+
+| | **Interest-group theory** ([5.1](#lecture-business-1), [5.2](#lecture-business-2)) | **Principal–agent theory** ([5.3](#lecture-business-3)) | **Median voter theory** ([5.4](#lecture-business-4)) | **Regime survival** ([5.5](#lecture-business-5)) |
+|---|---|---|---|---|
+| **Core argument** | Rules reflect **who is organized**: concentrated interests beat diffuse ones | Agents **abuse delegated power** when the principal cannot watch or punish them | Policy follows **the voter in the middle**; change who votes, change policy | Rulers do **whatever keeps them in power**; firms are tools and rewards |
+| **Main mechanism** | low organizing cost + big stake → **lobbying, information, access** | low **p × penalty < rent** → the agent **sells the decision** | parties **converge on the median**; new voters **move it** | ruler needs **money and loyalty** → **squeezes, rewards or seizes** firms |
+| **Typical counter** | **public-interest view:** rules fix market failures | **coordination:** corruption is an **equilibrium** ("everyone pays") | **many dimensions, low turnout, agenda setters, organized groups** | **obsolescing bargain alone**, or **popular demand** (voters, not the ruler) |
+
+**How to read it.** Read **down a column** for a theory's full argument in three lines. Read **across the bottom row** and you see that the theories **criticise each other**: the counter to median voter theory is organized groups (interest-group theory), and the counter to regime survival is popular demand (median voter). That is why any of them can be your **main theory** and another your **counter-theory**. *(The coordination counter to principal–agent theory is worked in the [appendix](#br-app-coord).)*
+
+<a id="br-chains"></a>
+## ★ Practise causal arguments: mechanism chains
+
+***Core:*** a good explanation is a **chain**: **condition → mechanism → behaviour → outcome.** In plain terms: the **condition** is the situation; the **mechanism** is what changes in actors' incentives; the **behaviour** is what they do; the **outcome** is the political result. A missing link means you have a correlation, not an explanation.
+
+| Theory | Condition | → Mechanism | → Behaviour | → Outcome |
+|---|---|---|---|---|
+| **Interest-group** | benefits concentrated on a few producers, costs spread over consumers | only producers organize | they lobby unopposed | the protection survives ([US sugar](#br-case-sugar)) |
+| **Principal–agent** | decisions are hard to observe and audits are rare | expected cost of a bribe below the rent | officials sell contracts | corruption persists ([Petrobras](#br-case-petrobras)) |
+| **Median voter** | a new group gets the vote **and turns out** | the median voter moves | parties change their platforms | policy shifts (more public goods) |
+| **Regime survival** | home country imposes sanctions on a non-democracy | the ruler needs to retaliate and reward elites | a foreign firm is put under "temporary management" | the firm loses its assets ([Carlsberg](#br-case-carlsberg)) |
+
+*(The first row was given in class; the other three rows are the deck's worked answers.)*
+
+**Template you can reuse:** *"When [condition], [actor] [mechanism: gains / fears / calculates …], so it [behaviour], which produces [outcome]."*
+
+<a id="br-howto"></a>
+## ★ From case to essay plan: the four steps
+
+***Core:*** the review turns **one question** into **one essay plan** in four steps. This is the same method as the [Tools review](#lecture-tools-review), now with Part V theories.
+
+> **Today's question:** *Why do governments break their promises to foreign investors at some times but not others?*
+
+| Step | What you do | Quality check |
+|---|---|---|
+| **1. The question and the concepts** | Define the key terms; say what kind of regime; say why the easy answer is not enough | Does my answer explain the **timing** ("some times but not others")? |
+| **2. Main theory and mechanism chain** | Pick **one** theory; write the chain; write a one-sentence thesis | One chain, not a laundry list |
+| **3. Few cases with comparison** | A same-country before/after, plus a different-country case with the same logic | Same questions asked of each case |
+| **4. Counter-argument and rebuttal** | The strongest rival theory; where the two predict different things; a counterfactual test | Rival in its strongest form; concede what it explains |
+
+The full worked plan is in the [Venezuela case](#br-case-venezuela) below.
+
+---
+
+<a id="br-cases"></a>
+## Cases & examples
+
+**Why these cases are here.** The review uses **one big case** (Venezuela's oil, 2007) to show a full essay plan, **one comparison case** from 5.5 (Carlsberg in Russia), and a set of **short cases** from 5.1–5.4 that sit in the mechanism chains and exercises. An **extra case** (Swiss women's suffrage) shows a second plan. **Read each case for:** (1) *which theory it supports*, (2) *which link of the chain it shows*, (3) *what it is compared with.*
+
+| Case | Lecture | Shows | Theory |
+|---|---|---|---|
+| [Venezuela's oil, 1976–2007](#br-case-venezuela) | 5.5 | promises kept while the money was needed, broken once it was sunk | regime survival + obsolescing bargain |
+| [Carlsberg in Russia, 2022–24](#br-case-carlsberg) | 5.5 | seizure as a reply to sanctions | regime survival |
+| [US sugar program](#br-case-sugar) | 5.1 | client politics: few winners, many unorganized losers | interest-group theory |
+| [The Volcker Rule, 2010–20](#br-case-volcker) | 5.2 | loud arena vs quiet arena | interest-group theory |
+| [Petrobras / Lava Jato](#br-case-petrobras) | 5.3 | corruption when nobody watches; backfire | principal–agent theory |
+| [FCC spectrum auctions](#br-case-fcc) | 5.3 | shrink the rent: no monopoly, no discretion | principal–agent theory |
+| [Brazil's audit lottery](#br-case-audit) | 5.3 | voters punish only when informed | principal–agent (bottom-up) |
+| [US brewers and Prohibition](#br-case-brewers) | 5.4 | new voters move the median | median voter theory |
+| [Swiss women's suffrage, 1971](#br-case-swiss) | 5.4 | the vote is extended when it pays those who already vote | median voter / why elites extend the vote |
+
+<a id="br-case-venezuela"></a>
+### ★ Main case: Venezuela's oil, 2007
+
+***Core:*** the same country invited foreign oil firms in on generous terms in the 1990s and took control of them in 2007. The essay must explain **what changed.**
+
+**The case in brief** *(from the deck)*
+
+| Period | What happened |
+|---|---|
+| **Background (1976)** | Venezuela has the **world's largest oil reserves**. Much is **heavy oil in the Orinoco belt**: hard and costly to extract. Oil was **nationalized in 1976**; the state firm is **PDVSA** (Petróleos de Venezuela, S.A.). |
+| **1990s** | Oil is **cheap**. Venezuela **invites foreign firms back on generous terms**: majority stakes in Orinoco projects, a **royalty of just 1%**. ExxonMobil, ConocoPhillips, Chevron and others **spend billions on wells and plants**. |
+| **1998–2003** | **Hugo Chávez is elected** president (1998). A **short coup against him fails** (2002). A **strike at PDVSA** follows, and about **18,000 oil workers are fired**. |
+| **2004–06** | Oil is **expensive again**. **Royalties and taxes** on foreign firms are **raised sharply**. The terms promised in the 1990s are changed step by step: **creeping expropriation**. |
+| **2007** | A **decree**: PDVSA takes control of **every Orinoco project (at least 60%)**. All foreign firms lose control. **Chevron, Total, BP and Statoil accept a minority stake; ExxonMobil and ConocoPhillips refuse and lose everything.** |
+
+*Watch the numbers:* the deck gives the 1990s oil price as "about $25 a barrel in 1998" on one slide and "$10" in the comparison table; 2007 is "$70". Real 1998 prices were very low (roughly $10–13). In an essay, "oil was cheap in the late 1990s and several times more expensive by 2007" is safe; don't give a precise figure you haven't checked.
+
+<a id="br-ven-step1"></a>
+#### Step 1 · The question and the concepts
+
+1. **Define:**
+
+| Concept | Definition (plain terms) |
+|---|---|
+| **Political risk** | political decisions reduce the value of a firm's business |
+| **Direct expropriation** | the state takes the assets outright (the 2007 decree) |
+| **Creeping expropriation** | the state changes the terms step by step (the 2004–06 tax and royalty hikes) |
+| **Sunk cost** | money already spent that can't be recovered (wells, plants) |
+| **Obsolescing bargain** | the firm's bargaining power falls once its investment is sunk |
+| **Regime survival** | the ruler's overriding goal is to stay in power |
+
+2. **What kind of regime was Venezuela in 2007? Why does it matter?** → **Moving from democracy towards electoral authoritarianism.** Elections were still competitive, but **courts and PDVSA were under the president's control.** Few constraints = **nothing stops the ruler from changing the terms.** *(Recall [regime types](#lecture-3): an electoral-authoritarian regime holds elections but tilts the field.)*
+3. **Why is "the government wanted the oil money" not enough?** → **Governments always want oil money.** The same country invited the firms in in the 1990s and took them in 2007. A constant can't explain a change. **You must explain the timing: what changed?**
+
+<a id="br-ven-step2"></a>
+#### Step 2 · Main theory and mechanism chain
+
+**Main theory (one option):** **regime survival, working through the obsolescing bargain.** The ruler breaks a promise **when the firm can no longer leave and taking control helps him stay in power.**
+
+| Condition | → Mechanism | → Behaviour | → Outcome |
+|---|---|---|---|
+| investment is **sunk**; oil prices are **high**; the ruler faces **threats** (coup, strike) | taking control brings **revenue and loyalty**; the firms **cannot leave** | the ruler **raises taxes, then takes control** of the projects | **every foreign firm loses control** |
+
+> **Thesis (one option):** *"This essay argues, from a regime survival perspective, that governments break promises to foreign investors once the investment is sunk and taking control helps the ruler stay in power, as Venezuela's turn from inviting oil firms in the 1990s to taking control of them in 2007 shows."*
+
+Note how the thesis does three jobs: it **names the theory**, states the **condition** (sunk + helps survival), and names the **case and the comparison** (1990s vs 2007).
+
+<a id="br-ven-step3"></a>
+#### Step 3 · Two cases, one comparison
+
+| | **Venezuela, 1990s** | **Venezuela, 2007** | **Carlsberg in Russia, 2023** ([5.5](#br-case-carlsberg)) |
+|---|---|---|---|
+| **Investment sunk?** | not yet | yes: wells, plants | yes: breweries |
+| **Value of taking** | low (oil cheap, ~$10) | high (oil ~$70) | market share, assets |
+| **Ruler's threat** | — | coup, strike | Western sanctions |
+| **Promise to firms** | **made** | **broken** | **broken** |
+
+**The comparison** *(the deck's worked answers)*
+
+- **Venezuela 1990s vs Venezuela 2007:** **same country, same oil, same firms.** What changed: **the money was spent** (sunk), **prices rose**, and **the ruler needed control of the oil to survive.**
+- **Venezuela vs Denmark (Carlsberg, a Danish firm in Russia):** **different country and industry, same logic.** Once the breweries were sunk and the ruler needed to answer sanctions, the promise was broken.
+- **Link sentence:** *"The Venezuelan case supports regime survival theory because the promise held while the regime needed foreign money, and broke once the money was sunk and the regime felt threatened."*
+
+In plain terms: the **same-country before/after** holds almost everything constant, so the few things that changed are strong candidate causes. The **second country** shows the logic is not unique to oil or to Chávez.
+
+<a id="br-ven-step4"></a>
+#### Step 4 · Counter-argument and rebuttal
+
+**Counter-theory (one option): median voter theory** ([5.4](#lecture-business-4)). Chávez **won elections**; taking back the oil was **popular with the poor majority.** So **voters, not regime survival**, drove the policy.
+
+**Rebuttal** *(deck answer):*
+- **Oil nationalism was popular already in 1998**, when Chávez was elected, **yet he waited until 2007.** If voters drove it, why the nine-year delay?
+- The takeover came **after the coup attempt and the strike**, once **prices were high**: **the timing follows the regime's needs.**
+- **Firing 18,000 oil workers was about loyalty, not the median voter.**
+- **Concede:** in 2007 **elections were still competitive, so popularity did matter.** (The rival explains *some* of it.)
+
+**Counterfactual test:** *oil stays at $10 a barrel in 2007. What does each theory predict?*
+
+| Theory | Prediction |
+|---|---|
+| **Regime survival** | taking control pays little, and foreign money is still needed → **no takeover** |
+| **Median voter** | **still a takeover**, if it is popular |
+
+In plain terms: the two theories **predict different things** in this imagined world, so the test shows where they really disagree: on whether the **value of taking** matters.
+
+<a id="br-ven-debrief"></a>
+#### Debrief: what the case teaches about essays
+
+| Lesson | In plain terms |
+|---|---|
+| **Explain the timing** | "At some times but not others" needs a factor that **changed** (sunk investment, prices, threats to the ruler). |
+| **Combine, don't list** | Regime survival says **why** the ruler wants control; the obsolescing bargain says **when** he can take it. **One chain, not two theories.** |
+| **Same-country comparison** | Venezuela in the 1990s vs 2007 holds the country, the oil and the firms constant. |
+| **Several valid answers** | Median voter as the main theory, with regime survival as the counter, can be just as good **if argued well**. |
+
+<a id="br-case-carlsberg"></a>
+### Carlsberg in Russia, 2022–24 (the comparison case, from 5.5)
+
+Through its brand **Baltika**, Carlsberg was **Russia's biggest brewer** (27% of the beer market, 8,400 employees, assets worth about DKK 19 billion). After the invasion of Ukraine it announced in **March 2022** that it would leave, and agreed a sale in **June 2023**. In **July 2023** a decree put Baltika under **"temporary management"** by a state property agency, **as a response to Western sanctions**; in **December 2024** Baltika was sold to a company owned by two of its managers for about **DKK 2.3 billion**, a fraction of its earlier value. McDonald's, which sold its Russian restaurants in **May 2022** before any decree, got out before the rules changed. → **Illustrates:** **regime survival** (the Kremlin needed to answer sanctions, reward elites and keep beer on shelves) working through the **obsolescing bargain** (local breweries, local inputs: no need for Copenhagen). Used in the [Venezuela comparison](#br-ven-step3) and the [regime survival chain](#br-chains). *(Full case: [5.5](#lecture-business-5).)*
+
+<a id="br-case-sugar"></a>
+### The US sugar program (from 5.1)
+
+Since **1981** the US government limits sugar imports and how much each farm may sell, so Americans pay about **twice the world price** (2024: about 51.5 vs 24.9 US cents per pound). About **4,000 sugar farms gain roughly $250,000 each per year**, while **340 million Americans lose about $9 each**. → **Illustrates:** **client politics** in the Wilson–Lowi matrix and **Olson's** logic: the winners organize, the losers don't notice, so the protection survives. The model chain for [interest-group theory](#br-chains).
+
+<a id="br-case-volcker"></a>
+### The Volcker Rule, 2010–20 (from 5.2)
+
+After the 2008–09 bailouts, the Volcker Rule proposed to **ban banks from betting their own money** on markets. **Round 1 (Congress, 2010):** despite 221 recorded bank meetings with members of Congress, public anger and champions carried the ban into the **Dodd-Frank Act**. **Round 2 (the agencies, 2011–20):** Congress left the line between "betting" and "hedging" to regulators; about **400 of 450** meetings before the draft rule were with the financial industry; the final rule ran to **over 900 pages** with many exemptions and was **loosened again in 2019–20**. → **Illustrates:** **arenas differ**: the many can win in a **loud** arena, but organized industry dominates the **quiet**, technical one.
+
+<a id="br-case-petrobras"></a>
+### Petrobras and Lava Jato (from 5.3)
+
+In Brazil's state oil company, directors appointed by governing parties steered **overpriced contracts** to a construction cartel (the "Club of 16"); each contract carried a **1–3% kickback** for a party. "Operation Car Wash" (**Lava Jato**, from 2014) broke the scheme with **plea bargains**. But it also showed **backfire**: officials stopped signing contracts for fear of blame (the "blackout of pens"), and the conviction of Lula, later **annulled (2021)**, damaged the investigation's **credibility**. → **Illustrates:** the [principal–agent chain](#br-chains) (decisions hard to observe → expected cost of a bribe below the rent → contracts sold) and the **three backfire risks**.
+
+<a id="br-case-fcc"></a>
+### FCC spectrum auctions (from 5.3)
+
+For decades the US Federal Communications Commission **gave radio spectrum licences away**, picking winners by its own judgment. In **1995** it switched to **auctions**: the highest bidder wins. The first auction raised **$7 billion**; by 2011 auctions had raised **$50 billion**. → **Illustrates:** **shrinking the rent**: no discretion over who wins, and the rent goes to the public, so there is nothing to sell. In the [bribe chart](#br-53-practice), the dashed line falls to zero.
+
+<a id="br-case-audit"></a>
+### Brazil's audit lottery (from 5.3)
+
+From 2003 a federal agency audited **randomly picked towns** and published the reports. **Ferraz & Finan (2008)** compared towns audited **before** the 2004 local elections with towns audited **after**: corrupt mayors audited before were **less likely to be re-elected**, and the effect was **much stronger where a local radio station** reported the findings. First-term mayors (who can run again) also **stole less** than second-term mayors (who cannot). → **Illustrates:** **bottom-up accountability needs information and a future.**
+
+<a id="br-case-brewers"></a>
+### US brewers and Prohibition (from 5.4)
+
+In the early 1900s the **US Brewers' Association** declared that women "will vote solid for Prohibition", made opposing women's suffrage its policy, and secretly funded anti-suffrage campaigns. Women in several western states did vote and those states banned alcohol, but **national Prohibition came first (1919, 18th Amendment)**, with women's national suffrage **after (1920, 19th Amendment)**. → **Illustrates:** **diagnose what drives a policy.** The brewers fought the vote and still got Prohibition: blocking new voters was not enough when the [median](#br-54) was already moving.
+
+<a id="br-case-swiss"></a>
+### Extra case: Swiss women's suffrage, 1971 (appendix)
+
+***Core:*** why do some democracies extend the vote much later than others?
+
+| Period | What happened |
+|---|---|
+| **Background** | Denmark gave women the vote in **1915**, the US in **1920**. In **Switzerland** a change to the constitution needs a **referendum**: **the men who already vote must say yes.** Switzerland **stayed out of both world wars.** |
+| **1959** | Swiss men vote **no**, about two to one. |
+| **1969** | Women's groups **march on the parliament in Bern**, after the government plans to sign the **European human rights convention** while women still cannot vote. |
+| **1971** | Swiss men vote **yes**, about two to one. |
+
+**The plan** *(deck answers)*
+
+1. **Concepts:** enfranchisement, median voter, commitment device, social movement.
+2. **Main theory (one option):** **the vote is extended when it pays those who already vote.**
+3. **Contrast case:** **Denmark 1915, US 1920**: **war and party competition** raised the cost of excluding women.
+4. **Counter-theory:** **constructivism** ([4.5](#lecture-tools-5)): ideas about women's role changed between 1959 and 1971 (the women's movement).
+5. **Rebuttal:** **ideas changed in Denmark too.** What differed was **the decision rule used** (a referendum of existing voters) and **the absence of war.**
+
+→ **Illustrates:** a [5.4](#lecture-business-4) essay with a **contrast case** and a **constructivist rival**, rebutted with the comparison itself.
+
+---
+
+<a id="br-problems"></a>
+## Common problems: Part V edition
+
+***Core:*** the five mistakes the lecturer expects in Part V essays, with the fix for each.
+
+| Problem | Example | Fix |
+|---|---|---|
+| **1. Advice instead of explanation** | "Carlsberg should have left in 2014" | The question asks **why**, not what the firm should do. |
+| **2. Laundry list** | "lobbying, corruption, voters and the ruler all explain this" | **Pick one**, develop it in depth. |
+| **3. Terminology soup** | lobbying, corruption and capture used as if they were the same | **Lobbying is legal; corruption is not; capture need not be corrupt.** |
+| **4. One case only** | Venezuela alone | Add a **contrasting case**, or a **before/after**. |
+| **5. Narrating the case** | a paragraph of story, no analysis | Every case paragraph needs **"this supports X because …"** |
+
+*(These match the general list in the [exam workshop](#final-exam).)*
+
+<a id="br-one"></a>
+## ★ One mechanism per lecture
+
+***Core:*** the closing slide. If you remember one line per lecture, remember these.
+
+| Lecture | The mechanism in one line |
+|---|---|
+| **[Regulation 5.1](#lecture-business-1)** | Organized interests get the rules; **act early, while the issue is open.** |
+| **[Lobbying 5.2](#lecture-business-2)** | Influence comes from **who is organized, what they bring, and the arena.** |
+| **[Corruption 5.3](#lecture-business-3)** | Agents sell decisions when nobody watches: **p × penalty < rent.** |
+| **[Voting rights 5.4](#lecture-business-4)** | **Change who votes, change the median, change policy.** |
+| **[Political risk 5.5](#lecture-business-5)** | **What the ruler needs to survive decides what happens to firms.** |
+
+---
+
+<a id="br-appendix"></a>
+## Appendix practice (from the build deck)
+
+<a id="br-app-sq"></a>
+### Practice: setting a new status quo (5.1 + the spatial model)
+
+***Core:*** an industry can **set the status quo** before regulation arrives, and that decides the outcome (recall [the spatial model, 4.4](#lecture-tools-4)).
+
+Congress (**proposer**) wants **8** rules on social media; the President (**veto player**) wants **3**. Today there are **0** rules.
+
+![A policy line from 0 to 10: the status quo (SQ) at 0, the President's ideal at 3, Congress's ideal at 8, a red circle at 6, and a green bar marking the President's acceptance set from 0 to 6.](figures/l-breview-status-quo.png)
+
+**How to read it.** The President signs anything **at least as close to 3 as the status quo (0) is**. 0 is 3 away from 3, so he accepts anything from **0 to 6** (the green bar). Congress proposes the point in that bar **closest to 8**.
+
+1. **President's acceptance set?** → **0 to 6.**
+2. **What does Congress propose?** → **6**: the closest to 8 the President signs.
+3. **The industry first adopts a voluntary code with 3 rules. Outcome?** → The status quo is now **3, the President's ideal**: he **vetoes any change.** **Outcome 3, not 6.**
+
+→ This is the [issue life cycle](#br-51) lesson in numbers: **act early**, and a voluntary code can lock in a weaker rule.
+
+<a id="br-app-coord"></a>
+### Practice: fight corruption or go along? (5.3)
+
+***Core:*** corruption can be a **coordination problem**, not only a principal–agent problem (recall [coordination, 4.3](#lecture-tools-3)).
+
+Two officials in the same agency each choose **Fight** (refuse bribes, report) or **Go along**. Payoffs: (A, B).
+
+| | **B: Fight** | **B: Go along** |
+|---|---|---|
+| **A: Fight** | **3, 3** | 0, 1 |
+| **A: Go along** | 1, 0 | **2, 2** |
+
+- **Two equilibria:** (Fight, Fight) and (Go along, Go along). **Both prefer the clean one, but nobody fights alone** (fighting alone gives 0).
+- **Corruption as coordination:** the fix is to **change expectations** (many firms or officials at once), **not only one firm's payoffs.**
+- → This is the **typical counter** to principal–agent theory in the [toolkit](#br-toolkit): if "everyone pays", more monitoring of one agent won't shift the equilibrium.
+
+---
+
+<a id="br-terms"></a>
+## Key terms
+
+| Term | Meaning |
+|---|---|
+| Nonmarket environment | regulators, legislators, courts, media, activists; often not voluntary |
+| Four I's | issues · interests · institutions · information: the frame for any nonmarket issue |
+| Issue life cycle | identification → interest groups → legislation → administration → enforcement |
+| Interest-group view (Stigler) | rules are demanded by organized groups and supplied by politicians |
+| Regulatory capture | the regulator ends up serving the industry it regulates |
+| Wilson–Lowi matrix | costs and benefits each concentrated or diffuse → four kinds of politics |
+| Client politics | concentrated benefits, diffuse costs (the organized few win) |
+| Legislative subsidy | lobbyists give allies free information and staff work |
+| Hard information | checkable data; persuades. Cheap talk: claims anyone would make |
+| Tullock's puzzle | why so little money in politics, if politics pays so well? |
+| Revolving door | people moving between government and industry jobs |
+| Principal–agent problem | the agent has different goals and is hard to watch |
+| Rent | profit above what normal competition would give |
+| Klitgaard's formula | corruption = monopoly + discretion − accountability |
+| Bribe range | bribes between the official's expected cost (p × penalty) and the rent |
+| Median voter theorem | one dimension + single-peaked preferences + majority rule → the median's ideal wins |
+| Downsian convergence | office-seeking parties move to the median voter |
+| Condorcet paradox | with many dimensions, majorities can cycle; the agenda setter gains |
+| Political risk | political decisions reduce the value of a firm's business |
+| Creeping expropriation | terms changed step by step until the business is worth less |
+| Obsolescing bargain | once the investment is sunk, the firm's bargaining power falls |
+| Exposure | how much a firm can lose: can its assets leave, can the state run it alone? |
+| Regime survival | the ruler does whatever keeps him in power; firms are tools and rewards |
+| Mechanism chain | condition → mechanism → behaviour → outcome |
+| Counterfactual test | imagine the key factor absent; see what each theory predicts |
+
+---
+
+<a id="br-exam"></a>
+## Exam pointers
+
+- **Draw and explain the [big picture](#br-big):** the democratic chain of principals and agents vs the non-democratic ruler, and where lobbying, bribes, voters and the ruler enter.
+- **State the four theories of the [toolkit](#br-toolkit)** with core argument, mechanism and typical counter, and say which can serve as a rival to which.
+- **Write a [mechanism chain](#br-chains)** for each Part V theory (US sugar, Petrobras, new voters, Carlsberg).
+- **Place a policy in the [Wilson–Lowi matrix](#br-51-practice)** and predict who wins.
+- **Compute a [bribe range](#br-53-practice)** from the rent, the penalty and *p*, and show what an auction does.
+- **Find the [median voter](#br-54-practice)**, and show how new voters (and turnout) move policy.
+- **Rank firms by [exposure](#br-55-practice)** and explain why risk rises when the ruler's risk rises.
+- **Build a full essay plan** like the [Venezuela case](#br-case-venezuela): concepts → [chain and thesis](#br-ven-step2) → [comparison](#br-ven-step3) → [rebuttal + counterfactual](#br-ven-step4).
+- **Avoid the [five Part V problems](#br-problems)**, and keep [lobbying, corruption and capture](#br-problems) apart.
+
+---
+
+<a id="ff-business-review"></a>
+## ★ Fun facts & memorable details (Business Review)
+
+> The sticky bits from the Part V review.
+
+- **One sentence for all of Part V:** who holds power, what they want, what constrains them. *(AD)*
+- **A 1% royalty.** That is what Venezuela charged foreign oil firms in the 1990s, when it needed their money. A decade later it took their projects. *(Venezuela case)*
+- **18,000 oil workers fired** after the 2002–03 PDVSA strike: a loyalty purge, not a median-voter move. *(Venezuela case)*
+- **Two firms said no and lost everything.** ExxonMobil and ConocoPhillips refused a minority stake in 2007; Chevron, Total, BP and Statoil stayed as junior partners. *(Venezuela case)*
+- **Above p = 0.2, no bribe works.** With a rent of 200 and a penalty of 1,000, a 20% chance of being caught closes the bribe range. An auction closes it completely. *(5.3)*
+- **Two soft-drink fans who stay home change nothing.** The tax goes from 6 to 2 only if they turn out. *(5.4)*
+- **A voluntary code with 3 rules beats a law with 6.** Setting the status quo first is the cheapest lobbying there is. *(Appendix)*
+- **Swiss women got the vote in 1971**, 56 years after Danish women, because the men who already voted had to say yes. *(Extra case)*
+- **"Lobbying is legal; corruption is not; capture need not be corrupt."** The three words are not synonyms. *(Common problems)*
+
+---
+
+<div class="part" id="part-exam">Final Exam · Instructions & Preparation</div>
+
+<a id="final-exam"></a>
+# Final Exam: Instructions, Midterm Feedback & Exam Prep (MDJ & AD)
+
+**Sources:** *Workshop: Final exam instructions* (Anna Denisenko & Mads Dagnis Jensen, November 2026, 90 slides) · the course's **Final Exam Submission template** (.docx/.pdf) · *Final Exam Prep I: Learning from the Midterm* (AD, exercise class, week 48, with the answer build) · *Final Exam Prep II: Class Debate* (AD, week 48). *(No reading. Where these notes add advice that is not on the slides, it is marked "suggestion".)*
+
+**Theme.** The final exam is a **one-week take-home essay** worth **60% of the grade**. It has the **same format as the midterm**, but questions can cover **the whole semester**. You get **three questions, answer one**, in **max 5 standard pages (11,375 characters incl. spaces)**, arguing from **one theoretical perspective** from the course. You are graded on the course's **six learning objectives**. This section collects everything you need to write it: the **rules** (as a checklist), the **grading**, the **essay structure** the lecturers want, the **AI rules and declaration**, the **midterm feedback** (what lost points and how to fix it), the **past final-exam questions** mapped to the course theories, and the **two debate motions** from Prep II.
+
+<div class="heart">★ <strong>The heart of it — the exam on one card.</strong>
+<br>• <strong>When:</strong> opens <strong>Mon 14.12.2026, 12:00</strong> · closes <strong>Mon 21.12.2026, 12:00</strong> (one week) · on <strong>Digital Exam</strong> (eksamen.cbs.dk).
+<br>• <strong>What:</strong> <strong>3 questions, answer 1.</strong> An <strong>argumentative essay answering a "why" question</strong>: a clear claim someone could reasonably disagree with, backed by evidence.
+<br>• <strong>How long:</strong> <strong>max 5 standard pages = 11,375 characters incl. spaces</strong>, on no more than 5 physical pages. Front page, references and AI appendix don't count.
+<br>• <strong>Format:</strong> front page with <strong>student number only</strong> (no name) · <strong>PDF</strong> · headings · <strong>no</strong> graphs, images, tables, abstract, table of contents or appendices (except AI) · <strong>one reference system, named at the top of the references</strong>.
+<br>• <strong>Theory:</strong> <strong>one</strong> main theory <strong>from class</strong>; acknowledge a competing perspective and argue why yours explains more.
+<br>• <strong>Graded on six objectives:</strong> concepts · institutions · application · comparison · competing perspectives · argument. <strong>Midterm points were lost when <em>using</em> the theories</strong> (application), not knowing them.
+<br>• <strong>Four fixes from the midterm:</strong> (1) <strong>show the mechanism</strong> · (2) <strong>get the facts right</strong> · (3) <strong>compare, don't list</strong> · (4) <strong>take the other side seriously</strong> (steelman).
+<br>• <strong>AI is allowed under the CBS policy:</strong> proofreading and search need no declaration; idea generation/structure must be <strong>declared in the introduction</strong>; any AI text or definition you use must be <strong>cited in-text and in the references</strong>.</div>
+
+**Red thread:** *(1) Does my essay answer the exact question with one clear, arguable thesis, built on one course theory? (2) Have I hit all six learning objectives: defined concepts, correct institutions, a mechanism shown in cases, a real comparison, a steelmanned rival, and a conclusion no stronger than my evidence? (3) Have I followed every formal rule (length, front page, PDF, references, AI declaration)?*
+
+**Key concepts to apply:** *standard page · 11,375 characters · front page · student number · Digital Exam* · *7-point scale · internal + external examiner* · ***the six learning objectives*** · *argumentative essay · thesis · roadmap · state of the art* · ***theory vs concept*** · *one theoretical perspective · competing perspective · rebuttal* · *empirical example (short vs long) · "this supports X because …"* · ***causal mechanism · correlation · reverse causality · scope conditions*** · ***systematic comparison · most similar cases*** · ***straw man vs steelman*** · *laundry list · terminology soup · normative language* · *CBS GenAI policy · AI-use declaration · APA 7 AI citation* · *debate motion · opening · rebuttal · closing.*
+
+---
+
+<a id="fx-rules"></a>
+## ★ The rules: a checklist
+
+***Core:*** the formal rules, all in one place. Most are the **same as the midterm**. The new parts: the exam is **take-home**, worth **60%**, and can cover **the whole semester**. *(Workshop slides; the course page is kursuskatalog.cbs.dk, course BA-BPOLO1293U.)*
+
+| ✓ | Rule | Detail |
+|---|---|---|
+| ☐ | **Start / end** | **14.12.2026 12:00 → 21.12.2026 12:00.** One week. |
+| ☐ | **Where** | **Digital Exam** (eksamen.cbs.dk): find the question options **and** submit there. |
+| ☐ | **Questions** | **Three options; answer only one.** *(One workshop slide says "you get to pick from four"; the logistics slide says three. Trust what Digital Exam shows.)* |
+| ☐ | **Weight** | **60%** of the course grade. |
+| ☐ | **Length** | **Max 5 standard pages = 11,375 characters incl. spaces**, spread over **no more than 5 physical pages**. You may exceed **neither** the pages **nor** the characters. |
+| ☐ | **Standard page** | ≤ 2,275 characters per page on average · margins **≥ 3 cm top/bottom, ≥ 2 cm left/right** · font **≥ 11 pt** (footnotes may be smaller but readable) · **headlines** distinct from body text · **pages numbered**. |
+| ☐ | **Front page** | Required; **does not count** toward pages or characters. See [the front page](#fx-template). |
+| ☐ | **No name** | **Student number only**, never your name (the exam has no oral defence). |
+| ☐ | **No declaration of authorship** | Not needed: you are the only author. |
+| ☐ | **File** | Upload as **PDF**. |
+| ☐ | **No graphs / images / tables** | "Please avoid" them in the essay. |
+| ☐ | **No appendices** | Except **AI-related appendices**. |
+| ☐ | **No abstract, no table of contents** | Not wanted (an abstract would also count toward the limit). |
+| ☐ | **No methodology section** | Not needed: you are applying theory to known cases, not collecting data. |
+| ☐ | **Headings** | "Please do use subheadings." |
+| ☐ | **References** | **Any** system (APA, MLA, Chicago …), used **correctly and consistently**. **Name the system at the top of the reference list.** |
+| ☐ | **Materials** | Course materials · the internet, **including AI under the CBS AI policy** ([AI rules](#fx-ai)). |
+| ☐ | **No mentor help** | You may **not** talk to your **IBP mentors** about the substance of the exam. |
+| ☐ | **Questions to teachers** | A **two-hour window at the start** (14.12, 12:00–14:00) for **clarifying** questions (wording, instructions, format). After that, only purely **procedural/technical** questions. **No substantive** questions (content, argument, theory) at any time. Email **both** mdj.egb@cbs.dk **and** and.egb@cbs.dk **in the same email**; answers are posted on **Canvas**. |
+| ☐ | **Academic conduct** | Know the CBS rules on exam cheating (my.cbs.dk). |
+| ☐ | **Illness / emergency** | Procedures on my.cbs.dk ("illness during exams", "exam emergencies"). |
+| ☐ | **Grades** | Posted on **Digital Exam**; expect them **at the end of January** (external examiners take time). The teachers will announce it. |
+
+**Clarifying vs substantive questions** *(the workshop's own examples)*:
+
+| OK in the 2-hour window (clarifying) | Never answered (substantive) |
+|---|---|
+| "In Question 3, you ask 'why do voters support populist parties.' Are we expected to cover both economic and cultural explanations, or can we choose one?" | "Why did the Resource Curse argument claim that resource wealth is associated with worse political and economic outcomes? I don't remember their reasoning." |
+
+<a id="fx-length"></a>
+### What counts toward the limit
+
+***Core:*** everything that is assessed counts; the front page, references and appendices don't. *(CBS formal requirements, shown in the workshop.)*
+
+| Counts in **pages and characters** | Counts in **pages only** | Counts in **neither** |
+|---|---|---|
+| abstract · introduction, delimitation and research question · method section · footnotes and endnotes · conclusion and perspective (and of course the body) | table of contents | **front page** · **bibliography / list of sources** · **appendices** · declaration of authorship |
+
+- **Tables, diagrams, illustrations** are not counted in characters, **but they take up page space**: a table covering ¾ of a page counts as ¾ of a page. *(For this exam: avoid them anyway.)*
+- A paper is **too long** if it exceeds the pages, breaks the margin/font rules, **or** averages more than 2,275 characters per page.
+- **"Just because a section 'counts' does not mean you need it."** No abstract, no table of contents. *(AD/MDJ)*
+
+**How to check (suggestion).** In Word: *Review → Word Count → "Characters (with spaces)"*. Select only the text from the first heading to the end of the conclusion (not the front page or references). Keep a margin of 100–200 characters below 11,375.
+
+<a id="fx-template"></a>
+## ★ The front page & the submission template
+
+***Core:*** the course gives a **template** (Word + PDF). It shows the **front page fields** and a **section structure**. The body text in it is lorem ipsum, so only the **structure** matters.
+
+![The template's front page: "COPENHAGEN BUSINESS SCHOOL / POLITICAL SCIENCE — FINAL EXAM / ANONYMOUS SUBMISSION", then five fields: Selected question: [Insert the exact wording of your chosen question] · Student number: [Enter your student number] · Course: Political Science (BA-BPOLO1293U) · Exam period: 14–21 December 2026 · Referencing style: APA (7th edition). At the bottom: "SAMPLE ONLY — REPLACE TEXT BEFORE SUBMITTING".](figures/l-exam-front-page.png)
+
+**How to read it.** Fill the brackets and delete the "SAMPLE ONLY" line. Paste the **exact wording** of your question. The template already names the referencing style (APA 7th); change it if you use another system.
+
+**What CBS says a front page must state** *(workshop slide)*: the paper's **title** (and subtitle) · the **type of paper** (e.g. exam paper for a specific course) · the **student number** · the **name of the programme** · the **date of submission** · the **number of characters and number of pages** · *(no student name, since there is no oral defence; no supervisor needed here; group no. not relevant)*.
+
+**Suggestion:** the template doesn't have lines for **programme**, **date of submission** and **number of characters / pages**, but the CBS rule lists them. Adding three short lines is safe, e.g. *Programme: BSc in International Business and Politics · Submitted: [date] · Characters (incl. spaces): [n] · Pages: [n]*.
+
+**The template's section structure** (these are its actual headings):
+
+| # | Heading in the template | What goes there |
+|---|---|---|
+| 1 | **Introduction** | question, thesis, roadmap; plus the **AI-use declaration** if you used AI for ideas or structure |
+| 2 | **Theory and Key Concepts** | your one theory + the concepts (an AI-generated definition, if any, is cited here) |
+| 3 | **Empirical Application: Case One** | theory applied to the first case |
+| 4 | **Empirical Application: Case Two** | theory applied to a contrasting case |
+| 5 | **Competing Perspective and Evaluation** | the rival theory, tested on your cases, and rebutted |
+| 6 | **Conclusion** | restate the answer and the logic |
+| — | **References (APA 7th edition)** | the reference system named in the heading; any AI tool gets its own entry |
+
+The template's placeholder references show the APA patterns: *Author, A. A. (20XX). Title of course reading. Publisher.* · *Author, B. B. (20XX). Title of journal article. Journal Title, volume(issue), xx–xx.* · *{Provider}. (2026). {Application} ({model}) [Large language model]. {URL to chat}*. The template ends with an **"AI citation guide — remove before submission"** box (summarised in [the AI rules](#fx-ai)). **Delete that box before you submit.**
+
+<a id="fx-grading"></a>
+## How you are graded
+
+***Core:*** the **7-point scale**, judged against the **six learning objectives**. **Not on a curve**: in theory everyone could get 12. Each essay is read by an **internal and an external examiner**.
+
+| Grade | Description (CBS) | ECTS |
+|---|---|---|
+| **12** | excellent performance, high command of **all** aspects, no or only a few minor weaknesses | A |
+| **10** | very good performance, high command of **most** aspects, only minor weaknesses | B |
+| **7** | good performance, good command, but some weaknesses | C |
+| **4** | fair performance, some command, but some major weaknesses | D |
+| **02** | meets only the minimum requirements for acceptance | E |
+| **00** | does not meet the minimum requirements | Fx |
+| **−3** | unacceptable in all respects | F |
+
+In plain terms: the grade descriptions talk about **weaknesses**, and Prep I marked each objective as **Fulfilled**, **Minor weakness** or **Major weakness**. A 12 means no major weakness on any of the six objectives.
+
+<a id="fx-objectives"></a>
+## ★ The six learning objectives — and how to hit each one
+
+***Core:*** "You are graded on **all** learning objectives." Each one below has the **official wording**, the **plain-words** version from Prep I, **how to show it** in your essay, and the **pre-submit check** from Prep I's last slide.
+
+| # | Objective (official wording) | In plain words: can you … | How to hit it in the essay | Check before you submit |
+|---|---|---|---|---|
+| **1. Concepts** | Explain, present and discuss core concepts, models and theories used in political science | **define and explain the theories correctly?** | Define your theory **in your own words** in the theory section; define every contested term in the question (1–2 sentences each, cited). Keep similar theories apart (neorealism ≠ neoclassical realism). | Is each theory defined in my own words, and kept apart from similar ones? |
+| **2. Institutions** | Identify, analyze and evaluate key institutional features of modern political systems at national and international levels | **describe how real institutions work (who decides, by which rule)?** | In every case, name **who decides** and **by which rule**: a 2/3 Senate majority, QMV in the Council, a referendum of existing voters, a decree by a president who controls the courts. | Did I say who decides and by which rule? Right institution? |
+| **3. Application** | Apply appropriately selected concepts, models and theories to the analysis of empirical political phenomena | **use a theory to explain a real case, with evidence?** | Write the [mechanism](#fx-mechanism) as a chain (who acted, what they wanted, which rule gave them power, what evidence shows each step). Link explicitly: "This supports X because …". | For each causal claim: who, wants, rule, evidence? Checked dates and sides? |
+| **4. Comparison** | Compare and assess political institutions, processes and outcomes across different countries and regions | **compare cases, not just describe them one by one?** | Ask the **same questions** of each case; write at least one **"both … but only … because …"** sentence; prefer most-similar cases or a before/after. | Did I ask the same questions of each case? A "both … but … because" sentence? |
+| **5. Competing perspectives** | Discuss competing perspectives from political science and use them to support empirical and theoretical analysis | **take a rival theory seriously and test it?** | **Steelman** the rival, test it **on your own cases**, show where yours explains more, admit what it still explains. | Is the rival a real theory, in its strongest form, tested on my cases? |
+| **6. Argument** | Construct coherent, structured and well-reasoned academic arguments using relevant concepts, models and theories | **build a clear thesis, support it, and conclude?** | One-sentence thesis in the intro, roadmap, headings, one point per paragraph, a conclusion that restates the answer and **is no stronger than the evidence**. | Clear thesis, every section finished, conclusion no stronger than my evidence? |
+
+**How the midterm went on these six** *(Prep I, a subset of 64 essays; numbers read off the chart, approximate)*:
+
+![Stacked bar chart, "subset of 64 essays", one bar per objective split into Fulfilled (grey), Minor (pink) and Major (red). Concepts: about 45 fulfilled, 14 minor, 5 major. Institutions: about 21 / 35 / 8. Application: about 17 / 21 / 26. Comparison: about 29 / 34 / 1. Competing: about 29 / 25 / 10. Argument: about 44 / 17 / 3. Text beside it: "Most of you know the theories. Points were lost when using them."](figures/l-exam-midterm-grades.png)
+
+**How to read it.** Each bar is one objective; the longer the **grey** part, the more essays fulfilled it. **Concepts** and **Argument** were mostly fine. **Application** had the most **major** weaknesses (about 26 of 64), **Institutions** and **Comparison** had the most **minor** ones. *"Most of you **know** the theories. Points were lost when **using** them."* *(AD)* → So for the final, spend your effort on **application** (the mechanism), **institutions** (who decides, by which rule) and **comparison**.
+
+---
+
+<a id="fx-what"></a>
+## What the essay is (and isn't)
+
+***Core:*** an **argumentative academic essay answering a why question.**
+
+| It **is** | It is **not** |
+|---|---|
+| an argument: a clear claim **someone could reasonably disagree with**, backed by evidence | a descriptive summary, a list of facts, or a fill-in-the-blank template |
+| an **explanation** (why did X happen?) | **advice** (what should a firm/government do?) or a moral verdict ("democracy is the best") |
+
+**Every question has several correct answers. Pick one.** *(MDJ/AD)*
+
+<a id="fx-theory"></a>
+## Theory vs concept, and how many theories
+
+***Core:*** use **one theory from class** as your main lens. Concepts are its building blocks.
+
+| | **Concept** | **Theory** |
+|---|---|---|
+| **What it is** | a basic idea that helps us **describe, categorize or observe** something | a structured **explanation** of how the world works |
+| **Does it explain why?** | **No** | **Yes**: links causes and effects; makes claims we can **test with evidence** |
+| **Examples** | anarchy, sovereignty, power, polarity, security dilemma, legitimacy, democracy, institutions, *weak state* | realism, liberal institutionalism, constructivism, democratic peace theory, rational choice, historical institutionalism, *resource curse* |
+| **Role in the essay** | the key terms you **define and apply** | the **lens** that links the concepts and answers the "why" |
+
+**Test:** *is this just a descriptive idea (concept), or does it explain outcomes (theory)?* The workshop's example: **weak state** (concept: limited capacity to control territory, provide services, prevent corruption) vs **resource curse** (theory: reliance on resource revenue **undermines** state capacity by encouraging corruption, weakening accountability and fuelling conflict over rents).
+
+**How many theories?** *"Argue from **one** theoretical perspective. You can also acknowledge competing theoretical perspectives, if relevant."*
+- Using two theories **as equals** "results in a scattered essay that never fully develops either argument." Instead: e.g. **rational choice as the main theory** → acknowledge **historical institutionalism** in one paragraph → explain why rational choice better accounts for your evidence.
+- **Use a theory from class.** "We design exam questions so that they fit the theories you learned in this course. Don't reach for something obscure you found online — it won't be rewarded." *(A common AI pitfall.)*
+- **This year's questions will fit a theory from class**, even if some past questions look like they don't.
+
+**Do I need to separate realism from structural realism?** You **can, but you don't have to.** The difference, if you want it ([IR I](#ir-lecture-1)):
+
+| | **Classical realism** | **Structural realism (neorealism)** |
+|---|---|---|
+| **Root of conflict** | **human nature** | the **structure** of the international system (anarchy) |
+| **Why states seek power** | leaders are driven by **fear, ambition, insecurity** | there is **no higher authority** to protect them: self-help |
+| **Where war comes from** | flawed human psychology, desire to dominate | **security competition** in a self-help environment |
+| **Focus / implication** | **wise statesmanship** | **polarity**, distribution of capabilities, structural pressure |
+
+**What they share:** anarchy · rely on yourself for security · uncertainty about intentions → **security dilemma** · states are the main actors · states pursue survival · states are rational · competition and conflict are natural · power matters more than norms or institutions when security is at stake.
+
+---
+
+<a id="fx-structure"></a>
+## ★ The essay structure, as the lecturers present it
+
+***Core:*** three main parts: **introduction** (frame the question, your line of argument, a roadmap) → **body sections with headings** (theory, concepts, examples, counter-arguments) → **conclusion** (sum up, restate the claim, optional implications).
+
+<a id="fx-intro"></a>
+### The introduction
+
+- **State the question** you are answering, **in the wording given.**
+- **Optional: the state of the art.** What does research already say, and where do scholars disagree? *Example:* "Research is mixed. Some studies find FDI promotes development, while others argue it fuels conflict." This shows **why your argument matters.**
+- **Your answer in one sentence:** "This paper argues that …"
+- **A short roadmap:** "First I do X, then Y, finally Z."
+- **If you used AI for ideas or structure, declare it here** ([AI rules](#fx-ai)).
+- **Avoid sweeping claims** ("Since the dawn of time …"). Stay concrete.
+- **Length:** usually **1–2 paragraphs**.
+
+**A thesis template that works** *(from the review classes)*: *"This essay argues, from a [theory] perspective, that [outcome] happens when [condition], because [mechanism], as [case comparison] shows."* See the worked example in the [Business Review](#lecture-business-review).
+
+<a id="fx-theory-section"></a>
+### The theory section
+
+- **Define the theory clearly in your own words.** Outline its **assumptions**.
+- **Show how it helps you make sense of your examples** (say which mechanism you will look for in the cases).
+- Point out **limits** if useful, but keep the focus on how the theory **strengthens your argument**.
+- Theory "provides structure: it helps you **explain**, not just describe. It connects your argument to broader academic debates."
+
+<a id="fx-concepts"></a>
+### Concepts: where and which
+
+**Where to define them** (all three are fine; what matters is that each concept is defined **before** you use it):
+
+| Option | When it makes sense |
+|---|---|
+| **In the introduction** | the whole essay hinges on **one** core concept (e.g. "institutions") |
+| **In the theory section** | the definition is **tied to the theory** (e.g. how "power" is understood in rational choice vs institutionalism) |
+| **A short "Concepts and Definitions" section** | there are **several** concepts to clarify (democracy, authoritarianism, legitimacy) |
+
+**Which to define:**
+- **From the question:** any key term that is **contested or ambiguous** (democracy, authoritarianism, institutions, power, legitimacy).
+- **From your theory:** its central concepts (rational choice → *utility, preferences*; historical institutionalism → *path dependence*).
+- **Rules of thumb:** if a term could mean different things to different readers, define it; if it's jargon from your theory, define it; everyday words in their ordinary sense, don't.
+- **Keep definitions short (1–2 sentences, cited)**, don't bury them in footnotes, and **stick to one definition** for the whole paper.
+
+<a id="fx-cases"></a>
+### Empirical examples: range and depth
+
+- **Back up claims with real-world cases.** Don't just describe the theory: show it working on evidence.
+- **Range matters:** show knowledge of **more than one country or case**. Even **short examples (1–2 lines)** show breadth.
+- **Depth matters too:** a **longer case (1–2 paragraphs)** is fine **if you clearly link it to your theory**. Don't just narrate.
+- **Rule of thumb:** for a long case, **draw the link explicitly** ("This case supports Theory X because …"); for short cases, make sure each still illustrates the argument, not just background knowledge.
+
+**How to apply theory to a case: the workshop's model paragraph** (pretend question: *Why are some states more likely to sign international environmental agreements than others?*):
+
+> Rational Choice Theory assumes leaders act to maximize utility under constraints. The 1997 Kyoto Protocol illustrates this logic. For the United States, joining would have imposed short-term costs on energy-intensive industries, while offering limited immediate political benefits. From a rational choice perspective, U.S. leaders calculated that rejecting Kyoto maximized domestic utility by protecting economic sectors and satisfying influential interest groups. This shows how the theory explains not just *what* happened (non-ratification), but *why* leaders made that choice.
+
+Notice the moves: **theory's assumption** → **case** → **costs and benefits as the theory sees them** → **"from a rational choice perspective …"** → **what the theory explains that description doesn't.** Useful link phrases: *"This case supports Theory X because …"* · *"From the perspective of Theory Y, this outcome can be explained by …"*
+
+<a id="fx-competing"></a>
+### The competing perspective
+
+- **What it can be:** a **counter-theory** (e.g. rational choice vs institutionalism) **or** an **opposing empirical case** (e.g. a democracy that doesn't fit your model).
+- **Where:** **in the body**, never first in the conclusion. Either a **dedicated counter-argument paragraph/section**, or a shorter **"acknowledgement + rebuttal"** inside a larger section.
+- **How much:** **at least one paragraph**; sometimes 2+ if the theories directly conflict, or if one case shows your theory and a second case challenges it.
+- **Key point:** *"Don't just name-drop a counterargument. Show why your perspective has more explanatory power."* This **strengthens** your argument. *(How to do it well: [steelman](#fx-steelman).)*
+
+<a id="fx-conclusion"></a>
+### The conclusion
+
+- **Restate your main answer** to the question.
+- **Summarise the logic** of your argument in **3–4 sentences.**
+- **Optional:** broader **implications** (for business, politics, society) or a need for **further research**. *Workshop examples:* "…when political parties cluster around the center, marginalized interests may be systematically underrepresented… For businesses, this highlights the continuing importance of organized lobbying…" · "Future research might examine whether social media platforms now amplify fringe interests enough to shift the balance predicted by median voter logic."
+- **No new evidence or theory.**
+- **Competing perspectives?** Generally **not** here. A brief note on the **limits** of your approach is fine ("While this paper relied on RCT, institutionalist perspectives might capture cultural dynamics…"), but it **must not be the first time** the reader hears of a counter-argument.
+- **Length:** usually **1 paragraph.**
+
+<a id="fx-budget"></a>
+### How much space for each part
+
+***Core:*** no single blueprint. Rule of thumb: **each paragraph ≈ 180–220 words**; most exams have **8–11 paragraphs**. Keep the intro and conclusion short; never let examples turn into pure description.
+
+*A note on the numbers:* the slide also converts 180–220 words to "≈ 1,800–2,200 characters", but 8 paragraphs of that size would be about 16,000 characters, far over the limit. A 200-word paragraph is really about **1,200–1,300 characters with spaces**. So trust the **word count (180–220)** and the **8–11 paragraphs**: 11,375 characters ≈ **1,800–1,900 words** in total.
+
+| **Structure A (≈ 8 paragraphs)** | **Structure B (≈ 9 paragraphs)** |
+|---|---|
+| **P1 Intro:** question, argument, roadmap | **P1 Intro:** question, argument, optional state of the art, roadmap |
+| **P2 State of the art:** research shows X vs Y | **P2 Concepts:** define key terms from the question |
+| **P3 Theory:** define and explain the framework | **P3 Theory:** present the theory, outline assumptions |
+| **P4 Concepts:** define supporting terms | **P4 Case 1 (short):** quick illustration from one country, linked to theory |
+| **P5 Case 1:** apply theory to an example | **P5–P6 Case 2 (extended):** longer case, 1–2 paragraphs, linked to theory |
+| **P6 Case 2:** apply theory to a contrasting case | **P7 Competing perspective:** a counter-theory or case |
+| **P7 Counterargument + response:** why yours is stronger | **P8 Rebuttal:** why your theory explains more |
+| **P8 Conclusion:** restate, summarise, implications | **P9 Conclusion:** restate, summarise, implications |
+
+"These are illustrations, not templates." *(AD/MDJ)*
+
+**Suggestion: a character budget for Structure B** (about 11,000 characters, leaving a safety margin):
+
+| Part | Paragraphs | ≈ characters |
+|---|---|---|
+| Introduction (+ AI declaration if needed) | 1 | 1,300 |
+| Concepts + Theory | 2 | 2,500 |
+| Case 1 (short) | 1 | 1,200 |
+| Case 2 (extended) + comparison | 2 | 2,600 |
+| Competing perspective + rebuttal | 2 | 2,300 |
+| Conclusion | 1 | 1,100 |
+
+<a id="fx-headings"></a>
+### Subheadings
+
+- **"Please do use subheadings."** They guide the reader and keep your own structure clear. Optional for the introduction; especially useful when you **shift from theory to cases** or **bring in a counter-argument**.
+- **Be descriptive.** "Application to Case 1" is fine; **"Application to Case 1: U.S. Refusal to Sign Kyoto"** is better. Other examples: *Theory and Concepts* · *Competing Perspective: Historical Institutionalism*.
+- Other formatting (numbering, bold) is up to you, within the standard-page rules.
+
+---
+
+<a id="fx-sources"></a>
+## Sources and referencing
+
+***Core:*** the **course material is the "house"** and should be **the bulk of what you cite** (you can cite the textbooks). Use **one** reference system, correctly and consistently, and **name it at the top of the reference list.**
+
+- **Where to find more:** Google Scholar · the CBS library · SCOPUS. A recorded **Loom video** shows how to search efficiently (link on the slide).
+- **Citation questions** go to Google or the **CBS librarians** (library@cbs.dk). The library has an **APA 7 LibGuide** (libguides.cbs.dk/APA7th) and the **APA Style blog** answers many questions. *Examples of good library questions:* how to cite a source cited inside another source ("Author, year, as cited in Author, year"); how to reference two chapters of the same book.
+- **Get a citation manager** (Zotero, free; or Mendeley, with a paid version via CBS), **but check every entry**: managers often pull the wrong author or year, especially if the page hadn't fully loaded.
+- **Writing coach:** **Thomas Basboll**, tb.lib@cbs.dk ("Tell him I sent you").
+- **The IBP exam bank:** the course, requirements and examiners changed, especially between **2022 and 2023** (new coordinators). **Exams from 2022 and before followed stricter structure guidelines**, so don't copy their format blindly.
+
+**In-text citations: where the brackets go**
+
+| | Example |
+|---|---|
+| ✅ Correct | The sky is blue (Nalgene, 2023). |
+| ✅ Also correct, depending on the system | The sky is blue (Nalgene 2023). |
+| ❌ Incorrect | The sky is blue. (Nalgene, 2023). |
+| ❌ Incorrect | The sky is blue(Nalgene, 2023). |
+| ❌ Incorrect | The sky is blue. (Nalgene, 2023) The grass is green. |
+
+In plain terms: the citation sits **inside the sentence, before the full stop**, with a **space** before the bracket.
+
+---
+
+<a id="fx-ai"></a>
+## ★ AI use: the rules and the declaration
+
+***Core:*** AI is **allowed**, under the **CBS GenAI policy**. "We don't make the rules, we are just (required to) enforce them." What you must **declare** depends on **how** you used it. *(Slides quote the CBS policy (sar.cbs.dk, "Guidelines for the use of Generative Artificial Intelligence (GenAI) in exams at CBS") and the CBS Library LibGuide; the template cites the policy as effective 1 Sep 2026.)*
+
+<a id="fx-ai-four"></a>
+### The four kinds of use
+
+| # | Use | Declare? | Where / how | Examples (CBS Library) |
+|---|---|---|---|---|
+| **#1** | **Proofreading**: spelling, grammar, punctuation, formatting | **No** | — | asking a chatbot or Grammarly to fix misspellings and grammar, or to change the tone of voice throughout. *You are still responsible: give it a last read-through.* |
+| **#2** | **As a search engine** (like Google or a library database) | **No** | — | asking AI to explain a concept **that you then don't use actively** in the paper; looking for seminal papers or key authors. *Beware of hallucinated references; corroborate definitions, titles and authors outside AI.* |
+| **#3** | **Idea generation and conceptualization** (e.g. proposing a structure, elaborating on concepts and ideas) | **Yes** | In the **Methodology section**, or, **since this essay has none, in the Introduction** | AI suggests under-investigated areas; AI reviews workflows and suggests automation opportunities; AI suggests future scenarios from your input; AI identifies major theoretical perspectives from many articles. If you brainstorm with AI and **implement the outcome** in your paper, declare it. |
+| **#4** | **Generating text, images or other output** used in the paper | **Yes** | **Specific reference**: an **in-text citation** where it appears **plus** an entry in the **references** | AI creates an image/chart you embed; **AI gives a definition you use**; **AI writes sentences or paragraphs you use**. "Use" means **verbatim or edited** (paraphrased, truncated, tweaked). Inserting AI output **without referencing violates** CBS rules. |
+
+**The general duties** (CBS policy):
+- You must inform yourself of the **general GenAI guidelines and any course-specific instructions**. Don't assume rules from another course apply.
+- You are **responsible** for your work, its quality, and your own learning.
+- **GDPR:** never put personal, confidential or proprietary information into AI tools. As far as possible, use **CBS-provided tools** (they are GDPR compliant).
+- Assessors must be able to **distinguish clearly, at all times, between your own contributions and those of GenAI.**
+- In doubt about how to cite or declare: contact the **CBS Library**.
+
+**Which tools does CBS provide?** *(teach.cbs.dk, as shown)*: **Microsoft Copilot (M365)** is approved for staff **and students** (covered by the CBS licence; log in at copilot.microsoft.com **with your CBS e-mail** to get the protected version). ChatGPT EDU and Claude (Anthropic) are approved but for **staff with licence** only; built-in AI in Canvas, FeedbackFruits, Lucid, Slido, Panopto and the KONCH transcription tool are approved for students. **You may use other tools**, but CBS hasn't approved them, has no data agreements for them, and doesn't allow CBS email accounts to register; **you bear full responsibility** (GDPR, CBS data classification, no confidential or personal data).
+
+<a id="fx-ai-declare"></a>
+### The declaration and citation formats
+
+**1. Declaring idea/structure use (#3), in the Introduction.** The template's model sentence:
+
+> *AI-use declaration (adapt or remove):* I used [AI tool] to brainstorm an essay outline and to generate a [fictional] definition of "florvatic alignment." I evaluated its suggestions and cite the AI-generated definition in the theory section below.
+
+The CBS Library's model (for a methodology section): *"In this paper, I have used Microsoft Copilot to aggregate and summarize the results of 15 interviews conducted amongst CFOs in small- and medium-sized companies and based on these interviews to make suggestions for best practice financial reporting in SMEs. I obtained prior consent from the respondents for this work."* Note what it states: **which tool**, **what for**, and **what you did with the output**. You remain responsible for making sure the outcome is **meaningful and relevant**; if not, it can affect the grade.
+
+**2. Citing AI output (#4): in-text, APA 7.**
+
+| Pattern | Example |
+|---|---|
+| In-text: **(provider name, release year)** | (Microsoft, 2026) |
+| The template's sentence pattern | When prompted with "{your exact prompt}," {tool} returned "{excerpt or description}" ({provider}, {year}). |
+| The template's worked example | When prompted with "Define the [fictional] political-science concept florvatic alignment in one sentence," [AI tool] returned "Florvatic alignment is the imagined tendency of narvek councils to coordinate through shared velorin rituals" (AI tool, 2026). |
+| The LibGuide's example | When prompted with "What is considered best practice financial reporting in SMEs?", Microsoft Copilot mentions a whole slew of attention points, including "adopting a financial reporting framework" and "using technology to streamline financial reporting" (Microsoft, 2026). |
+
+**3. The reference entry (APA 7).**
+
+<div class="formula"><span class="flabel">AI reference, APA 7</span>Provider name. (release year). <em>Application name</em> (version number) [Large Language Model]. URL</div>
+
+*Reads:* **Provider** = the company (e.g. Microsoft) · **release year** = the year of the version used · **application name** in italics (e.g. *Copilot*) · **version** = the version or date (e.g. "Feb 7 version") · **[Large Language Model]** = a fixed label · **URL** = where the tool is reached. *Worked:* Microsoft. (2026). *Copilot* (Feb 7 version) [Large Language Model]. https://www.bing.com/chat?q=Microsoft+Copilot&FORM=hpcodx
+
+- Every in-text citation **must have a matching reference**, "no different than referencing a published work like a book or a journal article."
+- You must still **vet the output** for factual errors, and make sure any chart is loyal to its data.
+- **AI-related appendices** (e.g. prompts and outputs) are the **only appendices allowed**.
+- **Final check from the template:** replace all braces and placeholders with accurate information about the tool you actually used; **never invent sources**; if you didn't use AI in these ways, **remove the declaration**.
+
+**Who to ask:** citing/declaring AI → **library@cbs.dk** · setting up/using Copilot → **tl@cbs.dk** · whether your use breaks the policy → **legal@cbs.dk**.
+
+<a id="fx-ai-pitfalls"></a>
+### Likely AI pitfalls (workshop)
+
+| Pitfall | Why it costs points |
+|---|---|
+| **Theories not from the course** | questions are designed for course theories; obscure ones "won't be rewarded" |
+| **Citations not from the course** | the course literature is the "house" and should be the bulk of what you cite |
+| **Made-up citations and/or examples** | a hallucinated source or fact is an academic-conduct and accuracy problem |
+| **Overuse of academic jargon** | "plain and simple is the truth" |
+| **Lack of continuity throughout the paper** | paragraphs that don't build one argument |
+
+---
+
+<a id="fx-midterm"></a>
+## ★ Midterm feedback: what went well, what lost points
+
+***Core:*** "Overall, a (very) strong performance." Most essays knew the theories; **points were lost when applying them.**
+
+**Good about the midterms** *(workshop)*: most showed a solid grasp of relevant theories · many applied concepts and frameworks to empirical phenomena well · many understood national and international institutions · most included alternative theoretical perspectives · most were well structured with coherent arguments · many chose suitable cases.
+
+**Less good (applies to some essays)** *(workshop)*, with the fix:
+
+| Problem | Objective | Fix |
+|---|---|---|
+| **No explicit, systematic comparison** within or between cases | Comparison | [Compare, don't list](#fx-compare) |
+| Focus on **political developments, policies or historical events** rather than the **institutional characteristics** of political systems | Institutions | Say **who decides and by which rule** |
+| No **systematic application** of theoretical concepts and assumptions to the evidence | Application | Walk each assumption through the case |
+| Alternative perspectives included, but **not applied to the same cases** and **not evaluated** against the main argument | Competing | [Steelman and test on your cases](#fx-steelman) |
+| **No explanation of how theoretical mechanisms produce the outcome** | Application | [Show the mechanism](#fx-mechanism) |
+| Unclear **introductions**, weak **analytical sections**, missing **headings**, undeveloped **conclusions** | Argument | [Structure](#fx-structure) |
+| No explanation of **what the comparison reveals** about the theories' explanatory power | Comparison | End each comparison with "so theory X explains more because …" |
+| **Factual errors** (events, institutional responsibilities, chronology, actors) | Institutions + Application | [Get the facts right](#fx-facts) |
+| **Categorical claims** (e.g. "domestic politics was irrelevant") despite contrary evidence in the essay | Argument | Conclusion no stronger than the evidence |
+
+**Prep I's plan: four problems, four fixes**
+
+| Problem in the midterm | Fix |
+|---|---|
+| "X caused Y" with no steps | **1. [Show the mechanism](#fx-mechanism)** |
+| wrong dates, sides, institutions | **2. [Get the facts right](#fx-facts)** |
+| cases described one by one | **3. [Compare, don't list](#fx-compare)** |
+| weak rival, too-strong conclusion | **4. [Take the other side seriously](#fx-steelman)** |
+
+*Prep I began with: open your own midterm, find your **major** weaknesses (if none, the minor ones), find which objective each belongs to, and make that your focus.*
+
+<a id="fx-mechanism"></a>
+### Fix 1 · Show the mechanism
+
+***Core:*** a **claim** says *what* explains an outcome; a **mechanism** says *how and why*. A theory tells you which mechanism to look for; **your job is to show it actually happened in your case.**
+
+> **Causal mechanism:** the chain of steps through which a cause produces an outcome: **who did what, why, and through which rule or institution.** *(AD)*
+
+**Two traps:**
+
+| Trap | Meaning (plain terms) |
+|---|---|
+| **Correlation** | two things happen together; that alone doesn't show one caused the other (a third factor may cause both) |
+| **Reverse causality** | the supposed outcome is actually the cause |
+
+**Practice: causality, correlation, or reverse causality?** *(answers from the build)*
+
+1. "Countries with McDonald's restaurants rarely go to war with each other. Fast food brings peace." → **Correlation.** A third factor (e.g. wealth, openness) may lead to both McDonald's and peace. Nothing explains how burgers would stop a war.
+2. "US incumbents who spend the most on their campaigns win by the smallest margins. Spending loses votes." → **Reverse causality.** A strong challenger makes the incumbent spend more: **the close race causes the spending.**
+3. "Firms that lobby more get more favorable regulation. Lobbying buys policy." → **Could be all three.** Lobbying may work (**causality**); big firms may both lobby more and get their way anyway (**correlation**); or firms lobby harder because a rule matters to them (**reverse**). *(Directly relevant to [5.2](#lecture-business-2).)*
+
+**Claim vs mechanism: the worked example**
+
+- **Weaker (claim):** "Domestic political constraints explain why the US never joined the League of Nations."
+- **Stronger (mechanism):** "Because **ratification required a two-thirds majority in the Senate**, Wilson needed the support of **Republican senators who demanded reservations** to the treaty. **Wilson's unwillingness to accommodate their demands** prevented him from securing the necessary majority, leaving the US outside the League of Nations."
+
+| International bargaining | → Institutional constraint | → Conflict | → Outcome |
+|---|---|---|---|
+| Wilson negotiates the Treaty of Versailles | ratification requires a **2/3 Senate majority** | **Lodge** demands reservations; Wilson opposes compromise | no version of the treaty secures the required majority |
+
+**Theoretical connection:** an agreement reached at **Level I** need not fall within the domestic **win-set** at **Level II** ([Putnam's two-level game](#ir-lecture-5)).
+
+**Test your mechanism: four questions**
+1. **Who** acted?
+2. What did they **want**, and **why**?
+3. Which **rule or institution** gave them the power to affect the outcome?
+4. What **evidence** shows each step: a date, a vote, a statement, a number?
+
+**Is your evidence good enough? Three checks before you write "X caused Y"**
+1. **Timing:** did the cause come **before** the outcome? If not, suspect reverse causality.
+2. **Alternative:** would a **rival theory predict the same evidence**? If yes, that evidence doesn't help you choose between theories.
+3. **Comparison:** what happened in a **similar case without the cause**?
+
+*Reliable evidence:* a textbook, an official record, a quality newspaper. **Not** reliable unless checked: a blog, a social-media post, **an AI summary**.
+
+**Don't stretch the theory: scope conditions.** Every theory is designed for certain situations; outside them it may not apply. *Putnam's two-level game* needs **(1)** a negotiation between governments (**Level I**) **and (2)** a ratification at home (**Level II**: a vote, a referendum, or the support of key groups).
+
+| Case | Does Putnam fit? *(answers from the build)* |
+|---|---|
+| The US, Mexico and Canada sign **USMCA (2018)**; House Democrats demand stronger labour rules, the deal is reopened, Congress passes it in 2019–20 | **Fits.** The Level II ratifiers (House Democrats) changed the Level I deal: a textbook **win-set**. |
+| The US president announces **sweeping tariffs on most countries, April 2025** | **Stretched.** The president decided alone. Better: **neoclassical realism** or **domestic preference formation**. But the **trade deals negotiated afterwards** could be two-level games. |
+
+<a id="fx-facts"></a>
+### Fix 2 · Get the facts right
+
+***Core:*** "A wrong fact cannot support your argument." Errors can cost points under **both Institutions and Application.**
+
+**Spot the error** *(all eight statements are false; corrections from the build)*:
+
+| # | False claim | Correction |
+|---|---|---|
+| 1 | The Commission holds the rotating presidency | The **Council of the EU's** presidency rotates among member states (Denmark: July–Dec 2025). ([EU II](#eu-lecture-2)) |
+| 2 | In 2017 the Court of Justice fined Google €2.4 billion for Google Shopping | The **Commission** fined Google; the **Court upheld** the decision in 2024. ([EU IV](#eu-lecture-4)) |
+| 3 | Each commissioner represents the interests of their own country | One per country, but they **swear not to take instructions** from any government. |
+| 4 | The European Parliament is an intergovernmental institution | MEPs are **directly elected** and sit in **party groups**, not national blocs: **supranational.** |
+| 5 | The UK's first-past-the-post is a form of proportional representation | It is a **plurality** system: the candidate with the most votes in a district wins, even without a majority. ([Lecture 5](#lecture-5)) |
+| 6 | In the Vietnam War, the US backed the North | The US backed **South** Vietnam; the North won when Saigon fell in **1975**. |
+| 7 | Neoclassical realism and neorealism are the same theory | **Neorealism:** only the international system matters. **Neoclassical realism:** system pressure is **filtered through domestic factors.** ([Foreign Policymaking](#ir-lecture-5)) |
+| 8 | Pooling means handing power to the Commission; delegation means voting together by QMV | **Reversed.** **Pooling:** states decide together by majority. **Delegation:** states hand authority to a supranational body. |
+
+**How to avoid factual errors**
+- **Check every date, side and decision-maker** in your main case against the textbook or a reliable source (not social media or AI).
+- **Fewer cases, checked well**, beat many cases.
+- **Not sure of a number? Don't give a precise one.**
+- "The final exam is take-home: **you have time to check. Use it.**" *(AD)*
+
+<a id="fx-compare"></a>
+### Fix 3 · Compare, don't list
+
+***Core:*** **systematic comparison** = asking **the same questions of each case**, then explaining **why the answers are similar or different.**
+
+| Listing ❌ | Comparing ✅ |
+|---|---|
+| "In Russia, … In the US, …" | "**In both** cases …, **but only** in the US …, **because** …" |
+
+**Compare to find the cause: most similar cases** (alike in many ways but different in the outcome). Question: *Why do similar states make different foreign-policy choices?*
+
+| | **Denmark** | **Sweden** |
+|---|---|---|
+| Region, wealth, democracy | Nordic, rich, democratic | Nordic, rich, democratic |
+| World War II | **occupied 1940–45** | **stayed neutral** |
+| Outcome in 1949 | **joins NATO** | **stays neutral** |
+
+**How to read it.** Everything in the first row is the **same**, so it can't explain the different outcome. The **wartime experience differs**, so it is a **candidate cause**. Neoclassical realism points to **leaders' beliefs**; the comparison shows where those beliefs may have come from.
+
+**Check everything that changed.** *Claim:* "Only domestic political conditions changed between the Biden and Trump administrations, so domestic politics explains the shift in US trade policy." Can we assume everything else stayed constant?
+
+| Category | What to check |
+|---|---|
+| **Unchanged** | Republican control of the House; formal US alliances; existing trade institutions |
+| **Domestic changes** | presidential preferences; party control of the Senate; composition of the governing coalition |
+| **International changes** | global economic conditions; geopolitical tensions; other countries' trade policies |
+| **Long-term trends** | China's economic rise; US deindustrialization; changing patterns of economic dependence |
+
+→ You must explain **why your factor gives a more convincing account than the competing explanations**, not just that it changed.
+
+<a id="fx-steelman"></a>
+### Fix 4 · Take the other side seriously: steelman, then respond
+
+***Core:*** a **straw man** is a weak version of the rival theory, easy to knock down. A **steelman** is the **strongest** version, with its **best evidence**. Rebut the steelman.
+
+**A strong counter-argument section in four steps:**
+1. **State the rival theory correctly**, in its strongest form.
+2. Give **the best evidence for it from your own cases.**
+3. Show **where your theory explains more, and why.**
+4. **Admit what the rival still explains.**
+
+**Turn a straw man into a steelman** *(answers from the build)*
+
+| Straw man ❌ | Steelman ✅ | Evidence |
+|---|---|---|
+| "Realists say states only care about power. But states cooperate in the UN, so realism is wrong." | Realists **expect cooperation when it serves national interests**, and expect **institutions to reflect great-power interests.** | The **five permanent members** of the Security Council, including the US, **can each veto any decision.** |
+| "Constructivists say ideas matter. But ideas cannot stop tanks, so constructivism cannot explain Russia's invasion of Ukraine." | Ideas shape **who counts as a threat** and **what counts as "ours".** | **Putin's 2021 essay** claiming Russians and Ukrainians are "**one people**"; **Ukraine's shift towards a Western identity after 2014.** |
+
+<a id="fx-checklist"></a>
+### ★ Before you submit: the checklist
+
+| Objective | Ask yourself |
+|---|---|
+| **1. Concepts** | Is each theory defined **in my own words**, and kept apart from similar ones? |
+| **2. Institutions** | Did I say **who decides and by which rule**? Right institution? |
+| **3. Application** | For each causal claim: **who, wants, rule, evidence**? Checked dates and sides? |
+| **4. Comparison** | Did I ask **the same questions** of each case? A **"both … but … because"** sentence? |
+| **5. Competing** | Is the rival a **real theory**, in its **strongest form**, **tested on my cases**? |
+| **6. Argument** | **Clear thesis**, every section finished, conclusion **no stronger than my evidence**? |
+
+**Plus the formal checks:** ≤ 11,375 characters · ≤ 5 pages · margins and 11 pt · pages numbered · front page with student number, no name · references with the system named at the top · every in-text citation in the list (and vice versa) · AI declared/cited if used · template's AI guide box deleted · saved as **PDF** · uploaded to Digital Exam before **21.12, 12:00**.
+
+---
+
+<a id="fx-problems"></a>
+## Common writing problems (the "coffee" examples)
+
+***Core:*** the workshop illustrates 13 common problems with a pretend question: *"How has the invention of coffee shaped morning routines around the world?"*
+
+| # | Problem | The coffee example | Fix |
+|---|---|---|---|
+| 1 | **Laundry list**: every possible reason, none in depth | listing energy, social bonding, rituals, productivity … without depth | **Pick the strongest** point and develop it |
+| 2 | **Paragraphs with more than one main point** | coffee's origins and its global trade jumbled together | **One point per paragraph** |
+| 3 | **Points that don't tie back** to the main argument | drifting into tea or energy drinks | Every paragraph serves the thesis |
+| 4 | **Answering a different question** you'd prefer | writing about coffee's health effects instead of routines | Answer **the question asked** |
+| 5 | **Sweeping claims / intros** | "Since the dawn of humanity, people have relied on coffee …" | Start concrete |
+| 5b | **Normative language** ("should", "X is the best") | "Everyone should drink coffee …" | Explain, don't preach |
+| 6 | **Grandiose language** | "The majestic elixir of coffee has permeated the very fabric of our existential essence …" | "Plain and simple is the truth" |
+| 7 | **All evidence from one country** (for a general question) | only American coffee culture | Add other countries (Italy, Turkey, Ethiopia) |
+| 8 | **Terminology soup**: new word = new concept to the reader | productivity called "efficiency", "work output", "performance" … | **One term per concept**, used consistently |
+| 9 | **Rhetorical questions** (overused) | "Can anyone truly function without it?" | Use evidence and analysis instead |
+| 10 | **Undefined key concepts** | "work-life balance" never defined | Define contested terms |
+| 11 | **No proofreading** | — | Read it through (AI proofreading needs no declaration) |
+| 12 | **Paragraphs too long or too short** | — | ~180–220 words each |
+| 13 | **Citing incorrectly** | see [in-text citations](#fx-sources) | citation inside the sentence, before the full stop |
+
+*(The slide numbers "5" twice; the list has 13 items as printed. For the Part V version of these problems, see the [Business Review](#lecture-business-review).)*
+
+<a id="fx-start"></a>
+## How to start, and a week plan
+
+***Core:*** **brainstorm → pick the strongest → outline → write → reverse-engineer.**
+
+1. **Brainstorm possible answers.** Jot down every explanation from the course you can think of. Don't censor yet.
+2. **Pick the strongest argument**: the explanation/theory you can **support most clearly with evidence.** One clear argument; there are several correct answers.
+3. **Make an outline**: which case(s) and which counter-perspective you'll use.
+4. **Write, then reverse-engineer:** once drafted, can you pull a clear outline back out of the text? If not, tighten until **each paragraph has one purpose.**
+
+**Suggestion: a week plan** (not from the slides; adjust to your days)
+
+| Day | Task |
+|---|---|
+| **Mon 14.12** (from 12:00) | Read all three questions. For each, list candidate theories and cases ([past-question map](#fx-past) below). Send any **clarifying** question before **14:00**. Pick one. |
+| **Tue 15.12** | Thesis sentence + mechanism chain + outline (paragraph-by-paragraph). Pick a main case and a contrast case. |
+| **Wed 16.12** | Check every fact in the cases (dates, sides, institutions) against course readings. Collect citations. |
+| **Thu 17.12** | Write the full draft. |
+| **Fri 18.12** | Counter-argument: steelman, test on your cases, rebut. Reverse-engineer the outline. |
+| **Sat–Sun 19–20.12** | Cut to ≤ 11,375 characters; run the [six-objective checklist](#fx-checklist); references; front page; AI declaration if needed. |
+| **Mon 21.12** (before 12:00) | Final read, export to PDF, **upload early**. |
+
+---
+
+<a id="fx-past"></a>
+## ★ Past final exam questions, mapped to the course
+
+***Core:*** the workshop showed **14 past final-exam questions.** Two reminders from the slide: **(1) the course has changed, so not all of them fit this year's course** (this year's questions *will* fit a class theory); **(2) "we are not trying to trick you."** The map below is a **suggestion** of which course theories and lectures could answer each. Each needs **one main theory** + a **rival**.
+
+| # | Past question | Candidate main theories (pick **one**) | Possible rival | Course material & cases |
+|---|---|---|---|---|
+| 1 | **How far is political power dispersed in modern democratic societies?** | **pluralism vs elite theory** and the three faces of power ([Lecture 1](#lecture-1), [faces of power](#c1-power)); **interest-group theory** ([5.1](#lecture-business-1), [5.2](#lecture-business-2)) | median voter theory ([5.4](#lecture-business-4)) | majoritarian vs consensus democracy, veto players ([Lecture 4](#lecture-4)); pluralism vs neocorporatism ([Lecture 5](#c6-civilsociety)); Volcker Rule, US sugar ([Business Review](#lecture-business-review)) |
+| 2 | **Have market societies always triggered demands for social protection?** | **why elites extend the vote / median voter** (new voters → redistribution, [5.4](#lecture-business-4)); **historical institutionalism** ([Lecture 6](#lecture-6)) | **collective action** ([4.3](#lecture-tools-3)): the losers of markets often can't organize; interest-group theory | Polanyi-style transformational change ([Foreign Policymaking](#ir-lecture-5)); Ansell's solidarity trap ([Lecture 1](#lecture-1)); posted workers & Laval ([EU III](#eu-lecture-3)); Danish neocorporatism ([Lecture 5](#lecture-5)) |
+| 3 | **To what extent does security play a role in governing the relations between states?** | **realism** (anarchy, self-help, security dilemma: [IR I](#ir-lecture-1)) | **liberal institutionalism** ([IR II](#ir-lecture-2)) or **constructivism / securitisation** ([IR III](#ir-lecture-3), [IR IV](#ir-lecture-4)) | Fearon's bargaining & commitment ([4.4](#lecture-tools-4)); Ukraine 1994 → 2014; Denmark vs Sweden and NATO ([Prep I](#fx-compare)) |
+| 4 | **Are interest groups more important than political parties in democratic societies?** | **interest-group theory** (Olson, Stigler, lobbying: [5.1](#lecture-business-1), [5.2](#lecture-business-2)) | **median voter theory / party competition** ([5.4](#lecture-business-4)) | parties' functions; pluralism vs neocorporatism ([Lecture 5](#lecture-5)); Volcker Round 1 (parties/voters win) vs Round 2 (industry wins) |
+| 5 | **Why are some countries more politically stable than others?** | **regime survival** (elite loyalty, tipping point: [5.5](#lecture-business-5)); **institutionalism** ([Lecture 6](#lecture-6)) | Linz's perils of presidentialism ([Lecture 4](#c5-linz)); state strength & the resource curse ([Lecture 2](#c2-strength)) | regime types ([Lecture 3](#c3-taxonomy)); extending the vote to avoid revolution, Acemoglu & Robinson ([5.4](#lecture-business-4)); consociationalism ([Lecture 2](#c4-grouprights)) |
+| 6 | **Is global governance necessarily weak governance?** | **liberal institutionalism** (regimes, reciprocity, shadow of the future: [IR II](#ir-lecture-2)) | **realism** (anarchy, hegemonic stability: [IR I](#ir-lecture-1)) | collective action & the climate case ([4.3](#lecture-tools-3)); the EU as strong supranational governance, e.g. competition fines ([EU II](#eu-lecture-2), [EU IV](#eu-lecture-4)); Montreal Protocol ([Tools Review](#lecture-tools-review)) |
+| 7 | **Is foreign direct investment (FDI) good for development?** | **regime survival + obsolescing bargain** ([5.5](#lecture-business-5)); **principal–agent / corruption** ([5.3](#lecture-business-3)) | critical theory / world-systems ([IR III](#ir-lecture-3)); resource curse ([Lecture 2](#c2-strength)) | Venezuela's oil, Carlsberg in Russia ([Business Review](#lecture-business-review)); Petrobras ([5.3](#lecture-business-3)) |
+| 8 | **Under what conditions is regulation helpful to firms?** | **interest-group theory of regulation** (Stigler, capture: [5.1](#lecture-business-1)) | **public-interest view** (market failures, [5.1](#lecture-business-1)) | Wilson–Lowi matrix; setting the status quo (voluntary codes, [4.4](#lecture-tools-4)); single-market harmonisation ([EU III](#eu-lecture-3)); DMA and competition rules ([EU IV](#eu-lecture-4)); Volcker Rule ([5.2](#lecture-business-2)) |
+| 9 | **Why does the European Union (EU) subsidize agriculture?** | **interest-group theory / Olson** (client politics: [5.1](#lecture-business-1), [4.3](#lecture-tools-3)); **liberal intergovernmentalism** (national preferences, e.g. French farmers: [EU I](#eu-lecture-1)) | **historical institutionalism** (path dependence of the CAP, [Lecture 6](#lecture-6)) | CAP since the 1960s ([EU I](#eu-lecture-1)); the budget ([EU II](#eu-lecture-2)); US sugar as a parallel case |
+| 10 | **Under what conditions do countries go to war with each other?** | **bargaining theory** (Fearon: information, commitment, indivisibility: [4.4](#lecture-tools-4)); **realism** ([IR I](#ir-lecture-1)) | **democratic peace** ([IR II](#ir-lecture-2)); **constructivism** ([IR III](#ir-lecture-3), [4.5](#lecture-tools-5)) | levels of analysis / causes of war ([IR IV](#ir-lecture-4)); Ukraine 1994/2014/2022; Northern Ireland ([Tools Review](#lecture-tools-review)) |
+| 11 | **Is IMF conditionality good for development? Why or why not?** | **liberal institutionalism** ([IR II](#ir-lecture-2)); conditionality as **tying hands** / commitment device ([4.4](#lecture-tools-4)) | **critical theory / Marxism / world-systems** ([IR III](#ir-lecture-3)) | principal–agent monitoring ([5.3](#lecture-business-3)); normative frameworks to define "good" ([4.1](#lecture-tools-1)); state capacity ([Lecture 2](#lecture-2)) |
+| 12 | **Why is non-market strategy important for firms?** | **interest-group theory** (four I's, issue life cycle: [5.1](#lecture-business-1), [5.2](#lecture-business-2)) | **regime survival** (in autocracies strategy can't protect you: [5.5](#lecture-business-5)) | Volcker Rule; status-quo setting; Google cases ([EU IV](#eu-lecture-4)); Carlsberg; corruption risks ([5.3](#lecture-business-3)) |
+| 13 | **Why do states give foreign aid?** | **realism** (aid as a tool of national interest, [IR I](#ir-lecture-1)) | **liberal internationalism** ([IR II](#ir-lecture-2)); **constructivism** (norms, donor identity: [IR III](#ir-lecture-3)) | regime survival (aid can prop up rulers, [5.5](#lecture-business-5)); collective action/public goods ([4.3](#lecture-tools-3)); critical/postcolonial views ([IR III](#ir-lecture-3)) |
+| 14 | **Have decades of European integration led to the creation of a European identity? Why or why not?** | **constructivism** (identity is constructed: [EU V](#eu-lecture-5), [4.5](#lecture-tools-5), [IR III](#ir-lecture-3)); **neofunctionalism** (loyalty shift, [EU I](#eu-lecture-1)) | **liberal intergovernmentalism** / the four mechanisms of support ([EU V](#eu-lecture-5)) | multi-level identities; permissive consensus → constraining dissensus; Euroscepticism ([EU V](#eu-lecture-5)); imagined communities, banal nationalism ([4.5](#lecture-tools-5)) |
+
+**How to use the map (suggestion).** For whatever question you get: (1) find its **closest row**; (2) choose the theory **with the best evidence you can check**; (3) write its **mechanism chain**; (4) pick a **most-similar comparison** or a **before/after** in one country; (5) take the rival from the same row and **steelman** it.
+
+---
+
+<a id="fx-debate"></a>
+## ★ Prep II: the class debate
+
+***Core:*** two motions, one for democracies and one for autocracies. The point was to practise exactly what the essay needs: **a named theory, an argument, evidence, a rebuttal and a closing.**
+
+<a id="fx-debate-rules"></a>
+### Format and rules
+
+- **Groups of 4–6** by where you sit; **every group prepares both sides**; then each group is assigned a slot (debate 1 or 2) and a side (for or against).
+- **Every argument needs a course concept and a piece of evidence (a case, a date, a number).** Open book; check facts as you go. Attack arguments, never people.
+- **Winner = the side that changed minds:** a Slido vote **before preparation** and **after the closings** ("Do you agree with the motion?"). Share of "Agree" up → **For** wins; down → **Against** wins.
+- **Preparation (12 min), for each side:** (1) **name your theory** (one or more); (2) find your **two best arguments**; (3) back each with **evidence**; (4) find the **weak spots** in the other side (for the rebuttal); (5) prepare a **closing**.
+
+| Slot (20 min per debate) | Job |
+|---|---|
+| 1. Opening, **For** (2 min) | best arguments + evidence |
+| 2. Opening, **Against** (2 min) | best arguments + evidence |
+| 3. Rebuttal, **Against** (2 min) | rebut For's arguments |
+| 4. Rebuttal, **For** (2 min) | rebut Against's arguments |
+| Comments (4 min) | audience adds arguments/rebuttals |
+| Pause (2 min) | both sides prepare closings |
+| 5. Closing, **Against** (2 min) | why our argument wins (**no new arguments**) |
+| 6. Closing, **For** (2 min) | why our argument wins |
+
+**Exit ticket** (on Slido, for one motion): (1) the **strongest argument** you heard and which side made it; (2) **the theory behind it**; (3) **one sentence rebutting it.** *That is a counter-argument paragraph in miniature.*
+
+*Source note:* the Prep II slides give the **motions, format and preparation steps**, not the arguments themselves (those came from the students). The arguments below are **built from the course lectures** in the format the slides ask for (theory → argument → evidence → weak spot). Check any number before using it in the exam.
+
+<a id="fx-debate-lobbying"></a>
+### Motion 1 · "Lobbying does more good than harm to democracy"
+
+| | **For (more good)** | **Against (more harm)** |
+|---|---|---|
+| **Theory** | **pluralism** ([Lecture 1](#lecture-1)): many groups compete, power is dispersed; **information view of lobbying** ([5.2](#lecture-business-2)) | **interest-group theory / Olson & Stigler** ([5.1](#lecture-business-1), [5.2](#lecture-business-2)); **elite theory** and the second face of power ([Lecture 1](#c1-power)); **egalitarian** framework ([4.1](#lecture-tools-1)) |
+| **Argument 1** | **Lobbying gives policymakers information they lack.** Lobbyists act as a **legislative subsidy**; **hard information** (checkable data) improves rules. | **Concentrated interests beat diffuse ones.** Small groups with big stakes organize; the many free ride, so policy tilts to the few. |
+| **Evidence 1** | A drug company's **independently checked trial data** persuades the medicines agency; "trust us" doesn't ([Business Review](#br-52-practice)). | **US sugar:** ~4,000 farms gain ~$250,000 each a year; 340 million Americans lose ~$9 each; US price about twice the world price ([5.1](#lecture-business-1)). |
+| **Argument 2** | **The many can win too**, with attention, champions and coalitions; money **follows positions** rather than buying them. | **The quiet arenas are captured.** Even when the public wins the vote, industry shapes the fine print in agencies; the revolving door sells access. |
+| **Evidence 2** | **Volcker Rule Round 1 (2010):** the ban passed over 221 recorded bank meetings. **Tullock's puzzle:** US federal lobbying ~$5.1bn (2025) vs a ~$6,800bn federal budget: little money for what's at stake ([5.2](#lecture-business-2)). | **Volcker Round 2:** ~400 of 450 meetings before the draft rule were with the financial industry; 900+ page rule with exemptions, loosened again 2019–20 ([5.2](#lecture-business-2)). |
+| **Weak spot in the other side** | "Lobbying buys policy" confuses **correlation** with causation: firms may lobby hardest where a rule matters to them anyway (**reverse causality**, [Prep I](#fx-mechanism)). | Information is only as good as its source: lobbyists **choose** what to reveal and meet mainly **allies**; diffuse groups can't afford to supply information at all. |
+| **Closing line** | "Lobbying is how organized citizens and firms tell government what a rule will do. Where arenas are open and information is hard, it improves democratic decisions." | "Democracy promises equal voice. Lobbying gives the organized few a second, quieter vote, and Round 2 of Volcker shows where it is cast." |
+
+*Exam use:* question 1 or 4 of the [past-question map](#fx-past), or any question on business influence. A neocorporatist comparison (Danish "inside track" vs US "outside" lobbying, [Lecture 5](#lecture-5)) gives you a **most-similar-style contrast**.
+
+<a id="fx-debate-trade"></a>
+### Motion 2 · "Trading with autocracies makes Europe safer"
+
+| | **For (safer)** | **Against (less safe)** |
+|---|---|---|
+| **Theory** | **liberalism**: economic interdependence and institutions ([IR II](#ir-lecture-2)); **bargaining theory** ([4.4](#lecture-tools-4)): higher costs of conflict widen the bargaining range | **realism**: relative gains, dependence as vulnerability ([IR I](#ir-lecture-1)); **regime survival** ([5.5](#lecture-business-5)); **commitment problems** ([4.4](#lecture-tools-4)) |
+| **Argument 1** | **Trade raises the cost of conflict for both sides**, so more peaceful deals beat fighting (a wider [bargaining range](#lecture-tools-4)). | **Dependence is a weapon.** The partner that is less dependent can coerce the other by cutting supply. |
+| **Evidence 1** | Fearon's logic: the bigger the costs of war, the bigger the set of deals both prefer to war ([4.4](#lecture-tools-4)). European integration began by tying coal and steel together after WWII ([EU I](#eu-lecture-1)). | Russia invaded Ukraine in **2022** despite deep trade ties; Germany had relied on Russia for a large share of its gas (roughly half of its gas imports before the war). *(Check the exact figure.)* |
+| **Argument 2** | **Trade gives Europe leverage.** Ties that exist can be cut: sanctions only bite if there is trade to sanction. | **Trade money keeps rulers in power and puts European firms at risk.** Revenue pays for elite loyalty; sunk assets become hostages. |
+| **Evidence 2** | EU sanctions on Russia after 2014 and 2022 rely on existing trade links ([5.5](#lecture-business-5)). | **Carlsberg:** Baltika put under "temporary management" in July 2023 as a reply to Western sanctions, sold in Dec 2024 for a fraction of its value ([5.5](#lecture-business-5)); the **obsolescing bargain**. |
+| **Weak spot in the other side** | The realist case assumes trade is the **cause** of conflict; Russia's goals in Ukraine are better explained by **ideas and regime survival** than by trade. | The liberal "Kantian triangle" (democracy + interdependence + institutions) works **between democracies**; an autocrat faces **few constraints** ([5.5](#lecture-business-5)), so interdependence can't tie his hands. Identity-driven goals ("one people", [Prep I](#fx-steelman)) aren't bought off by trade ([4.5](#lecture-tools-5)). |
+| **Closing line** | "Trade doesn't guarantee peace, but it makes war costlier and gives Europe tools short of war." | "Trade with autocracies made Europe dependent and its firms hostages, and it did not stop the 2022 war." |
+
+*Exam use:* question 3, 7 or 10 of the [past-question map](#fx-past). The **regime-survival** side links directly to the [Venezuela and Carlsberg plan](#lecture-business-review).
+
+---
+
+<a id="fx-terms"></a>
+## Key terms
+
+| Term | Meaning |
+|---|---|
+| Standard page | ≤ 2,275 characters incl. spaces; margins ≥ 3 cm top/bottom, ≥ 2 cm sides; font ≥ 11 pt |
+| Character limit | 5 standard pages = 11,375 characters incl. spaces |
+| Digital Exam | eksamen.cbs.dk: where you find the questions and submit |
+| Learning objectives | the six skills you are graded on: concepts · institutions · application · comparison · competing perspectives · argument |
+| Argumentative essay | a clear, disputable claim answering a "why" question, backed by evidence |
+| Theory | a structured explanation linking causes and effects; testable |
+| Concept | a building block that describes or categorizes; does not explain |
+| State of the art | what existing research says and where scholars disagree |
+| Causal mechanism | who did what, why, and through which rule or institution |
+| Correlation | two things happen together; not proof of cause |
+| Reverse causality | the supposed outcome is actually the cause |
+| Scope conditions | the situations a theory is designed to explain |
+| Systematic comparison | asking the same questions of each case and explaining the differences |
+| Most similar cases | cases alike in many ways but different in the outcome |
+| Straw man | a weak version of the rival theory |
+| Steelman | the strongest version of the rival theory, with its best evidence |
+| Laundry list | many reasons listed, none developed |
+| Terminology soup | several words for one concept (the reader thinks they are different) |
+| AI-use declaration | a statement in the introduction on how AI was used for ideas or structure |
+| AI citation (APA 7) | (Provider, year) in-text + "Provider. (year). *App* (version) [Large Language Model]. URL" |
+
+---
+
+<a id="fx-exam"></a>
+## Exam-week pointers
+
+- **Know the [rules checklist](#fx-rules)** and [what counts toward the limit](#fx-length); fill the [front page](#fx-template) correctly (student number, no name).
+- **Aim every paragraph at one of the [six learning objectives](#fx-objectives)**, and run the [checklist](#fx-checklist) before you submit.
+- **Follow the [structure](#fx-structure)**: intro with thesis and roadmap → theory → concepts → cases → competing perspective → conclusion, with descriptive headings and a [paragraph budget](#fx-budget).
+- **Show the [mechanism](#fx-mechanism)** (who, wants, rule, evidence) and avoid correlation and reverse causality.
+- **[Check your facts](#fx-facts)**: dates, sides, institutions.
+- **[Compare, don't list](#fx-compare)**: "both … but only … because …".
+- **[Steelman the rival](#fx-steelman)** and test it on your cases.
+- **Follow the [AI rules](#fx-ai)**: declare idea/structure use in the introduction; cite any AI text or definition in-text and in the references.
+- **Use the [past-question map](#fx-past)** to find a theory, a rival and cases fast.
+- **Reuse the [debate arguments](#fx-debate)** as ready-made argument/evidence/rebuttal sets.
+
+---
+
+<a id="ff-final-exam"></a>
+## ★ Fun facts & memorable details (Final Exam)
+
+> The sticky bits from the workshop and the two prep classes.
+
+- **Not graded on a curve.** "In theory, everyone could get a 12." *(Workshop)*
+- **"Most of you know the theories. Points were lost when using them."** Application had the most major weaknesses: about 26 of 64 essays. *(Prep I)*
+- **McDonald's doesn't bring peace.** Countries with McDonald's rarely fight each other, but that's a correlation; nothing explains how burgers would stop a war. *(Prep I)*
+- **Spending loses votes?** No: a strong challenger forces the incumbent to spend more. The close race causes the spending. *(Prep I)*
+- **Wilson lost the League in the Senate.** A 2/3 ratification rule and Lodge's reservations: the textbook mechanism paragraph. *(Prep I)*
+- **Denmark and Sweden: same region, wealth and democracy, different 1949 choices.** One was occupied in WWII, the other stayed neutral. *(Prep I)*
+- **"Plain and simple is the truth."** Versus "the majestic elixir of coffee has permeated the very fabric of our existential essence." *(Workshop)*
+- **The sky is blue (Nalgene, 2023).** The full stop goes after the bracket. *(Workshop)*
+- **Proofreading with AI needs no declaration;** an AI-written definition does. *(CBS AI policy)*
+- **The winner of a debate is whoever changed minds**, measured by the shift in "Agree" votes. *(Prep II)*
 
 ---
