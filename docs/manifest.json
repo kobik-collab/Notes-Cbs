@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:45:28.882Z",
+  "generatedAt": "2026-12-14T17:51:39.484Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -292,7 +292,7 @@
       "full": {
         "title": "Political Science — Full notes",
         "pdf": "pdfs/political-science/Political-Science-Notes.pdf",
-        "sizeKB": 32251
+        "sizeKB": 32282
       },
       "parts": [
         {
@@ -559,7 +559,7 @@
           "slug": "final-exam-instructions-midterm-feedback-exam-prep-mdj-ad",
           "title": "Final Exam: Instructions, Midterm Feedback & Exam Prep (MDJ & AD)",
           "pdf": "pdfs/political-science/final-exam-instructions-midterm-feedback-exam-prep-mdj-ad.pdf",
-          "sizeKB": 1213,
+          "sizeKB": 1238,
           "section": "part-5"
         }
       ],

@@ -11167,6 +11167,15 @@ In plain terms: the grade descriptions talk about **weaknesses**, and Prep I mar
 | **5. Competing perspectives** | Discuss competing perspectives from political science and use them to support empirical and theoretical analysis | **take a rival theory seriously and test it?** | **Steelman** the rival, test it **on your own cases**, show where yours explains more, admit what it still explains. | Is the rival a real theory, in its strongest form, tested on my cases? |
 | **6. Argument** | Construct coherent, structured and well-reasoned academic arguments using relevant concepts, models and theories | **build a clear thesis, support it, and conclude?** | One-sentence thesis in the intro, roadmap, headings, one point per paragraph, a conclusion that restates the answer and **is no stronger than the evidence**. | Clear thesis, every section finished, conclusion no stronger than my evidence? |
 
+**Where to look in the notes for each objective**
+
+- **1. Concepts:** the theory lectures: [Institutionalisms](#lecture-6) · [Realism](#ir-lecture-1) · [Liberalism](#ir-lecture-2) · [Constructivism](#ir-lecture-3) · [Rational choice](#lecture-tools-2) · [Collective action](#lecture-tools-3) · [Bargaining & commitment](#lecture-tools-4) · [Ideas & identity](#lecture-tools-5).
+- **2. Institutions:** national: [the State](#lecture-2) · [Regimes](#lecture-3) · [Systems of government](#lecture-4) · [Participation & representation](#lecture-5). International: [IR security](#ir-lecture-4) · [EU institutions](#eu-lecture-2) · [Competition policy](#eu-lecture-4). Business: [Regulation](#lecture-business-1) · [Corruption & bureaucracy](#lecture-business-3).
+- **3. Application:** the Cases & examples boxes in every lecture, plus [show the mechanism](#fx-mechanism) and [get the facts right](#fx-facts).
+- **4. Comparison:** [compare, don't list](#fx-compare); cross-country cases in [Regimes](#lecture-3), [Systems of government](#lecture-4), [Enfranchisement](#lecture-business-4) and [Political risk](#lecture-business-5).
+- **5. Competing perspectives:** [steelman](#fx-steelman); the theory-vs-theory reviews: [Tools Review](#lecture-tools-review) · [Business Review](#lecture-business-review).
+- **6. Argument:** [essay structure](#fx-structure) · [paragraph & character budget](#fx-budget) · [common writing problems](#fx-problems) · [before-you-submit checklist](#fx-checklist).
+
 **How the midterm went on these six** *(Prep I, a subset of 64 essays; numbers read off the chart, approximate)*:
 
 ![Stacked bar chart, "subset of 64 essays", one bar per objective split into Fulfilled (grey), Minor (pink) and Major (red). Concepts: about 45 fulfilled, 14 minor, 5 major. Institutions: about 21 / 35 / 8. Application: about 17 / 21 / 26. Comparison: about 29 / 34 / 1. Competing: about 29 / 25 / 10. Argument: about 44 / 17 / 3. Text beside it: "Most of you know the theories. Points were lost when using them."](figures/l-exam-midterm-grades.png)
