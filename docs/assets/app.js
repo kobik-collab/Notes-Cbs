@@ -133,6 +133,7 @@ function renderHome() {
 
 function docList(subject) {
   const docs = [];
+  (subject.videos || []).forEach((v) => docs.push({ ...v, full: false, video: true, label: 'Video' }));
   if (subject.solver && subject.solver.doc) docs.push({ ...subject.solver.doc, full: false, solverDoc: true, label: 'Exam solver' });
   if (subject.full) docs.push({ ...subject.full, slug: 'full', full: true, label: 'Full document' });
   subject.parts.forEach((p) => docs.push({ ...p, full: false, label: 'Lecture' }));
@@ -147,15 +148,16 @@ function renderSubject(subject, partSlug) {
   const fullItems = docs.filter((d) => d.full);
   const extraItems = docs.filter((d) => d.extra);
   const solverItems = docs.filter((d) => d.solverDoc);
-  const partItems = docs.filter((d) => !d.full && !d.extra && !d.solverDoc);
+  const videoItems = docs.filter((d) => d.video);
+  const partItems = docs.filter((d) => !d.full && !d.extra && !d.solverDoc && !d.video);
 
   const itemHtml = (d) => `
     <button class="doc-item ${d.full ? 'full' : ''} ${d.solverDoc ? 'solver-item' : ''} ${selected && d.slug === selected.slug ? 'active' : ''}"
             data-slug="${esc(d.slug)}">
-      <span class="doc-icon${d.solverDoc ? ' solver-icon' : ''}">${d.solverDoc ? '➜' : ((d.section && sectionIcons[d.section]) || fileIcon)}</span>
+      <span class="doc-icon${d.solverDoc ? ' solver-icon' : ''}">${d.video ? '▶' : d.solverDoc ? '➜' : ((d.section && sectionIcons[d.section]) || fileIcon)}</span>
       <span class="doc-text">
         <span class="doc-title">${esc(d.full ? subject.name + ' — Full notes' : d.title)}</span>
-        <span class="doc-sub">${fmtSize(d.sizeKB)} · PDF${d.solverDoc ? ' · clickable links · bring to the exam' : ''}${d.flashcards ? ` · ◧ ${d.flashcards.count} cards` : ''}${d.exercises ? ` · ✎ ${d.exercises.count} exercises` : ''}</span>
+        <span class="doc-sub">${fmtSize(d.sizeKB)} · ${d.video ? `video · ${(d.chapters || []).length} chapters` : 'PDF'}${d.solverDoc ? ' · clickable links · bring to the exam' : ''}${d.flashcards ? ` · ◧ ${d.flashcards.count} cards` : ''}${d.exercises ? ` · ✎ ${d.exercises.count} exercises` : ''}</span>
       </span>
     </button>`;
 
@@ -191,6 +193,7 @@ function renderSubject(subject, partSlug) {
 
   const listHtml = `
     <div class="doc-list">
+      ${videoItems.length ? `<div class="doc-group-label">Course video</div>${videoItems.map(itemHtml).join('')}` : ''}
       ${solverHtml ? `<div class="doc-group-label">Exam question solver</div>${solverHtml}` : ''}
       ${maps.length ? `<div class="doc-group-label">Concept maps</div>${maps.map(mapHtml).join('')}` : ''}
       ${banks.length ? `<div class="doc-group-label">Assignment bank</div>${banks.map(bankHtml).join('')}` : ''}
@@ -199,7 +202,16 @@ function renderSubject(subject, partSlug) {
       ${partItems.length ? `<div class="doc-group-label">By lecture</div>${partItems.map(itemHtml).join('')}` : ''}
     </div>`;
 
-  const previewHtml = selected ? `
+  const previewHtml = selected && selected.video ? `
+    <div class="preview-bar">
+      <span class="pv-title">${esc(selected.title)}</span>
+      <a class="btn" href="${esc(selected.mp4)}" download>${dlIcon} Download</a>
+    </div>
+    <div class="video-wrap">
+      <video class="video-player" controls preload="metadata" src="${esc(selected.mp4)}"></video>
+      ${(selected.chapters || []).length ? `<div class="chapters"><div class="doc-group-label">Chapters</div>${selected.chapters.map((c) => `<button class="chap" data-t="${c.t}"><span class="chap-at">${esc(c.at)}</span> ${esc(c.label)}</button>`).join('')}</div>` : ''}
+    </div>
+  ` : selected ? `
     <div class="preview-bar">
       <span class="pv-title">${esc(selected.full ? subject.name + ' — Full notes' : selected.title)}</span>
       ${selected.exercises ? `<a class="btn btn-quiz" href="#/${encodeURIComponent(subject.slug)}/quiz/${encodeURIComponent(selected.slug)}">✎ Do ${selected.exercises.count} exercises</a>` : ''}
@@ -225,6 +237,8 @@ function renderSubject(subject, partSlug) {
       location.hash = `#/${encodeURIComponent(subject.slug)}/${encodeURIComponent(btn.dataset.slug)}`;
     });
   });
+  const vid = app.querySelector('.video-player');
+  app.querySelectorAll('.chap').forEach((b) => b.addEventListener('click', () => { if (vid) { vid.currentTime = Number(b.dataset.t); vid.play(); } }));
 }
 
 // ---- exercises / quiz (interactive assignment bank) -------------------------

@@ -180,6 +180,26 @@ for (const slug of subjects) {
     }
     if (extras.length) subj.extras = extras;
   }
+  // ---- course videos: notes/<subject>/video/*-web.mp4 (+ chapters.txt "m:ss  Title") ----
+  const vidDir = path.join(dir, 'video');
+  if (fs.existsSync(vidDir)) {
+    const mp4s = fs.readdirSync(vidDir).filter((f) => /-web\.mp4$/i.test(f)).sort();
+    const chapTxt = path.join(vidDir, 'chapters.txt');
+    const chapters = fs.existsSync(chapTxt)
+      ? fs.readFileSync(chapTxt, 'utf8').split('\n').map((l) => l.match(/^\s*(\d+):(\d\d)\s+(.+)$/)).filter(Boolean)
+          .map((x) => ({ t: Number(x[1]) * 60 + Number(x[2]), at: `${x[1]}:${x[2]}`, label: x[3].trim() }))
+      : [];
+    const videos = [];
+    for (const f of mp4s) {
+      const vOut = path.join(DOCS, 'videos', slug); ensureDir(vOut);
+      const vslug = f.replace(/-web\.mp4$/i, '').toLowerCase();
+      const dest = path.join(vOut, `${vslug}.mp4`);
+      fs.copyFileSync(path.join(vidDir, f), dest);
+      videos.push({ slug: `video-${vslug}`, title: f.replace(/-web\.mp4$/i, '').replace(/-/g, ' ').replace(/^PET /, 'PET — '), mp4: rel(dest), sizeKB: kb(dest), chapters });
+      log(`  ✓ ${slug}/video ${vslug}`);
+    }
+    if (videos.length) subj.videos = videos;
+  }
   // ---- extras: offline exam source index (PET: solver/Exam-Source-Index.pdf from solver/_build.py)
   const srcIdx = path.join(dir, 'solver', 'Exam-Source-Index.pdf');
   if (fs.existsSync(srcIdx)) {

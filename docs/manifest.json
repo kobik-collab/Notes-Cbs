@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:08:44.042Z",
+  "generatedAt": "2026-12-29T19:21:46.932Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -355,12 +355,117 @@
           "section": null
         }
       ],
+      "videos": [
+        {
+          "slug": "video-pet-course-run-through",
+          "title": "PET — Course Run Through",
+          "mp4": "videos/political-economic-thought/pet-course-run-through.mp4",
+          "sizeKB": 21325,
+          "chapters": [
+            {
+              "t": 0,
+              "at": "0:00",
+              "label": "Introduction: what this course is about"
+            },
+            {
+              "t": 120,
+              "at": "2:00",
+              "label": "Greeks and Romans (Module 1)"
+            },
+            {
+              "t": 203,
+              "at": "3:23",
+              "label": "Hobbes, Grotius, and Cicero vs Hobbes (Module 2, Exercise 1)"
+            },
+            {
+              "t": 326,
+              "at": "5:26",
+              "label": "The birth of economics: mercantilism, physiocrats, Adam Smith (Module 3)"
+            },
+            {
+              "t": 410,
+              "at": "6:50",
+              "label": "Enlightenment liberalism: Locke, Montesquieu, Rousseau, Wollstonecraft (Module 4)"
+            },
+            {
+              "t": 495,
+              "at": "8:15",
+              "label": "Democracy: Tocqueville and Mill (Module 5, Exercise 3)"
+            },
+            {
+              "t": 581,
+              "at": "9:41",
+              "label": "Reactions: Burke, Malthus and Ricardo, limits to growth (Module 6, Exercise 4)"
+            },
+            {
+              "t": 664,
+              "at": "11:04",
+              "label": "From political economy to economics: the marginal revolution (Module 7, Exercise 5)"
+            },
+            {
+              "t": 736,
+              "at": "12:16",
+              "label": "Marx (Module 8)"
+            },
+            {
+              "t": 814,
+              "at": "13:34",
+              "label": "Durkheim and Weber (Module 9)"
+            },
+            {
+              "t": 875,
+              "at": "14:35",
+              "label": "Nationalism, fascism, imperialism (Module 10, Exercise 6)"
+            },
+            {
+              "t": 969,
+              "at": "16:09",
+              "label": "Keynes, Hayek, Friedman (Module 11)"
+            },
+            {
+              "t": 1059,
+              "at": "17:39",
+              "label": "Realism: Morgenthau and Waltz (Module 12)"
+            },
+            {
+              "t": 1096,
+              "at": "18:16",
+              "label": "Two crises: the 1930s vs 2008 (Exercise 7)"
+            },
+            {
+              "t": 1125,
+              "at": "18:45",
+              "label": "Populism and Carl Schmitt (Module 13)"
+            },
+            {
+              "t": 1207,
+              "at": "20:07",
+              "label": "Pioneers of gender equality (Exercise 8)"
+            },
+            {
+              "t": 1236,
+              "at": "20:36",
+              "label": "Paradigms and the doughnut (Module 14, Exercise 9)"
+            },
+            {
+              "t": 1296,
+              "at": "21:36",
+              "label": "Recap: the red threads"
+            },
+            {
+              "t": 1408,
+              "at": "23:28",
+              "label": "The exam"
+            }
+          ]
+        }
+      ],
       "extras": [
         {
           "slug": "exam-source-index",
           "title": "Exam Source Index — who thought what, where to quote it (PDF)",
           "pdf": "pdfs/political-economic-thought/exam-source-index.pdf",
-          "sizeKB": 22136
+          "sizeKB": 26404
         }
       ]
     },
