@@ -23,6 +23,15 @@ for f in sorted(glob.glob(os.path.join(HERE, 'cards', '*.json'))):
 PAGES = []
 for f in sorted(glob.glob(os.path.join(HERE, 'pages', '*.json'))):
     PAGES += json.load(open(f))
+def _opt(name, default):
+    f = os.path.join(HERE, name)
+    return json.load(open(f)) if os.path.exists(f) else default
+LINES = _opt('lines.json', {}).get('lines', [])
+REFS = _opt('refs.json', {})
+for k, r in REFS.items():          # clean copy-paste references override the card agents' drafts
+    if k in SOURCES:
+        SOURCES[k]['intext'] = r.get('intext') or SOURCES[k].get('intext')
+        SOURCES[k]['ref'] = r.get('ref'); SOURCES[k]['ref_italic'] = r.get('ref_italic'); SOURCES[k]['ref_note'] = r.get('note')
 ANGLES = json.load(open(os.path.join(HERE, 'angles.json'))) if os.path.exists(os.path.join(HERE, 'angles.json')) else {}
 
 THEMES = [
@@ -75,10 +84,12 @@ def surname(name):
     parts = re.sub(r'\(.*?\)', '', name).replace('&', ' ').split()
     return (parts[-1] if parts else name).lower()
 
-start = {'id': 'start', 'type': 'choice', 'title': 'What is your essay question about?', 'short': 'Start',
-         'help': 'Pick the theme of your question. Each theme lists the thinkers and what they argued — every card tells you **where to quote it from** (source + page).',
-         'options': [{'label': l, 'cue': cue, 'to': 'theme-' + t} for t, l, cue in THEMES]}
+LINE_GROUPS = ['Economics', 'Politics & the state', 'Society & identity', 'Big debates']
+start = {'id': 'start', 'type': 'start', 'title': 'What is your essay question about?', 'short': 'Start',
+         'help': 'Pick the topic. You get the **timeline**: who started it, what they thought, why, and how it broke with what came before (≤25 words a step). Click a step for the full card with quotes, page numbers and the reference ready to copy.',
+         'options': [{'label': l['title'], 'cue': l.get('asks', [''])[0], 'to': 'line-' + l['id'], 'group': l.get('group', 'Big debates')} for l in LINES]}
 start['extra'] = [
+    {'label': '🗂 Browse by theme', 'cue': 'Every card on a theme (democracy, state, markets, nation…), grouped by thinker.', 'to': 'themes'},
     {'label': '🧰 Analytical tools', 'cue': 'How to analyse, compare and discuss ideas — the moves that turn description into an argument.', 'to': 'tools'},
     {'label': '✍️ How to write the paper', 'cue': 'Structure, requirements, referencing, time plan and checklists.', 'to': 'writing'},
     {'label': '👤 All thinkers A–Z', 'cue': 'Jump straight to a thinker and see everything they argued.', 'to': 'thinkers'},
@@ -86,6 +97,14 @@ start['extra'] = [
     {'label': '🔎 Keyword finder', 'cue': 'A–Z of key terms (social contract, invisible hand, surplus value…) → the cards that use them.', 'to': 'keywords'},
 ]
 N['start'] = start
+N['themes'] = {'id': 'themes', 'type': 'choice', 'title': 'Browse by theme', 'short': 'Themes',
+               'help': 'Each theme lists every thinker and card on it, in course order.',
+               'options': [{'label': l, 'cue': cue, 'to': 'theme-' + t} for t, l, cue in THEMES]}
+LINE_OF = collections.defaultdict(list)   # card id -> [(line, step index)]
+for l in LINES:
+    N['line-' + l['id']] = dict(l, id='line-' + l['id'], type='line', short=l['title'])
+    for i, st in enumerate(l.get('steps', [])):
+        LINE_OF[st.get('card')].append((l, i))
 
 for t, label, cue in THEMES:
     cs = [c for c in CARDS if t in (c.get('themes') or [])]
@@ -108,6 +127,7 @@ parent = {}
 def setp(child, par):
     if child in N and child not in parent and child != 'start': parent[child] = par
 for o in start['options'] + start['extra']: setp(o['to'], 'start')
+for o in N['themes']['options']: setp(o['to'], 'themes')
 for p in PAGES:
     if p['type'] == 'choice':
         for o in p.get('options', []): setp(o['to'], p['id'])
@@ -157,7 +177,8 @@ def link(to, label, cls=''):
 def resolve_contrast(x):
     k = x.get('thinker_id') or ''
     if k not in thinkers:
-        alt = [kk for kk in thinkers if kk.endswith(k) or k.endswith(kk)]
+        nk = k.replace('-', '')
+        alt = [kk for kk in thinkers if kk.replace('-', '') == nk] or [kk for kk in thinkers if k and (kk.endswith(k) or k.endswith(kk))]
         k = alt[0] if alt else k
     if k in thinkers and x.get('topic_hint'):
         words = set(re.findall(r'[a-z]{4,}', x['topic_hint'].lower()))
@@ -183,6 +204,16 @@ def src_cite(q):
         where = f'{link("src-" + s["id"], m(s.get("short") or s["id"]))}' + (f' · file: <i>{m(s.get("file"))}</i>' if s.get('file') else '')
     return cite, where
 
+def refhtml(s):
+    r = s.get('ref') or re.sub(r'\s*\[check[^\]]*\]', '', s.get('chicago') or '').replace('*', '')
+    r = html.escape(r)
+    it = s.get('ref_italic')
+    if it and html.escape(it) in r: r = r.replace(html.escape(it), f'<i>{html.escape(it)}</i>', 1)
+    elif not s.get('ref'):  # draft entry: italicise *…* from markdown
+        r = html.escape(re.sub(r'\s*\[check[^\]]*\]', '', s.get('chicago') or ''))
+        r = re.sub(r'\*([^*]+)\*', r'<i>\1</i>', r)
+    return r
+
 def opt(to, label, cue='', right=''):
     return (f'<div class="opt"><div class="top">{link(to, m(label) + " <span class=arr>→</span>", "lab")}{right}</div>'
             + (f'<p class="desc">{m(cue)}</p>' if cue else '') + '</div>')
@@ -197,6 +228,30 @@ def page(i):
         for o in n['options']: h.append(opt(o['to'], o['label'], o.get('cue')))
         if n.get('extra'):
             h.append('<div class="extra">' + ''.join(opt(o['to'], o['label'], o.get('cue')) for o in n['extra']) + '</div>')
+    elif ty == 'start':
+        h.append(f'<h1 class="q">{m(n["title"])}</h1><div class="help">{block(n["help"])}</div>')
+        groups = [g for g in LINE_GROUPS if any(o['group'] == g for o in n['options'])] + sorted({o['group'] for o in n['options']} - set(LINE_GROUPS))
+        h.append('<div class="lgrid">')
+        for g in groups:
+            h.append(f'<div class="lgroup"><div class="lgl">{m(g)}</div>' + ''.join(link(o['to'], m(o['label']) + ' →', 'lopt') for o in n['options'] if o['group'] == g) + '</div>')
+        h.append('</div><div class="extra">' + ''.join(opt(o['to'], o['label'], o.get('cue')) for o in n['extra']) + '</div>')
+    elif ty == 'line':
+        h.append(f'<div class="tag">Timeline</div><h1 class="q">{m(n["title"])}</h1>')
+        if n.get('asks'): h.append('<div class="box spot"><div class="bl">Exam questions like</div><ul>' + ''.join(f'<li>{m(a)}</li>' for a in n['asks']) + '</ul></div>')
+        if n.get('summary'): h.append(f'<div class="box goal"><div class="bl">The big arc</div><p>{m(n["summary"])}</p></div>')
+        h.append('<div class="tl">')
+        for i, st in enumerate(n.get('steps', [])):
+            c = N.get('c-' + str(st.get('card')))
+            who = link('c-' + str(st.get('card')), m(st.get('who') or (c or {}).get('thinker', '?')) + ' →', 'tlw')
+            also = [x for x in st.get('also') or [] if 'c-' + x in N]
+            h.append(f'<div class="tls"><div class="tln">{i + 1}</div><div class="tlb"><div class="tlh"><span class="tlwhen">{m(st.get("when"))}</span> {who}'
+                     + (f' <span class="shift">{m(st.get("shift"))}</span>' if st.get('shift') else '') + '</div>'
+                     + f'<p>{m(st.get("text"))}</p>'
+                     + (('<div class="tla">More: ' + ' · '.join(link('c-' + x, m(N['c-' + x]['thinker'] + ' — ' + N['c-' + x]['topic'])) for x in also) + '</div>') if also else '')
+                     + '</div></div>')
+        h.append('</div>')
+        if n.get('debate'): h.append(f'<div class="box contrast"><div class="bl">⚖️ The fault line — build your thesis on it</div><p>{m(n["debate"])}</p></div>')
+        h.append('<div class="related">Then: ' + link('tools', '🧰 pick an analytical tool →') + ' · ' + link('writing', '✍️ how to write it →') + '</div>')
     elif ty == 'theme':
         h.append(f'<h1 class="q">{m(n["title"])}</h1><div class="help">{block(n["help"])}</div>')
         if n.get('angles'):
@@ -226,6 +281,11 @@ def page(i):
         chips = ' '.join(link('theme-' + x, m(THEME_LABEL.get(x, x).split(' —')[0].split(',')[0]), 'chip') for x in n.get('themes', []))
         h.append(f'<div class="chips">{chips}</div><h1>{link(tid(n["thinker_id"]), m(n["thinker"]))} <span class="sub">— {m(n["topic"])}</span></h1>')
         h.append(f'<div class="meta">{m(n.get("dates"))} · {m(n.get("module"))}' + ' · full write-up: Political-Economic-Thought-Notes.pdf' + '</div>')
+        for l, k in LINE_OF.get(n['id'], []):
+            steps = l['steps']
+            prv = f' · ← {link("c-" + steps[k - 1]["card"], m(steps[k - 1].get("who")))}' if k > 0 and 'c-' + steps[k - 1]['card'] in N else ''
+            nxt = f' · {link("c-" + steps[k + 1]["card"], m(steps[k + 1].get("who")))} →' if k + 1 < len(steps) and 'c-' + steps[k + 1]['card'] in N else ''
+            h.append(f'<div class="tlnav">Timeline: {link("line-" + l["id"], "<b>" + m(l["title"]) + "</b>")} (step {k + 1} of {len(steps)}){prv}{nxt}</div>')
         if n.get('position'): h.append(f'<div class="box goal"><div class="bl">Position in one line</div><p>{m(n["position"])}</p></div>')
         if n.get('thought'): h.append(f'<div class="box"><div class="bl">What they argued</div>{block(n["thought"])}</div>')
         if n.get('argument'): h.append('<div class="box steps"><div class="bl">The argument, step by step</div><ol>' + ''.join(f'<li>{m(s)}</li>' for s in n['argument']) + '</ol></div>')
@@ -234,8 +294,12 @@ def page(i):
             out = f'<div class="box {cls}"><div class="bl">{label}</div>'
             for q in qs:
                 cite, where = src_cite(q)
-                out += (f'<blockquote>“{m(q.get("text"))}”</blockquote><div class="qc"><b>{m(cite)}</b>' + (f' — {where}' if where else '') + '</div>'
-                        + (f'<div class="use">Use it: {m(q.get("use"))}</div>' if q.get('use') else ''))
+                s = SOURCES.get(q.get('source')) or {}
+                out += (f'<div class="qi"><blockquote>“{m(q.get("text"))}”</blockquote>'
+                        + (f'<div class="use">Use it: {m(q.get("use"))}</div>' if q.get('use') else '')
+                        + f'<div class="copy"><div class="cl">In-text</div><div class="cv">{html.escape(cite)}</div>'
+                        + f'<div class="cl">Reference list</div><div class="cv ref">{refhtml(s)}</div></div>'
+                        + (f'<div class="qc">{where}</div>' if where else '') + '</div>')
             return out + '</div>'
         if n.get('quotes'): h.append(qblock(n['quotes'], '📌 Quote it — primary text', 'quote'))
         if n.get('secondary'): h.append(qblock(n['secondary'], '📖 What the course reading says about them', 'quote sec'))
@@ -250,7 +314,7 @@ def page(i):
         for q in (n.get('quotes') or []) + (n.get('secondary') or []):
             if q.get('source') in SOURCES and q['source'] not in used: used.append(q['source'])
         if used:
-            h.append('<div class="box cite"><div class="bl">Bibliography entry (Chicago author-date)</div>' + ''.join(f'<p>{m(SOURCES[s].get("chicago"))}</p>' for s in used) + '</div>')
+            h.append('<div class="box cite"><div class="bl">Bibliography entry (Chicago author-date)</div>' + ''.join(f'<p>{refhtml(SOURCES[s])}</p>' for s in used) + '</div>')
         if n.get('keywords'): h.append('<div class="kw">Keywords: ' + ' · '.join(m(k) for k in n['keywords']) + '</div>')
     elif ty == 'page':
         if n.get('section'): h.append(f'<div class="tag">{m({"tools": "Analytical tool", "writing": "Writing the paper"}.get(n["section"], n["section"]))}</div>')
@@ -270,9 +334,9 @@ def page(i):
         h.append('</div>')
     elif ty == 'sources':
         h.append('<h1 class="q">All sources & how to cite them</h1><div class="help"><p>In-text: (Author year, page). Bibliography: Chicago author-date, alphabetical. Slides: (Lund, PET Lecture XX, 2026, slide YY).</p></div>')
-        for s in sorted(SOURCES.values(), key=lambda s: s.get('chicago') or s['id']):
+        for s in sorted(SOURCES.values(), key=lambda s: (s.get('ref') or s.get('chicago') or s['id']).lower()):
             users = [c for c in CARDS if any(q.get('source') == s['id'] for q in (c.get('quotes') or []) + (c.get('secondary') or []))]
-            h.append(f'<div class="box srcbox" id="src-{s["id"]}"><div class="bl">{m(s.get("short"))}</div><p class="chi">{m(s.get("chicago"))}</p>'
+            h.append(f'<div class="box srcbox" id="src-{s["id"]}"><div class="bl">{m(s.get("short"))}</div><p class="chi">{refhtml(s)}</p>' + (f'<p class="small">Note: {m(s.get("ref_note"))}</p>' if s.get('ref_note') else '') + f''
                      f'<p class="small">In-text: <b>({m(s.get("intext"))}, page)</b> · pages assigned: {m(s.get("pages"))} · {m(s.get("module"))}</p>'
                      + (f'<p class="small">PDF on your USB: <i>{m(s.get("file"))}</i></p>' if s.get('file') else '')
                      + (f'<p class="small">Page numbers: {m(s.get("page_note"))}</p>' if s.get('page_note') else '')
@@ -289,7 +353,7 @@ def page(i):
     return ''.join(h)
 
 def order():
-    o = ['start'] + ['theme-' + t for t, _, _ in THEMES]
+    o = ['start'] + ['line-' + l['id'] for l in LINES] + ['themes'] + ['theme-' + t for t, _, _ in THEMES]
     for p in PAGES:
         if p['id'] == 'tools': o.append('tools'); o += [x['to'] for x in p['options'] if x['to'] in N]
     for p in PAGES:
@@ -304,7 +368,7 @@ def order():
 css = open(os.path.join(HERE, '_style.css')).read()
 cover = ('<section class="cover"><h1>Political &amp; Economic Thought<br>Exam Source Index</h1>'
          '<p>Who thought what, on which topic — and <b>exactly where you can quote it from</b>.</p>'
-         '<p class="big"><a href="#start">→ Start</a> &nbsp; <a href="#thinkers">👤 Thinkers</a> &nbsp; <a href="#tools">🧰 Tools</a> &nbsp; <a href="#writing">✍️ Writing</a></p>'
+         '<p class="big"><a href="#start">→ Topics</a> &nbsp; <a href="#themes">🗂 Themes</a> &nbsp; <a href="#thinkers">👤 Thinkers</a> &nbsp; <a href="#tools">🧰 Tools</a> &nbsp; <a href="#writing">✍️ Writing</a></p>'
          f'<p class="small">{len(CARDS)} thought cards · {len(thinkers)} thinkers · {len(SOURCES)} sources. Every page has a path at the top and a Back button.</p></section>')
 doc = f'<!doctype html><html><head><meta charset="utf-8"><title>PET — Exam Source Index</title><style>{css}</style></head><body>{cover}{"".join(page(i) for i in order())}</body></html>'
 hp = os.path.join(HERE, '_index.html'); open(hp, 'w').write(doc)

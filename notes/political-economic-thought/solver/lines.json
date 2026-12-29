@@ -1,0 +1,2400 @@
+{
+ "lines": [
+  {
+   "id": "economic-thought",
+   "title": "How economic thinking developed",
+   "group": "Economics",
+   "asks": [
+    "Trace the development of economic thought from Aristotle to Keynes and beyond",
+    "How and why did economists' view of the market change over time?",
+    "From mercantilism to monetarism: what drove the big shifts in economic thinking?"
+   ],
+   "summary": "Economics starts as household ethics, becomes the king's tool for national power, then a science of self-regulating markets. It splits over value and crises, then swings between Keynesian management and monetarist rules.",
+   "steps": [
+    {
+     "when": "384–322 BC",
+     "who": "Aristotle",
+     "card": "aristotle-household-economics",
+     "also": [
+      "xenophon-ancient-economy",
+      "aquinas-cosmopolis"
+     ],
+     "text": "Economics is household management: wealth serves the good life, and money-making for its own sake is unnatural. Ethics sets the economy's limits.",
+     "shift": "economy = household ethics"
+    },
+    {
+     "when": "1500–1776",
+     "who": "Mercantilists (Mun, Colbert)",
+     "card": "mercantilists-what-is-mercantilism",
+     "also": [
+      "mun-balance-of-trade",
+      "mercantilists-nation-state-origins"
+     ],
+     "text": "Unlike Aristotle's moral limits, kings short of money make wealth national power: pile up gold through trade surpluses and state-built industry.",
+     "shift": "ethics → national power"
+    },
+    {
+     "when": "1750s–1770s",
+     "who": "Physiocrats (Quesnay, Gournay)",
+     "card": "quesnay-tableau-economique",
+     "also": [
+      "quesnay-productive-sterile",
+      "gournay-laissez-faire"
+     ],
+     "text": "Against mercantilist regulation: the economy is a natural circular flow, only agriculture creates surplus, so the state should let it run.",
+     "shift": "gold → land; regulate → laissez-faire"
+    },
+    {
+     "when": "1776",
+     "who": "Adam Smith",
+     "card": "smith-invisible-hand",
+     "also": [
+      "smith-division-of-labour",
+      "smith-mercantilism-critique",
+      "smith-natural-liberty-state-duties"
+     ],
+     "text": "Builds on the Physiocrats but makes the division of labour the engine of wealth; self-interest in free markets serves society unintentionally.",
+     "shift": "land → labour; the invisible hand"
+    },
+    {
+     "when": "1798–1817",
+     "who": "Malthus & Ricardo",
+     "card": "ricardo-stationary-state",
+     "also": [
+      "malthus-population-principle",
+      "ricardo-iron-law-of-wages",
+      "ricardo-differential-rent"
+     ],
+     "text": "Unlike Smith's optimism, population and poorer land push wages to subsistence, raise rents and squeeze profits towards a stationary state.",
+     "shift": "optimism → scarcity and class conflict"
+    },
+    {
+     "when": "1848–1867",
+     "who": "Karl Marx",
+     "card": "marx-exploitation-surplus-value",
+     "also": [
+      "marx-crises-gravediggers",
+      "ricardo-labour-theory-of-value"
+     ],
+     "text": "Takes Ricardo's labour theory of value to its end: profit is unpaid labour, so exploitation and crises are built into capitalism.",
+     "shift": "harmony → exploitation"
+    },
+    {
+     "when": "1871–1890",
+     "who": "Jevons, Menger, Walras, Marshall",
+     "card": "jevons-value-utility",
+     "also": [
+      "menger-subjective-value",
+      "walras-general-equilibrium",
+      "marshall-scissors"
+     ],
+     "text": "The marginal revolution drops the labour theory: value comes from utility at the margin, and economics becomes a mathematical science of choice.",
+     "shift": "labour value → marginal utility"
+    },
+    {
+     "when": "1936",
+     "who": "John Maynard Keynes",
+     "card": "keynes-general-vs-special",
+     "also": [
+      "keynes-effective-demand",
+      "keynes-involuntary-unemployment"
+     ],
+     "text": "Against the neoclassical faith that markets clear: the Depression shows demand can fall short, so the state must manage total demand.",
+     "shift": "self-correction → demand management"
+    },
+    {
+     "when": "1944–1980s",
+     "who": "Hayek & Friedman",
+     "card": "friedman-monetarism",
+     "also": [
+      "hayek-planning-freedom",
+      "friedman-natural-rate",
+      "ashbee-keynesianism-fall"
+     ],
+     "text": "Against Keynes: planning threatens freedom and stimulus only feeds inflation; after 1970s stagflation, policy turns to steady money and freer markets.",
+     "shift": "demand management → monetarism"
+    }
+   ],
+   "debate": "Does the market order itself (Physiocrats, Smith, marginalists, Hayek) or need steering and correction (mercantilists, Marx, Keynes)? Each shift answers a new crisis."
+  },
+  {
+   "id": "value-theory",
+   "title": "What creates value? From labour to utility",
+   "group": "Economics",
+   "asks": [
+    "How did the theory of value change from the classical economists to the marginalists?",
+    "Why did economics abandon the labour theory of value?",
+    "Is value set by labour, by utility or by power?"
+   ],
+   "summary": "The classics place value in labour, and Marx turns that into a theory of exploitation. The marginalists move value into the buyer's mind (utility), Marshall combines both, and ecological critics say prices reflect power, not value.",
+   "steps": [
+    {
+     "when": "1752",
+     "who": "David Hume",
+     "card": "hume-labour-money",
+     "also": [
+      "salamanca-school-quantity-theory"
+     ],
+     "text": "Against the mercantilist equation of wealth with gold: labour is the real source of wealth, and money is only the 'oil' of trade.",
+     "shift": "gold → labour"
+    },
+    {
+     "when": "1760s",
+     "who": "Turgot",
+     "card": "turgot-capital-value",
+     "also": [],
+     "text": "Unlike Hume and the Physiocrats, capital and industry create wealth too; interest is a price set by supply and demand, and value is subjective.",
+     "shift": "first subjective value"
+    },
+    {
+     "when": "1803",
+     "who": "Jean-Baptiste Say",
+     "card": "say-entrepreneur-utility",
+     "also": [],
+     "text": "Like Turgot, and against the British labour tradition: value is usefulness to the buyer, and the entrepreneur drives economic change.",
+     "shift": "value = utility"
+    },
+    {
+     "when": "1817",
+     "who": "David Ricardo",
+     "card": "ricardo-labour-theory-of-value",
+     "also": [
+      "wilder-labour-value-thrift"
+     ],
+     "text": "Against Say's utility: value is the labour needed to produce a good, a 'detour' that ignores demand and later arms Marx.",
+     "shift": "back to labour"
+    },
+    {
+     "when": "1867",
+     "who": "Karl Marx",
+     "card": "marx-exploitation-surplus-value",
+     "also": [],
+     "text": "Pushes Ricardo further: workers create more value than their wage, and capitalists keep this surplus value, so profit is exploitation.",
+     "shift": "labour value → exploitation"
+    },
+    {
+     "when": "1871",
+     "who": "Jevons & Menger",
+     "card": "jevons-value-utility",
+     "also": [
+      "jevons-final-degree-utility",
+      "menger-subjective-value",
+      "bentham-utility-calculus"
+     ],
+     "text": "Against Ricardo and Marx: value depends on the utility of the last unit, which solves the water–diamond paradox; labour matters only through supply.",
+     "shift": "labour → marginal utility"
+    },
+    {
+     "when": "1890",
+     "who": "Alfred Marshall",
+     "card": "marshall-scissors",
+     "also": [
+      "walras-general-equilibrium",
+      "marshall-equilibrium-time"
+     ],
+     "text": "Unlike Jevons's one-sided utility, value is set by demand and cost of production together, like the two blades of scissors.",
+     "shift": "utility + cost together"
+    },
+    {
+     "when": "today",
+     "who": "Inge Røpke (ecological economics)",
+     "card": "ropke-ecological-economics",
+     "also": [
+      "williams-market-collapse",
+      "raworth-cuckoo-gdp"
+     ],
+     "text": "Against treating price as value: market prices are distribution mechanisms shaped by power, and society's real wealth cannot be measured by them.",
+     "shift": "price ≠ value"
+    }
+   ],
+   "debate": "Is value objective, the labour in a good (Ricardo, Marx), or subjective, its utility to the buyer (Say, Jevons, Menger)? The answer decides whether profit is reward or exploitation."
+  },
+  {
+   "id": "state-economy",
+   "title": "The role of the state in the economy",
+   "group": "Economics",
+   "asks": [
+    "What should the role of the state in the economy be?",
+    "Trace the debate between state and market from mercantilism to 2008",
+    "What is a strong state, economically speaking?"
+   ],
+   "summary": "A pendulum: the mercantilist state builds wealth, the classics free the market inside a legal frame, Keynes brings the state back to manage demand, Hayek and Friedman push it out, and 2008 brings it back.",
+   "steps": [
+    {
+     "when": "1500–1776",
+     "who": "Mercantilists",
+     "card": "mercantilists-what-is-mercantilism",
+     "also": [
+      "mercantilists-nation-state-origins",
+      "steuart-statesman"
+     ],
+     "text": "The state must build national wealth: protect industry, run trade surpluses and hoard gold, because economic strength is political power.",
+     "shift": "the state builds wealth"
+    },
+    {
+     "when": "1750s–1770s",
+     "who": "Gournay, Quesnay, Turgot",
+     "card": "gournay-laissez-faire",
+     "also": [
+      "quesnay-laws-of-nature-policy",
+      "turgot-self-interest-reforms"
+     ],
+     "text": "Against mercantilist controls: 'laissez faire, laissez passer'. Natural economic laws work best when the state stops regulating trade and guilds.",
+     "shift": "regulate → let it be"
+    },
+    {
+     "when": "1776",
+     "who": "Adam Smith",
+     "card": "smith-natural-liberty-state-duties",
+     "also": [
+      "smith-mercantilism-critique",
+      "smith-legacy-not-laissez-faire"
+     ],
+     "text": "Builds on laissez-faire but limits it: natural liberty works only if the state provides justice, defence and public works.",
+     "shift": "free market inside a legal frame"
+    },
+    {
+     "when": "1841",
+     "who": "Friedrich List",
+     "card": "list-national-system",
+     "also": [],
+     "text": "Against Smith's universal free trade: it suits only strong nations; a catching-up Germany must first protect its young industries.",
+     "shift": "universal → national economy"
+    },
+    {
+     "when": "1848",
+     "who": "John Stuart Mill",
+     "card": "js-mill-laissez-faire-exceptions",
+     "also": [
+      "js-mill-production-vs-distribution"
+     ],
+     "text": "Unlike List, keeps laissez-faire as the general rule, but with 'large' exceptions: distribution is a human choice, open to reform and co-operatives.",
+     "shift": "laissez-faire with exceptions"
+    },
+    {
+     "when": "1936",
+     "who": "John Maynard Keynes",
+     "card": "keynes-socialisation-investment",
+     "also": [
+      "keynes-freedom-individualism",
+      "keynes-saving-capitalism"
+     ],
+     "text": "Against laissez-faire in a slump: the state must steer total investment and demand for full employment, but leave ownership private.",
+     "shift": "the state manages demand"
+    },
+    {
+     "when": "1944",
+     "who": "Friedrich Hayek (and Mises)",
+     "card": "hayek-planning-freedom",
+     "also": [
+      "mises-calculation",
+      "hayek-german-road"
+     ],
+     "text": "Against Keynesian and socialist planning: only competitive prices can coordinate an economy, so state planning leads to the 'road to serfdom'.",
+     "shift": "planning → serfdom"
+    },
+    {
+     "when": "1962–1980s",
+     "who": "Milton Friedman & Thatcher",
+     "card": "friedman-dual-role",
+     "also": [
+      "friedman-monetarism",
+      "thatcher-taxpayers-money"
+     ],
+     "text": "Turns Hayek's warning into policy: the state should mainly keep money stable, because economic freedom is a condition of political freedom.",
+     "shift": "small state, sound money"
+    },
+    {
+     "when": "2008–2010",
+     "who": "Paul Krugman",
+     "card": "krugman-big-government",
+     "also": [
+      "krugman-deficits-stimulus",
+      "may-markets-limits"
+     ],
+     "text": "Against the small-state consensus: after 2008, deficits, bailouts and big government stopped a second Great Depression.",
+     "shift": "the state returns"
+    }
+   ],
+   "debate": "State vs market: is the state the cure for market failures (List, Keynes, Krugman) or the bigger threat to prosperity and freedom (Hayek, Friedman)?"
+  },
+  {
+   "id": "crises-policy",
+   "title": "Crises and economic policy",
+   "group": "Economics",
+   "asks": [
+    "Why do market economies have crises, and how should governments respond?",
+    "Compare the policy responses to the Great Depression and the 2008 crisis",
+    "Keynes, Hayek or Friedman: who was right about crises?"
+   ],
+   "summary": "Say denies general gluts; Malthus and Marx say demand fails; 1930s orthodoxy waits it out; Keynes makes the state spend; Friedman blames money; 2008 revives Keynes, then austerity returns.",
+   "steps": [
+    {
+     "when": "1803",
+     "who": "Jean-Baptiste Say",
+     "card": "say-law-of-markets",
+     "also": [],
+     "text": "Supply creates its own demand: production pays the income needed to buy it, so a general glut is impossible.",
+     "shift": "no general gluts"
+    },
+    {
+     "when": "1820",
+     "who": "Thomas Malthus",
+     "card": "malthus-market-gluts",
+     "also": [],
+     "text": "Against Say: workers are too poor and capitalists save too much, so demand can fall short; landlords' spending must keep it up.",
+     "shift": "demand can fail"
+    },
+    {
+     "when": "1848",
+     "who": "Karl Marx",
+     "card": "marx-crises-gravediggers",
+     "also": [],
+     "text": "Unlike Malthus's fixable shortfall, crises of over-production are built into capitalism and recur, creating the workers who will overthrow it.",
+     "shift": "crisis as a system flaw"
+    },
+    {
+     "when": "1931–1933",
+     "who": "Hayek & Pigou",
+     "card": "hayek-austrian-cycle",
+     "also": [
+      "pigou-wages-unemployment",
+      "galbraith-classical-orthodoxy"
+     ],
+     "text": "Unlike Marx, slumps are temporary corrections of credit booms and high wages: cut wages, balance budgets, let the slump run.",
+     "shift": "wait it out"
+    },
+    {
+     "when": "1936",
+     "who": "John Maynard Keynes",
+     "card": "keynes-effective-demand",
+     "also": [
+      "keynes-involuntary-unemployment",
+      "keynes-saving-capitalism",
+      "galbraith-swedish-revolution"
+     ],
+     "text": "Against waiting: demand sets output, wage cuts deepen slumps and thrift hurts everyone, so the state must spend to restore employment.",
+     "shift": "spend out of the slump"
+    },
+    {
+     "when": "1967–1979",
+     "who": "Friedman (Callaghan, Thatcher)",
+     "card": "friedman-natural-rate",
+     "also": [
+      "friedman-monetarism",
+      "callaghan-spend-your-way",
+      "thatcher-inflation-monetarism"
+     ],
+     "text": "Against Keynesian fine-tuning: there is no lasting trade-off between inflation and unemployment; stagflation seems to prove it, so control money instead.",
+     "shift": "spending → money supply"
+    },
+    {
+     "when": "2008–2010",
+     "who": "Krugman & O'Rourke",
+     "card": "krugman-deficits-stimulus",
+     "also": [
+      "krugman-big-government",
+      "orourke-similar-crises",
+      "orourke-gold-standard"
+     ],
+     "text": "Unlike monetarist restraint, 2008 revives the 1930s lessons: stimulus, bailouts and flexible money prevent a second Great Depression.",
+     "shift": "Keynes returns"
+    },
+    {
+     "when": "2010s",
+     "who": "O'Rourke, Stanley",
+     "card": "orourke-lessons-austerity",
+     "also": [
+      "stanley-austerity",
+      "james-galbraith-state-money"
+     ],
+     "text": "Then the lessons are forgotten: European austerity repeats the mistake of 1937, sold by the image that states, like families, must not overspend.",
+     "shift": "lesson forgotten: austerity"
+    }
+   ],
+   "debate": "Do crises come from too little demand (Malthus, Keynes, Krugman) or from state and monetary interference (Hayek, Friedman)? In a slump: spend or tighten?"
+  },
+  {
+   "id": "growth-limits",
+   "title": "Growth and its limits",
+   "group": "Economics",
+   "asks": [
+    "Are there limits to economic growth?",
+    "How have economists viewed the possibility of endless growth?",
+    "Can growth be green, or do we need degrowth?"
+   ],
+   "summary": "Smith expects growth; Malthus and Ricardo see it hit population and land; Mill welcomes a stationary state; Jevons shows efficiency does not save resources; Jackson and Raworth question growth itself.",
+   "steps": [
+    {
+     "when": "1776",
+     "who": "Adam Smith",
+     "card": "smith-division-of-labour",
+     "also": [
+      "smith-capital-saving"
+     ],
+     "text": "Growth comes from the division of labour and saved capital, limited only by the size of the market: an open-ended, optimistic view.",
+     "shift": "growth through specialisation"
+    },
+    {
+     "when": "1798",
+     "who": "Thomas Malthus",
+     "card": "malthus-population-principle",
+     "also": [
+      "malthus-limits-to-improvement",
+      "malthus-poor-laws"
+     ],
+     "text": "Against Smith's optimism: population grows geometrically, food only arithmetically, so living standards are always pushed back to subsistence.",
+     "shift": "growth → population trap"
+    },
+    {
+     "when": "1817",
+     "who": "David Ricardo",
+     "card": "ricardo-stationary-state",
+     "also": [
+      "ricardo-differential-rent",
+      "ricardo-free-trade-corn-laws"
+     ],
+     "text": "Builds on Malthus with land: farming poorer soil raises rents and cuts profits until growth stops; free trade in corn can delay it.",
+     "shift": "diminishing returns → stationary state"
+    },
+    {
+     "when": "1848",
+     "who": "John Stuart Mill",
+     "card": "js-mill-stationary-state",
+     "also": [],
+     "text": "Unlike Ricardo's dread, a stationary state would be welcome: it ends the scramble for riches and leaves room for human improvement and nature.",
+     "shift": "stationary state welcomed"
+    },
+    {
+     "when": "1865",
+     "who": "William Stanley Jevons",
+     "card": "jevons-paradox",
+     "also": [
+      "jevons-coal-question",
+      "jevons-momentous-choice"
+     ],
+     "text": "Unlike land-based limits, energy is the limit: Britain runs on coal, and efficiency raises total use instead of saving it.",
+     "shift": "efficiency ≠ saving"
+    },
+    {
+     "when": "1979",
+     "who": "Konrad Zweig",
+     "card": "zweig-forerunners-limits",
+     "also": [
+      "zweig-interventionist-order"
+     ],
+     "text": "Unlike Jevons, who chose fast growth, Zweig reads the classics as forerunners of 'limits to growth' and says a stationary economy needs planning.",
+     "shift": "classics as forerunners"
+    },
+    {
+     "when": "2001",
+     "who": "Clark & Foster",
+     "card": "clark-foster-accumulation-treadmill",
+     "also": [
+      "clark-foster-jevons-not-ecological"
+     ],
+     "text": "Against Jevons's framing: the paradox comes from capitalism's class-based drive to accumulate, so changing social relations, not technology, is the way out.",
+     "shift": "the limit is capitalism"
+    },
+    {
+     "when": "2009",
+     "who": "Tim Jackson",
+     "card": "jackson-growth-dilemma",
+     "also": [
+      "jackson-decoupling-myth",
+      "jackson-prosperity-capabilities",
+      "degrowth-movement"
+     ],
+     "text": "Unlike Clark and Foster, no revolution: growth is unsustainable and decoupling a myth, yet degrowth destabilises, so redefine prosperity as flourishing within limits.",
+     "shift": "prosperity without growth"
+    },
+    {
+     "when": "2017",
+     "who": "Kate Raworth",
+     "card": "raworth-doughnut",
+     "also": [
+      "raworth-cuckoo-gdp",
+      "raworth-growth-addiction",
+      "raworth-balance"
+     ],
+     "text": "Builds on Jackson but drops GDP as the goal: meet everyone's needs within planetary limits, the 'safe and just space' of the Doughnut.",
+     "shift": "growth → balance"
+    }
+   ],
+   "debate": "Is growth limited by nature (Malthus, Jevons, Raworth) or by social choice and the system (Mill, Clark & Foster)? Can technology or decoupling escape the limits?"
+  },
+  {
+   "id": "economics-discipline",
+   "title": "Economics as a discipline: from political economy to economics",
+   "group": "Economics",
+   "asks": [
+    "How did political economy become economics?",
+    "Is economics a value-free science?",
+    "Why do economic paradigms change? (Kuhn, Hall)"
+   ],
+   "summary": "Economics starts inside ethics, becomes moral philosophy of commercial society, then an abstract, mathematical science. It fights history over method and is now accused of losing its goals. Kuhn explains why paradigms change.",
+   "steps": [
+    {
+     "when": "384–322 BC",
+     "who": "Aristotle",
+     "card": "aristotle-household-economics",
+     "also": [
+      "galbraith-ideas-time-place"
+     ],
+     "text": "Economics (oikonomia) is part of ethics and politics: how a household provides for the good life, not a separate science.",
+     "shift": "economics inside ethics"
+    },
+    {
+     "when": "1759–1776",
+     "who": "Adam Smith",
+     "card": "smith-legacy-not-laissez-faire",
+     "also": [
+      "smith-moral-sentiments-justice",
+      "scottish-enlightenment-four-stages"
+     ],
+     "text": "Unlike Aristotle's household ethics, political economy studies a whole commercial society, but still as moral philosophy: sympathy and justice hold it together.",
+     "shift": "household → commercial society"
+    },
+    {
+     "when": "1817",
+     "who": "David Ricardo",
+     "card": "ricardo-labour-theory-of-value",
+     "also": [
+      "galbraith-economists-ruling-class"
+     ],
+     "text": "Against Smith's broad moral and historical approach: Ricardo deduces abstract laws from few assumptions, the model for later economics.",
+     "shift": "moral philosophy → deduction"
+    },
+    {
+     "when": "1848",
+     "who": "John Stuart Mill",
+     "card": "js-mill-production-vs-distribution",
+     "also": [],
+     "text": "Softens Ricardo's iron laws: production follows natural laws, but distribution is a human institution, so political economy keeps a reforming, moral side.",
+     "shift": "natural production, human distribution"
+    },
+    {
+     "when": "1871",
+     "who": "William Stanley Jevons",
+     "card": "jevons-mathematical-science",
+     "also": [
+      "walras-general-equilibrium"
+     ],
+     "text": "Unlike Mill's political economy, economics must be mathematical, studying people as they are, not as they ought to be.",
+     "shift": "political economy → economics"
+    },
+    {
+     "when": "1883",
+     "who": "Menger vs Schmoller",
+     "card": "menger-methodenstreit",
+     "also": [
+      "schmoller-historical-method",
+      "list-national-system"
+     ],
+     "text": "The abstract turn is challenged: in the Methodenstreit, Menger defends exact theory against Schmoller's historical school, which wants facts first and social reform.",
+     "shift": "theory vs history"
+    },
+    {
+     "when": "1890",
+     "who": "Alfred Marshall",
+     "card": "marshall-economics-science",
+     "also": [],
+     "text": "Bridges the split: economics studies 'the ordinary business of life', exact like Menger but realistic and useful like the historians.",
+     "shift": "exact but realistic"
+    },
+    {
+     "when": "1962",
+     "who": "Thomas Kuhn",
+     "card": "kuhn-paradigms",
+     "also": [
+      "hall-policy-paradigm",
+      "galbraith-vested-interest-forecasting"
+     ],
+     "text": "Unlike a picture of steady scientific progress, science works inside paradigms that are overthrown in revolutions when anomalies pile up.",
+     "shift": "progress → paradigm shifts"
+    },
+    {
+     "when": "2017",
+     "who": "Kate Raworth",
+     "card": "raworth-lost-goals",
+     "also": [
+      "backhouse-heterodox",
+      "lund-critics-mainstream"
+     ],
+     "text": "Against economics as a value-free 'positive' science: by dropping its goals, it let GDP growth fill the gap; it must state its ends again.",
+     "shift": "value-free → goals again"
+    }
+   ],
+   "debate": "Should economics be an abstract, value-free science (Ricardo, Jevons, Menger) or a historical, moral and political study of society (Smith, Schmoller, Raworth)?"
+  },
+  {
+   "id": "free-trade",
+   "title": "Free trade vs protection",
+   "group": "Economics",
+   "asks": [
+    "Is mercantilism back?",
+    "Does free trade benefit every nation?",
+    "How has thinking about international trade changed since the 1600s?"
+   ],
+   "summary": "Trade is first a natural right, then a contest for treasure. Hume, Smith and Ricardo make it mutual gain; List says only for the strong; Keynes ties it to peace; Trump's tariffs revive mercantilism.",
+   "steps": [
+    {
+     "when": "1609",
+     "who": "Hugo Grotius",
+     "card": "grotius-mare-liberum",
+     "also": [
+      "grotius-legacy-empire"
+     ],
+     "text": "The sea belongs to no one, so every nation has a natural right to sail and trade freely; written to defend Dutch commerce.",
+     "shift": "a natural right to trade"
+    },
+    {
+     "when": "c. 1630",
+     "who": "Thomas Mun",
+     "card": "mun-balance-of-trade",
+     "also": [
+      "mercantilists-what-is-mercantilism"
+     ],
+     "text": "Unlike Grotius's open commerce, trade is a contest: a nation gains treasure only by exporting more than it imports.",
+     "shift": "trade as a contest"
+    },
+    {
+     "when": "1752",
+     "who": "David Hume",
+     "card": "hume-against-mercantilism",
+     "also": [],
+     "text": "Against the mercantilists: a surplus brings in money, which raises prices and erodes the surplus, so hoarding gold through trade defeats itself.",
+     "shift": "surpluses defeat themselves"
+    },
+    {
+     "when": "1776",
+     "who": "Adam Smith",
+     "card": "smith-mercantilism-critique",
+     "also": [],
+     "text": "Builds on Hume: trade restrictions serve particular merchants, not the nation; free competition is what makes a nation wealthy.",
+     "shift": "protection serves merchants"
+    },
+    {
+     "when": "1817",
+     "who": "David Ricardo",
+     "card": "ricardo-free-trade-corn-laws",
+     "also": [],
+     "text": "Goes beyond Smith: comparative advantage means nations gain from trade; repeal the Corn Laws so cheap food protects profits and growth.",
+     "shift": "comparative advantage"
+    },
+    {
+     "when": "1841",
+     "who": "Friedrich List",
+     "card": "list-national-system",
+     "also": [],
+     "text": "Against Ricardo's universal case: free trade suits only strong nations like Britain; catching-up nations must first protect young industries.",
+     "shift": "free trade only for the strong"
+    },
+    {
+     "when": "1936",
+     "who": "John Maynard Keynes",
+     "card": "keynes-peace-trade",
+     "also": [],
+     "text": "Unlike List's rivalry, countries that secure full employment at home no longer fight over export markets, so trade can become peaceful.",
+     "shift": "full employment → peaceful trade"
+    },
+    {
+     "when": "2018",
+     "who": "Muhammad Usman Ghani",
+     "card": "ghani-mercantilism-back",
+     "also": [
+      "ghani-trade-wars-fail"
+     ],
+     "text": "After the postwar order built to bury mercantilism, Trump's tariffs revive it; history shows trade wars fail, from the 1930s onwards.",
+     "shift": "mercantilism reborn"
+    }
+   ],
+   "debate": "Is trade positive-sum exchange (Grotius, Hume, Smith, Ricardo) or a contest for national power (Mun, List, Trump)? Free trade for all, or only for the strong?"
+  },
+  {
+   "id": "social-contract",
+   "title": "The social contract and the origin of the state",
+   "group": "Politics & the state",
+   "asks": [
+    "Why do we need a state?",
+    "Is the state natural or artificial?",
+    "What makes political authority legitimate?"
+   ],
+   "summary": "The ancients see the state as natural. Contract thinkers build it from individual consent: for security (Hobbes), rights (Locke) or freedom (Rousseau). Burke, Marx and Weber reject or reframe the contract.",
+   "steps": [
+    {
+     "when": "384–322 BC",
+     "who": "Aristotle",
+     "card": "aristotle-polis-natural",
+     "also": [],
+     "text": "The polis exists by nature: humans are political animals and can live the good life only in the city. No contract is needed.",
+     "shift": "the state is natural"
+    },
+    {
+     "when": "54–51 BC",
+     "who": "Cicero",
+     "card": "cicero-res-publica",
+     "also": [
+      "cicero-natural-law-rome"
+     ],
+     "text": "Like Aristotle, people join from natural sociability, but the commonwealth is a 'compact of justice' and shared interest: a proto-contract limiting rulers.",
+     "shift": "nature + a compact of justice"
+    },
+    {
+     "when": "1625",
+     "who": "Hugo Grotius",
+     "card": "grotius-sociability-contract",
+     "also": [
+      "grotius-subjective-rights"
+     ],
+     "text": "Unlike Cicero, authority starts with free individuals: a people may choose any government by agreement, even absolute rule, with little right of resistance.",
+     "shift": "authority from individuals"
+    },
+    {
+     "when": "1651",
+     "who": "Thomas Hobbes",
+     "card": "hobbes-covenant",
+     "also": [
+      "hobbes-state-of-nature",
+      "hobbes-why-state"
+     ],
+     "text": "Unlike Grotius's natural sociability, fear of a war of all against all drives the contract; the sovereign stands outside it, so cannot breach it.",
+     "shift": "fear → absolute sovereign"
+    },
+    {
+     "when": "1689",
+     "who": "John Locke",
+     "card": "locke-consent-social-contract",
+     "also": [
+      "locke-limited-government-revolution"
+     ],
+     "text": "Against Hobbes's absolutism: the state of nature is only inconvenient, so consent creates limited government, and rulers who break their trust may be resisted.",
+     "shift": "consent → limited government"
+    },
+    {
+     "when": "1762",
+     "who": "Jean-Jacques Rousseau",
+     "card": "rousseau-general-will",
+     "also": [
+      "rousseau-forced-to-be-free"
+     ],
+     "text": "Unlike Locke's government on trust, the people themselves are sovereign: each gives himself wholly to the community and obeys only the general will.",
+     "shift": "the people are sovereign"
+    },
+    {
+     "when": "1790",
+     "who": "Edmund Burke",
+     "card": "burke-inheritance-1688",
+     "also": [
+      "burke-fallibility-against-reason"
+     ],
+     "text": "Against contracts drawn from abstract reason: liberties are an inheritance tested by time, not rights each generation may choose or rewrite.",
+     "shift": "contract → inheritance"
+    },
+    {
+     "when": "1848",
+     "who": "Karl Marx",
+     "card": "marx-class-struggle",
+     "also": [
+      "marx-communism-real-freedom"
+     ],
+     "text": "Unlike all contract theories, the state is no neutral agreement but a tool of the ruling class; once classes vanish it loses its political character.",
+     "shift": "state = class rule"
+    },
+    {
+     "when": "1919–1922",
+     "who": "Max Weber",
+     "card": "weber-state-authority-bureaucracy",
+     "also": [],
+     "text": "Unlike Marx, defines the state by its means, not its purpose: a monopoly of legitimate force, resting on traditional, charismatic or legal-rational authority.",
+     "shift": "purpose → means (legitimate force)"
+    }
+   ],
+   "debate": "Is the state natural (Aristotle, Cicero) or artificial (Hobbes, Locke, Rousseau)? Does consent create absolute power, limited power, or popular sovereignty, or is it class rule (Marx)?"
+  },
+  {
+   "id": "democracy",
+   "title": "How the view of democracy changed",
+   "group": "Politics & the state",
+   "asks": [
+    "How and why has the view on democratic government changed during the history of Western political thought?",
+    "Is democracy the best form of government?",
+    "Is representative government really democratic?"
+   ],
+   "summary": "Democracy moves from the corrupt rule of the ignorant poor to the only legitimate regime. Then the question shifts from whether to have it to how to protect it: from majorities, apathy, its own liberal form, and populists.",
+   "steps": [
+    {
+     "when": "c. 375 BC",
+     "who": "Plato",
+     "card": "plato-philosopher-kings",
+     "also": [
+      "plato-forms-idealism"
+     ],
+     "text": "Ruling needs knowledge of the Good, which few have; democracy hands power to the ignorant many, so philosophers, not the people, should rule.",
+     "shift": "rule by knowledge, not numbers"
+    },
+    {
+     "when": "384–322 BC",
+     "who": "Aristotle",
+     "card": "aristotle-constitutions",
+     "also": [
+      "aristotle-politeia"
+     ],
+     "text": "Unlike Plato's ideal, Aristotle compares real constitutions: 'democracy' is the corrupt rule of the poor for themselves, but a law-bound polity can work.",
+     "shift": "democracy = corrupt form"
+    },
+    {
+     "when": "1748",
+     "who": "Montesquieu",
+     "card": "montesquieu-democracy-virtue",
+     "also": [
+      "montesquieu-small-republic",
+      "montesquieu-people-choose-not-govern",
+      "montesquieu-extreme-equality"
+     ],
+     "text": "Unlike Aristotle's class lens, democracy depends on citizens' virtue and love of equality, so it suits small republics; people should choose rulers, not govern.",
+     "shift": "democracy needs virtue"
+    },
+    {
+     "when": "1762",
+     "who": "Jean-Jacques Rousseau",
+     "card": "rousseau-representation-size",
+     "also": [
+      "rousseau-general-will"
+     ],
+     "text": "Goes further than Montesquieu: sovereignty cannot be represented; the English are free only at elections, so true democracy is direct self-rule.",
+     "shift": "direct popular sovereignty"
+    },
+    {
+     "when": "1788–1819",
+     "who": "Madison & Constant",
+     "card": "madison-federalist-63-representation",
+     "also": [
+      "constant-ancients-moderns"
+     ],
+     "text": "Against Rousseau: large modern states need representation; modern liberty is private, so the people rule through representatives, not assemblies.",
+     "shift": "direct → representative"
+    },
+    {
+     "when": "1835–1840",
+     "who": "Alexis de Tocqueville",
+     "card": "tocqueville-tyranny-of-majority",
+     "also": [
+      "tocqueville-equality-of-conditions",
+      "tocqueville-soft-despotism-m5",
+      "tocqueville-associations"
+     ],
+     "text": "Unlike the debate on institutions, democracy is an unstoppable equality of conditions; its dangers are tyranny of the majority and a mild, all-providing state.",
+     "shift": "regime → social condition"
+    },
+    {
+     "when": "1861",
+     "who": "John Stuart Mill",
+     "card": "js-mill-representative-government",
+     "also": [
+      "js-mill-active-character",
+      "js-mill-free-discussion"
+     ],
+     "text": "Answers Tocqueville: representative democracy is best because it protects everyone's interests and builds active citizens, with free discussion checking the majority.",
+     "shift": "liberal representative democracy"
+    },
+    {
+     "when": "1923",
+     "who": "Carl Schmitt",
+     "card": "schmitt-liberalism-vs-democracy",
+     "also": [
+      "schmitt-identity-rousseau",
+      "schmitt-parliament-crisis"
+     ],
+     "text": "Against Mill's government by discussion: parliamentarism is liberal, not democratic; true democracy is a homogeneous people's identity with its rulers.",
+     "shift": "liberalism ≠ democracy"
+    },
+    {
+     "when": "2017",
+     "who": "Mudde & Kaltwasser",
+     "card": "mudde-kaltwasser-democracy",
+     "also": [
+      "mudde-kaltwasser-definition",
+      "muller-moral-monopoly"
+     ],
+     "text": "Unlike Schmitt, populism is both threat and corrective: democratic in claiming the people's will, but hostile to liberal pluralism.",
+     "shift": "populism: threat and corrective"
+    }
+   ],
+   "debate": "Is democracy the people's will in action (Rousseau, Schmitt, populists) or a liberal system of representation, rights and checks (Montesquieu, Madison, Mill)? Can it protect itself from majorities?"
+  },
+  {
+   "id": "liberty",
+   "title": "What is liberty?",
+   "group": "Politics & the state",
+   "asks": [
+    "How has the concept of liberty changed in Western thought?",
+    "Is freedom freedom from the state, or freedom through it?",
+    "Does economic freedom guarantee political freedom?"
+   ],
+   "summary": "Liberty starts as living by reason, gives way to security, then becomes a natural right, an institutional design, popular self-rule, private enjoyment, a protected individual sphere, and a market condition. Marx calls the liberal version merely formal.",
+   "steps": [
+    {
+     "when": "c. 375 BC",
+     "who": "Plato",
+     "card": "plato-freedom-real-interests",
+     "also": [],
+     "text": "True freedom is living by one's real interests under reason, not doing whatever one wants, so censorship can increase freedom.",
+     "shift": "freedom = rule of reason"
+    },
+    {
+     "when": "1651",
+     "who": "Thomas Hobbes",
+     "card": "hobbes-misery-vs-civil-war",
+     "also": [
+      "hobbes-limits-first-liberal"
+     ],
+     "text": "Unlike Plato, security comes first: subjects hand liberty to an absolute sovereign, because the alternative is civil war, not freedom.",
+     "shift": "security before liberty"
+    },
+    {
+     "when": "1689",
+     "who": "John Locke",
+     "card": "locke-limited-government-revolution",
+     "also": [
+      "locke-equality-natural-law"
+     ],
+     "text": "Against Hobbes: liberty is a natural, inalienable right, protected by settled laws and limited government, and defended by revolution if rulers betray it.",
+     "shift": "liberty as a natural right"
+    },
+    {
+     "when": "1748",
+     "who": "Montesquieu",
+     "card": "montesquieu-separation-of-powers",
+     "also": [],
+     "text": "Unlike Locke's last resort of revolution, liberty comes from design: separate and balance the powers so no one holds them all.",
+     "shift": "liberty by institutional design"
+    },
+    {
+     "when": "1762",
+     "who": "Jean-Jacques Rousseau",
+     "card": "rousseau-forced-to-be-free",
+     "also": [
+      "rousseau-general-will"
+     ],
+     "text": "Against liberty as protection from power: freedom is obeying the general will one shares in, so a dissenter can be 'forced to be free'.",
+     "shift": "freedom = self-rule"
+    },
+    {
+     "when": "1819",
+     "who": "Benjamin Constant",
+     "card": "constant-ancients-moderns",
+     "also": [],
+     "text": "Against Rousseau's ancient model: modern liberty is secure private enjoyment guaranteed by institutions, not constant collective participation.",
+     "shift": "ancient vs modern liberty"
+    },
+    {
+     "when": "1848",
+     "who": "Karl Marx",
+     "card": "marx-communism-real-freedom",
+     "also": [],
+     "text": "Against Constant's private liberty: liberal rights are only formal; while the means of production are private, most people are unfree.",
+     "shift": "formal → real freedom"
+    },
+    {
+     "when": "1859",
+     "who": "John Stuart Mill",
+     "card": "js-mill-harm-principle",
+     "also": [
+      "js-mill-self-regarding-sphere",
+      "js-mill-free-discussion"
+     ],
+     "text": "Unlike Marx's economic freedom, Mill guards the individual sphere, against public opinion too: coercion is allowed only to prevent harm to others.",
+     "shift": "the harm principle"
+    },
+    {
+     "when": "1944–1962",
+     "who": "Hayek & Friedman",
+     "card": "friedman-dual-role",
+     "also": [
+      "hayek-planning-freedom",
+      "friedman-dispersal-power"
+     ],
+     "text": "Unlike Mill's focus on opinion, freedom depends on the market: economic freedom disperses power and is a condition of political freedom.",
+     "shift": "economic freedom = political freedom"
+    }
+   ],
+   "debate": "Negative liberty, freedom from interference (Locke, Constant, Mill, Friedman), vs positive or real liberty, freedom through reason, community or equality (Plato, Rousseau, Marx)."
+  },
+  {
+   "id": "best-government",
+   "title": "The best form of government and the mixed constitution",
+   "group": "Politics & the state",
+   "asks": [
+    "What is the best form of government?",
+    "Why did thinkers favour mixing or separating powers?",
+    "Should power be concentrated or divided?"
+   ],
+   "summary": "From rule by the wise to rule by law and the many, then to mixing monarchy, aristocracy and democracy. Hobbes rejects division; Locke and Montesquieu limit and separate powers; Tocqueville and Mill adapt this to large democracies.",
+   "steps": [
+    {
+     "when": "c. 375 BC",
+     "who": "Plato",
+     "card": "plato-philosopher-kings",
+     "also": [
+      "plato-justice-specialization"
+     ],
+     "text": "The best city is ruled by philosopher-kings who know the Good; authority rests on knowledge, not on consent or force.",
+     "shift": "rule of the wise"
+    },
+    {
+     "when": "384–322 BC",
+     "who": "Aristotle",
+     "card": "aristotle-politeia",
+     "also": [
+      "aristotle-constitutions",
+      "aristotle-rule-of-law"
+     ],
+     "text": "Unlike Plato's ideal, the best practicable regime is a polity: the many ruling for the common good, by law, ruling and being ruled in turn.",
+     "shift": "ideal → best practicable"
+    },
+    {
+     "when": "c. 150 BC",
+     "who": "Polybius",
+     "card": "polybius-mixed-constitution",
+     "also": [
+      "cicero-cycle-of-constitutions"
+     ],
+     "text": "Beyond Aristotle's pure forms: every simple form slides into its corrupt twin, so Rome's mix of consuls, Senate and assemblies is best.",
+     "shift": "pure forms → mixed constitution"
+    },
+    {
+     "when": "54–51 BC",
+     "who": "Cicero",
+     "card": "cicero-mixed-constitution",
+     "also": [
+      "cicero-res-publica",
+      "cicero-license-tyranny"
+     ],
+     "text": "Builds on Polybius: a balanced mix of royal, aristocratic and popular elements gives both equality and stability, as Rome slides towards one-man rule.",
+     "shift": "balance gives stability"
+    },
+    {
+     "when": "1651",
+     "who": "Thomas Hobbes",
+     "card": "hobbes-forms-monarchy",
+     "also": [
+      "hobbes-sovereign-rights"
+     ],
+     "text": "Against the mixed constitution: sovereignty cannot be divided, 'tyranny' is only monarchy disliked, and monarchy is the best form.",
+     "shift": "mixing → undivided sovereignty"
+    },
+    {
+     "when": "1689",
+     "who": "John Locke",
+     "card": "locke-legacy-democracy",
+     "also": [
+      "locke-limited-government-revolution"
+     ],
+     "text": "Against Hobbes: government must be limited by settled laws, with a representative assembly as supreme legislature, and broken trust justifies resistance.",
+     "shift": "limited, legislative supremacy"
+    },
+    {
+     "when": "1748",
+     "who": "Montesquieu",
+     "card": "montesquieu-separation-of-powers",
+     "also": [
+      "montesquieu-intermediate-powers",
+      "montesquieu-esprit-general"
+     ],
+     "text": "Unlike Locke's supreme legislature, liberty needs legislative, executive and judicial powers separated and balanced, with laws that fit each society.",
+     "shift": "separation of powers"
+    },
+    {
+     "when": "1835",
+     "who": "Alexis de Tocqueville",
+     "card": "tocqueville-federal-constitution",
+     "also": [
+      "madison-federalist-63-representation"
+     ],
+     "text": "Builds on Montesquieu's federal idea, but for a large democracy: federalism makes the states the rule, the Union the exception, and fixes failures peacefully.",
+     "shift": "federalism channels the people"
+    },
+    {
+     "when": "1861",
+     "who": "John Stuart Mill",
+     "card": "js-mill-representative-government",
+     "also": [
+      "js-mill-active-character"
+     ],
+     "text": "Moves past Tocqueville's federal checks: the ideally best government gives sovereignty to the whole community, protecting all interests and training active citizens.",
+     "shift": "representative democracy is best"
+    }
+   ],
+   "debate": "Concentrate power for order and good rule (Plato, Hobbes) or divide and mix it for liberty and stability (Polybius, Cicero, Locke, Montesquieu)?"
+  },
+  {
+   "id": "strong-state",
+   "title": "Sovereignty and the strong state",
+   "group": "Politics & the state",
+   "asks": [
+    "What is a strong state? (political and economic aspects)",
+    "Is absolute sovereignty necessary for order?",
+    "When does a strong state become a weak one?"
+   ],
+   "summary": "Strength first means a prince's skill and the king's money, then one undivided sovereign. Others answer that power checked by power is stronger. Tocqueville warns a big state weakens citizens; Weber, Schmitt and fascism redefine strength.",
+   "steps": [
+    {
+     "when": "1513",
+     "who": "Niccolò Machiavelli",
+     "card": "machiavelli-autonomous-politics",
+     "also": [
+      "machiavelli-fortuna-virtu"
+     ],
+     "text": "Politics is freed from Christian morality: the prince builds his stato by assuming men are bad and using skill, fear and force.",
+     "shift": "politics freed from morality"
+    },
+    {
+     "when": "1500s–1700s",
+     "who": "Mercantilist states",
+     "card": "mercantilists-nation-state-origins",
+     "also": [
+      "mercantilists-what-is-mercantilism"
+     ],
+     "text": "Adds the economic side to Machiavelli's stato: kings with a monopoly of force but always short of money make national wealth a tool of power.",
+     "shift": "wealth as state power"
+    },
+    {
+     "when": "1651",
+     "who": "Thomas Hobbes",
+     "card": "hobbes-sovereign-rights",
+     "also": [
+      "hobbes-why-state",
+      "hobbes-misery-vs-civil-war"
+     ],
+     "text": "Unlike Machiavelli's prince, strength rests on consent: people authorise one absolute, undivided sovereign, because covenants without the sword are but words.",
+     "shift": "strength = undivided sovereignty"
+    },
+    {
+     "when": "1748",
+     "who": "Montesquieu",
+     "card": "montesquieu-intermediate-powers",
+     "also": [
+      "montesquieu-separation-of-powers",
+      "locke-limited-government-revolution"
+     ],
+     "text": "Against Hobbes: power must check power; intermediate bodies and separated powers stop monarchy from sliding into despotism.",
+     "shift": "strength through balance"
+    },
+    {
+     "when": "1776",
+     "who": "Adam Smith",
+     "card": "smith-natural-liberty-state-duties",
+     "also": [],
+     "text": "Montesquieu's limits, applied to the economy: the state does few things, justice, defence and public works, but markets depend on them.",
+     "shift": "few duties, done well"
+    },
+    {
+     "when": "1840",
+     "who": "Alexis de Tocqueville",
+     "card": "tocqueville-soft-despotism",
+     "also": [
+      "tocqueville-old-regime-france"
+     ],
+     "text": "Unlike Smith's limited state, the danger is a state doing too much: a mild, all-providing central power that keeps citizens childlike and weak.",
+     "shift": "big state, weak citizens"
+    },
+    {
+     "when": "1919–1922",
+     "who": "Max Weber",
+     "card": "weber-state-authority-bureaucracy",
+     "also": [
+      "weber-iron-cage"
+     ],
+     "text": "Unlike Tocqueville's fear of centralisation, strength is capacity: a monopoly of legitimate force and a precise legal-rational bureaucracy.",
+     "shift": "strength = rational capacity"
+    },
+    {
+     "when": "1923–1939",
+     "who": "Carl Schmitt",
+     "card": "schmitt-nation-identity-grossraum",
+     "also": [
+      "schmitt-homogeneity",
+      "schmitt-acclamation"
+     ],
+     "text": "Against Weber's legal-rational order: strength comes from a homogeneous people acclaiming its leader against the foreign, and a German Großraum.",
+     "shift": "strength = homogeneous people"
+    },
+    {
+     "when": "1932–1945",
+     "who": "Gentile & the Nazi state",
+     "card": "gentile-total-state",
+     "also": [
+      "muller-biocracy-death-of-state",
+      "dugin-kherson-russian-idea"
+     ],
+     "text": "Beyond Schmitt: Gentile's total state contains everything, yet the Nazi version dissolved state and law into racial mobilisation and chaos.",
+     "shift": "total state → no state"
+    }
+   ],
+   "debate": "Is a strong state one that concentrates power (Hobbes, Schmitt, Gentile) or one limited and balanced enough to last (Montesquieu, Smith)? Big is not the same as strong (Tocqueville)."
+  },
+  {
+   "id": "war-order",
+   "title": "War and international order",
+   "group": "Politics & the state",
+   "asks": [
+    "Why do wars happen, and can they be prevented?",
+    "Is international politics a state of anarchy?",
+    "Compare realist, Marxist and liberal explanations of war"
+   ],
+   "summary": "Grotius puts war under law; Hobbes sees states in anarchy. Lenin blames capitalism, Hitler makes war a law of life, Keynes ties peace to full employment, and realists explain war by human nature (Morgenthau) or system structure (Waltz).",
+   "steps": [
+    {
+     "when": "1625",
+     "who": "Hugo Grotius",
+     "card": "grotius-just-war",
+     "also": [
+      "grotius-natural-law"
+     ],
+     "text": "War can be put under law: it is just only to enforce rights, and even war must follow rules; natural law binds states.",
+     "shift": "war under law"
+    },
+    {
+     "when": "1651",
+     "who": "Thomas Hobbes",
+     "card": "hobbes-international-anarchy",
+     "also": [],
+     "text": "Against Grotius's law-bound society of states: with no common power above them, states stay in a state of nature, so no lasting peace.",
+     "shift": "law → anarchy"
+    },
+    {
+     "when": "1916",
+     "who": "Vladimir Lenin",
+     "card": "lenin-war-redivision",
+     "also": [
+      "lenin-imperialism-stage",
+      "kautsky-ultra-imperialism"
+     ],
+     "text": "Unlike Hobbes's anarchy, war has an economic cause: monopoly capitalism grows unevenly, so redividing a fully divided world means war.",
+     "shift": "war from capitalism"
+    },
+    {
+     "when": "1925–1939",
+     "who": "Adolf Hitler",
+     "card": "hitler-lebensraum-mein-kampf",
+     "also": [
+      "hitler-1939-speech",
+      "weikart-race-over-economics"
+     ],
+     "text": "Unlike Lenin's capitalist cause, war is the unalterable law of life: peoples struggle for soil, and land belongs to the strong.",
+     "shift": "war as law of life"
+    },
+    {
+     "when": "1936",
+     "who": "John Maynard Keynes",
+     "card": "keynes-peace-trade",
+     "also": [],
+     "text": "Against war as fate: if countries secure full employment at home, they need not fight over export markets, so trade can be peaceful.",
+     "shift": "full employment → peace"
+    },
+    {
+     "when": "1948",
+     "who": "Hans Morgenthau",
+     "card": "morgenthau-interest-power",
+     "also": [
+      "morgenthau-animus-dominandi",
+      "morgenthau-morality-prudence"
+     ],
+     "text": "Against liberal hopes in law and trade: the human drive to dominate makes politics a struggle for power; states act on interest defined as power.",
+     "shift": "human nature → power politics"
+    },
+    {
+     "when": "1959–1979",
+     "who": "Kenneth Waltz",
+     "card": "waltz-neorealism-vs-realism",
+     "also": [
+      "waltz-three-images",
+      "waltz-anarchy-security-dilemma",
+      "waltz-nuclear-deterrence"
+     ],
+     "text": "Unlike Morgenthau's human nature, war recurs because of structure: in anarchy states seek security, and their defensive moves frighten others.",
+     "shift": "human nature → system structure"
+    },
+    {
+     "when": "2021–2022",
+     "who": "Vladimir Putin",
+     "card": "putin-anti-russia",
+     "also": [
+      "putin-historical-unity",
+      "dugin-kherson-russian-idea"
+     ],
+     "text": "Unlike Waltz's pure security logic, Putin justifies war with security (a Western 'anti-Russia' in Ukraine) and identity (one historical people).",
+     "shift": "security + identity"
+    }
+   ],
+   "debate": "Is war caused by human nature (Hobbes, Morgenthau), the economic system (Lenin), or the anarchic structure of states (Waltz)? Can law, trade or deterrence tame it?"
+  },
+  {
+   "id": "nationalism",
+   "title": "Nationalism: from culture to state",
+   "group": "Society & identity",
+   "asks": [
+    "Where does nationalism come from, and is it dangerous?",
+    "Do nations create nationalism, or nationalism nations?",
+    "How did nationalism change from Herder to Putin?"
+   ],
+   "summary": "Nationalism starts as a peaceful cultural pluralism (Herder), turns political and exclusive (Fichte), economic (List), mythical (Mussolini) and racial (Hitler). Modernists call it a construction; Putin revives it as ancient unity.",
+   "steps": [
+    {
+     "when": "1770s–1790s",
+     "who": "Johann Gottfried Herder",
+     "card": "herder-language-nation",
+     "also": [
+      "herder-cultural-pluralism",
+      "herder-nations-not-states"
+     ],
+     "text": "Against Enlightenment universal reason: language and culture make each people a nation; all nations are of equal worth, so conquest and empire are unnatural.",
+     "shift": "reason → cultural nations"
+    },
+    {
+     "when": "1808",
+     "who": "Johann Gottlieb Fichte",
+     "card": "fichte-exclusive-nationalism",
+     "also": [],
+     "text": "Turns Herder's peaceful cultural nation political: Germans are uniquely authentic and must assert their nation against the foreigner.",
+     "shift": "cultural → exclusive, political"
+    },
+    {
+     "when": "1841",
+     "who": "Friedrich List",
+     "card": "list-national-system",
+     "also": [],
+     "text": "Unlike Fichte's spiritual nation, List makes the nation an economic unit: catching-up nations protect young industries before free trade.",
+     "shift": "the nation as economic unit"
+    },
+    {
+     "when": "1908–1922",
+     "who": "Sorel & Mussolini",
+     "card": "mussolini-myth-nation-war",
+     "also": [
+      "sorel-myth-violence"
+     ],
+     "text": "Unlike List's development project, the nation becomes a myth and a faith that mobilises the masses, and war ennobles nations.",
+     "shift": "nation as myth"
+    },
+    {
+     "when": "1925",
+     "who": "Adolf Hitler",
+     "card": "hitler-race-and-space",
+     "also": [
+      "payne-italy-germany-race"
+     ],
+     "text": "Unlike Mussolini's nation, Hitler makes race the unit: history is racial struggle for living space, and one blood demands one Reich.",
+     "shift": "nation → race"
+    },
+    {
+     "when": "1982",
+     "who": "John Breuilly",
+     "card": "breuilly-nationalist-ideology",
+     "also": [
+      "breuilly-historicism"
+     ],
+     "text": "Unlike nationalists' claims that nations are natural, nationalism is a modern pseudo-solution, joining cultural and political nation by a sleight of hand.",
+     "shift": "natural → constructed"
+    },
+    {
+     "when": "2021",
+     "who": "Vladimir Putin",
+     "card": "putin-historical-unity",
+     "also": [
+      "putin-anti-russia",
+      "dugin-kherson-russian-idea"
+     ],
+     "text": "Against the modernist view, Putin treats the nation as ancient: Russians and Ukrainians are one people, and Ukraine is a Soviet creation.",
+     "shift": "nationalism as historical unity"
+    }
+   ],
+   "debate": "Is the nation a natural cultural community (Herder, Fichte, Putin) or a modern political construction (Breuilly)? Peaceful and pluralist (Herder) or exclusive and aggressive (Fichte, Hitler)?"
+  },
+  {
+   "id": "fascism",
+   "title": "Fascism, totalitarianism and the friend–enemy logic",
+   "group": "Society & identity",
+   "asks": [
+    "What is fascism, and where did it come from?",
+    "How did fascism respond to liberal mass democracy?",
+    "Is the friend–enemy logic still alive today?"
+   ],
+   "summary": "Fascism assembles pre-1914 racism and Sorel's myth of violence into a nationalist faith (Mussolini), Schmitt gives it concepts, Nazism makes it racial, Gentile makes it total. It failed its own test, war, but its pieces survive.",
+   "steps": [
+    {
+     "when": "1850s–1914",
+     "who": "Social Darwinists & racists (via Payne)",
+     "card": "payne-genealogy-racism",
+     "also": [
+      "ratzel-haushofer-lebensraum"
+     ],
+     "text": "Before 1914 all of fascism's parts are already voiced: social Darwinism, the racism of Gobineau and Chamberlain, and a revolt against positivism.",
+     "shift": "the pieces before 1914"
+    },
+    {
+     "when": "1908",
+     "who": "Georges Sorel",
+     "card": "sorel-myth-violence",
+     "also": [],
+     "text": "Adds the method: masses move by myths, not truth, and violence is creative; his polarised camps foreshadow Schmitt's friend–enemy thinking.",
+     "shift": "myth and violence"
+    },
+    {
+     "when": "1922–1932",
+     "who": "Benito Mussolini",
+     "card": "mussolini-myth-nation-war",
+     "also": [
+      "payne-definition-fascism"
+     ],
+     "text": "Unlike Sorel's class myth of the general strike, the nation is the myth: a faith and passion, with war as the highest test.",
+     "shift": "class myth → national myth"
+    },
+    {
+     "when": "1923–1939",
+     "who": "Carl Schmitt",
+     "card": "schmitt-nation-identity-grossraum",
+     "also": [
+      "schmitt-homogeneity",
+      "schmitt-contradiction"
+     ],
+     "text": "Unlike Mussolini's rhetoric, a jurist's concepts: politics as friend against enemy, democracy as a homogeneous people's identity with its rulers, not discussion.",
+     "shift": "friend vs enemy"
+    },
+    {
+     "when": "1925",
+     "who": "Adolf Hitler",
+     "card": "hitler-race-and-space",
+     "also": [
+      "payne-italy-germany-race"
+     ],
+     "text": "Unlike Italian fascism's national myth, Nazism is a racial revolution: history is races fighting for space, so the enemy is biological.",
+     "shift": "nation → race"
+    },
+    {
+     "when": "1932",
+     "who": "Giovanni Gentile",
+     "card": "gentile-total-state",
+     "also": [],
+     "text": "Unlike Hitler's race, Gentile centres the state: an ethical whole, 'everything in the state', which he calls the truly democratic state.",
+     "shift": "the total state"
+    },
+    {
+     "when": "1933–1945",
+     "who": "Nazi rule (via Müller)",
+     "card": "muller-biocracy-death-of-state",
+     "also": [
+      "muller-grossraum-paradox",
+      "muller-fascism-mass-democracy"
+     ],
+     "text": "Unlike Gentile's total state, Nazi rule dissolved state and law into racial biology: morality only for Volksgenossen, mobilisation without institutions.",
+     "shift": "total state → concrete chaos"
+    },
+    {
+     "when": "after 1945",
+     "who": "Stanley Payne",
+     "card": "payne-end-of-fascism",
+     "also": [
+      "payne-definition-fascism"
+     ],
+     "text": "Fascism glorified war and failed that test, so later movements cannot repeat its full pattern; only pieces like the friend–enemy logic survive.",
+     "shift": "pattern dead, pieces survive"
+    },
+    {
+     "when": "2022",
+     "who": "Alexander Dugin",
+     "card": "dugin-kherson-russian-idea",
+     "also": [
+      "putin-anti-russia"
+     ],
+     "text": "Revives the pieces Payne said survive: a Schmittian dictator, one official ideology, and the West as a 'satanic' civilisational enemy.",
+     "shift": "friend–enemy goes civilisational"
+    }
+   ],
+   "debate": "Was fascism a real ideological innovation answering mass democracy (Müller, Payne) or myth and violence without coherent ideas? Is its friend–enemy logic gone or alive?"
+  },
+  {
+   "id": "imperialism",
+   "title": "Imperialism and geopolitics",
+   "group": "Society & identity",
+   "asks": [
+    "Is imperialism a policy choice or a stage of capitalism?",
+    "How have thinkers justified or criticised empire?",
+    "Why do states seek territory?"
+   ],
+   "summary": "Early modern natural law and property theory justify colonies; Marx and Mill see empire as harsh progress. Ratzel makes space biological, Lenin makes empire a stage of capitalism, Hitler makes it racial, Putin makes it historical.",
+   "steps": [
+    {
+     "when": "1609–1625",
+     "who": "Hugo Grotius",
+     "card": "grotius-legacy-empire",
+     "also": [
+      "grotius-mare-liberum"
+     ],
+     "text": "Writing for the Dutch East India Company: free seas and natural law, but his ideas of occupation and punishment later justify European empire.",
+     "shift": "natural law serves empire"
+    },
+    {
+     "when": "1689",
+     "who": "John Locke",
+     "card": "locke-property-labour",
+     "also": [],
+     "text": "Builds on Grotius's occupation: land not intensively farmed, as in America, belongs to whoever labours on it, siding with the colonist.",
+     "shift": "labour justifies taking land"
+    },
+    {
+     "when": "1853–1859",
+     "who": "Marx (and Mill)",
+     "card": "marx-india-colonialism",
+     "also": [
+      "js-mill-civilisation-limits"
+     ],
+     "text": "Unlike Locke's justification, Marx calls British rule in India barbaric yet progressive; Mill accepts despotism over 'backward' peoples if it improves them.",
+     "shift": "empire as brutal progress"
+    },
+    {
+     "when": "1890s–1920s",
+     "who": "Ratzel & Haushofer",
+     "card": "ratzel-haushofer-lebensraum",
+     "also": [],
+     "text": "Unlike Marx's economic lens, states are organisms that must grow or die, so peoples struggle for living space (Lebensraum).",
+     "shift": "the state as organism"
+    },
+    {
+     "when": "1914",
+     "who": "Karl Kautsky",
+     "card": "kautsky-ultra-imperialism",
+     "also": [],
+     "text": "Unlike Ratzel's biological necessity, imperialism is just one policy; the great powers could even form a cartel and end the arms race.",
+     "shift": "imperialism as a choice"
+    },
+    {
+     "when": "1916",
+     "who": "Vladimir Lenin",
+     "card": "lenin-imperialism-stage",
+     "also": [
+      "lenin-vs-kautsky",
+      "lenin-war-redivision",
+      "lenin-parasitism-labour-aristocracy"
+     ],
+     "text": "Against Kautsky: imperialism is capitalism's monopoly stage, not a choice; once the world is divided, uneven growth makes war over redivision inevitable.",
+     "shift": "choice → stage of capitalism"
+    },
+    {
+     "when": "1925–1939",
+     "who": "Adolf Hitler",
+     "card": "hitler-lebensraum-mein-kampf",
+     "also": [
+      "weikart-race-over-economics",
+      "muller-grossraum-paradox"
+     ],
+     "text": "Unlike Lenin's economic stage, race decides: land belongs to the strong, and conquered land, not its people, is to be Germanised.",
+     "shift": "economics → race and space"
+    },
+    {
+     "when": "2021",
+     "who": "Vladimir Putin",
+     "card": "putin-historical-unity",
+     "also": [
+      "putin-anti-russia",
+      "dugin-kherson-russian-idea"
+     ],
+     "text": "Unlike Hitler's open racial conquest, Putin claims historical unity: Ukraine is 'historical Russian land', and Western influence there is an 'anti-Russia'.",
+     "shift": "empire as historical unity"
+    }
+   ],
+   "debate": "Is imperialism driven by economics (Marx, Lenin, Kautsky) or by race, space and identity (Ratzel, Hitler, Putin)? A necessity (Lenin) or a choice (Kautsky)?"
+  },
+  {
+   "id": "gender",
+   "title": "Gender equality",
+   "group": "Society & identity",
+   "asks": [
+    "How has the case for women's equality developed?",
+    "Did 'the people' include women?",
+    "Is gender natural or socially constructed?"
+   ],
+   "summary": "From Aristotle's natural hierarchy to Wollstonecraft's claim that women share reason, the Mills' liberal equality and Pankhurst's militancy. Pateman then argues equal rights alone cannot undo a hidden sexual contract.",
+   "steps": [
+    {
+     "when": "c. 375 BC",
+     "who": "Plato",
+     "card": "plato-guardians-women-property",
+     "also": [],
+     "text": "Women with the same natural talents should get the same education and jobs as male guardians: radical, but only for the ruling class.",
+     "shift": "equal talent, equal role"
+    },
+    {
+     "when": "384–322 BC",
+     "who": "Aristotle",
+     "card": "aristotle-natural-slavery",
+     "also": [],
+     "text": "Against Plato: the household has natural hierarchies, and husbands rule wives by nature, as masters rule slaves.",
+     "shift": "natural hierarchy"
+    },
+    {
+     "when": "1689",
+     "who": "John Locke",
+     "card": "locke-filmer-women",
+     "also": [],
+     "text": "Unlike Aristotle, political power is not fatherly power and both sexes bear God's image; yet Locke stays inconsistent on wives' subordination.",
+     "shift": "against patriarchal power"
+    },
+    {
+     "when": "1792",
+     "who": "Mary Wollstonecraft",
+     "card": "wollstonecraft-parity-of-reasoning",
+     "also": [
+      "wollstonecraft-education",
+      "wollstonecraft-vs-rousseau",
+      "wollstonecraft-civic-virtue"
+     ],
+     "text": "Goes past Locke: if rights rest on reason and women reason, excluding them is tyranny; women's weakness comes from education, not nature.",
+     "shift": "rights of man → of woman"
+    },
+    {
+     "when": "1840",
+     "who": "Alexis de Tocqueville",
+     "card": "tocqueville-religion-women",
+     "also": [],
+     "text": "Unlike Wollstonecraft, democracy needs women confined to a strictly ordered home, whose morals restrain restless democratic desires.",
+     "shift": "women as democracy's anchor"
+    },
+    {
+     "when": "1851",
+     "who": "Harriet Taylor Mill",
+     "card": "harriet-taylor-mill-justice",
+     "also": [
+      "harriet-taylor-mill-proper-sphere",
+      "harriet-taylor-mill-custom-force"
+     ],
+     "text": "Against separate spheres: democrats who exclude women contradict themselves; no one may fix another's 'proper sphere', so open every occupation.",
+     "shift": "no 'proper sphere'"
+    },
+    {
+     "when": "1869",
+     "who": "John Stuart Mill",
+     "card": "js-mill-subjection-of-women",
+     "also": [
+      "js-mill-benefits-of-equality"
+     ],
+     "text": "Builds on Taylor Mill: women's legal subordination is wrong and blocks progress; yet Mill still sees the domestic division of labour as generally suitable.",
+     "shift": "legal equality, domestic limits"
+    },
+    {
+     "when": "1913",
+     "who": "Emmeline Pankhurst",
+     "card": "pankhurst-revolution-logic",
+     "also": [
+      "pankhurst-grievances-vote",
+      "pankhurst-consent",
+      "pankhurst-property-not-life"
+     ],
+     "text": "Unlike the Mills' arguments, argument has failed: voteless women can only submit or revolt, so militancy against property is justified.",
+     "shift": "argument → militancy"
+    },
+    {
+     "when": "1988–1989",
+     "who": "Carole Pateman",
+     "card": "pateman-wollstonecrafts-dilemma",
+     "also": [
+      "pateman-two-dimensions",
+      "butler-gender-performativity"
+     ],
+     "text": "Unlike the vote campaign, equal rights are not enough: a hidden sexual contract gives men power, so women face a dilemma between equality and difference.",
+     "shift": "rights → sexual contract"
+    }
+   ],
+   "debate": "Equality through sameness (Wollstonecraft, the Mills: women reason like men) or through recognising difference (Pankhurst, Pateman's dilemma)? Is gender nature or social construction?"
+  },
+  {
+   "id": "class-inequality",
+   "title": "Class, property and inequality",
+   "group": "Society & identity",
+   "asks": [
+    "Is inequality natural or made by society?",
+    "How has the view of class and inequality changed from Aristotle to Piketty?",
+    "Should inequality be reformed, abolished or accepted?"
+   ],
+   "summary": "Inequality goes from natural (Aristotle) to legitimate if earned by labour (Locke), to a social corruption (Rousseau), an economic law (Ricardo), a reformable choice (Mill), class exploitation (Marx), and a long-run tendency of capital (Piketty).",
+   "steps": [
+    {
+     "when": "384–322 BC",
+     "who": "Aristotle",
+     "card": "aristotle-natural-slavery",
+     "also": [],
+     "text": "Inequality is natural: some are born to rule and others to obey, as masters over slaves and husbands over wives.",
+     "shift": "inequality is natural"
+    },
+    {
+     "when": "1689",
+     "who": "John Locke",
+     "card": "locke-property-labour",
+     "also": [
+      "locke-equality-natural-law"
+     ],
+     "text": "Unlike Aristotle, all are born equal; but labour creates property, so unequal property is legitimate if enough is left for others.",
+     "shift": "equal birth, earned property"
+    },
+    {
+     "when": "1755",
+     "who": "Jean-Jacques Rousseau",
+     "card": "rousseau-born-free-inequality",
+     "also": [],
+     "text": "Against Locke: natural differences are harmless; society, through property, force and fraud, creates the inequality of rich and poor.",
+     "shift": "inequality is social"
+    },
+    {
+     "when": "1817",
+     "who": "David Ricardo",
+     "card": "ricardo-iron-law-of-wages",
+     "also": [
+      "ricardo-differential-rent",
+      "galbraith-economists-ruling-class"
+     ],
+     "text": "Unlike Rousseau's moral protest, inequality is an economic law: wages tend to subsistence while landlords gain, so interference is pointless.",
+     "shift": "inequality as economic law"
+    },
+    {
+     "when": "1848",
+     "who": "John Stuart Mill",
+     "card": "js-mill-production-vs-distribution",
+     "also": [
+      "js-mill-laissez-faire-exceptions"
+     ],
+     "text": "Against Ricardo's iron laws: only production follows natural laws; distribution is a human institution, so inequality can be reformed.",
+     "shift": "distribution is a choice"
+    },
+    {
+     "when": "1848–1867",
+     "who": "Karl Marx",
+     "card": "marx-class-struggle",
+     "also": [
+      "marx-exploitation-surplus-value",
+      "marx-communism-real-freedom"
+     ],
+     "text": "Unlike Mill's reform, class struggle drives history; the state serves the bourgeoisie, so only abolishing private property ends exploitation.",
+     "shift": "reform → revolution"
+    },
+    {
+     "when": "1936",
+     "who": "John Maynard Keynes",
+     "card": "keynes-inequality",
+     "also": [
+      "keynes-euthanasia-rentier"
+     ],
+     "text": "Unlike Marx, no revolution: great inequality loses its excuse because growth does not need the rich's saving, and low interest slowly ends the rentier.",
+     "shift": "inequality is unnecessary"
+    },
+    {
+     "when": "2013–2014",
+     "who": "Thomas Piketty",
+     "card": "piketty-capital-concentration",
+     "also": [
+      "cassidy-gilens-page-oligarchy"
+     ],
+     "text": "Unlike Keynes's hope that the rentier would fade, over 250 years capital grew faster than the economy, except after the wars, so wealth concentrates.",
+     "shift": "r > g: capital concentrates"
+    }
+   ],
+   "debate": "Is inequality natural or useful (Aristotle, Locke, Ricardo) or made by institutions and open to change (Rousseau, Mill, Marx, Piketty)? Reform or revolution?"
+  },
+  {
+   "id": "religion-society",
+   "title": "Religion, culture and society",
+   "group": "Society & identity",
+   "asks": [
+    "Does religion hold society together or hold it back?",
+    "What made the modern West? Weber vs Marx",
+    "Do culture and ideas shape the economy and politics?"
+   ],
+   "summary": "Politics first serves God; Machiavelli and Grotius free it from theology, Locke privatises belief. Montesquieu and Tocqueville show culture shapes laws; Marx reverses this; Weber and Durkheim found sociology on religion's social role.",
+   "steps": [
+    {
+     "when": "413–426",
+     "who": "Augustine",
+     "card": "augustine-two-cities",
+     "also": [
+      "aquinas-cosmopolis"
+     ],
+     "text": "Two cities, God's and man's: natural law is divine law, true freedom exists only in Paradise, and earthly slavery punishes sin.",
+     "shift": "politics under God"
+    },
+    {
+     "when": "1513",
+     "who": "Niccolò Machiavelli",
+     "card": "machiavelli-autonomous-politics",
+     "also": [],
+     "text": "Against the Christian 'mirror for princes': politics is its own sphere with its own rules, judged by success, not religious virtue.",
+     "shift": "politics freed from religion"
+    },
+    {
+     "when": "1625",
+     "who": "Hugo Grotius",
+     "card": "grotius-impious-hypothesis",
+     "also": [],
+     "text": "Unlike Machiavelli's break with morality, keeps natural law but lifts it above religious quarrels: it would bind even if there were no God.",
+     "shift": "natural law without God"
+    },
+    {
+     "when": "1689",
+     "who": "John Locke",
+     "card": "locke-toleration",
+     "also": [],
+     "text": "Builds on Grotius's secular turn: the state has no business in belief, which cannot be coerced; yet atheists and Catholics are not tolerated.",
+     "shift": "religion becomes private"
+    },
+    {
+     "when": "1748",
+     "who": "Montesquieu",
+     "card": "montesquieu-esprit-general",
+     "also": [
+      "montesquieu-climate"
+     ],
+     "text": "Unlike Locke's focus on rights, laws must fit each society's esprit général: its climate, religion, customs and history.",
+     "shift": "laws fit the culture"
+    },
+    {
+     "when": "1835–1840",
+     "who": "Alexis de Tocqueville",
+     "card": "tocqueville-method-moeurs",
+     "also": [
+      "tocqueville-religion-women"
+     ],
+     "text": "Builds on Montesquieu: mœurs matter more than laws, and religion stabilises democracy by restraining restless democratic desires.",
+     "shift": "mœurs over laws"
+    },
+    {
+     "when": "1845–1859",
+     "who": "Karl Marx",
+     "card": "marx-base-superstructure",
+     "also": [
+      "marx-historical-materialism"
+     ],
+     "text": "Against culture-first explanations: the economic base is the real foundation, and law, politics and ideas are its superstructure.",
+     "shift": "culture → economic base"
+    },
+    {
+     "when": "1905",
+     "who": "Max Weber",
+     "card": "weber-protestant-ethic",
+     "also": [
+      "weber-economy-and-ideas",
+      "weber-iron-cage",
+      "weber-western-rationalism"
+     ],
+     "text": "Against one-sided materialism: the Protestant ethic of systematic work in a calling helped create capitalism's spirit, though established capitalism later drops it.",
+     "shift": "religion shapes capitalism"
+    },
+    {
+     "when": "1912",
+     "who": "Émile Durkheim",
+     "card": "durkheim-religion",
+     "also": [
+      "durkheim-social-facts",
+      "durkheim-solidarity"
+     ],
+     "text": "Unlike Weber's beliefs shaping action, religion is society worshipping itself: the sacred is society's real force over individuals in disguise.",
+     "shift": "religion = society"
+    }
+   ],
+   "debate": "Do ideas, culture and religion shape the economy and politics (Montesquieu, Tocqueville, Weber), or do material conditions shape ideas (Marx)? Is religion society's glue or a private matter?"
+  },
+  {
+   "id": "human-nature",
+   "title": "Human nature and politics",
+   "group": "Society & identity",
+   "asks": [
+    "How do views of human nature shape political theory?",
+    "Are humans naturally social or selfish?",
+    "Is self-interest a vice or a virtue?"
+   ],
+   "summary": "Social animal or selfish competitor? The answer decides what the state is for: realising the good life, restraining war, protecting rights, or harnessing self-interest. Rousseau and Marx say society makes human nature; realists make it the root of power politics.",
+   "steps": [
+    {
+     "when": "384–322 BC",
+     "who": "Aristotle",
+     "card": "aristotle-polis-natural",
+     "also": [],
+     "text": "Humans are political animals by nature: they fulfil themselves only in the polis, so community is natural, not convention.",
+     "shift": "the political animal"
+    },
+    {
+     "when": "1513",
+     "who": "Niccolò Machiavelli",
+     "card": "machiavelli-autonomous-politics",
+     "also": [
+      "machiavelli-self-interest-method"
+     ],
+     "text": "Unlike Aristotle's social animal, a prince should assume men are bad and self-interested, the safest premise, later borrowed by economics.",
+     "shift": "assume men are bad"
+    },
+    {
+     "when": "1625",
+     "who": "Hugo Grotius",
+     "card": "grotius-sociability-contract",
+     "also": [],
+     "text": "Against pure self-interest: humans have a natural desire for peaceful society, though critics call his sociability 'meagre'.",
+     "shift": "natural sociability"
+    },
+    {
+     "when": "1651",
+     "who": "Thomas Hobbes",
+     "card": "hobbes-state-of-nature",
+     "also": [
+      "hobbes-bees-and-ants"
+     ],
+     "text": "Against Grotius and Aristotle: equal, fearful, competitive people fall into war of all against all; unlike bees, they need an artificial power.",
+     "shift": "war of all against all"
+    },
+    {
+     "when": "1689",
+     "who": "John Locke",
+     "card": "locke-equality-natural-law",
+     "also": [],
+     "text": "Unlike Hobbes, people share reason and live under natural law, so the state of nature is inconvenient, not war.",
+     "shift": "reasonable and equal"
+    },
+    {
+     "when": "1714",
+     "who": "Bernard Mandeville",
+     "card": "mandeville-private-vices",
+     "also": [
+      "hutcheson-altruism",
+      "montesquieu-troglodytes-virtue",
+      "smith-moral-sentiments-justice"
+     ],
+     "text": "Unlike Locke's moral reason, selfish vices like luxury and vanity create jobs and prosperity: 'private vices, public benefits'.",
+     "shift": "vice → public benefit"
+    },
+    {
+     "when": "1755",
+     "who": "Jean-Jacques Rousseau",
+     "card": "rousseau-born-free-inequality",
+     "also": [],
+     "text": "Against Hobbes and Mandeville: natural man is harmless; society, property and inequality corrupt him.",
+     "shift": "society corrupts"
+    },
+    {
+     "when": "1845–1846",
+     "who": "Karl Marx",
+     "card": "marx-historical-materialism",
+     "also": [],
+     "text": "Unlike Rousseau's natural man, there is no fixed nature: people are what and how they produce, so material life shapes consciousness.",
+     "shift": "nature made by production"
+    },
+    {
+     "when": "1948",
+     "who": "Hans Morgenthau",
+     "card": "morgenthau-animus-dominandi",
+     "also": [
+      "morgenthau-two-schools",
+      "waltz-neorealism-vs-realism"
+     ],
+     "text": "Against Marx's changeable man: the drive to dominate is universal, so politics is a lasting struggle for power; Waltz later swaps nature for structure.",
+     "shift": "the drive to dominate"
+    }
+   ],
+   "debate": "Are humans naturally social and cooperative (Aristotle, Grotius, Locke) or selfish and competitive (Machiavelli, Hobbes, Mandeville, Morgenthau)? Or does society make human nature (Rousseau, Marx)?"
+  },
+  {
+   "id": "market-problems",
+   "title": "What problems does a market economy create, and how should they be solved?",
+   "group": "Big debates",
+   "asks": [
+    "Which kinds of problems does a market economy create, and how should they be overcome?",
+    "Is capitalism self-destructive?",
+    "What are the social and moral costs of markets?"
+   ],
+   "summary": "Each thinker names a different kind of market problem, and each comes with its own remedy: moral limits, competition, free trade, revolution, regulation, demand management, or restoring competition. Some say the problems are fixable, others built in.",
+   "steps": [
+    {
+     "when": "384–322 BC",
+     "who": "Aristotle",
+     "card": "aristotle-household-economics",
+     "also": [
+      "xenophon-ancient-economy"
+     ],
+     "text": "Money-making for its own sake is unnatural: wealth should serve the household and the good life, not grow without limit.",
+     "shift": "problem: limitless greed"
+    },
+    {
+     "when": "1776",
+     "who": "Adam Smith",
+     "card": "smith-mercantilism-critique",
+     "also": [
+      "smith-natural-liberty-state-duties",
+      "smith-moral-sentiments-justice"
+     ],
+     "text": "Unlike Aristotle, Smith accepts self-interest; the danger is merchants and monopolies capturing the state. Remedy: competition plus justice.",
+     "shift": "problem: monopoly and privilege"
+    },
+    {
+     "when": "1817",
+     "who": "David Ricardo",
+     "card": "ricardo-differential-rent",
+     "also": [],
+     "text": "Unlike Smith's harmony, class interests clash: growth raises landlords' rents at everyone else's expense. Remedy: free trade in corn.",
+     "shift": "problem: the landlord"
+    },
+    {
+     "when": "1848–1867",
+     "who": "Karl Marx",
+     "card": "marx-exploitation-surplus-value",
+     "also": [
+      "marx-crises-gravediggers",
+      "marx-communism-real-freedom"
+     ],
+     "text": "Against Ricardo's narrow fix, the problem is capitalism itself: exploitation and recurring crises. Remedy: revolution and common ownership.",
+     "shift": "problem: capitalism itself"
+    },
+    {
+     "when": "1893–1897",
+     "who": "Émile Durkheim",
+     "card": "durkheim-suicide-anomie",
+     "also": [
+      "durkheim-solidarity"
+     ],
+     "text": "Unlike Marx's class war, the problem is anomie: a deregulated economy leaves people without norms. Remedy: regulate economic life, not revolution.",
+     "shift": "problem: anomie"
+    },
+    {
+     "when": "1905",
+     "who": "Max Weber",
+     "card": "weber-iron-cage",
+     "also": [],
+     "text": "Unlike Durkheim's fixable normlessness, rationalised capitalism becomes an iron cage that disenchants the world, and Weber sees no exit.",
+     "shift": "problem: the iron cage"
+    },
+    {
+     "when": "1936",
+     "who": "John Maynard Keynes",
+     "card": "keynes-involuntary-unemployment",
+     "also": [
+      "keynes-inequality",
+      "keynes-saving-capitalism"
+     ],
+     "text": "Unlike Weber's fatalism, the problem is fixable: unemployment from too little demand. Remedy: the state manages demand, saving capitalism from itself.",
+     "shift": "problem: too little demand"
+    },
+    {
+     "when": "1944",
+     "who": "Friedrich Hayek",
+     "card": "hayek-monopoly",
+     "also": [
+      "hayek-planning-freedom",
+      "friedman-dispersal-power"
+     ],
+     "text": "Against Keynes: the real danger is organised capital and labour seeking monopoly, and the planners. Remedy: restore competition, not state control.",
+     "shift": "problem: organised monopoly"
+    },
+    {
+     "when": "2013–2014",
+     "who": "Thomas Piketty",
+     "card": "piketty-capital-concentration",
+     "also": [
+      "raworth-doughnut"
+     ],
+     "text": "Unlike Hayek, the market's own long-run tendency is the problem: capital grows faster than the economy, so wealth concentrates.",
+     "shift": "problem: concentrating wealth"
+    }
+   ],
+   "debate": "Are market problems flaws policy can fix (Smith, Durkheim, Keynes), built into capitalism (Marx, Weber, Piketty), or caused by the state and organised interests (Hayek)?"
+  },
+  {
+   "id": "conservatism-liberalism",
+   "title": "Conservatism vs liberalism",
+   "group": "Big debates",
+   "asks": [
+    "What divides conservatives from liberals?",
+    "Reason or tradition: how should society change?",
+    "Is revolution ever justified?"
+   ],
+   "summary": "Liberals build politics on reason, consent and rights; Burke answers that inherited experience is wiser than abstract reason. Liberals then split over custom and reform, and late-20th-century conservatism adopts market liberalism.",
+   "steps": [
+    {
+     "when": "1689",
+     "who": "John Locke",
+     "card": "locke-limited-government-revolution",
+     "also": [
+      "locke-consent-social-contract"
+     ],
+     "text": "Liberalism's base: free, equal individuals consent to limited government, and if rulers break their trust the people may resist and replace them.",
+     "shift": "consent and resistance"
+    },
+    {
+     "when": "1762",
+     "who": "Jean-Jacques Rousseau",
+     "card": "rousseau-general-will",
+     "also": [
+      "rousseau-revolution-legacy"
+     ],
+     "text": "Goes beyond Locke: the whole people are sovereign; critics later blame this for revolutionary and totalitarian democracy.",
+     "shift": "radical popular sovereignty"
+    },
+    {
+     "when": "1790",
+     "who": "Edmund Burke",
+     "card": "burke-change-to-preserve",
+     "also": [
+      "burke-fallibility-against-reason",
+      "burke-inheritance-1688",
+      "burke-revolution-last-resort"
+     ],
+     "text": "Against the Revolution's abstract reason: human reason is fallible, so inherited institutions are wiser; reform slowly, changing in order to preserve.",
+     "shift": "reason → tradition"
+    },
+    {
+     "when": "1790–1792",
+     "who": "Mary Wollstonecraft",
+     "card": "wollstonecraft-parity-of-reasoning",
+     "also": [],
+     "text": "Against Burke, she sides with reason: if rights rest on reason and women reason too, tradition's exclusion of women is tyranny.",
+     "shift": "back to reason"
+    },
+    {
+     "when": "1835–1840",
+     "who": "Alexis de Tocqueville",
+     "card": "tocqueville-associations",
+     "also": [
+      "tocqueville-religion-women",
+      "tocqueville-old-regime-france"
+     ],
+     "text": "A liberal with conservative themes: unlike Wollstonecraft's faith in reason, democracy needs religion, family order and local associations to stay free.",
+     "shift": "liberty needs mores"
+    },
+    {
+     "when": "1859",
+     "who": "John Stuart Mill",
+     "card": "js-mill-free-discussion",
+     "also": [
+      "js-mill-harm-principle"
+     ],
+     "text": "Against reliance on fixed beliefs and custom: every opinion must be freely contested, or even truth becomes 'dead dogma'.",
+     "shift": "custom → free discussion"
+    },
+    {
+     "when": "1944",
+     "who": "Friedrich Hayek",
+     "card": "hayek-good-intentions",
+     "also": [
+      "hayek-planning-freedom"
+     ],
+     "text": "Unlike Mill's openness to reform, Hayek warns that well-meaning planners create tyranny; liberty needs competition, not grand designs.",
+     "shift": "reform → distrust of design"
+    },
+    {
+     "when": "1979–1986",
+     "who": "Margaret Thatcher",
+     "card": "thatcher-morality-choice",
+     "also": [
+      "thatcher-taxpayers-money",
+      "burke-settled-order-property"
+     ],
+     "text": "Unlike Burke's distrust of financiers, a Conservative leader makes Hayek's market liberalism a moral cause: choice, ownership and union reform.",
+     "shift": "conservatism adopts the market"
+    }
+   ],
+   "debate": "Reason or tradition: rebuild society on abstract principles (Locke, Rousseau, Wollstonecraft) or reform it slowly from inherited experience (Burke)? Later conservatism adopts market liberalism."
+  },
+  {
+   "id": "populism",
+   "title": "Populism: threat or corrective?",
+   "group": "Big debates",
+   "asks": [
+    "Is populism a political threat or a necessary critique of democracy?",
+    "What is populism, and where does it come from?",
+    "Why has populism gained traction?"
+   ],
+   "summary": "Populism draws on Rome's populares and Rousseau's general will, appears as movements from the 1870s, and is theorised by Schmitt. Today scholars split: logic of all politics (Laclau), anti-pluralist threat (Müller), or thin ideology that is both (M&K).",
+   "steps": [
+    {
+     "when": "Roman Republic",
+     "who": "Populares vs optimates (lecture)",
+     "card": "popp-madsen-origins-approaches",
+     "also": [],
+     "text": "The word starts in Rome: the populares appealed to the people's assemblies against the aristocratic optimates in the Senate.",
+     "shift": "people vs aristocracy"
+    },
+    {
+     "when": "1762",
+     "who": "Jean-Jacques Rousseau",
+     "card": "rousseau-general-will",
+     "also": [
+      "mudde-kaltwasser-general-will"
+     ],
+     "text": "Unlike a Roman faction, Rousseau gives populism its core idea: one general will of a sovereign people, which representation betrays.",
+     "shift": "the general will"
+    },
+    {
+     "when": "1835",
+     "who": "Alexis de Tocqueville",
+     "card": "tocqueville-tyranny-of-majority",
+     "also": [],
+     "text": "Against trusting the people's will: an unchecked majority becomes a tyrant over minds, so popular sovereignty needs liberal checks.",
+     "shift": "tyranny of the majority"
+    },
+    {
+     "when": "1870–1980s",
+     "who": "Populist movements (via M&K)",
+     "card": "mudde-kaltwasser-history",
+     "also": [],
+     "text": "From Tocqueville's fear to real movements: agrarian Narodniki and the US People's Party, then Latin American and European radical-right waves.",
+     "shift": "theory → movements"
+    },
+    {
+     "when": "1923",
+     "who": "Carl Schmitt",
+     "card": "schmitt-identity-rousseau",
+     "also": [
+      "schmitt-acclamation",
+      "schmitt-homogeneity"
+     ],
+     "text": "Unlike liberals, Schmitt says real democracy is a homogeneous people identical with its rulers, voiced by acclamation; dictatorship can be democratic.",
+     "shift": "identity and acclamation"
+    },
+    {
+     "when": "2005",
+     "who": "Ernesto Laclau",
+     "card": "laclau-empty-signifier",
+     "also": [],
+     "text": "Unlike Schmitt's given homogeneous people, 'the people' is an empty signifier built in political struggle, so in a sense all politics is populist.",
+     "shift": "the people as construction"
+    },
+    {
+     "when": "2016",
+     "who": "Jan-Werner Müller",
+     "card": "muller-moral-monopoly",
+     "also": [],
+     "text": "Against Laclau's positive reading: populists claim a moral monopoly on the 'true people', so they are anti-pluralist and undemocratic.",
+     "shift": "populism = anti-pluralism"
+    },
+    {
+     "when": "2017",
+     "who": "Mudde & Kaltwasser",
+     "card": "mudde-kaltwasser-definition",
+     "also": [
+      "mudde-kaltwasser-thin-ideology",
+      "mudde-kaltwasser-democracy",
+      "mudde-kaltwasser-dark-side"
+     ],
+     "text": "Unlike Müller, populism is a thin ideology, pure people versus corrupt elite, that is democratic but illiberal: both threat and corrective.",
+     "shift": "thin ideology: threat and corrective"
+    },
+    {
+     "when": "2026",
+     "who": "Edward Ashbee",
+     "card": "ashbee-populism",
+     "also": [
+      "popp-madsen-threat-or-critique"
+     ],
+     "text": "Moves from defining to explaining its rise: populism's ideas, skilled political entrepreneurs, or a new white working-class constituency.",
+     "shift": "definition → explanation"
+    }
+   ],
+   "debate": "Is populism a threat to liberal democracy (Tocqueville, Müller) or a corrective giving voice to people the elites ignore (Laclau, Mudde & Kaltwasser)?"
+  },
+  {
+   "id": "ideas-interests",
+   "title": "Do ideas change the world? Ideas vs interests",
+   "group": "Big debates",
+   "asks": [
+    "Do ideas or material interests drive history?",
+    "Why do some ideas gain traction while others fade?",
+    "Why did Keynesianism give way to neoliberalism?"
+   ],
+   "summary": "Ideas start as masks for interests (Thrasymachus, Marx). Weber, Keynes and Hayek give ideas real force. Kuhn and Hall show they change in paradigm shifts, and Ashbee combines ideas, entrepreneurs and structure.",
+   "steps": [
+    {
+     "when": "5th century BC",
+     "who": "Thrasymachus",
+     "card": "thrasymachus-interest-of-stronger",
+     "also": [],
+     "text": "Justice is whatever serves the rulers: laws and values are an ideology that makes the weak serve the strong.",
+     "shift": "ideas mask interests"
+    },
+    {
+     "when": "1845–1859",
+     "who": "Karl Marx",
+     "card": "marx-base-superstructure",
+     "also": [
+      "marx-historical-materialism"
+     ],
+     "text": "Like Thrasymachus but systematic: the economic base determines law, politics and ideas, which change when relations of production do.",
+     "shift": "base → superstructure"
+    },
+    {
+     "when": "1905–1915",
+     "who": "Max Weber",
+     "card": "weber-ideas-switchmen",
+     "also": [
+      "weber-protestant-ethic",
+      "weber-economy-and-ideas"
+     ],
+     "text": "Against Marx's one-way causation: interests drive action, but ideas are switchmen choosing the track, as the Protestant ethic shaped capitalism.",
+     "shift": "ideas as switchmen"
+    },
+    {
+     "when": "1936",
+     "who": "John Maynard Keynes",
+     "card": "keynes-ideas-rule",
+     "also": [],
+     "text": "Goes further than Weber: economists' ideas, not vested interests, rule the world, shaping policy long after they are formed.",
+     "shift": "ideas rule"
+    },
+    {
+     "when": "1944",
+     "who": "Friedrich Hayek",
+     "card": "hayek-good-intentions",
+     "also": [
+      "hayek-totalitarians-midst"
+     ],
+     "text": "Agrees ideas rule but, unlike Keynes, fears it: well-meaning ideas, not facts, push societies towards planning and tyranny.",
+     "shift": "captives of our ideas"
+    },
+    {
+     "when": "1962",
+     "who": "Thomas Kuhn",
+     "card": "kuhn-paradigms",
+     "also": [],
+     "text": "Unlike stories of single powerful ideas, thinking happens inside paradigms that shift in revolutions when anomalies pile up.",
+     "shift": "paradigms"
+    },
+    {
+     "when": "1980s",
+     "who": "John Kenneth Galbraith",
+     "card": "galbraith-vested-interest-forecasting",
+     "also": [
+      "galbraith-ideas-time-place"
+     ],
+     "text": "Against Keynes's optimism: economists with a vested interest in what was always taught resist change; ideas belong to their time and place.",
+     "shift": "vested interests resist change"
+    },
+    {
+     "when": "1993",
+     "who": "Peter Hall",
+     "card": "hall-orders-of-change",
+     "also": [
+      "hall-policy-paradigm",
+      "callaghan-spend-your-way"
+     ],
+     "text": "Applies Kuhn to policy: officials first adjust tools, then change them; only repeated failure in the 1970s shifted Keynesianism to monetarism.",
+     "shift": "social learning, paradigm shift"
+    },
+    {
+     "when": "2026",
+     "who": "Edward Ashbee",
+     "card": "ashbee-three-families",
+     "also": [
+      "ashbee-interests-institutions",
+      "ashbee-keynesianism-fall"
+     ],
+     "text": "Unlike Hall's learning story, three explanations compete: an idea's own qualities, the entrepreneurs selling it, or structural change backed by interests.",
+     "shift": "ideas, actors, structure"
+    }
+   ],
+   "debate": "Ideas or interests? Do material interests produce ideas (Thrasymachus, Marx), or do ideas steer interests and policy (Weber, Keynes, Hayek)? Ashbee: both, plus structure."
+  }
+ ]
+}
