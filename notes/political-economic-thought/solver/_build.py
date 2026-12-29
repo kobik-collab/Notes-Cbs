@@ -376,6 +376,13 @@ pdf = os.path.join(HERE, 'Exam-Source-Index.pdf')
 subprocess.run([CHROME, '--headless=new', '--disable-gpu', '--no-pdf-header-footer', '--allow-file-access-from-files',
                 f'--print-to-pdf={pdf}', 'file://' + hp], check=True, stderr=subprocess.DEVNULL)
 if not os.environ.get('KEEP_HTML'): os.remove(hp)
+# shrink + linearize ("fast web view") so browsers show page 1 before the whole file has downloaded
+import shutil
+if shutil.which('qpdf'):
+    tmp = pdf + '.lin'
+    subprocess.run(['qpdf', '--linearize', '--object-streams=generate', '--compress-streams=y', '--recompress-flate',
+                    '--compression-level=9', pdf, tmp], check=True)
+    os.replace(tmp, pdf)
 dead = sorted({x for x in re.findall(r'class="[^"]*dead[^"]*">([^<]*)<', doc)})
 print(f'wrote {pdf} ({os.path.getsize(pdf)//1024} KB) — {len(CARDS)} cards, {len(thinkers)} thinkers, {len(SOURCES)} sources, {len(PAGES)} pages; dead links: {len(dead)}')
 if dead: print('  dead:', dead[:30])

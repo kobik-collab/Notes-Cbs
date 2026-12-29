@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:07:54.495Z",
+  "generatedAt": "2026-12-29T21:27:19.057Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -190,7 +190,7 @@
       "full": {
         "title": "Political & Economic Thought — Full notes",
         "pdf": "pdfs/political-economic-thought/Political-Economic-Thought-Notes.pdf",
-        "sizeKB": 24594
+        "sizeKB": 15419
       },
       "parts": [
         {
@@ -1034,7 +1034,7 @@
           "slug": "exam-source-index",
           "title": "Exam Source Index — who thought what, where to quote it (PDF)",
           "pdf": "pdfs/political-economic-thought/exam-source-index.pdf",
-          "sizeKB": 30913
+          "sizeKB": 20290
         }
       ]
     },
