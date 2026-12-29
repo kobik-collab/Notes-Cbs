@@ -11036,7 +11036,7 @@
    "type": "choice",
    "title": "Risk: which kind of question?",
    "short": "Risk",
-   "help": "⚠️ Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026).\n\n**EV** = average money. **EU** = average happiness. **CE** = sure money that feels as good as the gamble.",
+   "help": "Will probably not be on the exam — not in this year's lectures and not in the last 4 exams (2024–2026).\n\n**EV** = average money. **EU** = average happiness. **CE** = sure money that feels as good as the gamble.",
    "options": [
     {
      "label": "Risk averse, neutral or loving?",

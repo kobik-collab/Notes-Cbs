@@ -426,7 +426,7 @@ async function renderSolver(subject, ids) {
       return `
       <div class="sv-opt">
         <div class="sv-opt-top"><a class="sv-opt-label" href="${linkTo(o.to)}">${M(o.label)} <span class="sv-opt-arrow">→</span></a>${o.stars != null ? `<span class="sv-stars s${o.stars}">${'★'.repeat(o.stars)}${'☆'.repeat(5 - o.stars)}</span>` : ''}</div>
-        ${o.note ? `<p class="sv-note">⚠️ ${M(o.note)}</p>` : ''}
+        ${o.note ? `<p class="sv-note">${M(o.note)}</p>` : ''}
         ${o.cue ? `<p class="sv-opt-desc">${M(o.cue)}</p>` : ''}
       </div>`;
     }).join('');
@@ -450,14 +450,14 @@ async function renderSolver(subject, ids) {
     const ex = (node.examples || (node.example ? [node.example] : [])).map((e) => `
       <div class="sv-ex">
         <div class="sv-ex-src">${esc(e.src || 'Exam example')}</div>
-        ${(e.given || e.asked) ? `${e.given ? `<div class="sv-given"><div class="sv-gl">📥 Given</div>${svBlock(e.given)}</div>` : ''}${e.asked ? `<div class="sv-asked"><div class="sv-gl">❓ Asked</div>${svBlock(e.asked)}</div>` : ''}` : `<div class="sv-ex-q">${svBlock(e.q)}</div>`}
+        ${(e.given || e.asked) ? `${e.given ? `<div class="sv-given"><div class="sv-gl">Given</div>${svBlock(e.given)}</div>` : ''}${e.asked ? `<div class="sv-asked"><div class="sv-gl">Asked</div>${svBlock(e.asked)}</div>` : ''}` : `<div class="sv-ex-q">${svBlock(e.q)}</div>`}
         <details class="sv-ex-sol">
           <summary>Try it first — then click to see the solution</summary>
           ${(e.lines || []).length ? '' : ''}<div class="sv-math"${(e.lines || []).length ? '' : ' style="display:none"'}>${(e.lines || []).map((l) => (l && typeof l === 'object')
             ? `<div class="sv-exl"><div class="sv-sym">${M(l.s)}</div><div>${M(l.n)}</div></div>`
             : `<div class="sv-exl"><div>${M(l)}</div></div>`).join('')}</div>
           ${e.after ? `<div class="sv-after"><div class="sv-after-label">${M(e.afterLabel || 'New matrix')}</div>${svBlock(e.after)}</div>` : ''}
-          ${e.ans ? (e.ans.includes('\n') ? `<div class="sv-ans">✅ Answer${svBlock(e.ans)}</div>` : `<div class="sv-ans">✅ ${M(e.ans)}</div>`) : ''}
+          ${e.ans ? (e.ans.includes('\n') ? `<div class="sv-ans">Answer${svBlock(e.ans)}</div>` : `<div class="sv-ans">${M(e.ans)}</div>`) : ''}
         </details>
       </div>`).join('');
     const fig = node.fig ? `<figure class="sv-fig"><img src="${esc(data._base + 'fig/' + node.fig)}" alt="${esc(node.figCaption || '')}">${node.figCaption ? `<figcaption>${M(node.figCaption)}</figcaption>` : ''}</figure>` : '';
@@ -466,17 +466,17 @@ async function renderSolver(subject, ids) {
       ${node.tag ? `<div class="sv-tag">${esc(node.tag)}</div>` : ''}
       <h1 class="sv-title">${M(node.title)}</h1>
       ${node.freq ? `<div class="sv-freq"><span class="sv-stars s${node.freq.stars}">${'★'.repeat(node.freq.stars)}${'☆'.repeat(5 - node.freq.stars)}</span> ${node.freq.recent ? `Seen in ${node.freq.recent} of the 15 exams since 2016` : 'Not in a past exam yet — from the lectures'}${node.freq.old ? ` (+ ${node.freq.old} older)` : ''}</div>` : ''}
-      ${node.note ? `<div class="sv-note">⚠️ ${M(node.note)}</div>` : ''}
-      ${box('sv-spot', '👀 How you spot it', list(node.spot))}
-      ${box('sv-goal', '🎯 What you are looking for', node.goal ? `<p>${M(node.goal)}</p>` : '')}
-      ${(node.symbols || []).length ? `<section class="sv-box sv-syms"><div class="sv-box-label">🔣 Symbols on this page</div><div class="sv-symgrid">${node.symbols.map((x) => `<div><b>${M(x.s)}</b> = ${M(x.m)}</div>`).join('')}</div></section>` : ''}
+      ${node.note ? `<div class="sv-note">${M(node.note)}</div>` : ''}
+      ${box('sv-spot', 'How you spot it', list(node.spot))}
+      ${box('sv-goal', 'What you are looking for', node.goal ? `<p>${M(node.goal)}</p>` : '')}
+      ${(node.symbols || []).length ? `<section class="sv-box sv-syms"><div class="sv-box-label">Symbols on this page</div><div class="sv-symgrid">${node.symbols.map((x) => `<div><b>${M(x.s)}</b> = ${M(x.m)}</div>`).join('')}</div></section>` : ''}
       ${node.figBefore ? `<figure class="sv-fig"><img src="${esc(data._base + 'fig/' + node.figBefore)}" alt="">${node.figBeforeCaption ? `<figcaption>${M(node.figBeforeCaption)}</figcaption>` : ''}</figure>` : ''}
-      ${steps ? `<section class="sv-box sv-steps-box"><div class="sv-box-label">🪜 Steps</div><ol class="sv-steps">${steps}</ol></section>` : ''}
+      ${steps ? `<section class="sv-box sv-steps-box"><div class="sv-box-label">Steps</div><ol class="sv-steps">${steps}</ol></section>` : ''}
       ${fig}
-      ${node.write ? `<section class="sv-box sv-write"><div class="sv-box-label">✍️ Answer you can write</div>${svBlock(node.write)}</section>` : ''}
-      ${box('sv-trap', '⚠️ Watch out', list(node.traps))}
-      ${ex ? `<section class="sv-box sv-ex-box"><div class="sv-box-label">📝 From past exams</div>${ex}</section>` : ''}
-      ${next ? `<section class="sv-box sv-next-box"><div class="sv-box-label">🔗 Related</div><div class="sv-nexts">${next}</div></section>` : ''}`;
+      ${node.write ? `<section class="sv-box sv-write"><div class="sv-box-label">Answer you can write</div>${svBlock(node.write)}</section>` : ''}
+      ${box('sv-trap', 'Watch out', list(node.traps))}
+      ${ex ? `<section class="sv-box sv-ex-box"><div class="sv-box-label">From past exams</div>${ex}</section>` : ''}
+      ${next ? `<section class="sv-box sv-next-box"><div class="sv-box-label">Related</div><div class="sv-nexts">${next}</div></section>` : ''}`;
   }
 
   app.innerHTML = `
@@ -502,7 +502,7 @@ function drawSolverIndex(subject, data, href, root) {
       ${items.map(([id, n]) => `
         <a class="sv-idx-item" href="${href(data._paths[id] || [id])}">
           <span class="sv-idx-title">${mathInline(n.title)}</span>
-          ${(n.spot || []).length ? `<span class="sv-idx-spot">👀 ${n.spot.map(mathInline).join(' · ')}</span>` : ''}
+          ${(n.spot || []).length ? `<span class="sv-idx-spot">${n.spot.map(mathInline).join(' · ')}</span>` : ''}
         </a>`).join('')}
     </section>`).join('');
   app.innerHTML = `
@@ -660,8 +660,8 @@ function drawDeck() {
             <span class="fc-type">${esc(typeLabel)}</span>
             <div class="fc-text">${mdBlock(card.front)}</div>
             ${card.hint ? (DECK.hintShown
-              ? `<div class="fc-hint">💡 ${mdInline(card.hint)}</div>`
-              : `<button class="fc-hint-btn" id="fc-hint">💡 Show hint <span class="kbd">H</span></button>`) : ''}
+              ? `<div class="fc-hint">${mdInline(card.hint)}</div>`
+              : `<button class="fc-hint-btn" id="fc-hint">Show hint <span class="kbd">H</span></button>`) : ''}
             <div class="fc-tap">tap / space to flip</div>
           </div>
           <div class="fc-face fc-back">

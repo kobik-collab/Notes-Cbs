@@ -85,18 +85,18 @@ def page(i):
         for o in n['options']:
             stars = f' <span class="stars s{o["stars"]}">{starstr(o["stars"])}</span>' if o.get('stars') is not None else ''
             h.append(f'<div class="opt"><div class="top"><a class="lab" href="#{o["to"]}">{m(o["label"])} <span class="arr">→</span></a>{stars}</div>'
-                     + (f'<p class="note">⚠️ {m(o["note"])}</p>' if o.get("note") else '')
+                     + (f'<p class="note">{m(o["note"])}</p>' if o.get("note") else '')
                      + (f'<p class="desc">{m(o.get("cue"))}</p>' if o.get("cue") else '')
                      + '</div>')
     else:
         if n.get('tag'): h.append(f'<div class="tag">{m(n["tag"])}</div>')
         h.append(f'<h1>{m(n["title"])}</h1>')
         h.append(freqline(n.get('freq')))
-        if n.get('note'): h.append(f'<div class="note">⚠️ {m(n["note"])}</div>')
+        if n.get('note'): h.append(f'<div class="note">{m(n["note"])}</div>')
         if n.get('spot'): h.append('<div class="box spot"><div class="bl">How you spot it</div><ul>' + ''.join(f'<li>{m(x)}</li>' for x in n['spot']) + '</ul></div>')
         if n.get('goal'): h.append(f'<div class="box goal"><div class="bl">What you are looking for</div><p>{m(n["goal"])}</p></div>')
         if n.get('symbols'):
-            h.append('<div class="box syms"><div class="bl">🔣 Symbols on this page</div><div class="symgrid">' +
+            h.append('<div class="box syms"><div class="bl">Symbols on this page</div><div class="symgrid">' +
                      ''.join(f'<div class="sy"><b>{m(x["s"])}</b> = {m(x["m"])}</div>' for x in n['symbols']) + '</div></div>')
         if n.get('figBefore') and os.path.exists(os.path.join(HERE, 'fig', n['figBefore'])):
             h.append(f'<figure><img src="file://{os.path.join(HERE, "fig", n["figBefore"])}">' + (f'<figcaption>{m(n.get("figBeforeCaption"))}</figcaption>' if n.get('figBeforeCaption') else '') + '</figure>')
@@ -105,14 +105,14 @@ def page(i):
                          + ''.join(f'<a class="forgot" href="#{t["to"]}">↪ {m(t["q"])} <b>Click here</b></a>' for t in s.get('tools', [])) + '</li>' for s in n['steps'])
             h.append(f'<div class="box steps"><div class="bl">Steps</div><ol>{st}</ol></div>')
         if n.get('write'):
-            h.append(f'<div class="box write"><div class="bl">✍️ Answer you can write</div>{block(n["write"])}</div>')
+            h.append(f'<div class="box write"><div class="bl">Answer you can write</div>{block(n["write"])}</div>')
         if n.get('traps'): h.append('<div class="box trap"><div class="bl">Watch out</div><ul>' + ''.join(f'<li>{m(x)}</li>' for x in n['traps']) + '</ul></div>')
         figp = next((q for q in [os.path.join(HERE, 'fig', n.get('fig') or ''), os.path.join(FIG, n.get('fig') or '')] if n.get('fig') and os.path.exists(q)), None)
         if figp:
             h.append(f'<figure><img src="file://{os.path.abspath(figp)}">' + (f'<figcaption>{m(n.get("figCaption"))}</figcaption>' if n.get('figCaption') else '') + '</figure>')
         for e in n.get('examples') or []:
-            ga = ((f'<div class="given"><span class="gl2">📥 Given</span>{block(e["given"])}</div>' if e.get('given') else '') +
-                  (f'<div class="asked"><span class="gl2">❓ Asked</span>{block(e["asked"])}</div>' if e.get('asked') else ''))
+            ga = ((f'<div class="given"><span class="gl2">Given</span>{block(e["given"])}</div>' if e.get('given') else '') +
+                  (f'<div class="asked"><span class="gl2">Asked</span>{block(e["asked"])}</div>' if e.get('asked') else ''))
             h.append('<div class="box ex"><div class="src">' + m(e.get('src')) + '</div>' + (ga or block(e.get('q'))) +
                      (('<div class="mt">' + ''.join(exline(l) for l in e.get('lines')) + '</div>') if e.get('lines') else '') +
                      (f'<div class="after"><div class="al">{m(e.get("afterLabel") or "New matrix")}</div>{block(e["after"])}</div>' if e.get('after') else '') +
