@@ -579,7 +579,7 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--
   builders.exam = function (sc, cam, S, V) {
     var v = sc.visual;
     var card = el("div", "e-card", el("div", "e-wrap", cam));
-    el("div", "e-headbar", card, '<span class="em">' + (v.icon || "&#128221;") + "</span><span>HOW TO USE THIS IN THE EXAM</span>");
+    el("div", "e-headbar", card, "<span>HOW TO USE THIS IN THE EXAM</span>");
     var body = el("div", "e-body", card);
     var mainT = v.headline || "", subT = v.sub || "";
     if (/^use this in the exam/i.test(mainT) && subT) { mainT = subT; subT = ""; }

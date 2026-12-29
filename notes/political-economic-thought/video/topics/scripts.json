@@ -19,7 +19,7 @@
       "vs": null,
       "timeline": null,
       "highlight": null,
-      "icon": "💰"
+      "icon": null
      }
     },
     {
@@ -73,7 +73,7 @@
        "Hayek & Friedman"
       ],
       "highlight": 0,
-      "icon": "🏛️"
+      "icon": null
      }
     },
     {
@@ -100,7 +100,7 @@
        "Hayek & Friedman"
       ],
       "highlight": 1,
-      "icon": "👑"
+      "icon": null
      }
     },
     {
@@ -120,7 +120,7 @@
       ],
       "timeline": null,
       "highlight": null,
-      "icon": "🌾"
+      "icon": null
      }
     },
     {
@@ -228,7 +228,7 @@
       ],
       "timeline": null,
       "highlight": null,
-      "icon": "📉"
+      "icon": null
      }
     },
     {
@@ -255,7 +255,7 @@
        "Hayek & Friedman"
       ],
       "highlight": 5,
-      "icon": "✊"
+      "icon": null
      }
     },
     {
@@ -316,7 +316,7 @@
       "vs": null,
       "timeline": null,
       "highlight": null,
-      "icon": "✂️"
+      "icon": null
      }
     },
     {
@@ -356,7 +356,7 @@
       ],
       "timeline": null,
       "highlight": null,
-      "icon": "💵"
+      "icon": null
      }
     },
     {
@@ -423,7 +423,7 @@
       ],
       "timeline": null,
       "highlight": null,
-      "icon": "📝"
+      "icon": null
      }
     },
     {
@@ -468,7 +468,7 @@
       "vs": null,
       "timeline": null,
       "highlight": null,
-      "icon": "⚖️"
+      "icon": null
      }
     },
     {
@@ -522,7 +522,7 @@
        "Populism"
       ],
       "highlight": 0,
-      "icon": "🧠"
+      "icon": null
      }
     },
     {
@@ -873,7 +873,7 @@
        "Schmitt"
       ],
       "highlight": null,
-      "icon": "📝"
+      "icon": null
      }
     }
    ]
@@ -897,7 +897,7 @@
       "vs": null,
       "timeline": null,
       "highlight": null,
-      "icon": "🔥"
+      "icon": null
      }
     },
     {
@@ -957,7 +957,7 @@
        "Gentile"
       ],
       "highlight": 0,
-      "icon": "🏛️"
+      "icon": null
      }
     },
     {
@@ -1021,7 +1021,7 @@
       "vs": null,
       "timeline": null,
       "highlight": null,
-      "icon": "⚔️"
+      "icon": null
      }
     },
     {
@@ -1305,7 +1305,7 @@
       "vs": null,
       "timeline": null,
       "highlight": null,
-      "icon": "📝"
+      "icon": null
      }
     },
     {
@@ -1350,7 +1350,7 @@
       "vs": null,
       "timeline": null,
       "highlight": null,
-      "icon": "🔓"
+      "icon": null
      }
     },
     {
@@ -1404,7 +1404,7 @@
        "Hayek & Friedman"
       ],
       "highlight": 0,
-      "icon": "🧠"
+      "icon": null
      }
     },
     {
@@ -1552,7 +1552,7 @@
        "Hayek & Friedman"
       ],
       "highlight": 6,
-      "icon": "✊"
+      "icon": null
      }
     },
     {
@@ -1640,7 +1640,7 @@
       "vs": null,
       "timeline": null,
       "highlight": null,
-      "icon": "🍞"
+      "icon": null
      }
     },
     {
@@ -1701,7 +1701,7 @@
        "Marx"
       ],
       "highlight": null,
-      "icon": "📝"
+      "icon": null
      }
     },
     {
@@ -1742,7 +1742,7 @@
       "vs": null,
       "timeline": null,
       "highlight": null,
-      "icon": "📰"
+      "icon": null
      }
     },
     {
@@ -1788,7 +1788,7 @@
        "Austerity"
       ],
       "highlight": null,
-      "icon": "🩺"
+      "icon": null
      }
     },
     {
@@ -1895,7 +1895,7 @@
        "Austerity"
       ],
       "highlight": 3,
-      "icon": "✊"
+      "icon": null
      }
     },
     {
@@ -2022,7 +2022,7 @@
        "Austerity"
       ],
       "highlight": 8,
-      "icon": "💵"
+      "icon": null
      }
     },
     {
@@ -2131,7 +2131,7 @@
       "vs": null,
       "timeline": null,
       "highlight": null,
-      "icon": "📝"
+      "icon": null
      }
     },
     {
@@ -2176,7 +2176,7 @@
       "vs": null,
       "timeline": null,
       "highlight": null,
-      "icon": "🔥"
+      "icon": null
      }
     },
     {
@@ -2257,7 +2257,7 @@
        "Raworth"
       ],
       "highlight": 1,
-      "icon": "👶"
+      "icon": null
      }
     },
     {
@@ -2284,7 +2284,7 @@
        "Raworth"
       ],
       "highlight": 2,
-      "icon": "🌾"
+      "icon": null
      }
     },
     {
@@ -2466,7 +2466,7 @@
        "Raworth"
       ],
       "highlight": 8,
-      "icon": "🍩"
+      "icon": null
      }
     },
     {
@@ -2520,7 +2520,7 @@
       "vs": null,
       "timeline": null,
       "highlight": null,
-      "icon": "📝"
+      "icon": null
      }
     },
     {
@@ -2565,7 +2565,7 @@
       "vs": null,
       "timeline": null,
       "highlight": null,
-      "icon": "⚔️"
+      "icon": null
      }
     },
     {
@@ -2621,7 +2621,7 @@
        "Putin"
       ],
       "highlight": 0,
-      "icon": "📖"
+      "icon": null
      }
     },
     {
@@ -2949,7 +2949,7 @@
        "Hitler"
       ],
       "highlight": null,
-      "icon": "📝"
+      "icon": null
      }
     }
    ]
@@ -2973,7 +2973,7 @@
       "vs": null,
       "timeline": null,
       "highlight": null,
-      "icon": "🎙️"
+      "icon": null
      }
     },
     {
@@ -3118,7 +3118,7 @@
        "Pateman"
       ],
       "highlight": 3,
-      "icon": "📜"
+      "icon": null
      }
     },
     {
@@ -3341,7 +3341,7 @@
        "Pateman"
       ],
       "highlight": null,
-      "icon": "📝"
+      "icon": null
      }
     },
     {
@@ -3357,6 +3357,4532 @@
       "cite": null,
       "vs": null,
       "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "09-value-theory",
+   "title": "Water, Diamonds and Sweat",
+   "subtitle": "What creates value? From labour to utility",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "You can't live without water. You can live perfectly well without diamonds. So why is a diamond worth a fortune and water almost nothing? Adam Smith couldn't crack it.",
+     "visual": {
+      "headline": "Water cheap, diamonds dear?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "title",
+     "narration": "This is the fight over one question. What makes a thing valuable: the work that went into it, or how badly somebody wants it?",
+     "visual": {
+      "headline": "What creates value?",
+      "sub": "Labour, utility, or power?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Hume",
+       "Turgot",
+       "Say",
+       "Ricardo",
+       "Marx",
+       "Jevons & Menger",
+       "Marshall",
+       "Røpke"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "thinker",
+     "narration": "Start in Edinburgh in 1752, with Smith's closest friend, David Hume. Gold isn't wealth, he told the mercantilists. Labour is. Money is just the oil that makes the wheels of trade turn smoothly. Pour in more and you only raise prices, as Spanish scholars at Salamanca had noticed when American silver flooded in.",
+     "visual": {
+      "headline": "Labour, not gold",
+      "sub": "Money is only the oil",
+      "who": "David Hume",
+      "year": "1752",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Hume",
+       "Turgot",
+       "Say",
+       "Ricardo",
+       "Marx",
+       "Jevons & Menger",
+       "Marshall",
+       "Røpke"
+      ],
+      "highlight": 0,
+      "icon": null
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "thinker",
+     "narration": "Across the Channel, Turgot was running one of France's poorest provinces, and he saw something else. Capital creates wealth too. Interest is just a price, set by lenders and borrowers. And value lives in the mind of whoever wants the thing.",
+     "visual": {
+      "headline": "Value lives in the mind",
+      "sub": null,
+      "who": "Turgot",
+      "year": "1760s",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Hume",
+       "Turgot",
+       "Say",
+       "Ricardo",
+       "Marx",
+       "Jevons & Menger",
+       "Marshall",
+       "Røpke"
+      ],
+      "highlight": 1,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "thinker",
+     "narration": "Jean-Baptiste Say, who sold life insurance before he became a professor, agreed. A thing is worth what it's useful for to the buyer, and the hero is the entrepreneur.",
+     "visual": {
+      "headline": "Value = usefulness",
+      "sub": "The entrepreneur drives change",
+      "who": "Jean-Baptiste Say",
+      "year": "1803",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Hume",
+       "Turgot",
+       "Say",
+       "Ricardo",
+       "Marx",
+       "Jevons & Menger",
+       "Marshall",
+       "Røpke"
+      ],
+      "highlight": 2,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "clash",
+     "narration": "Then Ricardo turned the clock back. A stockbroker who made a fortune in about five years, he wanted hard laws, not moods. A good is worth the labour needed to make it. Demand hardly comes into it. Your lecturer calls this the Ricardian detour.",
+     "visual": {
+      "headline": "Back to labour",
+      "sub": null,
+      "who": "David Ricardo",
+      "year": "1817",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Say: usefulness",
+       "Ricardo: labour"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "thinker",
+     "narration": "And the detour led straight to Marx. If labour creates all value, why does the worker get only part of it? Workers produce more than their wage, and the capitalist keeps the difference, surplus value. Profit is exploitation. A conservative millionaire had handed the revolution its theory.",
+     "visual": {
+      "headline": "The worker's missing share",
+      "sub": "Surplus value",
+      "who": "Karl Marx",
+      "year": "1867",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Hume",
+       "Turgot",
+       "Say",
+       "Ricardo",
+       "Marx",
+       "Jevons & Menger",
+       "Marshall",
+       "Røpke"
+      ],
+      "highlight": 4,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "thinker",
+     "narration": "Economics needed an exit, and in 1871 two men found the same one, in two languages, without knowing about each other: Jevons in England, Menger in Vienna. Building on Bentham's calculus of pleasure and pain, they said what matters is the last unit. How much do you want one more?",
+     "visual": {
+      "headline": "It's the last unit",
+      "sub": "Marginal utility",
+      "who": "Jevons & Menger",
+      "year": "1871",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Hume",
+       "Turgot",
+       "Say",
+       "Ricardo",
+       "Marx",
+       "Jevons & Menger",
+       "Marshall",
+       "Røpke"
+      ],
+      "highlight": 5,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "quote",
+     "narration": "Here's Jevons cracking Smith's riddle. We cannot live without water, and yet in ordinary circumstances we set no value on it. Why is this? Simply because we usually have so much of it that its final degree of utility is reduced nearly to zero.",
+     "visual": {
+      "headline": "Why water is cheap",
+      "sub": null,
+      "who": "William Stanley Jevons",
+      "year": "1871",
+      "quote": "We cannot live without water, and yet in ordinary circumstances we set no value on it. Why is this? Simply because we usually have so much of it that its final degree of utility is reduced nearly to zero.",
+      "cite": "(Jevons 1871/1888, 52)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "thinker",
+     "narration": "So diamonds are dear because they're scarce, not because they're sweaty. Labour still counts, but only indirectly, by limiting supply. The labour theory of value was finished, and Marx lost his foundation.",
+     "visual": {
+      "headline": "Scarce, not sweaty",
+      "sub": null,
+      "who": "William Stanley Jevons",
+      "year": "1871",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "quote",
+     "narration": "Then Alfred Marshall, a mathematician who hid his diagrams in footnotes so businessmen would read him, called a truce. We might as reasonably dispute whether it is the upper or the under blade of a pair of scissors that cuts a piece of paper, as whether value is governed by utility or cost of production.",
+     "visual": {
+      "headline": "Both blades cut",
+      "sub": null,
+      "who": "Alfred Marshall",
+      "year": "1890",
+      "quote": "We might as reasonably dispute whether it is the upper or the under blade of a pair of scissors that cuts a piece of paper, as whether value is governed by utility or cost of production.",
+      "cite": "(Marshall 1890/1920, 290)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "thinker",
+     "narration": "Demand rules in the short run, cost of production in the long run. That settlement still opens every microeconomics textbook.",
+     "visual": {
+      "headline": "Short run demand, long run cost",
+      "sub": null,
+      "who": "Alfred Marshall",
+      "year": "1890",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Hume",
+       "Turgot",
+       "Say",
+       "Ricardo",
+       "Marx",
+       "Jevons & Menger",
+       "Marshall",
+       "Røpke"
+      ],
+      "highlight": 6,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "thinker",
+     "narration": "Case closed? Not for ecological economists. The Danish ecological economist Inge Røpke, at Aalborg University, says market prices aren't value at all. They're ways of sharing things out, shaped by power. A society's real wealth can be argued about, but never read off a price list.",
+     "visual": {
+      "headline": "Price is not value",
+      "sub": "Prices reflect power",
+      "who": "Inge Røpke",
+      "year": "today",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Hume",
+       "Turgot",
+       "Say",
+       "Ricardo",
+       "Marx",
+       "Jevons & Menger",
+       "Marshall",
+       "Røpke"
+      ],
+      "highlight": 7,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "clash",
+     "narration": "So the fault line: is value objective, the labour inside a thing, or subjective, what a buyer feels at the margin? It sounds academic. It decides whether profit is a reward or a theft.",
+     "visual": {
+      "headline": "Objective or subjective?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Objective: Ricardo, Marx",
+       "Subjective: Say, Jevons, Menger"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "timeline",
+     "narration": "Zoom out and value keeps moving house: from the gold in the vault, to the worker's sweat, to the buyer's mind, and now to who holds power.",
+     "visual": {
+      "headline": "Gold, sweat, mind, power",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Hume",
+       "Turgot",
+       "Say",
+       "Ricardo",
+       "Marx",
+       "Jevons & Menger",
+       "Marshall",
+       "Røpke"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "exam",
+     "narration": "How to use this in the exam. Your fault line: objective labour value against subjective utility. Compare Ricardo, Marx and Jevons, and explain the why: Marx had turned labour value into a weapon.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "Labour value vs marginal utility",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Ricardo",
+       "Marx",
+       "Jevons"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s17",
+     "kind": "exam",
+     "narration": "No past paper asks this head-on, but it powers the 2022 market question: exploitation is a market problem, if you accept labour value.",
+     "visual": {
+      "headline": "Past question: 2022",
+      "sub": "Market problems: is profit exploitation?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "10-state-and-trade",
+   "title": "Who Steers the Economy?",
+   "subtitle": "The state, the market and free trade, from Mun to Trump",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "September 2018, the United Nations. The American president attacks the whole idea of a global free market. Tariffs follow, then a trade war with China. Brand new? Not even slightly.",
+     "visual": {
+      "headline": "Tariffs at the UN",
+      "sub": null,
+      "who": null,
+      "year": "2018",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "quote",
+     "narration": "His words: We reject the ideology of Globalization and embrace Patriotism. The analyst Muhammad Usman Ghani read that and asked an old question. Is mercantilism back?",
+     "visual": {
+      "headline": "Is mercantilism back?",
+      "sub": null,
+      "who": "Donald Trump",
+      "year": "2018",
+      "quote": "We reject the ideology of Globalization and embrace Patriotism",
+      "cite": "(Ghani 2018, n.p.)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "title",
+     "narration": "Follow two linked fights. How much should the state run the economy? And should trade be free? The pendulum has swung for four hundred years.",
+     "visual": {
+      "headline": "State, market and trade",
+      "sub": "Who steers, and should borders be open?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Grotius",
+       "Mun & Colbert",
+       "Gournay",
+       "Hume",
+       "Smith",
+       "Ricardo",
+       "List",
+       "Keynes",
+       "Hayek",
+       "Friedman & Thatcher",
+       "Krugman",
+       "Trump"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "thinker",
+     "narration": "Start with a ship. In 1603 the Dutch seized a Portuguese cargo worth about England's entire yearly revenue. Hired to defend the grab, the young Hugo Grotius argued that the sea belongs to no one. Every nation may sail and trade.",
+     "visual": {
+      "headline": "The sea belongs to no one",
+      "sub": null,
+      "who": "Hugo Grotius",
+      "year": "1609",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Grotius",
+       "Mun & Colbert",
+       "Gournay",
+       "Hume",
+       "Smith",
+       "Ricardo",
+       "List",
+       "Keynes",
+       "Hayek",
+       "Friedman & Thatcher",
+       "Krugman",
+       "Trump"
+      ],
+      "highlight": 0,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "thinker",
+     "narration": "The kings had armies, and never enough money. Thomas Mun, defending the East India Company, called trade a contest: you win treasure only by exporting more than you import. In France, Colbert built state industry behind tariffs.",
+     "visual": {
+      "headline": "Trade is a contest",
+      "sub": "Export more, hoard treasure",
+      "who": "Mun & Colbert",
+      "year": "1620s–1680s",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Grotius",
+       "Mun & Colbert",
+       "Gournay",
+       "Hume",
+       "Smith",
+       "Ricardo",
+       "List",
+       "Keynes",
+       "Hayek",
+       "Friedman & Thatcher",
+       "Krugman",
+       "Trump"
+      ],
+      "highlight": 1,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "clash",
+     "narration": "Then France flipped. Gournay, a merchant who bought his way into public office, popularised the slogan laissez faire, laissez passer. When private interest matches the general interest, leave people alone.",
+     "visual": {
+      "headline": "Let it be, let it pass",
+      "sub": null,
+      "who": "Vincent de Gournay",
+      "year": "1750s",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Regulate",
+       "Let it be"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "thinker",
+     "narration": "Hume, better known in his day as a historian, sprang a trap. Run a surplus and gold flows in. More money pushes up your prices, your exports get dearer, and the surplus melts away.",
+     "visual": {
+      "headline": "Surpluses defeat themselves",
+      "sub": null,
+      "who": "David Hume",
+      "year": "1752",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Grotius",
+       "Mun & Colbert",
+       "Gournay",
+       "Hume",
+       "Smith",
+       "Ricardo",
+       "List",
+       "Keynes",
+       "Hayek",
+       "Friedman & Thatcher",
+       "Krugman",
+       "Trump"
+      ],
+      "highlight": 3,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "thinker",
+     "narration": "Smith added the politics. Trade barriers serve merchants who've captured the state, not the nation. But a free market needs a frame: justice, defence and public works. He even backed Britain's protectionist shipping laws, because defence beats opulence.",
+     "visual": {
+      "headline": "Free, inside a frame",
+      "sub": null,
+      "who": "Adam Smith",
+      "year": "1776",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Grotius",
+       "Mun & Colbert",
+       "Gournay",
+       "Hume",
+       "Smith",
+       "Ricardo",
+       "List",
+       "Keynes",
+       "Hayek",
+       "Friedman & Thatcher",
+       "Krugman",
+       "Trump"
+      ],
+      "highlight": 4,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "thinker",
+     "narration": "Ricardo, who soon bought himself a seat in Parliament, added comparative advantage. Even if one country is better at everything, both gain by specialising. So scrap the Corn Laws, which kept bread dear and landlords rich. Britain did, in 1846.",
+     "visual": {
+      "headline": "Everyone gains from specialising",
+      "sub": null,
+      "who": "David Ricardo",
+      "year": "1817",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Grotius",
+       "Mun & Colbert",
+       "Gournay",
+       "Hume",
+       "Smith",
+       "Ricardo",
+       "List",
+       "Keynes",
+       "Hayek",
+       "Friedman & Thatcher",
+       "Krugman",
+       "Trump"
+      ],
+      "highlight": 5,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "clash",
+     "narration": "Friedrich List, writing in a Germany that wasn't yet a country, smelled a trick. Free trade suits the strongest, and in 1841 that meant Britain. A catching-up nation must first protect its young industries, then open up.",
+     "visual": {
+      "headline": "Free trade for the strong",
+      "sub": null,
+      "who": "Friedrich List",
+      "year": "1841",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Ricardo: free for all",
+       "List: protect, then open"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "thinker",
+     "narration": "Then the 1930s. The gold standard tied governments' hands, tariff wars shrank world trade by about two thirds, and unemployment exploded. Keynes, who once nearly went bust speculating, said the state must steer total investment and demand. Not own the factories. Steer.",
+     "visual": {
+      "headline": "Steer demand, not factories",
+      "sub": null,
+      "who": "John Maynard Keynes",
+      "year": "1936",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Grotius",
+       "Mun & Colbert",
+       "Gournay",
+       "Hume",
+       "Smith",
+       "Ricardo",
+       "List",
+       "Keynes",
+       "Hayek",
+       "Friedman & Thatcher",
+       "Krugman",
+       "Trump"
+      ],
+      "highlight": 7,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "quote",
+     "narration": "Hitler and Stalin claimed to have abolished unemployment. Keynes: The authoritarian state systems of to-day seem to solve the problem of unemployment at the expense of efficiency and of freedom. And full employment at home would make trade peaceful.",
+     "visual": {
+      "headline": "Jobs without tyranny",
+      "sub": null,
+      "who": "John Maynard Keynes",
+      "year": "1936",
+      "quote": "The authoritarian state systems of to-day seem to solve the problem of unemployment at the expense of efficiency and of freedom.",
+      "cite": "(Keynes 1936/1964, 381)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "clash",
+     "narration": "Hayek, an Austrian in wartime Britain, feared the cure more. His teacher Mises had argued that without market prices a planner can't even calculate. Only free prices coordinate millions of plans. Hand that job to planners, however kind, and you're on the road to serfdom.",
+     "visual": {
+      "headline": "Planning leads to serfdom",
+      "sub": null,
+      "who": "Friedrich Hayek",
+      "year": "1944",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Keynes: steer",
+       "Hayek: free prices"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "thinker",
+     "narration": "Friedman made it a rulebook: grow the money supply steadily, then get out of the way. Thatcher, fresh from a landslide in 1983, put it in one line. The state has no money of its own. Only yours.",
+     "visual": {
+      "headline": "Sound money, small state",
+      "sub": null,
+      "who": "Friedman & Thatcher",
+      "year": "1962–1983",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Grotius",
+       "Mun & Colbert",
+       "Gournay",
+       "Hume",
+       "Smith",
+       "Ricardo",
+       "List",
+       "Keynes",
+       "Hayek",
+       "Friedman & Thatcher",
+       "Krugman",
+       "Trump"
+      ],
+      "highlight": 9,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "thinker",
+     "narration": "Then 2008, and the pendulum swung back: bailouts, deficits, stimulus. Krugman said Big Government had saved us. Even Theresa May called the bank crash the biggest market failure of her lifetime.",
+     "visual": {
+      "headline": "The state returns",
+      "sub": null,
+      "who": "Paul Krugman",
+      "year": "2008–2009",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Grotius",
+       "Mun & Colbert",
+       "Gournay",
+       "Hume",
+       "Smith",
+       "Ricardo",
+       "List",
+       "Keynes",
+       "Hayek",
+       "Friedman & Thatcher",
+       "Krugman",
+       "Trump"
+      ],
+      "highlight": 10,
+      "icon": null
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "thinker",
+     "narration": "And now the tariffs. Ghani's verdict: mercantilism reborn, and trade wars never deliver. The postwar order, from Bretton Woods to the World Trade Organisation, was built to bury it.",
+     "visual": {
+      "headline": "Mercantilism reborn",
+      "sub": null,
+      "who": "Muhammad Usman Ghani",
+      "year": "2018",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Grotius",
+       "Mun & Colbert",
+       "Gournay",
+       "Hume",
+       "Smith",
+       "Ricardo",
+       "List",
+       "Keynes",
+       "Hayek",
+       "Friedman & Thatcher",
+       "Krugman",
+       "Trump"
+      ],
+      "highlight": 11,
+      "icon": null
+     }
+    },
+    {
+     "id": "s17",
+     "kind": "clash",
+     "narration": "So, two fault lines. Is the state the cure for market failure, or the bigger danger? And is trade a game everyone wins, or a contest for power?",
+     "visual": {
+      "headline": "Cure or danger?",
+      "sub": "Positive-sum trade, or a contest?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Cure: List, Keynes, Krugman",
+       "Danger: Hayek, Friedman"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s18",
+     "kind": "exam",
+     "narration": "How to use this in the exam. This is the economic half of the 2022 question, what is a strong state? Compare Smith, List and Keynes: a framed market, protection for the weak, and steered demand.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "2022: the economics of a strong state",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Smith",
+       "List",
+       "Keynes"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s19",
+     "kind": "exam",
+     "narration": "Then use Trump's tariffs and 2008 for the present-day section, and ask whether the pendulum ever stops.",
+     "visual": {
+      "headline": "Today: tariffs and 2008",
+      "sub": "Is mercantilism back?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "11-economics-discipline",
+   "title": "From Sermons to Equations",
+   "subtitle": "How economics split from politics, and why its paradigms fall",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "Open an economics textbook today and you'll find graphs and equations. Open one from 1760 and you'll find a moral philosopher worrying about sympathy and justice. What happened?",
+     "visual": {
+      "headline": "From sermons to equations",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "title",
+     "narration": "This is how economics broke away from politics and morals, declared itself a science, and then found out that sciences have revolutions too.",
+     "visual": {
+      "headline": "Economics becomes a science",
+      "sub": "And why its paradigms fall",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Smith",
+       "Ricardo",
+       "Mill",
+       "Jevons",
+       "Menger vs Schmoller",
+       "Marshall",
+       "Kuhn",
+       "Raworth & heterodox"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "thinker",
+     "narration": "For Aristotle, who, one historian tells us, was a snappy dresser with an aristocratic lisp, there was no separate subject. Oikonomia, the word economics comes from, means household management, a branch of ethics, as in Xenophon's guide to running an estate. The question isn't how to get rich. It's how much is enough.",
+     "visual": {
+      "headline": "Economics inside ethics",
+      "sub": null,
+      "who": "Aristotle",
+      "year": "384–322 BC",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Smith",
+       "Ricardo",
+       "Mill",
+       "Jevons",
+       "Menger vs Schmoller",
+       "Marshall",
+       "Kuhn",
+       "Raworth & heterodox"
+      ],
+      "highlight": 0,
+      "icon": null
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "thinker",
+     "narration": "Smith widened the lens to a whole commercial society, but he stayed a moral philosopher. In his lifetime he was famous for a book about moral sentiments, not markets. A society can run without love, he said, but never without justice.",
+     "visual": {
+      "headline": "Still moral philosophy",
+      "sub": null,
+      "who": "Adam Smith",
+      "year": "1759–1776",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Smith",
+       "Ricardo",
+       "Mill",
+       "Jevons",
+       "Menger vs Schmoller",
+       "Marshall",
+       "Kuhn",
+       "Raworth & heterodox"
+      ],
+      "highlight": 1,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "clash",
+     "narration": "Ricardo stripped all that out. Take a few assumptions, deduce the laws, leave the history behind. Keynes said Ricardo captured Britain as completely as the Inquisition captured Spain. His method became the template for every economic model since.",
+     "visual": {
+      "headline": "Abstract laws",
+      "sub": null,
+      "who": "David Ricardo",
+      "year": "1817",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Smith: moral history",
+       "Ricardo: abstract deduction"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "thinker",
+     "narration": "John Stuart Mill, who learned Greek at the age of three, softened the iron. Production follows laws, almost like physics. But distribution is a human choice, so political economy keeps a moral, reforming side.",
+     "visual": {
+      "headline": "Distribution is a choice",
+      "sub": null,
+      "who": "John Stuart Mill",
+      "year": "1848",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Smith",
+       "Ricardo",
+       "Mill",
+       "Jevons",
+       "Menger vs Schmoller",
+       "Marshall",
+       "Kuhn",
+       "Raworth & heterodox"
+      ],
+      "highlight": 3,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "quote",
+     "narration": "Then the break. In 1871 Jevons announced: It is clear that Economics, if it is to be a science at all, must be a mathematical science. It would study people as they are, not as they ought to be. Even the name changed, from political economy to plain economics.",
+     "visual": {
+      "headline": "It must be mathematical",
+      "sub": null,
+      "who": "William Stanley Jevons",
+      "year": "1871",
+      "quote": "It is clear that Economics, if it is to be a science at all, must be a mathematical science.",
+      "cite": "(Jevons 1871/1888, 3)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "clash",
+     "narration": "Not everyone signed up. In 1883 German-speaking economics went to war over method, the Methodenstreit. In Vienna, Carl Menger defended exact theory: you can't refute a model with a history book. In Berlin, Gustav Schmoller said facts first, theory later, and economics should serve social reform. Underneath lay a real fight about tariffs.",
+     "visual": {
+      "headline": "The battle over method",
+      "sub": null,
+      "who": "Menger vs Schmoller",
+      "year": "1883",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Menger: exact theory",
+       "Schmoller: history first"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "thinker",
+     "narration": "Alfred Marshall bridged the gap. Economics studies people in the everyday business of making a living. Exact like Menger, useful like the historians. He built Cambridge a whole degree on it.",
+     "visual": {
+      "headline": "Exact but realistic",
+      "sub": null,
+      "who": "Alfred Marshall",
+      "year": "1890",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Smith",
+       "Ricardo",
+       "Mill",
+       "Jevons",
+       "Menger vs Schmoller",
+       "Marshall",
+       "Kuhn",
+       "Raworth & heterodox"
+      ],
+      "highlight": 6,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "thinker",
+     "narration": "But the critics never left. John Kenneth Galbraith, who subtitled his history of economics A Critical History, kept insisting that economic ideas are products of their time and place. Change the world, and the theory has to change with it.",
+     "visual": {
+      "headline": "Ideas belong to their time",
+      "sub": null,
+      "who": "John Kenneth Galbraith",
+      "year": "1987",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "thinker",
+     "narration": "So how do theories change? In 1962 Thomas Kuhn, a physicist turned historian, gave the classic answer. Scientists don't march steadily towards truth. They work inside a paradigm, a shared way of seeing. Then anomalies pile up, facts the paradigm says can't happen. Crisis, revolution, new paradigm.",
+     "visual": {
+      "headline": "Paradigms and revolutions",
+      "sub": null,
+      "who": "Thomas Kuhn",
+      "year": "1962",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Smith",
+       "Ricardo",
+       "Mill",
+       "Jevons",
+       "Menger vs Schmoller",
+       "Marshall",
+       "Kuhn",
+       "Raworth & heterodox"
+      ],
+      "highlight": 7,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "thinker",
+     "narration": "Economics has had its revolutions. Marginalism overturned labour value. The Depression overturned Say's law. And in the 1970s stagflation was the anomaly that broke Keynesianism. Peter Hall showed British officials adjusting the dials, then the tools, and only at the end the goals.",
+     "visual": {
+      "headline": "Economics has revolutions too",
+      "sub": null,
+      "who": "Kuhn & Hall",
+      "year": "1962–1993",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "thinker",
+     "narration": "The mainstream, says the historian Roger Backhouse, grew strikingly uniform after the 1970s. Outside it sit the heterodox rebels, who bring back power, history and nature. His twist: the rebels exaggerate how monolithic the mainstream is.",
+     "visual": {
+      "headline": "Mainstream and rebels",
+      "sub": "Power, history, nature",
+      "who": "Roger Backhouse",
+      "year": "2002",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Smith",
+       "Ricardo",
+       "Mill",
+       "Jevons",
+       "Menger vs Schmoller",
+       "Marshall",
+       "Kuhn",
+       "Raworth & heterodox"
+      ],
+      "highlight": 8,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "quote",
+     "narration": "Kate Raworth, a former Oxfam researcher, goes further. Economics stopped saying what it's for. Ask in the 1930s, and Jacob Viner's answer was a shrug: economics is what economists do. Into that empty nest slipped one goal, GDP growth.",
+     "visual": {
+      "headline": "What is it for?",
+      "sub": null,
+      "who": "Kate Raworth (quoting Viner)",
+      "year": "2017",
+      "quote": "economics is what economists do.",
+      "cite": "(Raworth 2017, 34)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "clash",
+     "narration": "So the fault line runs all the way back to Aristotle. Should economics be an abstract, value-free science? Or a historical, moral study of society that states its goals out loud?",
+     "visual": {
+      "headline": "Science or moral study?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Science: Ricardo, Jevons, Menger",
+       "Moral study: Smith, Schmoller, Raworth"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "exam",
+     "narration": "How to use this in the exam. Kuhn is your engine for the why. In any how-and-why question, explain each shift as anomalies piling up. Compare Jevons, Schmoller and Raworth on whether economics can be value-free.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "Value-free science, or moral study?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Jevons",
+       "Schmoller",
+       "Raworth"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s17",
+     "kind": "exam",
+     "narration": "And for the 2021 question, are there limits to growth, here's your twist: the models missed the limits because economics dropped its goals.",
+     "visual": {
+      "headline": "Past question: 2021",
+      "sub": "Why models missed the limits",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "12-best-government",
+   "title": "One, Few or Many?",
+   "subtitle": "The best form of government and the mixed constitution",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "Rome, 43 BC. Mark Antony's soldiers catch the old senator Cicero and cut off his head and hands. They nail them up in the Forum, on the very platform where he had defended the Republic. His offence? Insisting that no one man should hold all the power.",
+     "visual": {
+      "headline": "Nailed up in the Forum",
+      "sub": null,
+      "who": "Cicero",
+      "year": "43 BC",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "title",
+     "narration": "So what is the best form of government? Rule by one, by a few, or by many? Or the most stubborn answer in history: a mix of all three.",
+     "visual": {
+      "headline": "The best form of government",
+      "sub": "One, few, many, or a mix?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Polybius",
+       "Cicero",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Madison & Tocqueville",
+       "Mill"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "thinker",
+     "narration": "Plato, from the top drawer of the Athenian aristocracy, wanted rule by those who know. Philosopher-kings, who have seen the Good itself. Authority comes from knowledge, not from votes and not from swords.",
+     "visual": {
+      "headline": "Rule of the wise",
+      "sub": null,
+      "who": "Plato",
+      "year": "c. 375 BC",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Polybius",
+       "Cicero",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Madison & Tocqueville",
+       "Mill"
+      ],
+      "highlight": 0,
+      "icon": null
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "thinker",
+     "narration": "Aristotle collected constitutions the way a biologist collects beetles, more than a hundred and fifty of them. He asked two questions. Who rules, and in whose interest? Each good form has a corrupt twin. His best practicable regime is the polity: citizens ruling and being ruled in turn, under law.",
+     "visual": {
+      "headline": "Who rules, for whom?",
+      "sub": "Polity: the best practicable",
+      "who": "Aristotle",
+      "year": "384–322 BC",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Polybius",
+       "Cicero",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Madison & Tocqueville",
+       "Mill"
+      ],
+      "highlight": 1,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "thinker",
+     "narration": "Polybius, a Greek hostage in Rome who became friends with its generals, spotted the trap. Every pure form slides into its corrupt twin, round and round. Rome escaped by mixing: consuls for the monarchy, a Senate for the aristocracy, assemblies for the people.",
+     "visual": {
+      "headline": "Mix the three",
+      "sub": null,
+      "who": "Polybius",
+      "year": "c. 150 BC",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Polybius",
+       "Cicero",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Madison & Tocqueville",
+       "Mill"
+      ],
+      "highlight": 2,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "quote",
+     "narration": "Cicero, writing as the Republic cracked, made the cycle vivid: the power is like the ball which is flung from hand to hand. Kings to tyrants, tyrants to aristocrats, on to the people, and back again to tyrants.",
+     "visual": {
+      "headline": "Power like a ball",
+      "sub": null,
+      "who": "Cicero",
+      "year": "54–51 BC",
+      "quote": "the power is like the ball which is flung from hand to hand",
+      "cite": "(Cicero 54–51 BC/1877, Bk 1 §XLIV)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "thinker",
+     "narration": "His cure: a royal chief, a senate of the best, and a real voice for the many. The mixture gives equality, without which no one stays free, and stability, because no part can rot unchecked.",
+     "visual": {
+      "headline": "Mixed and moderate",
+      "sub": "Equality plus stability",
+      "who": "Cicero",
+      "year": "54–51 BC",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Polybius",
+       "Cicero",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Madison & Tocqueville",
+       "Mill"
+      ],
+      "highlight": 3,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "clash",
+     "narration": "Hobbes, a royalist who had fled the English Civil War, thought mixing was exactly what had caused it. King, Lords and Commons had split the power, so the country split too. Sovereignty must be one and undivided.",
+     "visual": {
+      "headline": "Never divide power",
+      "sub": null,
+      "who": "Thomas Hobbes",
+      "year": "1651",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Cicero: mix and balance",
+       "Hobbes: one sovereign"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "quote",
+     "narration": "And the bad forms? There aren't any. Tyranny and oligarchy? In his words, they are not the names of other forms of government, but of the same forms misliked. Tyranny is just monarchy, seen by someone who dislikes the king.",
+     "visual": {
+      "headline": "Tyranny = monarchy disliked",
+      "sub": null,
+      "who": "Thomas Hobbes",
+      "year": "1651",
+      "quote": "they are not the names of other forms of government, but of the same forms misliked",
+      "cite": "(Hobbes 1651/1996, 123)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "thinker",
+     "narration": "Locke, who published anonymously because it could have cost him his life, answered: don't concentrate power, limit it. Government by consent and settled laws, with an elected assembly as supreme legislature.",
+     "visual": {
+      "headline": "Limit it instead",
+      "sub": null,
+      "who": "John Locke",
+      "year": "1689",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Polybius",
+       "Cicero",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Madison & Tocqueville",
+       "Mill"
+      ],
+      "highlight": 5,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "thinker",
+     "narration": "Montesquieu, a judge from Bordeaux, turned the old mixture into machinery. Keep legislative, executive and judicial power in different hands, so each checks the others. And each regime runs on a passion: a republic on virtue, a monarchy on honour, a despotism on fear.",
+     "visual": {
+      "headline": "Separate the powers",
+      "sub": "Virtue, honour, fear",
+      "who": "Montesquieu",
+      "year": "1748",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Polybius",
+       "Cicero",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Madison & Tocqueville",
+       "Mill"
+      ],
+      "highlight": 6,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "thinker",
+     "narration": "The Americans built the machine. Madison's novelty: the people elect, but never govern in person. Tocqueville, sent over to study prisons, came home admiring federalism too. The states are the rule, the Union the exception.",
+     "visual": {
+      "headline": "Federal checks, big republic",
+      "sub": null,
+      "who": "Madison & Tocqueville",
+      "year": "1788–1835",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Polybius",
+       "Cicero",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Madison & Tocqueville",
+       "Mill"
+      ],
+      "highlight": 7,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "thinker",
+     "narration": "Mill, who later sat in Parliament himself, finally crowned a winner: representative democracy. Whoever is left out gets their interests ignored. Does Parliament ever look at anything through a working man's eyes? And taking part makes citizens active instead of passive.",
+     "visual": {
+      "headline": "Representative democracy wins",
+      "sub": null,
+      "who": "John Stuart Mill",
+      "year": "1861",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Polybius",
+       "Cicero",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Madison & Tocqueville",
+       "Mill"
+      ],
+      "highlight": 8,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "clash",
+     "narration": "Zoom out, and the question moves from who should rule to how to stop anyone ruling alone. But the fault line never moves. Concentrate power for order and wise rule? Or divide and mix it for liberty and stability?",
+     "visual": {
+      "headline": "Concentrate or divide?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Concentrate: Plato, Hobbes",
+       "Divide: Cicero, Locke, Montesquieu"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "exam",
+     "narration": "How to use this in the exam. Your fault line: concentrate or divide. Compare Aristotle, Cicero and Hobbes, the exact pairing from Exercise class 1, then let Montesquieu modernise it.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "Concentrate or divide power?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Cicero",
+       "Hobbes"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "exam",
+     "narration": "It feeds both 2022 questions. For democracy, trace how the corrupt form became the best one, and test Montesquieu's checks on the 2021 impeachment. For the strong state, ask whether strength means one will, or a balance.",
+     "visual": {
+      "headline": "Past questions: 2022",
+      "sub": "Democracy and the strong state",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "13-war-order",
+   "title": "Why Do States Fight?",
+   "subtitle": "War and international order, from Grotius to Waltz",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "1621. A Dutch lawyer serving a life sentence escapes from his castle prison hidden in a chest of books. Four years later Hugo Grotius publishes a book that tries to put war itself under the law.",
+     "visual": {
+      "headline": "Escape in a book chest",
+      "sub": null,
+      "who": "Hugo Grotius",
+      "year": "1621",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "title",
+     "narration": "Why do states go to war, and can anything stop them? Law, money, race, human nature, or the shape of the system itself? Each answer here attacks the one before.",
+     "visual": {
+      "headline": "War and international order",
+      "sub": "Why do states fight?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Grotius",
+       "Hobbes",
+       "Lenin",
+       "Hitler",
+       "Keynes",
+       "Morgenthau",
+       "Waltz",
+       "Putin"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "thinker",
+     "narration": "Writing in the middle of the Thirty Years War, Grotius said a war is just only when it enforces a right, like self-defence or punishing a crime. And even war has rules. Natural law binds states just as it binds people.",
+     "visual": {
+      "headline": "War under law",
+      "sub": null,
+      "who": "Hugo Grotius",
+      "year": "1625",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Grotius",
+       "Hobbes",
+       "Lenin",
+       "Hitler",
+       "Keynes",
+       "Morgenthau",
+       "Waltz",
+       "Putin"
+      ],
+      "highlight": 0,
+      "icon": null
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "clash",
+     "narration": "But after the peace of Westphalia in 1648, Europe was a patchwork of sovereign states with no boss above them. Hobbes saw no judge at all. Between states there is no common power, so they stay in the state of nature, weapons drawn. Without a world sovereign, no lasting peace. Covenants without the sword are only words.",
+     "visual": {
+      "headline": "No judge above states",
+      "sub": null,
+      "who": "Thomas Hobbes",
+      "year": "1651",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Grotius: law",
+       "Hobbes: anarchy"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "thinker",
+     "narration": "Lenin, writing in Swiss exile in code to fool the tsar's censors, blamed money. Capitalism has reached its monopoly stage, and the world is fully carved up. The only way to redivide it is war. 1914 was a fight over the spoils.",
+     "visual": {
+      "headline": "War from capitalism",
+      "sub": null,
+      "who": "Vladimir Lenin",
+      "year": "1916",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Grotius",
+       "Hobbes",
+       "Lenin",
+       "Hitler",
+       "Keynes",
+       "Morgenthau",
+       "Waltz",
+       "Putin"
+      ],
+      "highlight": 2,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "thinker",
+     "narration": "Hitler, writing Mein Kampf in a Bavarian prison cell, turned that upside down. As the historian Richard Weikart shows, economics served race. War isn't a failure of politics but a law of nature: peoples fight for soil, and land belongs to whoever is strong enough to take it.",
+     "visual": {
+      "headline": "War as a law of life",
+      "sub": null,
+      "who": "Adolf Hitler",
+      "year": "1925–1939",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Grotius",
+       "Hobbes",
+       "Lenin",
+       "Hitler",
+       "Keynes",
+       "Morgenthau",
+       "Waltz",
+       "Putin"
+      ],
+      "highlight": 3,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "thinker",
+     "narration": "Keynes, writing three years before the war, offered an economist's peace plan. Countries fight over export markets because they can't keep their own people employed. Secure full employment at home, and trade can become mutual advantage instead of war by other means.",
+     "visual": {
+      "headline": "Full employment, then peace",
+      "sub": null,
+      "who": "John Maynard Keynes",
+      "year": "1936",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Grotius",
+       "Hobbes",
+       "Lenin",
+       "Hitler",
+       "Keynes",
+       "Morgenthau",
+       "Waltz",
+       "Putin"
+      ],
+      "highlight": 4,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "thinker",
+     "narration": "After the war, Hans Morgenthau, a German-Jewish lawyer who had fled the Nazis, said the liberals had it wrong. Law, trade and the League stopped nothing. Statesmen think in terms of interest defined as power, so judge them by results, not motives.",
+     "visual": {
+      "headline": "Interest defined as power",
+      "sub": null,
+      "who": "Hans Morgenthau",
+      "year": "1948",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Grotius",
+       "Hobbes",
+       "Lenin",
+       "Hitler",
+       "Keynes",
+       "Morgenthau",
+       "Waltz",
+       "Putin"
+      ],
+      "highlight": 5,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "quote",
+     "narration": "And the root is in us. The drives to live, to propagate, and to dominate are common to all men. The struggle for power is universal, so prudence, weighing the consequences, is the highest political virtue. Crusading moralists, he warned, destroy nations.",
+     "visual": {
+      "headline": "The drive to dominate",
+      "sub": null,
+      "who": "Hans Morgenthau",
+      "year": "1948",
+      "quote": "The drives to live, to propagate, and to dominate are common to all men.",
+      "cite": "(Morgenthau 1948/1985, 39)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "clash",
+     "narration": "Kenneth Waltz kept the power politics and threw out human nature. If war comes from wicked men, why does it keep coming back when the men change? The cause is structure. There's no world government, so every state must look after itself, like firms in a market.",
+     "visual": {
+      "headline": "Structure, not nature",
+      "sub": null,
+      "who": "Kenneth Waltz",
+      "year": "1979–1988",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Morgenthau: human nature",
+       "Waltz: the system"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "quote",
+     "narration": "That breeds the security dilemma. In his words: In an anarchic domain, the source of one's own comfort is the source of another's worry. My new defences look like your new threat.",
+     "visual": {
+      "headline": "Your comfort, my worry",
+      "sub": null,
+      "who": "Kenneth Waltz",
+      "year": "1988",
+      "quote": "In an anarchic domain, the source of one's own comfort is the source of another's worry.",
+      "cite": "(Waltz 1988, 619)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "thinker",
+     "narration": "His surprisingly cheerful conclusion: two superpowers with nuclear weapons is the most stable world of all. When one attack could cost you a city, nobody gambles. So ask what started the Cold War, not who. For decades this science pushed Morgenthau aside, though Michael Williams shows he's back in fashion.",
+     "visual": {
+      "headline": "Two powers plus the bomb",
+      "sub": null,
+      "who": "Kenneth Waltz",
+      "year": "1988",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Grotius",
+       "Hobbes",
+       "Lenin",
+       "Hitler",
+       "Keynes",
+       "Morgenthau",
+       "Waltz",
+       "Putin"
+      ],
+      "highlight": 6,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "thinker",
+     "narration": "But identity hasn't gone anywhere. In 2021 Putin justified the coming war with both logics: security against a Western anti-Russia in Ukraine, and the claim that Russians and Ukrainians are one people. Waltz explains the first half. Not the second.",
+     "visual": {
+      "headline": "Security plus identity",
+      "sub": null,
+      "who": "Vladimir Putin",
+      "year": "2021",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Grotius",
+       "Hobbes",
+       "Lenin",
+       "Hitler",
+       "Keynes",
+       "Morgenthau",
+       "Waltz",
+       "Putin"
+      ],
+      "highlight": 7,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "clash",
+     "narration": "So what causes war? Human nature, like Hobbes and Morgenthau say? The economic system, like Lenin? Or the anarchic structure of states, like Waltz? And can law, trade or the bomb tame it?",
+     "visual": {
+      "headline": "Nature, capital or structure?",
+      "sub": "Hobbes, Morgenthau · Lenin · Waltz",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "exam",
+     "narration": "How to use this in the exam. Use Waltz's three images as your skeleton: man, state, system. Compare Morgenthau, Lenin and Waltz, and test each on Ukraine for your present-day section. And for the 2022 strong-state question, Hobbes and Waltz explain why states arm themselves in the first place, while Grotius shows the law can bind them.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "Man, state or system?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Morgenthau",
+       "Lenin",
+       "Waltz"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "14-class-inequality",
+   "title": "Born Unequal?",
+   "subtitle": "Class, property and inequality, from Aristotle to Piketty",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "2014. Two American political scientists check whose wishes actually turn into law in Washington. Ordinary voters, or the rich and the organised? The New Yorker's John Cassidy summed up the answer.",
+     "visual": {
+      "headline": "Who really rules Washington?",
+      "sub": null,
+      "who": null,
+      "year": "2014",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "quote",
+     "narration": "In one line: the majority does not rule. So is inequality a fact of nature, a fair reward, or something we built and could rebuild?",
+     "visual": {
+      "headline": "The majority does not rule",
+      "sub": null,
+      "who": "John Cassidy (on Gilens & Page)",
+      "year": "2014",
+      "quote": "the majority does not rule",
+      "cite": "(Cassidy 2014, n.p.)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "title",
+     "narration": "This is a two-thousand-year argument about class and property. Is inequality natural, earned, or rigged?",
+     "visual": {
+      "headline": "Class, property and inequality",
+      "sub": "Natural, earned, or rigged?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Stoics",
+       "Locke",
+       "Rousseau",
+       "Ricardo",
+       "Mill",
+       "Marx",
+       "Keynes",
+       "Piketty"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "thinker",
+     "narration": "Aristotle had no doubt. Some are born to rule and some to obey: masters over slaves, husbands over wives. Though even he admitted, a little nervously, that many real slaves were just unlucky prisoners of war.",
+     "visual": {
+      "headline": "Inequality is natural",
+      "sub": null,
+      "who": "Aristotle",
+      "year": "384–322 BC",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Stoics",
+       "Locke",
+       "Rousseau",
+       "Ricardo",
+       "Mill",
+       "Marx",
+       "Keynes",
+       "Piketty"
+      ],
+      "highlight": 0,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "thinker",
+     "narration": "The Stoics disagreed. Long after Athens' democracy was gone, Seneca taught that everyone is born with the same reason. So slavery and the suppression of women go against nature. It's the first hint that, in principle, all are born equal.",
+     "visual": {
+      "headline": "Equal reason for all",
+      "sub": null,
+      "who": "The Stoics (Seneca)",
+      "year": "1st century AD",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Stoics",
+       "Locke",
+       "Rousseau",
+       "Ricardo",
+       "Mill",
+       "Marx",
+       "Keynes",
+       "Piketty"
+      ],
+      "highlight": 1,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "thinker",
+     "narration": "Locke, writing as England fenced off its commons, made equality the starting point: we're all God's workmanship. But mix your labour with land and it becomes yours. Unequal property is fair, as long as enough is left for others. Even a king in America, he claimed, lives worse than an English labourer.",
+     "visual": {
+      "headline": "Equal birth, earned property",
+      "sub": null,
+      "who": "John Locke",
+      "year": "1689",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Stoics",
+       "Locke",
+       "Rousseau",
+       "Ricardo",
+       "Mill",
+       "Marx",
+       "Keynes",
+       "Piketty"
+      ],
+      "highlight": 2,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "clash",
+     "narration": "Rousseau, a man of the people humiliated in aristocratic salons, called that a con. Natural differences are tiny. Society, through property, force and fraud, made the rich and the poor. And the master is more of a slave than the people he rules.",
+     "visual": {
+      "headline": "Inequality is social",
+      "sub": null,
+      "who": "Jean-Jacques Rousseau",
+      "year": "1755",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Locke: earned",
+       "Rousseau: rigged"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "thinker",
+     "narration": "Ricardo turned inequality into an economic law. Wages sink to subsistence, while landlords pocket rising rents for doing nothing. Interfering is pointless. Galbraith's verdict: Malthus and Ricardo spoke for the new ruling class.",
+     "visual": {
+      "headline": "Inequality as iron law",
+      "sub": null,
+      "who": "David Ricardo",
+      "year": "1817",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Stoics",
+       "Locke",
+       "Rousseau",
+       "Ricardo",
+       "Mill",
+       "Marx",
+       "Keynes",
+       "Piketty"
+      ],
+      "highlight": 4,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "thinker",
+     "narration": "Mill, writing in the year of revolutions, cut the knot. Production follows natural laws, but distribution is a human institution. We decide how to share the cake, so we can reform it, with co-operatives and profit-sharing.",
+     "visual": {
+      "headline": "Distribution is a choice",
+      "sub": null,
+      "who": "John Stuart Mill",
+      "year": "1848",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Stoics",
+       "Locke",
+       "Rousseau",
+       "Ricardo",
+       "Mill",
+       "Marx",
+       "Keynes",
+       "Piketty"
+      ],
+      "highlight": 5,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "thinker",
+     "narration": "Marx, not yet thirty, called reform a sticking plaster. All history is the history of class struggles. The state is a committee for the bourgeoisie, and exploitation is built into the wage. Only abolishing private property in the means of production ends it.",
+     "visual": {
+      "headline": "Class struggle",
+      "sub": "Reform → revolution",
+      "who": "Karl Marx",
+      "year": "1848–1867",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Stoics",
+       "Locke",
+       "Rousseau",
+       "Ricardo",
+       "Mill",
+       "Marx",
+       "Keynes",
+       "Piketty"
+      ],
+      "highlight": 6,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "thinker",
+     "narration": "Keynes, who made fortunes speculating for himself and his Cambridge college, removed the old excuse. The rich were supposed to save and fund growth. In a slump their saving blocks it. Cheap money would bring the slow euthanasia of the rentier.",
+     "visual": {
+      "headline": "No excuse for the rentier",
+      "sub": null,
+      "who": "John Maynard Keynes",
+      "year": "1936",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Stoics",
+       "Locke",
+       "Rousseau",
+       "Ricardo",
+       "Mill",
+       "Marx",
+       "Keynes",
+       "Piketty"
+      ],
+      "highlight": 7,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "quote",
+     "narration": "He still kept some inequality, with a wink: It is better that a man should tyrannise over his bank balance than over his fellow-citizens.",
+     "visual": {
+      "headline": "Tyrannise your bank balance",
+      "sub": null,
+      "who": "John Maynard Keynes",
+      "year": "1936",
+      "quote": "It is better that a man should tyrannise over his bank balance than over his fellow-citizens",
+      "cite": "(Keynes 1936/1964, 374)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "thinker",
+     "narration": "Piketty answered Keynes with two and a half centuries of data. Wealth has grown faster than the economy, r greater than g, except after the two world wars. The rentier didn't die. He's back.",
+     "visual": {
+      "headline": "r > g",
+      "sub": "Capital concentrates",
+      "who": "Thomas Piketty",
+      "year": "2013",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Stoics",
+       "Locke",
+       "Rousseau",
+       "Ricardo",
+       "Mill",
+       "Marx",
+       "Keynes",
+       "Piketty"
+      ],
+      "highlight": 8,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "clash",
+     "narration": "So, natural and useful, or made and changeable? And if it's made: reform it, or overturn it?",
+     "visual": {
+      "headline": "Natural or made?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Natural: Aristotle, Locke, Ricardo",
+       "Made: Rousseau, Mill, Marx, Piketty"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "exam",
+     "narration": "How to use this in the exam. Your fault line: natural versus made. Compare Locke, Marx and Piketty, and use Mill's split between production and distribution as the hinge.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "Natural or made inequality?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Locke",
+       "Marx",
+       "Piketty"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "exam",
+     "narration": "It fits the 2022 market question: inequality is a problem the market creates. Then pick a cure. Mill's reform, Marx's revolution, or Keynes's slow euthanasia of the rentier.",
+     "visual": {
+      "headline": "Past question: 2022",
+      "sub": "Market problems: inequality",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "15-religion-society",
+   "title": "God, Culture and Capital",
+   "subtitle": "Religion, culture and society, from Augustine to Durkheim",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "Benjamin Franklin gave capitalism its favourite slogan: time is money. Max Weber noticed it started life as a sermon. For the Puritans, wasting time was the deadliest of sins.",
+     "visual": {
+      "headline": "Time is money, amen",
+      "sub": null,
+      "who": null,
+      "year": "1905",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "title",
+     "narration": "So does religion hold society together, or hold it back? And does culture shape the economy, or the economy shape culture?",
+     "visual": {
+      "headline": "Religion, culture and society",
+      "sub": "Glue, brake, or engine?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Augustine",
+       "Machiavelli",
+       "Grotius",
+       "Locke",
+       "Montesquieu",
+       "Tocqueville",
+       "Marx",
+       "Weber",
+       "Durkheim"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "thinker",
+     "narration": "Start as Rome falls. Augustine, writing after barbarians sacked the city, said there are two cities, God's and man's. Natural law is God's law, true freedom exists only in Paradise, and even slavery is a punishment for sin. Later Thomas Aquinas, who Christianised Aristotle, pictured one universal order under God and pope, with a moral economy to match.",
+     "visual": {
+      "headline": "Politics under God",
+      "sub": null,
+      "who": "Augustine",
+      "year": "413–426",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Augustine",
+       "Machiavelli",
+       "Grotius",
+       "Locke",
+       "Montesquieu",
+       "Tocqueville",
+       "Marx",
+       "Weber",
+       "Durkheim"
+      ],
+      "highlight": 0,
+      "icon": null
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "thinker",
+     "narration": "A thousand years later Machiavelli, a sacked civil servant writing to win back a job, broke the spell. Politics has its own rules, and it's judged by success, not by Christian virtue.",
+     "visual": {
+      "headline": "Politics on its own terms",
+      "sub": null,
+      "who": "Niccolò Machiavelli",
+      "year": "1513",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Augustine",
+       "Machiavelli",
+       "Grotius",
+       "Locke",
+       "Montesquieu",
+       "Tocqueville",
+       "Marx",
+       "Weber",
+       "Durkheim"
+      ],
+      "highlight": 1,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "thinker",
+     "narration": "Grotius, whom the French king called the miracle of Holland, kept morality but lifted it out of the religious wars. Natural law, he said, would bind us even if there were no God. Not atheism, just a way to stop Christians killing each other over it.",
+     "visual": {
+      "headline": "Natural law without God",
+      "sub": null,
+      "who": "Hugo Grotius",
+      "year": "1625",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Augustine",
+       "Machiavelli",
+       "Grotius",
+       "Locke",
+       "Montesquieu",
+       "Tocqueville",
+       "Marx",
+       "Weber",
+       "Durkheim"
+      ],
+      "highlight": 2,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "thinker",
+     "narration": "Locke, trained as a doctor, privatised belief. You can't force anyone to believe, so the state should stop trying. Toleration for all, except, awkwardly, atheists and Catholics.",
+     "visual": {
+      "headline": "Religion goes private",
+      "sub": null,
+      "who": "John Locke",
+      "year": "1689",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Augustine",
+       "Machiavelli",
+       "Grotius",
+       "Locke",
+       "Montesquieu",
+       "Tocqueville",
+       "Marx",
+       "Weber",
+       "Durkheim"
+      ],
+      "highlight": 3,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "thinker",
+     "narration": "Montesquieu, who joked you'd have to skin a Muscovite alive to make him feel anything, put culture first. Good laws fit a society's general spirit: its climate, religion, customs and history.",
+     "visual": {
+      "headline": "Laws fit the culture",
+      "sub": null,
+      "who": "Montesquieu",
+      "year": "1748",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Augustine",
+       "Machiavelli",
+       "Grotius",
+       "Locke",
+       "Montesquieu",
+       "Tocqueville",
+       "Marx",
+       "Weber",
+       "Durkheim"
+      ],
+      "highlight": 4,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "thinker",
+     "narration": "Tocqueville added that mores, the habits of the heart, matter more than laws. And in America, religion acted as democracy's brake, calming its restless appetite for more.",
+     "visual": {
+      "headline": "Mores over laws",
+      "sub": null,
+      "who": "Alexis de Tocqueville",
+      "year": "1835–1840",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Augustine",
+       "Machiavelli",
+       "Grotius",
+       "Locke",
+       "Montesquieu",
+       "Tocqueville",
+       "Marx",
+       "Weber",
+       "Durkheim"
+      ],
+      "highlight": 5,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "quote",
+     "narration": "Marx flipped the pyramid. The economy is the base, and law, politics and religion are the superstructure on top. In his words: It is not the consciousness of men that determines their existence, but their social existence that determines their consciousness.",
+     "visual": {
+      "headline": "The base decides",
+      "sub": null,
+      "who": "Karl Marx",
+      "year": "1859",
+      "quote": "It is not the consciousness of men that determines their existence, but their social existence that determines their consciousness.",
+      "cite": "(Marx 1859/2010, 18)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "clash",
+     "narration": "Max Weber, who grew up in the German historical school, pushed back. Greed has nothing to do with capitalism; waiters and doctors have always loved money. Capitalism is greed tamed into rational, endless enterprise. And a religious idea helped create it.",
+     "visual": {
+      "headline": "Ideas can move the base",
+      "sub": null,
+      "who": "Max Weber",
+      "year": "1905",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Marx: base first",
+       "Weber: ideas too"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "thinker",
+     "narration": "Calvinists couldn't know whether God had saved them. So they worked tirelessly in their calling and refused to spend. Capital piled up as a side effect nobody planned. Then the religion drained away, and the machine kept running.",
+     "visual": {
+      "headline": "The Protestant ethic",
+      "sub": "Work in a calling, never spend",
+      "who": "Max Weber",
+      "year": "1905",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Augustine",
+       "Machiavelli",
+       "Grotius",
+       "Locke",
+       "Montesquieu",
+       "Tocqueville",
+       "Marx",
+       "Weber",
+       "Durkheim"
+      ],
+      "highlight": 7,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "quote",
+     "narration": "Weber called it an iron cage, and his picture of its inmates is savage: Specialists without spirit, sensualists without heart. And it may hold us, he warned, until the last of the coal is gone.",
+     "visual": {
+      "headline": "The iron cage",
+      "sub": null,
+      "who": "Max Weber",
+      "year": "1905",
+      "quote": "Specialists without spirit, sensualists without heart",
+      "cite": "(Månson 2000, 91)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "thinker",
+     "narration": "Durkheim, a rabbi's son who founded French sociology, went further. Religion is society worshipping itself. When a clan honours its totem, it's feeling the power of the group. Social facts, like language or money, press on us from outside, like air whose weight we never notice.",
+     "visual": {
+      "headline": "Religion = society",
+      "sub": "Social facts constrain us",
+      "who": "Émile Durkheim",
+      "year": "1895–1912",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Augustine",
+       "Machiavelli",
+       "Grotius",
+       "Locke",
+       "Montesquieu",
+       "Tocqueville",
+       "Marx",
+       "Weber",
+       "Durkheim"
+      ],
+      "highlight": 8,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "clash",
+     "narration": "The two founders split on method too. Durkheim studies society from the outside, like a natural scientist with statistics. Weber wants Verstehen: understanding what actions mean to the people doing them.",
+     "visual": {
+      "headline": "Facts or meanings?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Durkheim: social facts",
+       "Weber: Verstehen"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "clash",
+     "narration": "So the fault line: do ideas, culture and religion shape economics and politics, as Montesquieu, Tocqueville and Weber say? Or does material life shape ideas, as Marx insists?",
+     "visual": {
+      "headline": "Ideas or material life?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Ideas first: Montesquieu, Tocqueville, Weber",
+       "Material first: Marx"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "exam",
+     "narration": "How to use this in the exam. Your fault line: ideas first, or material life first? Set Weber against Marx on where capitalism came from, and bring in Durkheim as the third voice: religion as society's glue. No past paper asks this directly, but it gives you the why behind any big change, from Montesquieu to Tocqueville.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "Weber vs Marx, plus Durkheim",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Marx",
+       "Weber",
+       "Durkheim"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "16-human-nature",
+   "title": "Wolves, Bees or Clay?",
+   "subtitle": "Human nature and politics, from Aristotle to Morgenthau",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "London, 1714. A Dutch doctor publishes a poem about a beehive. The bees are greedy, vain and dishonest, and the hive is rich. Then they all turn virtuous, and the economy collapses. Bernard Mandeville's moral: private vices, public benefits. Scandal.",
+     "visual": {
+      "headline": "Greedy bees, rich hive",
+      "sub": null,
+      "who": "Bernard Mandeville",
+      "year": "1714",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "title",
+     "narration": "Every political theory hides an answer to one question: what are people really like? Decide that, and you've already decided what the state is for.",
+     "visual": {
+      "headline": "Human nature and politics",
+      "sub": "Social, selfish, or made?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Machiavelli",
+       "Grotius",
+       "Hobbes",
+       "Locke",
+       "Mandeville",
+       "Rousseau",
+       "Marx",
+       "Morgenthau"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "thinker",
+     "narration": "For Aristotle, humans are political animals. Like an acorn becoming an oak, we grow into the city, because only there can we live well. Community is natural, not a deal.",
+     "visual": {
+      "headline": "The political animal",
+      "sub": null,
+      "who": "Aristotle",
+      "year": "384–322 BC",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Machiavelli",
+       "Grotius",
+       "Hobbes",
+       "Locke",
+       "Mandeville",
+       "Rousseau",
+       "Marx",
+       "Morgenthau"
+      ],
+      "highlight": 0,
+      "icon": null
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "quote",
+     "narration": "Machiavelli, an out-of-work diplomat, gave his prince the opposite advice, as your first lecture put it: Treat everybody as a potential assassin. Not because people are monsters, but because it's the safest bet. Economics later borrowed the same assumption.",
+     "visual": {
+      "headline": "Assume the worst",
+      "sub": null,
+      "who": "Niccolò Machiavelli",
+      "year": "1513",
+      "quote": "Treat everybody as a potential assassin",
+      "cite": "(Lund and Popp-Madsen 2026, Lecture 1, slide 5)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "thinker",
+     "narration": "Grotius objected. Humans have a natural desire for society, and not just any society, a peaceful one. So the claim that every creature seeks only its own advantage is simply false. His critics found this sociability rather thin.",
+     "visual": {
+      "headline": "Natural sociability",
+      "sub": null,
+      "who": "Hugo Grotius",
+      "year": "1625",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Machiavelli",
+       "Grotius",
+       "Hobbes",
+       "Locke",
+       "Mandeville",
+       "Rousseau",
+       "Marx",
+       "Morgenthau"
+      ],
+      "highlight": 2,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "thinker",
+     "narration": "Hobbes, born early when his mother heard the Spanish Armada was coming, said fear and he were twins. Put roughly equal, fearful people together without a state, and you get war of every man against every man.",
+     "visual": {
+      "headline": "War of all against all",
+      "sub": null,
+      "who": "Thomas Hobbes",
+      "year": "1651",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Machiavelli",
+       "Grotius",
+       "Hobbes",
+       "Locke",
+       "Mandeville",
+       "Rousseau",
+       "Marx",
+       "Morgenthau"
+      ],
+      "highlight": 3,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "quote",
+     "narration": "And don't compare us to bees and ants, he told Aristotle. Their peace is built in; ours isn't. The agreement of these creatures is natural; that of men, is by covenant only, which is artificial. So we need a common power to keep us in line.",
+     "visual": {
+      "headline": "Bees agree, men contract",
+      "sub": null,
+      "who": "Thomas Hobbes",
+      "year": "1651",
+      "quote": "the agreement of these creatures is natural; that of men, is by covenant only, which is artificial",
+      "cite": "(Hobbes 1651/1996, 113)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "thinker",
+     "narration": "Locke was calmer. People share reason and live under natural law, so the state of nature is inconvenient, not hell. We need government as a referee, not a lion tamer.",
+     "visual": {
+      "headline": "Reasonable and equal",
+      "sub": null,
+      "who": "John Locke",
+      "year": "1689",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Machiavelli",
+       "Grotius",
+       "Hobbes",
+       "Locke",
+       "Mandeville",
+       "Rousseau",
+       "Marx",
+       "Morgenthau"
+      ],
+      "highlight": 4,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "clash",
+     "narration": "Back to the bees. Mandeville said vice is the engine: luxury and vanity create jobs. Francis Hutcheson replied that people also care for each other. And Adam Smith split the difference: self-interest works, but only inside justice.",
+     "visual": {
+      "headline": "Vice as an engine?",
+      "sub": null,
+      "who": "Mandeville vs Hutcheson",
+      "year": "1714–1759",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Mandeville: vice pays",
+       "Hutcheson: we also care"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "thinker",
+     "narration": "Rousseau, who left all five of his children at a foundling hospital, blamed society for everything. Natural man is gentle and harmless. Property and inequality corrupt him. Hobbes, he said, had painted civilised man and called him natural.",
+     "visual": {
+      "headline": "Society corrupts",
+      "sub": null,
+      "who": "Jean-Jacques Rousseau",
+      "year": "1755",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Machiavelli",
+       "Grotius",
+       "Hobbes",
+       "Locke",
+       "Mandeville",
+       "Rousseau",
+       "Marx",
+       "Morgenthau"
+      ],
+      "highlight": 6,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "thinker",
+     "narration": "Marx went one step further: there is no fixed human nature at all. People are what they produce, and how they produce it. Change the way we make things, and you change people.",
+     "visual": {
+      "headline": "Nature made by production",
+      "sub": null,
+      "who": "Karl Marx",
+      "year": "1845–1846",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Machiavelli",
+       "Grotius",
+       "Hobbes",
+       "Locke",
+       "Mandeville",
+       "Rousseau",
+       "Marx",
+       "Morgenthau"
+      ],
+      "highlight": 7,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "thinker",
+     "narration": "Morgenthau, who had watched Weimar democracy collapse, called that a dangerous dream. The drive to dominate is in all of us, always. That's why politics stays a struggle for power. Waltz later swapped human nature for the structure of the system, but kept the gloom.",
+     "visual": {
+      "headline": "The drive to dominate",
+      "sub": null,
+      "who": "Hans Morgenthau",
+      "year": "1948",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Machiavelli",
+       "Grotius",
+       "Hobbes",
+       "Locke",
+       "Mandeville",
+       "Rousseau",
+       "Marx",
+       "Morgenthau"
+      ],
+      "highlight": 8,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "clash",
+     "narration": "So three camps. Humans are social and cooperative, say Aristotle, Grotius and Locke. Selfish and competitive, say Machiavelli, Hobbes and Morgenthau. Or made by society, say Rousseau and Marx.",
+     "visual": {
+      "headline": "Social, selfish, or made?",
+      "sub": "Aristotle, Locke · Hobbes, Morgenthau · Rousseau, Marx",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "timeline",
+     "narration": "And notice how the answer sets the state's job. Social animals need a city to flourish. Selfish ones need a sovereign to restrain them, or a market to harness them. And if society made us, change society.",
+     "visual": {
+      "headline": "Nature sets the state's job",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Machiavelli",
+       "Grotius",
+       "Hobbes",
+       "Locke",
+       "Mandeville",
+       "Rousseau",
+       "Marx",
+       "Morgenthau"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "exam",
+     "narration": "How to use this in the exam. Human nature is the hidden premise in every essay, so drag it into the light. Compare Aristotle, Hobbes and Rousseau, then let Marx deny there's any fixed nature at all.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "Expose the hidden premise",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Hobbes",
+       "Rousseau"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "exam",
+     "narration": "In the 2022 strong-state question, say it out loud: Hobbes wants a strong state because he thinks so badly of people.",
+     "visual": {
+      "headline": "Past question: 2022",
+      "sub": "Strong state, low opinion of people",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "17-conservatism-liberalism",
+   "title": "Tear It Down or Repair It?",
+   "subtitle": "Conservatism vs liberalism, from Locke to Thatcher",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "London, November 1789. A minister named Richard Price preaches that the French Revolution is the dawn of liberty. An Irish-born member of Parliament reads the sermon and is horrified. His reply founds modern conservatism. His name is Edmund Burke.",
+     "visual": {
+      "headline": "A sermon and a fury",
+      "sub": null,
+      "who": "Edmund Burke",
+      "year": "1789",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "title",
+     "narration": "This is the oldest fight in modern politics. Rebuild society on reason, or repair it slowly from what we've inherited?",
+     "visual": {
+      "headline": "Conservatism vs liberalism",
+      "sub": "Reason or tradition?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Locke",
+       "Rousseau",
+       "Burke",
+       "Wollstonecraft",
+       "Tocqueville",
+       "Mill",
+       "Hayek",
+       "Thatcher"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "thinker",
+     "narration": "Liberalism starts with Locke. Free and equal people consent to limited government. If rulers break their trust, the people may resist and replace them. England's revolution of 1688 seemed to prove it could work.",
+     "visual": {
+      "headline": "Consent and resistance",
+      "sub": null,
+      "who": "John Locke",
+      "year": "1689",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Locke",
+       "Rousseau",
+       "Burke",
+       "Wollstonecraft",
+       "Tocqueville",
+       "Mill",
+       "Hayek",
+       "Thatcher"
+      ],
+      "highlight": 0,
+      "icon": null
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "thinker",
+     "narration": "Rousseau went further. The whole people is sovereign, ruled by the general will. His critics, Burke first among them, would blame him for the Revolution itself, and later for its Terror.",
+     "visual": {
+      "headline": "The people is sovereign",
+      "sub": null,
+      "who": "Jean-Jacques Rousseau",
+      "year": "1762",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Locke",
+       "Rousseau",
+       "Burke",
+       "Wollstonecraft",
+       "Tocqueville",
+       "Mill",
+       "Hayek",
+       "Thatcher"
+      ],
+      "highlight": 1,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "clash",
+     "narration": "Burke, a Whig who had actually supported the American Revolution, attacked the French one for its abstract reason. Human reason is fallible. Institutions tested over centuries hold more wisdom than any one clever generation. English liberties are an inheritance, not a theory.",
+     "visual": {
+      "headline": "Reason vs inheritance",
+      "sub": null,
+      "who": "Edmund Burke",
+      "year": "1790",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Locke, Rousseau: reason",
+       "Burke: inheritance"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "quote",
+     "narration": "So change, yes, but carefully: I would not exclude alteration neither; but even when I changed, it should be to preserve. Repair the house in the style of the building. Never bulldoze it.",
+     "visual": {
+      "headline": "Change to preserve",
+      "sub": null,
+      "who": "Edmund Burke",
+      "year": "1790",
+      "quote": "I would not exclude alteration neither; but even when I changed, it should be to preserve.",
+      "cite": "(Burke 1790/1993, 248)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "thinker",
+     "narration": "He wrote before the Terror, yet he predicted the violence and the military dictator. The guillotine and Napoleon duly obliged. His image for the revolutionaries: reckless balloonists, drifting away from the firm ground of the British constitution.",
+     "visual": {
+      "headline": "The prophet of the Terror",
+      "sub": null,
+      "who": "Edmund Burke",
+      "year": "1790",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Locke",
+       "Rousseau",
+       "Burke",
+       "Wollstonecraft",
+       "Tocqueville",
+       "Mill",
+       "Hayek",
+       "Thatcher"
+      ],
+      "highlight": 2,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "thinker",
+     "narration": "Mary Wollstonecraft fired back within weeks, with A Vindication of the Rights of Men. If rights rest on reason, tradition is no excuse. And by the same reasoning, women count too. Leaving out half of humanity is tyranny, however old it is.",
+     "visual": {
+      "headline": "Back to reason",
+      "sub": null,
+      "who": "Mary Wollstonecraft",
+      "year": "1790–1792",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Locke",
+       "Rousseau",
+       "Burke",
+       "Wollstonecraft",
+       "Tocqueville",
+       "Mill",
+       "Hayek",
+       "Thatcher"
+      ],
+      "highlight": 3,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "thinker",
+     "narration": "Tocqueville, an aristocrat whose parents only just escaped the guillotine, was the liberal with conservative instincts. Democracy is coming anyway. But to stay free it needs religion, family order and local associations. Town meetings are liberty's primary schools.",
+     "visual": {
+      "headline": "Liberty needs mores",
+      "sub": null,
+      "who": "Alexis de Tocqueville",
+      "year": "1835–1840",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Locke",
+       "Rousseau",
+       "Burke",
+       "Wollstonecraft",
+       "Tocqueville",
+       "Mill",
+       "Hayek",
+       "Thatcher"
+      ],
+      "highlight": 4,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "quote",
+     "narration": "Mill answered Burke's trust in inherited belief. Every opinion must be freely contested, even the true ones, or truth hardens into dead dogma. His line: He who knows only his own side of the case, knows little of that.",
+     "visual": {
+      "headline": "Know the other side",
+      "sub": null,
+      "who": "John Stuart Mill",
+      "year": "1859",
+      "quote": "He who knows only his own side of the case, knows little of that.",
+      "cite": "(Mill 1859, ch. 2)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "thinker",
+     "narration": "In 1944 Hayek, an Austrian whose homeland had been swallowed by Hitler, turned the warning on the planners. Well-meaning reformers with grand designs can produce the very tyranny they hate. Liberty needs competition, not blueprints. A liberal, sounding very like Burke.",
+     "visual": {
+      "headline": "Distrust the grand design",
+      "sub": null,
+      "who": "Friedrich Hayek",
+      "year": "1944",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Locke",
+       "Rousseau",
+       "Burke",
+       "Wollstonecraft",
+       "Tocqueville",
+       "Mill",
+       "Hayek",
+       "Thatcher"
+      ],
+      "highlight": 6,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "thinker",
+     "narration": "Then the twist. Thatcher, a Conservative leader, made Hayek's market liberalism a moral cause: choice, home ownership, curbing the unions. Without choice, she said, morality is an empty word. Burke, who distrusted financiers, might have choked on his tea. Her heirs still speak the language: Truss promised growth, growth and growth, Badenoch insists profit is not a dirty word, and even Denmark's Social Democrat Mette Frederiksen wants to cut red tape to compete.",
+     "visual": {
+      "headline": "Conservatism adopts the market",
+      "sub": null,
+      "who": "Margaret Thatcher",
+      "year": "1979–1986",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Locke",
+       "Rousseau",
+       "Burke",
+       "Wollstonecraft",
+       "Tocqueville",
+       "Mill",
+       "Hayek",
+       "Thatcher"
+      ],
+      "highlight": 7,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "clash",
+     "narration": "So the fault line: rebuild society on abstract principles, with Locke, Rousseau and Wollstonecraft? Or reform it slowly from inherited experience, with Burke? And the plot twist: modern conservatism embraced the market Burke would have mistrusted.",
+     "visual": {
+      "headline": "Reason or tradition?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Reason: Locke, Rousseau, Wollstonecraft",
+       "Tradition: Burke"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "exam",
+     "narration": "How to use this in the exam. Your fault line: reason versus tradition. Compare Burke, Wollstonecraft and Mill, a real argument inside one lifetime. Is revolution ever justified? Locke says yes, Burke says only as a last resort.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "Reason vs tradition",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Burke",
+       "Wollstonecraft",
+       "Mill"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "exam",
+     "narration": "For the 2022 democracy question, Burke helps explain why democracy came slowly to Britain and violently to France.",
+     "visual": {
+      "headline": "Past question: 2022",
+      "sub": "Democracy: reform or revolution?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "18-ideas-interests",
+   "title": "Do Ideas Change the World?",
+   "subtitle": "Ideas vs interests, from Thrasymachus to Ashbee",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "In a London cemetery, Karl Marx's gravestone carries one sentence. Your very first PET lecture put the same sentence on a slide, next to a question: do ideas actually change the world?",
+     "visual": {
+      "headline": "Words on a gravestone",
+      "sub": null,
+      "who": "Karl Marx",
+      "year": "1845",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "quote",
+     "narration": "The sentence: The philosophers have only interpreted the world in various ways; the point, however, is to change it. But can ideas change it, or do they just dress up interests?",
+     "visual": {
+      "headline": "Interpret, or change?",
+      "sub": null,
+      "who": "Karl Marx",
+      "year": "1845",
+      "quote": "The philosophers have only interpreted the world in various ways; the point, however, is to change it.",
+      "cite": "(Lund and Popp-Madsen 2026, Lecture 1, slide 12)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "title",
+     "narration": "That lecture drew a line. A theory tries to explain the world, and is never quite value-free. An ideology, in Andrew Heywood's sense, openly maps the good society and the route there. So who drives history: ideas, or the interests behind them?",
+     "visual": {
+      "headline": "Ideas or interests?",
+      "sub": "What really drives history",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Thrasymachus",
+       "Marx",
+       "Weber",
+       "Keynes",
+       "Hayek",
+       "Kuhn",
+       "Galbraith",
+       "Hall",
+       "Ashbee"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "thinker",
+     "narration": "The cynical answer is the oldest. In Plato's Republic the sophist Thrasymachus storms in and declares that justice is just the interest of the stronger. Laws and values are a trick that makes the weak serve the strong.",
+     "visual": {
+      "headline": "Justice serves the strong",
+      "sub": null,
+      "who": "Thrasymachus",
+      "year": "5th century BC",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Thrasymachus",
+       "Marx",
+       "Weber",
+       "Keynes",
+       "Hayek",
+       "Kuhn",
+       "Galbraith",
+       "Hall",
+       "Ashbee"
+      ],
+      "highlight": 0,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "thinker",
+     "narration": "Marx made the cynic systematic. The economic base produces the ideas: law, politics, religion. Change the way people produce, and their ideas change with it.",
+     "visual": {
+      "headline": "Base makes the ideas",
+      "sub": null,
+      "who": "Karl Marx",
+      "year": "1859",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Thrasymachus",
+       "Marx",
+       "Weber",
+       "Keynes",
+       "Hayek",
+       "Kuhn",
+       "Galbraith",
+       "Hall",
+       "Ashbee"
+      ],
+      "highlight": 1,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "clash",
+     "narration": "Weber answered with a railway. Interests drive the train, yes. But ideas are the switchmen who choose the track. The Protestant ethic switched the West onto capitalism.",
+     "visual": {
+      "headline": "Ideas as switchmen",
+      "sub": null,
+      "who": "Max Weber",
+      "year": "1905–1915",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Marx: interests rule",
+       "Weber: ideas pick the track"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "quote",
+     "narration": "Keynes, who hoped his book would change policy within ten years, and it did, went all the way: Practical men, who believe themselves to be quite exempt from any intellectual influences, are usually the slaves of some defunct economist. Ideas, not vested interests, are what's dangerous.",
+     "visual": {
+      "headline": "Slaves of a dead economist",
+      "sub": null,
+      "who": "John Maynard Keynes",
+      "year": "1936",
+      "quote": "Practical men, who believe themselves to be quite exempt from any intellectual influences, are usually the slaves of some defunct economist.",
+      "cite": "(Keynes 1936/1964, 383)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "thinker",
+     "narration": "Hayek agreed that ideas rule, and that's exactly what scared him. In the short run we're prisoners of our own ideas, and good intentions can march a society into planning and tyranny.",
+     "visual": {
+      "headline": "Prisoners of our ideas",
+      "sub": null,
+      "who": "Friedrich Hayek",
+      "year": "1944",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Thrasymachus",
+       "Marx",
+       "Weber",
+       "Keynes",
+       "Hayek",
+       "Kuhn",
+       "Galbraith",
+       "Hall",
+       "Ashbee"
+      ],
+      "highlight": 4,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "thinker",
+     "narration": "Kuhn changed the question. Ideas don't win one at a time. They live inside paradigms, which collapse when the anomalies pile up.",
+     "visual": {
+      "headline": "Paradigms, not single ideas",
+      "sub": null,
+      "who": "Thomas Kuhn",
+      "year": "1962",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Thrasymachus",
+       "Marx",
+       "Weber",
+       "Keynes",
+       "Hayek",
+       "Kuhn",
+       "Galbraith",
+       "Hall",
+       "Ashbee"
+      ],
+      "highlight": 5,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "thinker",
+     "narration": "Galbraith added the human brake. Economists have a vested interest in what they've always taught. And a forecaster's main qualification is not knowing that he doesn't know.",
+     "visual": {
+      "headline": "Vested interests resist",
+      "sub": null,
+      "who": "John Kenneth Galbraith",
+      "year": "1980s",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Thrasymachus",
+       "Marx",
+       "Weber",
+       "Keynes",
+       "Hayek",
+       "Kuhn",
+       "Galbraith",
+       "Hall",
+       "Ashbee"
+      ],
+      "highlight": 6,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "thinker",
+     "narration": "Peter Hall applied Kuhn to 1970s Britain. Stagflation was the anomaly. Officials first adjusted the dials, then tried new tools, and only when both failed did the goal itself change, from full employment to beating inflation. Keynesianism out, monetarism in. Though, as Florence Sutcliffe-Braithwaite shows, Thatcher's monetarism then missed its own targets.",
+     "visual": {
+      "headline": "Three orders of change",
+      "sub": "Dials, tools, then goals",
+      "who": "Peter Hall",
+      "year": "1993",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Thrasymachus",
+       "Marx",
+       "Weber",
+       "Keynes",
+       "Hayek",
+       "Kuhn",
+       "Galbraith",
+       "Hall",
+       "Ashbee"
+      ],
+      "highlight": 7,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "thinker",
+     "narration": "And your guest lecturer, Edward Ashbee, hands you the toolkit. Why does an idea win? Its own qualities, simple, emotional, easy to sell. The entrepreneurs who push it. Or structure: the classes, coalitions and institutions that back it. Real winners usually need all three.",
+     "visual": {
+      "headline": "Three families of explanation",
+      "sub": "Idea, sellers, structure",
+      "who": "Edward Ashbee",
+      "year": "2026",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Thrasymachus",
+       "Marx",
+       "Weber",
+       "Keynes",
+       "Hayek",
+       "Kuhn",
+       "Galbraith",
+       "Hall",
+       "Ashbee"
+      ],
+      "highlight": 8,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "thinker",
+     "narration": "Test it on 2008. By Kuhn's logic the crash should have killed neoliberalism. It didn't. Austerity sold itself with a homely picture, the state as a family tightening its belt, and no rival was ready. A crisis alone isn't enough.",
+     "visual": {
+      "headline": "2008: the paradigm survived",
+      "sub": null,
+      "who": "Edward Ashbee",
+      "year": "2026",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "thinker",
+     "narration": "And judge ideas in their actually existing form. Thatcher isn't Hayek's book; Stalin isn't Marx's. Hunt for the gaps, the contradictions, and the facts the idea can't explain.",
+     "visual": {
+      "headline": "The book vs the practice",
+      "sub": "Lacunae, antinomies, anomalies",
+      "who": "Edward Ashbee",
+      "year": "2026",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "clash",
+     "narration": "So the fault line: do interests make ideas, as Thrasymachus and Marx say? Or do ideas steer interests, as Weber, Keynes and Hayek say? Ashbee's answer: both, plus structure.",
+     "visual": {
+      "headline": "Ideas or interests?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Interests: Thrasymachus, Marx",
+       "Ideas: Weber, Keynes, Hayek"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "exam",
+     "narration": "How to use this in the exam. This is your why. Your fault line: ideas or interests. In any how-and-why question, like 2022's on democracy, explain each shift with Ashbee's three families: the idea, its sellers, the structure. Compare Marx, Weber and Keynes. And discuss, don't describe. As Ashbee put it, you are not writing a textbook.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "2022: explain the why",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Marx",
+       "Weber",
+       "Keynes"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "19-markets-in-fiction",
+   "title": "This Is Work, Son",
+   "subtitle": "Economic culture: the market in American fiction",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "Upstate New York, the Fourth of July, 1866. A nine-year-old farm boy asks his father for a nickel to buy lemonade. His father hands him a half-dollar instead, and asks him: what is this?",
+     "visual": {
+      "headline": "Just a nickel, Father?",
+      "sub": null,
+      "who": null,
+      "year": "1866",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "quote",
+     "narration": "The boy says, a half-dollar. And the father answers: No, this is work, son. Then he walks him through a whole bushel of potatoes: ploughing, planting, hoeing twice, digging, washing. That coin is all that work.",
+     "visual": {
+      "headline": "No, this is work",
+      "sub": null,
+      "who": "Father Wilder (Farmer Boy)",
+      "year": "1866",
+      "quote": "No, this is work, son.",
+      "cite": "(Wilder 1933, PDF p. 2)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "title",
+     "narration": "This is economics in fiction. Two American novels, two theories of value, and a market that doesn't care how hard you worked.",
+     "visual": {
+      "headline": "The market in American fiction",
+      "sub": "Two novels, two theories of value",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Smith & Ricardo",
+       "Malthus",
+       "Farmer Boy",
+       "Jevons & Menger",
+       "Butcher's Crossing"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "thinker",
+     "narration": "The book is Farmer Boy, by Laura Ingalls Wilder, about her husband Almanzo's childhood. She wrote it in 1933, in the depths of the Great Depression, looking back at a world where work still paid.",
+     "visual": {
+      "headline": "A Depression-era memory",
+      "sub": null,
+      "who": "Laura Ingalls Wilder",
+      "year": "1933",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Smith & Ricardo",
+       "Malthus",
+       "Farmer Boy",
+       "Jevons & Menger",
+       "Butcher's Crossing"
+      ],
+      "highlight": 2,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "thinker",
+     "narration": "Father Wilder is preaching the classical labour theory of value. Smith and Ricardo would nod along. A thing is worth the toil and trouble it takes to make.",
+     "visual": {
+      "headline": "Value = labour",
+      "sub": null,
+      "who": "Smith & Ricardo",
+      "year": "1776–1817",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Smith & Ricardo",
+       "Malthus",
+       "Farmer Boy",
+       "Jevons & Menger",
+       "Butcher's Crossing"
+      ],
+      "highlight": 0,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "thinker",
+     "narration": "And Almanzo learns the next lesson. Skip the lemonade, buy a suckling pig, raise piglets, sell them. Saving becomes capital, and capital grows. A mixed family farm, real food, steady buyers. Work and thrift bring independence.",
+     "visual": {
+      "headline": "Save the coin, buy a pig",
+      "sub": "Thrift becomes capital",
+      "who": "Almanzo Wilder",
+      "year": "1866",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "thinker",
+     "narration": "Now go west, to Kansas in the 1870s, in John Williams's novel Butcher's Crossing, written in 1960 and nearly forgotten until its reissue decades later. A young man joins a buffalo hunt in the mountains. A year of freezing, brutal work. One man drowns. Thousands of hides.",
+     "visual": {
+      "headline": "A year of brutal work",
+      "sub": null,
+      "who": "John Williams",
+      "year": "1960",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Smith & Ricardo",
+       "Malthus",
+       "Farmer Boy",
+       "Jevons & Menger",
+       "Butcher's Crossing"
+      ],
+      "highlight": 4,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "quote",
+     "narration": "They come back expecting a fortune. The hide dealer, McDonald, gives them the news: The bottom's dropped out of the whole market; the hide business is finished. For good.",
+     "visual": {
+      "headline": "The bottom drops out",
+      "sub": null,
+      "who": "McDonald (Butcher's Crossing)",
+      "year": "1870s",
+      "quote": "The bottom’s dropped out of the whole market; the hide business is finished. For good.",
+      "cite": "(Williams 1960/2007, 247)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "thinker",
+     "narration": "Why? Fashion moved on. Everybody who wanted a buffalo robe already had one. The hides hadn't lost any labour. They'd lost their buyers. That's the marginal revolution in one scene: value is what someone wants at the margin.",
+     "visual": {
+      "headline": "They lost their buyers",
+      "sub": null,
+      "who": "Jevons & Menger",
+      "year": "1871",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Smith & Ricardo",
+       "Malthus",
+       "Farmer Boy",
+       "Jevons & Menger",
+       "Butcher's Crossing"
+      ],
+      "highlight": 3,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "thinker",
+     "narration": "And the hunters helped ruin themselves. Too many sellers chasing a boom flood the market, and the price collapses. That's the general glut Malthus feared and Say said was impossible.",
+     "visual": {
+      "headline": "Flood the market",
+      "sub": "The glut Say denied",
+      "who": "Malthus",
+      "year": "1820",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Smith & Ricardo",
+       "Malthus",
+       "Farmer Boy",
+       "Jevons & Menger",
+       "Butcher's Crossing"
+      ],
+      "highlight": 1,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "thinker",
+     "narration": "Even the clever trader is broke. McDonald had bought tens of thousands of hides with all the money he had, and bet on railroad land too. Hard work guarantees nothing. Prudence guarantees nothing. The market decides.",
+     "visual": {
+      "headline": "Even the trader goes broke",
+      "sub": null,
+      "who": "McDonald (Butcher's Crossing)",
+      "year": "1870s",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "thinker",
+     "narration": "Then the ecological bill. The buffalo belonged to nobody, so they were slaughtered almost to extinction, the meat left to rot in the sun. A tragedy of the commons, and the cowboy economy of the endless frontier from Exercise class 4.",
+     "visual": {
+      "headline": "A tragedy of the commons",
+      "sub": null,
+      "who": "John Williams",
+      "year": "1960",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "clash",
+     "narration": "So set the two books side by side. Wilder's potatoes have use value: you can always eat them. Williams's hides had only exchange value, and fashion took it away. Smith's water and diamonds, played out on the prairie.",
+     "visual": {
+      "headline": "Potatoes beat hides",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Use value: potatoes",
+       "Exchange value: hides"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "thinker",
+     "narration": "Which answers your assignment. What does Williams mean for Father Wilder's thinking? His faith quietly assumes stable demand, stable prices and a farmer in control. Williams shows a volatile market where labour can be worthless overnight. The mixed farm survives. The single-commodity hunt doesn't.",
+     "visual": {
+      "headline": "Father Wilder's blind spot",
+      "sub": "He assumes stable demand",
+      "who": "Wilder vs Williams",
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "clash",
+     "narration": "And that's the course's whole shift from Module 6 to Module 7. Is value labour, objective and moral? Or demand, subjective and fickle?",
+     "visual": {
+      "headline": "Labour or demand?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Labour value: Wilder, Ricardo",
+       "Market value: Williams, Jevons"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "exam",
+     "narration": "How to use this in the exam. Your fault line: labour value against market value. Fiction makes a vivid illustration. For the 2022 market question, Butcher's Crossing shows three problems in one: gluts, speculation and a ruined commons. Compare Ricardo, Jevons and Malthus, and cite the novels in Chicago style like any other source.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "2022: market problems in fiction",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Ricardo",
+       "Jevons",
+       "Malthus"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "20-crisis-management",
+   "title": "Two Crashes, Two Cures",
+   "subtitle": "Crisis management: the 1930s and 2008, from gold to Biden",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "Keynes once worked out that all the gold ever mined would fit on a single ship. In 1931 that one shipload of metal was strangling the world economy.",
+     "visual": {
+      "headline": "One ship of gold",
+      "sub": null,
+      "who": null,
+      "year": "1931",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "title",
+     "narration": "So how do you fight a depression? The 1930s and 2008 began with the same kind of crash, and ended very differently. Here's the case file.",
+     "visual": {
+      "headline": "Two crashes, two cures",
+      "sub": "Crisis management, the 1930s and 2008",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Gold standard",
+       "Sweden",
+       "Stalin's plan",
+       "Nazi economy",
+       "War spending",
+       "2008 toolkit",
+       "Austerity",
+       "James Galbraith",
+       "Møller"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "thinker",
+     "narration": "The Irish economic historian Kevin O'Rourke starts with the likeness. Both crises followed a pile-up of debt and a bubble. The difference was the response. In the 1930s the gold standard ruled out cheap money, and a gold standard mentality ruled out deficits. So governments cut spending in a slump.",
+     "visual": {
+      "headline": "Same crash, different cure",
+      "sub": "The gold standard mentality",
+      "who": "Kevin O'Rourke",
+      "year": "1929–1933",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Gold standard",
+       "Sweden",
+       "Stalin's plan",
+       "Nazi economy",
+       "War spending",
+       "2008 toolkit",
+       "Austerity",
+       "James Galbraith",
+       "Møller"
+      ],
+      "highlight": 0,
+      "icon": null
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "quote",
+     "narration": "Then came the exit. In his words: Eventually countries were forced to abandon the gold standard, and recovery swiftly followed. Britain left in 1931 and recovered first. France clung on until 1936, and recovered last.",
+     "visual": {
+      "headline": "Leave gold, recover",
+      "sub": null,
+      "who": "Kevin O'Rourke",
+      "year": "2016",
+      "quote": "Eventually countries were forced to abandon the gold standard, and recovery swiftly followed.",
+      "cite": "(O’Rourke 2016, 112)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "thinker",
+     "narration": "Some didn't wait for Keynes at all. From 1932 Sweden's Social Democrats ran deliberate deficits in the slump and balanced the budget in good times. John Kenneth Galbraith, a former New Deal official, said we should really call it the Swedish revolution. Big ideas weren't supposed to come from small countries.",
+     "visual": {
+      "headline": "The Swedish revolution",
+      "sub": "Deficits in slumps, balance in booms",
+      "who": "Sweden (Galbraith)",
+      "year": "1932",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Gold standard",
+       "Sweden",
+       "Stalin's plan",
+       "Nazi economy",
+       "War spending",
+       "2008 toolkit",
+       "Austerity",
+       "James Galbraith",
+       "Møller"
+      ],
+      "highlight": 1,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "thinker",
+     "narration": "In Moscow, Stalin abolished the market altogether. The Russian-born historian Alec Nove describes a command economy run on political priorities, not profit or loss, with prices that meant almost nothing. It built a huge industry, with forced labour, at a terrible human cost.",
+     "visual": {
+      "headline": "Plan, not prices",
+      "sub": null,
+      "who": "Alec Nove",
+      "year": "1928–1940",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Gold standard",
+       "Sweden",
+       "Stalin's plan",
+       "Nazi economy",
+       "War spending",
+       "2008 toolkit",
+       "Austerity",
+       "James Galbraith",
+       "Møller"
+      ],
+      "highlight": 2,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "thinker",
+     "narration": "Hitler's Germany ended unemployment fastest of all, with motorways, rearmament and hidden deficits, while visiting economists predicted disaster. O'Rourke's bitter footnote: Germany left gold too late to save its democracy.",
+     "visual": {
+      "headline": "Jobs without freedom",
+      "sub": null,
+      "who": "Hitler's Germany",
+      "year": "1933–1936",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Gold standard",
+       "Sweden",
+       "Stalin's plan",
+       "Nazi economy",
+       "War spending",
+       "2008 toolkit",
+       "Austerity",
+       "James Galbraith",
+       "Møller"
+      ],
+      "highlight": 3,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "thinker",
+     "narration": "And America? The New Deal helped, but Galbraith says the war settled it. Mars, the god of war, handed Keynes his proof: huge public spending, and unemployment vanished. Events, not economists, took charge.",
+     "visual": {
+      "headline": "Affirmation by Mars",
+      "sub": null,
+      "who": "John Kenneth Galbraith",
+      "year": "1940–1945",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Gold standard",
+       "Sweden",
+       "Stalin's plan",
+       "Nazi economy",
+       "War spending",
+       "2008 toolkit",
+       "Austerity",
+       "James Galbraith",
+       "Møller"
+      ],
+      "highlight": 4,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "thinker",
+     "narration": "Then 2008. Same story: debt, a housing bubble, broken banks. But this time the lessons held: interest rates near zero, central banks creating money, bailouts and stimulus. Krugman's ranking of what saved America is surprising. First came what the government didn't do. It didn't cut spending as its income fell.",
+     "visual": {
+      "headline": "This time, the lessons held",
+      "sub": null,
+      "who": "Paul Krugman",
+      "year": "2008–2009",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Gold standard",
+       "Sweden",
+       "Stalin's plan",
+       "Nazi economy",
+       "War spending",
+       "2008 toolkit",
+       "Austerity",
+       "James Galbraith",
+       "Møller"
+      ],
+      "highlight": 5,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "thinker",
+     "narration": "Then Europe forgot. From 2010 it switched wholesale to austerity, inside a euro that behaved like a new gold standard. The recovery died, just as America's had in 1937.",
+     "visual": {
+      "headline": "Europe forgets",
+      "sub": "1937 all over again",
+      "who": "Kevin O'Rourke",
+      "year": "2010s",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Gold standard",
+       "Sweden",
+       "Stalin's plan",
+       "Nazi economy",
+       "War spending",
+       "2008 toolkit",
+       "Austerity",
+       "James Galbraith",
+       "Møller"
+      ],
+      "highlight": 6,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "quote",
+     "narration": "James Galbraith, the son of the historian we just met, says the fear of public debt is the real mistake. A country that issues its own currency can't run out of it: money is the creature of the state and it cannot run out. The danger is everyone trying to save at once.",
+     "visual": {
+      "headline": "Money can't run out",
+      "sub": null,
+      "who": "James K. Galbraith",
+      "year": "2019",
+      "quote": "money is the creature of the state and it cannot run out",
+      "cite": "(Galbraith 2019, n.p.)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "thinker",
+     "narration": "And unemployment, he says, is no accident. It works as an incomes policy of fear: insecurity keeps wages down and lets business rule. His cure is a Keynes Plan, to stop surplus countries forcing austerity on their debtors.",
+     "visual": {
+      "headline": "The incomes policy of fear",
+      "sub": null,
+      "who": "James K. Galbraith",
+      "year": "2019",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Gold standard",
+       "Sweden",
+       "Stalin's plan",
+       "Nazi economy",
+       "War spending",
+       "2008 toolkit",
+       "Austerity",
+       "James Galbraith",
+       "Møller"
+      ],
+      "highlight": 7,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "thinker",
+     "narration": "America drew the other lesson. In 2021 Biden signed a trillion-dollar infrastructure law, with Republican votes: roads, rail, broadband, power grids. The state as long-term investor, the opposite of austerity.",
+     "visual": {
+      "headline": "The state as investor",
+      "sub": null,
+      "who": "Joe Biden",
+      "year": "2021",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "thinker",
+     "narration": "Jørgen Ørstrøm Møller, a former Danish diplomat, sees a deeper problem. Capitalism survives by finding new markets: first colonies, then, oddly, communist China. Those rescues are running out. In a coming era of scarcities, he warns, markets and prices won't be able to govern at all. And socialism? Just another version of capitalism.",
+     "visual": {
+      "headline": "An era of scarcities",
+      "sub": null,
+      "who": "Jørgen Ørstrøm Møller",
+      "year": "2021",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Gold standard",
+       "Sweden",
+       "Stalin's plan",
+       "Nazi economy",
+       "War spending",
+       "2008 toolkit",
+       "Austerity",
+       "James Galbraith",
+       "Møller"
+      ],
+      "highlight": 8,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "clash",
+     "narration": "So the fault line. Can a market economy cure a collapse in demand by itself, as the gold-standard orthodoxy believed? Or must the state step in, not to replace capitalism, but to save it from itself?",
+     "visual": {
+      "headline": "Wait it out, or step in?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Orthodoxy: cut and wait",
+       "Keynesians: spend, save capitalism"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "exam",
+     "narration": "How to use this in the exam. Your fault line: wait it out, or step in? Set 1929 against 2008 on cause, response and outcome. It's your evidence for the 2022 market question. Compare Keynes, Hayek and Friedman on the crises, back them with O'Rourke's two lessons, and use Biden or Møller for the present day.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "2022: 1929 vs 2008 as evidence",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Keynes",
+       "Hayek",
+       "Friedman"
+      ],
       "highlight": null,
       "icon": null
      }
