@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:51:39.484Z",
+  "generatedAt": "2026-12-29T12:53:33.459Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -190,7 +190,7 @@
       "full": {
         "title": "Political & Economic Thought — Full notes",
         "pdf": "pdfs/political-economic-thought/Political-Economic-Thought-Notes.pdf",
-        "sizeKB": 7479
+        "sizeKB": 24594
       },
       "parts": [
         {
@@ -282,6 +282,76 @@
           "title": "Module 9: Classics in Sociology — the Institutionalist Legacy (Durkheim & Weber, 1890–2020)",
           "pdf": "pdfs/political-economic-thought/module-9-classics-in-sociology-the-institutionalist-legacy-d.pdf",
           "sizeKB": 521,
+          "section": null
+        },
+        {
+          "slug": "module-10-nationalism-and-totalitarianism-racism-fascism-sta",
+          "title": "Module 10: Nationalism and Totalitarianism — Racism, Fascism, Stalinism (1789–?)",
+          "pdf": "pdfs/political-economic-thought/module-10-nationalism-and-totalitarianism-racism-fascism-sta.pdf",
+          "sizeKB": 1646,
+          "section": null
+        },
+        {
+          "slug": "exercise-class-6-imperialism-geo-politics-and-war-1933-2025",
+          "title": "Exercise Class 6: Imperialism, Geo-politics, and War, 1933–2025",
+          "pdf": "pdfs/political-economic-thought/exercise-class-6-imperialism-geo-politics-and-war-1933-2025.pdf",
+          "sizeKB": 1547,
+          "section": null
+        },
+        {
+          "slug": "module-11-from-the-great-recession-to-the-postwar-growth-reg",
+          "title": "Module 11: From the Great Recession to the postwar growth regime — Keynesianism to Monetarism – and back? (1933–?)",
+          "pdf": "pdfs/political-economic-thought/module-11-from-the-great-recession-to-the-postwar-growth-reg.pdf",
+          "sizeKB": 2717,
+          "section": null
+        },
+        {
+          "slug": "module-12-classical-realism-and-neorealism-in-international-",
+          "title": "Module 12: Classical Realism and Neorealism in International Relations",
+          "pdf": "pdfs/political-economic-thought/module-12-classical-realism-and-neorealism-in-international-.pdf",
+          "sizeKB": 1430,
+          "section": null
+        },
+        {
+          "slug": "exercise-class-7-crisis-management-the-1930s-and-2008-10",
+          "title": "Exercise Class 7: Crisis Management — the 1930s and 2008–10",
+          "pdf": "pdfs/political-economic-thought/exercise-class-7-crisis-management-the-1930s-and-2008-10.pdf",
+          "sizeKB": 958,
+          "section": null
+        },
+        {
+          "slug": "module-13-populism-political-threat-or-necessary-critique-of",
+          "title": "Module 13: Populism — Political Threat or Necessary Critique of Democracy?",
+          "pdf": "pdfs/political-economic-thought/module-13-populism-political-threat-or-necessary-critique-of.pdf",
+          "sizeKB": 2352,
+          "section": null
+        },
+        {
+          "slug": "exercise-class-8-pioneers-of-gender-equality-mary-wollstonec",
+          "title": "Exercise Class 8: Pioneers of Gender Equality — Mary Wollstonecraft, Harriet Taylor Mill, Emmeline Pankhurst, Judith Butler",
+          "pdf": "pdfs/political-economic-thought/exercise-class-8-pioneers-of-gender-equality-mary-wollstonec.pdf",
+          "sizeKB": 954,
+          "section": null
+        },
+        {
+          "slug": "module-14-guest-lecture-by-professor-mso-edward-ashbee-cbs-p",
+          "title": "Module 14: Guest lecture by Professor mso Edward Ashbee, CBS — Political and Economic Thought in 2026",
+          "pdf": "pdfs/political-economic-thought/module-14-guest-lecture-by-professor-mso-edward-ashbee-cbs-p.pdf",
+          "sizeKB": 1754,
+          "section": null
+        },
+        {
+          "slug": "exercise-class-9-heterodox-and-transformative-economics-circ",
+          "title": "Exercise Class 9: Heterodox and Transformative Economics — Circular & Doughnut Economics, De-growth, Piketty",
+          "pdf": "pdfs/political-economic-thought/exercise-class-9-heterodox-and-transformative-economics-circ.pdf",
+          "sizeKB": 3858,
+          "section": null
+        },
+        {
+          "slug": "final-exam-pet-exam-workshop-essay-guide-jl",
+          "title": "Final Exam: PET Exam Workshop & Essay Guide (JL)",
+          "pdf": "pdfs/political-economic-thought/final-exam-pet-exam-workshop-essay-guide-jl.pdf",
+          "sizeKB": 1535,
           "section": null
         }
       ]
