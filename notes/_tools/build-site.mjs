@@ -180,6 +180,14 @@ for (const slug of subjects) {
     }
     if (extras.length) subj.extras = extras;
   }
+  // ---- extras: offline exam source index (PET: solver/Exam-Source-Index.pdf from solver/_build.py)
+  const srcIdx = path.join(dir, 'solver', 'Exam-Source-Index.pdf');
+  if (fs.existsSync(srcIdx)) {
+    const dest = path.join(outDir, 'exam-source-index.pdf');
+    fs.copyFileSync(srcIdx, dest);
+    (subj.extras = subj.extras || []).push({ slug: 'exam-source-index', title: 'Exam Source Index — who thought what, where to quote it (PDF)', pdf: rel(dest), sizeKB: kb(dest) });
+    log(`  ✓ ${slug}/extra exam-source-index`);
+  }
 
   // ---- flashcards: notes/<subject>/flashcards/<part-slug>.json -----------------
   // Each JSON's filename must match a part slug (e.g. lecture-1.json ↔ the "lecture-1" part).

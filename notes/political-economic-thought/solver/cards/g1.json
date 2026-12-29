@@ -1,0 +1,1036 @@
+{
+ "sources": [
+  {"id": "reeve-plato", "short": "Reeve, 'Plato' (Boucher & Kelly, Political Thinkers, ch. 4)",
+   "file": "Module 1 Antiquity and the Middle Ages (Greeks and Romans)/Boucher chapters 4 and 5.pdf",
+   "chicago": "Reeve, C. D. C. 2003. “Plato.” In *Political Thinkers: From Socrates to the Present*, edited by David Boucher and Paul Kelly, 54–72. Oxford: Oxford University Press. [check: publisher/subtitle not printed in the PDF]",
+   "intext": "Reeve 2003", "pages": "54–72", "module": "Module 1",
+   "page_note": "Scanned two-page spreads, rotated 90°. Printed page numbers sit at the top outer corner. PDF p. 1 = pp. 54–55 (54 is the unnumbered chapter opener); PDF p. n = pp. 2n+52 (left) and 2n+53 (right). Reeve ends on p. 72; the same PDF continues with Burns on Aristotle (pp. 73–91)."},
+  {"id": "burns-aristotle", "short": "Burns, 'Aristotle' (Boucher & Kelly, Political Thinkers, ch. 5)",
+   "file": "Module 1 Antiquity and the Middle Ages (Greeks and Romans)/Boucher chapters 4 and 5.pdf",
+   "chicago": "Burns, Tony. 2003. “Aristotle.” In *Political Thinkers: From Socrates to the Present*, edited by David Boucher and Paul Kelly, 73–91. Oxford: Oxford University Press. [check: not on the course-plan reading list, but it is in the Module 1 PDF]",
+   "intext": "Burns 2003", "pages": "73–91", "module": "Module 1",
+   "page_note": "Same PDF as Reeve. PDF p. 10 right = p. 73 (chapter opener); PDF p. n = pp. 2n+52 and 2n+53. Printed numbers top outer corner."},
+  {"id": "mcclelland-aristotle", "short": "McClelland, History of Western Political Thought, pp. 52–68 (Aristotle)",
+   "file": "Module 1 Antiquity and the Middle Ages (Greeks and Romans)/McClelland on Aristotle.pdf",
+   "chicago": "McClelland, J. S. 1996. *A History of Western Political Thought*. London: Routledge.",
+   "intext": "McClelland 1996", "pages": "52–68", "module": "Module 1",
+   "page_note": "Printed page numbers at the bottom centre. PDF pp. 1–7 are single pages = pp. 52–58; PDF pp. 8–12 are two-page spreads (8 = 58–59 [p. 58 scanned twice], 9 = 60–61, 10 = 62–63, 11 = 64–65, 12 = 66–67, some rotated); PDF p. 13 = p. 68."},
+  {"id": "galbraith-landscape", "short": "Galbraith, A History of Economics (1987), ch. 1 'A Look at the Landscape', pp. 1–8",
+   "file": "Module 1 Antiquity and the Middle Ages (Greeks and Romans)/Galbraith Introduction.pdf",
+   "chicago": "Galbraith, John Kenneth. 1987. *A History of Economics: The Past as the Present*. London: Hamish Hamilton. [check: publisher/place — US edition is *Economics in Perspective: A Critical History*, Boston: Houghton Mifflin]",
+   "intext": "Galbraith 1987", "pages": "1–8", "module": "Module 1",
+   "page_note": "Two-page spreads, rotated. Printed page numbers at the bottom centre (p. 1 is unnumbered). PDF p. 1 right = p. 1; PDF p. n = pp. 2n−2 (left) and 2n−1 (right); PDF p. 5 right = p. 9, first page of ch. 2 'After Adam' (outside the assigned pages)."},
+  {"id": "mcclelland-hobbes", "short": "McClelland, History of Western Political Thought, ch. 11 (Hobbes), pp. 191–228",
+   "file": "Module 2 Renaissance and Early Modern political theory (Hobbes and Grotius)/McClelland on Machiavelli and Hobbes.pdf",
+   "chicago": "McClelland, J. S. 1996. *A History of Western Political Thought*. London: Routledge.",
+   "intext": "McClelland 1996", "pages": "191–228", "module": "Module 2",
+   "page_note": "The PDF holds ch. 9 (Machiavelli, PDF pp. 1–10) and ch. 11 (Hobbes, PDF pp. 11–29). Two-page spreads, rotated; printed page numbers at the bottom of each page. PDF p. 11 = chapter opener p. 191; for PDF pp. 12–29, PDF p. n = pp. 2n+168 (left) and 2n+169 (right), e.g. PDF p. 12 = pp. 192–193. The scan stops at p. 227."},
+  {"id": "mcclelland-machiavelli", "short": "McClelland, History of Western Political Thought, ch. 9 (Machiavelli), pp. 149–167",
+   "file": "Module 2 Renaissance and Early Modern political theory (Hobbes and Grotius)/McClelland on Machiavelli and Hobbes.pdf",
+   "chicago": "McClelland, J. S. 1996. *A History of Western Political Thought*. London: Routledge.",
+   "intext": "McClelland 1996", "pages": "149–167", "module": "Module 2 (in the reading PDF; course plan lists only the Hobbes chapter)",
+   "page_note": "Same PDF as the Hobbes chapter. PDF p. 1 = chapter opener p. 149; PDF p. n (2–10) = pp. 2n+146 (left) and 2n+147 (right), e.g. PDF p. 5 = pp. 156–157. Printed numbers at the bottom."},
+  {"id": "boisen-grotius", "short": "Boisen, 'Hugo Grotius' (Boucher & Kelly, Political Thinkers, ch. 11)",
+   "file": "Module 2 Renaissance and Early Modern political theory (Hobbes and Grotius)/Grotius_introduction.pdf",
+   "chicago": "Boisen, Camilla. 2017. “Hugo Grotius.” In *Political Thinkers: From Socrates to the Present*, 3rd ed., edited by David Boucher and Paul Kelly, 196–213. Oxford: Oxford University Press. [check: course plan says (2003), but the chapter cites works from 2015–16, so it must be a later edition]",
+   "intext": "Boisen 2017 [course plan: Boucher and Kelly 2003]", "pages": "196–213", "module": "Module 2",
+   "page_note": "Printed page numbers in the top outer corner. PDF p. 1 (and left half of PDF p. 2, a duplicate scan) = p. 196 (chapter opener); PDF p. 2 right = p. 197 (Biography); PDF p. 3 = p. 198; PDF p. 4 = pp. 198–199 (198 again); for PDF pp. 5–11, PDF p. n = pp. 2n+190 and 2n+191."},
+  {"id": "hobbes-leviathan", "short": "Hobbes, Leviathan (1651), Part 2 chs 17–20, pp. 111–132",
+   "file": "Exercise class no 1. The pros and cons of a central political authority/Hobbes Leviathan pp 111-132.pdf",
+   "chicago": "Hobbes, Thomas. (1651) 1996. *Leviathan*. Edited by J. C. A. Gaskin. Oxford World’s Classics. Oxford: Oxford University Press. [check edition: modern-spelling text with numbered paragraphs and bracketed 1651 page numbers fits Gaskin’s OWC edition; not Tuck’s Cambridge edition]",
+   "intext": "Hobbes [1651] 1996", "pages": "111–132", "module": "Exercise class 1",
+   "page_note": "Two-page spreads. Cite the printed page number at the bottom centre of each page. Numbers in square brackets in the margin, e.g. [88], are the original 1651 pages — do not cite those. PDF p. 3 right = p. 111 (start of ch. 17); PDF p. n = pp. 2n+104 (left) and 2n+105 (right). Ch. 20 starts on p. 132."},
+  {"id": "cicero-republica", "short": "Cicero, De Re Publica / On the Commonwealth (54–51 BC), Book 1 §§XX–XLV (extract)",
+   "file": "Exercise class no 1. The pros and cons of a central political authority/Excerpt from Marcus Tullius Cicero.docx",
+   "chicago": "Cicero, Marcus Tullius. (54–51 BC) n.d. *De Re Publica / On the Commonwealth*. Book 1 (extract). [check translation: wording matches the 19th-century Bohn translation (Francis Barham), reprinted in *The Treatises of M. T. Cicero*, ed. C. D. Yonge, London: Bohn, 1853]",
+   "intext": "Cicero [54–51 BC]", "pages": "Book 1, §§XX–XLV", "module": "Exercise class 1",
+   "page_note": "Word file with no page numbers. Cite Book and section (Roman numerals in the text, e.g. Bk 1 §XXV). Stray numbers inside the text (377–394) are page numbers of the old printed translation, not of the docx."},
+  {"id": "machiavelli-prince", "short": "Machiavelli, The Prince (1513), chs IX and XIX (extract)",
+   "file": "Exercise class no 1. The pros and cons of a central political authority/Excerpt from Niccoló Machiavelli, The Prince.docx",
+   "chicago": "Machiavelli, Niccolò. (1513) n.d. *The Prince*. Chapters IX and XIX (extract). [check translation: wording matches the Luigi Ricci translation, revised by E. R. P. Vincent]",
+   "intext": "Machiavelli [1513]", "pages": "chs IX, XIX", "module": "Exercise class 1 (supplementary)",
+   "page_note": "Word file with no page numbers. Cite by chapter (ch. IX 'Of the Civic Principality'; ch. XIX 'That we must avoid being despised and hated')."},
+  {"id": "lecture1-deck", "short": "Lund & Popp-Madsen, PET Lecture 1 slides (2026)",
+   "file": "Module 1 Antiquity and the Middle Ages (Greeks and Romans)/PET Lecture 1 2026.pptx",
+   "chicago": "Lund, Joachim, and Benjamin Ask Popp-Madsen. 2026. “PET Lecture 1: The Roots of Political Philosophy.” Lecture slides, Political and Economic Thought, Copenhagen Business School.",
+   "intext": "Lund and Popp-Madsen, PET Lecture 1, 2026", "pages": "slides 1–45", "module": "Module 1",
+   "page_note": "Cite as (Lund, PET Lecture 1, 2026, slide N). Slide numbers = order in the deck."},
+  {"id": "lecture2-deck", "short": "Popp-Madsen, PET Lecture 2 slides: Hobbes and Grotius (2026)",
+   "file": "Module 2 Renaissance and Early Modern political theory (Hobbes and Grotius)/HobbesGrotius_BAPM.pptx",
+   "chicago": "Popp-Madsen, Benjamin Ask. 2026. “Thomas Hobbes and Hugo Grotius: The Foundation of the State and the International Order.” PET Lecture 2, lecture slides, Political and Economic Thought, Copenhagen Business School.",
+   "intext": "Popp-Madsen, PET Lecture 2, 2026", "pages": "slides 1–28", "module": "Module 2",
+   "page_note": "Cite as (Popp-Madsen, PET Lecture 2, 2026, slide N). Slide numbers are printed on each slide."}
+ ],
+ "cards": [
+  {"id": "lund-popp-madsen-theory-ideology", "thinker": "Lund & Popp-Madsen (PET Lecture 1)", "thinker_id": "lund-popp-madsen", "dates": "2026 lecture",
+   "module": "Module 1", "notes_anchor": "week36-lecture",
+   "topic": "What is political theory vs ideology vs economic theory?",
+   "themes": ["method"],
+   "position": "Theory and ideology are both frameworks of explanation; theory aims at objectivity, ideology openly aims at action — and political and economic theory differ in their object.",
+   "thought": "The lecture sets up the course's basic distinction. A theory uses rigorous concepts and logic and starts from a positive (not normative) position, but is never value-free. An ideology does not hide its norms: it describes the world, pictures a good society and says how to get there. Political theory is about the authoritative distribution of scarce resources (the monopoly of violence); economic theory is about the creation and distribution of wealth. Use this in an introduction to say what kind of text you are reading — e.g. is Plato's Republic theory or ideology?",
+   "argument": ["Ideas try to make sense of what goes on around us ('frameworks of explanation').", "By explaining reality they can also justify prescriptions for action.", "So theories sit on a continuum between positive claims and normative claims — between science and ideology.", "Political theory = authoritative distribution of scarce resources; economic theory = creation and distribution of wealth (close to politics at the macro level, to sociology at the micro level)."],
+   "context": "Opening lecture of the course (autumn 2026). It frames every later thinker as somewhere between explaining the world and changing it.",
+   "quotes": [
+     {"text": "So political/economic theories exist in a continuum between positive assumptions and normative claims, or between Science and ideology", "source": "lecture1-deck", "page": "slide 13", "use": "to place any thinker between theory and ideology in an introduction"},
+     {"text": "Theories depart from a positive position, not a normative. They are, however, never value-free.", "source": "lecture1-deck", "page": "slide 15", "use": "to define theory and add the 'never value-free' caveat"},
+     {"text": "The authoritative distribition of scarce resources in a society / a monopoly of violence", "source": "lecture1-deck", "page": "slide 16", "use": "definition of political theory (note the slide's own typo 'distribition'); the same slide defines economic theory as 'The creation and distribution of wealth'"}
+   ],
+   "secondary": [],
+   "contrast": [{"thinker_id": "heywood", "topic_hint": "definition of ideology", "why": "Heywood supplies the three-part definition of ideology the lecture uses"}, {"thinker_id": "galbraith", "topic_hint": "ideas as products of their time", "why": "Galbraith adds that economic ideas always reflect their context"}],
+   "keywords": ["theory vs ideology", "positive vs normative", "political theory", "economic theory", "frameworks of explanation"]
+  },
+  {"id": "heywood-ideology", "thinker": "Andrew Heywood", "thinker_id": "heywood", "dates": "Political Ideologies (1992)",
+   "module": "Module 1", "notes_anchor": "week36-lecture",
+   "topic": "Definition of political ideology",
+   "themes": ["method"],
+   "position": "An ideology is a coherent set of ideas for organised political action: a world view, a picture of the good society, and a route from one to the other.",
+   "thought": "Heywood's definition is the one the course uses. Every ideology does three things: it describes the existing order, it imagines a desired future, and it explains how to get there. This makes ideologies openly normative. It is a handy test: if a text does all three (e.g. Plato's kallipolis, or Hobbes's case for absolute rule), you can call it ideological as well as theoretical.",
+   "argument": ["An ideology gives an account of the existing order (a world view).", "It advances a model of a desired future (the 'good society').", "It explains how political change can and should be brought about.", "So ideologies make no attempt to hide their normativity — unlike theories, which claim objectivity."],
+   "context": "Quoted on the lecture slide from Heywood's textbook Political Ideologies (1992).",
+   "quotes": [
+     {"text": "An ideology is a more or less coherent set of ideas that provides the basis for organized political action, whether this is intended to preserve, modify or overthrow the existing system of power.", "source": "lecture1-deck", "page": "slide 14", "use": "standard definition of ideology (Heywood, quoted on the slide)"},
+     {"text": "Ideologies make no attempt to conceal their normativity. But what about ”theories”? Consider ideas of ”right” and ”just”.", "source": "lecture1-deck", "page": "slide 14", "use": "to show that 'theories' also smuggle in norms through words like 'right' and 'just'"}
+   ],
+   "secondary": [],
+   "contrast": [{"thinker_id": "lund-popp-madsen", "topic_hint": "theory vs ideology", "why": "the lecture contrasts Heywood's ideology with the more objective aim of theory"}],
+   "keywords": ["ideology", "world view", "good society", "normativity"]
+  },
+  {"id": "weber-ideas-switchmen", "thinker": "Max Weber (with Hegel, Marx, Gramsci)", "thinker_id": "weber", "dates": "1864–1920",
+   "module": "Module 1", "notes_anchor": "week36-lecture",
+   "topic": "Do ideas change the world? (ideas vs material interests)",
+   "themes": ["method"],
+   "position": "Interests drive what people do, but ideas act like switchmen that decide which track the interests run along.",
+   "thought": "The lecture asks why we study the history of ideas at all. Hegel says philosophy comes too late to teach the world; Marx says the point is to change the world, not interpret it. Weber takes a middle line: material and ideal interests govern conduct, but 'world images' made by ideas set the tracks. Gramsci adds that dominant ideas decide how society can be changed. This gives you a frame for any essay that asks whether a thinker shaped events or just reflected them.",
+   "argument": ["Hegel: philosophy only understands the world after the fact.", "Marx: philosophers should change the world, not only interpret it.", "Weber: interests move action, but ideas decide the direction (switchmen).", "Gramsci: dominant ideas (cultural hegemony) decide how socio-economic structures can be changed."],
+   "context": "Lecture 1 slide asking 'Do ideas change the world?' — the course's central puzzle of ideas vs material interests.",
+   "quotes": [
+     {"text": "Not ideas, but material and ideal interests directly govern men’s conduct. Yet very frequently the “world images” that have been created by “ideas” have, like switchmen, determined the tracks along which action has been pushed by the dynamic of interest.", "source": "lecture1-deck", "page": "slide 12", "use": "Weber's switchmen image (slide cites Weber, Essays in Sociology, 1946, p. 280)"},
+     {"text": "The philosophers have only interpreted the world in various ways; the point, however, is to change it.", "source": "lecture1-deck", "page": "slide 12", "use": "Marx's Theses on Feuerbach (1845), as the opposite pole to Hegel"}
+   ],
+   "secondary": [],
+   "contrast": [{"thinker_id": "marx", "topic_hint": "historical materialism", "why": "Marx puts material base first; Weber gives ideas a steering role"}, {"thinker_id": "galbraith", "topic_hint": "ideas as products of time and place", "why": "Galbraith leans towards ideas following circumstances"}],
+   "keywords": ["switchmen", "ideas vs interests", "Hegel", "Marx", "Gramsci", "cultural hegemony"]
+  },
+  {"id": "plato-philosopher-kings", "thinker": "Plato", "thinker_id": "plato", "dates": "c. 429–347 BC",
+   "module": "Module 1", "notes_anchor": "pl-three-cities",
+   "topic": "Who should rule? The philosopher-kings and the kallipolis",
+   "themes": ["state", "democracy"],
+   "position": "Only those who know the Form of the Good — the philosopher-kings — have the right to rule; authority rests on knowledge and virtue, not on force or consent.",
+   "thought": "Plato's ideal city (kallipolis) is ruled by philosophers who know the Good. Political authority does not come from power or from the consent of the governed, but from knowledge plus virtue. Plato builds this answer against Thrasymachus, who says justice is just the interest of the stronger. The philosopher-kings use their knowledge to design education and socialisation for everyone else. This is the classic anti-democratic answer to 'who should rule?' — rule by experts.",
+   "argument": ["Only Forms give reliable standards; the Form of the Good is the highest.", "Only the philosopher knows the Good, so only he can design a truly good city.", "Rulers must be virtuous as well as clever, or they would be Thrasymachus' tyrants in disguise.", "→ Rule belongs to philosopher-kings; authority = knowledge + virtue, not power or consent."],
+   "context": "Plato saw Athens lose the Peloponnesian War (404 BC) and his teacher Socrates executed by the democracy (399 BC). He turned to philosophy to rescue people from civil war and upheaval, and was not impressed by democracy.",
+   "quotes": [],
+   "secondary": [
+     {"text": "Political rule or authority depends, therefore, on knowledge, not simply on power or consent of the governed.", "source": "reeve-plato", "page": "56", "use": "one-line statement of Plato's theory of authority"},
+     {"text": "Political authority for Plato is based not on force or on the consent of the ruled alone, therefore, but on knowledge and virtue both.", "source": "reeve-plato", "page": "56", "use": "to add that virtue matters as much as knowledge"},
+     {"text": "Horrified by actual political events, however, especially the execution of Socrates in 399 BC (Apology), he turned instead to philosophy, thinking that only it could rescue human beings from civil war and political upheaval and provide a sound foundation for ethics and politics", "source": "reeve-plato", "page": "54–55", "use": "historical context for Plato's distrust of democracy"}
+   ],
+   "contrast": [{"thinker_id": "aristotle", "topic_hint": "politeia and phronesis", "why": "Aristotle distrusts rule by pure wisdom (sophia) and prefers practical wisdom and taking turns"}, {"thinker_id": "hobbes", "topic_hint": "authority from covenant", "why": "Hobbes grounds authority in consent/authorisation, Plato in knowledge"}, {"thinker_id": "js-mill", "topic_hint": "representative government", "why": "a liberal democrat would reject rule by a knowing elite"}],
+   "keywords": ["philosopher-king", "kallipolis", "Form of the Good", "rule by experts", "anti-democracy", "Republic"]
+  },
+  {"id": "thrasymachus-interest-of-stronger", "thinker": "Thrasymachus (in Plato's Republic, Book 1)", "thinker_id": "thrasymachus", "dates": "5th century BC (Sophist)",
+   "module": "Module 1", "notes_anchor": "pl-thrasymachus",
+   "topic": "Justice is the interest of the stronger — justice as ruling-class ideology",
+   "themes": ["state", "method", "inequality"],
+   "position": "Justice is simply whatever serves the rulers; laws and values are an ideology that makes the weak serve the strong.",
+   "thought": "Thrasymachus is the realist voice Plato must defeat. Rulers make laws and even language in their own interest, and subjects who obey them have absorbed an ideology that serves the rulers. So 'justice' everywhere is the interest of the stronger. Socrates fails to refute him in Book 1, so the rest of the Republic is Plato's long answer. Useful for any essay on power vs justice, or on ideology as a tool of the powerful (a line Marx later develops).",
+   "argument": ["The stronger (rulers) control education and socialisation through law.", "Like everyone, they are self-interested, so their laws serve themselves.", "Subjects trained to obey these conventions adopt an ideology serving the rulers.", "→ Justice is really 'the interest of the stronger'."],
+   "context": "A Sophist position in 5th-century Athens; the Sophists held that justice and the polis exist by convention, not nature.",
+   "quotes": [],
+   "secondary": [
+     {"text": "By being trained to follow or obey them, therefore, subjects are unwittingly adopting an ideology, a code of values and behaviour, that serves not their own but their ruler’s interests.", "source": "reeve-plato", "page": "56", "use": "Reeve's reconstruction of Thrasymachus — justice as ideology"},
+     {"text": "In book 1, Socrates tries to refute Thrasymachus using his familiar elenchus. But his attempts are not adequate", "source": "reeve-plato", "page": "56", "use": "to show the whole Republic is Plato's answer to this challenge"}
+   ],
+   "contrast": [{"thinker_id": "plato", "topic_hint": "philosopher-kings", "why": "Plato answers that rule by knowledge escapes the distortion of power"}, {"thinker_id": "marx", "topic_hint": "ruling ideas", "why": "Marx's ruling-class ideology echoes Thrasymachus"}, {"thinker_id": "machiavelli", "topic_hint": "politics as power", "why": "both treat politics as power, not morality"}],
+   "keywords": ["interest of the stronger", "Sophists", "ideology", "convention", "Republic Book 1"]
+  },
+  {"id": "plato-justice-specialization", "thinker": "Plato", "thinker_id": "plato", "dates": "c. 429–347 BC",
+   "module": "Module 1", "notes_anchor": "pl-three-cities",
+   "topic": "Justice = each class doing its own job (tripartite soul and city)",
+   "themes": ["state", "human-nature", "inequality"],
+   "position": "A just city, like a just soul, is one where each part does the one job it is naturally fitted for: producers produce, guardians guard, philosophers rule.",
+   "thought": "Plato sorts people by which desire rules their soul: appetite (money-lovers), spirit (honour-lovers) or reason (wisdom-lovers). These become three classes: producers, guardians and rulers. Justice is when each class keeps to its own role. Reeve stresses that this is really 'quasi-specialization' into three broad types, not one craft per person. The city mirrors the soul, so politics is derived from psychology and metaphysics. It justifies a fixed hierarchy as natural and good for everyone.",
+   "argument": ["The soul has three kinds of desire: appetitive, spirited, rational.", "Which one rules a person depends on nature and education.", "So people fall into three natural classes: producers, guardians, rulers.", "→ Justice = each class doing its own work; the city is built in stages (city-1, city-2, city-3 = kallipolis)."],
+   "context": "Written in a small Greek polis where citizens were expected to serve the city; Plato draws on Sparta's rigid social order.",
+   "quotes": [],
+   "secondary": [
+     {"text": "In fact, justice for a city, it is argued, consists precisely in the enforcement of a principle of specialization, which restricts each class to the one social role for which it is naturally best fitted.", "source": "reeve-plato", "page": "55–56", "use": "to define Platonic justice"},
+     {"text": "the principle of quasi-specialization is the very essence of both individual and political justice", "source": "reeve-plato", "page": "63", "use": "Reeve's refinement: three broad roles, not one craft each"},
+     {"text": "City-3, which Plato thinks is a real possibility, is the kallipolis for money-lovers, honour-lovers, and philosophers.", "source": "reeve-plato", "page": "61–62", "use": "to explain the three cities and that the kallipolis is meant as realisable"}
+   ],
+   "contrast": [{"thinker_id": "aristotle", "topic_hint": "natural rulership", "why": "Aristotle also sees natural hierarchy but rejects Plato's communism of guardians"}, {"thinker_id": "smith", "topic_hint": "division of labour", "why": "Smith's division of labour is about productivity, Plato's about justice and order"}],
+   "keywords": ["tripartite soul", "three classes", "justice as specialization", "money-lovers", "honour-lovers", "wisdom-lovers", "kallipolis"]
+  },
+  {"id": "plato-noble-lie", "thinker": "Plato", "thinker_id": "plato", "dates": "c. 429–347 BC",
+   "module": "Module 1", "notes_anchor": "pl-metals",
+   "topic": "The noble lie and the lies of the rulers — is the kallipolis built on false ideology?",
+   "themes": ["state", "method"],
+   "position": "Rulers may tell 'verbal lies' (like the myth of the metals) for the city's good; only the philosopher-kings may lie, because only they know the truth.",
+   "thought": "To keep the three classes stable, the rulers tell a 'noble lie': people are born with gold, silver or bronze in them. Plato separates a 'genuine lie' (a false belief about the good in the soul, always bad) from a 'verbal lie' (misleading words that steer people toward the good). Reeve argues the citizens are not victims of false ideology, but their ideology is 'falsely sustained'. This is a key point for essays on propaganda, legitimacy and whether rulers may deceive the people.",
+   "argument": ["The city needs the classes to accept their place.", "A myth (metals in the soul) secures loyalty and friendship.", "It is a verbal lie, not a genuine lie, because it leads people towards the good.", "→ Only the philosopher-kings, who know the good, may lie; everyone else must not."],
+   "context": "Republic Books 2–3 and 5; the rigged marriage lottery in Book 5 is another 'lie of the rulers'.",
+   "quotes": [],
+   "secondary": [
+     {"text": "To ensure the continued identity of the three classes, the rulers tell a ‘noble lie’: producers have bronze in them, guardians silver, rulers gold.", "source": "reeve-plato", "page": "56", "use": "to describe the myth of the metals"},
+     {"text": "Because the lies of the rulers are verbal lies it is clear that the producers and guardians who believe them are not the victims of false ideology. But because what they believe is false, and known by the philosopher—kings to be false, their ideology is falsely sustained.", "source": "reeve-plato", "page": "64", "use": "Reeve's verdict on whether the kallipolis rests on false ideology"},
+     {"text": "That is why everyone, except the philosopher-kings, who alone know the good-itself, must avoid lies altogether", "source": "reeve-plato", "page": "63", "use": "only rulers may lie"}
+   ],
+   "contrast": [{"thinker_id": "machiavelli", "topic_hint": "appearances and deception", "why": "Machiavelli also lets rulers manage appearances, but for power, not for the Good"}, {"thinker_id": "hobbes", "topic_hint": "sovereign as judge of doctrines", "why": "Hobbes's sovereign controls opinions for peace"}],
+   "keywords": ["noble lie", "myth of the metals", "genuine vs verbal lie", "false ideology", "propaganda"]
+  },
+  {"id": "plato-guardians-women-property", "thinker": "Plato", "thinker_id": "plato", "dates": "c. 429–347 BC",
+   "module": "Module 1", "notes_anchor": "pl-lottery",
+   "topic": "No private property or family for the guardians; women as guardians",
+   "themes": ["gender", "inequality", "markets"],
+   "position": "Guardians must have no private property or family, so no private interest competes with the city; women with the same natural talents get the same education and jobs.",
+   "thought": "Plato fears greed and self-interest above all, so he abolishes private property and the private family for the ruling classes ('communism' of the guardians, with a rigged marriage lottery). He also argues that a woman's role in reproduction says nothing about her aptitude for ruling, so female guardians train and rule with men. Reeve says Plato is not a feminist: he makes a 'masculinized' world and lets women be 'men' in it. Good for essays on gender equality and on property as a source of conflict.",
+   "argument": ["Private lands, houses and money would turn guardians into masters of the other citizens.", "So guardians hold property, spouses and children in common.", "Natural aptitude, not sex, decides one's role → women can be guardians and rulers.", "→ The private sphere is absorbed by the public: equality for women, but totalitarian control of family life."],
+   "context": "Radical for a Greek world where women were barred from politics; but the price is the abolition of the household (oikos).",
+   "quotes": [],
+   "secondary": [
+     {"text": "the guardians are segregated from the producers, and denied both private property and private family life, on the grounds that ‘if they acquire private lands, houses, and currency themselves, they'll be household managers and farmers instead of guardians—hostile masters of the other citizens instead of their allies’", "source": "reeve-plato", "page": "66", "use": "why the guardians may own nothing"},
+     {"text": "It must be conceded, however, that Plato is not a feminist.", "source": "reeve-plato", "page": "65", "use": "to qualify Plato's equality of women"},
+     {"text": "What he has done instead is, first, to make an entirely ‘masculinized’ world and then given women the freedom to be ‘men’ in it.", "source": "reeve-plato", "page": "66", "use": "critical point for gender essays (also quoted on Lecture 1, slide 24)"}
+   ],
+   "contrast": [{"thinker_id": "aristotle", "topic_hint": "private property used in common", "why": "Aristotle criticises Plato: property should be private but used in common"}, {"thinker_id": "wollstonecraft", "topic_hint": "rights of woman", "why": "Wollstonecraft argues for women's equality on the basis of reason and rights"}, {"thinker_id": "marx", "topic_hint": "abolition of private property", "why": "a later, class-wide communism"}],
+   "keywords": ["communism of the guardians", "no private property", "rigged lottery", "eugenics", "women guardians", "not a feminist"]
+  },
+  {"id": "plato-freedom-real-interests", "thinker": "Plato", "thinker_id": "plato", "dates": "c. 429–347 BC",
+   "module": "Module 1", "notes_anchor": "week36-questions",
+   "topic": "Freedom in the kallipolis — real interests vs liberal freedom (and censorship)",
+   "themes": ["liberty", "human-nature"],
+   "position": "True freedom is living by one's real interests under the rule of reason, not doing whatever one happens to want; so restricting license (including art) can increase real freedom.",
+   "thought": "The kallipolis feels authoritarian: censorship of poetry, fixed roles, no privacy for guardians. Reeve reconstructs Plato's reply. Liberal 'instrumental' freedom (doing what you want) is not enough if your desires are bad, like an addict's. Real freedom means satisfying the desires you would have with full knowledge and good education. Since the kallipolis aims at citizens' real interests, Plato can claim it gives more real freedom. Use it as the classic anti-liberal view of freedom.",
+   "argument": ["Liberal freedom = freedom to live by whatever conception of the good you happen to hold.", "But desires can trap us (the addict), so instrumental freedom is not real freedom.", "Real interests are those formed under optimal conditions and good education.", "→ A state that shapes desires (education, censorship) may give more real freedom — Plato's kallipolis."],
+   "context": "Plato thinks education is the base of the city; poetry and art are censored because they feed appetite and misrepresent the gods.",
+   "quotes": [],
+   "secondary": [
+     {"text": "It feels authoritarian and repressive.", "source": "reeve-plato", "page": "70", "use": "to state the liberal objection"},
+     {"text": "If our desires themselves, like those of a drug addict, can enmire us in unfreedom, instrumental freedom cannot be sufficient for real freedom or autonomy.", "source": "reeve-plato", "page": "71", "use": "Reeve's argument for a deeper idea of freedom"},
+     {"text": "not as predominantly a totalitarian hymn to the benefits of repression and unfreedom, but as an attempt to design a city whose members enjoy as much real happiness, and as much real freedom, as possible.", "source": "reeve-plato", "page": "72", "use": "Reeve's final verdict on the Republic (also on Lecture 1, slide 24)"}
+   ],
+   "contrast": [{"thinker_id": "js-mill", "topic_hint": "harm principle and liberty", "why": "Mill defends exactly the 'do what you want' liberty Plato distrusts"}, {"thinker_id": "hobbes", "topic_hint": "censorship by the sovereign", "why": "Hobbes also lets the ruler judge doctrines, but for peace, not truth"}],
+   "keywords": ["real interests", "instrumental vs deliberative freedom", "censorship of art", "anti-liberal", "autonomy"]
+  },
+  {"id": "plato-forms-idealism", "thinker": "Plato", "thinker_id": "plato", "dates": "c. 429–347 BC",
+   "module": "Module 1", "notes_anchor": "pl-sun",
+   "topic": "Forms and the Good — idealism as the foundation of politics (method)",
+   "themes": ["method", "human-nature"],
+   "position": "The truly real are the eternal Forms, above all the Form of the Good; politics must be derived from knowledge of them (idealism).",
+   "thought": "For Plato the changing world of the senses is only a shadow (the Cave); the real is the world of Forms, known by reason. The Form of the Good makes the other Forms knowable and real (the Sun analogy). The philosopher uses it as the blueprint for the best city. So Plato's method is deductive and idealist, and he even makes education — not economics — the 'base' of society. This sets up the course's 'ideas vs matter' axis (Plato vs Aristotle, later idealism vs materialism).",
+   "argument": ["Forms are unchanging and known by the mind, not the senses.", "The Form of the Good is the source of their being and knowability (Sun analogy).", "Only by looking to the Good can one design the best human world.", "→ Politics is derived from metaphysics: ideas come first (idealism)."],
+   "context": "Lecture 1 sums it up with Raphael's School of Athens: Plato points up to the Forms, Aristotle points to the world — 'Ideas (Plato) and Matter (Aristotle)'.",
+   "quotes": [
+     {"text": "Ideas (Plato) and Matter (Aristotle)Ideology vs. political theory???", "source": "lecture1-deck", "page": "slide 44", "use": "the lecture's idealism vs materialism framing (slide title, run together on the slide)"}
+   ],
+   "secondary": [
+     {"text": "By looking to the Form of the good, of which he alone has knowledge, the philosopher discovers the true blueprint for the best human world.", "source": "reeve-plato", "page": "55", "use": "link from metaphysics to politics"},
+     {"text": "these, and not Marx’s relations of production, are the base. Everything else, and that includes everything we think of as quintessentially political, is superstructure", "source": "reeve-plato", "page": "69", "use": "Plato as idealist vs Marx's materialism — education is the base"}
+   ],
+   "contrast": [{"thinker_id": "aristotle", "topic_hint": "empirical method", "why": "Aristotle studies actual cities, like a biologist"}, {"thinker_id": "marx", "topic_hint": "historical materialism", "why": "Marx makes the economy, not ideas or education, the base"}],
+   "keywords": ["Forms", "Form of the Good", "Sun analogy", "Cave", "idealism", "metaphysics", "School of Athens"]
+  },
+  {"id": "aristotle-constitutions", "thinker": "Aristotle", "thinker_id": "aristotle", "dates": "384–322 BC",
+   "module": "Module 1", "notes_anchor": "ar-constitutions",
+   "topic": "The six constitutions — good vs corrupt: 'in whose interest?'",
+   "themes": ["state", "democracy"],
+   "position": "A constitution is good when rulers (one, few or many) rule for the common interest and corrupt when they rule for themselves; 'democracy' is the corrupt rule of the many.",
+   "thought": "Aristotle classifies regimes on two axes: how many rule, and in whose interest. Good forms: monarchy, aristocracy, politeia. Corrupt forms: tyranny, oligarchy, democracy (really mob rule, later called 'ochlocracy' by Polybius). Good forms rule through law for all; corrupt forms rule through force for the rulers. This test — whose interest does power serve? — is the most reusable tool from antiquity, and Cicero and Hobbes both react to it.",
+   "argument": ["Government is in the hands of one, a few, or many.", "It serves either the common interest or the rulers' private interest.", "2 × 3 = six types: monarchy/tyranny, aristocracy/oligarchy, politeia/democracy.", "→ Judge any regime by whose interest it serves, not just by who rules."],
+   "context": "Based on Aristotle's empirical study of Greek constitutions (the lecture says 150+), written as Macedon was ending the independent polis.",
+   "quotes": [
+     {"text": "Rule in the interest of the whole community | (just) | Monarchy | Aristocracy | Politeia | Rule in the interest of the ruler(s) | (corrupt) | Tyranny | Oligarchy | Democracy", "source": "lecture1-deck", "page": "slide 28", "use": "the lecture's table 'Just and corrupt government. In whose interest?' (cells of the slide table run together)"}
+   ],
+   "secondary": [
+     {"text": "The good forms are monarchy, aristocracy and politeia (Aristotle’s best state) and their analogous corrupt forms are tyranny, oligarchy and democracy (which is really rule by the mob, what the historian Polybius was later to call ‘ochlocracy’).", "source": "mcclelland-aristotle", "page": "57", "use": "the six-fold classification in one sentence"},
+     {"text": "The corrupt forms rule through force for the benefit of the ruling part only.", "source": "mcclelland-aristotle", "page": "65", "use": "what makes a regime corrupt"},
+     {"text": "The first three pure types are constitutions in which the one, the few, or the many rule in the interests of all (or the common interest) and hence justly.", "source": "burns-aristotle", "page": "81", "use": "second textbook statement of the test"}
+   ],
+   "contrast": [{"thinker_id": "hobbes", "topic_hint": "tyranny = monarchy misliked", "why": "Hobbes denies there are corrupt forms — only three forms, named differently by those who dislike them"}, {"thinker_id": "cicero", "topic_hint": "cycle and mixed constitution", "why": "Cicero turns the six forms into a cycle and mixes the good ones"}, {"thinker_id": "polybius", "topic_hint": "ochlocracy", "why": "Polybius renames corrupt democracy as mob rule"}],
+   "keywords": ["six constitutions", "common interest", "monarchy", "tyranny", "aristocracy", "oligarchy", "politeia", "democracy", "ochlocracy"]
+  },
+  {"id": "aristotle-politeia", "thinker": "Aristotle", "thinker_id": "aristotle", "dates": "384–322 BC",
+   "module": "Module 1", "notes_anchor": "ar-politeia",
+   "topic": "Politeia — the best practicable constitution: ruling and being ruled in turn, phronesis",
+   "themes": ["democracy", "state"],
+   "position": "The best constitution in practice is politeia: the many rule for the common good, by law, taking turns at ruling and being ruled, guided by practical wisdom (phronesis).",
+   "thought": "Aristotle asks not 'who is best for ruling?' (Plato's question) but 'what kind of wisdom does a good life need?' — practical wisdom (phronesis), built from experience. Among free and equal citizens there is no natural ruler, so they must take turns. This makes office-holders cautious and accountable, and gives everyone a share in law-making (legitimacy). Burns adds that politeia is also a 'mixed' constitution balancing the people with the wealthy middle class. It is the ancient root of accountable, participatory government.",
+   "argument": ["Plato's question 'who is best for ruling?' always produces 'experts'.", "Aristotle asks instead what practical wisdom (phronesis) good rulers need.", "Free and equal citizens have no natural ruler, so they rule and are ruled in turn.", "→ Taking turns gives accountability and caution; shared law-making gives legitimacy (politeia)."],
+   "context": "Aristotle was a metic (resident foreigner) without political rights in Athens; McClelland suggests this made him value citizenship highly.",
+   "quotes": [
+     {"text": "Sophia (wisdom) not to be trusted. Rather: Phronesis. Practical knowledge, based on experience. | Taking turns. Accountability. | Everybody takes part in lawmaking. Legitimacy.", "source": "lecture1-deck", "page": "slide 29", "use": "the lecture's three principles of politeia"}
+   ],
+   "secondary": [
+     {"text": "Aristotle begins with a very different kind of question: What kinds of men would they be who could make a good life for themselves? What kind of wisdom would they need? Not, to be sure, the highest conceivable form of wisdom (sophia) but practical wisdom (phronesis).", "source": "mcclelland-aristotle", "page": "64", "use": "Aristotle vs Plato on wisdom and rule"},
+     {"text": "because there is no naturally ruling part in a polis of free and equal men, they must take it in turns, ruling and being ruled.", "source": "mcclelland-aristotle", "page": "65", "use": "the core of Aristotelian citizenship"},
+     {"text": "In his opinion, polity in this second sense is a realistic and hence practically attainable form of democracy in which rule by ‘the people’ (demos), who are assumed by Aristotle not to be virtuous and good, is balanced in some way by the influence of the minority who are wealthy and educated.", "source": "burns-aristotle", "page": "83", "use": "politeia as a mixed, practicable constitution"}
+   ],
+   "contrast": [{"thinker_id": "plato", "topic_hint": "philosopher-kings", "why": "Plato trusts the expert's sophia; Aristotle prefers shared phronesis"}, {"thinker_id": "cicero", "topic_hint": "mixed constitution", "why": "Cicero develops the mixed-constitution idea for Rome"}, {"thinker_id": "hobbes", "topic_hint": "undivided sovereignty", "why": "Hobbes rejects shared and mixed rule as a road to civil war"}],
+   "keywords": ["politeia", "polity", "phronesis", "sophia", "ruling and being ruled", "accountability", "middle class", "mixed constitution"]
+  },
+  {"id": "aristotle-polis-natural", "thinker": "Aristotle", "thinker_id": "aristotle", "dates": "384–322 BC",
+   "module": "Module 1", "notes_anchor": "ar-household",
+   "topic": "The polis exists by nature — man as a political animal; household → village → polis",
+   "themes": ["human-nature", "state"],
+   "position": "Humans are by nature social and political animals; the polis is the natural end (telos) of human association, because only there can people live the good life.",
+   "thought": "Everything in nature has an end, as the acorn's end is the oak. The household (master–slave, husband–wife, parent–child) and the village are natural communities; their end is the self-sufficient polis. The polis exists not just for life but for the good life (eudaimonia, virtue). It is 'prior' to the household not in time but as its completion. This answers the Sophists, who said the polis is only convention — and it is the opposite of Hobbes's view that the state is artificial.",
+   "argument": ["Nature does nothing without a purpose; each thing has a telos.", "Households form villages; villages form the polis.", "The polis alone is self-sufficient and allows the good life.", "→ The polis is natural and humans are political animals (zoon politikon)."],
+   "context": "Written as Alexander's empire was replacing the free Greek city-state; McClelland pictures Aristotle recording what the polis at its best was like before it vanished.",
+   "quotes": [],
+   "secondary": [
+     {"text": "Human nature: for Aristotle man is by nature a social and political animal (zoon politikon).", "source": "burns-aristotle", "page": "75", "use": "to state the political-animal thesis"},
+     {"text": "it isa group of these self-sufficient communities which makes up the supreme community, the polis, which has as its end not just self-sufficient life but the good life.", "source": "mcclelland-aristotle", "page": "62", "use": "household → village → polis and the good life (scan reads 'isa' for 'is a')"},
+     {"text": "Aristotle does not mean prior to in the sense of time but prior to in the sense of understanding a process.", "source": "mcclelland-aristotle", "page": "62", "use": "the priority of the polis explained (acorn and oak follow)"}
+   ],
+   "contrast": [{"thinker_id": "hobbes", "topic_hint": "bees and ants; artificial commonwealth", "why": "Hobbes says human agreement is artificial and needs a sword"}, {"thinker_id": "cicero", "topic_hint": "spirit of congregation", "why": "Cicero shares the natural-sociability view"}, {"thinker_id": "grotius", "topic_hint": "appetitus societatis", "why": "Grotius revives natural sociability against Hobbes"}],
+   "keywords": ["zoon politikon", "political animal", "telos", "teleology", "acorn and oak", "oikos", "good life", "eudaimonia"]
+  },
+  {"id": "aristotle-natural-slavery", "thinker": "Aristotle", "thinker_id": "aristotle", "dates": "384–322 BC",
+   "module": "Module 1", "notes_anchor": "ar-slave",
+   "topic": "Natural rulership — natural slaves, women and the household hierarchy",
+   "themes": ["inequality", "gender", "human-nature"],
+   "position": "Some people rule and others are ruled by nature: masters over slaves, husbands over wives, fathers over children; some people are slaves by nature.",
+   "thought": "Aristotle sees nature as a hierarchy of 'natural pairs' in which each needs the other. The free man has reason and directs others; in women reason exists but is 'inoperative'; the natural slave lacks the directing faculty. But Aristotle knows many real slaves are slaves by accident or conquest (the Sophist objection), so his defence is weak. Barbarians, he says, make the best slaves. Use this for essays on inequality, gender and how ancient thought justified hierarchy as 'natural'.",
+   "argument": ["Rulership exists wherever there is superior and inferior.", "Natural pairs (master–slave, husband–wife, father–child, ruler–ruled) need each other.", "Those who can direct themselves may direct those who cannot.", "→ Slavery and the household hierarchy are natural — though real slaves are often slaves only by accident."],
+   "context": "Greek economies rested on household slavery; Greeks saw barbarians as natural inferiors. The Stoics and later Christianity would challenge this with natural equality.",
+   "quotes": [
+     {"text": "Hierarchies and roles reflect the way things should be: | Women in charge of the oikos – men run the state | Some people are slaves (‘enslaved’) by their nature", "source": "lecture1-deck", "page": "slide 26", "use": "the lecture's summary of natural law in society"}
+   ],
+   "secondary": [
+     {"text": "Aristotle thinks that masters and slaves, husbands and wives, fathers and children, and rulers and ruled, are all natural pairs for the straightforward reason that each needs the other to be what it is.", "source": "mcclelland-aristotle", "page": "60", "use": "definition of natural pairs"},
+     {"text": "Barbarians make the best slaves because they have never known the rational liberty which only a polis can provide.", "source": "mcclelland-aristotle", "page": "63", "use": "to show the Greek/barbarian prejudice in the argument"},
+     {"text": "Aristotle knows that slaves are frequently slaves by accident, and he has heard the Sophist argument that all power relations are the result of more or less arbitrary convention.", "source": "mcclelland-aristotle", "page": "63", "use": "the weakness Aristotle himself sees"}
+   ],
+   "contrast": [{"thinker_id": "seneca", "topic_hint": "Stoic natural equality", "why": "the Stoics say all share equal reason, so slavery is unnatural"}, {"thinker_id": "plato", "topic_hint": "women guardians", "why": "Plato lets women rule; Aristotle keeps them in the household"}, {"thinker_id": "wollstonecraft", "topic_hint": "women's reason", "why": "Wollstonecraft attacks the idea that women's reason is weaker"}],
+   "keywords": ["natural slave", "natural pairs", "household", "women", "barbarians", "hierarchy", "Sophist objection"]
+  },
+  {"id": "aristotle-empirical-method", "thinker": "Aristotle", "thinker_id": "aristotle", "dates": "384–322 BC",
+   "module": "Module 1", "notes_anchor": "week36-questions",
+   "topic": "Politics as an empirical science, like biology (method)",
+   "themes": ["method"],
+   "position": "Politics should be studied empirically, like biology: observe real constitutions, take received opinion seriously, and find what works as nature intended.",
+   "thought": "Unlike Plato, who writes off real cities as a hindrance to knowledge, Aristotle studies how politics actually works. He reviews common opinion because even past mistakes teach us something. Political science should be useful: find what in political life works as nature intended and fix what frustrates it. Books 4–6 of the Politics are a 'pathology' of states: why constitutions decay and how they are preserved. This makes Aristotle the ancestor of comparative, empirical political science.",
+   "argument": ["Nature does nothing without a purpose.", "So study real cities to see which features fulfil nature's purpose.", "Take received opinion seriously — even errors are instructive.", "→ Politics is an empirical, practical science of the best possible, not only the ideal."],
+   "context": "Aristotle was a biologist (marine studies at Assos) and founded the Lyceum; the lecture says he studied 150+ Greek constitutions.",
+   "quotes": [
+     {"text": "Politics as a science: investigating 150+ Greek city states, their laws and constitutions (empiricism)", "source": "lecture1-deck", "page": "slide 25", "use": "the lecture's summary of Aristotle's method"}
+   ],
+   "secondary": [
+     {"text": "Aristotle's political science is empirical in the way that Aristotelian biology is empirical.", "source": "mcclelland-aristotle", "page": "55", "use": "one-line statement of his method"},
+     {"text": "This rooting of political life in nature contrasts strongly with Plato's tendency to write off most of what actually happens in the life of cities as a hindrance to true political knowledge, as useless in theory and dangerous in practice.", "source": "mcclelland-aristotle", "page": "55", "use": "Aristotle vs Plato on method"},
+     {"text": "Political science is meant to be useful, and political science’s function as Aristotle sees it is to identify those aspects of political life which operate as nature intended (‘Nature does nothing without a purpose’), with a view to removing or amending those aspects of political life which frustrate nature’s own purposes.", "source": "mcclelland-aristotle", "page": "56", "use": "purpose of political science"}
+   ],
+   "contrast": [{"thinker_id": "plato", "topic_hint": "Forms and idealism", "why": "Plato deduces the ideal city from the Forms"}, {"thinker_id": "hobbes", "topic_hint": "geometry of politics", "why": "Hobbes deduces the state from axioms, like Euclid"}, {"thinker_id": "cicero", "topic_hint": "Rome as proof", "why": "Cicero also argues from historical experience"}],
+   "keywords": ["empiricism", "biology", "received opinion", "pathology of states", "comparative politics", "Lyceum"]
+  },
+  {"id": "aristotle-household-economics", "thinker": "Aristotle", "thinker_id": "aristotle", "dates": "384–322 BC",
+   "module": "Module 1", "notes_anchor": "ar-household",
+   "topic": "Economics as household management — money-making for its own sake is unnatural; property private but used in common",
+   "themes": ["markets", "human-nature"],
+   "position": "Wealth exists to provide for the household and must be limited by that end; making money for its own sake is unnatural.",
+   "thought": "The word 'economics' comes from oikonomia, household management. For Aristotle, wealth has a natural end — supplying the household — so it should be limited; unlimited money-making is against nature. Against Plato's communism he argues property should be private but used in common, through gifts and hospitality. Slaves are part of wealth, not a means to increase it. This is the root of the ancient and medieval suspicion of trade, profit and usury.",
+   "argument": ["Every activity has an end; wealth's end is provision for the household.", "Wealth must be limited by its end.", "So 'making money for its own sake' has no end and is unnatural.", "→ Economics = good household management, not profit maximisation."],
+   "context": "Greek economies were agricultural, household-based and slave-run; trade was seen as inferior and money-lending as usury.",
+   "quotes": [
+     {"text": "Trade is secondary, inferior, ‘unnatural’. Goods must be used for their natural purpose. | Artificial prices vs. just prices. Money lending = usury. Immoral.", "source": "lecture1-deck", "page": "slide 39", "use": "the lecture's summary of ancient economic thinking"}
+   ],
+   "secondary": [
+     {"text": "A discussion of the relationship between the acquisition of wealth and the management of a household (the original meaning of ‘economics’). Wealth has as its end provision for a household, and must be limited by its end, so ‘making money for its own sake’ is unnatural.", "source": "mcclelland-aristotle", "page": "56–57", "use": "Aristotle's economics in one passage"},
+     {"text": "Aristotle tries to have it both ways, arguing that property can be held privately but used in common through gifts and hospitality which impart ‘friendship to the state’.", "source": "mcclelland-aristotle", "page": "57", "use": "his reply to Plato's communism"}
+   ],
+   "contrast": [{"thinker_id": "smith", "topic_hint": "self-interest and the market", "why": "Smith sees self-interested exchange as beneficial"}, {"thinker_id": "plato", "topic_hint": "communism of guardians", "why": "Aristotle keeps private property against Plato"}, {"thinker_id": "galbraith", "topic_hint": "no economy in antiquity", "why": "Galbraith explains why ancients had no theory of prices or wages"}],
+   "keywords": ["oikonomia", "household management", "money-making unnatural", "usury", "private property used in common", "chrematistics"]
+  },
+  {"id": "aristotle-rule-of-law", "thinker": "Aristotle", "thinker_id": "aristotle", "dates": "384–322 BC",
+   "module": "Module 1", "notes_anchor": "ar-politeia",
+   "topic": "Rule of law vs rule of men",
+   "themes": ["state", "liberty"],
+   "position": "Law should be supreme in general, with men deciding particular cases; law aims at the good of those who obey it, not of those who make it.",
+   "thought": "Aristotle does not trust even wise rulers with unchecked executive power. He prefers decisions to take the form of law, because law is intelligence without passion — the record of past good decisions. Law should rule in general, while people judge the special cases law cannot foresee. Laws rule in uncorrupted cities and serve the governed. This is an ancient root of constitutionalism and the rule of law.",
+   "argument": ["Rulers have passions; law is reason without passion.", "Law stores the experience of past good decisions.", "But law cannot foresee every case, so men decide particulars.", "→ Law supreme in general, men in particular cases; law serves those who obey it."],
+   "context": "Greek debates on whether man or law should be supreme (Politics Book 3); kingship is acceptable only if the king rules for all.",
+   "quotes": [],
+   "secondary": [
+     {"text": "Aristotle comes up with the dubious-sounding formula that law should be supreme in general, but men in particular cases.", "source": "mcclelland-aristotle", "page": "58", "use": "the rule-of-law formula"},
+     {"text": "Law has as its end the good of those who are asked to obey, not the good of those who make it.", "source": "mcclelland-aristotle", "page": "65", "use": "law serves the governed"}
+   ],
+   "contrast": [{"thinker_id": "hobbes", "topic_hint": "sovereign above the law", "why": "Hobbes's sovereign makes the law and cannot be bound by it"}, {"thinker_id": "cicero", "topic_hint": "law as bond of society", "why": "Cicero calls law the bond of civil society"}, {"thinker_id": "locke", "topic_hint": "limited government", "why": "Locke's government is bound by law and consent"}],
+   "keywords": ["rule of law", "law vs men", "constitutionalism", "kingship"]
+  },
+  {"id": "cicero-res-publica", "thinker": "Marcus Tullius Cicero", "thinker_id": "cicero", "dates": "106–43 BC",
+   "module": "Exercise class 1 · Module 1", "notes_anchor": "cic-respublica",
+   "topic": "What is a commonwealth? Res publica as the people's affair, and why we form states",
+   "themes": ["state", "human-nature"],
+   "position": "A commonwealth is a people bound together by agreement on justice and shared interest; people form it from a natural 'spirit of congregation', not mainly from weakness.",
+   "thought": "Cicero defines the res publica as a constitution of the whole people — not any crowd, but one bound by a 'compact of justice' and shared utility. Humans join together because they are naturally social, not chiefly because they are weak or afraid. Every such association needs an authority to last, held by one, a few or all. This is a 'proto-contract' that limits rulers, the opposite of Hobbes's fear-based covenant that empowers them.",
+   "argument": ["A people is a multitude bound by justice and common utility.", "The first cause is natural sociability, not weakness.", "Every commonwealth needs an authority to be permanent.", "→ That authority can sit in one (kingdom), a few (aristocracy) or all (democracy); each is tolerable while the bond of common interest holds."],
+   "context": "Written 54–51 BC as the Roman Republic slid toward civil war and one-man rule; Cicero was murdered in 43 BC after Caesar's death.",
+   "quotes": [
+     {"text": "a commonwealth is a constitution of the entire people. But the people is not every association of men, however congregated, but the association of the entire number, bound together by the compact of justice, and the communication of utility.", "source": "cicero-republica", "page": "Bk 1 §XXV", "use": "Cicero's definition of the commonwealth (docx has no page numbers — cite the section)"},
+     {"text": "The first cause of this association is not so much the weakness of man as a certain spirit of congregation which naturally belongs to him.", "source": "cicero-republica", "page": "Bk 1 §XXV", "use": "why states arise — natural sociability, against Hobbes's fear"},
+     {"text": "every commonwealth which embraces every member of these associations, must be regulated by a certain authority, in order to be permanent.", "source": "cicero-republica", "page": "Bk 1 §XXVI", "use": "the need for central authority"}
+   ],
+   "secondary": [],
+   "contrast": [{"thinker_id": "hobbes", "topic_hint": "fear and the covenant", "why": "Hobbes says fear, not sociability, creates the state"}, {"thinker_id": "aristotle", "topic_hint": "polis by nature", "why": "same natural-sociability view"}, {"thinker_id": "grotius", "topic_hint": "appetitus societatis", "why": "Grotius draws on Stoic/Ciceronian sociability"}],
+   "keywords": ["res publica", "commonwealth", "compact of justice", "spirit of congregation", "people", "authority"]
+  },
+  {"id": "cicero-cycle-of-constitutions", "thinker": "Marcus Tullius Cicero", "thinker_id": "cicero", "dates": "106–43 BC",
+   "module": "Exercise class 1", "notes_anchor": "cic-anacyclosis",
+   "topic": "The cycle of constitutions — every pure form slides into its corrupt twin",
+   "themes": ["state", "democracy"],
+   "position": "Each simple form of government has a built-in flaw and a 'slippery passage' into its corrupt form, so power passes in a cycle and no simple form lasts.",
+   "thought": "Cicero takes Aristotle's three good forms and shows each has a defect even at its best: monarchy shuts citizens out, aristocracy gives the many too little liberty, democracy's equality ignores rank. Worse, each easily decays: Cyrus becomes Phalaris, the aristocracy of Marseilles becomes the Thirty Tyrants, Athenian democracy becomes the mob. Power is 'like the ball flung from hand to hand'. This cycle (Polybius' anacyclosis) is the stability problem his mixed constitution solves.",
+   "argument": ["Monarchy, aristocracy and democracy are each tolerable but flawed.", "Each has a slippery slope: king → tyrant, aristocracy → faction, democracy → mob.", "So constitutions revolve in a cycle.", "→ No simple form is stable; the cure is a mixture."],
+   "context": "Cicero writes as Rome's Republic is breaking down; Scipio, the main speaker, had studied with the Greek historian Polybius.",
+   "quotes": [
+     {"text": "there is not one of these three forms of government which has not a precipitous and slippery passage down to some proximate abuse.", "source": "cicero-republica", "page": "Bk 1 §XXVIII", "use": "the instability of pure forms"},
+     {"text": "Thus the power is like the ball which is flung from hand to hand: it passes from kings to tyrants, from tyrants to the aristocracy, from them to democracy, and from these back again to tyrants and to factions; and thus the same kind of government is seldom long maintained.", "source": "cicero-republica", "page": "Bk 1 §XLIV", "use": "the cycle of constitutions in one image"},
+     {"text": "its very equality is a culpable levelling, inasmuch as it allows no gradations of rank.", "source": "cicero-republica", "page": "Bk 1 §XXVII", "use": "Cicero's criticism of even moderate democracy"}
+   ],
+   "secondary": [],
+   "contrast": [{"thinker_id": "aristotle", "topic_hint": "six constitutions", "why": "Cicero adds movement (a cycle) to Aristotle's static classification"}, {"thinker_id": "polybius", "topic_hint": "anacyclosis", "why": "the cycle theory comes from Polybius"}, {"thinker_id": "hobbes", "topic_hint": "only three forms", "why": "Hobbes says 'tyranny' and 'oligarchy' are just names for disliked forms"}],
+   "keywords": ["anacyclosis", "cycle of constitutions", "slippery slope", "Cyrus", "Phalaris", "Thirty Tyrants", "Marseilles", "mob rule"]
+  },
+  {"id": "cicero-mixed-constitution", "thinker": "Marcus Tullius Cicero", "thinker_id": "cicero", "dates": "106–43 BC",
+   "module": "Exercise class 1 · Module 1", "notes_anchor": "cic-mixed",
+   "topic": "The mixed constitution — balance of monarchy, aristocracy and democracy (Rome)",
+   "themes": ["state", "democracy", "liberty"],
+   "position": "The best government is a balanced mixture of a royal chief, an aristocratic senate and a popular element; it gives equality and stability because no part can decay unchecked.",
+   "thought": "If he had to choose one pure form, Cicero would pick monarchy — the king as a father. But the best is a 'fourth kind': a mixed and moderate government. One pre-eminent chief, power for the aristocracy, and some things left to the people. This gives equality (needed for freedom) and stability, because single forms fall into their opposites while the mixture only fails through great vices in public men. It describes the Roman Republic (consuls, Senate, assemblies) and is the ancestor of checks and balances.",
+   "argument": ["Pure forms decay (the cycle).", "Each form has its own appeal: kings affection, nobles talent, the people liberty.", "Mix all three so each checks the others.", "→ The mixed constitution is equal and stable — Rome's Republic."],
+   "context": "Polybius had explained Rome's success by its mixed constitution; Cicero defends that Republic as it collapses into civil war.",
+   "quotes": [
+     {"text": "There is a fourth kind of government, therefore, which, in my opinion, is preferable to all these: it is that mixed and moderate government which is composed of the three particular forms which I have already noticed.", "source": "cicero-republica", "page": "Bk 1 §XXIX", "use": "statement of the mixed constitution"},
+     {"text": "I wish to establish in a commonwealth a royal and pre-eminent chief. Another portion of power should be deposited in the hands of the aristocracy, and certain things should be reserved to the judgment and wish of the multitude.", "source": "cicero-republica", "page": "Bk 1 §XLV", "use": "the design of the mixed constitution"},
+     {"text": "This constitution, in the first place, possesses that great equality without which men cannot long maintain their freedom; secondly, it offers a great stability, while the particular separate and isolated forms easily fall into their contraries", "source": "cicero-republica", "page": "Bk 1 §XLV", "use": "why it is best: equality and stability"}
+   ],
+   "secondary": [],
+   "contrast": [{"thinker_id": "hobbes", "topic_hint": "indivisible sovereignty", "why": "Hobbes: mixed or limited sovereignty is a contradiction and causes civil war"}, {"thinker_id": "montesquieu", "topic_hint": "separation of powers", "why": "Montesquieu turns balance into separation of powers"}, {"thinker_id": "aristotle", "topic_hint": "politeia", "why": "Aristotle's politeia is also a stable mixture"}],
+   "keywords": ["mixed constitution", "balance", "consuls", "Senate", "tribunes", "stability", "checks and balances", "Roman Republic"]
+  },
+  {"id": "cicero-liberty-equal-rights", "thinker": "Marcus Tullius Cicero", "thinker_id": "cicero", "dates": "106–43 BC",
+   "module": "Exercise class 1", "notes_anchor": "cic-liberty",
+   "topic": "Liberty, equal rights and law as the bond of civil society",
+   "themes": ["liberty", "democracy", "inequality"],
+   "position": "A republic is an association of rights: fortunes and talents cannot be equal, but citizens' rights must be, because law is the bond of civil society.",
+   "thought": "In Book 1 Scipio also reports the democrats' case: liberty only has a sure home where the people hold sovereign power, and it is no liberty if it is not equal for all. Wealth and talent cannot be equalised, but legal rights can and must be. Law is the bond that holds citizens together, so their legal condition must be equal. This is an early statement of equality before the law — equality of rights, not of outcomes.",
+   "argument": ["Law is the bond of civil society.", "The justice of the law is equal, so citizens' condition under it must be equal.", "Fortunes and genius cannot be made equal.", "→ Rights at least must be equal: a republic is an association of rights."],
+   "context": "Rome had sharp class conflict (patricians, plebs, clients). Note: §§XXXI–XXXII present the democrats' argument as Scipio reports it, not only Cicero's own view.",
+   "quotes": [
+     {"text": "Wherefore, since the law is the bond of civil society, and the justice of the law equal, by what rule can the association of citizens be held together, if the condition of the citizens be not equal?", "source": "cicero-republica", "page": "Bk 1 §XXXII", "use": "law as the bond of society (part of the democrats' case reported by Scipio)"},
+     {"text": "rights, at least, should be equal among those who are citizens of the same republic. For what is a republic but an association of rights?", "source": "cicero-republica", "page": "Bk 1 §XXXII", "use": "equality of rights, not fortunes"},
+     {"text": "in no other constitution than that in which the people exercise sovereign power has liberty any sure abode, than which there certainly is no more desirable blessing.", "source": "cicero-republica", "page": "Bk 1 §XXXI", "use": "the democrats' view that liberty needs popular sovereignty"}
+   ],
+   "secondary": [],
+   "contrast": [{"thinker_id": "hobbes", "topic_hint": "liberty of subjects", "why": "for Hobbes liberty is what the sovereign's laws leave open"}, {"thinker_id": "js-mill", "topic_hint": "liberty and representative government", "why": "Mill links liberty to participation and limits on power"}, {"thinker_id": "locke", "topic_hint": "natural rights", "why": "Locke grounds equal rights in nature"}],
+   "keywords": ["association of rights", "equal rights", "law as bond", "liberty", "popular sovereignty", "equality before the law"]
+  },
+  {"id": "cicero-license-tyranny", "thinker": "Marcus Tullius Cicero", "thinker_id": "cicero", "dates": "106–43 BC",
+   "module": "Exercise class 1", "notes_anchor": "cic-anacyclosis",
+   "topic": "Excessive liberty breeds tyranny — democracy's slide to the demagogue",
+   "themes": ["democracy", "liberty", "crisis"],
+   "position": "Unlimited liberty (license) destroys authority and ends in tyranny: the people raise a popular leader who becomes their master.",
+   "thought": "Quoting Plato at length, Cicero describes a democracy drunk on 'unmitigated license': authority collapses even in families and schools. Out of this extreme liberty grows tyranny. The people pick a bold leader against the nobles, give him powers and bodyguards, and he becomes their tyrant — like Pisistratus of Athens. So 'excessive liberty' leads to 'excessive servitude'. This is a strong line for essays on democratic backsliding and populist strongmen.",
+   "argument": ["The people drink not tempered liberty but unmitigated license.", "Authority is despised everywhere; laws are neglected.", "The populace elects a leader against the nobles and grants him power.", "→ He becomes a tyrant: extreme liberty brings extreme servitude."],
+   "context": "Cicero writes as Roman popular leaders (the Gracchi, later Caesar) used the people against the Senate; Caesar's dictatorship followed.",
+   "quotes": [
+     {"text": "this excessive liberty soon brings the people collectively and individually to an excessive servitude.", "source": "cicero-republica", "page": "Bk 1 §XLIV", "use": "license → servitude"},
+     {"text": "Such men, like Pisistratus of Athens, will soon find an excuse for surrounding themselves with body-guards, and they will conclude by becoming tyrants over the very persons who raised them to dignity.", "source": "cicero-republica", "page": "Bk 1 §XLIV", "use": "the popular leader turning tyrant — useful for populism essays"},
+     {"text": "With respect, however, to absolute monarchy, it presents an inherent and invincible tendency to revolution.", "source": "cicero-republica", "page": "Bk 1 §XLII", "use": "even the best simple form is unstable"}
+   ],
+   "secondary": [],
+   "contrast": [{"thinker_id": "plato", "topic_hint": "democracy to tyranny", "why": "Cicero is quoting Plato's Republic Book 8"}, {"thinker_id": "hobbes", "topic_hint": "fear of anarchy", "why": "Hobbes turns the fear of disorder into a case for absolute rule"}, {"thinker_id": "mudde-kaltwasser", "topic_hint": "populism", "why": "modern populism and the leader of 'the people'"}],
+   "keywords": ["license", "excessive liberty", "tyranny", "Pisistratus", "demagogue", "democratic decay", "populism"]
+  },
+  {"id": "cicero-natural-law-rome", "thinker": "Marcus Tullius Cicero", "thinker_id": "cicero", "dates": "106–43 BC",
+   "module": "Module 1", "notes_anchor": "week36-lecture",
+   "topic": "Natural law and the Roman rule of law — on a weak, clientelist state",
+   "themes": ["state", "international", "liberty"],
+   "position": "Cicero brought natural law to Rome — a true law of reason, universal and eternal — reflected in ius gentium and ius civile; but Roman law sat on a weak state run by patrons and armies.",
+   "thought": "The lecture credits Cicero with introducing natural law to Rome: the 'true law of reason according to Nature'. It is reflected in the law of peoples (ius gentium) and the law of citizens (ius civile). Roman law protected life and property from government abuse and introduced contracts and corporations. But the state was weak: no police, no public prosecutor, power came from the strongest army, and clientelism (personal bonds of patron and client) beat loyalty to the state. Useful for essays on rule of law and on strong vs weak states.",
+   "argument": ["Natural law = universal law of reason.", "It is reflected in ius gentium and ius civile.", "Roman law codified protection of life and property.", "→ But a weak state and clientelism meant power rested on armies and personal bonds, not rights."],
+   "context": "Late Republic: civil wars, Caesar's assassination (44 BC), then Augustus as first emperor (27 BC).",
+   "quotes": [
+     {"text": "Cicero (106-43 BC) introduced Natural Law to Rome: the ”true law of reason according to Nature”, it is all embracing and eternal.", "source": "lecture1-deck", "page": "slide 37", "use": "Cicero and natural law"},
+     {"text": "Clientelism: Patrons and clients. When personal bonds are stronger than loyalty to society/the state. Based on power, dependency and obligations, not on rights", "source": "lecture1-deck", "page": "slide 37", "use": "the weak Roman state"}
+   ],
+   "secondary": [],
+   "contrast": [{"thinker_id": "grotius", "topic_hint": "natural law and law of nations", "why": "Grotius revives Ciceronian natural law for relations between states"}, {"thinker_id": "aquinas", "topic_hint": "Christian natural law", "why": "Aquinas folds natural law into God's order"}, {"thinker_id": "hobbes", "topic_hint": "strong central state", "why": "Hobbes's answer to weak, divided authority"}],
+   "keywords": ["natural law", "ius gentium", "ius civile", "Roman law", "clientelism", "weak state", "rule of law"]
+  },
+  {"id": "polybius-mixed-constitution", "thinker": "Polybius", "thinker_id": "polybius", "dates": "c. 200–c. 118 BC",
+   "module": "Module 1 · Exercise class 1", "notes_anchor": "week36-lecture",
+   "topic": "Rome's mixed constitution and the cycle of regimes (ochlocracy)",
+   "themes": ["state", "democracy"],
+   "position": "Republican Rome had the best government because it combined monarchy (consuls), aristocracy (Senate) and democracy (assemblies); corrupt democracy is 'ochlocracy', mob rule.",
+   "thought": "Polybius, a Greek historian of Rome, explained Rome's rise by its mixed constitution. Two consuls a year were the monarchic part, the Senate the aristocratic part, and the People's Assembly (electing tribunes as a check on the Senate) the democratic part. He also coined 'ochlocracy' for the corrupt rule of the many, and his theory of the cycle of regimes is what Cicero repeats. In Cicero's dialogue, Scipio is said to have talked politics with Polybius.",
+   "argument": ["Pure regimes decay in a cycle (anacyclosis).", "Rome mixes the three good forms.", "Each part checks the others.", "→ Rome is stable and successful."],
+   "context": "Polybius lived in Rome as a hostage and friend of Scipio Aemilianus while Rome conquered the Mediterranean.",
+   "quotes": [
+     {"text": "Polybius (ca. 200 – ca. 118 BC) and Cicero (106-43 BC): Republican Rome enjoyed the best government, since it combined elements of", "source": "lecture1-deck", "page": "slide 36", "use": "the slide then lists monarchy (two consuls), aristocracy (Senate), democracy (People's Assembly)"},
+     {"text": "you, Scipio, were formerly very much in the habit of conversing with Panætius and Polybius, two Greeks, exceedingly learned in political questions", "source": "cicero-republica", "page": "Bk 1 §XXI", "use": "Cicero's link to Polybius"}
+   ],
+   "secondary": [
+     {"text": "democracy (which is really rule by the mob, what the historian Polybius was later to call ‘ochlocracy’)", "source": "mcclelland-aristotle", "page": "57", "use": "Polybius' term for mob rule"}
+   ],
+   "contrast": [{"thinker_id": "cicero", "topic_hint": "mixed constitution", "why": "Cicero takes over Polybius' model"}, {"thinker_id": "hobbes", "topic_hint": "indivisible sovereignty", "why": "Hobbes rejects mixed government"}],
+   "keywords": ["Polybius", "mixed constitution", "ochlocracy", "anacyclosis", "consuls", "Senate", "tribunes"]
+  },
+  {"id": "seneca-stoic-equality", "thinker": "The Stoics (Seneca)", "thinker_id": "seneca", "dates": "Seneca: 1st century AD",
+   "module": "Module 1", "notes_anchor": "week36-lecture",
+   "topic": "Stoic natural law — all are born with equal reason",
+   "themes": ["human-nature", "inequality", "liberty"],
+   "position": "Everyone is born with equal reason (logos), so slavery and the suppression of women are unnatural; true freedom is inner, spiritual freedom.",
+   "thought": "After the polis, Hellenistic and Roman Stoics turned natural law into a universal moral idea. Since all humans share equal reason, slavery and the subjection of women are against nature — the first moral hint that all are born equal. But Seneca moves freedom inward: a legally free citizen may be morally a slave; what matters is spiritual freedom. These ideals passed into Christianity: all are equal in God's eyes. Use as the bridge from Aristotle's natural hierarchy to universal equality.",
+   "argument": ["Natural law says all have equal logos.", "So slavery and suppression of women are unnatural.", "But freedom is moral and inner, not political.", "→ Equality in principle, passed on to Christianity (equal before God)."],
+   "context": "Democracy was long gone in the Hellenistic and Roman empires; philosophy turned from the polis to eternal values and the individual soul.",
+   "quotes": [
+     {"text": "Natural law claims everyone is born with equal logos – reason | In Stoicism, slavery and suppression of women is therefore unnatural. | = First moral hint that in principle, everybody is born equal.", "source": "lecture1-deck", "page": "slide 32", "use": "the Stoic turn to natural equality"},
+     {"text": "Seneca, famous Roman Stoic (1st century AD): A citizen may be free but is morally a slave. The question is how to obtain spiritual freedom.", "source": "lecture1-deck", "page": "slide 32", "use": "inner vs political freedom"}
+   ],
+   "secondary": [],
+   "contrast": [{"thinker_id": "aristotle", "topic_hint": "natural slavery", "why": "Aristotle's hierarchy vs Stoic equality"}, {"thinker_id": "augustine", "topic_hint": "Christian freedom", "why": "Christianity inherits the Stoic ideas"}, {"thinker_id": "grotius", "topic_hint": "natural sociability (oikeiosis)", "why": "Grotius uses the Stoic idea of oikeiosis"}],
+   "keywords": ["Stoicism", "logos", "natural equality", "Seneca", "spiritual freedom", "natural law"]
+  },
+  {"id": "augustine-two-cities", "thinker": "Augustine of Hippo", "thinker_id": "augustine", "dates": "354–430",
+   "module": "Module 1", "notes_anchor": "week36-lecture",
+   "topic": "Two states (God's and Man's) — natural law as divine law",
+   "themes": ["human-nature", "state", "liberty"],
+   "position": "There are two states, God's and Man's; natural law is divine law, true freedom exists only in Paradise, and earthly slavery is God's punishment for sin.",
+   "thought": "With Christianity as Rome's state religion (380), Augustine reframes politics. Natural law becomes divine law; ius gentium and ius civile are only earthly law. Humans live in two 'states' — God's and Man's — and will only be truly free in Paradise. Slavery on earth is a punishment for sin, not a natural condition. This shifts political thought from the polis to God, the background against which Machiavelli and Hobbes later 'secularise' politics.",
+   "argument": ["Natural law = divine law.", "Earthly law (ius gentium, ius civile) is lower.", "Freedom is only possible in Paradise.", "→ Earthly power and even slavery are part of a fallen world; obedience and faith matter most."],
+   "context": "Late antiquity: Christianity tolerated (313) then made the state religion (380); the Western Empire falls (410/476).",
+   "quotes": [
+     {"text": "Augustine (354-430): God’s State and the two swords | Natural Law = Divine Law; Ius gentium and Ius civile = Earthly Law | Two states: God’s and Man’s. | Only in Paradise Man will be free. | Slavery on earth is God’s punishment for human sins.", "source": "lecture1-deck", "page": "slide 40", "use": "the lecture's summary of Augustine"}
+   ],
+   "secondary": [],
+   "contrast": [{"thinker_id": "machiavelli", "topic_hint": "politics without religion", "why": "Machiavelli simply ignores the Christian frame"}, {"thinker_id": "grotius", "topic_hint": "impious hypothesis", "why": "Grotius makes natural law hold even if God did not exist"}, {"thinker_id": "aquinas", "topic_hint": "Cosmopolis", "why": "medieval continuation"}],
+   "keywords": ["Augustine", "two cities", "City of God", "divine law", "sin", "Christian political thought"]
+  },
+  {"id": "aquinas-cosmopolis", "thinker": "Thomas Aquinas", "thinker_id": "aquinas", "dates": "1224/5–1274",
+   "module": "Module 1 · Module 2", "notes_anchor": "module-2-pet",
+   "topic": "God's Cosmopolis, submission to divine authority, and the moral economy",
+   "themes": ["human-nature", "state", "markets"],
+   "position": "Peace lies in God's universal order (Cosmopolis); humans submit to divine authorities (God and the pope), and economic life is governed by morality.",
+   "thought": "Aquinas stands for the medieval world in which the Church is the authority and God the ultimate sovereign. Political order is part of one universal Christian moral-legal order (Cosmopolis). Economic life is a 'moral economy' — just prices, no usury. Burns notes Aristotle's ideas dominated late-medieval thought through Aquinas. Module 2's story is the move away from this Cosmopolis to the sovereign state (Machiavelli, Hobbes) and an international law of states (Grotius).",
+   "argument": ["God is the ultimate sovereign; the Church supplies the rules.", "Peace = God's Cosmopolis.", "Humans submit to God and the pope.", "→ Economy and politics are moral and religious matters (moral economy)."],
+   "context": "High Middle Ages; Aristotle's works were recovered and Christianised by Aquinas (Summa theologiae).",
+   "quotes": [
+     {"text": "Thomas Aquinas (1224-74): Peace and God’s Cosmopolis; Man’s submission to divine authorities (God and the pope). | Moral economy.", "source": "lecture1-deck", "page": "slide 40", "use": "the lecture's summary of Aquinas"},
+     {"text": "Middle Ages: The Church as an authority, religion providing rules of conduct, God as the ultimate sovereign", "source": "lecture2-deck", "page": "slide 3", "use": "the medieval stage in the transformation of political power"}
+   ],
+   "secondary": [
+     {"text": "His ideas dominated European political thought in the later Middle Ages, largely because of his influence on St Thomas Aquinas’ Summa theologiae in the thirteenth century.", "source": "burns-aristotle", "page": "75", "use": "Aristotle's influence via Aquinas"}
+   ],
+   "contrast": [{"thinker_id": "machiavelli", "topic_hint": "the autonomous stato", "why": "Machiavelli breaks with the Christian Cosmopolis"}, {"thinker_id": "grotius", "topic_hint": "secularising natural law", "why": "Grotius loosens natural law from God"}, {"thinker_id": "smith", "topic_hint": "market vs moral economy", "why": "the market replaces the moral economy"}],
+   "keywords": ["Aquinas", "Cosmopolis", "moral economy", "pope", "divine authority", "medieval"]
+  },
+  {"id": "xenophon-ancient-economy", "thinker": "Xenophon (ancient economic thinking)", "thinker_id": "xenophon", "dates": "c. 430–354 BC",
+   "module": "Module 1", "notes_anchor": "week36-lecture",
+   "topic": "Ancient economics: estate management, slaves, and suspicion of trade",
+   "themes": ["markets", "inequality"],
+   "position": "Prosperity comes from good management of the household estate (oikos); trade is inferior, money-lending immoral, and one should be rich enough to pursue virtue.",
+   "thought": "Xenophon's Oikonomikos is the first 'economics': how to manage a landed household well. Ancient economies were agricultural, built on private property and slavery; exchange was hierarchical and only partly through markets (gifts, plunder, tribute, prizes, local markets). Trade was 'unnatural' and usury immoral; just prices were set against artificial ones. Galbraith adds that with production in the household and labour done by slaves, there was no need for a theory of prices or wages.",
+   "argument": ["The household (oikos) is the unit of production.", "Wealth comes from good estate management, not trade.", "Trade and money-lending are suspect; just prices matter.", "→ Ideal: be rich enough to pursue virtue (Greeks: no excess; Romans: wealth brings responsibility)."],
+   "context": "Greek and Roman city economies based on land and slaves, before markets organised most of economic life.",
+   "quotes": [
+     {"text": "The household (oikos), landed property, good estate management provides prosperity | Xenophon (ca 430-354 BC): Oikonomikos", "source": "lecture1-deck", "page": "slide 39", "use": "Xenophon and the oikos"},
+     {"text": "Predominant economic ideology: One should be rich enough to pursue virtue.", "source": "lecture1-deck", "page": "slide 39", "use": "ancient view of wealth"}
+   ],
+   "secondary": [
+     {"text": "The basic industry of both Greece and Rome was agriculture; the producing unit was the household; the labor force was the slaves.", "source": "galbraith-landscape", "page": "9", "use": "Galbraith on the ancient economy (p. 9 is the first page of ch. 2, just beyond the assigned pp. 1–8)"}
+   ],
+   "contrast": [{"thinker_id": "aristotle", "topic_hint": "money-making unnatural", "why": "same suspicion of unlimited acquisition"}, {"thinker_id": "smith", "topic_hint": "market society", "why": "Smith praises trade and the division of labour"}, {"thinker_id": "galbraith", "topic_hint": "ideas follow circumstances", "why": "no economy, few economic ideas"}],
+   "keywords": ["Oikonomikos", "oikos", "estate management", "slavery", "usury", "just price"]
+  },
+  {"id": "galbraith-ideas-time-place", "thinker": "John Kenneth Galbraith", "thinker_id": "galbraith", "dates": "1908–2006",
+   "module": "Module 1", "notes_anchor": "module-1-pet",
+   "topic": "Economic ideas are products of their own time and place (how to read the history of economics)",
+   "themes": ["method"],
+   "position": "Economic ideas are always a product of their time and place; they cannot be understood apart from the world they interpret, and they must change as that world changes.",
+   "thought": "Galbraith's opening chapter is a method statement for the whole course. Much history of economics treats ideas as if they developed on their own. Galbraith instead reads Smith against the early Industrial Revolution, Ricardo against its later stage, Marx against unbridled capitalism and Keynes against the Great Depression. Where there is little economy, economic ideas matter little. Use it in any introduction to justify putting a thinker in context.",
+   "argument": ["Much writing assumes economic ideas have a life of their own.", "In fact ideas are shaped by the world they interpret.", "That world is constantly changing.", "→ Economic ideas must change too, or lose relevance — so read each idea against its context."],
+   "context": "Written in 1987 by a leading Keynesian, critical of 'mainstream' economics; he subtitled the book 'A Critical History'.",
+   "quotes": [],
+   "secondary": [
+     {"text": "In fact, economic ideas are always and intimately a product of their own time and place; they cannot be seen apart from the world they interpret.", "source": "galbraith-landscape", "page": "1", "use": "Galbraith's core thesis"},
+     {"text": "I seek to see economics as a reflection of the world in which specific economic ideas have developed", "source": "galbraith-landscape", "page": "2", "use": "his method (followed by Smith/Ricardo/Marx/Keynes examples)"},
+     {"text": "Economic ideas are not very important when and where there is no economy.", "source": "galbraith-landscape", "page": "2", "use": "why antiquity had little economic theory"}
+   ],
+   "contrast": [{"thinker_id": "weber", "topic_hint": "ideas as switchmen", "why": "Weber gives ideas more independent force"}, {"thinker_id": "marx", "topic_hint": "base and superstructure", "why": "a stronger materialist version of the same idea"}, {"thinker_id": "plato", "topic_hint": "eternal Forms", "why": "Plato's ideas claim to be timeless"}],
+   "keywords": ["history of economic ideas", "context", "time and place", "critical history", "Galbraith"]
+  },
+  {"id": "galbraith-value-distribution", "thinker": "John Kenneth Galbraith", "thinker_id": "galbraith", "dates": "1908–2006",
+   "module": "Module 1", "notes_anchor": "module-1-pet",
+   "topic": "The central questions of economics: value, distribution, aggregate performance, and the system",
+   "themes": ["markets", "inequality", "crisis"],
+   "position": "Economics centres on the theory of value (prices) and of distribution (wages, interest, profits, rent), plus aggregate performance and the political-economic system — and their urgency changes with context.",
+   "thought": "Galbraith names the subject's core questions. First, what determines prices (value) and how income is shared (distribution). In affluent times prices matter less, while distribution stays 'the most sensitive business' — economists have long had to explain, or excuse, why most are poor and a few rich. Next comes aggregate performance: growth, fluctuations and, newer, unemployment. Finally the larger framework — capitalism, welfare state, socialism — where economics stops being dispassionate and becomes argument.",
+   "argument": ["Value and distribution have been the core since Adam Smith.", "Their importance shifts with context (no price theory in slave households; less in affluence).", "Aggregate performance — growth, cycles, unemployment — became urgent in the 20th century.", "→ At the level of the system (capitalism vs socialism) economics becomes a 'theater' of argument."],
+   "context": "Galbraith writes after the Great Depression, the Keynesian era and the 1970s–80s monetarist turn, when unemployment and distribution were politically hot.",
+   "quotes": [],
+   "secondary": [
+     {"text": "Over most of the modern life of economics these two subjects, the theory of value and the theory of distribution, have been the ultimate concern.", "source": "galbraith-landscape", "page": "6", "use": "the two central subjects (scan reads 'modem'/'concer')"},
+     {"text": "The distribution of income remains, however, the most sensitive business with which economists deal.", "source": "galbraith-landscape", "page": "7", "use": "for inequality essays"},
+     {"text": "In nearly all of economic history most people have been poor and a comparative few have been very rich. Accordingly, there has been a compelling need to explain why this is so — and, alas, on frequent occasion, to tell why it should be so.", "source": "galbraith-landscape", "page": "7", "use": "economics as justification of inequality"},
+     {"text": "It ceases to be a dispassionate, putatively scientific subject and becomes a theater for strongly expressed argument.", "source": "galbraith-landscape", "page": "7–8", "use": "when economics turns to capitalism vs socialism it becomes ideological"}
+   ],
+   "contrast": [{"thinker_id": "smith", "topic_hint": "value and distribution", "why": "Smith tackled them systematically first"}, {"thinker_id": "keynes", "topic_hint": "aggregate demand and unemployment", "why": "the shift to aggregate performance"}, {"thinker_id": "marx", "topic_hint": "distribution and class", "why": "distribution as class conflict"}],
+   "keywords": ["theory of value", "theory of distribution", "wages interest profit rent", "aggregate performance", "unemployment", "inequality"]
+  },
+  {"id": "galbraith-vested-interest-forecasting", "thinker": "John Kenneth Galbraith", "thinker_id": "galbraith", "dates": "1908–2006",
+   "module": "Module 1", "notes_anchor": "module-1-pet",
+   "topic": "Why economics resists change (vested interest) and why forecasting fails",
+   "themes": ["method", "crisis"],
+   "position": "Economists with a vested interest in what has always been taught resist change; and forecasters' main qualification is not knowing that they do not know.",
+   "thought": "Galbraith says change in economics is reluctant: those who benefit from the status quo resist it, and so do economists invested in old teaching. He mocks forecasting: if anyone truly knew the future of prices and markets, they would use it to get rich, not sell it. So history is more useful than prophecy: the present is a product of the past. Good critical lines for essays on paradigms, crises and the limits of economic science.",
+   "argument": ["Established ideas serve vested interests.", "So economics changes only reluctantly.", "Forecasts are unreliable and soon forgotten.", "→ Understand the present through history, not prediction."],
+   "context": "Written in the 1980s, after the failure of forecasts in the 1970s stagflation; Galbraith quotes Keynes: 'In the long run we are all dead.'",
+   "quotes": [],
+   "secondary": [
+     {"text": "Those who benefit from the status quo resist change, as do economists who have a vested interest in what has always been taught and believed.", "source": "galbraith-landscape", "page": "2", "use": "why old economic ideas persist"},
+     {"text": "The most common qualification of the economic forecaster is not in knowing but in not knowing that he does not know.", "source": "galbraith-landscape", "page": "4", "use": "critique of economic forecasting"},
+     {"text": "As Keynes observed, “In the long run we are all dead.”", "source": "galbraith-landscape", "page": "4", "use": "Keynes quoted by Galbraith"}
+   ],
+   "contrast": [{"thinker_id": "friedman", "topic_hint": "positive economics", "why": "Friedman judges theories by their predictions"}, {"thinker_id": "keynes", "topic_hint": "uncertainty", "why": "Keynes also stresses an unknowable future"}],
+   "keywords": ["vested interest", "status quo", "forecasting", "uncertainty", "Keynes", "long run"]
+  },
+  {"id": "machiavelli-autonomous-politics", "thinker": "Niccolò Machiavelli", "thinker_id": "machiavelli", "dates": "1469–1527",
+   "module": "Module 2 · Exercise class 1", "notes_anchor": "ex1-machiavelli",
+   "topic": "Politics freed from morality — the stato and a pessimistic view of human nature",
+   "themes": ["human-nature", "state", "method"],
+   "position": "Politics is its own domain with its own rules: a prince should assume men are always bad and act on that assumption, ignoring Christian 'mirror for princes' morality.",
+   "thought": "Machiavelli does not argue against medieval natural law and Christian virtue — he simply acts as if they were not there. He looks for political axioms that always work, so he assumes the worst about people: 'treat everybody as a potential assassin'. If the prince is wrong, he loses nothing. McClelland stresses this applies to politics only, not to family life. This is the move from Cosmopolis to the autonomous state (stato) that Hobbes builds on.",
+   "argument": ["Medieval advice books told princes to practise Christian virtues.", "Machiavelli ignores these assumptions and asks what actually keeps power.", "Safe political axioms assume men are always bad ('heads he wins, tails he doesn't lose').", "→ Politics becomes a separate sphere of power and technique, not ethics."],
+   "context": "Florence around 1500: city-states at war, foreign invasions of Italy, the Medici's return; Machiavelli, a dismissed civil servant, wrote The Prince in 1513.",
+   "quotes": [
+     {"text": "”Treat everybody as a potential assassin”", "source": "lecture1-deck", "page": "slide 5", "use": "quiz slide attributing the line to Machiavelli (McClelland's phrasing, p. 156)"}
+   ],
+   "secondary": [
+     {"text": "simply treated those assumptions as if they were not there. So in Machiavelli we find no natural law and very little original sin", "source": "mcclelland-machiavelli", "page": "152", "use": "Machiavelli's break with medieval thought"},
+     {"text": "Machiavelli seems to be saying that useful thinking about politics can only proceed on the basis of the assumption that men are always very bad.", "source": "mcclelland-machiavelli", "page": "156", "use": "his view of human nature as a political axiom"},
+     {"text": "It must be stressed that this is a special kind of thinking which applies to politics only.", "source": "mcclelland-machiavelli", "page": "156", "use": "politics as a separate sphere"}
+   ],
+   "contrast": [{"thinker_id": "hobbes", "topic_hint": "state of nature", "why": "Hobbes turns the pessimism into a theory of the state"}, {"thinker_id": "aquinas", "topic_hint": "Christian Cosmopolis", "why": "the medieval frame Machiavelli ignores"}, {"thinker_id": "morgenthau", "topic_hint": "political realism", "why": "classical realism's autonomy of politics"}],
+   "keywords": ["stato", "autonomy of politics", "realism", "human nature bad", "potential assassin", "mirror for princes"]
+  },
+  {"id": "machiavelli-people-vs-nobles", "thinker": "Niccolò Machiavelli", "thinker_id": "machiavelli", "dates": "1469–1527",
+   "module": "Exercise class 1", "notes_anchor": "ex1-machiavelli",
+   "topic": "The civic principality — build on the people, not the nobles",
+   "themes": ["democracy", "state", "inequality"],
+   "position": "Every city has two humours: the people want not to be oppressed, the nobles want to oppress; a wise prince keeps the people on his side, because their aim is more honest and they are his real foundation.",
+   "thought": "In chapter IX Machiavelli analyses a citizen who becomes prince by popular or noble favour. A prince made by nobles is surrounded by 'equals' he cannot command; one made by the people stands alone and is obeyed. The people only ask not to be oppressed, which is easy to give; the nobles want to oppress. A hostile people is too numerous to fight. So a prince must have the people's friendship or he has nothing in adversity. Useful for essays on legitimacy, popular support and class conflict.",
+   "argument": ["Cities split into the people (avoid oppression) and the great (want to oppress).", "A prince raised by nobles faces rivals; one raised by the people is obeyed.", "The people's aim is more honest and easier to satisfy; they are too many to fight.", "→ A prince must keep the people's friendship — 'otherwise he has no resource in times of adversity'."],
+   "context": "Italian city-states were torn by struggles between popular and aristocratic factions (e.g. Florence, Rome's Gracchi as negative example).",
+   "quotes": [
+     {"text": "For in every city these two opposite parties are to be found, arising from the desire of the populace to avoid the oppression of the great, and the desire of the great to command and oppress the people.", "source": "machiavelli-prince", "page": "ch. IX", "use": "the two humours of every city (docx: cite chapter)"},
+     {"text": "For the aim of the people is more honest than that of the nobility, the latter desiring to oppress, and the former merely to avoid oppression.", "source": "machiavelli-prince", "page": "ch. IX", "use": "why the people are the better foundation"},
+     {"text": "it is necessary for a prince to possess the friendship of the people; otherwise he has no resource in times of adversity.", "source": "machiavelli-prince", "page": "ch. IX", "use": "popular support as the basis of power"}
+   ],
+   "secondary": [
+     {"text": "Machiavelli anticipates Hobbes in belicving that the glory of a prince can consist of nothing but the prosperity and contentment of his people.", "source": "mcclelland-machiavelli", "page": "166", "use": "McClelland's link to Hobbes (scan reads 'belicving' for 'believing')"}
+   ],
+   "contrast": [{"thinker_id": "cicero", "topic_hint": "balance of the orders", "why": "Cicero balances people and nobles in a mixed constitution"}, {"thinker_id": "hobbes", "topic_hint": "monarch's interest = public interest", "why": "Hobbes also ties the ruler's good to the subjects' prosperity"}, {"thinker_id": "marx", "topic_hint": "class conflict", "why": "an early two-class view of politics"}],
+   "keywords": ["civic principality", "two humours", "people vs nobles", "popular support", "oppression", "The Prince ch. IX"]
+  },
+  {"id": "machiavelli-hatred-fear", "thinker": "Niccolò Machiavelli", "thinker_id": "machiavelli", "dates": "1469–1527",
+   "module": "Exercise class 1 · Module 2", "notes_anchor": "ex1-machiavelli",
+   "topic": "Avoid being hated or despised; fear over love; let others do the dirty work",
+   "themes": ["state", "human-nature"],
+   "position": "A prince must above all avoid being hated (by taking property and women) or despised (by seeming weak); being feared is fine, and unpopular tasks should be given to others.",
+   "thought": "Chapter XIX gives practical rules. Hatred comes from seizing subjects' property and women; contempt from seeming changeable, timid or irresolute. A prince with a strong reputation is hard to conspire against. He faces two fears: internal (subjects) and external (foreign powers). France's parlement is his model: a 'third judge' that checks the nobles and protects the people without the king taking the blame. McClelland adds the Caligula motto: let them hate, provided they fear.",
+   "argument": ["Hatred and contempt are what bring princes down.", "So never touch subjects' property or honour; show strength and consistency.", "Keep the people content and the nobles from despair.", "→ Delegate unpopular duties, keep favours for yourself."],
+   "context": "Written for a new prince in unstable Italian politics, where conspiracy and foreign invasion were constant threats.",
+   "quotes": [
+     {"text": "He will chiefly become hated, as I said, by being rapacious, and usurping the property and women of his subjects", "source": "machiavelli-prince", "page": "ch. XIX", "use": "what makes a ruler hated — respect property"},
+     {"text": "For a prince must have two kinds of fear: one internal as regards his subjects, one external as regards foreign powers.", "source": "machiavelli-prince", "page": "ch. XIX", "use": "internal vs external security"},
+     {"text": "princes should let the carrying out of unpopular duties devolve on others, and bestow favours themselves.", "source": "machiavelli-prince", "page": "ch. XIX", "use": "the French parlement lesson"}
+   ],
+   "secondary": [
+     {"text": "Hence the motto of that monster of an emperor, Caligula: Oderint dum metuant (let them hate me provided they fear me). This is very far from saying that his people's love is of no use to a prince.", "source": "mcclelland-machiavelli", "page": "155", "use": "fear vs love, with McClelland's qualification"}
+   ],
+   "contrast": [{"thinker_id": "hobbes", "topic_hint": "fear and sovereignty", "why": "Hobbes makes fear the basis of all political obligation"}, {"thinker_id": "locke", "topic_hint": "property and tyranny", "why": "Locke also sees seizing property as the mark of a tyrant"}],
+   "keywords": ["hated or despised", "fear vs love", "reputation", "conspiracy", "French parlement", "Oderint dum metuant"]
+  },
+  {"id": "machiavelli-fortuna-virtu", "thinker": "Niccolò Machiavelli", "thinker_id": "machiavelli", "dates": "1469–1527",
+   "module": "Module 2", "notes_anchor": "m2-hobbes",
+   "topic": "Virtù and Fortuna — skill, luck and legitimacy through success",
+   "themes": ["state", "human-nature"],
+   "position": "A successful new prince combines virtù (skill, boldness) with Fortuna (luck); success in war builds prestige and turns subjects into citizens who feel the state is theirs.",
+   "thought": "McClelland shows that for Machiavelli the new prince is 'consistently lucky': Fortuna is his guiding spirit, and she favours the bold. War is where virtù is tested; each success adds prestige. If he fights with a citizen militia, subjects feel part of a winning team and begin to feel the state is truly theirs. Princely government at its best unites the interests of prince and people. Legitimacy is made through success, not inherited from God.",
+   "argument": ["New princes lack traditional legitimacy.", "They need virtù to master Fortuna.", "Success, especially in war with a citizen army, creates prestige.", "→ Prestige turns into legitimacy and identification with the state."],
+   "context": "Renaissance revival of Roman ideas (the goddess Fortuna); Italy's mercenary armies had failed against French and Spanish invaders.",
+   "quotes": [],
+   "secondary": [
+     {"text": "Machiavelli invokes the ancient Roman goddess of luck, Fortuna, as the successful prince's guiding spirit.", "source": "mcclelland-machiavelli", "page": "164", "use": "Fortuna"},
+     {"text": "The prince's virtu is put to the test, and each time he is not found wanting he adds to his prestige.", "source": "mcclelland-machiavelli", "page": "165", "use": "virtù tested in war"},
+     {"text": "Properly considered, princely government consists of the union of the interests of prince and people.", "source": "mcclelland-machiavelli", "page": "166", "use": "the goal of princely rule"}
+   ],
+   "contrast": [{"thinker_id": "hobbes", "topic_hint": "sovereignty by acquisition", "why": "Hobbes also accepts power won by force as legitimate"}, {"thinker_id": "augustine", "topic_hint": "providence", "why": "Fortuna replaces divine providence"}],
+   "keywords": ["virtù", "Fortuna", "luck", "prestige", "citizen militia", "legitimacy"]
+  },
+  {"id": "hobbes-state-of-nature", "thinker": "Thomas Hobbes", "thinker_id": "hobbes", "dates": "1588–1679",
+   "module": "Module 2", "notes_anchor": "m2-hobbes",
+   "topic": "Human nature and the state of nature — the war of all against all",
+   "themes": ["human-nature", "state"],
+   "position": "Without government, roughly equal and fearful people live in a permanent state of war, and life is 'solitary, poore, nasty, brutish and short'.",
+   "thought": "Hobbes starts from rough natural equality: anyone can kill anyone by stealth, so no one is safe. Each man has an unlimited Right of Nature to do anything to preserve himself — which makes everyone a threat. War is not constant fighting but a known disposition to fight, like a spell of bad weather. With no security there is no industry, trade, arts or society. This bleak picture is the premise that makes an absolute sovereign rational.",
+   "argument": ["All are roughly equal — even the weakest can kill the strongest.", "Competition, diffidence (fear) and glory lead to mistrust.", "Everyone has an unlimited Right of Nature, so no one is safe.", "→ The natural condition is war of every man against every man; life is miserable."],
+   "context": "Hobbes lived through the English Civil War (1642–51) and saw the Thirty Years War in Germany; 'Hobbes and Fear were born twins' (born 1588 as the Armada approached).",
+   "quotes": [
+     {"text": "So the nature of War, consisteth not in actual fighting; but in the known disposition thereto, during all the time there is no assurance to the contrary.", "source": "mcclelland-hobbes", "page": "194", "use": "Hobbes (Leviathan ch. 13) as quoted by McClelland — war as a condition"},
+     {"text": "And the life of man, solitary, poore, nasty, brutish and short.", "source": "mcclelland-hobbes", "page": "194", "use": "Leviathan ch. 13 as quoted by McClelland (ch. 13 is not in the Exercise class extract)"},
+     {"text": "To this war of every man against every man, this also in consequent; that nothing can be unjust. The notions of right and wrong, justice and injustice have there no place. Where there is no common power, there is no law, where no law, no injustice", "source": "lecture2-deck", "page": "slide 12", "use": "no justice in the state of nature (quoted on the slide)"}
+   ],
+   "secondary": [
+     {"text": "No man is so much stronger than another by nature that he could not be killed by him by stealth.", "source": "mcclelland-hobbes", "page": "193", "use": "natural equality as the root of fear"},
+     {"text": "Part of man’s nature is therefore anti-social, while the other part can only be satisfied through social living.", "source": "mcclelland-hobbes", "page": "195", "use": "Hobbes's two-sided human nature"},
+     {"text": "At times Leviathan reads like a philosophical commentary on Grimmelshausen’s Simplicissimus, the standard account of Germany's descent into so chaotic a state, with so many sovercigns competing for mastery, that it begins to look very like the Hobbesian State of Nature.", "source": "mcclelland-hobbes", "page": "209", "use": "historical context: the Thirty Years War"}
+   ],
+   "contrast": [{"thinker_id": "aristotle", "topic_hint": "political animal", "why": "Aristotle: humans are naturally political"}, {"thinker_id": "grotius", "topic_hint": "natural sociability", "why": "Grotius: humans naturally desire peaceful society"}, {"thinker_id": "locke", "topic_hint": "state of nature under natural law", "why": "Locke's state of nature is governed by reason"}, {"thinker_id": "rousseau", "topic_hint": "noble savage", "why": "Rousseau blames society, not nature, for conflict"}],
+   "keywords": ["state of nature", "war of all against all", "solitary poor nasty brutish short", "natural equality", "fear", "Right of Nature"]
+  },
+  {"id": "hobbes-why-state", "thinker": "Thomas Hobbes", "thinker_id": "hobbes", "dates": "1588–1679",
+   "module": "Exercise class 1 · Module 2", "notes_anchor": "hob2-end",
+   "topic": "Why we need a state — covenants without the sword are but words",
+   "themes": ["state", "human-nature"],
+   "position": "The purpose of the state is self-preservation and a more contented life; since agreements are worthless without enforcement, only a common power that keeps all in awe can secure peace.",
+   "thought": "The laws of nature (justice, equity, mercy) go against our natural passions, so they do not bind in practice without a power to enforce them. Covenants without the sword are just words. A small group, a leaderless multitude, or a union for one war all fail to give lasting security. If people could keep justice without a common power, there would be no need for government at all. So the end of the commonwealth is escaping the miserable condition of war.",
+   "argument": ["People want preservation and a contented life.", "Laws of nature run against passions like pride and revenge.", "Covenants without enforcement give no security.", "→ Only a standing common power, keeping all in awe, gives peace."],
+   "context": "Leviathan (1651) was written in exile during and after the English Civil War, when there was 'no clarity on who has ultimate political power' (lecture 2).",
+   "quotes": [
+     {"text": "is the foresight of their own preservation, and of a more contented life thereby; that is to say, of getting themselves out from that miserable condition of war", "source": "hobbes-leviathan", "page": "111", "use": "the end (final cause) of the commonwealth, ch. 17 §1"},
+     {"text": "And covenants, without the sword, are but words, and of no strength to secure a man at all.", "source": "hobbes-leviathan", "page": "111", "use": "the most quotable line on why enforcement is needed"},
+     {"text": "For if we could suppose a great multitude of men to consent in the observation of justice, and other laws of nature, without a common power to keep them all in awe; we might as well suppose all mankind to do the same; and then there neither would be, nor need to be any civil government, or commonwealth at all; because there would be peace without subjection.", "source": "hobbes-leviathan", "page": "112", "use": "why voluntary cooperation is not enough"}
+   ],
+   "secondary": [],
+   "contrast": [{"thinker_id": "cicero", "topic_hint": "spirit of congregation", "why": "Cicero says we form states from sociability, not fear"}, {"thinker_id": "locke", "topic_hint": "limited government", "why": "Locke's state protects pre-existing rights and can be resisted"}, {"thinker_id": "smith", "topic_hint": "invisible hand", "why": "Smith trusts self-interest to cooperate through markets"}],
+   "keywords": ["purpose of the state", "covenants without the sword", "common power", "keep them in awe", "self-preservation", "Leviathan ch. 17"]
+  },
+  {"id": "hobbes-bees-and-ants", "thinker": "Thomas Hobbes", "thinker_id": "hobbes", "dates": "1588–1679",
+   "module": "Exercise class 1", "notes_anchor": "hob2-bees",
+   "topic": "Why men are not like bees and ants — human agreement is artificial",
+   "themes": ["human-nature", "state"],
+   "position": "Unlike Aristotle's 'political creatures', humans compete for honour, prize eminence, think themselves wiser, twist words and resent authority; so their agreement is artificial and needs a common power.",
+   "thought": "Aristotle counted bees and ants as political creatures that cooperate naturally. Hobbes gives six reasons humans cannot: they compete for honour; their private good differs from the common good; many think themselves wiser and innovate, causing civil war; they have the 'art of words' to call good evil; they are most troublesome when at ease; and their agreement is by covenant only, which is artificial. A direct attack on Aristotle's naturally political human.",
+   "argument": ["Bees and ants cooperate by nature, without speech or reason.", "Humans compete, compare themselves, and seek eminence.", "Reason and speech let them criticise rulers and stir faction.", "→ Human agreement is artificial and must be made lasting by a common power."],
+   "context": "Hobbes saw preachers, pamphleteers and parliamentarians use 'the art of words' to stir rebellion in the 1640s.",
+   "quotes": [
+     {"text": "But man, whose joy consisteth in comparing himself with other men, can relish nothing but what is eminent.", "source": "hobbes-leviathan", "page": "113", "use": "human competitiveness"},
+     {"text": "whereas man is then most troublesome, when he is most at ease", "source": "hobbes-leviathan", "page": "113", "use": "humans resent authority when comfortable"},
+     {"text": "the agreement of these creatures is natural; that of men, is by covenant only, which is artificial", "source": "hobbes-leviathan", "page": "113", "use": "the state as an artificial creation"}
+   ],
+   "secondary": [],
+   "contrast": [{"thinker_id": "aristotle", "topic_hint": "political animal", "why": "Hobbes's direct target"}, {"thinker_id": "grotius", "topic_hint": "appetitus societatis", "why": "Grotius insists humans are naturally sociable"}],
+   "keywords": ["bees and ants", "political creatures", "artificial covenant", "honour", "art of words", "Aristotle"]
+  },
+  {"id": "hobbes-covenant", "thinker": "Thomas Hobbes", "thinker_id": "hobbes", "dates": "1588–1679",
+   "module": "Exercise class 1 · Module 2", "notes_anchor": "hob2-generation",
+   "topic": "The social covenant — authorisation, the 'Mortal God', and the sovereign outside the contract",
+   "themes": ["state", "liberty"],
+   "position": "Everyone covenants with everyone else to authorise one man or assembly to bear their person; the sovereign is not a party to the contract, so he can never breach it.",
+   "thought": "The only way to build a common power is for each to give up the right of governing himself to one person, on condition that all others do the same. This makes a 'real unity' — the commonwealth, Leviathan, the 'Mortal God'. Each subject becomes the author of everything the sovereign does. The covenant is horizontal, between individuals; the sovereign is the beneficiary, not a party. Popp-Madsen stresses that Hobbes turns contract theory on its head: once used to limit rulers, it now justifies their unlimited power.",
+   "argument": ["Each says to every other: I authorise and give up my right of governing myself to this man, if you do the same.", "Many wills become one will — the sovereign's.", "Subjects are authors of all his acts.", "→ The sovereign stands outside the contract, so he cannot break it and subjects cannot rightly depose him."],
+   "context": "Earlier contract theories (e.g. Huguenot and parliamentary writers) used contract to justify resistance; Hobbes uses it for absolutism during the Civil War.",
+   "quotes": [
+     {"text": "I authorize and give up my right of governing myself, to this man, or to this assembly of men, on this condition, that thou give up thy right to him, and authorize all his actions in like manner.", "source": "hobbes-leviathan", "page": "114", "use": "the covenant formula — learn it"},
+     {"text": "This is the generation of that great LEVIATHAN, or rather (to speak more reverently) of that Mortal God, to which we owe under the Immortal God, our peace and defence.", "source": "hobbes-leviathan", "page": "114", "use": "the state as Mortal God"},
+     {"text": "one person, of whose acts a great multitude, by mutual covenants one with another, have made themselves every one the author, to the end he may use the strength and means of them all, as he shall think expedient, for their peace and common defence.", "source": "hobbes-leviathan", "page": "114", "use": "Hobbes's definition of the commonwealth"}
+   ],
+   "secondary": [
+     {"text": "By choosing one man (or a body of men) to be Sovereign, men make the Sovereign a beneficiary of the contract, not a contracting party.", "source": "mcclelland-hobbes", "page": "197", "use": "why the sovereign cannot breach the contract"},
+     {"text": "He uses social contract's own language to drive a coach and four through all the libertarian conclusions which previous social contract thinkers had come to.", "source": "mcclelland-hobbes", "page": "193", "use": "Hobbes reversing contract theory"},
+     {"text": "Hobbes takes this tradition and puts it on its head: Argument for the ultimate power of the sovereign, and the lack of political activity of the subjects.", "source": "lecture2-deck", "page": "slide 9", "use": "Popp-Madsen's framing"}
+   ],
+   "contrast": [{"thinker_id": "locke", "topic_hint": "contract and right of revolution", "why": "Locke keeps a right to resist a ruler who breaks trust"}, {"thinker_id": "rousseau", "topic_hint": "general will", "why": "Rousseau's contract keeps sovereignty with the people"}, {"thinker_id": "grotius", "topic_hint": "sovereign can be party to contract", "why": "Grotius allows a narrow right of resistance if the sovereign breaks the contract"}],
+   "keywords": ["social contract", "covenant", "authorisation", "Leviathan", "Mortal God", "sovereign not party", "commonwealth"]
+  },
+  {"id": "hobbes-sovereign-rights", "thinker": "Thomas Hobbes", "thinker_id": "hobbes", "dates": "1588–1679",
+   "module": "Exercise class 1 · Module 2", "notes_anchor": "hob2-rights",
+   "topic": "The rights of the sovereign — absolute, indivisible; iniquity vs injury; censorship",
+   "themes": ["state", "liberty"],
+   "position": "The sovereign holds all key powers — legislation, judging, war and peace, censorship, honours — and they cannot be divided; he may act wickedly but can never legally injure a subject.",
+   "thought": "From the covenant Hobbes deduces about a dozen rights: subjects cannot change the government, the sovereign cannot forfeit power or be justly punished, and he judges doctrines, makes property rules, judges disputes, makes war and peace and grants honours. These powers are inseparable: 'a kingdom divided in itself cannot stand' — the Civil War came from dividing power between King, Lords and Commons. Because subjects authorised everything, the sovereign may commit iniquity but not injury. The powers belong to the office (the state), not the person.",
+   "argument": ["Subjects are authors of all the sovereign's acts.", "So no act of his can injure them, and he cannot be punished.", "Peace requires control of opinions, property, courts, war and honours.", "→ These rights are indivisible; dividing them causes civil war."],
+   "context": "Each right maps onto a live dispute of the 1640s: control of the militia, religion, the courts and the sale of honours.",
+   "quotes": [
+     {"text": "It is true that they that have sovereign power, may commit iniquity; but not injustice, or injury in the proper signification.", "source": "hobbes-leviathan", "page": "118", "use": "iniquity vs injury"},
+     {"text": "For the actions of men proceed from their opinions; and in the well-governing of opinions, consisteth the well-governing of men’s actions, in order to their peace, and concord.", "source": "hobbes-leviathan", "page": "118", "use": "why the sovereign censors doctrines"},
+     {"text": "If there had not first been an opinion received of the greatest part of England, that these powers were divided between the King, and the Lords, and the House of Commons, the people had never been divided and fallen into this civil war", "source": "hobbes-leviathan", "page": "121", "use": "indivisibility and the English Civil War"}
+   ],
+   "secondary": [
+     {"text": "The Sovereign may have acted wickedly towards me, but it is logical nonsense to say that he has done me an injury.", "source": "mcclelland-hobbes", "page": "207", "use": "iniquity vs injury in plain words"},
+     {"text": "Attributes of a political office, not advices of individual action", "source": "lecture2-deck", "page": "slide 16", "use": "sovereignty belongs to the office (state), not the person"}
+   ],
+   "contrast": [{"thinker_id": "cicero", "topic_hint": "mixed constitution", "why": "Cicero divides power to prevent tyranny; Hobbes unites it to prevent war"}, {"thinker_id": "montesquieu", "topic_hint": "separation of powers", "why": "Montesquieu divides powers to protect liberty"}, {"thinker_id": "js-mill", "topic_hint": "freedom of opinion", "why": "Mill rejects state control of opinion"}],
+   "keywords": ["rights of sovereignty", "absolute", "indivisible", "iniquity vs injury", "censorship", "kingdom divided", "English Civil War"]
+  },
+  {"id": "hobbes-misery-vs-civil-war", "thinker": "Thomas Hobbes", "thinker_id": "hobbes", "dates": "1588–1679",
+   "module": "Exercise class 1", "notes_anchor": "hob2-rights",
+   "topic": "Is absolute power dangerous? — 'sovereign power not so hurtful as the want of it'",
+   "themes": ["state", "liberty", "crisis"],
+   "position": "Any inconvenience of unlimited government is tiny compared with the miseries of civil war; the alternative to Leviathan is not freedom but anarchy.",
+   "thought": "Hobbes faces the obvious objection: aren't subjects miserable under such power? His reply is that every government has some cost, but the worst under any form is 'scarce sensible' next to civil war and masterless men. Rulers gain nothing from weakening subjects, whose strength is their own. People see small taxes through 'multiplying glasses' (passions) but lack 'prospective glasses' to see future dangers. Dissenters must submit or stay in the state of war. This is the core of the case for strong central authority.",
+   "argument": ["Objection: unlimited power exposes subjects to the ruler's passions.", "Reply: every state has costs, but civil war is far worse.", "The ruler's strength depends on his subjects' vigour.", "→ Sovereign power is not so hurtful as the want of it."],
+   "context": "Hobbes writes after the bloodshed of the Civil War and the execution of Charles I (1649).",
+   "quotes": [
+     {"text": "the greatest, that in any form of government can possibly happen to the people in general, is scarce sensible, in respect of the miseries, and horrible calamities, that accompany a civil war; or that dissolute condition of masterless men, without subjection to laws, and a coercive power to tie their hands from rapine and revenge", "source": "hobbes-leviathan", "page": "122", "use": "his answer to the 'misery of subjects' objection (scan reads 'thar' for 'that')"},
+     {"text": "Sovereign power not so hurtful as the want of it", "source": "hobbes-leviathan", "page": "122", "use": "marginal summary printed beside ch. 18 §20 (margin note, not main text)"},
+     {"text": "he must either submit to their decrees, or be left in the condition of war he was in before; wherein he might without injustice be destroyed by any man whatsoever.", "source": "hobbes-leviathan", "page": "117", "use": "the fate of dissenters"}
+   ],
+   "secondary": [
+     {"text": "Either you choose to live under a Sovereign or you don’t", "source": "mcclelland-hobbes", "page": "203", "use": "Hobbes's all-or-nothing choice"}
+   ],
+   "contrast": [{"thinker_id": "locke", "topic_hint": "polecats and lions", "why": "Locke: it is foolish to escape small dangers by accepting an unlimited ruler"}, {"thinker_id": "cicero", "topic_hint": "tyranny", "why": "Cicero sees concentrated power as the road to tyranny"}, {"thinker_id": "schmitt", "topic_hint": "sovereign decision", "why": "Schmitt revives the case for a strong decider in crisis"}],
+   "keywords": ["absolutism", "civil war", "masterless men", "not so hurtful as the want of it", "dissenters", "legitimising dictatorship"]
+  },
+  {"id": "hobbes-forms-monarchy", "thinker": "Thomas Hobbes", "thinker_id": "hobbes", "dates": "1588–1679",
+   "module": "Exercise class 1", "notes_anchor": "hob2-forms",
+   "topic": "Only three forms of government — and why monarchy is best (against mixed government)",
+   "themes": ["state", "democracy"],
+   "position": "There are only monarchy, aristocracy and democracy; 'tyranny' and 'oligarchy' are the same forms disliked; limited or mixed sovereignty is impossible; and monarchy is best.",
+   "thought": "The representative is one, some or all, so there are just three forms. 'Tyranny', 'oligarchy' and 'anarchy' are names people use for forms they dislike — a rejection of Aristotle's good/corrupt test. A limited king is not sovereign: whoever limits him is (as Sparta's Ephori were). Monarchy is best because the king's private interest is the public interest ('no king can be rich' whose subjects are poor), he can take secret counsel, and he cannot disagree with himself, while assemblies can — even into civil war. The present sovereign must control succession: the state's 'artificial eternity'.",
+   "argument": ["Sovereignty must be in one, some or all — so three forms only.", "Good/corrupt labels only express approval or dislike.", "A limited sovereign is not sovereign; mixed government is a contradiction.", "→ Monarchy best: private and public interest coincide, it is consistent, and succession can be secured."],
+   "context": "Hobbes was a royalist; but his argument served Cromwell too, since any effective sovereign qualifies.",
+   "quotes": [
+     {"text": "they are not the names of other forms of government, but of the same forms misliked. For they that are discontented under monarchy, call it tyranny", "source": "hobbes-leviathan", "page": "123", "use": "Hobbes vs Aristotle's corrupt forms"},
+     {"text": "Now in monarchy, the private interest is the same with the public.", "source": "hobbes-leviathan", "page": "124", "use": "first argument for monarchy"},
+     {"text": "that king whose power is limited, is not superior to him, or them that have the power to limit it; and he that is not superior, is not supreme", "source": "hobbes-leviathan", "page": "128", "use": "against limited/mixed sovereignty (Sparta's Ephori follow)"}
+   ],
+   "secondary": [
+     {"text": "Not what is best form of government: not monarchy, aristocracy, democracy | BUT | Anarchy vs Sovereignty", "source": "lecture2-deck", "page": "slide 18", "use": "Popp-Madsen: Hobbes's real choice is anarchy vs sovereignty"}
+   ],
+   "contrast": [{"thinker_id": "aristotle", "topic_hint": "six constitutions", "why": "Aristotle's good/corrupt distinction, which Hobbes rejects"}, {"thinker_id": "cicero", "topic_hint": "mixed constitution", "why": "Hobbes's direct rebuttal of mixed government"}, {"thinker_id": "js-mill", "topic_hint": "representative government", "why": "Mill defends representative democracy"}],
+   "keywords": ["three forms", "monarchy best", "tyranny = monarchy misliked", "limited sovereignty impossible", "Ephori", "succession", "artificial eternity"]
+  },
+  {"id": "hobbes-acquisition-conquest", "thinker": "Thomas Hobbes", "thinker_id": "hobbes", "dates": "1588–1679",
+   "module": "Exercise class 1", "notes_anchor": "hob2-acquisition",
+   "topic": "Commonwealth by acquisition — conquest gives the same rights; fear does not void consent",
+   "themes": ["state", "international"],
+   "position": "Sovereignty won by force has the same rights as sovereignty by agreement; in both, people submit out of fear, and fear does not make a covenant invalid.",
+   "thought": "A commonwealth by institution arises when men fear each other and choose a sovereign; one by acquisition arises when they fear a conqueror and submit to him. The only difference is whom they fear. All contracts are made through fear — like the man on a sinking ship who 'willingly' throws his goods overboard. So the conqueror has exactly the same rights. McClelland notes this demolishes the Whig story of the 'Norman Yoke': William the Conqueror was a true sovereign.",
+   "argument": ["Institution: men fear one another and authorise a sovereign.", "Acquisition: men fear the conqueror and authorise him.", "In both cases they act for fear, and fear does not void a covenant.", "→ The rights of sovereignty are the same in both."],
+   "context": "Useful in 1651: it let royalists accept Cromwell's rule (the conqueror) without breaking faith; most states historically arose by conquest.",
+   "quotes": [
+     {"text": "A COMMONWEALTH by acquisition, is that, where the sovereign power is acquired by force: and it is acquired by force, when men singly, or many together by plurality of voices, for fear of death, or bonds, do authorize all the actions of that man, or assembly, that hath their lives and liberty in his power.", "source": "hobbes-leviathan", "page": "132", "use": "definition of sovereignty by acquisition, ch. 20 §1"},
+     {"text": "that men who choose their sovereign, do it for fear of one another, and not of him whom they institute: but in this case, they subject themselves, to him they are afraid of. In both cases they do it for fear", "source": "hobbes-leviathan", "page": "132", "use": "the only difference between institution and acquisition"},
+     {"text": "But the rights, and consequences of sovereignty, are the same in both.", "source": "hobbes-leviathan", "page": "132", "use": "conquest = same rights"}
+   ],
+   "secondary": [
+     {"text": "all contracts are made through fear", "source": "mcclelland-hobbes", "page": "200–201", "use": "McClelland's summary (phrase runs across the page break)"}
+   ],
+   "contrast": [{"thinker_id": "locke", "topic_hint": "conquest gives no right", "why": "Locke denies that unjust conquest creates legitimate rule"}, {"thinker_id": "grotius", "topic_hint": "just war and conquest", "why": "Grotius judges conquest by the justice of the war"}, {"thinker_id": "machiavelli", "topic_hint": "new princes", "why": "Machiavelli on holding newly won states"}],
+   "keywords": ["commonwealth by acquisition", "conquest", "institution", "fear", "consent", "Norman Yoke"]
+  },
+  {"id": "hobbes-international-anarchy", "thinker": "Thomas Hobbes", "thinker_id": "hobbes", "dates": "1588–1679",
+   "module": "Module 2", "notes_anchor": "m2-compare",
+   "topic": "International anarchy — states remain in the state of nature",
+   "themes": ["international", "state"],
+   "position": "Between states there is no common power, so they remain in a state of nature: without an all-powerful international sovereign there is no international peace.",
+   "thought": "Hobbes solves anarchy inside the state, but states themselves stay in the state of nature towards each other. Kingdoms, like families before them, enlarge their dominions on any pretence of danger. Covenants between states without a sword are just breath, so international law by agreement cannot stop war. McClelland draws the conclusion that the League of Nations and the UN are bound to fail. The sovereign alone decides war and peace. This is the root of realist IR theory, and the gap Grotius tries to fill.",
+   "argument": ["Peace needs a common power to enforce covenants.", "There is no power above sovereign states.", "So states remain in a condition of war (a disposition to fight).", "→ No world sovereign, no international peace; war and peace are the sovereign's decision."],
+   "context": "The Westphalian order (1648) made Europe a set of sovereign states with no authority above them — the setting Hobbes and Grotius write into.",
+   "quotes": [
+     {"text": "so now do cities and kingdoms which are but greater families (for their own security) enlarge their dominions, upon all pretences of danger, and fear of invasion", "source": "hobbes-leviathan", "page": "111–112", "use": "states behave like families in the state of nature"},
+     {"text": "the right of making war, and peace with other nations, and commonwealths; that is to say, of judging when it is for the public good", "source": "hobbes-leviathan", "page": "119", "use": "war and peace belong to the sovereign alone"}
+   ],
+   "secondary": [
+     {"text": "covenants without the sword are but breath, without any power to bind a man at all. No all-powerful international Sovereign, then no international peace.", "source": "mcclelland-hobbes", "page": "203", "use": "Hobbes's logic applied to international relations"},
+     {"text": "Leviathan contains a very clear explanation of why supra-national organisations like the League of Nations or the UN are bound to fail in their avowed purpose of keeping the international peace", "source": "mcclelland-hobbes", "page": "203", "use": "Hobbesian scepticism about the UN"},
+     {"text": "But what about the international system? What are the rules that govern the interaction between sovereign states?", "source": "lecture2-deck", "page": "slide 6", "use": "the lecture's bridge from Hobbes to Grotius"}
+   ],
+   "contrast": [{"thinker_id": "grotius", "topic_hint": "law of nations", "why": "Grotius: natural law binds states even without a world sovereign"}, {"thinker_id": "waltz", "topic_hint": "anarchy and war", "why": "Waltz's structural realism builds on international anarchy"}, {"thinker_id": "morgenthau", "topic_hint": "power politics", "why": "classical realism"}],
+   "keywords": ["international anarchy", "no world sovereign", "covenants but breath", "League of Nations", "UN", "realism", "Westphalia"]
+  },
+  {"id": "hobbes-limits-first-liberal", "thinker": "Thomas Hobbes", "thinker_id": "hobbes", "dates": "1588–1679",
+   "module": "Module 2", "notes_anchor": "hob-sovereign",
+   "topic": "The limits of Leviathan — self-preservation, the efficiency constraint, and 'Is Hobbes the first liberal?'",
+   "themes": ["liberty", "state"],
+   "position": "Subjects keep the right to save their own lives, and the sovereign's real power lasts only while subjects fear him more than each other; built from individual consent, Hobbes's absolutism has liberal roots.",
+   "thought": "Hobbes's sovereign has unlimited rights, but not unlimited power. No one is obliged to walk unbound to the scaffold: the right of self-preservation cannot be given away. McClelland's 'efficiency constraint': order lasts only while subjects fear the sovereign more than their neighbours; when that flips, the rebellion has already happened inside them. Popp-Madsen asks whether Hobbes is 'the first liberal', because political authority rests on individuals' voluntary choices and the powers belong to an office, not a person.",
+   "argument": ["The Right of Nature is a 'millstone' rational people give up — except the right to life.", "The sovereign's rights are unlimited, his enforcement power is not.", "Obedience lasts only while fear of the sovereign exceeds fear of others.", "→ Legitimacy rests on individual consent and effective protection — a proto-liberal base."],
+   "context": "The 'political obligation' debate: does Hobbes give only prudential reasons to obey, or a moral duty (if the laws of nature are God's commands)?",
+   "quotes": [
+     {"text": "Individual, voluntary choices legitimizes political authority: Is Hobbes the first liberal?", "source": "lecture2-deck", "page": "slide 28", "use": "Popp-Madsen's provocative question"}
+   ],
+   "secondary": [
+     {"text": "Far from being an original endowment for which men should be grateful, the unlimited liberty of the Right of Nature is a millstone round men’s necks, of which they would be wise to unburden themselves at the first opportunity.", "source": "mcclelland-hobbes", "page": "199", "use": "why people give up their natural liberty"},
+     {"text": "no man is obliged to go unbound to the scaffold", "source": "mcclelland-hobbes", "page": "199", "use": "the right of self-preservation survives"},
+     {"text": "When a man begins to feel in his guts the fear of his neighbours more than the fear of his Sovereign, then the rebellion has already happened internally, and he is back in the State of Nature", "source": "mcclelland-hobbes", "page": "222", "use": "the efficiency constraint"}
+   ],
+   "contrast": [{"thinker_id": "locke", "topic_hint": "liberal rights and resistance", "why": "Locke turns consent into limited government"}, {"thinker_id": "grotius", "topic_hint": "contracting into slavery", "why": "Grotius lets people alienate even their liberty"}, {"thinker_id": "rousseau", "topic_hint": "inalienable freedom", "why": "Rousseau says liberty cannot be given away"}],
+   "keywords": ["self-preservation", "unbound to the scaffold", "efficiency constraint", "first liberal", "political obligation", "Right of Nature vs Law of Nature"]
+  },
+  {"id": "hobbes-market-men", "thinker": "Thomas Hobbes", "thinker_id": "hobbes", "dates": "1588–1679",
+   "module": "Module 2", "notes_anchor": "m2-hobbes",
+   "topic": "Possessive individualism — Hobbes's men as market-men; method as geometry",
+   "themes": ["markets", "human-nature", "method"],
+   "position": "Hobbes's rational egoists are possessive, self-seeking 'market-men'; on Macpherson's reading a rising bourgeoisie needs an absolutist state to keep them in order.",
+   "thought": "Following C. B. Macpherson, McClelland reads Hobbes's people as possessive individualists — buyers and sellers always bumping into each other. The usual story links the bourgeoisie with liberalism, parliaments and limited government. Hobbes says the opposite: a rising bourgeoisie requires an absolutist state. His method is geometry: from the axiom of man as a rational egoist he deduces the laws of nature, the contract and absolute sovereignty. Useful for linking political theory to early capitalism.",
+   "argument": ["Hobbes's humans are rational egoists, self-moving and self-seeking.", "That is the psychology of market society.", "Self-seeking market-men constantly clash.", "→ They need an absolute sovereign: 'a rising bourgeoisie requires an absolutist state'."],
+   "context": "17th-century England: commercial growth, a price rise, and conflict over taxation between Crown and Parliament.",
+   "quotes": [],
+   "secondary": [
+     {"text": "Hobbes’s men were possessive individualists, always in danger of coming into sharp and potentially damaging contact with others of their kind, unless regulated to an extent by law", "source": "mcclelland-hobbes", "page": "223", "use": "Macpherson's reading"},
+     {"text": "Not by Hobbes: a rising bourgeoisie requires an absolutist state.", "source": "mcclelland-hobbes", "page": "224", "use": "Hobbes vs the usual liberal story"},
+     {"text": "Hobbes offers one kind of answer to the self-seeking of marketmen continually on the move, and that answer is the absolute Sovereign.", "source": "mcclelland-hobbes", "page": "224", "use": "the state as answer to market conflict"}
+   ],
+   "contrast": [{"thinker_id": "smith", "topic_hint": "self-interest and order", "why": "Smith thinks self-interest is coordinated by markets, not a sovereign"}, {"thinker_id": "locke", "topic_hint": "property and limited government", "why": "Locke is the usual 'bourgeois liberal'"}, {"thinker_id": "marx", "topic_hint": "bourgeois state", "why": "Marx also links state form to the bourgeoisie"}],
+   "keywords": ["possessive individualism", "Macpherson", "market-men", "rational egoist", "bourgeoisie", "absolutism", "geometry"]
+  },
+  {"id": "grotius-natural-law", "thinker": "Hugo Grotius", "thinker_id": "grotius", "dates": "1583–1645",
+   "module": "Module 2", "notes_anchor": "gro-naturallaw",
+   "topic": "Universal natural law — a minimal moral basis everyone can accept",
+   "themes": ["international", "human-nature", "method"],
+   "position": "There is a universal natural law, known by right reason (a priori) and by the agreement of civilised nations (a posteriori), that binds individuals and states alike.",
+   "thought": "Grotius wanted universal rights and duties that would secure peace by constraining states, whatever their religion. Natural law's content is found by reason and confirmed by what all civilised nations accept ('a universal effect requires a universal cause'). Unlike Hobbes, who reduced natural law to rules of security, Grotius makes it genuinely obligatory, resting on both right reason and God. His project of a minimal morality everyone could share is the foundation of international law.",
+   "argument": ["Religious war made agreement on theology impossible.", "So find principles so basic that all can accept them.", "Know them by reason (a priori) and by the common practice of nations (a posteriori).", "→ A universal natural law constrains states internally and externally."],
+   "context": "The Dutch Revolt against Spain (Eighty Years War) and the Thirty Years War: Europe split between Catholics and Protestants.",
+   "quotes": [
+     {"text": "an universal Effect requires an universal Cause. And there cannot well be any other Cause assigned for this General opinion, than what is called Common sense", "source": "boisen-grotius", "page": "199", "use": "Grotius's a posteriori argument (Rights of War and Peace, quoted by Boisen)"}
+   ],
+   "secondary": [
+     {"text": "His primary aim was to formulate a set of universal rights and duties that would secure peace by constraining states in their internal and external relations.", "source": "boisen-grotius", "page": "196", "use": "Grotius's project in one sentence"},
+     {"text": "Whereas Hobbes reduced the natural law to principles of security (that points the way out of the state of nature), in Grotius we find that the natural law’s obligatory character rests on the dual foundation of right reason and God, with each independently of the other able to carry the weight.", "source": "boisen-grotius", "page": "199", "use": "Grotius vs Hobbes on natural law"},
+     {"text": "Basic moral principles realised through reason: universal and apply to all human beings", "source": "lecture2-deck", "page": "slide 20", "use": "the lecture's definition"}
+   ],
+   "contrast": [{"thinker_id": "hobbes", "topic_hint": "natural law as prudence", "why": "Hobbes's laws of nature need a sword"}, {"thinker_id": "cicero", "topic_hint": "Roman natural law", "why": "Grotius's natural law is deeply Ciceronian"}, {"thinker_id": "locke", "topic_hint": "natural law and rights", "why": "Locke builds on Grotian natural law"}],
+   "keywords": ["natural law", "right reason", "a priori / a posteriori", "universal", "toleration", "law of nations"]
+  },
+  {"id": "grotius-impious-hypothesis", "thinker": "Hugo Grotius", "thinker_id": "grotius", "dates": "1583–1645",
+   "module": "Module 2", "notes_anchor": "gro-impious",
+   "topic": "The 'impious hypothesis' — natural law would hold even if there were no God",
+   "themes": ["human-nature", "method"],
+   "position": "Natural law would still bind 'though we should even grant… that there is no God' — not atheism, but a device to lift natural law above religious quarrels.",
+   "thought": "Grotius's famous line seems to make natural law independent of God. His own translator Barbeyrac was so worried he added a footnote. But the next sentence says God must be obeyed in all things, so this is not atheism. Haakonssen and Seidler read it as a deliberately vague device to avoid religious disputes. Boisen's summary: the source of natural law is God, its content comes from human nature. It is a key step in secularising natural law.",
+   "argument": ["People disagree about God, so law grounded in one church divides.", "Grotius claims natural law would hold even without God.", "Yet he immediately affirms God as Creator to be obeyed.", "→ Source = God, content = human nature: a shared law for a divided Europe."],
+   "context": "Written in the Preliminary Discourse to The Rights of War and Peace (1625), amid the Thirty Years War.",
+   "quotes": [
+     {"text": "all we have now said would take place, though we should even grant, what without the greatest Wickedness cannot be granted, that there is no God, or that he takes no Care of human Affairs.", "source": "boisen-grotius", "page": "200", "use": "the impious hypothesis (Grotius, quoted by Boisen)"},
+     {"text": "God, as being our Creator, and to whom we owe our Being, and all that we have, ought to be obeyed by us all in all Things without Exception", "source": "boisen-grotius", "page": "200", "use": "the qualification that follows"}
+   ],
+   "secondary": [
+     {"text": "Thus, the source of the natural law is indisputably God; however, its contents are based upon and emanate from human nature and those traits which are implanted in us by God.", "source": "boisen-grotius", "page": "201", "use": "Boisen's reading"},
+     {"text": "As the ‘impious hypothesis’ illustrates, Grotius was deliberately vague on this point.", "source": "boisen-grotius", "page": "201", "use": "the strategic vagueness"}
+   ],
+   "contrast": [{"thinker_id": "augustine", "topic_hint": "natural law = divine law", "why": "Augustine ties natural law wholly to God"}, {"thinker_id": "machiavelli", "topic_hint": "ignoring religion", "why": "another way of freeing politics from theology"}, {"thinker_id": "hobbes", "topic_hint": "laws of nature as God's commands?", "why": "the political-obligation debate"}],
+   "keywords": ["impious hypothesis", "etsi Deus non daretur", "secularisation", "Barbeyrac", "voluntarism vs intellectualism"]
+  },
+  {"id": "grotius-subjective-rights", "thinker": "Hugo Grotius", "thinker_id": "grotius", "dates": "1583–1645",
+   "module": "Module 2", "notes_anchor": "gro-rights",
+   "topic": "Natural rights as something the individual possesses — liberty, the suum, and justice as not violating rights",
+   "themes": ["liberty", "human-nature"],
+   "position": "Man is by nature free and his own master (sui iuris); rights are moral qualities a person has, and injustice is simply violating another's rights.",
+   "thought": "Grotius is the first natural-law jurist with a systematic theory of subjective rights: a right is something you possess, a power over yourself (liberty) or a claim over things and others. Starting from the suum (what is one's own), he derives primary rights of self-defence and self-preservation, and secondary rights to property and to punish. Justice means abstaining from what belongs to others; higher virtues like mercy are not enforceable. This leaves a wide sphere of personal liberty (e.g. religion) — the seed of modern rights language.",
+   "argument": ["God created man free and sui iuris.", "Liberty over oneself is like ownership of property.", "Rights are moral qualities of the person; others must not violate them.", "→ The state enforces strict justice (rights), not virtue — leaving a sphere of personal liberty."],
+   "context": "Developed while defending Dutch actions in the East Indies, later in The Rights of War and Peace (1625).",
+   "quotes": [
+     {"text": "so that the actions of each individual and the use of his possessions were made subject not to another’s will but to his own.", "source": "boisen-grotius", "page": "201", "use": "natural liberty (Commentary on the Law of Prize and Booty, quoted by Boisen)"},
+     {"text": "Right is a moral Quality annexed to the Person, enabling him to have, or to do, something justly", "source": "boisen-grotius", "page": "202", "use": "definition of a subjective right"},
+     {"text": "[t]he very Nature of Injustice consists in nothing else, but in the Violation of another’s Rights", "source": "boisen-grotius", "page": "202", "use": "justice as respecting rights"}
+   ],
+   "secondary": [
+     {"text": "Man is by nature free and sui iure (subject to no one).", "source": "boisen-grotius", "page": "198", "use": "Boisen's key idea"},
+     {"text": "Grotius lays claim to be the first of the natural-law jurists to introduce a fuller, more systematic account of subjective natural rights", "source": "boisen-grotius", "page": "202", "use": "Grotius's originality"}
+   ],
+   "contrast": [{"thinker_id": "locke", "topic_hint": "natural rights to life, liberty, property", "why": "Locke builds on Grotian rights"}, {"thinker_id": "hobbes", "topic_hint": "Right of Nature", "why": "Hobbes's natural right is unlimited and given up"}, {"thinker_id": "js-mill", "topic_hint": "sphere of liberty", "why": "a later defence of a protected private sphere"}],
+   "keywords": ["subjective rights", "sui iuris", "suum", "liberty", "expletive vs attributive justice", "natural rights"]
+  },
+  {"id": "grotius-mare-liberum", "thinker": "Hugo Grotius", "thinker_id": "grotius", "dates": "1583–1645",
+   "module": "Module 2", "notes_anchor": "gro-mareliberum",
+   "topic": "The Free Sea (Mare Liberum) — the sea as common to all and a natural right to free trade",
+   "themes": ["international", "markets"],
+   "position": "The sea cannot be owned; it is open to all by nature, so no state may block others' navigation and trade — free commerce is part of the fabric of humankind.",
+   "thought": "Written for the Dutch East India Company (VOC) after it seized the Portuguese ship Santa Catarina, The Free Sea demolishes Portugal's claims to possession, navigation and trade. Discovery is not title; the East Indies already had rulers; the pope had no power to give them away. Land can become property through occupation, but the sea cannot. God gave all things to mankind, and no one can grant a privilege against mankind. Grotius uses the state of nature not to explain authority (like Hobbes) but to model the high seas. Foundational for free trade and maritime law.",
+   "argument": ["Property needs occupation; the sea cannot be occupied.", "So the sea stays common to all, like the state of nature.", "Free trade and exchange are natural rights tied to self-preservation.", "→ Portugal's monopoly is unlawful; the Dutch may trade (and fight a just war for it)."],
+   "context": "1603 seizure of the Santa Catarina (worth about 3 million guilders); Dutch–Portuguese rivalry over the East Indies trade; Mare Liberum published 1609.",
+   "quotes": [
+     {"text": "is by nature open to all and its use is common to all men", "source": "boisen-grotius", "page": "204", "use": "Grotius on the sea (Defence of Chapter V, quoted by Boisen)"},
+     {"text": "For God gave all things not to this man or that but to mankind", "source": "boisen-grotius", "page": "204", "use": "common ownership of the earth"},
+     {"text": "no man hath the power to grant a privilege against mankind", "source": "boisen-grotius", "page": "204", "use": "against monopolies and papal grants"}
+   ],
+   "secondary": [
+     {"text": "For Grotius, unhindered commerce and the free exchange of goods were part of the very fabric of humankind, and could not legitimately be denied, abridged, or obstructed under the natural law", "source": "boisen-grotius", "page": "203", "use": "free trade as a natural right"},
+     {"text": "Unlike Hobbes, Grotius’s use of the doctrine of a state of nature is not to explain political authority per se. Rather, it was to justify the VOC’s war with Portugal.", "source": "boisen-grotius", "page": "203", "use": "Grotius vs Hobbes on the state of nature"},
+     {"text": "Economic benefits: open seas promote economic growth, trade and prosperity among states. | Peaceful coexistence: benefical to all and hence instrumental for peace.", "source": "lecture2-deck", "page": "slide 23", "use": "the lecture's summary of why free seas matter"}
+   ],
+   "contrast": [{"thinker_id": "smith", "topic_hint": "free trade", "why": "Smith's economic case for free trade"}, {"thinker_id": "hobbes", "topic_hint": "state of nature", "why": "same concept, different use"}, {"thinker_id": "mun", "topic_hint": "mercantilism", "why": "mercantilist states wanted closed, monopoly trade"}],
+   "keywords": ["Mare Liberum", "free sea", "freedom of navigation", "free trade", "VOC", "Santa Catarina", "mare clausum"]
+  },
+  {"id": "grotius-property", "thinker": "Hugo Grotius", "thinker_id": "grotius", "dates": "1583–1645",
+   "module": "Module 2", "notes_anchor": "gro-property",
+   "topic": "Property — common use-right (occupation) vs private property (dominium) and the right of necessity",
+   "themes": ["markets", "inequality"],
+   "position": "By nature we have a common right to use things; private property (dominium) is a human invention made by agreement and law, and it gives way to the right of necessity.",
+   "thought": "Grotius separates occupation (a natural, God-given common use-right) from dominium (private property, created by agreement and law). His question is not how to justify private property, as Locke's later is, but under what conditions it is permissible. Natural rights stay in force above civil rights: in extreme need, people may use others' property to survive. Discovery alone gives no title, but occupation of res nullius (nobody's land) does — a doctrine later used to justify empire.",
+   "argument": ["God gave the world to mankind in common.", "Occupation gives a natural use-right; dominium needs agreement and law.", "Civil property rights exist for utility, but natural rights remain.", "→ The right of necessity limits private property."],
+   "context": "Early-modern trade and colonial expansion raised questions of who owns land and sea.",
+   "quotes": [],
+   "secondary": [
+     {"text": "We have a common use right to occupation granted by God, but dominium, or private property requires agreement and law.", "source": "boisen-grotius", "page": "198", "use": "occupation vs dominium"},
+     {"text": "The question for Grotius is not to justify private property, as it later was with Locke, but to set conditions under which it is permissible.", "source": "boisen-grotius", "page": "205", "use": "Grotius vs Locke on property"},
+     {"text": "For example, in extreme cases of hardship, they may access our property, consistent with their right to self-preservation if they require sustenance.", "source": "boisen-grotius", "page": "205", "use": "the right of necessity"}
+   ],
+   "contrast": [{"thinker_id": "locke", "topic_hint": "labour theory of property", "why": "Locke justifies private property by labour"}, {"thinker_id": "hobbes", "topic_hint": "propriety made by the sovereign", "why": "for Hobbes property exists only by the sovereign's rules"}, {"thinker_id": "aristotle", "topic_hint": "private but used in common", "why": "an earlier balance of private and common"}],
+   "keywords": ["occupation", "dominium", "res nullius", "right of necessity", "private property", "common use"]
+  },
+  {"id": "grotius-sociability-contract", "thinker": "Hugo Grotius", "thinker_id": "grotius", "dates": "1583–1645",
+   "module": "Module 2", "notes_anchor": "gro-sociability",
+   "topic": "Natural sociability (appetitus societatis), the social contract, and the right to contract into slavery",
+   "themes": ["human-nature", "state", "liberty"],
+   "position": "Humans naturally desire peaceful society; peoples may choose any form of government by agreement — even giving up their liberty — with only a narrow right of resistance.",
+   "thought": "Against the idea that every creature seeks only its own advantage, Grotius says humans have a desire for society: an inclination to live peaceably with their own kind (the Stoic oikeiosis). Critics call this a 'meagre' sociability: leave others alone to enjoy their own. Since authority lies with the individual, not a king or pope, people may choose any government — and even sell themselves into slavery. That led Rousseau to call him an apologist for absolutism. Resistance is allowed only if the sovereign breaks the founding contract, which Hobbes avoided by keeping the sovereign outside it.",
+   "argument": ["Humans naturally want peaceful society.", "Natural jurisdiction lies with each free individual.", "So people may set up any government by agreement, even alienating liberty.", "→ The state's right is as large as people gave it; resistance only if the sovereign breaks the contract."],
+   "context": "Grotius served the Dutch Republic, a federation of provinces that had itself rebelled against Spain's king for breaking their privileges.",
+   "quotes": [
+     {"text": "Now amongst the Things peculiar to Man, is his Desire of Society, that is, a certain Inclination to live with those of his own Kind, not in any Manner whatever, but peaceably", "source": "boisen-grotius", "page": "205", "use": "appetitus societatis (Rights of War and Peace, quoted by Boisen)"},
+     {"text": "Therefore the Saying, that every Creature is led by Nature to seek its own private Advantage, expressed thus universally, must not be granted.", "source": "boisen-grotius", "page": "205", "use": "against Hobbesian egoism"},
+     {"text": "it is lawful for any Man to engage himself as a Slave to whom he pleases", "source": "boisen-grotius", "page": "206", "use": "Grotius's troubling view on alienating liberty"}
+   ],
+   "secondary": [
+     {"text": "Grotius’s conception of sociability is rather meagre at best: essentially it entails leaving others alone to the unmolested enjoyment of their “suum” as long as they likewise leave you to yours.", "source": "boisen-grotius", "page": "206", "use": "Harvey's criticism, quoted by Boisen"},
+     {"text": "most notably Rousseau, to label Grotius an apologist for absolutism or unlimited government, bolstered by his assertion that it is only in the most extreme case of tyranny that people have a right of resistance.", "source": "boisen-grotius", "page": "206", "use": "Rousseau's charge"},
+     {"text": "Hobbes, of course, avoids this possibility in excluding the sovereign from being a party to the contract.", "source": "boisen-grotius", "page": "207", "use": "Grotius vs Hobbes on resistance"}
+   ],
+   "contrast": [{"thinker_id": "hobbes", "topic_hint": "war of all against all", "why": "opposite view of human nature"}, {"thinker_id": "rousseau", "topic_hint": "inalienable liberty", "why": "Rousseau rejects contracting into slavery"}, {"thinker_id": "aristotle", "topic_hint": "political animal", "why": "shared view that humans are social"}],
+   "keywords": ["appetitus societatis", "sociability", "oikeiosis", "social contract", "voluntary slavery", "right of resistance", "Rousseau"]
+  },
+  {"id": "grotius-just-war", "thinker": "Hugo Grotius", "thinker_id": "grotius", "dates": "1583–1645",
+   "module": "Module 2", "notes_anchor": "gro-justwar",
+   "topic": "Just war and the right to punish — subjecting war to law",
+   "themes": ["international"],
+   "position": "War is an instrument of right: it is just only to enforce rights — self-defence, recovery of property, debts, and punishment — and even war must follow rules.",
+   "thought": "The Rights of War and Peace (1625) brings international relations, including war, under the rule of law. A war is just if it executes a right, unjust if it executes an injury; where courts stop, war begins. Grotius steers between Erasmus's pacifism and unlimited war. Punishment is central: natural law gives every state a right (but only an imperfect duty) to punish violations of nature, but he warns against punitive wars used as pretexts, like 'civilising barbarous peoples'. Today's UN Article 51 (self-defence) uses his language — and Putin invoked it in 2022.",
+   "argument": ["War is not outside law and morality.", "It is just only to enforce a right (four just causes).", "Natural law gives a right to punish wrongs, even without jurisdiction.", "→ A law-governed society of states — but beware pretexts."],
+   "context": "Written in exile in France during the Thirty Years War (1618–48); the Westphalian system of sovereign states emerged in 1648.",
+   "quotes": [
+     {"text": "A war is said to be “just” if it consists in the execution of a right, and “unjust” if it consists in the execution of an injury", "source": "boisen-grotius", "page": "207", "use": "Grotius's definition of just war (Commentary on the Law of Prize and Booty, quoted by Boisen; scan reads 'ifit')"},
+     {"text": "No wise Man punishes an Offender, because he hath offended, but that he may not offend again.", "source": "boisen-grotius", "page": "209", "use": "punishment must look forward (Grotius citing Plato)"}
+   ],
+   "secondary": [
+     {"text": "As we saw, Grotius specifies four just causes of war: self-defence, recovery of property, obtaining what is owed, and the exacting of punishment.", "source": "boisen-grotius", "page": "208", "use": "the four just causes"},
+     {"text": "Grotius warns of the dangers of using wars of punishments as mere pretexts, such as those under the guise of civilizing barbarous peoples", "source": "boisen-grotius", "page": "208", "use": "Grotius's warning"},
+     {"text": "We simply have been left with no other way to defend Russia and our people than the one we are forced to use today.", "source": "lecture2-deck", "page": "slide 27", "use": "Putin, 24 Feb 2022, using self-defence language (slide 26 quotes UN Article 51)"}
+   ],
+   "contrast": [{"thinker_id": "hobbes", "topic_hint": "international anarchy", "why": "Hobbes: no law between states without a world sovereign"}, {"thinker_id": "morgenthau", "topic_hint": "realism", "why": "realists doubt law can restrain power"}, {"thinker_id": "kant", "topic_hint": "perpetual peace", "why": "a later liberal plan for law between states"}],
+   "keywords": ["just war", "jus ad bellum", "jus in bello", "right to punish", "four just causes", "Article 51", "Putin", "Erasmus"]
+  },
+  {"id": "grotius-legacy-empire", "thinker": "Hugo Grotius", "thinker_id": "grotius", "dates": "1583–1645",
+   "module": "Module 2", "notes_anchor": "gro-justwar",
+   "topic": "Legacy — father of international law, social-contract thinker, and apologist for empire",
+   "themes": ["international", "inequality"],
+   "position": "Grotius founded modern international law and belongs in the social-contract tradition, but his doctrines of occupation and punishment were later used to justify European empire.",
+   "thought": "Lauterpacht made Grotius 'the father of modern international law', and Boisen argues he is also a major social-contract and liberal thinker alongside Hobbes, Locke and Rousseau. But his ideas of res nullius (nobody's land can be occupied) and a natural right to punish violators of natural law — mostly non-Europeans — were used to rationalise empire for three centuries. Boisen concludes that empire is an inescapable feature of early modern thought, and Grotius one of its most eloquent supporters. Good for critical essays on liberalism and colonialism.",
+   "argument": ["Grotius built a law of nations based on natural rights.", "Occupation of res nullius and the right to punish were part of it.", "Europeans used these to claim land and wage punitive wars.", "→ His legacy is double: international law and the justification of empire."],
+   "context": "Dutch commercial empire in the East Indies; Grotius wrote for the VOC.",
+   "quotes": [],
+   "secondary": [
+     {"text": "In the twentieth century Hersch Lauterpacht is largely responsible for portraying Grotius as the father of modern international law", "source": "boisen-grotius", "page": "207", "use": "father of international law"},
+     {"text": "There is no doubt that Grotius’s political writings lend themselves to interpreting him as an apologist for empire.", "source": "boisen-grotius", "page": "209", "use": "the critical reading"},
+     {"text": "He is much more than a philosopher of international law and deserves to be taken seriously as a major contributor to the social contract tradition, along with Hobbes, Locke, and Rousseau, as well as to modern liberal political theory.", "source": "boisen-grotius", "page": "198", "use": "Grotius as a political theorist"}
+   ],
+   "contrast": [{"thinker_id": "locke", "topic_hint": "property and colonies", "why": "Locke's property theory was also used for colonisation"}, {"thinker_id": "hobbes", "topic_hint": "founder of the science of the state", "why": "the two founders of modern state and inter-state theory"}, {"thinker_id": "lenin", "topic_hint": "imperialism", "why": "a later critique of empire"}],
+   "keywords": ["father of international law", "Lauterpacht", "empire", "res nullius", "colonialism", "legacy"]
+  }
+ ]
+}

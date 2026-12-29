@@ -1,0 +1,4149 @@
+{
+ "sources": [
+  {
+   "id": "williams-intro",
+   "short": "Williams, \"Introduction\" to Realism Reconsidered (2007), pp. 1–9",
+   "file": "Module 12/MC Williams_Introduction to Morgenthau.pdf",
+   "chicago": "Williams, Michael C. 2007. \"Introduction.\" In *Realism Reconsidered: The Legacy of Hans Morgenthau in International Relations*, edited by Michael C. Williams, 1–9. Oxford: Oxford University Press. [check: the PDF footer says \"Copyright © 2008\"; the course plan gives 2007]",
+   "intext": "Williams 2007",
+   "pages": "1–9",
+   "module": "Module 12",
+   "page_note": "Printed page numbers are in the running head at the top (\"INTRODUCTION 3\"); p. 1 is unnumbered. PDF page N = printed p. N."
+  },
+  {
+   "id": "morgenthau-pan",
+   "short": "Morgenthau, Politics among Nations (1948; 6th ed. 1985), pp. 3–17 and 31–51",
+   "file": "Module 12/Morgenthau_Selections.pdf",
+   "chicago": "Morgenthau, Hans J. 1948/1985. *Politics among Nations: The Struggle for Power and Peace*. 6th ed. Revised by Kenneth W. Thompson. Beijing: Peking University Press (reprint). [check: reprint year; the course plan dates the book 1949]",
+   "intext": "Morgenthau 1948/1985",
+   "pages": "3–17, 31–51",
+   "module": "Module 12",
+   "page_note": "Printed page numbers are in the running heads (left pages: \"4 Theory and Practice of International Politics\"; right pages: chapter title + number). Chapter openings (pp. 3, 31) are numbered at the bottom. PDF p. 2 = p. 3 (PDF p. N = p. N+1 up to p. 17); PDF p. 17 = p. 31 (PDF p. N = p. N+14 up to p. 51)."
+  },
+  {
+   "id": "waltz-origins",
+   "short": "Waltz, \"The Origins of War in Neorealist Theory\" (1988), pp. 615–628",
+   "file": "Module 12/Waltz_origins of war.pdf",
+   "chicago": "Waltz, Kenneth N. 1988. \"The Origins of War in Neorealist Theory.\" *Journal of Interdisciplinary History* 18 (4): 615–28.",
+   "intext": "Waltz 1988",
+   "pages": "615–628",
+   "module": "Module 12",
+   "page_note": "PDF p. 1 is the JSTOR cover sheet. Printed page numbers are in the header; PDF p. 2 = p. 615 (PDF p. N = p. N+613)."
+  },
+  {
+   "id": "mudde-kaltwasser-populism",
+   "short": "Mudde & Rovira Kaltwasser, \"Populism\" (2013), Oxford Handbook of Political Ideologies, pp. 493–512",
+   "file": "Module 13/Mudde & Kaltwasser 2013.pdf",
+   "chicago": "Mudde, Cas, and Cristóbal Rovira Kaltwasser. 2013. \"Populism.\" In *The Oxford Handbook of Political Ideologies*, edited by Michael Freeden, Lyman Tower Sargent, and Marc Stears, 493–512. Oxford: Oxford University Press. https://doi.org/10.1093/oxfordhb/9780199585977.013.0026. [check: the course plan lists only Freeden and Stears as editors]",
+   "intext": "Mudde and Rovira Kaltwasser 2013",
+   "pages": "493–512",
+   "module": "Module 13",
+   "page_note": "Oxford Handbooks Online print-out: PDF pages do not match book pages. Book page breaks are marked inside the text as \"p. 494\", \"p. 495\" … at the point where the new page starts; text before the first marker is p. 493. Cite the book page."
+  },
+  {
+   "id": "schmitt-crisis-preface",
+   "short": "Schmitt, Preface to the 2nd ed. (1926) of The Crisis of Parliamentary Democracy (trans. 1985)",
+   "file": "Module 13/Schmitt.pdf",
+   "chicago": "Schmitt, Carl. 1926/1985. \"Preface to the Second Edition (1926): On the Contradiction between Parliamentarism and Democracy.\" In *The Crisis of Parliamentary Democracy*, translated by Ellen Kennedy, 3–17. Cambridge, MA: MIT Press. [check: the course plan says pp. 1–18 and dates the book 1923; the excerpt header gives pp. 3–17]",
+   "intext": "Schmitt 1926/1985",
+   "pages": "excerpt pp. 1–12",
+   "module": "Module 13",
+   "page_note": "Course excerpt (it opens with \"[…]\"). Page numbers 1–12 are printed at the bottom of each page; PDF p. N = p. N. These are the excerpt's own page numbers, which the lecture deck and the notes also cite; the excerpt header says it reproduces book pp. 3–17, but the book pages are not printed."
+  },
+  {
+   "id": "popp-madsen-populism-deck",
+   "short": "Popp-Madsen, lecture slides \"Populism and Democracy\" (PET Module 13)",
+   "file": "Module 13/Populism_PET_Popp-Madsen.pptx",
+   "chicago": "Popp-Madsen, Benjamin Ask. 2026. \"Populism and Democracy: Political Threat or Necessary Critique of Democracy?\" Lecture slides, Political and Economic Thought, Module 13, Copenhagen Business School. [check: year]",
+   "intext": "Popp-Madsen, PET Lecture 13, 2026",
+   "pages": "slides 1–24",
+   "module": "Module 13",
+   "page_note": "PowerPoint deck: cite \"slide N\" (slide numbers are printed bottom-right). Some points are only in the speaker notes of a slide; the quote's \"use\" says so."
+  },
+  {
+   "id": "pateman-wollstonecraft",
+   "short": "Pateman, \"Wollstonecraft\", in Boucher & Kelly, Political Thinkers (2003), ch. 16",
+   "file": "Exercise class 8/Pateman on Wollstonecraft.pdf",
+   "chicago": "Pateman, Carole. 2003. \"Wollstonecraft.\" In *Political Thinkers: From Socrates to the Present*, edited by David Boucher and Paul Kelly, 270–87. Oxford: Oxford University Press.",
+   "intext": "Pateman 2003",
+   "pages": "270–287 (the PDF starts at p. 271)",
+   "module": "Exercise class 8",
+   "page_note": "Scanned two-page spreads. Printed page numbers are in the top outer corner. PDF p. 1 = p. 271 (chapter guide); PDF p. 2 = pp. 272–273; PDF p. N = pp. 2N+268 and 2N+269, up to PDF p. 9 = pp. 286–287."
+  },
+  {
+   "id": "taylor-mill-enfranchisement",
+   "short": "Harriet Taylor Mill, \"Enfranchisement of Women\" (1851), Wikisource text",
+   "file": "https://en.wikisource.org/wiki/Enfranchisement_of_women",
+   "chicago": "Taylor Mill, Harriet. 1851. \"Enfranchisement of Women.\" *Westminster and Foreign Quarterly Review* 55 (July). Reprinted as a pamphlet, 1852. Wikisource. https://en.wikisource.org/wiki/Enfranchisement_of_women. [check: volume and page range of the 1851 review]",
+   "intext": "Taylor Mill 1851",
+   "pages": "whole essay",
+   "module": "Exercise class 8",
+   "page_note": "Online text, no page numbers (no local PDF in the course folder). Cite by paragraph: ¶1 is the paragraph beginning \"Most of our readers will probably learn…\"; the title, the reprint line and the \"New-York Tribune\" header are not counted, and the two indented blocks of Convention resolutions after ¶5 (\"The following is a brief summary of the principal demands\") are not counted; the indented Declaration of Independence quotation is counted as ¶8. Count paragraphs on the Wikisource page."
+  },
+  {
+   "id": "pankhurst-freedom-or-death",
+   "short": "Emmeline Pankhurst, \"Freedom or Death\" (speech, Hartford, 13 Nov 1913), Wikisource text",
+   "file": "https://en.wikisource.org/wiki/Freedom_or_death",
+   "chicago": "Pankhurst, Emmeline. 1913. \"Freedom or Death.\" Speech delivered at Hartford, Connecticut, November 13, 1913. Wikisource. https://en.wikisource.org/wiki/Freedom_or_death.",
+   "intext": "Pankhurst 1913",
+   "pages": "whole speech",
+   "module": "Exercise class 8",
+   "page_note": "Online text, no page numbers (no local PDF in the course folder). Cite by paragraph: ¶1 begins \"Mrs Hepburn, ladies and gentlemen\"; the speech has 69 paragraphs on the Wikisource page."
+  }
+ ],
+ "cards": [
+  {
+   "id": "williams-eclipse-revival",
+   "thinker": "Michael C. Williams",
+   "thinker_id": "williams",
+   "dates": "contemporary IR scholar",
+   "module": "Module 12",
+   "notes_anchor": "m12-williams",
+   "topic": "Why Morgenthau was written off, and why he is back",
+   "themes": [
+    "international",
+    "method"
+   ],
+   "position": "Williams argues that Morgenthau, once IR's founding figure, was pushed aside by Waltz's 'scientific' neorealism and is now being rediscovered as a rich political thinker.",
+   "thought": "Williams writes the editor's introduction to a book that rehabilitates Morgenthau. For decades Morgenthau was quoted as a slogan and then dismissed as old-fashioned. Waltz's neorealism wanted a lean, scientific theory, and Morgenthau's talk of human nature and judgement did not fit. Since about 2000 there has been a 'startling reversal': scholars read him again as a theorist of politics, ethics and democracy. Use Williams to frame any essay on realism's history or on how we read classic thinkers.",
+   "argument": [
+    "Morgenthau founded the study of IR as a field.",
+    "As IR turned 'scientific', his work looked 'pre-scientific' and anachronistic.",
+    "Waltz's neorealism replaced him as the main realist theory.",
+    "New work in disciplinary history and political theory has brought him back."
+   ],
+   "context": "Written in the 2000s, when US foreign policy (Iraq) made scholars look again at classical realism's warnings about moralism and overreach.",
+   "quotes": [
+    {
+     "text": "Morgenthau remains a—perhaps the—founding figure in the study of IR, and his influence continues to be felt in contemporary controversies over how best to understand international politics.",
+     "source": "williams-intro",
+     "page": "1",
+     "use": "Opening line for any essay on realism: why Morgenthau matters."
+    },
+    {
+     "text": "his thinking became cast as increasingly 'pre-scientific'— inspirational perhaps, but scarcely proper social science.",
+     "source": "williams-intro",
+     "page": "3",
+     "use": "Why the behavioural/scientific turn sidelined Morgenthau."
+    },
+    {
+     "text": "this trend has seen a substantial and in many ways startling reversal. Both Morgenthau and classical realism have become subjects of increasingly wide and sophisticated engagement.",
+     "source": "williams-intro",
+     "page": "5",
+     "use": "The revival of classical realism."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "waltz",
+     "topic_hint": "neorealism as 'science'",
+     "why": "Waltz's parsimonious structural theory is what made Morgenthau look obsolete."
+    },
+    {
+     "thinker_id": "morgenthau",
+     "topic_hint": "six principles",
+     "why": "The thinker Williams is rehabilitating."
+    }
+   ],
+   "keywords": [
+    "classical realism",
+    "neorealism",
+    "rehabilitation",
+    "behavioural revolution",
+    "founding figure"
+   ]
+  },
+  {
+   "id": "williams-critiques-images",
+   "thinker": "Michael C. Williams",
+   "thinker_id": "williams",
+   "dates": "contemporary IR scholar",
+   "module": "Module 12",
+   "notes_anchor": "m12-three-readings",
+   "topic": "The standard critiques of Morgenthau and Waltz's 'three images'",
+   "themes": [
+    "method",
+    "human-nature",
+    "international"
+   ],
+   "position": "Williams shows that Morgenthau was attacked for a pessimistic view of human nature and vague concepts, and that Waltz dismissed him for not being a 'third image' (system-level) theorist.",
+   "thought": "Williams sorts the readings of Morgenthau into praise, criticism and dismissal. Critics said his view of human nature was pessimistic and even deterministic. They said 'power' and 'national interest' were too vague to use in analysis. Waltz placed him at the first image (man) and second image (the state), but not the third image (the international system). This is the key link between the two Module 12 readings.",
+   "argument": [
+    "Laudatory reading: 'interest defined as power' gave IR a lasting map.",
+    "Critical reading: human nature is reductionist; core concepts are vague.",
+    "Dismissive reading: Waltz's neorealism makes Morgenthau pre-scientific.",
+    "Waltz: Morgenthau is a first/second image thinker, not a third image one."
+   ],
+   "context": "Waltz's Man, the State, and War (1959) sorted theories of war into three 'images'; his Theory of International Politics (1979) built the third-image theory.",
+   "quotes": [
+    {
+     "text": "Philosophically, his view of 'human nature' was attacked as at the very least reductionist and unduly pessimistic, and at worst as indefensibly deterministic. Theoretically, his core concepts of power and the national interest were attacked as too vaguely formulated to be analytically useful.",
+     "source": "williams-intro",
+     "page": "2–3",
+     "use": "The standard critique of Morgenthau (sentence runs over the page break)."
+    },
+    {
+     "text": "What Morgenthau was not, damningly in Waltz's view, was a 'third image' theorist of the impact and determinations of the international system",
+     "source": "williams-intro",
+     "page": "4",
+     "use": "Links Morgenthau to Waltz's three images."
+    },
+    {
+     "text": "The most influential expression of this rationalist turn in IR was of course the neorealism developed by Kenneth Waltz.",
+     "source": "williams-intro",
+     "page": "3",
+     "use": "Waltz as the rationalist/scientific turn."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "waltz",
+     "topic_hint": "three images",
+     "why": "Waltz's own account of why war must be explained at the system level."
+    },
+    {
+     "thinker_id": "morgenthau",
+     "topic_hint": "human nature",
+     "why": "Morgenthau roots politics in human nature, the first image."
+    }
+   ],
+   "keywords": [
+    "three images",
+    "first image",
+    "third image",
+    "human nature",
+    "national interest"
+   ]
+  },
+  {
+   "id": "williams-weber-schmitt-weimar",
+   "thinker": "Michael C. Williams",
+   "thinker_id": "williams",
+   "dates": "contemporary IR scholar",
+   "module": "Module 12",
+   "notes_anchor": "m12-revival",
+   "topic": "Morgenthau's European roots: Weber, Schmitt and Weimar democracy",
+   "themes": [
+    "democracy",
+    "method",
+    "international"
+   ],
+   "position": "Williams argues that Morgenthau's realism grew out of Weber's ethic of responsibility, a debate with Carl Schmitt, and worry about how democracy failed in Weimar Germany.",
+   "thought": "The revival reads Morgenthau as a political theorist, not only an IR model-builder. He draws on Max Weber's contrast between an ethic of responsibility and an ethic of absolute ends. He engaged with Schmitt's 'concept of the political'. He worried about the fate of American democracy in light of Weimar's collapse. Williams also warns against 'presentism': reading our own concerns into past thinkers.",
+   "argument": [
+    "Morgenthau was a German-Jewish émigré trained in Weimar legal thought.",
+    "His ethics of prudence echo Weber's ethic of responsibility.",
+    "His idea of 'the political' is in dialogue with Schmitt.",
+    "So realism is also a theory about democracy and judgement, not only about power."
+   ],
+   "context": "Morgenthau left Germany in the 1930s and wrote in the US after the failure of Weimar democracy and the rise of Nazism.",
+   "quotes": [
+    {
+     "text": "the familiar story of Weber's advocacy of an ethics and politics of responsibility as opposed to an ethic of absolute ends",
+     "source": "williams-intro",
+     "page": "7",
+     "use": "Morgenthau's ethics of prudence come from Weber."
+    },
+    {
+     "text": "Morgenthau's more overarching concern with the fate of republican forms of government and American democracy in the light of his evaluation of the experience of Weimar Germany.",
+     "source": "williams-intro",
+     "page": "8",
+     "use": "Realism as a theory about democracy."
+    },
+    {
+     "text": "Interpretive treatments are always in danger of 'presentism', of reading their own concerns, inclinations, and theoretical orientation too easily onto past thinkers.",
+     "source": "williams-intro",
+     "page": "9",
+     "use": "Method point: how to read classic thinkers."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "schmitt",
+     "topic_hint": "concept of the political",
+     "why": "Morgenthau engaged Schmitt's ideas on the political, exception and decision."
+    },
+    {
+     "thinker_id": "weber",
+     "topic_hint": "ethic of responsibility",
+     "why": "Weber's ethic of responsibility underlies Morgenthau's prudence."
+    }
+   ],
+   "keywords": [
+    "Weber",
+    "Schmitt",
+    "Weimar",
+    "ethic of responsibility",
+    "presentism"
+   ]
+  },
+  {
+   "id": "morgenthau-two-schools",
+   "thinker": "Hans J. Morgenthau",
+   "thinker_id": "morgenthau",
+   "dates": "1904–1980",
+   "module": "Module 12",
+   "notes_anchor": "m12-two-schools",
+   "topic": "Realism vs utopianism: the two schools and human nature",
+   "themes": [
+    "human-nature",
+    "method",
+    "international"
+   ],
+   "position": "Morgenthau says realism works with human nature as it actually is, while the rival school believes human nature is good and endlessly improvable.",
+   "thought": "Morgenthau opens by saying a theory must be tested by facts, not abstract principles. Modern political thought is a contest between two schools. One believes a rational, moral order can be built now because people are good and can be reshaped. Realism thinks the world is the product of forces in human nature, so you must work with them. It therefore aims for the lesser evil, not the absolute good.",
+   "argument": [
+    "A theory is tested empirically: does it fit the facts?",
+    "Utopian school: human nature is good and malleable; failure comes from ignorance or bad institutions.",
+    "Realist school: conflict comes from forces inherent in human nature.",
+    "So realism seeks balance and the lesser evil, not perfection."
+   ],
+   "context": "Written in 1948 against interwar liberal idealism (League of Nations, legalism), which realists blamed for failing to stop the Second World War.",
+   "quotes": [
+    {
+     "text": "It assumes the essential goodness and infinite malleability of human nature, and blames the failure of the social order to measure up to the rational standards on lack of knowledge and understanding, obsolescent social institutions, or the depravity of certain isolated individuals or groups.",
+     "source": "morgenthau-pan",
+     "page": "3",
+     "use": "To describe the utopian/idealist school he opposes."
+    },
+    {
+     "text": "The other school believes that the world, imperfect as it is from the rational point of view, is the result of forces inherent in human nature. To improve the world one must work with those forces, not against them.",
+     "source": "morgenthau-pan",
+     "page": "3",
+     "use": "Realism's basic view of human nature."
+    },
+    {
+     "text": "This theoretical concern with human nature as it actually is, and with the historic processes as they actually take place, has earned for the theory presented here the name of realism.",
+     "source": "morgenthau-pan",
+     "page": "4",
+     "use": "Defining 'realism'."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Philosophically, his view of 'human nature' was attacked as at the very least reductionist and unduly pessimistic, and at worst as indefensibly deterministic.",
+     "source": "williams-intro",
+     "page": "2–3",
+     "use": "The critique of Morgenthau's human nature."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "waltz",
+     "topic_hint": "human nature vs structure",
+     "why": "Waltz says human nature cannot explain why war recurs; structure does."
+    },
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "state of nature",
+     "why": "Both start from a pessimistic view of human drives."
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "natural goodness and perfectibility",
+     "why": "The optimistic view of human nature realism rejects."
+    }
+   ],
+   "keywords": [
+    "realism",
+    "idealism",
+    "utopianism",
+    "human nature",
+    "lesser evil"
+   ]
+  },
+  {
+   "id": "morgenthau-objective-laws",
+   "thinker": "Hans J. Morgenthau",
+   "thinker_id": "morgenthau",
+   "dates": "1904–1980",
+   "module": "Module 12",
+   "notes_anchor": "m12-p1",
+   "topic": "Principle 1: politics is governed by objective laws rooted in human nature",
+   "themes": [
+    "method",
+    "human-nature"
+   ],
+   "position": "Morgenthau's first principle is that politics follows objective, unchanging laws that come from human nature, so a rational theory of politics is possible.",
+   "thought": "The first of the six principles is about method. Politics has laws, like society in general, and they are rooted in human nature. Human nature has not changed since ancient China, India and Greece. So old ideas are not out of date just because they are old. The theorist checks the facts and reconstructs what a rational statesman would do.",
+   "argument": [
+    "Politics obeys objective laws.",
+    "These laws come from human nature.",
+    "Human nature has not changed for millennia.",
+    "So a rational theory of international politics is possible, and old insights still hold."
+   ],
+   "context": "Morgenthau wanted to give the new US field of IR a theory after 1945; the six principles were added in later editions.",
+   "quotes": [
+    {
+     "text": "1. Political realism believes that politics, like society in general, is governed by objective laws that have their roots in human nature.",
+     "source": "morgenthau-pan",
+     "page": "4",
+     "use": "State principle 1 directly."
+    },
+    {
+     "text": "Human nature, in which the laws of politics have their roots, has not changed since the classical philosophies of China, India, and Greece endeavored to discover these laws.",
+     "source": "morgenthau-pan",
+     "page": "4",
+     "use": "Realism as timeless wisdom; links to Thucydides etc."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "waltz",
+     "topic_hint": "theory and regularities",
+     "why": "Waltz also wants a theory of regularities, but locates them in structure, not human nature."
+    },
+    {
+     "thinker_id": "weber",
+     "topic_hint": "ideal types",
+     "why": "Morgenthau's 'rational' foreign policy works like an ideal type."
+    }
+   ],
+   "keywords": [
+    "six principles",
+    "objective laws",
+    "human nature",
+    "theory"
+   ]
+  },
+  {
+   "id": "morgenthau-interest-power",
+   "thinker": "Hans J. Morgenthau",
+   "thinker_id": "morgenthau",
+   "dates": "1904–1980",
+   "module": "Module 12",
+   "notes_anchor": "m12-interest-power",
+   "topic": "Principle 2: interest defined as power; motives and ideology don't explain policy",
+   "themes": [
+    "international",
+    "state",
+    "method"
+   ],
+   "position": "Morgenthau holds that statesmen think and act in terms of 'interest defined as power', so we should judge foreign policy by its results, not by the leader's motives or ideology.",
+   "thought": "'Interest defined as power' is the main signpost of realism. It lets us understand politics as its own field and predict what states will do. Two fallacies must be avoided: looking at motives, and looking at ideological preferences. Good motives do not make good policy: Chamberlain meant well and helped cause war, while Churchill's policy was better. A realist theory is like a painted portrait: it shows the rational essence, not every accident.",
+   "argument": [
+    "Statesmen act in terms of interest defined as power; history confirms it.",
+    "Motives are hidden and do not correlate with the quality of policy.",
+    "Ideological preferences are also a poor guide.",
+    "So judge policy by whether it secures the national interest: rational policy is also prudent policy."
+   ],
+   "context": "Written after appeasement in the 1930s, which realists saw as well-meant but disastrous.",
+   "quotes": [
+    {
+     "text": "The main signpost that helps political realism to find its way through the landscape of international politics is the concept of interest defined in terms of power.",
+     "source": "morgenthau-pan",
+     "page": "5",
+     "use": "Core definition of realism's key concept."
+    },
+    {
+     "text": "We assume that statesmen think and act in terms of interest defined as power, and the evidence of history bears that assumption out.",
+     "source": "morgenthau-pan",
+     "page": "5",
+     "use": "The realist assumption about state behaviour."
+    },
+    {
+     "text": "Good motives give assurance against deliberately bad policies; they do not guarantee the moral goodness and political success of the policies they inspire.",
+     "source": "morgenthau-pan",
+     "page": "6",
+     "use": "Against judging policy by intentions (Chamberlain example)."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "His core concept of 'interest defined as power' appeared not only to provide, as he had claimed, an enduringly relevant map for making sense of the terrain of international politics, but also a particularly useful tool for thinking about the role of the United States in the world.",
+     "source": "williams-intro",
+     "page": "2",
+     "use": "Why the concept made Morgenthau famous."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "waltz",
+     "topic_hint": "power vs security",
+     "why": "Waltz: states seek security; power is only a means."
+    },
+    {
+     "thinker_id": "machiavelli",
+     "topic_hint": "raison d'état",
+     "why": "Both judge rulers by results, not intentions."
+    }
+   ],
+   "keywords": [
+    "interest defined as power",
+    "national interest",
+    "fallacy of motives",
+    "appeasement",
+    "Chamberlain"
+   ]
+  },
+  {
+   "id": "morgenthau-democracy-foreign-policy",
+   "thinker": "Hans J. Morgenthau",
+   "thinker_id": "morgenthau",
+   "dates": "1904–1980",
+   "module": "Module 12",
+   "notes_anchor": "m12-pathology",
+   "topic": "Democracy, popular emotion and irrational foreign policy",
+   "themes": [
+    "democracy",
+    "international"
+   ],
+   "position": "Morgenthau argues that democratic control tends to make foreign policy less rational, because leaders must stir popular emotions to win support.",
+   "thought": "Morgenthau separates what is desirable from what is possible. Rational policy is hard because personal weakness, ideology and popular emotion all distort it. Under democratic control, leaders must win mass support, which pushes them toward emotional and moralistic appeals. He also warns against 'demonology': blaming evil individuals instead of seeing the real power of states. McCarthyism, for example, swapped a real Russian threat for an imagined domestic one.",
+   "argument": [
+    "Rational foreign policy follows the national interest.",
+    "Democracy requires mobilising popular emotions.",
+    "Emotions and ideology distort judgement.",
+    "So democratic foreign policy is often less rational; demonology is one typical error."
+   ],
+   "context": "Cold War America: McCarthyism and the anti-communist crusade, and later Vietnam, which Morgenthau opposed.",
+   "quotes": [
+    {
+     "text": "Especially where foreign policy is conducted under the conditions of democratic control, the need to marshal popular emotions to the support of foreign policy cannot fail to impair the rationality of foreign policy itself.",
+     "source": "morgenthau-pan",
+     "page": "7",
+     "use": "Essays on democracy and foreign policy."
+    },
+    {
+     "text": "Political realism does not require, nor does it condone, indifference to political ideals and moral principles, but it requires indeed a sharp distinction between the desirable and the possible",
+     "source": "morgenthau-pan",
+     "page": "7",
+     "use": "Realism is not amoral; it separates ideals from what is possible."
+    },
+    {
+     "text": "it substituted the largely illusory threat of domestic subversion for the real threat of Russian power.",
+     "source": "morgenthau-pan",
+     "page": "9",
+     "use": "Example of 'demonology' (McCarthyism)."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "democracy and foreign affairs",
+     "why": "Tocqueville also doubted democracies' skill in foreign policy."
+    },
+    {
+     "thinker_id": "mudde-kaltwasser",
+     "topic_hint": "populism and democracy",
+     "why": "Populists mobilise exactly the popular emotion Morgenthau distrusts."
+    }
+   ],
+   "keywords": [
+    "democratic control",
+    "popular emotions",
+    "demonology",
+    "McCarthyism",
+    "rationality"
+   ]
+  },
+  {
+   "id": "morgenthau-morality-prudence",
+   "thinker": "Hans J. Morgenthau",
+   "thinker_id": "morgenthau",
+   "dates": "1904–1980",
+   "module": "Module 12",
+   "notes_anchor": "m12-morality",
+   "topic": "Principles 4–5: morality, prudence, and no nation owns the moral law",
+   "themes": [
+    "human-nature",
+    "international",
+    "state"
+   ],
+   "position": "Morgenthau says universal moral principles must be filtered through circumstances, prudence is the supreme political virtue, and no nation may claim its own morals are the moral law of the universe.",
+   "thought": "Realism is aware of the moral significance of political action. But a state cannot act like an individual who sacrifices himself for justice; it is responsible for its people. So political ethics judges action by its consequences. Principle 5 warns against identifying one's own nation's aims with God's will. That pride produces 'crusading frenzy' and destroys nations; thinking in terms of interest leads to moderation.",
+   "argument": [
+    "Moral principles cannot be applied to states in abstract form.",
+    "A state may not sacrifice its people for an abstract principle.",
+    "Prudence, weighing consequences, is the supreme political virtue.",
+    "Treating your own nation's morals as universal leads to crusades; interest-thinking brings moderation."
+   ],
+   "context": "A warning against Cold War ideological crusading, on both sides, in the nuclear age.",
+   "quotes": [
+    {
+     "text": "The individual may say for himself: \"Fiat justitia, pereat mundus (Let justice be done, even if the world perish),\" but the state has no right to say so in the name of those who are in its care.",
+     "source": "morgenthau-pan",
+     "page": "12",
+     "use": "State ethics differ from individual ethics."
+    },
+    {
+     "text": "Realism, then, considers prudence—the weighing of the consequences of alternative political actions—to be the supreme virtue in politics. Ethics in the abstract judges action by its conformity with the moral law; political ethics judges action by its political consequences.",
+     "source": "morgenthau-pan",
+     "page": "12",
+     "use": "Define realist political ethics."
+    },
+    {
+     "text": "That equation is also politically pernicious, for it is liable to engender the distortion in judgment which, in the blindness of crusading frenzy, destroys nations and civilizations—in the name of moral principle, ideal, or God himself.",
+     "source": "morgenthau-pan",
+     "page": "13",
+     "use": "Principle 5: against moral crusades."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "the familiar story of Weber's advocacy of an ethics and politics of responsibility as opposed to an ethic of absolute ends",
+     "source": "williams-intro",
+     "page": "7",
+     "use": "The Weberian roots of prudence."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "weber",
+     "topic_hint": "ethic of responsibility",
+     "why": "Same idea: judge politics by consequences."
+    },
+    {
+     "thinker_id": "machiavelli",
+     "topic_hint": "political vs private morality",
+     "why": "Both separate state ethics from private ethics."
+    }
+   ],
+   "keywords": [
+    "prudence",
+    "fiat justitia",
+    "political ethics",
+    "crusading",
+    "moderation",
+    "principle 5"
+   ]
+  },
+  {
+   "id": "morgenthau-autonomy-political",
+   "thinker": "Hans J. Morgenthau",
+   "thinker_id": "morgenthau",
+   "dates": "1904–1980",
+   "module": "Module 12",
+   "notes_anchor": "m12-autonomy",
+   "topic": "Principle 6: the autonomy of the political sphere vs legalism-moralism",
+   "themes": [
+    "method",
+    "international",
+    "human-nature"
+   ],
+   "position": "Morgenthau insists that politics is its own sphere with its own standard (power), and attacks the 'legalistic-moralistic approach' to international politics.",
+   "thought": "The economist asks about wealth, the lawyer about legality, the moralist about morality. The realist asks: how does this policy affect the power of the nation? Other standards matter, but they must not replace the political one. Real people are plural: a purely political man would be a beast, a purely moral man a fool. Morgenthau's examples (Finland 1939, China, Belgium 1914) show legal or moral reasoning leading states into bad policy.",
+   "argument": [
+    "Each sphere of life has its own standard.",
+    "Politics' standard is interest defined as power.",
+    "Legalism and moralism import the wrong standard into politics.",
+    "Human nature is plural, so realism does not deny other values; it just keeps them in their place."
+   ],
+   "context": "Against the interwar belief that international law and the League could replace power politics.",
+   "quotes": [
+    {
+     "text": "the political realist maintains the autonomy of the political sphere",
+     "source": "morgenthau-pan",
+     "page": "13",
+     "use": "State principle 6."
+    },
+    {
+     "text": "How does this policy affect the power of the nation?",
+     "source": "morgenthau-pan",
+     "page": "14",
+     "use": "The realist's one question."
+    },
+    {
+     "text": "A man who was nothing but \"political man\" would be a beast, for he would be completely lacking in moral restraints. A man who was nothing but \"moral man\" would be a fool, for he would be completely lacking in prudence.",
+     "source": "morgenthau-pan",
+     "page": "16",
+     "use": "Realism's pluralistic view of human nature."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "waltz",
+     "topic_hint": "autonomy of international politics",
+     "why": "Waltz says Morgenthau failed to apply autonomy to international politics; neorealism does."
+    },
+    {
+     "thinker_id": "schmitt",
+     "topic_hint": "the political",
+     "why": "Schmitt also defines a separate logic of 'the political'."
+    }
+   ],
+   "keywords": [
+    "autonomy of the political",
+    "legalistic-moralistic approach",
+    "political man",
+    "principle 6"
+   ]
+  },
+  {
+   "id": "morgenthau-power-nature",
+   "thinker": "Hans J. Morgenthau",
+   "thinker_id": "morgenthau",
+   "dates": "1904–1980",
+   "module": "Module 12",
+   "notes_anchor": "m12-power-nature",
+   "topic": "What is political power? A psychological relation; four distinctions",
+   "themes": [
+    "international",
+    "state"
+   ],
+   "position": "Morgenthau defines power as man's control over the minds and actions of other men, a psychological relation that is different from force.",
+   "thought": "International politics, like all politics, is a struggle for power, and power is always the immediate aim. Political power works through the minds of others: hope of benefits, fear of harm, or respect and love. Influence (persuasion) is not power; force is not power either, because actual violence means political power has given way. Nuclear weapons are so destructive that they are unusable as instruments of policy. Legitimate power is more effective than illegitimate power.",
+   "argument": [
+    "Power is control over the minds and actions of others.",
+    "It rests on expected benefits, fear, or respect/love.",
+    "Distinctions: power vs influence; power vs force; usable vs unusable power; legitimate vs illegitimate power.",
+    "War aims at a change in the enemy's mind, not territory as such."
+   ],
+   "context": "Written at the start of the nuclear age; the 6th edition (1985) adds the nuclear paradox.",
+   "quotes": [
+    {
+     "text": "International politics, like all politics, is a struggle for power. Whatever the ultimate aims of international politics, power is always the immediate aim.",
+     "source": "morgenthau-pan",
+     "page": "31",
+     "use": "Opening definition of international politics."
+    },
+    {
+     "text": "Political power is a psychological relation between those who exercise it and those over whom it is exercised.",
+     "source": "morgenthau-pan",
+     "page": "32",
+     "use": "Defining power."
+    },
+    {
+     "text": "Legitimate power, which can invoke a moral or legal justification for its exercise, is likely to be more effective than equivalent illegitimate power, which cannot be so justified.",
+     "source": "morgenthau-pan",
+     "page": "34",
+     "use": "Legitimacy matters even in power politics."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "waltz",
+     "topic_hint": "power as means",
+     "why": "Waltz treats power as a means to security, not an end."
+    },
+    {
+     "thinker_id": "weber",
+     "topic_hint": "power and legitimacy",
+     "why": "Weber's legitimate authority vs mere force."
+    },
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "power",
+     "why": "Hobbes's restless desire for power after power."
+    }
+   ],
+   "keywords": [
+    "struggle for power",
+    "psychological relation",
+    "influence vs power",
+    "force",
+    "legitimacy",
+    "nuclear paradox"
+   ]
+  },
+  {
+   "id": "morgenthau-animus-dominandi",
+   "thinker": "Hans J. Morgenthau",
+   "thinker_id": "morgenthau",
+   "dates": "1904–1980",
+   "module": "Module 12",
+   "notes_anchor": "m12-power",
+   "topic": "The universal struggle for power and the drive to dominate",
+   "themes": [
+    "human-nature",
+    "international"
+   ],
+   "position": "Morgenthau holds that the struggle for power is universal in time and space because the drive to dominate is common to all humans.",
+   "thought": "Morgenthau rejects the liberal hope that power politics is a passing accident of history. The drives to live, to propagate and to dominate are found in every human being. The drive to dominate appears in every human association, from the family to the state. So international politics is not different in kind from domestic politics. He quotes Thucydides: men rule wherever they can.",
+   "argument": [
+    "Liberals hoped to abolish power politics (Wilson, the UN, Noel-Baker).",
+    "But the struggle for power is a fact found everywhere in history.",
+    "It comes from the drive to dominate, part of human nature.",
+    "So international politics is of necessity power politics."
+   ],
+   "context": "Reaction against Wilsonian liberalism and the hopes placed in the United Nations in 1945–46.",
+   "quotes": [
+    {
+     "text": "the struggle for power is universal in time and space and is an undeniable fact of experience.",
+     "source": "morgenthau-pan",
+     "page": "38",
+     "use": "Power politics is permanent."
+    },
+    {
+     "text": "The drives to live, to propagate, and to dominate are common to all men.",
+     "source": "morgenthau-pan",
+     "page": "39",
+     "use": "Human nature as the root of power politics."
+    },
+    {
+     "text": "The essence of international politics is identical with its domestic counterpart.",
+     "source": "morgenthau-pan",
+     "page": "39",
+     "use": "Domestic and international politics are the same in kind."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "waltz",
+     "topic_hint": "animus dominandi",
+     "why": "Waltz rejects the lust for power as a sufficient cause of war."
+    },
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "state of nature",
+     "why": "Hobbes also derives conflict from human drives."
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "natural goodness",
+     "why": "Rousseau blames society, not nature, for domination."
+    }
+   ],
+   "keywords": [
+    "animus dominandi",
+    "drive to dominate",
+    "power politics",
+    "Thucydides",
+    "human nature"
+   ]
+  },
+  {
+   "id": "morgenthau-scientific-utopianism",
+   "thinker": "Hans J. Morgenthau",
+   "thinker_id": "morgenthau",
+   "dates": "1904–1980",
+   "module": "Module 12",
+   "notes_anchor": "m12-utopianism",
+   "topic": "Against 'scientific utopianism' and the method of the single cause",
+   "themes": [
+    "method",
+    "international"
+   ],
+   "position": "Morgenthau attacks the belief that international conflict is a solvable scientific problem with one cause, such as colonies, trade barriers or capitalism.",
+   "thought": "The liberal 'scientist' of international affairs treats conflict as the product of ignorance and error. He then looks for a single cause and a single cure. Bentham said free the colonies; free traders said remove tariffs; Marxists said abolish capitalism. Morgenthau says this is self-deception: international politics is complex and irrational. In domestic politics experience exposes the quack; in international politics it does not.",
+   "argument": [
+    "Rationalists think interests are naturally in harmony.",
+    "So conflict must come from ignorance or emotion.",
+    "They seek one cause of war and one remedy.",
+    "Reality is complex, so each 'solution' fails: today's solution is tomorrow's fallacy."
+   ],
+   "context": "Nineteenth-century liberal and socialist optimism, and twentieth-century faith in social science.",
+   "quotes": [
+    {
+     "text": "conflict is merely the product of ignorance and error.",
+     "source": "morgenthau-pan",
+     "page": "44",
+     "use": "Describing the liberal-rationalist view he rejects."
+    },
+    {
+     "text": "Hence, let us do away with capitalism, the Marxists would say, and we will no longer have war: socialism is peace.",
+     "source": "morgenthau-pan",
+     "page": "47",
+     "use": "Example of the 'method of the single cause'."
+    },
+    {
+     "text": "the pressure of the affected interests prevents the quack from being mistaken for the saviour.",
+     "source": "morgenthau-pan",
+     "page": "48",
+     "use": "Why the error survives in IR but not at home."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "smith",
+     "topic_hint": "harmony of interests",
+     "why": "Liberal free-trade optimism that Morgenthau mocks."
+    },
+    {
+     "thinker_id": "lenin",
+     "topic_hint": "imperialism",
+     "why": "The Marxist single cause of war: capitalism."
+    },
+    {
+     "thinker_id": "bentham",
+     "topic_hint": "colonies",
+     "why": "'Emancipate your colonies!' as a cure for war."
+    }
+   ],
+   "keywords": [
+    "scientific utopianism",
+    "single cause",
+    "harmony of interests",
+    "free trade",
+    "Marxism"
+   ]
+  },
+  {
+   "id": "waltz-neorealism-vs-realism",
+   "thinker": "Kenneth N. Waltz",
+   "thinker_id": "waltz",
+   "dates": "1924–2013",
+   "module": "Module 12",
+   "notes_anchor": "m12-revisions",
+   "topic": "Neorealism vs Morgenthau's realism: security, not power; structure, not human nature",
+   "themes": [
+    "international",
+    "method",
+    "human-nature"
+   ],
+   "position": "Waltz argues that states seek security, not power, and that war recurs because of the structure of the international system, not human nature.",
+   "thought": "Waltz keeps realism's main tenets but changes ends, means and causes. Morgenthau saw power as an end in itself, rooted in the human lust for power. Waltz says power is a means, and too much or too little is risky. The ultimate concern of states is security. Since the causes of war vary but wars keep happening, the constant cause must be the system's structure.",
+   "argument": [
+    "Morgenthau failed to apply the 'autonomy of politics' to international politics.",
+    "Unit-level causes (man, the state) vary, yet war recurs.",
+    "So add the effects of structure to unit-level explanations.",
+    "Neorealism rejects lust for power as a sufficient cause of war; states seek security."
+   ],
+   "context": "Cold War, 1988: Waltz defends his structural theory (1979) in a journal issue on the origins of war.",
+   "quotes": [
+    {
+     "text": "neorealism retains the main tenets of realpolitik, but means and ends are viewed differently, as are causes and effects.",
+     "source": "waltz-origins",
+     "page": "616",
+     "use": "Summarise how neorealism differs."
+    },
+    {
+     "text": "In crucial situations, however, the ultimate concern of states is not for power but for security.",
+     "source": "waltz-origins",
+     "page": "616",
+     "use": "States seek security, not power."
+    },
+    {
+     "text": "Neorealism contends that international politics can be understood only if the effects of structure are added to the unit-level explanations of traditional realism.",
+     "source": "waltz-origins",
+     "page": "617",
+     "use": "Why structure matters."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "The most influential expression of this rationalist turn in IR was of course the neorealism developed by Kenneth Waltz.",
+     "source": "williams-intro",
+     "page": "3",
+     "use": "Williams on Waltz's place in IR."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "morgenthau",
+     "topic_hint": "animus dominandi",
+     "why": "Morgenthau roots war in the drive to dominate; Waltz in anarchy."
+    },
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "state of nature",
+     "why": "Anarchy as a state of war resembles Hobbes's state of nature."
+    }
+   ],
+   "keywords": [
+    "neorealism",
+    "structural realism",
+    "security",
+    "power as means",
+    "Morgenthau"
+   ]
+  },
+  {
+   "id": "waltz-three-images",
+   "thinker": "Kenneth N. Waltz",
+   "thinker_id": "waltz",
+   "dates": "1924–2013",
+   "module": "Module 12",
+   "notes_anchor": "m12-images",
+   "topic": "The three images: why man and the state cannot explain recurring war",
+   "themes": [
+    "international",
+    "method",
+    "human-nature"
+   ],
+   "position": "Waltz holds that first-image (human nature) and second-image (type of state) explanations fail because war recurs while those causes vary; only the third image, the system, explains the recurrence.",
+   "thought": "Waltz groups theories of war into three images: man, the state, and the international system. Morgenthau explains war by human nature; liberals and Marxists explain it by the type of state. But wars recur even though their causes differ. Something constant must be at work: the anarchic structure. Theory explains regularities, not accidents like Cleopatra's nose.",
+   "argument": [
+    "Theory deals in regularities, not accidents.",
+    "First image: human nature (Morgenthau). Second image: bad states (liberals, Marxists).",
+    "Both fail: war happens with all kinds of people and states.",
+    "Third image: anarchy is the permissive cause that is always present."
+   ],
+   "context": "Builds on Man, the State, and War (1959) and Theory of International Politics (1979).",
+   "quotes": [
+    {
+     "text": "Theory obviously cannot explain the accidental or account for unexpected events; it deals in regularities and repetitions",
+     "source": "waltz-origins",
+     "page": "615",
+     "use": "What a theory of war can and cannot do."
+    },
+    {
+     "text": "one must wonder why wars occur repeatedly even though their causes vary.",
+     "source": "waltz-origins",
+     "page": "617",
+     "use": "The puzzle that leads to the third image."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "What Morgenthau was not, damningly in Waltz's view, was a 'third image' theorist of the impact and determinations of the international system",
+     "source": "williams-intro",
+     "page": "4",
+     "use": "Williams on how Waltz classified Morgenthau."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "morgenthau",
+     "topic_hint": "human nature",
+     "why": "Classic first-image explanation."
+    },
+    {
+     "thinker_id": "lenin",
+     "topic_hint": "imperialism",
+     "why": "Second-image claim that capitalism causes war."
+    }
+   ],
+   "keywords": [
+    "three images",
+    "first image",
+    "second image",
+    "third image",
+    "levels of analysis",
+    "Cleopatra's nose"
+   ]
+  },
+  {
+   "id": "waltz-anarchy-security-dilemma",
+   "thinker": "Kenneth N. Waltz",
+   "thinker_id": "waltz",
+   "dates": "1924–2013",
+   "module": "Module 12",
+   "notes_anchor": "m12-security-dilemma",
+   "topic": "Anarchy, self-help and the security dilemma",
+   "themes": [
+    "international",
+    "state"
+   ],
+   "position": "Waltz argues that because there is no world government, states must provide for their own security, and their defensive moves frighten others: the security dilemma.",
+   "thought": "The essential feature of the international system is anarchy: no central monopoly of legitimate force. States are treated as unitary actors that want at least to survive. In anarchy each must look after itself, and threats are everywhere. What makes one state feel safe makes another worried. So even states that only want security end up in a state of war; war is normal and peace is fragile.",
+   "argument": [
+    "Anarchy = no central authority with a monopoly of force.",
+    "Each state must provide for its own security (self-help).",
+    "One state's arms are another's threat: the security dilemma.",
+    "So conflict follows even without aggressive motives: 'war is normal'."
+   ],
+   "context": "Cold War arms race between the US and the USSR.",
+   "quotes": [
+    {
+     "text": "The essential structural quality of the system is anarchy—the absence of a central monopoly of legitimate force.",
+     "source": "waltz-origins",
+     "page": "618",
+     "use": "Define anarchy."
+    },
+    {
+     "text": "In an anarchic domain, the source of one's own comfort is the source of another's worry.",
+     "source": "waltz-origins",
+     "page": "619",
+     "use": "The security dilemma in one line."
+    },
+    {
+     "text": "In an anarchic domain, a state of war exists if all parties lust for power. But so too will a state of war exist if all states seek only to ensure their own safety.",
+     "source": "waltz-origins",
+     "page": "620",
+     "use": "War follows from structure, not motives."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "state of nature",
+     "why": "Hobbes's war of all against all among sovereigns."
+    },
+    {
+     "thinker_id": "weber",
+     "topic_hint": "monopoly of legitimate force",
+     "why": "Waltz's anarchy is the absence of Weber's state at world level."
+    },
+    {
+     "thinker_id": "morgenthau",
+     "topic_hint": "lust for power",
+     "why": "Morgenthau needs aggressive human nature; Waltz does not."
+    }
+   ],
+   "keywords": [
+    "anarchy",
+    "self-help",
+    "security dilemma",
+    "survival",
+    "unitary actors"
+   ]
+  },
+  {
+   "id": "waltz-structure-market",
+   "thinker": "Kenneth N. Waltz",
+   "thinker_id": "waltz",
+   "dates": "1924–2013",
+   "module": "Module 12",
+   "notes_anchor": "m12-structure",
+   "topic": "Structure and the market analogy: a theory of the system, not of foreign policy",
+   "themes": [
+    "method",
+    "international",
+    "markets"
+   ],
+   "position": "Waltz holds that structure explains why different states behave alike, just as market theory explains firms' behaviour without a theory of each firm.",
+   "thought": "Systems theories explain why different units behave similarly. Structure is defined by anarchy and by the number of great powers. A theory of international politics does not need a theory of foreign policy, just as market theory does not need a theory of the firm. So neorealism makes international politics autonomous, which makes a theory of it possible.",
+   "argument": [
+    "Structure = ordering principle (anarchy) + distribution of capabilities.",
+    "Structure changes only when the number of great powers changes.",
+    "Structure shapes and shoves states toward similar behaviour.",
+    "Like a market, the system can be theorised without studying each unit."
+   ],
+   "context": "Waltz borrowed from microeconomics to make IR more scientific and parsimonious.",
+   "quotes": [
+    {
+     "text": "neorealism establishes the autonomy of international politics and thus makes a theory about it possible.",
+     "source": "waltz-origins",
+     "page": "616",
+     "use": "Why neorealism counts as a theory."
+    },
+    {
+     "text": "Changes of structure and hence of system occur with variations in the number of great powers.",
+     "source": "waltz-origins",
+     "page": "618",
+     "use": "What structure is."
+    },
+    {
+     "text": "An international-political theory does not imply or require a theory of foreign policy any more than a market theory implies or requires a theory of the firm.",
+     "source": "waltz-origins",
+     "page": "618",
+     "use": "The market analogy."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "smith",
+     "topic_hint": "market",
+     "why": "Waltz's structure works like the market's invisible hand on firms."
+    },
+    {
+     "thinker_id": "durkheim",
+     "topic_hint": "social facts",
+     "why": "Structure as a constraint external to the units."
+    },
+    {
+     "thinker_id": "morgenthau",
+     "topic_hint": "autonomy of the political",
+     "why": "Waltz says Morgenthau failed to apply autonomy to the international level."
+    }
+   ],
+   "keywords": [
+    "structure",
+    "systems theory",
+    "market analogy",
+    "autonomy of international politics",
+    "parsimony"
+   ]
+  },
+  {
+   "id": "waltz-bipolarity",
+   "thinker": "Kenneth N. Waltz",
+   "thinker_id": "waltz",
+   "dates": "1924–2013",
+   "module": "Module 12",
+   "notes_anchor": "m12-polarity",
+   "topic": "Bipolarity vs multipolarity: why the bipolar world is more stable",
+   "themes": [
+    "international"
+   ],
+   "position": "Waltz argues that a bipolar system is more stable than a multipolar one, because in bipolarity dangers are clear and each superpower knows it must face them itself.",
+   "thought": "In a multipolar world, alliances make states dependent on each other, so one state's quarrel drags in all (1914). The main danger is miscalculation. In a bipolar world each superpower relies on itself, and it is never in doubt who threatens whom. The danger is overreaction, but this is less likely to cause major war. Success in alliances can even lead to failure.",
+   "argument": [
+    "Multipolarity: interdependence of allies, diffused dangers, confused responses.",
+    "So miscalculation leads to war, as in 1914.",
+    "Bipolarity: self-dependence, clear dangers, certainty about who must respond.",
+    "So bipolarity is more stable, despite the risk of overreaction."
+   ],
+   "context": "The US–Soviet Cold War, compared with the multipolar Europe that went to war in 1914.",
+   "quotes": [
+    {
+     "text": "In the great-power politics of a bipolar world, who is a danger to whom is never in doubt.",
+     "source": "waltz-origins",
+     "page": "622",
+     "use": "Clarity under bipolarity."
+    },
+    {
+     "text": "Miscalculation by some or all of the great powers is a source of danger in a multipolar world; overreaction by either or both of the great powers is a source of danger in a bipolar world.",
+     "source": "waltz-origins",
+     "page": "623",
+     "use": "Compare the two systems."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "morgenthau",
+     "topic_hint": "balance of power",
+     "why": "Morgenthau's balance of power is a policy; Waltz's is a structural outcome."
+    },
+    {
+     "thinker_id": "lenin",
+     "topic_hint": "imperialism and 1914",
+     "why": "Lenin explains 1914 by capitalism; Waltz by multipolar alliances."
+    }
+   ],
+   "keywords": [
+    "bipolarity",
+    "multipolarity",
+    "1914",
+    "miscalculation",
+    "overreaction",
+    "balance of power"
+   ]
+  },
+  {
+   "id": "waltz-nuclear-deterrence",
+   "thinker": "Kenneth N. Waltz",
+   "thinker_id": "waltz",
+   "dates": "1924–2013",
+   "module": "Module 12",
+   "notes_anchor": "m12-nuclear",
+   "topic": "Nuclear weapons and deterrence: why the Cold War stayed cold",
+   "themes": [
+    "international",
+    "state"
+   ],
+   "position": "Waltz argues that nuclear weapons make major war among nuclear states almost impossible, because no gain is worth the risk of losing even one city.",
+   "thought": "Nuclear weapons reverse many conventional causes of war. In a conventional world you attack if success is probable; in a nuclear world only if success is assured. Uncertainty about the response, not certainty, is enough to deter. This is a unit-level change that dramatically reduces a structural effect. So the probability of major war between nuclear states approaches zero.",
+   "argument": [
+    "Conventional war: attack if you will probably win.",
+    "Nuclear war: the cost of even a small chance of retaliation is too high.",
+    "Uncertainty of response is enough to deter.",
+    "So nuclear weapons dampen the war-causing effect of anarchy."
+   ],
+   "context": "Late Cold War (1988), when nuclear deterrence had kept peace between the superpowers for four decades.",
+   "quotes": [
+    {
+     "text": "In a conventional world, a country can sensibly attack if it believes that success is probable. In a nuclear world, a country cannot sensibly attack unless it believes that success is assured.",
+     "source": "waltz-origins",
+     "page": "626",
+     "use": "The logic of deterrence."
+    },
+    {
+     "text": "A unit-level change has dramatically reduced a structural effect.",
+     "source": "waltz-origins",
+     "page": "627",
+     "use": "Nuclear weapons as an exception within the theory."
+    },
+    {
+     "text": "The probability of major war among states having nuclear weapons approaches zero.",
+     "source": "waltz-origins",
+     "page": "627",
+     "use": "Strong claim for essays on peace."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "morgenthau",
+     "topic_hint": "nuclear paradox",
+     "why": "Morgenthau: nuclear force is unusable as an instrument of policy."
+    },
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "fear and peace",
+     "why": "Peace through fear, as in Hobbes's covenant."
+    }
+   ],
+   "keywords": [
+    "nuclear deterrence",
+    "absolute weapons",
+    "uncertainty",
+    "Cold War",
+    "unit-level change"
+   ]
+  },
+  {
+   "id": "waltz-cold-war-origins",
+   "thinker": "Kenneth N. Waltz",
+   "thinker_id": "waltz",
+   "dates": "1924–2013",
+   "module": "Module 12",
+   "notes_anchor": "m12-coldwar",
+   "topic": "Who started the Cold War? The wrong question",
+   "themes": [
+    "international",
+    "method"
+   ],
+   "position": "Waltz holds that the Cold War came from the structure of a bipolar, anarchic world, so the right question is what, not who, started it.",
+   "thought": "Historians argue about whether Stalin or Truman was to blame. Waltz says this misses the point. Two superpowers in an anarchic system will compete whatever their leaders or ideologies. Cold wars come from anarchy, and hot wars come from cold wars. Nuclear weapons kept this one's temperature low.",
+   "argument": [
+    "Blame-seeking looks at units (leaders, regimes).",
+    "Bipolar anarchy makes rivalry between the two poles inevitable.",
+    "So structure, not persons, caused the Cold War.",
+    "Nuclear weapons kept it from becoming hot."
+   ],
+   "context": "Debate among historians (orthodox vs revisionist) on who was to blame for the Cold War.",
+   "quotes": [
+    {
+     "text": "The origins of hot wars lie in cold wars, and the origins of cold wars are found in the anarchic ordering of the international arena.",
+     "source": "waltz-origins",
+     "page": "620",
+     "use": "Structural cause of war."
+    },
+    {
+     "text": "The proper question is what, not who, started the Cold War.",
+     "source": "waltz-origins",
+     "page": "628",
+     "use": "Punchy line against blaming leaders."
+    },
+    {
+     "text": "Hot wars originate in the structure of international politics. So does the Cold War, with its temperature kept low by the presence of nuclear weapons.",
+     "source": "waltz-origins",
+     "page": "628",
+     "use": "Waltz's conclusion."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "morgenthau",
+     "topic_hint": "demonology",
+     "why": "Morgenthau also warns against blaming evil individuals."
+    },
+    {
+     "thinker_id": "williams",
+     "topic_hint": "second vs third image",
+     "why": "Williams notes the second/third image divide is now eroding."
+    }
+   ],
+   "keywords": [
+    "Cold War",
+    "structure",
+    "blame",
+    "what not who",
+    "hot wars"
+   ]
+  },
+  {
+   "id": "mudde-kaltwasser-contested",
+   "thinker": "Cas Mudde & Cristóbal Rovira Kaltwasser",
+   "thinker_id": "mudde-kaltwasser",
+   "dates": "b. 1967 / b. 1976",
+   "module": "Module 13",
+   "notes_anchor": "m13-contested",
+   "topic": "Populism as a contested concept: why define it at all?",
+   "themes": [
+    "democracy",
+    "method"
+   ],
+   "position": "Mudde and Kaltwasser say populism is one of the most contested concepts in social science, usually a negative label for others, but a precise minimal definition is still possible.",
+   "thought": "Populism means different things in Europe (anti-immigration) and Latin America (clientelism, bad economics). Almost nobody calls themselves a populist; it is a label pinned on opponents. Some scholars therefore want to drop the word. Mudde and Kaltwasser instead aim for a definition that catches all major cases but excludes non-populist ones. Use this as the opening move in any populism essay.",
+   "argument": [
+    "The term is used in very different ways in different regions.",
+    "It is ascribed to others, usually as an insult.",
+    "A full consensus is impossible.",
+    "But a minimal definition that includes all cases and excludes others is feasible."
+   ],
+   "context": "Written in 2013, after the rise of the European radical right and the Latin American left populists (Chávez, Morales).",
+   "quotes": [
+    {
+     "text": "POPULISM is one of the most contested concepts in the social sciences.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "493",
+     "use": "Opening line for a populism essay."
+    },
+    {
+     "text": "populism is a label seldom claimed by people or organizations themselves. Instead, it is ascribed to others, most often as a distinctly negative label.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "493",
+     "use": "Populism as a pejorative label."
+    },
+    {
+     "text": "what is feasible is to create a definition that is able to capture accurately the core of all major past and present manifestations of populism, while still being precise enough to exclude clearly non-populist phenomena.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "494",
+     "use": "Why a minimal definition is still worth having."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "More often the word 'populist' is ascribed to people and movements by others (usually with a pejorative connotation)",
+     "source": "popp-madsen-populism-deck",
+     "page": "slide 3",
+     "use": "The lecturer's version of the same point."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "laclau",
+     "topic_hint": "populism as political logic",
+     "why": "Laclau's broad definition is what M&K find too inclusive."
+    },
+    {
+     "thinker_id": "muller",
+     "topic_hint": "moral anti-pluralism",
+     "why": "Müller's definition is narrower and openly normative."
+    }
+   ],
+   "keywords": [
+    "contested concept",
+    "pejorative",
+    "minimal definition",
+    "ideational approach"
+   ]
+  },
+  {
+   "id": "mudde-kaltwasser-definition",
+   "thinker": "Cas Mudde & Cristóbal Rovira Kaltwasser",
+   "thinker_id": "mudde-kaltwasser",
+   "dates": "b. 1967 / b. 1976",
+   "module": "Module 13",
+   "notes_anchor": "m13-definition",
+   "topic": "The definition: a thin-centred ideology of pure people vs corrupt elite",
+   "themes": [
+    "democracy",
+    "nation"
+   ],
+   "position": "Mudde and Kaltwasser define populism as a thin-centred ideology that splits society into 'the pure people' and 'the corrupt elite' and says politics should express the general will of the people.",
+   "thought": "This is the most-cited definition of populism. Every populism praises 'the people' and attacks an elite. The split is moral and Manichean (good vs evil), and both camps are treated as homogeneous. Politics should then follow the people's general will. The definition is ideational: populism is a set of ideas, not a style, strategy or economic policy.",
+   "argument": [
+    "All populisms appeal to 'the people' and are anti-elitist (Canovan).",
+    "Society is split into two homogeneous, antagonistic camps.",
+    "The split is moral: pure vs corrupt.",
+    "Politics should express the volonté générale of the people."
+   ],
+   "context": "Builds on Mudde (2004) and Canovan (1981); it became the standard 'ideational approach' in comparative politics.",
+   "quotes": [
+    {
+     "text": "as a thin-centered ideology that considers society to be ultimately separated into two homogeneous and antagonistic camps, \"the pure people\" versus \"the corrupt elite,\" and which argues that politics should be an expression of the volonté générale (general will) of the people",
+     "source": "mudde-kaltwasser-populism",
+     "page": "498",
+     "use": "THE definition. Quoted from Mudde 2004: 543; cite as M&K 2013: 498."
+    },
+    {
+     "text": "[a]ll forms of populism without exception involve some kind of exaltation and appeal to \"the people,\" and all are in one sense or another anti-elitist",
+     "source": "mudde-kaltwasser-populism",
+     "page": "498",
+     "use": "Canovan (1981: 294), quoted by M&K: the common core."
+    },
+    {
+     "text": "Populism has three core concepts: the people, the elite, and the general will.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "500",
+     "use": "Structure an essay around the three core concepts."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Society is ultimately split into two groups – the 'people' and the 'elite'",
+     "source": "popp-madsen-populism-deck",
+     "page": "slide 7",
+     "use": "Lecture summary of the core."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "schmitt",
+     "topic_hint": "homogeneity",
+     "why": "Schmitt's homogeneous people prefigures the populist 'pure people'."
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "general will",
+     "why": "The populist general will is borrowed from Rousseau."
+    },
+    {
+     "thinker_id": "muller",
+     "topic_hint": "definition",
+     "why": "Müller adds that populists claim a moral monopoly of representation."
+    }
+   ],
+   "keywords": [
+    "thin-centred ideology",
+    "pure people",
+    "corrupt elite",
+    "general will",
+    "Manichean",
+    "Canovan"
+   ]
+  },
+  {
+   "id": "mudde-kaltwasser-thin-ideology",
+   "thinker": "Cas Mudde & Cristóbal Rovira Kaltwasser",
+   "thinker_id": "mudde-kaltwasser",
+   "dates": "b. 1967 / b. 1976",
+   "module": "Module 13",
+   "notes_anchor": "m13-thin",
+   "topic": "Thin vs thick ideology: populism needs a host (left or right)",
+   "themes": [
+    "democracy",
+    "method"
+   ],
+   "position": "Mudde and Kaltwasser argue populism is 'thin': it has no full programme, so it always attaches to a host ideology, left or right.",
+   "thought": "Thick ideologies like liberalism, socialism or fascism answer all major political questions. Populism does not, so it combines with other ideas: nativism on the right, socialism on the left. This explains why populism looks so different across cases. It is also not tied to left or right, and should not be confused with clientelism, which is a strategy.",
+   "argument": [
+    "Thick ideologies offer full answers; populism has a 'restricted morphology'.",
+    "So it attaches to host ideologies.",
+    "This makes it malleable: left or right, agrarian, socio-economic or xenophobic.",
+    "It is a 'mental map' for reading politics, not a coherent tradition."
+   ],
+   "context": "Uses Michael Freeden's (1996) morphological approach to ideologies.",
+   "quotes": [
+    {
+     "text": "populism has a restricted morphology, which necessarily appears attached to—and sometimes is even assimilated into—existing ideological families.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "498",
+     "use": "Why populism needs a host ideology."
+    },
+    {
+     "text": "populism must be understood as a kind of mental map through which individuals analyse and comprehend political reality.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "498–499",
+     "use": "Populism as a way of seeing politics (runs over the page break)."
+    },
+    {
+     "text": "The only probable similarity between clientelism and populism is that both are orthogonal to the left–right distinction.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "500",
+     "use": "Populism is neither left nor right."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "A 'thin-centered ideology' does not contain a comprehensive set of ideas on all important political questions.",
+     "source": "popp-madsen-populism-deck",
+     "page": "slide 5",
+     "use": "Lecture definition of 'thin'."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "payne",
+     "topic_hint": "fascism",
+     "why": "Fascism is a thick ideology; populism is thin."
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "liberalism",
+     "why": "Liberalism as a thick ideology populism can attach to or attack."
+    }
+   ],
+   "keywords": [
+    "thin-centred ideology",
+    "thick ideology",
+    "host ideology",
+    "Freeden",
+    "left and right",
+    "clientelism"
+   ]
+  },
+  {
+   "id": "mudde-kaltwasser-ex-negativo",
+   "thinker": "Cas Mudde & Cristóbal Rovira Kaltwasser",
+   "thinker_id": "mudde-kaltwasser",
+   "dates": "b. 1967 / b. 1976",
+   "module": "Module 13",
+   "notes_anchor": "m13-exnegativo",
+   "topic": "Definition ex negativo: populism vs elitism and pluralism",
+   "themes": [
+    "democracy",
+    "method"
+   ],
+   "position": "Mudde and Kaltwasser show populism has two opposites: elitism, which reverses the moral roles, and pluralism, which rejects the two-camp split altogether.",
+   "thought": "A concept is only useful if it also excludes something. Elitism shares populism's two-camp, moral view of society but flips it: the elite is good and the people are dangerous. Pluralism says society has many groups with different interests, and power must be shared. Populism and elitism are both monist; pluralism is the liberal-democratic alternative. This answers the charge that the definition fits every politician.",
+   "argument": [
+    "Concepts must include and exclude (Sartori).",
+    "Elitism: same split, opposite moral values.",
+    "Pluralism: many groups, shared power, compromise.",
+    "So populism is a distinct, falsifiable category."
+   ],
+   "context": "Responds to critics who say discursive definitions (especially Laclau's) make all politics populist.",
+   "quotes": [
+    {
+     "text": "our definition of populism only makes sense if there is a non-populism. There are at least two direct opposites of populism, as defined here: elitism and pluralism.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "499",
+     "use": "Defining populism by its opposites."
+    },
+    {
+     "text": "elitists believe that the people are dangerous, dishonest, and vulgar, and that the elite are superior not only in moral, but also in cultural and intellectual terms",
+     "source": "mudde-kaltwasser-populism",
+     "page": "499",
+     "use": "What elitism is."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Pluralism: Society is divided into many different groups, not just the elites and the people. Power must be shared between different groups.",
+     "source": "popp-madsen-populism-deck",
+     "page": "slide 8",
+     "use": "Lecture table of the three positions."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "laclau",
+     "topic_hint": "all politics is populist",
+     "why": "M&K say this is exactly the over-broad definition to avoid."
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "minority rights",
+     "why": "Pluralist liberalism protects minorities against the majority."
+    }
+   ],
+   "keywords": [
+    "ex negativo",
+    "elitism",
+    "pluralism",
+    "monism",
+    "Manichean",
+    "Sartori"
+   ]
+  },
+  {
+   "id": "mudde-kaltwasser-the-people",
+   "thinker": "Cas Mudde & Cristóbal Rovira Kaltwasser",
+   "thinker_id": "mudde-kaltwasser",
+   "dates": "b. 1967 / b. 1976",
+   "module": "Module 13",
+   "notes_anchor": "m13-people",
+   "topic": "'The people': sovereign, common people, nation",
+   "themes": [
+    "nation",
+    "democracy"
+   ],
+   "position": "Mudde and Kaltwasser say 'the people' is a flexible construction used in three meanings: the sovereign people, the common people, and the people as nation.",
+   "thought": "'The people' is vague, and that vagueness is a strength (Laclau). It usually means the sovereign people (democracy's source of power), the common people (the poor, the excluded), or the nation (often ethnic). On the right, populism fuses with nativism: a 'marriage of convenience'. In Latin America the appeal to 'the people' rather than 'the working class' let leaders build multi-class movements.",
+   "argument": [
+    "'The people' is a construction with flexible content.",
+    "Three meanings: sovereign, common people, nation.",
+    "Each links to a secondary feature: authenticity, status, nationality.",
+    "On the European right this becomes ethnic nativism."
+   ],
+   "context": "Examples: Perón's descamisados, the US People's Party, Europe's radical right.",
+   "quotes": [
+    {
+     "text": "it is most often used in one (or a combination) of the following three meanings: the people as sovereign, the common people, and peoples as nations.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "501",
+     "use": "The three meanings of 'the people'."
+    },
+    {
+     "text": "it was exactly because they appealed to the notion of 'the people', rather than employing the Marxist concept of the working class, that populist actors were so successful in many places.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "496",
+     "use": "Why 'the people' beats 'class' (Latin America)."
+    },
+    {
+     "text": "This means that populism and nativism are nowadays experiencing a kind of marriage of convenience in Europe.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "502",
+     "use": "Right-wing populism and the nation."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "The people is ordinary, hard-working, everyday people",
+     "source": "popp-madsen-populism-deck",
+     "page": "slide 7",
+     "use": "Lecture's description of the populist people."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "laclau",
+     "topic_hint": "empty signifier",
+     "why": "Laclau explains why the vague 'people' is powerful."
+    },
+    {
+     "thinker_id": "schmitt",
+     "topic_hint": "homogeneity",
+     "why": "Schmitt's democracy needs a homogeneous people and excludes the foreign."
+    },
+    {
+     "thinker_id": "marx",
+     "topic_hint": "class",
+     "why": "Populism replaces class with 'the people'."
+    }
+   ],
+   "keywords": [
+    "the people",
+    "sovereign people",
+    "common people",
+    "nation",
+    "nativism",
+    "heartland"
+   ]
+  },
+  {
+   "id": "mudde-kaltwasser-the-elite",
+   "thinker": "Cas Mudde & Cristóbal Rovira Kaltwasser",
+   "thinker_id": "mudde-kaltwasser",
+   "dates": "b. 1967 / b. 1976",
+   "module": "Module 13",
+   "notes_anchor": "m13-elite",
+   "topic": "'The elite': a moral, not situational, category",
+   "themes": [
+    "democracy",
+    "inequality"
+   ],
+   "position": "Mudde and Kaltwasser argue that the populist elite is defined morally (corrupt), not by position, which is why populists in power can keep attacking 'the elite'.",
+   "thought": "The key line between people and elite is moral: pure vs corrupt. The elite can be political, economic, cultural or media figures. Because the line is moral, populists in government can still claim that hidden forces block the people's will. This is Hofstadter's 'paranoid style'. The US right's 'latte drinking and Volvo driving East Coast liberals' shows a cultural definition of the elite.",
+   "argument": [
+    "The people/elite distinction is moral.",
+    "The elite can be political, economic, cultural, media.",
+    "Being in power does not make populists 'elite', because the line is moral.",
+    "So populists in office blame shadowy forces: the paranoid style."
+   ],
+   "context": "Examples: Haider's FPÖ and the media, Chávez, Mečiar, Palin and the Tea Party.",
+   "quotes": [
+    {
+     "text": "Obviously, the main distinction is moral, as the distinction is between the pure people and the corrupt elite.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "502",
+     "use": "The elite is defined morally."
+    },
+    {
+     "text": "this ignores both the essence of the distinction between the people and the elite, which is moral and not situational, and the resourcefulness of populist leaders.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "503",
+     "use": "Why populists in power stay anti-elite."
+    },
+    {
+     "text": "contemporary American right-wing populists like Sarah Palin and the Tea Party will describe the elite as latte drinking and Volvo driving East Coast liberals",
+     "source": "mudde-kaltwasser-populism",
+     "page": "504",
+     "use": "Example of a cultural elite."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "The elite is always corrupt and self-interested; the people are always good and virtuous",
+     "source": "popp-madsen-populism-deck",
+     "page": "slide 7",
+     "use": "Lecture summary."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "marx",
+     "topic_hint": "ruling class",
+     "why": "Marx defines the elite by economic position, not morality."
+    },
+    {
+     "thinker_id": "schmitt",
+     "topic_hint": "parliament as antechamber of invisible rulers",
+     "why": "Schmitt also sees hidden powers behind parliament."
+    }
+   ],
+   "keywords": [
+    "corrupt elite",
+    "moral distinction",
+    "paranoid style",
+    "Hofstadter",
+    "anti-establishment"
+   ]
+  },
+  {
+   "id": "mudde-kaltwasser-general-will",
+   "thinker": "Cas Mudde & Cristóbal Rovira Kaltwasser",
+   "thinker_id": "mudde-kaltwasser",
+   "dates": "b. 1967 / b. 1976",
+   "module": "Module 13",
+   "notes_anchor": "m13-generalwill",
+   "topic": "The general will: Rousseau, direct democracy and the populist leader",
+   "themes": [
+    "democracy"
+   ],
+   "position": "Mudde and Kaltwasser show that populists borrow Rousseau's general will, which gives them an affinity with direct democracy and referendums.",
+   "thought": "The third core concept is the general will. Populists draw on Rousseau's distinction between the general will and the will of all. If the people are pure and one, there must be one general will. The politician's task is then simple: see it and act on it. That is why populists like referendums and direct links between leader and people, and distrust representative institutions.",
+   "argument": [
+    "Rousseau: the general will vs the will of all.",
+    "The monist split implies one general will exists.",
+    "Politicians should simply see it and carry it out (Canovan).",
+    "So populism has an 'elective affinity' with direct democracy."
+   ],
+   "context": "Latin American populists (Fujimori, Correa, Chávez) changed constitutions by referendum.",
+   "quotes": [
+    {
+     "text": "By making use of this notion, populist actors and constituencies allude to a particular conception of the political, which is closely linked to the work of Jean-Jacques Rousseau.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "504",
+     "use": "Link populism to Rousseau."
+    },
+    {
+     "text": "enlightened enough to see what the general will is, and charismatic enough to form individual citizens into a cohesive community that can be counted on to will it",
+     "source": "mudde-kaltwasser-populism",
+     "page": "505",
+     "use": "Canovan (2005: 115), quoted by M&K: the populist leader's task."
+    },
+    {
+     "text": "Hence, it can be argued that there is an elective affinity between populism and direct democracy",
+     "source": "mudde-kaltwasser-populism",
+     "page": "505",
+     "use": "Populism and referendums."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Populism involves a belief that the mechanisms of liberal democracy are insufficient to allow the people to rule",
+     "source": "popp-madsen-populism-deck",
+     "page": "slide 9",
+     "use": "Lecture: populism and representation."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "general will",
+     "why": "The source of the idea."
+    },
+    {
+     "thinker_id": "schmitt",
+     "topic_hint": "identity of governed and governing",
+     "why": "Schmitt reads Rousseau's general will as homogeneity."
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "representative government",
+     "why": "Mill's representative democracy filters the popular will."
+    }
+   ],
+   "keywords": [
+    "general will",
+    "volonté générale",
+    "Rousseau",
+    "direct democracy",
+    "referendum",
+    "Canovan"
+   ]
+  },
+  {
+   "id": "mudde-kaltwasser-democracy",
+   "thinker": "Cas Mudde & Cristóbal Rovira Kaltwasser",
+   "thinker_id": "mudde-kaltwasser",
+   "dates": "b. 1967 / b. 1976",
+   "module": "Module 13",
+   "notes_anchor": "m13-threat-corrective",
+   "topic": "Populism and democracy: threat and corrective",
+   "themes": [
+    "democracy",
+    "liberty"
+   ],
+   "position": "Mudde and Kaltwasser argue populism is both a threat and a corrective to democracy: it is essentially democratic but at odds with liberal democracy.",
+   "thought": "Populism gives voice to groups that feel excluded, and its critique of elites is often 'not without reason'. That is its democratising, 'redemptive' side. But because it is monist, it can undermine minority rights and checks on majority rule. So it can help electoral (minimal) democracy but harms fully liberal democracy. It is a form of 'democratic extremism'.",
+   "argument": [
+    "Democratic side: it voices the excluded and defends popular sovereignty.",
+    "Dark side: a single, absolute general will legitimises attacks on dissenters.",
+    "Populism supports majority rule but opposes checks on it.",
+    "So: positive for electoral democracy, negative for liberal democracy."
+   ],
+   "context": "The 2010s debate on Orbán, Chávez and the European radical right; the lecture frames it as 'threat or necessary critique'.",
+   "quotes": [
+    {
+     "text": "In reality, populism can be both a threat and corrective to democracy",
+     "source": "mudde-kaltwasser-populism",
+     "page": "506",
+     "use": "Thesis sentence for a populism-and-democracy essay."
+    },
+    {
+     "text": "populism is essentially democratic, but is at odds with the liberal democratic model",
+     "source": "mudde-kaltwasser-populism",
+     "page": "506",
+     "use": "Populism vs liberal democracy."
+    },
+    {
+     "text": "populism can play a positive role in the promotion of an electoral or minimal democracy, but it tends to play a negative role when it comes to fostering the development of a fully fledged liberal democracy",
+     "source": "mudde-kaltwasser-populism",
+     "page": "507",
+     "use": "The balanced conclusion."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "schmitt",
+     "topic_hint": "liberalism vs democracy",
+     "why": "Schmitt makes the same split between democracy and liberalism, but sides with democracy."
+    },
+    {
+     "thinker_id": "muller",
+     "topic_hint": "populism is undemocratic",
+     "why": "Müller says populism is undemocratic, not just illiberal."
+    },
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "tyranny of the majority",
+     "why": "Tocqueville's fear of majority tyranny is the liberal worry."
+    }
+   ],
+   "keywords": [
+    "threat and corrective",
+    "liberal democracy",
+    "democratic extremism",
+    "minority rights",
+    "redemptive"
+   ]
+  },
+  {
+   "id": "mudde-kaltwasser-dark-side",
+   "thinker": "Cas Mudde & Cristóbal Rovira Kaltwasser",
+   "thinker_id": "mudde-kaltwasser",
+   "dates": "b. 1967 / b. 1976",
+   "module": "Module 13",
+   "notes_anchor": "m13-democracy",
+   "topic": "The dark side: Schmittian homogeneity and authoritarianism",
+   "themes": [
+    "democracy",
+    "nation",
+    "liberty"
+   ],
+   "position": "Mudde and Kaltwasser warn that populism's idea of a homogeneous people with one absolute will can slide into authoritarianism, close to Carl Schmitt's view of democracy.",
+   "thought": "Populists often share Schmitt's conception of the political. For Schmitt, democracy needs a homogeneous people and a clear line against those who do not belong. Those outside the demos 'cannot be treated as equals'. If the general will is transparent and absolute, anyone who doubts the people's unity becomes an enemy. This is the bridge from M&K to the Schmitt reading.",
+   "argument": [
+    "Populism assumes a homogeneous people.",
+    "Schmitt: democracy needs homogeneity and exclusion of outsiders.",
+    "An absolute general will makes dissent illegitimate.",
+    "So populism can morph into authoritarianism."
+   ],
+   "context": "Links the 2013 chapter to Weimar theory (Schmitt 1926) and to current illiberal democracies.",
+   "quotes": [
+    {
+     "text": "However, populism also has a dark side.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "506",
+     "use": "Transition to the risks."
+    },
+    {
+     "text": "the general will is based on the unity of the people and on a clear demarcation of those who do not belong to the demos, and, consequently, cannot be treated as equals.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "506",
+     "use": "M&K's account of Schmitt."
+    },
+    {
+     "text": "it can morph easily into authoritarianism by legitimizing attacks on anyone who doubts the homogeneity of the people",
+     "source": "mudde-kaltwasser-populism",
+     "page": "506",
+     "use": "Populism's authoritarian risk."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "schmitt",
+     "topic_hint": "homogeneity",
+     "why": "The source M&K point to."
+    },
+    {
+     "thinker_id": "payne",
+     "topic_hint": "fascism",
+     "why": "Where exclusionary homogeneity ends up in fascism."
+    }
+   ],
+   "keywords": [
+    "dark side",
+    "homogeneity",
+    "authoritarianism",
+    "Schmitt",
+    "demos",
+    "monism"
+   ]
+  },
+  {
+   "id": "mudde-kaltwasser-history",
+   "thinker": "Cas Mudde & Cristóbal Rovira Kaltwasser",
+   "thinker_id": "mudde-kaltwasser",
+   "dates": "b. 1967 / b. 1976",
+   "module": "Module 13",
+   "notes_anchor": "m13-history",
+   "topic": "Three waves: agrarian, socio-economic and xenophobic populism",
+   "themes": [
+    "nation",
+    "inequality",
+    "democracy"
+   ],
+   "position": "Mudde and Kaltwasser trace populism through three ideal types: agrarian (1870–1910), socio-economic in Latin America (1930–70), and xenophobic radical right in Europe (1980s on).",
+   "thought": "Conventional wisdom dates populism to the late nineteenth century: the Russian Narodniki and the US People's Party, both agrarian. In the 1930s, after the Great Depression, Latin American populists like Perón built multi-class movements. Since the 1980s Europe has seen the populist radical right, combining populism with nativism and authoritarianism. This shows populism takes its content from its host ideology and context.",
+   "argument": [
+    "Agrarian wave: Narodniki and US People's Party glorify rural people.",
+    "Socio-economic wave: Perón and others mobilise 'the people' against oligarchy.",
+    "Xenophobic wave: radical right adds nativism and authoritarianism.",
+    "So no single economic policy defines populism."
+   ],
+   "context": "Use for historical context questions; the deck's table (slide 11) gives the same three waves.",
+   "quotes": [
+    {
+     "text": "some people argue that populism is the mirror image of democracy, and hence is as old as the democratic idea",
+     "source": "mudde-kaltwasser-populism",
+     "page": "494",
+     "use": "Populism as old as democracy."
+    },
+    {
+     "text": "In an increasingly globalized (post)industrial world, agrarian populism is a dying breed",
+     "source": "mudde-kaltwasser-populism",
+     "page": "495",
+     "use": "The first wave fades."
+    },
+    {
+     "text": "it makes little sense to define populism on the basis of a specific set of economic and/or social policies.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "496",
+     "use": "Against economic definitions."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "payne",
+     "topic_hint": "fascism",
+     "why": "The radical right is distinct from interwar fascism."
+    },
+    {
+     "thinker_id": "breuilly",
+     "topic_hint": "nationalism",
+     "why": "Nativism links populism to nationalism."
+    }
+   ],
+   "keywords": [
+    "Narodniki",
+    "People's Party",
+    "Perón",
+    "radical right",
+    "nativism",
+    "three waves"
+   ]
+  },
+  {
+   "id": "mudde-kaltwasser-ideational-advantages",
+   "thinker": "Cas Mudde & Cristóbal Rovira Kaltwasser",
+   "thinker_id": "mudde-kaltwasser",
+   "dates": "b. 1967 / b. 1976",
+   "module": "Module 13",
+   "notes_anchor": "m13-why-ideational",
+   "topic": "Why the ideational approach: leaders, voters, causes and gender",
+   "themes": [
+    "method",
+    "democracy",
+    "gender"
+   ],
+   "position": "Mudde and Kaltwasser argue the ideational definition explains more: charisma only facilitates populism, voters are not simply fooled, crises are necessary but not sufficient, and populism itself is gender-neutral.",
+   "thought": "Defining populism as ideas lets us study both supply (leaders) and demand (voters). Charismatic leaders help populism but do not define it. Voters hold populist ideas themselves; they are not just 'foolish' or 'seduced'. Economic crises and distrust are necessary but not sufficient causes. On gender, populism as such is neutral; gender positions come from the host ideology and national culture.",
+   "argument": [
+    "Charisma is a facilitator, not a definition.",
+    "Populism has a demand side: citizens' own ideas.",
+    "Crises are necessary, not sufficient, conditions.",
+    "Gender stances come from host ideologies, not populism itself."
+   ],
+   "context": "The chapter's conclusion argues against 'movement' (Germani) and 'strategy' (Weyland) definitions.",
+   "quotes": [
+    {
+     "text": "charismatic leadership should not be seen as a defining attribute of populism, but rather as a facilitator of the latter.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "509",
+     "use": "Against leader-centred definitions."
+    },
+    {
+     "text": "it is flawed to assume that the people support populism because they are 'foolish' or 'seduced' by charismatic leaders.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "509",
+     "use": "Taking populist voters seriously."
+    },
+    {
+     "text": "As an ideology, populism itself is gender-neutral; as with all other distinctions within society, gender is secondary to the primary struggle between the people and the elite.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "508",
+     "use": "Populism and gender."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "weber",
+     "topic_hint": "charismatic authority",
+     "why": "Weber's charisma, here demoted to a facilitator."
+    },
+    {
+     "thinker_id": "pankhurst",
+     "topic_hint": "gender and the people",
+     "why": "Gender as a political cleavage, contrasting with populism's people/elite."
+    }
+   ],
+   "keywords": [
+    "ideational approach",
+    "charisma",
+    "demand and supply",
+    "crisis",
+    "gender-neutral"
+   ]
+  },
+  {
+   "id": "laclau-empty-signifier",
+   "thinker": "Ernesto Laclau",
+   "thinker_id": "laclau",
+   "dates": "1935–2014",
+   "module": "Module 13",
+   "notes_anchor": "m13-approaches",
+   "topic": "Populism as political logic: 'the people' as an empty signifier",
+   "themes": [
+    "democracy",
+    "method",
+    "nation"
+   ],
+   "position": "Laclau (as reported in the course material) sees populism as a political logic built around 'the people' as an empty signifier, so that in a sense all politics is populist.",
+   "thought": "Laclau's On Populist Reason (2005) is not an assigned text; we know him through M&K and the lecture. For him, 'the people' has no fixed content. That emptiness is its power: many different demands can be gathered under one name against one enemy. Since all political movements build a 'people' this way, 'all' politics is populist. M&K criticise this as too broad to separate populists from non-populists.",
+   "argument": [
+    "'The people' has no fixed meaning: an empty signifier.",
+    "Different grievances can be linked under that one name.",
+    "This creates a popular subject against the status quo.",
+    "So populism is a general logic of politics, not one ideology (critics: too broad)."
+   ],
+   "context": "Laclau was an Argentine post-Marxist theorist; his view inspired left populists (e.g. Podemos). Not an assigned reading: cite him via M&K or the deck.",
+   "quotes": [],
+   "secondary": [
+    {
+     "text": "Laclau (2005) has forcefully argued that it is exactly the fact that 'the people' is an 'empty signifier' that makes populism such a powerful political ideology and phenomenon.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "501",
+     "use": "Laclau's core idea, as reported by M&K."
+    },
+    {
+     "text": "One of the main critiques of discursive and ideological definitions of populism is that they are too broad and could potentially apply to all political actors, movements, and parties. This critique is particularly valid for the conceptual approach developed by Ernesto Laclau (2005).",
+     "source": "mudde-kaltwasser-populism",
+     "page": "499",
+     "use": "M&K's critique of Laclau."
+    },
+    {
+     "text": "Some (Ernesto Laclau) see populism as a political language built around the empty signifier of the people. 'All' politics is populist.",
+     "source": "popp-madsen-populism-deck",
+     "page": "slide 4",
+     "use": "Lecture summary of Laclau."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "mudde-kaltwasser",
+     "topic_hint": "ex negativo definition",
+     "why": "M&K want a narrow definition that excludes non-populists."
+    },
+    {
+     "thinker_id": "marx",
+     "topic_hint": "class",
+     "why": "Laclau replaces class with a constructed 'people'."
+    }
+   ],
+   "keywords": [
+    "Laclau",
+    "empty signifier",
+    "On Populist Reason",
+    "political logic",
+    "discourse",
+    "left populism"
+   ]
+  },
+  {
+   "id": "muller-moral-monopoly",
+   "thinker": "Jan-Werner Müller",
+   "thinker_id": "muller",
+   "dates": "b. 1970",
+   "module": "Module 13",
+   "notes_anchor": "m13-muller",
+   "topic": "Populism as moral anti-pluralism: the claim to represent the 'true people'",
+   "themes": [
+    "democracy",
+    "liberty"
+   ],
+   "position": "Müller argues populists claim a moral monopoly on representing the 'true people', so populism is by definition anti-pluralist and therefore illiberal and undemocratic.",
+   "thought": "Müller's What Is Populism? (2016/2017) is quoted on the lecture slide; it is not an assigned reading. For him, criticising elites is not enough to be populist. The populist also says that only he represents the real people. Anyone who disagrees is excluded from the people. This makes opposition illegitimate, so populism is not just illiberal (as M&K say) but undemocratic.",
+   "argument": [
+    "Populists claim to be the only true voice of the people.",
+    "The 'true people' is a part of the 'empirical people'.",
+    "Opponents are excluded as not really the people.",
+    "So populism is anti-pluralist, illiberal and undemocratic."
+   ],
+   "context": "Written after the rise of Orbán, Kaczyński, Erdoğan and Trump. Cite via the deck (Müller 2017: 2–3 as given on the slide).",
+   "quotes": [
+    {
+     "text": "Populism is a modern political movement personified by a specific type of politician, who claims a moral monopoly on representing the 'true people'. Populism is illiberal and undemocratic, as it is by definition anti-pluralist – in the sense that it always excludes a portion of the 'empirical people'",
+     "source": "popp-madsen-populism-deck",
+     "page": "slide 10",
+     "use": "Müller's definition as quoted on the slide (slide cites Müller 2017: 2-3; Müller's book is not in the course folder, so the wording is verified against the slide only)."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "mudde-kaltwasser",
+     "topic_hint": "threat and corrective",
+     "why": "M&K: populism is democratic but illiberal; Müller: undemocratic."
+    },
+    {
+     "thinker_id": "schmitt",
+     "topic_hint": "homogeneity",
+     "why": "Schmitt welcomes the exclusion Müller condemns."
+    }
+   ],
+   "keywords": [
+    "Müller",
+    "moral monopoly",
+    "anti-pluralism",
+    "true people",
+    "empirical people"
+   ]
+  },
+  {
+   "id": "popp-madsen-origins-approaches",
+   "thinker": "Benjamin Ask Popp-Madsen (lecture)",
+   "thinker_id": "popp-madsen",
+   "dates": "lecturer, Module 13",
+   "module": "Module 13",
+   "notes_anchor": "m13-approaches",
+   "topic": "Where 'populism' comes from: populares vs optimates; populism as style",
+   "themes": [
+    "democracy",
+    "method"
+   ],
+   "position": "The lecture traces populism to the Roman Republic's populares versus optimates and sets out three approaches: Laclau's political language, populism as style, and M&K's ideology.",
+   "thought": "The word comes from Latin populus, 'the people'. In Rome, the populares appealed to the people's assemblies against the aristocratic optimates in the Senate. The lecture then lists three academic approaches. Laclau sees a political language around an empty signifier. Others see a style of politics, left and right. M&K see an ideology, the approach the lecture adopts.",
+   "argument": [
+    "Populism is old: populares vs optimates in Rome.",
+    "Approach 1: political language/logic (Laclau).",
+    "Approach 2: a style of politics, left and right.",
+    "Approach 3: a thin-centred ideology (Mudde & Kaltwasser)."
+   ],
+   "context": "Lecture, PET Module 13. The deck spells the Roman group 'Optimales'; the usual Latin term is optimates.",
+   "quotes": [
+    {
+     "text": "It stems from the Roman Republic: Populares vs. Optimales",
+     "source": "popp-madsen-populism-deck",
+     "page": "slide 3",
+     "use": "Historical origin of the term (deck spelling 'Optimales' kept)."
+    },
+    {
+     "text": "Some see populism as a particular style of politics, both left and right wing.",
+     "source": "popp-madsen-populism-deck",
+     "page": "slide 4",
+     "use": "The style approach."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "mudde-kaltwasser",
+     "topic_hint": "ideational approach",
+     "why": "The approach the lecture adopts."
+    },
+    {
+     "thinker_id": "laclau",
+     "topic_hint": "political logic",
+     "why": "The first approach on the slide."
+    }
+   ],
+   "keywords": [
+    "populares",
+    "optimates",
+    "Roman Republic",
+    "style",
+    "approaches to populism"
+   ]
+  },
+  {
+   "id": "popp-madsen-threat-or-critique",
+   "thinker": "Benjamin Ask Popp-Madsen (lecture)",
+   "thinker_id": "popp-madsen",
+   "dates": "lecturer, Module 13",
+   "module": "Module 13",
+   "notes_anchor": "m13-schmitt-populism",
+   "topic": "Populism: political threat or necessary critique of democracy?",
+   "themes": [
+    "democracy",
+    "crisis"
+   ],
+   "position": "The lecture frames the debate as threat (no one can represent a plural people) versus necessary critique (neoliberalism and unresponsive elites hollow out democracy), with Schmitt as the theorist of the critique.",
+   "thought": "On the 'threat' side, democracy is competition between equally legitimate opinions, and institutions exist because the people is plural. On the 'critique' side, neoliberalism and globalisation hollow out democratic institutions and elites do not listen. Populist anti-elitism can then re-politicise democracy. Schmitt is used as the theorist who sees populism as a legitimate critique of liberal, not democratic, institutions. This is a ready-made essay structure.",
+   "argument": [
+    "Threat: pluralism means no one can fully represent the people.",
+    "Critique: neoliberalism and globalisation hollow out democracy.",
+    "Elites are unresponsive; populism can re-politicise.",
+    "Schmitt: the problem is liberal democracy, not democracy as such."
+   ],
+   "context": "Cases from the lecture: Trump, Le Pen, Meloni, Erdoğan, Orbán, Støjberg.",
+   "quotes": [
+    {
+     "text": "No one can fully represent the people, because it is pluralistic. That's why we need institutions.",
+     "source": "popp-madsen-populism-deck",
+     "page": "slide 23",
+     "use": "The 'threat' position."
+    },
+    {
+     "text": "Neo-liberalism and globalization hollows out democratic institutions",
+     "source": "popp-madsen-populism-deck",
+     "page": "slide 23",
+     "use": "The 'necessary critique' position."
+    },
+    {
+     "text": "Carl Schmitt: Populism as a legitimate critique of liberal democracy",
+     "source": "popp-madsen-populism-deck",
+     "page": "slide 16",
+     "use": "Frames Schmitt's role."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "mudde-kaltwasser",
+     "topic_hint": "threat and corrective",
+     "why": "M&K's balanced version of the same debate."
+    },
+    {
+     "thinker_id": "schmitt",
+     "topic_hint": "liberalism vs democracy",
+     "why": "The theory behind the 'critique' side."
+    },
+    {
+     "thinker_id": "muller",
+     "topic_hint": "anti-pluralism",
+     "why": "The strongest 'threat' view."
+    }
+   ],
+   "keywords": [
+    "threat",
+    "necessary critique",
+    "neoliberalism",
+    "globalisation",
+    "re-politicisation",
+    "pluralism"
+   ]
+  },
+  {
+   "id": "schmitt-discussion",
+   "thinker": "Carl Schmitt",
+   "thinker_id": "schmitt",
+   "dates": "1888–1985",
+   "module": "Module 13",
+   "notes_anchor": "m13-discussion",
+   "topic": "The principle of parliament: discussion and openness",
+   "themes": [
+    "democracy",
+    "liberty"
+   ],
+   "position": "Schmitt argues that parliament's legitimacy rests on a liberal belief in public discussion: opponents persuading one another of what is true and just.",
+   "thought": "Every institution rests on a principle; for parliament it is discussion and openness. Discussion means trying to persuade the other side by argument, and being willing to be persuaded. It needs shared convictions, independence from party and freedom from selfish interests. Laws should come from a conflict of opinions, not a struggle of interests. Bargaining and compromise exist everywhere, so they cannot justify parliament.",
+   "argument": [
+    "Each form of government has a principle (Montesquieu).",
+    "Parliament's principle is public discussion.",
+    "Discussion = persuasion by argument about truth and justice.",
+    "Mere bargaining is not discussion and cannot justify parliament."
+   ],
+   "context": "Weimar Germany, 1926: a fragmented Reichstag of interest-based parties.",
+   "quotes": [
+    {
+     "text": "All specifically parliamentary arrangements and norms receive their meaning first through discussion and openness.",
+     "source": "schmitt-crisis-preface",
+     "page": "1",
+     "use": "Parliament's core principle."
+    },
+    {
+     "text": "Discussion means an exchange of opinion that is governed by the purpose of persuading one's opponent through argument of the truth or justice of something, or allowing oneself to be persuaded of something as true and just.",
+     "source": "schmitt-crisis-preface",
+     "page": "2",
+     "use": "Define discussion."
+    },
+    {
+     "text": "To discussion belong shared convictions as premises, the willingness to be persuaded, independence of party ties, freedom from selfish interests.",
+     "source": "schmitt-crisis-preface",
+     "page": "2",
+     "use": "The conditions of real discussion."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "government by discussion",
+     "why": "Mill is one of the liberals Schmitt calls 'antiquated'."
+    },
+    {
+     "thinker_id": "burke",
+     "topic_hint": "representation",
+     "why": "Burke's independent representative is the model Schmitt says has died."
+    }
+   ],
+   "keywords": [
+    "discussion",
+    "openness",
+    "parliamentarism",
+    "persuasion",
+    "government by discussion"
+   ]
+  },
+  {
+   "id": "schmitt-parliament-crisis",
+   "thinker": "Carl Schmitt",
+   "thinker_id": "schmitt",
+   "dates": "1888–1985",
+   "module": "Module 13",
+   "notes_anchor": "m13-parlcrisis",
+   "topic": "Why parliament is in crisis: mass democracy empties discussion",
+   "themes": [
+    "democracy",
+    "crisis"
+   ],
+   "position": "Schmitt claims mass democracy has turned parliamentary discussion into an empty formality: parties are interest groups bargaining for power, and real decisions are made elsewhere.",
+   "thought": "In mass democracy parties no longer discuss; they act as social and economic power-groups. They calculate interests and make coalitions. Voters are won by propaganda, not argument. The aim is to win a majority, not to persuade. Parliament is now an 'antechamber' to the committees of invisible rulers, and the liberal arguments of Burke, Bentham, Guizot and Mill are antiquated.",
+   "argument": [
+    "Parliament's norms assume real discussion.",
+    "Mass parties bargain as interest groups.",
+    "The goal is winning a majority, not finding the truth.",
+    "So parliament's principle is gone; it survives as decoration."
+   ],
+   "context": "Weimar Germany's unstable coalitions and party machines; Schmitt later supported presidential emergency rule and joined the Nazi party in 1933.",
+   "quotes": [
+    {
+     "text": "The situation of parliamentarism is critical today because the development of modern mass democracy has made argumentative public discussion an empty formality.",
+     "source": "schmitt-crisis-preface",
+     "page": "3",
+     "use": "Thesis of the crisis."
+    },
+    {
+     "text": "it is no longer a question of persuading one's opponent of the truth or justice of an opinion but rather of winning a majority in order to govern with it.",
+     "source": "schmitt-crisis-preface",
+     "page": "4",
+     "use": "Majority politics replaces discussion."
+    },
+    {
+     "text": "Today parliament itself appears a gigantic antechamber in front of the bureaus or committees of invisible rulers.",
+     "source": "schmitt-crisis-preface",
+     "page": "4",
+     "use": "Real power lies elsewhere."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "representative government",
+     "why": "Mill's case for parliament as a forum of debate."
+    },
+    {
+     "thinker_id": "mudde-kaltwasser",
+     "topic_hint": "corrupt elite",
+     "why": "Populists echo the image of hidden rulers."
+    },
+    {
+     "thinker_id": "weber",
+     "topic_hint": "parliament and leaders",
+     "why": "Weber saw parliament as a school for leaders; Schmitt doubts it."
+    }
+   ],
+   "keywords": [
+    "crisis of parliamentarism",
+    "mass democracy",
+    "interest groups",
+    "empty formality",
+    "antechamber"
+   ]
+  },
+  {
+   "id": "schmitt-liberalism-vs-democracy",
+   "thinker": "Carl Schmitt",
+   "thinker_id": "schmitt",
+   "dates": "1888–1985",
+   "module": "Module 13",
+   "notes_anchor": "m13-libdem",
+   "topic": "Liberalism is not democracy",
+   "themes": [
+    "democracy",
+    "liberty"
+   ],
+   "position": "Schmitt holds that parliamentarism and the equality of all persons belong to liberalism, not democracy, and that modern mass democracy is a confused mix of the two.",
+   "thought": "Liberalism limits popular power; democracy concentrates it. Belief in government by discussion is liberal. The equality of all humans as humans is also liberal: an individualistic ethic, not a form of state. Democracy is about the political equality of a specific people. Modern 'liberal democracy' rests on a confused combination of both, and that is the source of its crisis.",
+   "argument": [
+    "Parliamentarism belongs to liberalism.",
+    "Human equality is a liberal ethic, not democracy.",
+    "Democracy means the equality of members of a particular people.",
+    "Mass democracy mixes the two incoherently."
+   ],
+   "context": "Written against the Weimar constitution's mix of parliamentary liberalism and popular sovereignty.",
+   "quotes": [
+    {
+     "text": "The belief in parliamentarism, in government by discussion, belongs to the intellectual world of liberalism. It does not belong to democracy. Both, liberalism and democracy, have to be distinguished from one another so that the patchwork picture that makes up modern mass democracy can be recognized.",
+     "source": "schmitt-crisis-preface",
+     "page": "5–6",
+     "use": "Core thesis (also on deck slide 19)."
+    },
+    {
+     "text": "The equality of all persons as persons is not democracy but a certain kind of liberalism, not a state form but an individualistic-humanitarian ethic and Weltanschauung. Modern mass democracy rests on the confused combination of both.",
+     "source": "schmitt-crisis-preface",
+     "page": "9",
+     "use": "Human equality vs democratic equality."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Liberalism: Limitations on popular power",
+     "source": "popp-madsen-populism-deck",
+     "page": "slide 19",
+     "use": "Lecture's one-line contrast (paired with 'Democracy: Consolidation of popular power')."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "mudde-kaltwasser",
+     "topic_hint": "populism vs liberal democracy",
+     "why": "M&K: populism is democratic but illiberal, the same split."
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "liberty",
+     "why": "Mill's liberalism is what Schmitt separates from democracy."
+    },
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "democracy and liberty",
+     "why": "Tocqueville sees the same tension between equality and liberty."
+    }
+   ],
+   "keywords": [
+    "liberalism vs democracy",
+    "government by discussion",
+    "liberal democracy",
+    "illiberal democracy"
+   ]
+  },
+  {
+   "id": "schmitt-homogeneity",
+   "thinker": "Carl Schmitt",
+   "thinker_id": "schmitt",
+   "dates": "1888–1985",
+   "module": "Module 13",
+   "notes_anchor": "m13-homogeneity",
+   "topic": "Democracy requires homogeneity and the exclusion of the foreign",
+   "themes": [
+    "democracy",
+    "nation"
+   ],
+   "position": "Schmitt argues that every real democracy treats equals equally and unequals unequally, so it requires a homogeneous people and, if necessary, the elimination of heterogeneity.",
+   "thought": "Democratic equality is always equality of a particular people, not of humanity. So democracy needs homogeneity, today mostly national homogeneity. It shows its power by keeping out what is foreign, as with immigration laws or the exclusion of colonial subjects. A democracy can exclude part of the governed and still be a democracy. Schmitt presents this as fact; it is the dark core that populism scholars warn about.",
+   "argument": [
+    "Equality only matters politically if there is also inequality.",
+    "So democracy treats unequals unequally.",
+    "It needs homogeneity, today national homogeneity.",
+    "It may exclude or eliminate the heterogeneous without ceasing to be a democracy."
+   ],
+   "context": "Examples in the text: Turkey's expulsion of Greeks, Australian immigration law, the British Empire's colonial subjects.",
+   "quotes": [
+    {
+     "text": "Every actual democracy rests on the principle that not only are equals equal but unequals will not be treated equally. Democracy requires, therefore, first homogeneity and second—if the need arises—elimination or eradication of heterogeneity.",
+     "source": "schmitt-crisis-preface",
+     "page": "6",
+     "use": "Schmitt's most quoted claim."
+    },
+    {
+     "text": "A democracy demonstrates its political power by knowing how to refuse or keep at bay something foreign and unequal that threatens its homogeneity.",
+     "source": "schmitt-crisis-preface",
+     "page": "6",
+     "use": "Democracy and the foreign."
+    },
+    {
+     "text": "a democracy—because inequality always belongs to equality—can exclude one part of those governed without ceasing to be a democracy",
+     "source": "schmitt-crisis-preface",
+     "page": "7",
+     "use": "Exclusion is compatible with democracy."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "the general will is based on the unity of the people and on a clear demarcation of those who do not belong to the demos, and, consequently, cannot be treated as equals.",
+     "source": "mudde-kaltwasser-populism",
+     "page": "506",
+     "use": "M&K's reading of Schmitt."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "mudde-kaltwasser",
+     "topic_hint": "dark side of populism",
+     "why": "M&K use Schmitt to explain populism's authoritarian risk."
+    },
+    {
+     "thinker_id": "muller",
+     "topic_hint": "anti-pluralism",
+     "why": "Müller condemns exactly this exclusion of part of the people."
+    },
+    {
+     "thinker_id": "payne",
+     "topic_hint": "fascism",
+     "why": "Homogeneity becomes a fascist programme."
+    }
+   ],
+   "keywords": [
+    "homogeneity",
+    "heterogeneity",
+    "equality",
+    "the foreign",
+    "exclusion",
+    "national homogeneity"
+   ]
+  },
+  {
+   "id": "schmitt-suffrage-economics",
+   "thinker": "Carl Schmitt",
+   "thinker_id": "schmitt",
+   "dates": "1888–1985",
+   "module": "Module 13",
+   "notes_anchor": "m13-homogeneity",
+   "topic": "Universal suffrage as a liberal idea; economics dominates politics",
+   "themes": [
+    "democracy",
+    "inequality",
+    "markets"
+   ],
+   "position": "Schmitt claims universal suffrage for every person as a person is a liberal idea, and that empty political equality lets economic inequality dominate politics.",
+   "thought": "Equal suffrage makes sense among a substantially equal people. Giving every adult a vote just because they are human is a liberal, not democratic, idea. A 'democracy of mankind' exists nowhere, since the world is divided into states. When political equality has no substance, inequality moves to another sphere, today the economy. This explains the 'much-deplored dominance of economics over state and politics'.",
+   "argument": [
+    "Equal suffrage follows from substantial equality within a people.",
+    "Universal human suffrage is a liberal idea.",
+    "Empty political equality pushes inequality into the economic sphere.",
+    "So economics comes to dominate politics."
+   ],
+   "context": "Weimar's universal suffrage alongside powerful economic interest groups and the post-1918 crisis.",
+   "quotes": [
+    {
+     "text": "Universal and equal suffrage is only, quite reasonably, the consequence of a substantial equality within the circle of equals and does not exceed this equality.",
+     "source": "schmitt-crisis-preface",
+     "page": "7",
+     "use": "Suffrage presupposes homogeneity."
+    },
+    {
+     "text": "Until now there has never been a democracy that did not recognize the concept \"foreign\" and that could have realized the equality of all men.",
+     "source": "schmitt-crisis-preface",
+     "page": "8",
+     "use": "Against a 'democracy of mankind'."
+    },
+    {
+     "text": "Under conditions of superficial political equality, another sphere in which substantial inequalities prevail (today, for example, the economic sphere) will dominate politics.",
+     "source": "schmitt-crisis-preface",
+     "page": "9",
+     "use": "Economics dominates politics."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "marx",
+     "topic_hint": "economic base",
+     "why": "Marx also sees economic power behind formal political equality."
+    },
+    {
+     "thinker_id": "harriet-taylor-mill",
+     "topic_hint": "suffrage",
+     "why": "Taylor Mill argues for suffrage on universal grounds Schmitt calls liberal."
+    },
+    {
+     "thinker_id": "pankhurst",
+     "topic_hint": "the vote",
+     "why": "Pankhurst wants votes for women as human beings."
+    }
+   ],
+   "keywords": [
+    "universal suffrage",
+    "democracy of mankind",
+    "economic sphere",
+    "political equality"
+   ]
+  },
+  {
+   "id": "schmitt-identity-rousseau",
+   "thinker": "Carl Schmitt",
+   "thinker_id": "schmitt",
+   "dates": "1888–1985",
+   "module": "Module 13",
+   "notes_anchor": "m13-identity",
+   "topic": "Democracy as identity of governed and governing; Rousseau's general will as homogeneity",
+   "themes": [
+    "democracy",
+    "state"
+   ],
+   "position": "Schmitt defines democracy as the identity of governed and governing and reads Rousseau's general will as homogeneity: the contract is a liberal façade.",
+   "thought": "Rousseau's Social Contract mixes two things. The façade is liberal: the state rests on a free contract. But the general will really means homogeneity and unanimity. A contract assumes differences; if all wills already agree, no contract is needed. So true democracy is the identity of rulers and ruled, based on homogeneity.",
+   "argument": [
+    "Rousseau's contract is liberal.",
+    "His general will is homogeneity.",
+    "A contract presupposes difference, so it contradicts the general will.",
+    "Democracy = identity of governed and governing."
+   ],
+   "context": "Schmitt's definition first appears in Political Theology (1922); the preface defends it against critics.",
+   "quotes": [
+    {
+     "text": "The façade is liberal: the state's legitimacy is justified by a free contract.",
+     "source": "schmitt-crisis-preface",
+     "page": "9",
+     "use": "Rousseau's two faces."
+    },
+    {
+     "text": "A contract assumes differences and oppositions.",
+     "source": "schmitt-crisis-preface",
+     "page": "10",
+     "use": "Why the contract is liberal."
+    },
+    {
+     "text": "The general will as Rousseau constructs it is in truth homogeneity. That is a really consequential democracy.",
+     "source": "schmitt-crisis-preface",
+     "page": "10",
+     "use": "Schmitt's reading of the general will."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "general will",
+     "why": "Schmitt's reading of Rousseau."
+    },
+    {
+     "thinker_id": "mudde-kaltwasser",
+     "topic_hint": "general will",
+     "why": "Populists use the same Rousseauian idea."
+    },
+    {
+     "thinker_id": "locke",
+     "topic_hint": "social contract",
+     "why": "Locke's contract of free individuals is the liberal model."
+    }
+   ],
+   "keywords": [
+    "identity of governed and governing",
+    "Rousseau",
+    "general will",
+    "social contract",
+    "homogeneity"
+   ]
+  },
+  {
+   "id": "schmitt-acclamation",
+   "thinker": "Carl Schmitt",
+   "thinker_id": "schmitt",
+   "dates": "1888–1985",
+   "module": "Module 13",
+   "notes_anchor": "m13-acclamation",
+   "topic": "Acclamation vs the secret ballot: the people exist only in public",
+   "themes": [
+    "democracy",
+    "state"
+   ],
+   "position": "Schmitt argues the people's will is better expressed by public acclamation than by counting secret ballots, so dictatorship can be democratic.",
+   "thought": "The secret ballot isolates citizens as private persons and adds up their votes. For Schmitt this is a liberal idea, not a democratic one. The people exist only in public. The unanimous private opinion of millions is not the people's will. Acclamation, the people's public shout of assent, may express it better, and Caesarist methods can be democratic.",
+   "argument": [
+    "Liberal voting: secret, isolated, private, counted.",
+    "But 'the people' is a public concept.",
+    "So acclamation can express the people's will better than ballots.",
+    "Hence dictatorship can be antiliberal but democratic."
+   ],
+   "context": "Written as Mussolini consolidated power; Schmitt's ideas later served the Nazi Führer principle (deck notes: 'leader democracy').",
+   "quotes": [
+    {
+     "text": "\"The people\" is a concept in public law. The people exist only in the sphere of publicity. The unanimous opinion of one hundred million private persons is neither the will of the people nor public opinion.",
+     "source": "schmitt-crisis-preface",
+     "page": "11",
+     "use": "The people as a public, not private, body."
+    },
+    {
+     "text": "The will of the people can be expressed just as well and perhaps better through acclamation, through something taken for granted, an obvious and unchallenged presence, than through the statistical apparatus that has been constructed with such meticulousness in the last fifty years.",
+     "source": "schmitt-crisis-preface",
+     "page": "11–12",
+     "use": "Acclamation (sentence runs over the page break; the deck cites p. 11)."
+    },
+    {
+     "text": "Bolshevism and Fascism by contrast are, like all dictatorships, certainly antiliberal but not necessarily antidemocratic.",
+     "source": "schmitt-crisis-preface",
+     "page": "11",
+     "use": "Dictatorship can be democratic."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "The will of the people can expressed just as well and perhaps better through acclamation",
+     "source": "popp-madsen-populism-deck",
+     "page": "slide 21",
+     "use": "The slide's (slightly misquoted) version: 'can expressed'. Cite the PDF wording instead."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "mudde-kaltwasser",
+     "topic_hint": "populist leader",
+     "why": "The populist leader who 'embodies' the people."
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "secret ballot and representation",
+     "why": "Liberal representative government."
+    },
+    {
+     "thinker_id": "muller",
+     "topic_hint": "true people",
+     "why": "The leader claiming to speak for the true people."
+    }
+   ],
+   "keywords": [
+    "acclamation",
+    "secret ballot",
+    "Caesarism",
+    "dictatorship",
+    "public law",
+    "leader democracy"
+   ]
+  },
+  {
+   "id": "schmitt-contradiction",
+   "thinker": "Carl Schmitt",
+   "thinker_id": "schmitt",
+   "dates": "1888–1985",
+   "module": "Module 13",
+   "notes_anchor": "m13-schmitt-steps",
+   "topic": "The inescapable contradiction: liberal individualism vs democratic homogeneity",
+   "themes": [
+    "democracy",
+    "crisis",
+    "liberty"
+   ],
+   "position": "Schmitt concludes that the crisis of parliamentary democracy is the inescapable contradiction between liberal individualism and democratic homogeneity.",
+   "thought": "Schmitt names three crises: of democracy, of the modern state, and of parliamentarism. If democratic identity is taken seriously, no institution can stand against the people's will in an emergency. Parliament, based on liberal discussion, then has no independent justification. Compared to direct democracy, parliament looks like an artificial machine. The struggle against monarchy hid this contradiction; now it is exposed.",
+   "argument": [
+    "Three crises: democracy, the state, parliamentarism.",
+    "In an emergency the people's will overrides every institution.",
+    "Parliament is a liberal machine without democratic justification.",
+    "At bottom: liberal individualism contradicts democratic homogeneity."
+   ],
+   "context": "Weimar crisis years; the lecture uses this to show populism as a critique of liberal democracy (Hungary's 'illiberal democracy' vs the EU's 'undemocratic liberalism').",
+   "quotes": [
+    {
+     "text": "If democratic identity is taken seriously, then in an emergency, no other constitutional institution can withstand the sole criterion of the people's will, however it is expressed.",
+     "source": "schmitt-crisis-preface",
+     "page": "11",
+     "use": "Popular will overrides institutions."
+    },
+    {
+     "text": "Compared to a democracy that is direct, not only in the technical sense but also in a vital sense, parliament appears an artificial machinery, produced by liberal reasoning, while dictatorial and Caesaristic methods not only can produce the acclamation of the people but can also be a direct expression of democratic substance and power.",
+     "source": "schmitt-crisis-preface",
+     "page": "12",
+     "use": "Parliament vs direct democracy."
+    },
+    {
+     "text": "It is, in its depths, the inescapable contradiction of liberal individualism and democratic homogeneity.",
+     "source": "schmitt-crisis-preface",
+     "page": "12",
+     "use": "Final line: the thesis of the preface."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "mudde-kaltwasser",
+     "topic_hint": "threat and corrective",
+     "why": "M&K see the same tension but defend liberal democracy."
+    },
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "democracy in America",
+     "why": "Tocqueville thinks liberty and equality can be balanced by institutions."
+    },
+    {
+     "thinker_id": "morgenthau",
+     "topic_hint": "Weimar",
+     "why": "Morgenthau's realism also responds to Weimar's collapse."
+    }
+   ],
+   "keywords": [
+    "contradiction",
+    "liberal individualism",
+    "democratic homogeneity",
+    "three crises",
+    "emergency",
+    "Caesarism"
+   ]
+  },
+  {
+   "id": "pateman-two-dimensions",
+   "thinker": "Carole Pateman",
+   "thinker_id": "pateman",
+   "dates": "b. 1940",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-w-rights",
+   "topic": "Wollstonecraft (via Pateman): the two dimensions of the 'rights of man'",
+   "themes": [
+    "gender",
+    "liberty"
+   ],
+   "position": "Pateman reads Wollstonecraft as showing that the 'rights of man' have two dimensions: universal civil and political rights, and hidden rights that give all men power over women.",
+   "thought": "Pateman says Wollstonecraft argued both for and against the rights of man. The first dimension is civil and political rights, which she wanted for both sexes. The second dimension is the unwritten power of men over women, built into law such as coverture in marriage. Rousseau gave an elaborate justification of that second dimension. So women's freedom needs equal rights and the end of the second dimension.",
+   "argument": [
+    "The rights of man have two dimensions.",
+    "First: civil and political rights, which women should share.",
+    "Second: men's rights over women, embedded in marriage law (coverture).",
+    "So the second dimension must be abolished, not just extended."
+   ],
+   "context": "Wollstonecraft wrote A Vindication of the Rights of Woman (1792) in the French Revolution debate (against Burke, Rousseau, Talleyrand). Pateman's reading of Wollstonecraft (Wollstonecraft's own text is covered in another group's cards).",
+   "quotes": [
+    {
+     "text": "One of her major contributions to political theory is to show that the rights of man are two-dimensional. The first dimension encompasses familiar civil and political rights set down in documents since 1789 (now known as human rights), rights that, she insists, should be enjoyed by both sexes. The second dimension consists of rights that are exercised by all men, and that give men power over women and deny women freedom.",
+     "source": "pateman-wollstonecraft",
+     "page": "276",
+     "use": "Pateman's key reading."
+    },
+    {
+     "text": "The dimension of rights that gives men power over women must be eliminated.",
+     "source": "pateman-wollstonecraft",
+     "page": "271",
+     "use": "Chapter-guide summary (p. 271 box)."
+    },
+    {
+     "text": "This means that women must enjoy the full range of natural rights—and the second dimension of the rights of man must be eliminated.",
+     "source": "pateman-wollstonecraft",
+     "page": "278",
+     "use": "The conclusion of the rights argument."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "wollstonecraft",
+     "topic_hint": "rights of woman",
+     "why": "Wollstonecraft's own text (other group)."
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "Sophie and women's education",
+     "why": "Rousseau justifies the second dimension."
+    },
+    {
+     "thinker_id": "harriet-taylor-mill",
+     "topic_hint": "aristocracy of sex",
+     "why": "Taylor Mill also attacks male rule as a hidden aristocracy."
+    }
+   ],
+   "keywords": [
+    "rights of man",
+    "two dimensions",
+    "coverture",
+    "natural rights",
+    "Rousseau"
+   ]
+  },
+  {
+   "id": "pateman-private-tyranny",
+   "thinker": "Carole Pateman",
+   "thinker_id": "pateman",
+   "dates": "b. 1940",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-w-private",
+   "topic": "Wollstonecraft (via Pateman): tyranny at home undermines virtue in public",
+   "themes": [
+    "gender",
+    "democracy",
+    "liberty"
+   ],
+   "position": "Pateman argues Wollstonecraft's key insight is that mastery and subordination in marriage undermine the political virtue and active citizenship a free republic needs.",
+   "thought": "Wollstonecraft accepted Rousseau's ideal of active, virtuous citizens. But she turned it against him: a man who is master at home cannot learn civic equality. Rights alone are not enough to make women free. Freedom and equality must hold in both private and public life. Neither masters nor subordinates can develop the virtues a free order needs.",
+   "argument": [
+    "A free republic needs virtuous, active citizens.",
+    "Marriage based on one man's rule teaches mastery and servility.",
+    "So private tyranny corrupts public virtue.",
+    "Freedom and equality must apply at home as well as in public."
+   ],
+   "context": "Late-18th-century republicanism; marriage law gave the husband legal control of the wife. Pateman's reading of Wollstonecraft (Wollstonecraft's own text is covered in another group's cards).",
+   "quotes": [
+    {
+     "text": "One of her most important political insights was that mastery and subordination in the private sphere, especially in the institution of marriage, undermined the political virtue and active citizenship advocated by Rousseau.",
+     "source": "pateman-wollstonecraft",
+     "page": "272",
+     "use": "Pateman's central claim about Wollstonecraft."
+    },
+    {
+     "text": "The rule of one man in marriage cannot form the basis for political virtue and active citizenship.",
+     "source": "pateman-wollstonecraft",
+     "page": "279",
+     "use": "Private and public are linked."
+    },
+    {
+     "text": "She insists that freedom and equality must obtain in both private and public, and in relations between women and men.",
+     "source": "pateman-wollstonecraft",
+     "page": "279",
+     "use": "Use for 'the personal is political' arguments."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "republican virtue",
+     "why": "Wollstonecraft accepts Rousseau's civic ideal but rejects his view of women."
+    },
+    {
+     "thinker_id": "harriet-taylor-mill",
+     "topic_hint": "judge and party",
+     "why": "Taylor Mill also says marriage corrupts both sexes."
+    },
+    {
+     "thinker_id": "locke",
+     "topic_hint": "paternal vs political power",
+     "why": "Locke separates family from political power; Wollstonecraft links them."
+    }
+   ],
+   "keywords": [
+    "private sphere",
+    "marriage",
+    "political virtue",
+    "active citizenship",
+    "republicanism"
+   ]
+  },
+  {
+   "id": "pateman-social-construction",
+   "thinker": "Carole Pateman",
+   "thinker_id": "pateman",
+   "dates": "b. 1940",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-w-nature",
+   "topic": "Wollstonecraft (via Pateman): femininity is socially constructed; education and independence",
+   "themes": [
+    "gender",
+    "human-nature",
+    "liberty"
+   ],
+   "position": "Pateman shows that Wollstonecraft treats 'natural' femininity as a product of hierarchy and bad education, and calls for a 'revolution in female manners', national education and economic independence.",
+   "thought": "Wollstonecraft says women seem weak and frivolous because society made them so. Masculinity and femininity are artefacts of hierarchical institutions. She challenges men to prove that women lack reason before denying them rights. Education should be a 'grand national concern'. And women cannot be virtuous until they are independent of men.",
+   "argument": [
+    "Women's 'nature' is a product of upbringing and dependence.",
+    "Virtue has no sex: the same reason in men and women.",
+    "So women need equal education, run as a national concern.",
+    "And economic independence: no virtue without independence."
+   ],
+   "context": "Against Rousseau's Émile (1762), which taught girls to please men. Pateman's reading of Wollstonecraft (Wollstonecraft's own text is covered in another group's cards).",
+   "quotes": [
+    {
+     "text": "'Natural' qualities, including masculinity and femininity, are socially constructed; an artefact of hierarchical institutions",
+     "source": "pateman-wollstonecraft",
+     "page": "271",
+     "use": "Chapter-guide summary."
+    },
+    {
+     "text": "A social constructionist argument is central to her political theory",
+     "source": "pateman-wollstonecraft",
+     "page": "274",
+     "use": "Wollstonecraft as an early social constructionist."
+    },
+    {
+     "text": "'It is vain', Wollstonecraft states, 'to expect virtue from women till they are, in some degree, independent of men' (Woman, 231)",
+     "source": "pateman-wollstonecraft",
+     "page": "280",
+     "use": "Independence as a condition of virtue (Wollstonecraft quoted by Pateman)."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "butler",
+     "topic_hint": "gender as performance",
+     "why": "Butler radicalises the idea that gender is made, not given."
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "natural difference",
+     "why": "Rousseau grounds women's role in nature."
+    },
+    {
+     "thinker_id": "harriet-taylor-mill",
+     "topic_hint": "custom",
+     "why": "Taylor Mill also blames custom and education for women's 'nature'."
+    }
+   ],
+   "keywords": [
+    "social construction",
+    "femininity",
+    "revolution in female manners",
+    "education",
+    "independence"
+   ]
+  },
+  {
+   "id": "pateman-motherhood-citizenship",
+   "thinker": "Carole Pateman",
+   "thinker_id": "pateman",
+   "dates": "b. 1940",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-w-democracy",
+   "topic": "Wollstonecraft (via Pateman): motherhood as citizenship, not 'republican motherhood'",
+   "themes": [
+    "gender",
+    "democracy"
+   ],
+   "position": "Pateman argues that Wollstonecraft made motherhood and household duties part of citizenship, but only for strong, educated, independent women with full rights, which is the opposite of 'republican motherhood'.",
+   "thought": "Wollstonecraft does not reject motherhood; she makes it a civic role. Mothers and fathers both have citizen duties. But 'republican motherhood', which gave women a civic role only through the home, was what she attacked. Women had to be educated, independent and rights-bearing citizens to be good mothers. This, says Pateman, challenges standard ideas of democracy.",
+   "argument": [
+    "Household duties are part of citizenship.",
+    "Motherhood and fatherhood both have civic weight.",
+    "But mothers must be educated, independent citizens with rights.",
+    "So she rejects 'republican motherhood' and redefines democracy."
+   ],
+   "context": "After the American and French revolutions, women were often given only an indirect civic role as mothers of citizens. Pateman's reading of Wollstonecraft (Wollstonecraft's own text is covered in another group's cards).",
+   "quotes": [
+    {
+     "text": "Motherhood and fatherhood, Wollstonecraft argues, are integral to the rights and duties of citizenship.",
+     "source": "pateman-wollstonecraft",
+     "page": "282",
+     "use": "Motherhood as a civic role."
+    },
+    {
+     "text": "Women had to be strong, educated, with a cultivated reason and sensibility, and to enjoy economic independence if they were to be good mothers—and they had to have rights and be citizens.",
+     "source": "pateman-wollstonecraft",
+     "page": "283",
+     "use": "Conditions for good motherhood (right-hand page, checked on the page image)."
+    },
+    {
+     "text": "Wollstonecraft offers some profound insights into the theoretical and practical requirements for a genuine democracy in which both halves of humanity have equal standing.",
+     "source": "pateman-wollstonecraft",
+     "page": "283",
+     "use": "Wollstonecraft as a democratic theorist."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "pankhurst",
+     "topic_hint": "function of women",
+     "why": "Pankhurst also links women's caring role to their political claim."
+    },
+    {
+     "thinker_id": "harriet-taylor-mill",
+     "topic_hint": "maternity argument",
+     "why": "Taylor Mill rejects using maternity to exclude women."
+    }
+   ],
+   "keywords": [
+    "motherhood",
+    "citizenship",
+    "republican motherhood",
+    "household duties",
+    "democracy"
+   ]
+  },
+  {
+   "id": "pateman-wollstonecrafts-dilemma",
+   "thinker": "Carole Pateman",
+   "thinker_id": "pateman",
+   "dates": "b. 1940",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-dilemma",
+   "topic": "'Wollstonecraft's dilemma', the sexual contract and secondary citizenship",
+   "themes": [
+    "gender",
+    "democracy",
+    "state"
+   ],
+   "position": "Pateman argues women face a dilemma: demand equality on men's terms, or demand recognition of women's distinctive work, and under patriarchal citizenship both routes fail; appeals to nature have both excluded women and made them lesser citizens.",
+   "thought": "In this chapter Pateman names 'Wollstonecraft's dilemma' only in note 61, pointing to her essay 'The Patriarchal Welfare State' (1989). The chapter gives the raw material. Wollstonecraft wanted equal rights and also motherhood as citizenship. The original social contract hid a 'sexual contract' giving men power over women. The welfare state then included women only as wives and mothers, a secondary citizenship.",
+   "argument": [
+    "Contract theory contains a hidden sexual contract.",
+    "Equality route: women enter citizenship as 'lesser men'; care work still counts for nothing.",
+    "Difference route: valuing motherhood confirms women's place at home.",
+    "Result: the paradox of nature: excluded, then included as lesser citizens."
+   ],
+   "context": "Pateman wrote The Sexual Contract (1988); she notes that traces of coverture lasted in English law until marital rape became a crime in the early 1990s. The dilemma's wording is from Pateman 1989, not from the assigned chapter.",
+   "quotes": [
+    {
+     "text": "The paradox of women's political position is that appeals to nature have been used both to exclude women from citizenship and to incorporate them as lesser citizens.",
+     "source": "pateman-wollstonecraft",
+     "page": "284",
+     "use": "The core of the dilemma in the chapter."
+    },
+    {
+     "text": "universalism was never what it seemed at face value—or feminism would not have been necessary.",
+     "source": "pateman-wollstonecraft",
+     "page": "284",
+     "use": "Against 'universal' rights that excluded women."
+    },
+    {
+     "text": "See also on 'Wollstonecraft's dilemma', Carole Pateman, 'The Patriarchal Welfare State'",
+     "source": "pateman-wollstonecraft",
+     "page": "287",
+     "use": "Note 61: the only place the chapter names the dilemma (right-hand page, checked on the page image)."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "locke",
+     "topic_hint": "social contract",
+     "why": "The 'original contract' Pateman says hides a sexual contract."
+    },
+    {
+     "thinker_id": "butler",
+     "topic_hint": "beyond equality vs difference",
+     "why": "Butler questions the categories the dilemma takes for granted."
+    },
+    {
+     "thinker_id": "pankhurst",
+     "topic_hint": "equality and difference",
+     "why": "Pankhurst claims equal votes and a distinct female mission."
+    }
+   ],
+   "keywords": [
+    "Wollstonecraft's dilemma",
+    "equality vs difference",
+    "sexual contract",
+    "welfare state",
+    "secondary citizenship"
+   ]
+  },
+  {
+   "id": "harriet-taylor-mill-justice",
+   "thinker": "Harriet Taylor Mill",
+   "thinker_id": "harriet-taylor-mill",
+   "dates": "1807–1858",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-t-justice",
+   "topic": "Justice and consistency: democrats must include women",
+   "themes": [
+    "gender",
+    "democracy",
+    "liberty"
+   ],
+   "position": "Taylor Mill argues that the case for women's equal rights is a clear matter of justice, and that democrats who exclude women contradict their own principles.",
+   "thought": "The essay demands equality in all rights, political, civil and social. The US Declaration says all men are created equal and power rests on consent. Reading 'men' as males only is a dishonest subterfuge. Male rule is an 'aristocracy of sex', as arbitrary as the aristocracy of colour. A chartist who denies women the vote only wants to level down to himself.",
+   "argument": [
+    "Democrats claim universal rights and government by consent.",
+    "Women are human beings and are governed and taxed.",
+    "Excluding them contradicts the principle.",
+    "So justice requires women's full enfranchisement."
+   ],
+   "context": "Reviews the Worcester, Massachusetts women's rights convention of October 1850; written in Britain in the era of Chartism and the 1832 Reform Act.",
+   "quotes": [
+    {
+     "text": "As a question of justice, the case seems to us too clear for dispute. As one of expediency, the more thoroughly it is examined the stronger it will appear.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶6",
+     "use": "Thesis: justice and expediency. Paragraph number (no page numbers in the online text)."
+    },
+    {
+     "text": "The contradiction between principle and practice cannot be explained away.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶9",
+     "use": "Democrats' inconsistency (¶9 discusses the Declaration of Independence)."
+    },
+    {
+     "text": "the first collective protest against the aristocracy of sex; a distinction as accidental as that of color, and fully as irrelevant to all questions of government.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶9",
+     "use": "Sex as an aristocratic privilege, parallel to race."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "Subjection of Women",
+     "why": "Her husband's later book develops the same case."
+    },
+    {
+     "thinker_id": "schmitt",
+     "topic_hint": "universal suffrage",
+     "why": "Schmitt calls suffrage for all persons a liberal, not democratic, idea."
+    },
+    {
+     "thinker_id": "pankhurst",
+     "topic_hint": "the vote",
+     "why": "Pankhurst makes the same appeal to men's own revolutionary tradition."
+    }
+   ],
+   "keywords": [
+    "enfranchisement",
+    "justice",
+    "aristocracy of sex",
+    "Declaration of Independence",
+    "consistency"
+   ]
+  },
+  {
+   "id": "harriet-taylor-mill-presumption-equality",
+   "thinker": "Harriet Taylor Mill",
+   "thinker_id": "harriet-taylor-mill",
+   "dates": "1807–1858",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-t-convention",
+   "topic": "No taxation without representation; the presumption of equality",
+   "themes": [
+    "gender",
+    "democracy",
+    "inequality"
+   ],
+   "position": "Taylor Mill holds that the burden of proof lies on those who want unequal rights: the presumption must always be for equality.",
+   "thought": "She appeals to English constitutional maxims: taxation and representation should go together, and people should be tried by their peers. Women pay taxes and stand trial but have no vote and no female jury. More generally, any unequal treatment needs a reason. Dividing humanity into two castes, one born to rule, harms both sides. The movement is 'not merely for women, but by them'.",
+   "argument": [
+    "English freedom says taxation and representation go together.",
+    "Women pay taxes but cannot vote.",
+    "Any unequal distinction needs a reason; none is given.",
+    "So the two-caste system is unjust and harmful."
+   ],
+   "context": "British radicals and Chartists demanded 'universal' suffrage while ignoring women.",
+   "quotes": [
+    {
+     "text": "It is an axiom of English freedom, that taxation and representation should be co-extensive.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶11",
+     "use": "Constitutional argument."
+    },
+    {
+     "text": "In all things the presumption ought to be on the side of equality. A reason must be given why anything should be permitted to one person and interdicted to another.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶11",
+     "use": "Burden of proof on inequality."
+    },
+    {
+     "text": "And it is a movement not merely for women, but by them.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶2",
+     "use": "Women as political agents."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "locke",
+     "topic_hint": "consent and property",
+     "why": "Taxation and consent go back to Locke."
+    },
+    {
+     "thinker_id": "pankhurst",
+     "topic_hint": "taxation and the vote",
+     "why": "Pankhurst also invokes 'no taxation without representation'."
+    }
+   ],
+   "keywords": [
+    "taxation and representation",
+    "presumption of equality",
+    "two castes",
+    "Chartists",
+    "burden of proof"
+   ]
+  },
+  {
+   "id": "harriet-taylor-mill-custom-force",
+   "thinker": "Harriet Taylor Mill",
+   "thinker_id": "harriet-taylor-mill",
+   "dates": "1807–1858",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-t-custom",
+   "topic": "Custom and physical force: why women's subjection lasts",
+   "themes": [
+    "gender",
+    "human-nature"
+   ],
+   "position": "Taylor Mill argues that the subjection of women is a custom explained by physical force, and that custom hardens people, including women, to their own degradation.",
+   "thought": "That something is customary proves nothing about whether it is good. Women's subjection began in physical force, as men were stronger. It continued through habit, law and education. Women themselves were taught to see their degradation as their honour. And if women really preferred dependence, no law would be needed to enforce it.",
+   "argument": [
+    "Custom is no proof of goodness.",
+    "The custom began with physical force.",
+    "Custom deadens resistance; women are taught to value their own subordination.",
+    "A 'natural' preference would not need legal enforcement."
+   ],
+   "context": "Mid-19th-century 'separate spheres' ideology; liberal belief in progress from force to reason.",
+   "quotes": [
+    {
+     "text": "That an institution or a practice is customary, is no presumption of its goodness, when any other sufficient cause can be assigned for its existence. There is no difficulty in understanding why the subjection of women has been a custom. No other explanation is needed than physical force.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶13",
+     "use": "Against arguments from custom."
+    },
+    {
+     "text": "Custom hardens human beings to any kind of degradation, by deadening the part of their nature which would resist it.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶36",
+     "use": "Why women may seem content."
+    },
+    {
+     "text": "for if the preference be natural, there can be no necessity for enforcing it by law.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶36",
+     "use": "Neat argument against 'natural' roles."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "burke",
+     "topic_hint": "custom and prejudice",
+     "why": "Burke defends custom; Taylor Mill attacks it."
+    },
+    {
+     "thinker_id": "butler",
+     "topic_hint": "norms and repetition",
+     "why": "Butler also sees gender as produced by repeated norms."
+    },
+    {
+     "thinker_id": "pateman",
+     "topic_hint": "social construction",
+     "why": "Pateman's Wollstonecraft: femininity is constructed."
+    }
+   ],
+   "keywords": [
+    "custom",
+    "physical force",
+    "degradation",
+    "nature",
+    "law"
+   ]
+  },
+  {
+   "id": "harriet-taylor-mill-proper-sphere",
+   "thinker": "Harriet Taylor Mill",
+   "thinker_id": "harriet-taylor-mill",
+   "dates": "1807–1858",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-t-sphere",
+   "topic": "The 'proper sphere': open every occupation and let trial decide",
+   "themes": [
+    "gender",
+    "liberty",
+    "markets"
+   ],
+   "position": "Taylor Mill denies that anyone may decide another's 'proper sphere': it can only be found through complete liberty of choice and open competition.",
+   "thought": "Nobody can know in advance what women are capable of. The proper sphere for every human being is the largest and highest they can reach. So every occupation should be open to all, and experience will show who is best. Women have shown fitness for high functions in proportion as they were admitted, for example as queens. Banning a capacity is the surest way to stop it developing.",
+   "argument": [
+    "No group may decide another group's 'proper sphere'.",
+    "Capacities can only be proved by trial.",
+    "So open every occupation to all.",
+    "Exclusion destroys the very qualities it says are missing."
+   ],
+   "context": "Victorian 'separate spheres': women's sphere was the home, men's the public world.",
+   "quotes": [
+    {
+     "text": "We deny the right of any portion of the species to decide for another portion, or any individual for another individual, what is and what is not their \"proper sphere.\" The proper sphere for all human beings is the largest and highest which they are able to attain to. What this is, cannot be ascertained, without complete liberty of choice.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶16",
+     "use": "Core liberal argument."
+    },
+    {
+     "text": "Let every occupation be open to all, without favor or discouragement to any, and employments will fall into the hands of those men or women who are found by experience to be most capable of worthily exercising them.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶16",
+     "use": "Open competition."
+    },
+    {
+     "text": "Women have shown fitness for the highest social functions, exactly in proportion as they have been admitted to them.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶17",
+     "use": "Evidence from history (queens)."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "experiments in living",
+     "why": "Like On Liberty: individuality needs free trial."
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "women's sphere",
+     "why": "Rousseau confines women to the home."
+    },
+    {
+     "thinker_id": "smith",
+     "topic_hint": "free competition",
+     "why": "Market logic applied to careers."
+    }
+   ],
+   "keywords": [
+    "proper sphere",
+    "separate spheres",
+    "liberty of choice",
+    "open occupations",
+    "trial"
+   ]
+  },
+  {
+   "id": "harriet-taylor-mill-objections",
+   "thinker": "Harriet Taylor Mill",
+   "thinker_id": "harriet-taylor-mill",
+   "dates": "1807–1858",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-t-objections",
+   "topic": "Answering the objections: maternity, competition, 'hardening'",
+   "themes": [
+    "gender",
+    "markets",
+    "inequality"
+   ],
+   "position": "Taylor Mill rebuts the maternity argument and the fear of labour competition, arguing that shutting women out of work is tyranny and keeps them servants rather than partners.",
+   "thought": "Opponents say maternity makes women unfit for public life. She answers that real incompatibility will take care of itself; banning all women is unjust. Saying maternity excludes women really means forcing maternity on them as their only option. Opponents fear women would lower wages. She says even then the wife would rise from servant to partner, and while competition rules, excluding half the competitors is tyranny.",
+   "argument": [
+    "Maternity: real conflicts sort themselves out; a ban is unjust.",
+    "Excluding women makes maternity their only resource.",
+    "Competition: a working wife becomes a partner, not a servant.",
+    "Shutting out half the competitors is tyranny."
+   ],
+   "context": "Early industrial Britain, with fears that women's labour would depress men's wages.",
+   "quotes": [
+    {
+     "text": "To say that women must be excluded from active life because maternity disqualifies them for it, is in fact to say, that every other career should be forbidden them in order that maternity may be their only resource.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶19",
+     "use": "The maternity objection turned around."
+    },
+    {
+     "text": "the woman would be raised from the position of a servant to that of a partner.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶20",
+     "use": "Economic independence in marriage."
+    },
+    {
+     "text": "But so long as competition is the general law of human life, it is tyranny to shut out one-half of the competitors.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶20",
+     "use": "Liberal market argument."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "pankhurst",
+     "topic_hint": "wages",
+     "why": "Pankhurst says women's low wages come from having no votes."
+    },
+    {
+     "thinker_id": "pateman",
+     "topic_hint": "motherhood and citizenship",
+     "why": "Wollstonecraft (via Pateman) makes motherhood a civic role instead."
+    }
+   ],
+   "keywords": [
+    "maternity argument",
+    "competition",
+    "wages",
+    "partner",
+    "objections"
+   ]
+  },
+  {
+   "id": "harriet-taylor-mill-power-morality",
+   "thinker": "Harriet Taylor Mill",
+   "thinker_id": "harriet-taylor-mill",
+   "dates": "1807–1858",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-t-power",
+   "topic": "'Men like it': how power defines women's virtues",
+   "themes": [
+    "gender",
+    "human-nature",
+    "inequality"
+   ],
+   "position": "Taylor Mill argues the real reason for women's subordination is that men like it, and that rulers have made submission look like women's natural virtue.",
+   "thought": "None of the official arguments touch the real cause. Women are kept dependent because it pleases men. Rulers always teach subjects that the qualities convenient to rulers are virtues. Once subjects were taught loyalty to kings; women are still taught loyalty to men. So 'feminine virtue' is power making itself the centre of moral obligation.",
+   "argument": [
+    "The official reasons are pretexts.",
+    "The real reason: men like it.",
+    "Rulers make subjects see submission as virtue.",
+    "So women's 'virtues' are an effect of power."
+   ],
+   "context": "Compares sex rule with monarchy and slavery, both under attack in the 19th century.",
+   "quotes": [
+    {
+     "text": "the only reason which can be given is, that men like it.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶24",
+     "use": "The blunt real cause."
+    },
+    {
+     "text": "the world were once persuaded that the supreme virtue of subjects was loyalty to kings, and are still persuaded that the paramount virtue of womanhood is loyalty to men.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶24",
+     "use": "Gender and political subjection compared."
+    },
+    {
+     "text": "The meaning being merely, that power makes itself the centre of moral obligation",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶24",
+     "use": "Morality shaped by power."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "marx",
+     "topic_hint": "ruling ideas",
+     "why": "Like Marx: the ideas of the rulers become the ruling ideas."
+    },
+    {
+     "thinker_id": "butler",
+     "topic_hint": "norms",
+     "why": "Butler also sees gender norms as effects of power."
+    }
+   ],
+   "keywords": [
+    "men like it",
+    "virtue",
+    "loyalty",
+    "power and morality",
+    "subjection"
+   ]
+  },
+  {
+   "id": "harriet-taylor-mill-marriage",
+   "thinker": "Harriet Taylor Mill",
+   "thinker_id": "harriet-taylor-mill",
+   "dates": "1807–1858",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-t-marriage",
+   "topic": "Marriage: companionship between unequals corrupts both",
+   "themes": [
+    "gender",
+    "liberty"
+   ],
+   "position": "Taylor Mill argues that marriage between unequals corrupts both sexes: the husband becomes judge in his own cause and a household despot, the wife learns artifice.",
+   "thought": "Marriage has moved from slavery to a milder rule by 'sedulous inculcation on the mind'. Now men and women are companions for the first time, but companionship between unequals drags men down. The husband is the only tribunal where the same person is judge and party. Power produces vices in him and artifice in her. Men cannot stay manly unless women gain strength too.",
+   "argument": [
+    "Women's subordination has moved from force to mental training.",
+    "Men and women are now companions, but unequal ones.",
+    "The husband is judge and party: a domestic despot.",
+    "Inequality corrupts both: vices of power and of artifice."
+   ],
+   "context": "Victorian marriage law (coverture): the wife's property and person belonged to the husband.",
+   "quotes": [
+    {
+     "text": "He is now the only tribunal, in civilized life, in which the same person is judge and party.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶30",
+     "use": "Marriage as unchecked power."
+    },
+    {
+     "text": "Thus the position is corrupting equally to both; in the one it produces the vices of power, in the other those of artifice.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶31",
+     "use": "Inequality harms both sexes."
+    },
+    {
+     "text": "In the present closeness of association between the sexes, men cannot retain manliness unless women acquire it.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶27",
+     "use": "Equality benefits men too."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "pateman",
+     "topic_hint": "private tyranny",
+     "why": "Wollstonecraft (via Pateman) makes the same point."
+    },
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "judge in own cause",
+     "why": "No one should be judge in his own cause."
+    }
+   ],
+   "keywords": [
+    "marriage",
+    "judge and party",
+    "despot",
+    "companionship",
+    "artifice"
+   ]
+  },
+  {
+   "id": "harriet-taylor-mill-sentimental-priesthood",
+   "thinker": "Harriet Taylor Mill",
+   "thinker_id": "harriet-taylor-mill",
+   "dates": "1807–1858",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-t-sentiment",
+   "topic": "Equal rights, not a 'sentimental priesthood'; women and public spirit",
+   "themes": [
+    "gender",
+    "democracy"
+   ],
+   "position": "Taylor Mill rejects the idea that women deserve a special moral mission and asks only for equal rights; while shut out of politics, women pull families toward selfishness and conservatism.",
+   "thought": "Some supporters said women's special moral nature should be honoured. Taylor Mill rejects this: women want equal rights, not a position apart. Women confined to the family promote a 'family selfishness'. A wife excluded from liberal democracy has no reason to support it. So including women would strengthen public spirit.",
+   "argument": [
+    "Excluded women focus on family interest.",
+    "This produces family selfishness and conservatism.",
+    "Liberal democracy means nothing to someone it excludes.",
+    "So give women equal rights, not a special sentimental role."
+   ],
+   "context": "Responds to a Worcester convention resolution that also demanded 'social and spiritual union' for women, which she calls verbiage.",
+   "quotes": [
+    {
+     "text": "What is wanted for women is equal rights, equal admission to all social privileges; not a position apart, a sort of sentimental priesthood.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶38",
+     "use": "Equality, not special status."
+    },
+    {
+     "text": "what to her is the democracy of liberalism in which she has no part—which leaves her the Pariah it found her?",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶33",
+     "use": "Why excluded women have no stake in liberal democracy."
+    },
+    {
+     "text": "a family selfishness, wearing an amiable guise, and putting on the mask of duty.",
+     "source": "taylor-mill-enfranchisement",
+     "page": "¶33",
+     "use": "Effect of women's exclusion on public virtue."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "pankhurst",
+     "topic_hint": "function of women",
+     "why": "Pankhurst does claim a special female mission to 'save the race'."
+    },
+    {
+     "thinker_id": "pateman",
+     "topic_hint": "Wollstonecraft's dilemma",
+     "why": "Equality vs difference."
+    }
+   ],
+   "keywords": [
+    "sentimental priesthood",
+    "equal rights",
+    "Pariah",
+    "family selfishness",
+    "public spirit"
+   ]
+  },
+  {
+   "id": "pankhurst-revolution-logic",
+   "thinker": "Emmeline Pankhurst",
+   "thinker_id": "pankhurst",
+   "dates": "1858–1928",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-p-logic",
+   "topic": "Why voteless women must revolt: the Hartford argument",
+   "themes": [
+    "gender",
+    "democracy",
+    "liberty"
+   ],
+   "position": "Pankhurst argues that people without votes can only submit or revolt, so women, like American revolutionaries, are justified in using revolutionary methods.",
+   "thought": "Pankhurst speaks as 'a soldier' in a civil war waged by women. If the men of Hartford had no vote, they would face a choice of two evils: submit or rebel. Everyone accepts that men may rebel for representation, as in 1776. Women must first convince men that they are human beings. Then the same logic justifies their revolt.",
+   "argument": [
+    "With a vote you can remove bad governments peacefully.",
+    "Without one you must submit or revolt.",
+    "Men have always claimed the right to revolt for representation.",
+    "Women are human beings, so the same right applies to them."
+   ],
+   "context": "Speech in Hartford, Connecticut, 13 November 1913, on a US fundraising tour while under a sentence of penal servitude in Britain.",
+   "quotes": [
+    {
+     "text": "I am here as a soldier who has temporarily left the field of battle in order to explain - it seems strange it should have to be explained - what civil war is like when civil war is waged by women.",
+     "source": "pankhurst-freedom-or-death",
+     "page": "¶2",
+     "use": "Opening framing (paragraph number; online text has no pages)."
+    },
+    {
+     "text": "But since I am a woman it is necessary in the twentieth century to explain why women have adopted revolutionary methods in order to win the rights of citizenship.",
+     "source": "pankhurst-freedom-or-death",
+     "page": "¶4",
+     "use": "The double standard."
+    },
+    {
+     "text": "if you have not got the vote, you must either submit to laws just or unjust, administration just or unjust, or the time inevitably comes when you will revolt against that injustice and use violent means to put an end to it",
+     "source": "pankhurst-freedom-or-death",
+     "page": "¶9",
+     "use": "The logic: submit or revolt."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "locke",
+     "topic_hint": "right of revolution",
+     "why": "Locke's right to resist unjust government."
+    },
+    {
+     "thinker_id": "harriet-taylor-mill",
+     "topic_hint": "justice and consistency",
+     "why": "Taylor Mill makes the same consistency argument, but peacefully."
+    }
+   ],
+   "keywords": [
+    "Freedom or Death",
+    "revolution",
+    "suffragettes",
+    "Hartford",
+    "citizenship",
+    "WSPU"
+   ]
+  },
+  {
+   "id": "pankhurst-property-not-life",
+   "thinker": "Emmeline Pankhurst",
+   "thinker_id": "pankhurst",
+   "dates": "1858–1928",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-p-carson",
+   "topic": "Militancy against property, not life; the Carson comparison",
+   "themes": [
+    "gender",
+    "state",
+    "democracy"
+   ],
+   "position": "Pankhurst defends attacks on property as a political tool for voteless people, insists human life is sacred, and contrasts the lenient treatment of male rebels like Carson.",
+   "thought": "Breaking windows is not meant to convert anyone. It is a political means to create a situation that can only be solved by giving women the vote. Sir Edward Carson openly threatened armed rebellion in Ulster and was not punished. Women who did less were jailed as criminals. Even in rebellion it pays to be a voter. The suffragettes stop at property; they respect human life.",
+   "argument": [
+    "Property damage is a political lever, not persuasion.",
+    "Male rebels (Carson) are tolerated because they are voters.",
+    "Women rebels are treated as criminals.",
+    "Suffragettes limit violence to property; life is sacred."
+   ],
+   "context": "1912–14: the Ulster crisis over Irish Home Rule; WSPU window-smashing and arson campaigns.",
+   "quotes": [
+    {
+     "text": "when damage is done to property it is not done in order to convert people to woman suffrage at all. It is a practical political means, the only means we consider open to voteless persons to bring about a political situation, which can only be solved by giving women the vote.",
+     "source": "pankhurst-freedom-or-death",
+     "page": "¶6",
+     "use": "Rationale for militancy."
+    },
+    {
+     "text": "even in a rebellion, there is an advantage in being a voter",
+     "source": "pankhurst-freedom-or-death",
+     "page": "¶10",
+     "use": "Double standard (Ireland)."
+    },
+    {
+     "text": "I have always said human life is sacred, and in a woman's revolution we respect human life, and we stop short of injury to human life.",
+     "source": "pankhurst-freedom-or-death",
+     "page": "¶13",
+     "use": "Limits of militancy."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "schmitt",
+     "topic_hint": "exception",
+     "why": "Political conflict beyond legal norms."
+    },
+    {
+     "thinker_id": "weber",
+     "topic_hint": "monopoly of violence",
+     "why": "Militancy challenges the state's monopoly of force."
+    }
+   ],
+   "keywords": [
+    "militancy",
+    "property",
+    "Carson",
+    "Ulster",
+    "human life sacred",
+    "double standard"
+   ]
+  },
+  {
+   "id": "pankhurst-strategy-discomfort",
+   "thinker": "Emmeline Pankhurst",
+   "thinker_id": "pankhurst",
+   "dates": "1858–1928",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-p-strategy",
+   "topic": "Political strategy: make the government uncomfortable",
+   "themes": [
+    "gender",
+    "democracy",
+    "markets"
+   ],
+   "position": "Pankhurst argues reforms are won not by sympathy but by making it politically dangerous for governments to ignore them, so women hit what men value most: property and business.",
+   "thought": "Fifty years of polite petitions brought nothing. Reformers must make their cause so urgent that a government cannot face an election without settling it. 'You cannot rouse the Britisher unless you touch his pocket.' So women attacked property, golf greens and letters. Like the crying baby that is fed first, you get things by making people uncomfortable.",
+   "argument": [
+    "Polite advocacy failed for fifty years.",
+    "Governments act only when inaction is politically dangerous.",
+    "Hit what matters most to men: property and business.",
+    "Discomfort, not sympathy, wins reforms."
+   ],
+   "context": "WSPU campaign 1912–13: window-smashing, pillar-box attacks, arson of empty buildings.",
+   "quotes": [
+    {
+     "text": "you have to make the situation in the country so urgent and so pressing that it has become politically dangerous for the government to neglect that question any longer",
+     "source": "pankhurst-freedom-or-death",
+     "page": "¶22",
+     "use": "The strategic goal."
+    },
+    {
+     "text": "it is not by making people comfortable you get things in practical life, it is by making them uncomfortable.",
+     "source": "pankhurst-freedom-or-death",
+     "page": "¶24",
+     "use": "Theory of political pressure."
+    },
+    {
+     "text": "It is because you have done nothing I have broken your windows.",
+     "source": "pankhurst-freedom-or-death",
+     "page": "¶27",
+     "use": "The shopkeeper story."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "harriet-taylor-mill",
+     "topic_hint": "appeal to justice",
+     "why": "Taylor Mill trusted argument; Pankhurst says argument failed."
+    },
+    {
+     "thinker_id": "mudde-kaltwasser",
+     "topic_hint": "anti-establishment politics",
+     "why": "Outsiders forcing an unresponsive elite to listen."
+    }
+   ],
+   "keywords": [
+    "strategy",
+    "discomfort",
+    "property",
+    "WSPU",
+    "pressure politics",
+    "window-smashing"
+   ]
+  },
+  {
+   "id": "pankhurst-consent",
+   "thinker": "Emmeline Pankhurst",
+   "thinker_id": "pankhurst",
+   "dates": "1858–1928",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-p-consent",
+   "topic": "Government rests on consent, not force: freedom or death",
+   "themes": [
+    "state",
+    "gender",
+    "liberty"
+   ],
+   "position": "Pankhurst argues that government rests on consent, not force, and that by withholding consent through hunger strikes women force the state to choose between giving them freedom or death.",
+   "thought": "Anti-suffragists said government rests on force, and women lack force, so they must submit. Pankhurst says the opposite: government rests on consent. When women withhold consent, the ordinary law fails. Hunger strikes force the state to choose between letting prisoners die or letting them go. The Cat and Mouse Act failed too. So the state faces the choice: kill women or give them the vote.",
+   "argument": [
+    "Opponents: government rests on force; women must submit.",
+    "Pankhurst: government rests on consent.",
+    "Hunger strikes withdraw consent and defeat the law.",
+    "The state must choose: freedom or death."
+   ],
+   "context": "Hunger strikes, forcible feeding, and the 'Cat and Mouse Act' (1913); Pankhurst herself was repeatedly imprisoned.",
+   "quotes": [
+    {
+     "text": "They have said to us government rests upon force, the women haven't force so they must submit. Well, we are showing them that government does not rest upon force at all: it rests upon consent.",
+     "source": "pankhurst-freedom-or-death",
+     "page": "¶39",
+     "use": "Consent theory of government."
+    },
+    {
+     "text": "either women are to be killed or women are to have the vote.",
+     "source": "pankhurst-freedom-or-death",
+     "page": "¶46",
+     "use": "The government's dilemma."
+    },
+    {
+     "text": "Human life for us is sacred, but we say if any life is to be sacrificed it shall be ours; we won't do it ourselves, but we will put the enemy in the position where they will have to choose between giving us freedom or giving us death.",
+     "source": "pankhurst-freedom-or-death",
+     "page": "¶47",
+     "use": "The title line: freedom or death."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "sovereign force",
+     "why": "Hobbes grounds the state in fear of force."
+    },
+    {
+     "thinker_id": "locke",
+     "topic_hint": "consent",
+     "why": "Locke grounds government in consent."
+    },
+    {
+     "thinker_id": "hume",
+     "topic_hint": "opinion",
+     "why": "Government rests on opinion, even when it seems to rest on force."
+    }
+   ],
+   "keywords": [
+    "consent",
+    "force",
+    "hunger strike",
+    "Cat and Mouse Act",
+    "freedom or death"
+   ]
+  },
+  {
+   "id": "pankhurst-grievances-vote",
+   "thinker": "Emmeline Pankhurst",
+   "thinker_id": "pankhurst",
+   "dates": "1858–1928",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-p-grievances",
+   "topic": "Why the vote matters: wages, marriage, children, morals",
+   "themes": [
+    "gender",
+    "inequality",
+    "democracy"
+   ],
+   "position": "Pankhurst argues women need the vote because legislatures ignore people without votes, leaving women with low wages, unequal marriage and divorce laws, and no rights over their children.",
+   "thought": "Pankhurst lists women's concrete grievances. Mothers have no say over their children's education or religion. Divorce law registers men's moral opinions, not women's. Legislatures have no time for the voteless. An equal moral standard can only be enforced through political power. The vote is a means to better conditions for the whole community.",
+   "argument": [
+    "Laws on wages, marriage, divorce and children disadvantage women.",
+    "Legislators listen only to voters.",
+    "So women's interests are ignored.",
+    "The vote is the means to an equal standard and better conditions for all."
+   ],
+   "context": "Edwardian Britain: unequal divorce grounds, fathers' sole custody rights, the 'white slave' trafficking debates.",
+   "quotes": [
+    {
+     "text": "the legislatures have no time to listen to the opinions and the desires of people who have no votes.",
+     "source": "pankhurst-freedom-or-death",
+     "page": "¶53",
+     "use": "Why the vote matters."
+    },
+    {
+     "text": "those men are likely to register the moral opinions of men, not the moral opinions of women, in legislation.",
+     "source": "pankhurst-freedom-or-death",
+     "page": "¶54",
+     "use": "Male law-making (divorce)."
+    },
+    {
+     "text": "We are going through all this to get the vote so that by means of the vote we can bring about better conditions not only for ourselves but for the community as a whole.",
+     "source": "pankhurst-freedom-or-death",
+     "page": "¶62",
+     "use": "The vote as a means."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "harriet-taylor-mill",
+     "topic_hint": "marriage",
+     "why": "Taylor Mill's critique of marriage law."
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "representation of interests",
+     "why": "Mill: the excluded have their interests neglected."
+    }
+   ],
+   "keywords": [
+    "grievances",
+    "wages",
+    "divorce",
+    "custody",
+    "equal moral standard",
+    "the vote as means"
+   ]
+  },
+  {
+   "id": "pankhurst-save-the-race",
+   "thinker": "Emmeline Pankhurst",
+   "thinker_id": "pankhurst",
+   "dates": "1858–1928",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-p-ends",
+   "topic": "The function of women: the race must be saved through emancipation",
+   "themes": [
+    "gender",
+    "human-nature"
+   ],
+   "position": "Pankhurst claims women's special function is to care for human beings, and that civilisation can only be saved through women's emancipation.",
+   "thought": "Male governments are 'self-confessed failures' in dealing with human lives. Women's business is to care for human beings. So the vote is not only about equal rights; it is about saving 'the race'. This mixes an equality claim (women are human beings) with a difference claim (women have a distinct caring role). It is a good example of Wollstonecraft's dilemma.",
+   "argument": [
+    "Men have failed to solve civilisation's human problems.",
+    "Women's function is to care for human beings.",
+    "So women must enter politics.",
+    "The race can only be saved through women's emancipation."
+   ],
+   "context": "Pre-1914 anxieties about poverty, public health and 'national efficiency'.",
+   "quotes": [
+    {
+     "text": "Well, that is the function of women in life: it is our business to care for human beings, and we are determined that we must come without delay to the saving of the race. The race must be saved, and it can only be saved through the emancipation of women.",
+     "source": "pankhurst-freedom-or-death",
+     "page": "¶63",
+     "use": "The difference argument."
+    },
+    {
+     "text": "I am not here to apologise.",
+     "source": "pankhurst-freedom-or-death",
+     "page": "¶64",
+     "use": "Closing tone."
+    },
+    {
+     "text": "every principle of liberty enunciated in any civilised country on earth, with very few exceptions, was intended entirely for men",
+     "source": "pankhurst-freedom-or-death",
+     "page": "¶19",
+     "use": "Liberty was made for men."
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "pateman",
+     "topic_hint": "Wollstonecraft's dilemma",
+     "why": "Pankhurst combines equality and difference claims."
+    },
+    {
+     "thinker_id": "harriet-taylor-mill",
+     "topic_hint": "sentimental priesthood",
+     "why": "Taylor Mill rejects a special female mission."
+    }
+   ],
+   "keywords": [
+    "function of women",
+    "save the race",
+    "difference feminism",
+    "emancipation",
+    "care"
+   ]
+  },
+  {
+   "id": "butler-gender-performativity",
+   "thinker": "Judith Butler",
+   "thinker_id": "butler",
+   "dates": "b. 1956",
+   "module": "Exercise class 8",
+   "notes_anchor": "ex8-butler",
+   "topic": "Gender as performance (NO ASSIGNED READING: orientation only)",
+   "themes": [
+    "gender",
+    "human-nature"
+   ],
+   "position": "NO ASSIGNED READING: Butler argues that gender is performative, produced by repeated acts and norms rather than expressing a natural inner essence.",
+   "thought": "Butler is in the exercise class title, but no text by her was assigned, so there is nothing to quote from the course folder. In Gender Trouble (1990) she says gender is not something we are but something we repeatedly do. Even 'sex' is read through social norms, and the norm of heterosexuality holds the binary in place. Use her in one or two sentences at the end of a line from Wollstonecraft to Pankhurst; do not present her as course material.",
+   "argument": [
+    "Earlier feminism separated biological sex from social gender.",
+    "Butler: gender is produced by repeated performance of norms.",
+    "Even 'sex' is interpreted through norms.",
+    "So the categories 'man' and 'woman' can be questioned and changed."
+   ],
+   "context": "1990s 'third-wave' feminism and queer theory, responding to Beauvoir and earlier equality feminism. No assigned reading: no quotes given.",
+   "quotes": [],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "pateman",
+     "topic_hint": "social construction",
+     "why": "Wollstonecraft (via Pateman) already saw femininity as constructed."
+    },
+    {
+     "thinker_id": "harriet-taylor-mill",
+     "topic_hint": "custom",
+     "why": "Taylor Mill blamed custom; Butler goes further."
+    }
+   ],
+   "keywords": [
+    "Butler",
+    "Gender Trouble",
+    "performativity",
+    "sex and gender",
+    "no assigned reading"
+   ]
+  }
+ ]
+}

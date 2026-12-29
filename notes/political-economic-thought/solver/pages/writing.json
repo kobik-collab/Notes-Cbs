@@ -1,0 +1,579 @@
+[
+{
+"id": "writing",
+"type": "choice",
+"title": "How to write the paper",
+"short": "Writing the paper",
+"help": "Everything about the **form** of the exam paper: the rules, what the examiners grade, how to pick a question, the structure part by part, quotes, references and a time plan. The worked examples use **practice questions**, not the real past questions, so the argument stays yours. For the thinking tools themselves, see **Analytical tools**.",
+"options": [
+{"label": "Exam facts and what's allowed", "cue": "Date, form, examiners, grading, and the rules you still have to look up (duration, length, aids). Read this first.", "to": "w-facts"},
+{"label": "The four learning objectives", "cue": "What the examiners grade against, in plain words, and where each one shows up in your paper.", "to": "w-objectives"},
+{"label": "Picking your question", "cue": "The question types (problem-based, concept-based, yes/no), how to decode the question words, and how to read constraints like “no more than four thinkers”.", "to": "w-pick"},
+{"label": "Building a thesis", "cue": "Turn the question into one sentence that answers it. Weak vs strong thesis lines, side by side.", "to": "w-thesis"},
+{"label": "The structure part by part", "cue": "The deck's four parts plus bibliography, the page caps, and a length budget. Links to a page for each part.", "to": "w-structure"},
+{"label": "Paragraph anatomy", "cue": "Claim → the thinker's argument → quote → comparison → so-what. The building block of the whole analysis.", "to": "w-paragraph"},
+{"label": "Using quotes from the open-book PDFs", "cue": "Short, introduced, analysed. Quote the primary text for a thinker's view; slides are seldom enough. Includes a quote bank with page numbers.", "to": "w-quotes"},
+{"label": "Referencing, bibliography and plagiarism", "cue": "Chicago author-date in the text and in the bibliography, how to cite slides and lectures, and the misconduct rules from the deck.", "to": "w-referencing"},
+{"label": "Time plan for the sit-in", "cue": "A suggested minute-by-minute plan for a 4-hour exam, and how to scale it to the real duration.", "to": "w-timeplan"},
+{"label": "The top paper's moves as a checklist", "cue": "The ten habits of the 2021 top paper, plus the gaps you can beat it on.", "to": "w-toppaper"},
+{"label": "Final pre-submission checklist", "cue": "The last 10–15 minutes: question, thesis, structure, references, formalities.", "to": "w-final-check"}
+]
+},
+
+{
+"id": "w-facts",
+"type": "page",
+"section": "writing",
+"title": "Exam facts and what's allowed",
+"short": "Exam facts",
+"what": "The exam is **one essay answering one question**, written at CBS. These are the facts the exam deck gives (Lund, PET Exam Workshop, 2026, slide 5). Some rules are **not** on the slides: the duration, the length limit and the permitted aids. Look them up before 11 January and write them on the first line of your plan.",
+"when": [
+"Now, two weeks before the exam.",
+"The night before: check you have looked up the open rules.",
+"Exam morning: write the length limit at the top of your plan."
+],
+"how": [
+"Read the table of known facts below.",
+"Open the **PET course description with its exam rules** (linked on Canvas; course BA-BPOLO2001U in the CBS course catalogue).",
+"Open CBS's page **“Prepare for written sit-in exams”**.",
+"Fill in the five blanks in the template.",
+"Confirm that your **USB stick with PDFs** is allowed on CBS's exam computers, and in what form."
+],
+"example": {
+"label": "What the deck says (and what it doesn't)",
+"body": "| Item | What we know |\n|---|---|\n| Form | **Written sit-in exam on CBS's computers** |\n| Date | **Monday 11 January 2027** |\n| Re-exam | **Friday 26 February 2027** |\n| Credits | **7.5 ECTS** |\n| Examiners | **Two internal examiners: Joachim Lund and Benjamin Ask Popp-Madsen** (no external examiner) |\n| Grading | **7-step scale** (12 · 10 · 7 · 4 · 02 · 00 · −3) |\n| The task | an **essay** in which you “reflect on a question, discuss, and provide plausible answers” |\n| Length rules on the slides | **introduction max 1 page · conclusion max 1 page** · no total given |\n| References | **Chicago author-date** suggested, plus a bibliography |\n| Duration | **NOT on the slides.** Check the course description. |\n| Page / character limit | **NOT on the slides.** Check the course description. |\n| Permitted aids | **NOT on the slides.** You say PDFs on a USB stick are allowed: confirm the exact rule. |\n| Internet access | **Unknown.** Check the sit-in page. |\n| Declaration of authorship | Required as the 2nd page of CBS written papers (deck, slide 17). **Check** whether Digital Exam handles it for a sit-in. |\n\n**What the format means:** the 2021 top paper was a **home assignment** (10 pages, 22,652 characters). Yours is a **sit-in**, so expect a shorter paper. Build from the course literature and your notes, not from new research."
+},
+"template": "**Fill in before the exam (copy to the top of your plan)**\n\n- Duration: ______\n- Max length (pages / characters): ______\n- Permitted aids (USB? which files?): ______\n- Internet access: ______\n- Declaration of authorship: ______\n\n**My length budget from that limit:** Intro ______ · Analysis ______ · (Present day ______) · Conclusion ______",
+"traps": [
+"Assuming the home-assignment length of the top paper. **Fix:** use proportions (see the structure page) and the real limit.",
+"Finding out on the day that a file type or a USB stick isn't allowed. **Fix:** check the rule now, and keep a backup plan (key quotes written into your notes PDF).",
+"Bringing an unauthorised aid. **Fix:** the deck lists it as academic misconduct (slide 18)."
+],
+"links": [
+{"label": "The four learning objectives", "to": "w-objectives"},
+{"label": "Time plan for the sit-in", "to": "w-timeplan"},
+{"label": "The structure and the length budget", "to": "w-structure"}
+]
+},
+
+{
+"id": "w-objectives",
+"type": "page",
+"section": "writing",
+"title": "The four learning objectives: what the examiners grade",
+"short": "Learning objectives",
+"what": "The deck opens with them: “In order to pass the exam, students must be able to…” (Lund, PET Exam Workshop, 2026, slide 1). The examiners grade against these four things. Each one maps onto a part of your paper, so you can **show** each objective on purpose.",
+"when": [
+"Planning: check that your plan hits all four.",
+"Before submitting: run the self-check below.",
+"When you're unsure whether a paragraph is worth keeping."
+],
+"how": [
+"Read the official wording and the plain version of each objective.",
+"Find where your paper shows it (the right-hand column).",
+"Tick the self-check in the template.",
+"If one is missing, add the smallest thing that shows it (one context sentence, one comparison sentence)."
+],
+"example": {
+"label": "The four objectives, in plain words",
+"body": "| # | Official wording | In plain words: can you… | Where it shows in your paper |\n|---|---|---|---|\n| **1. Roots and trajectories** | “explain the historical roots and trajectories of current Western political and economic theory and ideology” | show **where today's ideas come from** and **how they changed** on the way? | a line through time: what each thinker **kept** and **changed** from the one before |\n| **2. Analyse, compare, discuss** | “analyze, compare, and discuss central ideas from the history of Western political and economic theory and ideology” | take ideas apart, set them side by side, and weigh them? | each thinker as definition → argument → evidence; comparison on the same criteria; a verdict |\n| **3. Contextual overview** | “demonstrate a contextual overview of central political and economic thinkers of the Western world from antiquity to today” | place each thinker in their time, and show how the time shaped the idea? | 1–2 sentences of context per thinker that **explain** the idea |\n| **4. Logical and coherent** | “present their findings in a logical and coherent manner” | write a paper with a clear thesis, a visible structure and a conclusion that follows? | thesis in the introduction, sections that each advance it, mini-conclusions, clean references |\n\n**Bloom's pyramid (deck, slide 10):** remember → understand → apply → analyse → evaluate → create. A descriptive essay stays on the bottom two levels. Objectives 2 and 4 live on the **top three**: analyse, evaluate, and create your own answer (the synthesis)."
+},
+"template": "**Self-check (tick each)**\n\n- [ ] **LO 1:** at least one explicit line between thinkers (“B takes over… but changes…”).\n- [ ] **LO 2:** every section compares two or more thinkers on the same point, and gives a verdict.\n- [ ] **LO 3:** every thinker has one or two sentences of context that explain the idea.\n- [ ] **LO 4:** the thesis is in the introduction, each section ends with a mini-conclusion, and the conclusion answers the question.",
+"traps": [
+"Treating the objectives as topics to write about. **Fix:** they are skills to **show** inside your argument.",
+"Context as decoration (LO 3). **Fix:** every context sentence ends in “this is why…”.",
+"Comparing only in the conclusion (LO 2). **Fix:** compare inside every section."
+],
+"links": [
+{"label": "Lines of influence (LO 1)", "to": "tool-lines"},
+{"label": "The comparison grid (LO 2)", "to": "tool-grid"},
+{"label": "Text in context (LO 3)", "to": "tool-context"},
+{"label": "The structure (LO 4)", "to": "w-structure"}
+]
+},
+
+{
+"id": "w-pick",
+"type": "page",
+"section": "writing",
+"title": "Picking your question and reading its constraints",
+"short": "Picking your question",
+"what": "The deck labels the past questions “**problem or concept based**” (Lund, PET Exam Workshop, 2026, slide 7). Each type asks for a different kind of essay, and each question word demands something specific. Many questions also carry a **constraint**. Read it as part of the question. Pick the question where you have the **sharpest contrast**, not the one where you know the most facts.",
+"when": [
+"Exam morning, in the first 10 minutes.",
+"Practising: decode any practice question before planning it."
+],
+"how": [
+"Read **all** the questions once, slowly.",
+"For each, circle the **question word** and underline the **key concept**.",
+"Name the **type**: problem-based (how and why / which problems and how overcome), concept-based (what is), or yes/no (are there).",
+"Read the **constraint**: is it a **cap** (“no more than four thinkers”) or a **requirement** (“both political and economic aspects”)?",
+"For each question, try to write a **one-line thesis** in 60 seconds.",
+"Pick the question where the thesis came fastest and the thinkers **contrast** most clearly."
+],
+"example": {
+"label": "The question types, and decoding a practice question",
+"body": "**The past question types:**\n\n| Type | Past example | It asks you to… |\n|---|---|---|\n| Problem-based, historical | Q1 2022: “How and why has the view on democratic government changed…?” (max four thinkers) | trace the stages (**how**) **and** explain them (**why**) |\n| Problem-based, two-part | Q2 2022: “Which kinds of problems does a market economy create, and how should they be overcome?” (max four thinkers) | build a typology of problems **and** argue for a remedy |\n| Concept-based | Q3 2022: “What is a strong state?” (both political and economic aspects) | define a contested concept, show rival meanings, argue for one |\n| Yes/no | 2021: “Are there limits to economic growth?” | answer yes / no / yes, but…, with the conditions |\n\n**Decoding the question words:**\n\n| Word | Demands |\n|---|---|\n| How (has X changed) | the stages of change: the trajectory |\n| Why | an explanation: context, new problems, influence |\n| Which kinds of | a typology: sort into kinds, don't list |\n| How should… be overcome | a normative part: compare remedies, take a position |\n| What is | define a contested concept and argue for one meaning |\n| Are there | yes / no, and under which conditions |\n\n**Practice:** “Is liberty compatible with equality? Your answer should include no more than three thinkers.” → yes/no type. Key concept: **liberty** (and equality). Constraint: a **cap** of three. So: define liberty first, because the answer depends on which liberty you mean; pick three thinkers who define it differently; answer “yes, if…” or “no, because…”."
+},
+"template": "**60-second scan for each question**\n\n| | Q1 | Q2 | Q3 |\n|---|---|---|---|\n| Question word | | | |\n| Key concept | | | |\n| Type | | | |\n| Constraint (cap / requirement) | | | |\n| My 2–4 thinkers | | | |\n| The sharpest contrast | | | |\n| One-line thesis? (yes / no) | | | |\n\n**Pick the column with a thesis and the sharpest contrast.**",
+"traps": [
+"Choosing the question you know most facts about. **Fix:** choose the one where you can argue; facts without a contrast produce description.",
+"Treating “no more than four” as a target. **Fix:** it is a cap. Three well-compared thinkers beat four thin ones. Five breaks the rule.",
+"Ignoring a requirement. **Fix:** “both political and economic aspects” means both, in every section if you can.",
+"Answering only half a two-part question. **Fix:** plan one section for each part (“which kinds” and “how overcome”; “how” and “why”)."
+],
+"links": [
+{"label": "Match the tool to the question", "to": "tool-match"},
+{"label": "Building a thesis", "to": "w-thesis"},
+{"label": "Define the key concept", "to": "tool-concept"},
+{"label": "Political + economic lens", "to": "tool-pol-econ"}
+]
+},
+
+{
+"id": "w-thesis",
+"type": "page",
+"section": "writing",
+"title": "Building a thesis: one sentence that answers the question",
+"short": "Building a thesis",
+"what": "A **thesis** is your answer to the question in one or two sentences, stated in the introduction. The Sussex guide the deck quotes: your argument “determines your structure, evidence, reasoning, quotations, introduction and conclusion” (Lund, PET Exam Workshop, 2026, slide 6). The Iowa guide's recipe: **turn the question into an assertion and give reasons**. A thesis that nobody could dispute is uninteresting.",
+"when": [
+"Right after you pick the question, before you plan the sections.",
+"When your plan feels like a list: the thesis puts it in order.",
+"At the end: check that the conclusion says the same thing."
+],
+"how": [
+"Rewrite the question as a **statement** (“The view changed from…”, “Liberty is compatible with equality if…”).",
+"Add a **because** with one or two reasons.",
+"Add a **route**: which thinkers show it, in what order.",
+"Run the tests: could a reasonable reader **disagree**? Does it answer **every part** of the question? Can your 2–4 thinkers **prove** it?",
+"If it fails a test, sharpen it: add a condition (“only when…”), a contrast (“not X but Y”) or a cause."
+],
+"example": {
+"label": "Weak vs strong thesis lines (practice questions)",
+"body": "| Practice question | Weak (description) | Strong (argument) |\n|---|---|---|\n| Is liberty compatible with equality? | “Liberty and equality are both important values, and thinkers have seen them differently.” | “Liberty and equality clash only when liberty is defined negatively, as freedom from interference. For Rousseau and Marx real liberty **requires** equality, so the conflict is a quarrel about what liberty means.” |\n| Why do economic crises change economic thinking? | “Crises have had a big impact on economic thinking.” | “Crises change economic thinking only when a rival theory already explains what the old one cannot, and a coalition carries it. The Depression and stagflation brought paradigm shifts; 2008 did not.” |\n| What is a nation? | “There are many definitions of the nation.” | “The nation is a cultural idea that became political through a ‘sleight of hand’ (Breuilly): Herder's pluralist cultural nation turned into Fichte's exclusive demand for a state.” |\n| Is war inevitable? | “Thinkers disagree about whether war can be avoided.” | “War is not inevitable but always possible: Waltz shows that anarchy makes even peaceful states arm and fear each other, so Morgenthau's drive to dominate explains less than it claims.” |\n\n**Why the right-hand column is better:** each one takes a position, gives a reason, contains a **contrast or a condition**, and points to the thinkers who will prove it."
+},
+"template": "**Thesis frames (pick one)**\n\n- [Answer], because [reason 1] and [reason 2].\n- Although [rival view], [my claim], because [reason].\n- [X] changed from [A] to [B] to [C], driven mainly by [cause].\n- [Yes / No]: [claim], but only when [condition].\n- [Concept] is best understood as [definition], not [rival definition], because [reason].\n\n**Thesis plus route (for the introduction)**\n\nI argue that [thesis]. I show this through [A], [B] and [C], who mark [the stages / the rival positions], and I explain the shift with [context / tool].\n\n**The four tests:** disputable? · answers every part? · provable with my thinkers? · fits in two sentences?",
+"traps": [
+"A topic, not a thesis (“This essay is about liberty”). **Fix:** say what you think about it.",
+"A detective story: the answer only on the last page. **Fix:** Weingast's rule, give the answer away in the introduction.",
+"A thesis your thinkers can't prove. **Fix:** change the thesis or the thinkers.",
+"Too many claims. **Fix:** “Papers should make one point and one point only” (Weingast, via the deck)."
+],
+"links": [
+{"label": "Argument vs description", "to": "tool-argument"},
+{"label": "Counter-argument and rebuttal", "to": "tool-counter"},
+{"label": "Where the thesis goes: the introduction", "to": "w-intro"}
+]
+},
+
+{
+"id": "w-structure",
+"type": "page",
+"section": "writing",
+"title": "The structure, part by part",
+"short": "Structure",
+"what": "The deck gives **four parts plus a bibliography** (Lund, PET Exam Workshop, 2026, slides 12–15). The only length rules on the slides are **introduction max 1 page** and **conclusion max 1 page**. The structure inside the analysis is up to you; the deck says the paragraph structure “is not as strict as in PolSci”. But the argument rules everything. Pick a part below for its recipe.",
+"when": [
+"Planning the paper.",
+"Checking proportions while you write.",
+"When one part is growing too big."
+],
+"how": [
+"Read the overview table.",
+"Turn the real length limit into a budget with the percentages.",
+"Open the page for each part as you write it.",
+"Check that you still have the two easy-to-forget items: **sources omitted and why** (introduction) and **strengths and weaknesses of your account** (conclusion)."
+],
+"example": {
+"label": "The whole paper on one table",
+"body": "| Part | Deck rule | What it must do | Share of words (suggestion) |\n|---|---|---|---|\n| **1. Introduction** | max 1 page | state the question; say how you'll answer it; the sources you use **and the ones you omit, with reasons** | ~10–12% |\n| **2. Analysis and discussion** | the bulk | analyse, compare and discuss central ideas; address historical context; **sum up your findings so far** | ~70–75%, over 2–4 sections |\n| **3. Present-day relevance** | **optional** | apply your findings critically to a current issue | ~5–10%, or woven into the hook and conclusion |\n| **4. Conclusion** | max 1 page | sum up; **strengths and weaknesses of your account**; the broader perspective | ~8–10% |\n| **5. Bibliography** | required | every source you cited, Chicago author-date | — |\n\n**The top paper's actual split** (≈ 9.5 pages of text): introduction ≈ 1.1 pages · three analysis sections ≈ 2.3 + 2.3 + 3.0 pages · conclusion ≈ 0.8 pages. The present day was woven into the hook and the conclusion."
+},
+"template": "**Budget calculator**\n\nTotal limit: [ ] pages / characters\n\n- Introduction (11%): [ ]\n- Section I (24%): [ ]\n- Section II (24%): [ ]\n- Section III (24%): [ ]\n- Present day, optional (7%): [ ]\n- Conclusion (10%): [ ]\n\n**Headings you can use:**\n\n1. Introduction\n2. [Section I: a claim, e.g. “From X to Y”]\n3. [Section II]\n4. [Section III]\n5. Summing up the findings\n6. [Optional: Present-day relevance: …]\n7. Conclusion\n8. Bibliography",
+"traps": [
+"An introduction that eats two pages. **Fix:** the cap is one page; move the background into the sections.",
+"No “sum up your findings so far” before the conclusion. **Fix:** a short paragraph after the last section (deck, slide 13).",
+"New thinkers in the conclusion. **Fix:** everything in the conclusion has already appeared in the analysis.",
+"Section headings that are just names. **Fix:** make them claims or comparisons."
+],
+"links": [
+{"label": "1. Introduction", "to": "w-intro"},
+{"label": "2. Analysis and discussion", "to": "w-body"},
+{"label": "3. Optional present-day relevance", "to": "w-present"},
+{"label": "4. Conclusion", "to": "w-conclusion"},
+{"label": "5. Bibliography and references", "to": "w-referencing"}
+]
+},
+
+{
+"id": "w-intro",
+"type": "page",
+"section": "writing",
+"title": "1. Introduction (max 1 page)",
+"short": "Introduction",
+"what": "The deck: “Introduce your topic, stating the chosen exam question. Explain how you are going to answer the question. You will briefly mention the sources you are going to employ, as well as the sources you are going to omit and the reasons for those choices” (Lund, PET Exam Workshop, 2026, slide 12). Weingast adds: make it **self-contained**. A reader who stops after the introduction should still know your answer.",
+"when": [
+"Writing the first page.",
+"Rewriting it at the end so it matches what you actually argued."
+],
+"how": [
+"Open with a **hook**: a puzzle, a gap in a theory or a present-day problem (1–3 sentences).",
+"State the **question exactly**.",
+"**Define** the key concept, and sharpen it: what it is and what it is not.",
+"**Split** the question into 2–3 sub-questions your sections will answer.",
+"Give your **thesis** in one or two sentences.",
+"Name the **sources you use**, and why these (a shared criterion, the turning points, the sharpest contrast).",
+"Name the **sources you omit**, and why (one sentence).",
+"Give the **road map**: the order of the sections, and why that order."
+],
+"example": {
+"label": "Worked example — practice question: “Why do economic crises change economic thinking?”",
+"body": "In 1976 a Labour Prime Minister told his own party that “you cannot now, if you ever could, spend your way out of a recession” (Ashbee, PET Lecture 14, 2026, slide 36). A generation earlier, his party had built its programme on exactly that idea. This essay asks: **why do economic crises change economic thinking?** By “economic thinking” I mean the dominant policy paradigm: its goals, its diagnosis of the problem and its instruments (Hall, via Ashbee). I ask two sub-questions: what makes an old paradigm break, and what decides which idea replaces it? **I argue that crises change economic thinking only when a rival theory already explains what the old one cannot, and a coalition carries it.** To show this I use Keynes, whose *General Theory* answered the Depression, and Friedman and Hayek, whose ideas answered the stagflation of the 1970s. Marx is left out, because his theory predicts the end of capitalism rather than a change of thinking inside it. Section I treats the 1930s, section II the 1970s, and section III tests the claim against 2008, a crisis that did not change the paradigm."
+},
+"template": "1. **Hook:** [puzzle / gap / present-day problem] ([source]).\n2. **Question:** This essay asks: [exact question].\n3. **Definition:** By [concept] I mean [definition] ([source]); not [what it is not].\n4. **Sub-questions:** I ask [sub-question 1] and [sub-question 2].\n5. **Thesis:** I argue that [thesis].\n6. **Selection:** To show this I use [A], [B] and [C], because [shared criterion / turning points / sharpest contrast].\n7. **Omission:** [D] is left out because [reason].\n8. **Road map:** Section I [does x], section II [does y], section III [does z]; this order [follows the stages / moves from diagnosis to remedy].\n\n**Checklist:** question stated · concept defined · thesis · thinkers chosen and why · thinkers omitted and why · road map.",
+"traps": [
+"Forgetting the omitted sources. **Fix:** one sentence does it, and the deck asks for it explicitly.",
+"A biography hook (“Thomas Hobbes was born in 1588”). **Fix:** hook with a problem.",
+"Hiding the thesis. **Fix:** write “I argue that…” and say it.",
+"Going over one page. **Fix:** cut background; it belongs in the sections.",
+"Writing the final introduction first. **Fix:** draft it, then rewrite it in the last half hour so it matches your argument."
+],
+"links": [
+{"label": "Back to the structure", "to": "w-structure"},
+{"label": "Building a thesis", "to": "w-thesis"},
+{"label": "Define the key concept", "to": "tool-concept"},
+{"label": "Next part: analysis and discussion", "to": "w-body"}
+]
+},
+
+{
+"id": "w-body",
+"type": "page",
+"section": "writing",
+"title": "2. Analysis and discussion (the bulk)",
+"short": "Analysis & discussion",
+"what": "The deck: “Analyze, compare and discuss central ideas and arguments from Western political and/or economic theory that are relevant to answering the exam question you have chosen. Your discussion should briefly address the possible influence of the historical context on their thoughts. Then sum up your findings so far” (Lund, PET Exam Workshop, 2026, slide 13). Split it into **2–4 sections**. Each section answers **one sub-question** or develops **one stage** of your argument.",
+"when": [
+"Writing the middle of the paper (about 70–75% of the words).",
+"Choosing how to organise the sections."
+],
+"how": [
+"Choose a **design** that fits the question type (table below).",
+"Give each section a heading that is a **claim or a comparison**, not a name.",
+"Open each section with a **topic sentence that makes a claim**.",
+"Present thinker A: how they **define the problem** and their key concept, with a short quote.",
+"Show **how A argues** the case: from logic, history or observation.",
+"Add **context** in one or two sentences that explain A's view.",
+"Bring in **B against A** (“For A…; for B…”): same criteria, different answer. Say if B was influenced by A.",
+"**Evaluate**: coherence, evidence, hindsight, a critic, a lacuna.",
+"End with a **mini-conclusion**: what the section adds to your answer, and a link to the next.",
+"After the last section, write a short **“summing up the findings”** paragraph."
+],
+"example": {
+"label": "Designs, and a worked mini-conclusion (practice question on crises)",
+"body": "**Three ways to organise the analysis:**\n\n| Design | Sections are… | Best for | Risk and fix |\n|---|---|---|---|\n| **A. Chronological stages** | the turning points: “From X to Y”, “From Y to Z” | “How and why has X changed?” | sliding into a tour. **Fix:** each section is a **shift**, explained by context |\n| **B. By school or position** | the rival answers (e.g. classical / Marxian / ecological) | yes/no and “which problems… how overcome?” | three separate boxes. **Fix:** compare inside each section, cross-refer (“see part I”) |\n| **C. By criterion or dimension** | the parts of the concept (e.g. political / economic; scope / capacity / legitimacy) | “What is X?” | thinkers chopped into pieces. **Fix:** introduce each thinker once, then reuse them |\n\n**Worked mini-conclusion (end of a section on the 1930s):**\n\n“The Depression did not change economic thinking by itself. Years of failed wage cuts and balanced budgets showed the anomaly, but the shift came only when Keynes offered a theory that explained it: demand can fall short, so markets can stay stuck. The first half of my claim therefore holds: a crisis needs a rival theory. Whether it also needs a coalition is the question of the next section.”"
+},
+"template": "**Section skeleton**\n\n**Heading:** [a claim, e.g. “The first answer: …”]\n\n1. **Claim:** [what this section shows].\n2. **A defines the problem:** For [A], [problem] is [x]: “[short quote]” ([A year, page]).\n3. **How A argues:** [logic / history / observation].\n4. **Context:** A wrote [when], as [event] made [problem] urgent; this is why [x].\n5. **B against A:** For [B], by contrast, [y] ([B year, page]). B [builds on / answers / inverts] A.\n6. **Evaluate:** [coherence / evidence / hindsight / critic / lacuna].\n7. **Mini-conclusion:** So [what this adds to the thesis]. This leads to [next section's question].\n\n**Summing up the findings (after the last section):** Taken together, the sections show [pattern]. [A] and [B] [agree / split] on [x], and the shift is best explained by [cause].",
+"traps": [
+"One section per thinker. **Fix:** at least two thinkers in every section.",
+"Context paragraphs with no link to the idea. **Fix:** end each with “this is why…”.",
+"No evaluation until the conclusion. **Fix:** evaluate inside each section.",
+"Skipping “sum up your findings so far”. **Fix:** the deck asks for it; one paragraph.",
+"Retelling the reading in order. **Fix:** take only what answers your sub-question."
+],
+"links": [
+{"label": "Back to the structure", "to": "w-structure"},
+{"label": "Paragraph anatomy", "to": "w-paragraph"},
+{"label": "The comparison grid", "to": "tool-grid"},
+{"label": "Text in context", "to": "tool-context"},
+{"label": "Strengths and weaknesses", "to": "tool-evaluate"},
+{"label": "Next part: present-day relevance (optional)", "to": "w-present"}
+]
+},
+
+{
+"id": "w-present",
+"type": "page",
+"section": "writing",
+"title": "3. Optional: present-day relevance",
+"short": "Present-day section",
+"what": "The deck: “Discuss your findings' relevance to one or more present day political and/or economic issues of your own choosing, critically assessing the application of political and economic concepts and theories in current public discourse” (Lund, PET Exam Workshop, 2026, slide 14). It is **optional**; slide 8 says referring to current events is “not a requirement”. If you include it, do it **critically**.",
+"when": [
+"You have a strong current case from the course, and time.",
+"Your hook already uses a present-day issue.",
+"Skip it if time is short: a stronger analysis and conclusion are worth more."
+],
+"how": [
+"Decide: a **short section**, or a present-day link **woven into the hook and conclusion** (the top paper's way).",
+"Pick **one** issue the course covered.",
+"Apply **your** concepts to it: where do they illuminate, where do they mislead?",
+"Close with one sentence back to your thesis."
+],
+"example": {
+"label": "When to include it, and how much",
+"body": "| Situation | Do this |\n|---|---|\n| You're on time, and the course has a case that fits your thesis | a short section, about 5–10% of the paper |\n| You're behind schedule | skip the section; add one sentence in the conclusion's “broader perspective” |\n| Your hook is a current event | return to it in the conclusion instead of a separate section |\n\nThe worked example of a critical present-day paragraph (“Is mercantilism back?”) is on the **present-day application** tool page."
+},
+"template": "**Present-day relevance: [issue]**\n\nThe findings of this essay bear on [issue], which is often described as [label used in public debate].\n\n[Concept] from [thinker] helps explain [aspect] ([source]).\n\nBut the application has limits: [difference in context / actually existing form].\n\nSo the public use of [concept] is [apt / misleading] on [point].\n\nThis supports my thesis that [thesis].",
+"traps": [
+"Writing it instead of finishing the analysis. **Fix:** it's optional; the analysis is not.",
+"A news summary. **Fix:** every sentence uses a course concept.",
+"Several issues. **Fix:** one, done critically."
+],
+"links": [
+{"label": "Back to the structure", "to": "w-structure"},
+{"label": "Tool: present-day application (worked example)", "to": "tool-present"},
+{"label": "Next part: conclusion", "to": "w-conclusion"}
+]
+},
+
+{
+"id": "w-conclusion",
+"type": "page",
+"section": "writing",
+"title": "4. Conclusion (max 1 page)",
+"short": "Conclusion",
+"what": "The deck: “Conclude. Sum up your findings. What are the strengths and weaknesses of your account? How can we utilize your findings in a broader perspective, when addressing current political and/or economic problems of our time?” (Lund, PET Exam Workshop, 2026, slide 15). This is where **synthesis** happens: “putting the pieces back together again in a new or different whole” (slide 9). The top paper opened its conclusion with the answer.",
+"when": [
+"The last part you write, with time left over for checking.",
+"Rewriting the introduction afterwards: they must match."
+],
+"how": [
+"Give **the answer first**, in one or two sentences.",
+"State **the pattern** your analysis revealed: the trajectory, typology or key contrast.",
+"Give the **strengths and weaknesses of your account**: what your choice of thinkers and lens shows well, and what it leaves out.",
+"Give the **broader perspective**: what your finding means for a problem of our time.",
+"End with a strong closing line.",
+"Add **no new thinkers and no new evidence**."
+],
+"example": {
+"label": "Worked example — practice question on crises",
+"body": "Economic crises change economic thinking, but not on their own. The Depression and the stagflation of the 1970s broke the dominant paradigm because each time a rival theory already explained the anomaly: Keynes's deficient demand, then Friedman's expectations. In each case a coalition was ready to carry the new idea. 2008 shows the other side: a deep crisis with no ready rival and no new coalition, so the old goals survived. The strength of this account is that Hall's three orders of change make a testable sequence out of three very different decades. Its weakness is that three Western cases and three economists say little about how ideas travel beyond Europe and the US, and it may underplay the role of power that Ashbee's “power, not economic theory” headline stresses. For today's debates on climate, the lesson is that a crisis will not change thinking unless the alternative has already been worked out and has backers."
+},
+"template": "1. **The answer:** [Direct answer to the question], because [main reason].\n2. **The pattern:** Across [A], [B] and [C], [concept] moved from [x] to [y] / split into [types].\n3. **Strength of my account:** Focusing on [selection / lens] shows [what it shows clearly].\n4. **Weakness of my account:** But it leaves out [thinkers / perspectives / periods], so it may underplay [x].\n5. **Broader perspective:** For [current problem], this suggests [implication].\n6. **Closing line:** [one memorable sentence that restates the thesis].\n\n**Checklist:** answer first · pattern · strengths · weaknesses · broader perspective · nothing new · max 1 page.",
+"traps": [
+"A recap with no answer. **Fix:** the first sentence answers the question.",
+"Skipping strengths and weaknesses. **Fix:** the deck asks for it; the top paper missed it, so this is where you can beat it.",
+"New thinkers or new quotes. **Fix:** “no new material” (Sussex).",
+"Overstating (“the classical school saw growth as impossible”). **Fix:** generalise only as far as your thinkers go."
+],
+"links": [
+{"label": "Back to the structure", "to": "w-structure"},
+{"label": "Strengths and weaknesses", "to": "tool-evaluate"},
+{"label": "Next: bibliography and references", "to": "w-referencing"}
+]
+},
+
+{
+"id": "w-paragraph",
+"type": "page",
+"section": "writing",
+"title": "Paragraph anatomy: claim → argument → quote → comparison → so-what",
+"short": "Paragraph anatomy",
+"what": "A paragraph is the building block of the analysis. One paragraph makes **one point** (Sussex: one main idea per paragraph, with a topic sentence that supports the overall argument). The five parts below make every paragraph do analysis, not retelling.",
+"when": [
+"Writing any paragraph in the analysis.",
+"Checking a paragraph that feels like a summary."
+],
+"how": [
+"**Claim:** open with the point of the paragraph, linked to your thesis.",
+"**The thinker's argument:** give the thinker's position and how they support it.",
+"**Quote:** a short quote from the primary text with (Author year, page), then explain it in your own words.",
+"**Comparison:** set a second thinker against it (“By contrast…”, “B moves this further…”).",
+"**So-what:** say what this shows for your thesis."
+],
+"example": {
+"label": "Worked example, with the parts labelled (practice question on crises)",
+"body": "**[Claim]** A crisis changes economic thinking when a new theory can explain what the old one called impossible.\n\n**[Thinker's argument]** The classical orthodoxy, resting on Say's Law, expected markets to clear and unemployment to correct itself. Keynes argued instead that demand can fall short of what the economy can produce, so a market economy can get stuck.\n\n**[Quote]** In his last chapter he names capitalism's two faults: “its failure to provide for full employment and its arbitrary and inequitable distribution of wealth and incomes” (Keynes [1936] 1964, 372). In other words, persistent unemployment is a flaw of the system, not a temporary accident.\n\n**[Comparison]** Forty years later Friedman did the same to Keynes. His theory of expectations explained why inflation and unemployment could rise together, which the Phillips curve had ruled out.\n\n**[So-what]** In both cases the old paradigm fell when a rival turned its anomaly into something explainable. That supports the first half of my thesis."
+},
+"template": "[Claim linked to the thesis].\n\nFor [Thinker], [position], because [how they argue it].\n\nAs [Thinker] puts it, “[short quote]” ([Author year, page]). In other words, [your paraphrase].\n\nBy contrast, [Thinker B] [different answer] ([source]).\n\nThis shows that [what it means for the thesis].\n\n**Paragraph test:** one point? · claim first? · quote explained? · second thinker? · link to the thesis?",
+"traps": [
+"A quote as the last sentence. **Fix:** always explain the quote, then draw the so-what.",
+"Two points in one paragraph. **Fix:** split it.",
+"No second thinker. **Fix:** most paragraphs should compare; a paragraph on one thinker alone must at least end with a link to the next.",
+"A paragraph that would fit in any essay. **Fix:** the claim must serve **this** question."
+],
+"links": [
+{"label": "Argument vs description", "to": "tool-argument"},
+{"label": "Using quotes well", "to": "w-quotes"},
+{"label": "Analysis and discussion", "to": "w-body"}
+]
+},
+
+{
+"id": "w-quotes",
+"type": "page",
+"section": "writing",
+"title": "Using quotes from the open-book PDFs",
+"short": "Using quotes",
+"what": "In an open-book exam the PDFs are right there, so the risk is **quoting too much**. Good quotes are **short, introduced and analysed**. Quote the **primary text** (or the course reading) when you establish what a thinker thought: the deck warns that “slide info is seldom sufficient if you are establishing some specific thinker's views” (Lund, PET Exam Workshop, 2026, slide 16). The top paper quoted primary texts with page numbers at its key points, and kept them short.",
+"when": [
+"Establishing a thinker's view at a key point of your argument.",
+"Using a famous formula (the harm principle, the sleight of hand, the switchmen).",
+"Not for facts or summaries you can paraphrase."
+],
+"how": [
+"Choose **one sentence or less** that carries the thinker's key concept.",
+"**Introduce** it: say who speaks and in what context.",
+"Quote it with **(Author year, page)** from the edition you actually use.",
+"**Analyse** it: “In other words…”, then link it to your claim.",
+"Never cut a quote so that it means something the author didn't intend.",
+"Paraphrase everything else, and still cite it."
+],
+"example": {
+"label": "Quote bank: short quotes with the citations the notes know",
+"body": "**Check every page against your own PDF.** These follow the editions used in the notes and the top paper.\n\n| Thinker | Quote | Cite as |\n|---|---|---|\n| Hobbes | “a kingdom divided in itself cannot stand” | (Hobbes [1651] 1996, ch. 18 — add page) |\n| Malthus | “the power of population is indefinitely greater than the power in the earth to produce subsistence” | (Malthus 2012, 15) |\n| J. S. Mill (*Principles*) | the stationary state as “the best state for human nature” | (Mill 2004, 189) |\n| J. S. Mill (*On Liberty*) | power can be exercised over anyone against his will only “to prevent harm to others” | (Mill [1859], ch. 1 — add edition and page) |\n| Durkheim | a social fact is “every way of acting… capable of exercising on the individual an external constraint” | (Durkheim 1895, 30 — check edition) |\n| Breuilly | nationalism links the cultural and political nation “by a sort of sleight of hand” | (Breuilly 1994, 109) |\n| Payne | fascism is “a form of organic revolutionary ultra-nationalism seeking national rebirth…” | (Payne 2003, 124) |\n| Müller | fascism's capacity “to fuse ideas and sentiments to create new public justifications for the exercise of power” | (Müller 2011, 92) |\n| Keynes | capitalism's faults: “its failure to provide for full employment and its arbitrary and inequitable distribution of wealth and incomes” | (Keynes [1936] 1964, 372) |\n| Keynes | “Indeed the world is ruled by little else” (than ideas) | (Keynes [1936] 1964, 383) |\n| Friedman | capitalism is necessary but not sufficient for political freedom | (Friedman 1962, 10) |\n| Waltz | “the source of one's own comfort is the source of another's worry” | (Waltz 1988, 619) |\n| Mudde & Kaltwasser | populism is “one of the most contested concepts in the social sciences” | (Mudde and Rovira Kaltwasser 2013, 493) |\n| Callaghan (via Ashbee) | “You cannot now, if you ever could, spend your way out of a recession” | (Ashbee, PET Lecture 14, 2026, slide 36) |"
+},
+"template": "**The quote sandwich**\n\n[Intro: who, and in what context], [Thinker] argues that “[short quote]” ([Author year, page]).\n\nIn other words, [your paraphrase in plain words].\n\nThis matters for my argument because [link to the claim].\n\n**Quoting through a textbook**\n\n[Thinker], quoted in [Textbook author] ([year, page]), writes that “[quote]”. *(Only the textbook goes in the bibliography.)*",
+"traps": [
+"Long block quotes to fill space. **Fix:** one sentence or less; the examiners want your analysis.",
+"A quote with no explanation. **Fix:** always follow it with “In other words…”.",
+"Citing a slide for what Hobbes thought. **Fix:** cite the reading or the primary text; use slides for the lecturer's framing.",
+"Wrong page numbers from a different edition. **Fix:** cite the edition whose pages you use (Backhouse 2002 vs 2023).",
+"Cutting a quote so it changes meaning (Smith's “invisible hand” as pure laissez-faire). **Fix:** the deck lists manipulated quotes as misconduct."
+],
+"links": [
+{"label": "Paragraph anatomy", "to": "w-paragraph"},
+{"label": "Referencing and plagiarism", "to": "w-referencing"}
+]
+},
+
+{
+"id": "w-referencing",
+"type": "page",
+"section": "writing",
+"title": "Referencing, bibliography and plagiarism",
+"short": "References & plagiarism",
+"what": "The deck: “For references, use e.g. the Chicago author-date system”, and “You must provide a bibliography at the end of the paper similar to the one you use at PolSci assignments” (Lund, PET Exam Workshop, 2026, slide 16). In the text: **(Author Year, page)**. In the bibliography: **Author. Year. *Title*. Place: Publisher.** And the warning: “You are guilty of plagiarism if you e.g. forget your references… The punishment for plagiarism is harsh, even though you did not do it on purpose” (slide 17).",
+"when": [
+"Every time you use someone's idea, words or result.",
+"Building a bibliography skeleton before the exam.",
+"The last 15 minutes: checking every in-text reference has a bibliography entry."
+],
+"how": [
+"Cite in the text with **(Author Year, page)** right after the quote or idea.",
+"For old primary texts, put the **original year in square brackets**: (Hobbes [1651] 1996, page).",
+"Cite slides in the deck's format; cite things said in lectures **only in general terms**.",
+"List every cited source in the bibliography, **alphabetically**.",
+"Take the full data from the **course plan on Canvas** (top of “Modules”); don't guess an edition.",
+"Use **one** reference system consistently."
+],
+"example": {
+"label": "Chicago author-date with course readings",
+"body": "**In the text** (page numbers are examples: use the real page):\n\n| Situation | In the text |\n|---|---|\n| Textbook, one author | (Backhouse 2002, 112) |\n| Chapter in an edited book (cite the chapter author) | (Waldron 2003, 185) · (Payne 2003, 139) |\n| Two authors | (Mudde and Rovira Kaltwasser 2013, 498) |\n| Old primary text, modern edition | (Hobbes [1651] 1996, 117) · (Keynes [1936] 1964, 383) |\n| Quoting a thinker through a textbook | Tocqueville, quoted in (Welch 2003, 395) |\n| A lecture slide (deck format) | (Lund, PET Lecture 10, 2026, slide 14) |\n| Something said in a lecture | (Popp-Madsen, PET Lecture 8, 2026), in general terms only |\n| Two sources for one point | (Malthus [1798] 2012, 15; Zweig 1979, page) |\n\n**In the bibliography** (check publisher details against the course plan):\n\n- Backhouse, Roger E. 2002. *The Penguin History of Economics*. London: Penguin.\n- Friedman, Milton. 1962. *Capitalism and Freedom*. Chicago: University of Chicago Press.\n- Keynes, John Maynard. (1936) 1964. *The General Theory of Employment, Interest and Money*. London: Macmillan.\n- McClelland, J. S. 1996. *A History of Western Political Thought*. London: Routledge.\n- Payne, Stanley G. 2003. “Fascism and Racism.” In *The Cambridge History of Twentieth-Century Political Thought*, edited by Terence Ball and Richard Bellamy, 123–50. Cambridge: Cambridge University Press.\n- Waldron, Jeremy. 2003. “Locke.” In *Political Thinkers: From Socrates to the Present*, edited by David Boucher and Paul Kelly, 181–97. Oxford: Oxford University Press.\n- Waltz, Kenneth N. 1988. “The Origins of War in Neorealist Theory.” *Journal of Interdisciplinary History* 18 (4): 615–28.\n- Lund, J. 2026. IBP course Political and Economic Thought 2026, Lectures 3, 6 and 10. *(the deck's format for slides; the slide shows old years, use 2026)*\n\n**Backhouse warning:** the course plan cites the 2023 2nd edition; the PDF in the course folder is the 2002 1st edition. Cite the one whose page numbers you use.\n\n**Plagiarism and misconduct (deck, slides 17–18), as exam-day rules:**\n\n1. Every borrowed idea gets a reference.\n2. Copied words get “quotation marks” **and** a reference.\n3. Don't invent quotes or page numbers. If unsure, paraphrase and cite the chapter.\n4. Don't cut quotes so they change meaning.\n5. Don't reuse your own earlier papers (e.g. a PolSci paragraph) without citing them.\n6. Don't help others do any of this.\n7. Bring only authorised aids.\n8. No cooperation during the exam.\n\n**Declaration of authorship:** CBS requires it as the second page of written papers (slide 17). Check whether Digital Exam handles this for the sit-in."
+},
+"template": "**Bibliography skeleton (fill before the exam)**\n\n- [Surname], [First name]. [Year]. *[Title]*. [Place]: [Publisher].\n- [Surname], [First name]. [Year]. “[Chapter title].” In *[Book title]*, edited by [Editors], [pages]. [Place]: [Publisher].\n- [Surname], [First name]. ([Original year]) [Edition year]. *[Title]*. [Place]: [Publisher].\n- [Surname], [First name]. [Year]. “[Article title].” *[Journal]* [vol.] ([issue]): [pages].\n- Lund, J. 2026. IBP course Political and Economic Thought 2026, Lectures [XX, YY].\n\n**Last check:** every (Author Year) in the text → one entry in the bibliography · alphabetical · same system throughout.",
+"traps": [
+"Forgetting a reference under time pressure. **Fix:** type the (Author Year, page) the moment you use the idea, never “later”.",
+"Quoting what a lecturer said word for word. **Fix:** the deck: “Keep it in general terms” so you don't quote them for something they didn't say.",
+"Slides as the only source for a thinker. **Fix:** add the reading.",
+"Copying the deck's “2021/2022” years. **Fix:** use 2026."
+],
+"links": [
+{"label": "Using quotes well", "to": "w-quotes"},
+{"label": "Final pre-submission checklist", "to": "w-final-check"}
+]
+},
+
+{
+"id": "w-timeplan",
+"type": "page",
+"section": "writing",
+"title": "Time plan for a sit-in exam (suggestion)",
+"short": "Time plan",
+"what": "**This is a suggestion, not a rule from the deck.** The real duration is not on the slides: check the course description. The plan below assumes **4 hours** (240 minutes). Scale it with the percentages if the exam is shorter or longer. The key idea: **plan before you write**. Ten minutes choosing the question, the thinkers and the thesis save you from a descriptive essay.",
+"when": [
+"Before the exam: fill in the real duration and work out your times.",
+"During the exam: glance at it at each checkpoint."
+],
+"how": [
+"Write the real duration at the top of your plan.",
+"Work out each block with the percentages in the table.",
+"Write the **clock times** (e.g. “10:40 start conclusion”) on your plan sheet.",
+"At each checkpoint, if you are behind, cut: the present-day section first, then a third section."
+],
+"example": {
+"label": "A 4-hour plan",
+"body": "| Minutes | Share | Do this |\n|---|---|---|\n| 0–15 | ~6% | read all questions; 60-second scan of each; pick one |\n| 15–40 | ~10% | plan: concept, thesis, 2–4 thinkers, comparison grid, section headings; find 4–6 quotes in the PDFs and note their pages |\n| 40–65 | ~10% | write the introduction (draft) |\n| 65–175 | ~46% | write the analysis sections (about 35 minutes each for three sections), plus “summing up the findings” |\n| 175–190 | ~6% | optional present-day paragraph, or skip |\n| 190–210 | ~8% | write the conclusion; then rewrite the introduction so it matches |\n| 210–225 | ~6% | bibliography: one entry per in-text reference |\n| 225–240 | ~6% | final checklist; save and submit |\n\n**Scaling:** about 15–20% reading and planning · about 60–65% writing the introduction and analysis · about 20% conclusion, references and checking. For a 3-hour exam that is roughly 30 / 115 / 35 minutes."
+},
+"template": "**My plan (fill in the clock times)**\n\nStart: ____ · End: ____ · Total minutes: ____\n\n- Pick the question until: ____\n- Plan finished by: ____\n- Introduction drafted by: ____\n- Section I done by: ____\n- Section II done by: ____\n- Section III done by: ____\n- Conclusion done by: ____\n- Bibliography done by: ____\n- Submit by: ____ (leave a buffer for saving and uploading)",
+"traps": [
+"Skipping the plan to “save time”. **Fix:** the plan is what turns a tour into an argument.",
+"Reading the PDFs for an hour. **Fix:** find your 4–6 quotes during planning, then write.",
+"No time left for the conclusion. **Fix:** cut a section short rather than lose the conclusion; it carries the answer.",
+"Forgetting the bibliography. **Fix:** it has its own block."
+],
+"links": [
+{"label": "Exam facts (check the real duration)", "to": "w-facts"},
+{"label": "Picking your question", "to": "w-pick"},
+{"label": "Final pre-submission checklist", "to": "w-final-check"}
+]
+},
+
+{
+"id": "w-toppaper",
+"type": "page",
+"section": "writing",
+"title": "The 2021 top paper's moves, as a checklist",
+"short": "Top-paper checklist",
+"what": "The 2021 top paper answered “Are there limits to economic growth?” with three schools (classical, Marxian, ecological). It did not tour them. It ran all three through **one frame**, compared them inside every section, tested them with hindsight and critics, drew a trajectory, and ended with a one-sentence answer. It was a home assignment of 10 pages. Copy its **moves**, not its length or its content.",
+"when": [
+"Planning: tick the moves you will use.",
+"After writing: check which ones made it into the paper."
+],
+"how": [
+"Read the ten moves.",
+"For each, write in your plan **where** you will make it.",
+"Read the gaps below: they are where you can beat the top paper.",
+"Tick the checklist before you submit."
+],
+"example": {
+"label": "The ten moves, and where the top paper falls short",
+"body": "| # | Move | How the top paper did it |\n|---|---|---|\n| 1 | **Hook with a problem**, not a biography | a gap in Rostow's stages, and fears of secular stagnation |\n| 2 | **Define the key term, then sharpen it** | growth = real GDP; a limit is a **permanent** obstacle, not a fluctuation |\n| 3 | **Split the question** into sub-questions | do limits exist, what are they, are they good or bad? |\n| 4 | **Justify the selection** with a shared criterion, and **name what's left out** | three schools share three factors; the neoclassicals are left out because they don't |\n| 5 | **Compare inside every section** | Smith vs Malthus, Malthus vs Mill, classical vs Marxian |\n| 6 | **Build mechanisms**, not summaries | Smith's division of labour + Malthus's population law combined |\n| 7 | **Evaluate with hindsight and critics** | Malthus wrong on technology; Mises on a gap in Marx |\n| 8 | **Draw the trajectory explicitly** | Malthus → Club of Rome; Mill → Daly; “see part II” |\n| 9 | **Short primary quotes with pages** | (Malthus 2012, 15); (Mill 2004, 189) |\n| 10 | **Answer in the conclusion's first lines**, then refine | “limits exist; whether they are desirable depends on the school” |\n\n**Where you can beat it:**\n\n- It gave **no strengths and weaknesses of its own account**. The deck asks for them.\n- Its **context was thin**: dates, but little about why Malthus wrote in 1798.\n- One **overstatement**: it called the whole classical school pessimistic, though Smith was the optimist.\n- The Marx section **drifted** to whether communism could grow.\n- It leaned on **outside reading**; in a sit-in, build from the course literature."
+},
+"template": "**Checklist: the ten moves in my paper**\n\n- [ ] 1. Hook = a problem or a gap\n- [ ] 2. Key term defined and sharpened\n- [ ] 3. Question split into 2–3 sub-questions\n- [ ] 4. Thinkers chosen by a shared criterion; omissions named with reasons\n- [ ] 5. Comparison inside every section\n- [ ] 6. At least one mechanism built from two thinkers\n- [ ] 7. Hindsight or a critic in every section\n- [ ] 8. Trajectory stated explicitly (“builds on”, “see section I”)\n- [ ] 9. Short primary quotes with page numbers\n- [ ] 10. The conclusion's first sentence answers the question\n\n**And beat it:**\n\n- [ ] Strengths and weaknesses of my account\n- [ ] Context that explains\n- [ ] No over-generalising (“the whole school…”)\n- [ ] Every section stays on the question",
+"traps": [
+"Copying its content on a question about growth. **Fix:** your argument must be your own; copy the moves.",
+"Copying its length. **Fix:** a sit-in paper is shorter; make each move in fewer words.",
+"Organising by school for a “how and why” question. **Fix:** a thematic or stage design is usually stronger there (see analysis and discussion)."
+],
+"links": [
+{"label": "Strengths and weaknesses", "to": "tool-evaluate"},
+{"label": "Lines of influence (move 8)", "to": "tool-lines"},
+{"label": "Analysis and discussion: designs", "to": "w-body"},
+{"label": "Final pre-submission checklist", "to": "w-final-check"}
+]
+},
+
+{
+"id": "w-final-check",
+"type": "page",
+"section": "writing",
+"title": "Final pre-submission checklist",
+"short": "Final checklist",
+"what": "The last 10–15 minutes. Go through the list from top to bottom. Fix only what is quick: a missing reference, a missing sentence on omitted sources, a conclusion that doesn't open with the answer. Don't start rewriting sections.",
+"when": [
+"The last 10–15 minutes of the exam.",
+"After a timed practice essay."
+],
+"how": [
+"Go through each group of the checklist in order.",
+"Fix every missing item that takes under two minutes.",
+"Save. Check the file and the upload. Submit."
+],
+"example": {
+"label": "The five quickest fixes",
+"body": "1. Add one sentence naming the **omitted sources and why** in the introduction.\n2. Move the **answer** to the first sentence of the conclusion.\n3. Add one sentence on the **weakness of your account** in the conclusion.\n4. Add a missing **(Author Year, page)** after a quote.\n5. Add a missing **bibliography entry** for a source cited in the text."
+},
+"template": "**The question**\n\n- [ ] I answer the exact question, every part of it (how AND why; which kinds AND how overcome).\n- [ ] The constraint is met (number of thinkers; both political and economic).\n\n**Introduction (max 1 page)**\n\n- [ ] Question stated · key concept defined · thesis · thinkers chosen and why · thinkers omitted and why · road map.\n\n**Analysis**\n\n- [ ] Headings are claims or comparisons, not names.\n- [ ] Every section compares at least two thinkers.\n- [ ] Every thinker has context that explains the idea.\n- [ ] Evaluation inside each section (coherence, evidence, critic, hindsight).\n- [ ] A “summing up the findings” paragraph.\n\n**Conclusion (max 1 page)**\n\n- [ ] Answer first · pattern · strengths and weaknesses of my account · broader perspective · nothing new.\n\n**Formalities**\n\n- [ ] Every quote and borrowed idea has (Author Year, page).\n- [ ] Every in-text source is in the bibliography, alphabetically, Chicago author-date.\n- [ ] Slides cited as (Lund, PET Lecture XX, 2026, slide YY); lectures only in general terms.\n- [ ] Length within the limit.\n- [ ] Declaration of authorship, if the sit-in requires it.\n- [ ] File saved and submitted.",
+"traps": [
+"Rewriting a whole section in the last ten minutes. **Fix:** only quick fixes now.",
+"Submitting without checking the length. **Fix:** check pages or characters against the limit.",
+"Leaving a placeholder like “(add page)”. **Fix:** search for it before you submit."
+],
+"links": [
+{"label": "Top-paper checklist", "to": "w-toppaper"},
+{"label": "Referencing and plagiarism", "to": "w-referencing"},
+{"label": "Back to “How to write the paper”", "to": "writing"}
+]
+}
+]

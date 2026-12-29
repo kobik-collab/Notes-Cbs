@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:53:33.459Z",
+  "generatedAt": "2026-12-29T19:08:44.042Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -353,6 +353,14 @@
           "pdf": "pdfs/political-economic-thought/final-exam-pet-exam-workshop-essay-guide-jl.pdf",
           "sizeKB": 1535,
           "section": null
+        }
+      ],
+      "extras": [
+        {
+          "slug": "exam-source-index",
+          "title": "Exam Source Index — who thought what, where to quote it (PDF)",
+          "pdf": "pdfs/political-economic-thought/exam-source-index.pdf",
+          "sizeKB": 22136
         }
       ]
     },

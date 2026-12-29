@@ -1,0 +1,53 @@
+@page { size: A4; margin: 15mm 15mm; }
+body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color:#1a1a1a; font-size: 13.5pt; line-height: 1.45; }
+a { color:#1f4e79; text-decoration:none; }
+.page { page-break-before: always; }
+.cover { text-align:center; padding-top: 65mm; }
+.cover h1 { font-family: Georgia, serif; font-size: 32pt; color:#1f4e79; line-height:1.2; }
+.cover p { font-size: 15pt; max-width: 150mm; margin: 14px auto; }
+.cover .big { font-size: 18pt; font-weight:700; margin-top: 30px; } .cover .small { color:#5b6572; font-size:11.5pt; }
+.crumbs { font-size: 10.5pt; color:#5b6572; border-bottom: 1px solid #dfe4ea; padding-bottom: 6px; margin-bottom: 12px; display:flex; justify-content:space-between; align-items:center; gap: 12px; }
+.crumbs a { font-weight: 600; }
+.home { flex: 0 0 auto; background:#1f4e79; color:#fff !important; border-radius: 8px; padding: 5px 12px; font-size: 11pt; }
+h1 { font-family: Georgia, serif; font-size: 21pt; margin: 4px 0 8px; line-height: 1.2; color:#1a1a1a; }
+h1 .sub { color:#1f4e79; } h1 a { color:#1a1a1a; }
+h1.q { color:#1f4e79; font-size: 25pt; margin-bottom: 12px; }
+h2 { font-family: Georgia, serif; color:#1f4e79; font-size: 15pt; margin: 18px 0 6px; }
+.help { color:#5b6572; } .help p { margin: 0 0 8px; }
+.meta { color:#5b6572; font-size: 11pt; margin: -2px 0 12px; } .meta code { font-size: 10pt; }
+.opt { border: 2.5px solid #c9d3df; border-radius: 14px; padding: 11px 18px 9px; margin: 0 0 11px; background:#fbfcfe; page-break-inside: avoid; }
+.opt .lab { display:block; font-weight: 700; color:#1f4e79; font-size: 16.5pt; line-height:1.25; }
+.opt .arr { color:#2c6aa8; } .opt .top { display:flex; justify-content:space-between; align-items:baseline; gap: 10px; }
+.opt .desc { margin: 4px 0 2px; font-size: 12pt; color:#3d4651; line-height: 1.4; }
+.extra { margin-top: 16px; border-top: 2px dashed #c9d3df; padding-top: 12px; } .extra .opt { background:#f6f9f6; border-color:#cfe0cf; } .extra .lab { font-size: 14.5pt; }
+#start h1.q { font-size: 21pt; margin: 0 0 4px; } #start .help { font-size: 10.5pt; } #start .opt { padding: 4px 12px 3px; margin: 0 0 4px; border-width: 2px; }
+#start .lab { font-size: 12.5pt; } #start .desc { font-size: 9.5pt; margin: 0; line-height: 1.25; } #start .extra { margin-top: 6px; padding-top: 5px; } #start .extra .lab { font-size: 12pt; }
+.chips { display:inline-block; } .chip { display:inline-block; background:#eaf1f8; color:#1f4e79; font-weight:700; font-size:9pt; letter-spacing:.3px; text-transform:uppercase; padding: 2px 9px; border-radius: 12px; margin: 0 4px 4px 0; }
+.opt .chips { flex: 0 0 auto; max-width: 45%; text-align:right; }
+.tag { display:inline-block; background:#eaf1f8; color:#1f4e79; font-weight:700; font-size:10pt; letter-spacing:.5px; text-transform:uppercase; padding: 2px 10px; border-radius: 12px; }
+.box { border: 1px solid #dfe4ea; border-left: 5px solid #c9d3df; border-radius: 8px; padding: 8px 14px; margin: 0 0 11px; page-break-inside: avoid; }
+.bl { font-size: 9.5pt; font-weight: 800; letter-spacing:.5px; text-transform: uppercase; color:#5b6572; margin-bottom: 4px; }
+.box ul, .box ol { margin: 0; padding-left: 22px; } .box li { margin: 0 0 5px; } .box p { margin: 0 0 6px; } .box p:last-child { margin-bottom: 0; }
+.goal { border-left-color:#2c6aa8; font-weight:600; } .spot { border-left-color:#38a169; } .steps { border-left-color:#1f4e79; } .ctx { border-left-color:#8a6d3b; background:#fcfaf5; }
+.trap { border-left-color:#e08a1e; background:#fffaf3; } .ex { border-left-color:#a35200; } .src { font-size:10pt; font-weight:700; color:#a35200; margin-bottom: 4px; }
+.ex p { font-family: Georgia, serif; }
+.write { border-left-color:#2f9e5b; background:#f4fbf6; } .write li { margin-bottom: 6px; }
+.quote { border-left-color:#7a3db8; background:#faf7fd; page-break-inside: auto; } .quote.sec { border-left-color:#9b8bb0; background:#fbfafc; }
+blockquote { font-family: Georgia, serif; font-size: 13pt; margin: 6px 0 2px; padding: 0 0 0 4px; page-break-inside: avoid; }
+.qc { font-size: 11pt; margin: 0 0 2px; } .qc b { color:#4b1f80; } .use { font-size: 10.5pt; color:#5b6572; margin-bottom: 8px; }
+.contrast { border-left-color:#b83d5c; } .cite { border-left-color:#5b6572; font-size: 11pt; } .cite p { font-family: Georgia, serif; }
+.kw { font-size: 10.5pt; color:#5b6572; margin-top: 6px; }
+.th { font-family: Georgia, serif; font-size: 14.5pt; font-weight: 700; margin: 12px 0 3px; page-break-after: avoid; } .th .dates { font-family: "Helvetica Neue", sans-serif; font-size: 10pt; font-weight: 400; color:#5b6572; }
+.row { margin: 0 0 5px 14px; page-break-inside: avoid; } .row .rl { font-weight: 700; font-size: 12.5pt; } .row .pos { display:block; font-size: 11pt; color:#3d4651; line-height: 1.35; }
+.angle { border: 1.5px solid #dfe4ea; border-radius: 10px; padding: 6px 12px; margin: 0 0 7px; page-break-inside: avoid; } .al2 { font-weight: 700; color:#1f4e79; } .angle .desc { margin: 2px 0; font-size: 11pt; color:#3d4651; } .pick { font-size: 11pt; }
+table.mx { border-collapse: collapse; margin: 4px 0 6px; font-size: 11pt; } table.mx th, table.mx td { border: 1.2px solid #c9d3df; padding: 4px 8px; text-align:left; vertical-align: top; } table.mx th { background:#eaf1f8; color:#1f4e79; }
+.related { font-size: 11.5pt; margin-top: 8px; }
+.idx a { display:block; padding: 4px 0; border-bottom: 1px dotted #dfe4ea; page-break-inside: avoid; color:#1a1a1a; } .idx b { color:#1f4e79; font-size: 12.5pt; } .idx i { color:#5b6572; font-size: 10pt; } .idx span { display:block; font-size: 10pt; color:#5b6572; }
+.kwr { font-size: 11pt; padding: 2px 0; border-bottom: 1px dotted #eef1f4; page-break-inside: avoid; } .kwr b { color:#1f4e79; }
+.srcbox { border-left-color:#1f4e79; } .srcbox .chi { font-family: Georgia, serif; } .small { font-size: 10.5pt; color:#3d4651; }
+.dead { color:#7a8591; }
+em { color:#5b6572; } code { font-size: .9em; }
+#start .opt { padding: 2px 11px 1px; margin: 0 0 3px; } #start .desc { font-size: 8.8pt; line-height: 1.2; } #start .lab { font-size: 12pt; } #start h1.q { font-size: 19pt; } #start .help p { margin: 0 0 4px; }
+#start .extra { display:grid; grid-template-columns: 1fr 1fr; gap: 3px 8px; } #start .extra .opt { margin: 0; }
+.box.ex, .box.write, .box.steps, .box.trap, .box.spot, .box.goal, .box.ctx { page-break-inside: auto; }
+.box li, table.mx tr { page-break-inside: avoid; } .bl, .src { page-break-after: avoid; }

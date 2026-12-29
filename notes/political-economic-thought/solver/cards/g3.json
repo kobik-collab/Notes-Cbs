@@ -1,0 +1,3966 @@
+{
+ "sources": [
+  {
+   "id": "welch-tocqueville",
+   "short": "Welch, 'Tocqueville', in Boucher & Kelly (eds), Political Thinkers, ch. 21",
+   "file": "Module 5/Welch on Tocqueville.pdf",
+   "chicago": "Welch, Cheryl. 2017 [check year/edition]. “Tocqueville.” In *Political Thinkers: From Socrates to the Present*, 3rd ed. [check], edited by David Boucher and Paul Kelly, 388–407. Oxford: Oxford University Press.",
+   "intext": "Welch 2017 [check]",
+   "pages": "388–407",
+   "module": "Module 5",
+   "page_note": "Scanned two-page spreads: PDF p. N shows printed pp. 386+2N and 387+2N (PDF p. 2 = pp. 390–391). Printed numbers in the top corners. The course plan lists 'Cheryl French … (2003) ch. 17, pp. 288–306' – that is a slip/older edition; this PDF is ch. 21, pp. 388–407, so cite these pages. Tocqueville's own words appear here as quotations (DA i/ii page refs in brackets are to Goldhammer's translation) – cite them as 'Tocqueville, quoted in Welch 2017, p. X'."
+  },
+  {
+   "id": "lecture5-deck",
+   "short": "Popp-Madsen, PET Lecture 5 slides (Tocqueville & Mill), 2026",
+   "file": "Module 5/PET_5_LectureTocquevilleMill_final.pptx",
+   "chicago": "Popp-Madsen, Benjamin Ask. 2026. “American and French Experiments: Social Liberalism and Liberal Democracy in the 19th Century.” Lecture 5, Political and Economic Thought, Copenhagen Business School. Lecture slides.",
+   "intext": "Popp-Madsen, PET Lecture 5, 2026, slide N",
+   "pages": "slides 1–28",
+   "module": "Module 5",
+   "page_note": "Slide numbers are printed bottom-right and match the slide order. Cite as (Popp-Madsen, PET Lecture 5, 2026, slide N)."
+  },
+  {
+   "id": "mill-on-liberty",
+   "short": "J. S. Mill, On Liberty (1859), excerpts from chs 1–2",
+   "file": "Module 5/John Stuart Mill, Excerpts from On Liberty .docx",
+   "chicago": "Mill, John Stuart. 1859. *On Liberty*. London: John W. Parker and Son. Course excerpts (chs. 1–2).",
+   "intext": "Mill 1859",
+   "pages": "excerpts (5 pp.)",
+   "module": "Module 5",
+   "page_note": "Word file without page numbers – cite by chapter: ch. 1 'Introductory', ch. 2 'Of the Liberty of Thought and Discussion' (one stray '[Pg 23]' Gutenberg marker in ch. 1 is not a page of any assigned edition)."
+  },
+  {
+   "id": "mill-repgov",
+   "short": "J. S. Mill, Considerations on Representative Government (1861), ch. 3 excerpt",
+   "file": "Module 5/John Stuart Mill, Excerpts from Considerations on Representative Government .docx",
+   "chicago": "Mill, John Stuart. 1861. *Considerations on Representative Government*. London: Parker, Son, and Bourn. Course excerpt (ch. 3, “That the Ideally Best Form of Government Is Representative Government”).",
+   "intext": "Mill 1861",
+   "pages": "ch. 3 excerpt (5 pp.)",
+   "module": "Module 5",
+   "page_note": "Word file without page numbers – cite as Mill 1861, ch. 3. (The Lecture 5 deck, slide 18, cites one sentence as 'p. 211' of an unnamed edition.)"
+  },
+  {
+   "id": "mill-subjection",
+   "short": "J. S. Mill, The Subjection of Women (1869), selections (Penn State ed.)",
+   "file": "Module 5/John Stuart Mill (1869), The Subjection of Women, selections.pdf",
+   "chicago": "Mill, John Stuart. 1869/2006. *The Subjection of Women*. Electronic Classics Series, edited by Jim Manis. Hazleton: Pennsylvania State University. Course selections.",
+   "intext": "Mill 1869/2006",
+   "pages": "1–12",
+   "module": "Module 5",
+   "page_note": "Page numbers printed at the top centre of every page; they equal the PDF page (PDF p. 4 = p. 4). '[---]' marks the course's cuts."
+  },
+  {
+   "id": "backhouse-2002",
+   "short": "Backhouse, Penguin History of Economics (2002 1st ed.), ch. 7 (pp. 132–169)",
+   "file": "Roger E. Backhouse - THE PENGUIN HISTORY OF ECONOMICS - libgen.li (2).pdf",
+   "chicago": "Backhouse, Roger E. 2002. *The Penguin History of Economics*. London: Penguin.",
+   "intext": "Backhouse 2002",
+   "pages": "133–142 (Malthus, Ricardo, Say); 153–156 (Mill); 164–169",
+   "module": "Module 5 · Module 6",
+   "page_note": "This PDF is the 2002 1st edition – the course plan cites the 2023 2nd edition (Module 6: pp. 143–48 ≈ here pp. 133–142; Module 5: pp. 157–59 ≈ here pp. 153–156, pp. 165–69 ≈ here pp. 164–169). Cite the pages of this PDF and say '1st ed. 2002'. Printed page number at the foot of each page; PDF page = printed page + 11 (PDF p. 164 = p. 153). The text layer glues 'a' to the next word ('aclergyman') – quotes here are corrected."
+  },
+  {
+   "id": "cassidy-2014",
+   "short": "Cassidy, 'Is America an Oligarchy?', The New Yorker, 18 Apr 2014",
+   "file": null,
+   "chicago": "Cassidy, John. 2014. “Is America an Oligarchy?” *The New Yorker*, April 18, 2014. https://www.newyorker.com/news/john-cassidy/is-america-an-oligarchy.",
+   "intext": "Cassidy 2014",
+   "pages": "online article",
+   "module": "Module 5",
+   "page_note": "Not in the course folders and the site could not be fetched – no page numbers (online). The quote on the card is taken from the notes (it is Gilens & Page's own sentence as quoted by Cassidy) and is UNVERIFIED: check it in the article before using it verbatim."
+  },
+  {
+   "id": "burke-reflections",
+   "short": "Burke, Reflections on the Revolution in France (1790), OUP 1993, pp. 25–31, 246–49",
+   "file": "Module 6/Burke 25-31; 246-49.pdf",
+   "chicago": "Burke, Edmund. 1790/1993. *Reflections on the Revolution in France*. Edited by L. G. Mitchell. Oxford World's Classics. Oxford: Oxford University Press.",
+   "intext": "Burke 1790/1993",
+   "pages": "25–31; 246–49",
+   "module": "Module 6",
+   "page_note": "Scanned two-page spreads; printed numbers in the running heads. PDF p. 2 = pp. 24–25, p. 3 = 26–27, p. 4 = 28–29, p. 5 = 30–31, p. 6 = 246–247, p. 7 = 248–249 (PDF p. 1 = title page). The top line of p. 249 is cut off in the scan, so 'reparation … in the style of the building' is only citable from the Lecture 6 deck."
+  },
+  {
+   "id": "galbraith-1987",
+   "short": "Galbraith, A History of Economics (1987), ch. VII, pp. 73–88",
+   "file": "Module 6/Galbraith 73-88.pdf",
+   "chicago": "Galbraith, John Kenneth. 1987. *A History of Economics: The Past as the Present*. London: Hamish Hamilton [check publisher].",
+   "intext": "Galbraith 1987",
+   "pages": "73–88",
+   "module": "Module 6",
+   "page_note": "Scanned sideways, two printed pages per PDF page, numbers at the foot: PDF p. N = pp. 70+2N and 71+2N (PDF p. 1 = pp. 72–73; ch. VII 'Refinement, Affirmation — and the Seeds of Revolt' starts on p. 73)."
+  },
+  {
+   "id": "lecture6-deck",
+   "short": "Lund, PET Lecture 6 slides ('Dismal economists, Conservatism'), 2026",
+   "file": "Module 6/PET Lecture 6 2026 Dismal economists, Conservatism.pptx",
+   "chicago": "Lund, Joachim. 2026. “Political Conservatism and Classical Political Economy, 1790–1830.” Lecture 6, Political and Economic Thought, Copenhagen Business School. Lecture slides.",
+   "intext": "Lund, PET Lecture 6, 2026, slide N",
+   "pages": "slides 1–25",
+   "module": "Module 6",
+   "page_note": "No printed slide numbers; N = position of the slide in the deck. Cite as (Lund, PET Lecture 6, 2026, slide N)."
+  },
+  {
+   "id": "mill-principles",
+   "short": "J. S. Mill, Principles of Political Economy (1848), 'Preliminary Remarks' (selection)",
+   "file": "Excercise 4/John Stuart Mill (1848), Principles of Political Economy, selections.pdf",
+   "chicago": "Mill, John Stuart. 1848. “Preliminary Remarks.” In *Principles of Political Economy*. London: John W. Parker. Course selection from www.john-mill.com/works/economy/production/1.html.",
+   "intext": "Mill 1848",
+   "pages": "handout pp. 1–6",
+   "module": "Exercise class 4",
+   "page_note": "Six-page course handout; numbers 1–6 at the top of each page = PDF page (handout pages, not book pages). The famous 'Of the Stationary State' chapter is NOT in this selection – it is quoted in Zweig 1979, pp. 518–519."
+  },
+  {
+   "id": "zweig-1979",
+   "short": "Zweig, 'Smith, Malthus, Ricardo, and Mill: The Forerunners of Limits to Growth', Futures 1979",
+   "file": "Excercise 4/The Forerunners of Limits to Growth.pdf",
+   "chicago": "Zweig, Konrad. 1979. “Smith, Malthus, Ricardo, and Mill: The Forerunners of Limits to Growth.” *Futures* 11 (6) [check]: 510–23.",
+   "intext": "Zweig 1979",
+   "pages": "510–523",
+   "module": "Exercise class 4",
+   "page_note": "Journal pages in the header/footer: PDF p. 1 = p. 510, PDF p. N = p. 509+N. Zweig quotes Smith, Malthus, Ricardo and Mill at length – cite as '(Mill, quoted in Zweig 1979, p. X)'."
+  },
+  {
+   "id": "clark-foster-2001",
+   "short": "Clark & Foster, 'William Stanley Jevons and The Coal Question', Organization & Environment 2001",
+   "file": "Excercise 4/clark-foster-2001-william-stanley-jevons-and-the-coal-question.pdf",
+   "chicago": "Clark, Brett, and John Bellamy Foster. 2001. “William Stanley Jevons and *The Coal Question*: An Introduction to Jevons's ‘Of the Economy of Fuel.’” *Organization & Environment* 14 (1): 93–98.",
+   "intext": "Clark and Foster 2001",
+   "pages": "93–98",
+   "module": "Exercise class 4",
+   "page_note": "Journal page numbers printed at the top: PDF p. 1 = p. 93, PDF p. N = p. 92+N. Jevons's own words appear as quotations (page refs in brackets are to the 1906 3rd ed. of The Coal Question) – cite '(Jevons, quoted in Clark and Foster 2001, p. X)'."
+  },
+  {
+   "id": "missemer-2012",
+   "short": "Missemer, 'W. S. Jevons' The Coal Question (1865), beyond the rebound effect', Ecological Economics 2012",
+   "file": "Excercise 4/Jevons Coal Question.pdf",
+   "chicago": "Missemer, Antoine. 2012. “William Stanley Jevons' *The Coal Question* (1865), Beyond the Rebound Effect.” *Ecological Economics* 82: 97–103.",
+   "intext": "Missemer 2012",
+   "pages": "97–103",
+   "module": "Exercise class 4",
+   "page_note": "Despite its file name this is NOT Jevons's book but Missemer's article (HAL author version, 13 PDF pages). Journal pages are only marked in the margins ('97 | 98'), so pages are given as PDF pages. Jevons quotes inside it are from the 1866 2nd ed. of The Coal Question. (The Wikipedia 'Jevons paradox' reading is online only and is not cited here.)"
+  },
+  {
+   "id": "wilder-farmer-boy",
+   "short": "Wilder, Farmer Boy (1933), course handout 'The Value of a Half-dollar'",
+   "file": "Excercsie 5/Farmer Boy.pdf",
+   "chicago": "Wilder, Laura Ingalls. 1933. *Farmer Boy*. New York: Harper & Brothers. Course handout “The Value of a Half-dollar.”",
+   "intext": "Wilder 1933",
+   "pages": "handout, 2 pp.",
+   "module": "Exercise class 5",
+   "page_note": "Two-page course handout with no page numbers – cite PDF pages (p. 1 is the intro, p. 2 the dialogue). The dialogue is the handout's (possibly adapted) version of the scene, not necessarily the novel's exact wording [check]."
+  },
+  {
+   "id": "williams-butchers-crossing",
+   "short": "Williams, Butcher's Crossing (1960), NYRB ed., pp. 244–49",
+   "file": "Excercsie 5/Butchers Crossing.pdf",
+   "chicago": "Williams, John. 1960/2007. *Butcher's Crossing*. Introduction by Michelle Latiolais. New York: New York Review Books.",
+   "intext": "Williams 1960/2007",
+   "pages": "244–249",
+   "module": "Exercise class 5",
+   "page_note": "Scanned sideways; printed page numbers in the running heads ('BUTCHER'S CROSSING 245'). PDF p. 1 = course intro, pp. 2–3 = cover/title, PDF p. 4 = pp. 244–245, p. 5 = 246–247, p. 6 = 248–249."
+  }
+ ],
+ "cards": [
+  {
+   "id": "tocqueville-equality-of-conditions",
+   "thinker": "Alexis de Tocqueville",
+   "thinker_id": "tocqueville",
+   "dates": "1805–1859",
+   "module": "Module 5",
+   "notes_anchor": "toc-equality",
+   "topic": "What democracy is — equality of social conditions, an irresistible tide",
+   "themes": [
+    "democracy",
+    "inequality",
+    "state"
+   ],
+   "position": "Democracy is first a social condition — equality of conditions — not a set of political institutions, and its advance cannot be stopped, only guided.",
+   "thought": "For Tocqueville 'democracy' names a society without hereditary ranks, where careers are open to all, plus the passions this equality breeds. Elections and assemblies come after; the social state is the cause. Because equality is spreading everywhere, the real question is not whether we get democracy but whether it will be free or despotic. America is studied as Europe's 'mirror of the future'. Use him to define democracy sociologically and to frame any essay on liberty vs equality.",
+   "argument": [
+    "Societies are either aristocratic (ranks, hierarchy, mutual dependence) or democratic (equality of conditions).",
+    "Equality of conditions shapes opinions, feelings and habits, and through them the political institutions.",
+    "The movement towards equality is general and cannot be reversed in Europe.",
+    "So the task is a 'new science of politics': make a society of equals also a free people."
+   ],
+   "context": "Written after nine months in Jacksonian America (1831–32) by a French aristocrat whose country had swung between revolution, empire and monarchy since 1789; vol. i 1835, vol. ii 1840.",
+   "quotes": [
+    {
+     "text": "Tocqueville generally used ‘democracy’ as a social rather than a political term to refer to a society marked by equality of social condition (no ascriptive aristocracy, with careers open to all citizens) and by the various passions to which that condition gives rise.",
+     "source": "welch-tocqueville",
+     "page": "390",
+     "use": "Definition of Tocqueville's 'democracy' (Welch's Key Ideas box)."
+    },
+    {
+     "text": "Democracy as a form of society rather than a set of institutions: Equality of social conditions",
+     "source": "lecture5-deck",
+     "page": "slide 10",
+     "use": "Short slide line for the thesis 'democracy is a social condition'."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Under what conditions could a society of equals also be a free people?",
+     "source": "welch-tocqueville",
+     "page": "391",
+     "use": "Welch's statement of Tocqueville's life question – good for an introduction."
+    },
+    {
+     "text": "To study democracy in America as ‘mirror of the future’ for Europe characterized by increasing equality.",
+     "source": "lecture5-deck",
+     "page": "slide 8",
+     "use": "Why he went to America (the descriptive aim)."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "sovereignty from a thought experiment",
+     "why": "Hobbes deduces the state from a state of nature; Tocqueville starts from observed social conditions."
+    },
+    {
+     "thinker_id": "montesquieu",
+     "topic_hint": "nature and principle of governments",
+     "why": "Montesquieu classifies regimes by their 'spirit'; Tocqueville turns this into democracy vs aristocracy as social types."
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "democracy as government",
+     "why": "Mill treats democracy as a form of government to be designed; Tocqueville as a whole society and culture."
+    }
+   ],
+   "keywords": [
+    "equality of conditions",
+    "democracy as social state",
+    "aristocracy",
+    "mirror of the future",
+    "new science of politics"
+   ]
+  },
+  {
+   "id": "tocqueville-method-moeurs",
+   "thinker": "Alexis de Tocqueville",
+   "thinker_id": "tocqueville",
+   "dates": "1805–1859",
+   "module": "Module 5",
+   "notes_anchor": "toc-method",
+   "topic": "Method — political sociology: mœurs beneath institutions",
+   "themes": [
+    "method",
+    "democracy"
+   ],
+   "position": "Politics rests on society: a people's mœurs (habits, beliefs, mores) matter more than laws or geography, and are studied by empirical comparison, not thought experiments.",
+   "thought": "Tocqueville does not build a social contract from an imagined state of nature. He compares really existing societies (America vs France, democracy vs aristocracy) and asks what habits and beliefs make institutions work. Of three causes — circumstances, laws and mœurs — he ranks mœurs highest. Welch calls him a philosophical historian who worked with ideal types ('idées mères') and warns that the types sometimes 'seduced him'. Use this card in method essays or when contrasting him with Hobbes.",
+   "argument": [
+    "Formal institutions only work if the culture underneath supports them.",
+    "Three general causes shape a society: circumstances, laws, mœurs.",
+    "Mœurs are the strongest cause, so the political scientist must study culture.",
+    "Method: empirical observation + comparison of ideal types, not deduction from human nature."
+   ],
+   "context": "Writes in the tradition of Montesquieu's 'spirit' of regimes, at a time when French politics kept failing despite new constitutions.",
+   "quotes": [
+    {
+     "text": "Empirical analysis, not the thought experiments of the social contract tradition",
+     "source": "lecture5-deck",
+     "page": "slide 9",
+     "use": "The method contrast with Hobbes/Locke in one line."
+    },
+    {
+     "text": "The social norms, relations and ‘life-forms’ of civil society is foundational for the functioning of formal political systems and institutions",
+     "source": "lecture5-deck",
+     "page": "slide 9",
+     "use": "Culture beneath institutions."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Among the three ‘general’ causes of the character of a society (circumstances, laws, and mœurs, or mores), Tocqueville counts a people’s mœurs as the most important.",
+     "source": "welch-tocqueville",
+     "page": "392",
+     "use": "Mœurs rank first – core of his political sociology."
+    },
+    {
+     "text": "Many have also noted that Tocqueville’s types—especially democracy and aristocracy—sometimes seduced him, that he spun out deductions from his idées mères and confused these deductions with the reality he wanted to illuminate.",
+     "source": "welch-tocqueville",
+     "page": "391–392",
+     "use": "Critical note on his ideal-type method (sentence runs over the page break)."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "state of nature and covenant",
+     "why": "Abstract deduction vs empirical comparison."
+    },
+    {
+     "thinker_id": "montesquieu",
+     "topic_hint": "climate, laws and esprit général",
+     "why": "Same three causes; Tocqueville puts mœurs first."
+    },
+    {
+     "thinker_id": "weber",
+     "topic_hint": "ideal types",
+     "why": "Welch links his 'idées mères' to Weber's ideal-type analysis."
+    }
+   ],
+   "keywords": [
+    "political sociology",
+    "mœurs",
+    "comparative method",
+    "ideal types",
+    "idées mères",
+    "culture beneath institutions"
+   ]
+  },
+  {
+   "id": "tocqueville-individualism",
+   "thinker": "Alexis de Tocqueville",
+   "thinker_id": "tocqueville",
+   "dates": "1805–1859",
+   "module": "Module 5",
+   "notes_anchor": "toc-individualism",
+   "topic": "Individualism — the calm withdrawal equality breeds",
+   "themes": [
+    "human-nature",
+    "democracy",
+    "liberty"
+   ],
+   "position": "Equality breaks the old social chain and breeds 'individualism': a quiet retreat into private life that empties public life and prepares despotism.",
+   "thought": "Tocqueville coined individualism as a technical term. It is not selfishness but a calm, reflective withdrawal into family and friends. In aristocracy everyone was linked to others above and below; equality snaps that chain. Together with the taste for material comfort, individualism 'crowds out' public activity. Welch links this to Durkheim's anomie. Use it for essays on community, civil society, or the costs of liberal modernity.",
+   "argument": [
+    "Aristocracy tied all ranks together in a chain of mutual duties.",
+    "Equality breaks the chain; each person owes nothing to anyone.",
+    "People withdraw into a small private circle and lose interest in common affairs.",
+    "This apathy is the soil for a new, mild despotism."
+   ],
+   "context": "Second Democracy (1840), written as commercial society and the July Monarchy's private 'enrichissez-vous' culture spread in France.",
+   "quotes": [
+    {
+     "text": "Aristocracy had made a chain of all the members of the community, from the peasant to the king: democracy breaks that chain, and severs every link of it",
+     "source": "lecture5-deck",
+     "page": "slide 12",
+     "use": "The chain image – equality dissolves social bonds."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "It is ‘a reflective and tranquil sentiment that disposes each citizen to cut himself off from the mass of his fellow men and withdraw into the circle of family and friends’ (DA ii. 585).",
+     "source": "welch-tocqueville",
+     "page": "393",
+     "use": "Definition of individualism (Tocqueville quoted by Welch)."
+    },
+    {
+     "text": "Tocqueville’s deepest fears centred on the potential affinities among the passion for equality, the pursuit of private interests, and psychological withdrawal from the public sphere.",
+     "source": "welch-tocqueville",
+     "page": "393",
+     "use": "Links equality, private interest and withdrawal."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "durkheim",
+     "topic_hint": "anomie",
+     "why": "Welch: Tocqueville presages anomie but does not trust industry to create new bonds."
+    },
+    {
+     "thinker_id": "constant",
+     "topic_hint": "modern liberty",
+     "why": "Constant's private 'modern liberty' is what Tocqueville fears can turn into apathy."
+    },
+    {
+     "thinker_id": "smith",
+     "topic_hint": "self-interest and commercial society",
+     "why": "Smith trusts self-interest; Tocqueville fears its political side-effect."
+    }
+   ],
+   "keywords": [
+    "individualism",
+    "atomisation",
+    "withdrawal",
+    "apathy",
+    "crowding-out effect",
+    "anomie"
+   ]
+  },
+  {
+   "id": "tocqueville-tyranny-of-majority",
+   "thinker": "Alexis de Tocqueville",
+   "thinker_id": "tocqueville",
+   "dates": "1805–1859",
+   "module": "Module 5",
+   "notes_anchor": "toc-tyranny",
+   "topic": "Tyranny of the majority and conformity of opinion",
+   "themes": [
+    "democracy",
+    "liberty"
+   ],
+   "position": "In a democracy the unchecked majority becomes a new tyrant — less over bodies than over minds, through conformity of opinion.",
+   "thought": "With no king or aristocracy above it, majority opinion is the highest court of appeal. People are legally free to speak, but social pressure makes them fall silent and conform. Tocqueville saw this even in admired America, and Welch stresses it is a fault line of democracy as such. This is the classic liberal worry about majority rule and the direct ancestor of Mill's defence of free discussion.",
+   "argument": [
+    "Universal (male) suffrage makes the majority the supreme power.",
+    "Nothing stands above majority opinion to protect dissenters.",
+    "Individuals give up their own judgement and conform.",
+    "Result: formal freedom with little real independence of mind."
+   ],
+   "context": "Vol. i (1835), observing Jacksonian mass democracy; the majority still excluded women and slaves.",
+   "quotes": [
+    {
+     "text": "I know no country in which, generally speaking, there is less independence of mind and true freedom of discussion than in America.",
+     "source": "lecture5-deck",
+     "page": "slide 11",
+     "use": "The famous conformity line (deck translation)."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Tyranny of the majority: a danger peculiar to democracy, in which the psychological dynamics of democratic society cause the emergence of a stultifying sameness in public opinion and an unwillingness of the majority to tolerate difference.",
+     "source": "welch-tocqueville",
+     "page": "390",
+     "use": "Definition."
+    },
+    {
+     "text": "When the majority ‘makes up its mind once and for all, everyone falls silent, and friends and enemies alike seemingly hitch themselves to its chariot’ (ibid.).",
+     "source": "welch-tocqueville",
+     "page": "394",
+     "use": "How conformity works."
+    },
+    {
+     "text": "This psychological tendency to defer to some all-powerful ‘will of all’ was a fault line of democratic, rather than merely American, culture.",
+     "source": "welch-tocqueville",
+     "page": "394",
+     "use": "Generalise beyond America."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "liberty of thought and discussion",
+     "why": "Mill's harm principle and free discussion are a cure for majority tyranny."
+    },
+    {
+     "thinker_id": "madison",
+     "topic_hint": "Federalist and factions",
+     "why": "The Federalists also feared majority faction and built checks."
+    },
+    {
+     "thinker_id": "cassidy",
+     "topic_hint": "Gilens & Page",
+     "why": "Modern evidence suggests the danger may be elite rule, not majority rule."
+    }
+   ],
+   "keywords": [
+    "tyranny of the majority",
+    "conformity",
+    "public opinion",
+    "independence of mind",
+    "minority rights"
+   ]
+  },
+  {
+   "id": "tocqueville-soft-despotism-m5",
+   "thinker": "Alexis de Tocqueville",
+   "thinker_id": "tocqueville",
+   "dates": "1805–1859",
+   "module": "Module 5",
+   "notes_anchor": "toc-despotism",
+   "topic": "Soft / tutelary despotism and centralisation",
+   "themes": [
+    "state",
+    "democracy",
+    "liberty"
+   ],
+   "position": "The new danger of democracy is a mild, all-providing central state that manages passive, private citizens like children — and can even be elected.",
+   "thought": "Unlike old tyranny, this despotism does not torment; it relieves people of responsibility. Equality, individualism and the love of material comfort make democratic peoples accept uniform state power over more and more of life. State power spreads from the political to the civil sphere. Use it for essays on the welfare/administrative state, technocracy or apathy in modern democracies.",
+   "argument": [
+    "Equal, isolated individuals focus on private material goals.",
+    "They welcome a central power that takes care of collective affairs for them.",
+    "State power grows more concentrated, more extensive and less responsible.",
+    "Citizens keep elections but lose the habit of governing themselves."
+   ],
+   "context": "The dominant fear of vol. ii (1840), sharpened by France's tradition of administrative centralisation.",
+   "quotes": [
+    {
+     "text": "Democratic equality and individualism opens for the possibility of ‘soft despotism’",
+     "source": "lecture5-deck",
+     "page": "slide 13",
+     "use": "Short statement of the causal link."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "evokes a flat Orwellian landscape of servile sameness in which an equal but diminished humanity, ruled by a deceptively benevolent central state, pursues material desires in a spiritual vacuum.",
+     "source": "welch-tocqueville",
+     "page": "393",
+     "use": "Welch's summary of the 'soft despotism' picture of the second Democracy."
+    },
+    {
+     "text": "State power in democratic societies tends to expand its reach from the political to the civil spheres, and becomes at once more concentrated, more extensive, less responsible, and more dangerous to freedom.",
+     "source": "welch-tocqueville",
+     "page": "394",
+     "use": "Centralisation as his main preoccupation."
+    },
+    {
+     "text": "Despotism: a political condition in which the central government usurps the independent functions of citizens, asserting progressive control over the institutions of political life and civil society.",
+     "source": "welch-tocqueville",
+     "page": "390",
+     "use": "Definition of despotism."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "the Leviathan",
+     "why": "Hobbes wants a strong sovereign for security; Tocqueville fears the gentle, total state."
+    },
+    {
+     "thinker_id": "hayek",
+     "topic_hint": "road to serfdom",
+     "why": "Hayek's fear of creeping state control echoes soft despotism."
+    },
+    {
+     "thinker_id": "constant",
+     "topic_hint": "ancients vs moderns",
+     "why": "Moderns absorbed in private pleasures let power slip away."
+    }
+   ],
+   "keywords": [
+    "soft despotism",
+    "tutelary power",
+    "centralisation",
+    "perpetual childhood",
+    "elected guardians",
+    "apathy"
+   ]
+  },
+  {
+   "id": "tocqueville-associations",
+   "thinker": "Alexis de Tocqueville",
+   "thinker_id": "tocqueville",
+   "dates": "1805–1859",
+   "module": "Module 5",
+   "notes_anchor": "toc-antidote",
+   "topic": "The antidote — associations, local self-government and self-interest well understood",
+   "themes": [
+    "democracy",
+    "human-nature",
+    "liberty"
+   ],
+   "position": "Democracy's cure lies inside democracy: participation in local government and free associations turns private self-interest into public spirit.",
+   "thought": "Americans fight individualism by governing themselves locally (townships, juries) and by forming associations for every purpose. Doing public business together shows people they depend on each other. Their doctrine of 'self-interest well understood' makes cooperation feel like one's own interest, and the habit becomes a taste. Associations thus stabilise democracy and reduce the need for central power. This is the root of civil-society and social-capital arguments (Putnam).",
+   "argument": [
+    "Self-interest is the only reliable motive in a democracy.",
+    "Associations link self-interest to the interest of the whole.",
+    "Habits of cooperation spill over between civil and political life.",
+    "Calculation becomes instinct → new democratic mœurs that resist despotism."
+   ],
+   "context": "Drawn from New England townships and America's dense associational life in the 1830s.",
+   "quotes": [
+    {
+     "text": "Local institutions are to liberty what primary schools are to science; they put it within the people's reach",
+     "source": "lecture5-deck",
+     "page": "slide 13",
+     "use": "Local self-government as the school of liberty."
+    },
+    {
+     "text": "As soon as a man begins to treat of public affairs in public, he begins to perceive that he is not so independent of his fellow-men as he had at first imagined",
+     "source": "lecture5-deck",
+     "page": "slide 14",
+     "use": "How participation breaks individualism."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Tocqueville claims that associations in America (including permanent local political associations such as townships, cities, and counties, as well as temporary political and civil groups formed freely by citizens) link self-interest, the only reliable individual motive in democratic societies, to the interest of the whole.",
+     "source": "welch-tocqueville",
+     "page": "395",
+     "use": "The mechanism of associations."
+    },
+    {
+     "text": "‘Men concern themselves with the general interest at first out of necessity and later by choice. What was calculation becomes instinct, and by dint of working for the good of one’s fellow citizens, one ultimately acquires the habit of serving them along with a taste for doing so’ (DA ii. 593-4).",
+     "source": "welch-tocqueville",
+     "page": "396",
+     "use": "Self-interest well understood becoming habit."
+    },
+    {
+     "text": "Far from being the harbingers of social chaos that many Europeans feared, political associations would eventually stabilize democracy and reduce the need for central coordination.",
+     "source": "welch-tocqueville",
+     "page": "396",
+     "use": "Associations vs centralisation."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "participation improves character",
+     "why": "Mill also makes participation the school of citizens, but argues morally rather than sociologically."
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "general will and participation",
+     "why": "Rousseau wants direct civic virtue; Tocqueville builds public spirit out of self-interest."
+    },
+    {
+     "thinker_id": "smith",
+     "topic_hint": "self-interest",
+     "why": "Smith's self-interest works through markets; Tocqueville's through associations."
+    }
+   ],
+   "keywords": [
+    "associations",
+    "civil society",
+    "self-interest well understood",
+    "intérêt bien entendu",
+    "township",
+    "jury",
+    "social capital"
+   ]
+  },
+  {
+   "id": "tocqueville-old-regime-france",
+   "thinker": "Alexis de Tocqueville",
+   "thinker_id": "tocqueville",
+   "dates": "1805–1859",
+   "module": "Module 5",
+   "notes_anchor": "toc-france",
+   "topic": "France: centralisation, revolution and 'self-interest ill understood' (The Old Regime, 1856)",
+   "themes": [
+    "state",
+    "democracy",
+    "crisis"
+   ],
+   "position": "The French Revolution hid a deep continuity: absolutist centralisation had already made the French equal but servile, so the Revolution inherited the state it destroyed.",
+   "thought": "In The Old Regime and the Revolution Tocqueville argues that the Bourbon kings had hollowed out aristocratic self-government and run everything from the centre. The French became equal in condition but dependent on central direction. Each group minded its own privileges, not the public good — the inversion of American self-interest well understood. Revolution only strengthened the central state. Use this for essays on why democracy fails, state-building, or democratisation after dictatorship.",
+   "argument": [
+    "Royal centralisation destroyed local and aristocratic self-government.",
+    "The French grew equal but servile and dependent on the centre.",
+    "Groups pursued private privilege against the public ('self-interest ill understood').",
+    "The Revolution revealed and reinforced, rather than broke, centralised power."
+   ],
+   "context": "Written under Napoleon III's Second Empire (1856), to explain why the French kept accepting the loss of their freedoms.",
+   "secondary": [
+    {
+     "text": "Tocqueville’s thesis is deceptively simple: the apparent disruption of the revolutionary period masks a profound continuity in French history; the changes effected during the period of royal absolutism—changes unintended and largely unrecognized at the time—emerge after the revolution as the defining characteristics of France’s political culture.",
+     "source": "welch-tocqueville",
+     "page": "398",
+     "use": "Main thesis of The Old Regime."
+    },
+    {
+     "text": "as democracy progressed and the French became more equal, they developed habits of servility and dependence on central direction.",
+     "source": "welch-tocqueville",
+     "page": "398",
+     "use": "Equality without self-government."
+    },
+    {
+     "text": "The policies of their ministers actively deprived the people of the only possible antidote to democratic individualism: self-government.",
+     "source": "welch-tocqueville",
+     "page": "399",
+     "use": "Contrast with America."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "burke",
+     "topic_hint": "the French Revolution",
+     "why": "Burke sees 1789 as a break with inherited order; Tocqueville sees continuity with absolutism."
+    },
+    {
+     "thinker_id": "marx",
+     "topic_hint": "revolution and class",
+     "why": "Welch: post-Marxist Europe valued his stress on contingency and agency."
+    },
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "absolute sovereignty",
+     "why": "France shows what a centralised sovereign does to civic life."
+    }
+   ],
+   "keywords": [
+    "Old Regime",
+    "centralisation",
+    "continuity",
+    "self-interest ill understood",
+    "Bourbon absolutism",
+    "French Revolution"
+   ],
+   "quotes": []
+  },
+  {
+   "id": "tocqueville-religion-women",
+   "thinker": "Alexis de Tocqueville",
+   "thinker_id": "tocqueville",
+   "dates": "1805–1859",
+   "module": "Module 5",
+   "notes_anchor": "toc-beliefs",
+   "topic": "Stabilising beliefs — religion, 'purity of morals' and women (Welch's critique)",
+   "themes": [
+    "gender",
+    "human-nature",
+    "democracy"
+   ],
+   "position": "Democracy needs fixed beliefs — religion and a strictly ordered family with women confined to the home — to restrain restless democratic desires.",
+   "thought": "Tocqueville argues that equal individuals cannot live without some shared truths, so religion 'tethers the imagination' and family life steadies democratic men. Against Burke he claims democracies are 'naturally' religious. Women are cast as voluntarily giving up democratic independence at marriage. Welch's critique is sharp: here his own moral anxieties replace observation, and he never takes the woman's point of view. A strong card for gender essays and for showing the limits of liberal democratic theory.",
+   "argument": [
+    "Democracy unsettles inherited beliefs and leaves a psychic vacuum.",
+    "Religion and family supply limits that let free individuals act safely.",
+    "Women's domestic seclusion stabilises men and politics.",
+    "Welch: this is apologetics, not sociology — it ignores women's own view."
+   ],
+   "context": "Post-revolutionary fear of social disorder; the French Revolution had attacked church, property and family.",
+   "secondary": [
+    {
+     "text": "In direct contrast to conservatives like Burke, he argued that democracies based on equality of social condition would be ‘naturally’ religious and would gravitate towards purity of morals.",
+     "source": "welch-tocqueville",
+     "page": "402",
+     "use": "Religion as democracy's own fruit."
+    },
+    {
+     "text": "Tocqueville’s discussion of gender relations is remarkable for its failure to enter into the woman’s point of view, with one important exception.",
+     "source": "welch-tocqueville",
+     "page": "404",
+     "use": "The gender blind spot."
+    },
+    {
+     "text": "‘The women of America’, Tocqueville asserts, ‘bear these revolutions with quiet, indomitable energy. Their desires seem to contract with their fortunes as readily as they expand’ (ibid. 696).",
+     "source": "welch-tocqueville",
+     "page": "404",
+     "use": "Tocqueville's own words on women (quoted by Welch)."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "Subjection of Women",
+     "why": "Mill attacks the subjection Tocqueville prescribes – mirror images on the woman question."
+    },
+    {
+     "thinker_id": "wollstonecraft",
+     "topic_hint": "women's education and rights",
+     "why": "Wollstonecraft rejects the domestic confinement Tocqueville praises."
+    },
+    {
+     "thinker_id": "burke",
+     "topic_hint": "religion and tradition",
+     "why": "Burke sees religion as inherited tradition; Tocqueville as democracy's natural need."
+    }
+   ],
+   "keywords": [
+    "religion",
+    "purity of morals",
+    "women",
+    "domestic sphere",
+    "stabilising beliefs",
+    "Welch critique"
+   ],
+   "quotes": []
+  },
+  {
+   "id": "constant-ancients-moderns",
+   "thinker": "Benjamin Constant",
+   "thinker_id": "constant",
+   "dates": "1767–1830",
+   "module": "Module 5",
+   "notes_anchor": "m5-constant",
+   "topic": "The liberty of the ancients vs the liberty of the moderns",
+   "themes": [
+    "liberty",
+    "democracy"
+   ],
+   "position": "Ancient liberty was direct, collective sharing in sovereignty; modern liberty is secure private enjoyment protected by institutions — so large modern states need representation.",
+   "thought": "In his 1819 lecture Constant separates two ideas of freedom. The ancients were free when they took part directly and constantly in collective power. The moderns are free when institutions guarantee their private pursuits. Large commercial societies cannot run on ancient assemblies, so they need representative government. The lecture frames both Tocqueville and Mill: how to keep some ancient participation alive in a modern society of private individuals. Only available here via the Lecture 5 deck.",
+   "argument": [
+    "Ancient city: small, citizens share sovereignty directly.",
+    "Modern nation: large, commercial, citizens busy with private life.",
+    "Modern liberty = guarantees for private enjoyment → representation.",
+    "Risk (developed by Tocqueville): private comfort can make citizens give up public life."
+   ],
+   "context": "Lecture of 1819 in Restoration France, after the Jacobin attempt to impose ancient republican virtue had ended in the Terror.",
+   "quotes": [
+    {
+     "text": "The Liberty of the Ancients \"consisted of the active and constant participation in the collective power\" and in \"exercising, collectively, but directly, several parts of the whole sovereignty”",
+     "source": "lecture5-deck",
+     "page": "slide 6",
+     "use": "Defining ancient liberty."
+    },
+    {
+     "text": "The aim of the moderns is the enjoyment of security in private pleasures; and they call liberty the guarantees accorded by institutions to these pleasures",
+     "source": "lecture5-deck",
+     "page": "slide 6",
+     "use": "Defining modern liberty."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "soft despotism",
+     "why": "Tocqueville turns the risk of modern private liberty into soft despotism."
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "negative liberty",
+     "why": "Mill's harm principle is a theory of modern (negative) liberty."
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "popular sovereignty",
+     "why": "Rousseau's general will is the 'ancient' model Constant thinks unsuited to moderns."
+    },
+    {
+     "thinker_id": "aristotle",
+     "topic_hint": "citizenship in the polis",
+     "why": "The ancient model of ruling and being ruled in turn."
+    }
+   ],
+   "keywords": [
+    "ancient liberty",
+    "modern liberty",
+    "representation",
+    "private pleasures",
+    "participation",
+    "Constant 1819"
+   ],
+   "secondary": []
+  },
+  {
+   "id": "madison-federalist-63-representation",
+   "thinker": "James Madison (The Federalist no. 63)",
+   "thinker_id": "madison",
+   "dates": "1751–1836",
+   "module": "Module 5",
+   "notes_anchor": "m5-constant",
+   "topic": "Modern representative democracy vs ancient democracy",
+   "themes": [
+    "democracy",
+    "state"
+   ],
+   "position": "What makes modern American government new is not representation as such but the total exclusion of the people, in their collective capacity, from direct rule.",
+   "thought": "The Federalist no. 63 (1788) admits the ancients knew representation, but says American government differs because the people never govern directly as a body; they act only through representatives. For a large republic this is a design choice, not a betrayal of democracy. It is the institutional side of Constant's ancients–moderns contrast and the backdrop to Tocqueville's America. Only available here via the deck.",
+   "argument": [
+    "Ancient republics mixed direct assemblies with some representation.",
+    "The US Constitution excludes the people as a collective body from governing.",
+    "Rule passes through elected representatives only.",
+    "Representation suits size and filters popular passions."
+   ],
+   "context": "Written to defend the new US Constitution (1787–88), especially the Senate, against critics who wanted more direct popular control.",
+   "quotes": [
+    {
+     "text": "The true distinction between these and the American governments, lies IN THE TOTAL EXCLUSION OF THE PEOPLE, IN THEIR COLLECTIVE CAPACITY, from any share in the LATTER, and not in the TOTAL EXCLUSION OF THE REPRESENTATIVES OF THE PEOPLE from the administration of the FORMER",
+     "source": "lecture5-deck",
+     "page": "slide 6",
+     "use": "Key line on modern representative government (Federalist 63, 1788, as quoted in the deck)."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "constant",
+     "topic_hint": "ancients vs moderns",
+     "why": "Same contrast from the angle of liberty."
+    },
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "tyranny of the majority",
+     "why": "Both fear unchecked majorities."
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "sovereignty cannot be represented",
+     "why": "Rousseau denies that the general will can be represented."
+    }
+   ],
+   "keywords": [
+    "Federalist 63",
+    "representation",
+    "republic",
+    "collective capacity",
+    "modern democracy"
+   ],
+   "secondary": []
+  },
+  {
+   "id": "js-mill-harm-principle",
+   "thinker": "John Stuart Mill",
+   "thinker_id": "js-mill",
+   "dates": "1806–1873",
+   "module": "Module 5",
+   "notes_anchor": "mill-harm",
+   "topic": "The harm principle — the limit of legitimate coercion",
+   "themes": [
+    "liberty",
+    "state"
+   ],
+   "position": "Society may coerce an individual, by law or by public opinion, only to prevent harm to others — never for his own good.",
+   "thought": "On Liberty sets out 'one very simple principle'. The state and public opinion may argue with, persuade or warn a person about his own good, but not compel him. Over himself, his body and mind, the individual is sovereign. Mill fears social pressure as much as legal penalties. This is the classic statement of negative liberty and anti-paternalism, central to any essay on freedom, rights and the reach of the state.",
+   "argument": [
+    "The only justification for coercion is self-protection of others.",
+    "A person's own good is not enough: we may remonstrate, not compel.",
+    "In what concerns only himself, his independence is absolute.",
+    "So the state's job is to prevent harm, not to make people good."
+   ],
+   "context": "Published 1859 amid fears of mass democracy and Victorian social conformity; written with Harriet Taylor, and answering Tocqueville's tyranny of opinion.",
+   "quotes": [
+    {
+     "text": "That the only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others. His own good, either physical or moral, is not a sufficient warrant.",
+     "source": "mill-on-liberty",
+     "page": "ch. 1 (docx, no page)",
+     "use": "The harm principle verbatim."
+    },
+    {
+     "text": "Over himself, over his own body and mind, the individual is sovereign.",
+     "source": "mill-on-liberty",
+     "page": "ch. 1 (docx, no page)",
+     "use": "Self-sovereignty."
+    },
+    {
+     "text": "These are good reasons for remonstrating with him, or reasoning with him, or persuading him, or entreating him, but not for compelling him, or visiting him with any evil in case he do otherwise.",
+     "source": "mill-on-liberty",
+     "page": "ch. 1 (docx, no page)",
+     "use": "Anti-paternalism: persuade, don't compel."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "liberty of subjects",
+     "why": "Hobbes leaves liberty only where the law is silent; Mill fences off a sphere the law may not enter."
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "forced to be free",
+     "why": "Positive liberty vs Mill's negative liberty."
+    },
+    {
+     "thinker_id": "burke",
+     "topic_hint": "liberty and restraint",
+     "why": "Burke: liberty without wisdom and virtue is the greatest evil."
+    },
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "tyranny of the majority",
+     "why": "Mill's answer to majority and social coercion."
+    }
+   ],
+   "keywords": [
+    "harm principle",
+    "negative liberty",
+    "anti-paternalism",
+    "self-sovereignty",
+    "On Liberty"
+   ],
+   "secondary": []
+  },
+  {
+   "id": "js-mill-self-regarding-sphere",
+   "thinker": "John Stuart Mill",
+   "thinker_id": "js-mill",
+   "dates": "1806–1873",
+   "module": "Module 5",
+   "notes_anchor": "mill-actions",
+   "topic": "Self-regarding vs other-regarding actions; the region of human liberty",
+   "themes": [
+    "liberty",
+    "human-nature"
+   ],
+   "position": "Conduct that affects only oneself is a zone of complete liberty — thought, tastes and life-plans, and association; conduct that affects others may be regulated.",
+   "thought": "Mill sorts actions into two kinds. Self-regarding acts affect only the agent (or others only with their consent) and are free. Other-regarding acts that harm others may be punished by law or opinion; even inaction can harm (not giving evidence, not saving a life). The 'appropriate region of human liberty' has three parts: conscience and expression, tastes and pursuits, and freedom to combine. Most real debates (drugs, seatbelts, hate speech) are about where this line falls.",
+   "argument": [
+    "Self-regarding: affects only the agent → no interference.",
+    "Other-regarding: harms others → may be regulated, including some duties to act.",
+    "Liberty covers thought/expression, life-plans, association.",
+    "No society is free where these liberties are not respected, whatever its form of government."
+   ],
+   "context": "Victorian Britain's moral and religious conformity; the deck asks for examples where the state regulates self-regarding acts.",
+   "quotes": [
+    {
+     "text": "Secondly, the principle requires liberty of tastes and pursuits; of framing the plan of our life to suit our own character; of doing as we like, subject to such consequences as may follow: without impediment from our fellow-creatures, so long as what we do does not harm them, even though they should think our conduct foolish, perverse, or wrong.",
+     "source": "mill-on-liberty",
+     "page": "ch. 1 (docx, no page)",
+     "use": "Liberty of life-plans – pluralism."
+    },
+    {
+     "text": "A person may cause evil to others not only by his actions but by his inaction, and in either case he is justly accountable to them for the injury.",
+     "source": "mill-on-liberty",
+     "page": "ch. 1 (docx, no page)",
+     "use": "Harm by omission – the line is contestable."
+    },
+    {
+     "text": "The only freedom which deserves the name, is that of pursuing our own good in our own way, so long as we do not attempt to deprive others of theirs, or impede their efforts to obtain it.",
+     "source": "mill-on-liberty",
+     "page": "ch. 1 (docx, no page)",
+     "use": "Definition of freedom."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Actions only regarding the individual itself (self-regarding actions) – no limits, the individual is free to act, as she pleases",
+     "source": "lecture5-deck",
+     "page": "slide 22",
+     "use": "Slide summary of the two types of action."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "locke",
+     "topic_hint": "natural rights",
+     "why": "Locke grounds liberty in natural rights; Mill in utility."
+    },
+    {
+     "thinker_id": "hayek",
+     "topic_hint": "rule of law and freedom",
+     "why": "Hayek's liberty as absence of coercion builds on this line."
+    },
+    {
+     "thinker_id": "friedman",
+     "topic_hint": "economic freedom",
+     "why": "Friedman extends the anti-paternalist logic to markets."
+    }
+   ],
+   "keywords": [
+    "self-regarding",
+    "other-regarding",
+    "region of liberty",
+    "pluralism",
+    "no patent on the good life"
+   ]
+  },
+  {
+   "id": "js-mill-free-discussion",
+   "thinker": "John Stuart Mill",
+   "thinker_id": "js-mill",
+   "dates": "1806–1873",
+   "module": "Module 5",
+   "notes_anchor": "mill-thought",
+   "topic": "Liberty of thought and discussion — dead dogma and part-truths",
+   "themes": [
+    "liberty",
+    "method"
+   ],
+   "position": "Even true opinions must be freely contested, or they become 'dead dogma'; and usually rival opinions each hold part of the truth.",
+   "thought": "In ch. 2 Mill gives reasons for free speech. A silenced view might be true; a true view held without challenge becomes prejudice; and most often orthodoxy and heresy share the truth between them. So we must hear opponents in their strongest form, and if none exist, invent a devil's advocate. This is the liberal cure for the conformity Tocqueville saw in democracy.",
+   "argument": [
+    "We may be wrong (fallibility).",
+    "Unchallenged truth turns into dead dogma.",
+    "Rival doctrines usually each hold part of the truth.",
+    "So protect dissent and seek out the strongest counter-arguments."
+   ],
+   "context": "Mid-Victorian religious and moral orthodoxy; Mill's own break from strict Benthamism taught him one-sidedness.",
+   "quotes": [
+    {
+     "text": "if it is not fully, frequently, and fearlessly discussed, it will be held as a dead dogma, not a living truth.",
+     "source": "mill-on-liberty",
+     "page": "ch. 2 (docx, no page)",
+     "use": "Dead dogma argument."
+    },
+    {
+     "text": "He who knows only his own side of the case, knows little of that.",
+     "source": "mill-on-liberty",
+     "page": "ch. 2 (docx, no page)",
+     "use": "Hear the other side."
+    },
+    {
+     "text": "when the conflicting doctrines, instead of being one true and the other false, share the truth between them; and the nonconforming opinion is needed to supply the remainder of the truth, of which the received doctrine embodies only a part.",
+     "source": "mill-on-liberty",
+     "page": "ch. 2 (docx, no page)",
+     "use": "Part-truth argument."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "conformity of opinion",
+     "why": "Mill answers the tyranny of majority opinion."
+    },
+    {
+     "thinker_id": "burke",
+     "topic_hint": "prejudice and tradition",
+     "why": "Burke values untested inherited 'prejudice'; Mill wants every belief tested."
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "paradoxes as bombshells",
+     "why": "Mill's own example of a one-sided truth jolting a complacent age."
+    }
+   ],
+   "keywords": [
+    "free speech",
+    "dead dogma",
+    "devil's advocate",
+    "fallibility",
+    "part-truth",
+    "many-sidedness"
+   ],
+   "secondary": []
+  },
+  {
+   "id": "js-mill-utility-vs-liberty",
+   "thinker": "John Stuart Mill",
+   "thinker_id": "js-mill",
+   "dates": "1806–1873",
+   "module": "Module 5",
+   "notes_anchor": "mill-tension",
+   "topic": "Utilitarianism and the tension with liberalism",
+   "themes": [
+    "liberty",
+    "democracy",
+    "human-nature"
+   ],
+   "position": "Mill grounds liberty in utility, not abstract rights — 'utility in the largest sense' of man as a progressive being — which raises the question whether majority happiness can override individual rights.",
+   "thought": "Mill was raised a Benthamite: actions are judged by consequences for happiness. He refuses to defend liberty as an abstract natural right; liberty is justified because it serves humanity's long-run progress. The lecture's key question: if aggregate utility is the test, what stops a majority from overriding a minority's liberty? Mill bets that protecting liberty always maximises long-run utility. Use this card for rights vs majority, liberalism vs democracy.",
+   "argument": [
+    "Utility is the ultimate ethical test.",
+    "But it is utility 'in the largest sense', long-run and progressive.",
+    "Liberty produces truth, character and progress → it maximises utility.",
+    "Critics: either rights are smuggled in, or the majority could override them."
+   ],
+   "context": "Mill moved away from Bentham's narrow calculus after his 1826 mental crisis and under Harriet Taylor's influence.",
+   "quotes": [
+    {
+     "text": "It is proper to state that I forego any advantage which could be derived to my argument from the idea of abstract right, as a thing independent of utility. I regard utility as the ultimate appeal on all ethical questions; but it must be utility in the largest sense, grounded on the permanent interests of man as a progressive being.",
+     "source": "mill-on-liberty",
+     "page": "ch. 1 (docx, no page)",
+     "use": "Liberty grounded in utility, not rights."
+    },
+    {
+     "text": "Mankind are greater gainers by suffering each other to live as seems good to themselves, than by compelling each to live as seems good to the rest",
+     "source": "mill-on-liberty",
+     "page": "ch. 1 (docx, no page)",
+     "use": "The utilitarian case for liberty."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Are rights ‘pre-political’ or can they be changed/dissolved for some groups by the majority? Is minority protection a basic principle? What is relation between democracy and liberalism?",
+     "source": "lecture5-deck",
+     "page": "slide 24",
+     "use": "The lecture's framing of the tension."
+    },
+    {
+     "text": "The standard by which moral rules and civil laws should be judged was ‘the principle of utility’ - the maximization of the sum of the happiness of the individuals that make up a society.",
+     "source": "backhouse-2002",
+     "page": "136",
+     "use": "Bentham's utilitarianism, which Mill inherited (Backhouse 2002 1st ed.)."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "bentham",
+     "topic_hint": "greatest happiness",
+     "why": "Mill broadens Bentham's calculus."
+    },
+    {
+     "thinker_id": "locke",
+     "topic_hint": "natural rights",
+     "why": "Locke's pre-political rights vs Mill's utilitarian grounding."
+    },
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "tyranny of the majority",
+     "why": "The utilitarian majority could become the tyrant Tocqueville feared."
+    }
+   ],
+   "keywords": [
+    "utilitarianism",
+    "utility in the largest sense",
+    "rights vs majority",
+    "Bentham",
+    "progressive being"
+   ]
+  },
+  {
+   "id": "js-mill-representative-government",
+   "thinker": "John Stuart Mill",
+   "thinker_id": "js-mill",
+   "dates": "1806–1873",
+   "module": "Module 5",
+   "notes_anchor": "mill-repgov",
+   "topic": "Why representative democracy is best — the protective ('no guaranty') argument",
+   "themes": [
+    "democracy",
+    "inequality"
+   ],
+   "position": "The ideally best government gives sovereignty to the whole community, because the interests of anyone excluded are left without protection.",
+   "thought": "Mill tests governments by two criteria: how well they manage present affairs, and whether they improve the people. Popular government wins on both. On the first, people's rights are only safe when they can stand up for them; even well-meaning rulers overlook interests they do not share — Parliament never sees a question 'with the eyes of a working man'. So every exclusion (workers, women) is a defect. Use for franchise, representation and inequality essays.",
+   "argument": [
+    "Rights are secure only when their holders can defend them.",
+    "An excluded class's interest is overlooked, not necessarily attacked.",
+    "So extend participation to all; benevolent despotism is not safe.",
+    "History: free states were more prosperous and just than despotisms."
+   ],
+   "context": "1861, before the 1867 Reform Act, when most working men and all women lacked the vote.",
+   "quotes": [
+    {
+     "text": "the ideally best form of government is that in which the sovereignty, or supreme controlling power in the last resort, is vested in the entire aggregate of the community, every citizen not only having a voice in the exercise of that ultimate sovereignty, but being, at least occasionally, called on to take an actual part in the government",
+     "source": "mill-repgov",
+     "page": "ch. 3 (docx, no page)",
+     "use": "Definition of the best polity."
+    },
+    {
+     "text": "In proportion as any, no matter who, are excluded from it, the interests of the excluded are left without the guaranty accorded to the rest",
+     "source": "mill-repgov",
+     "page": "ch. 3 (docx, no page)",
+     "use": "The 'no guaranty' argument – case for extending the franchise."
+    },
+    {
+     "text": "Yet does Parliament, or almost any of the members composing it, ever for an instant look at any question with the eyes of a working man?",
+     "source": "mill-repgov",
+     "page": "ch. 3 (docx, no page)",
+     "use": "Excluded classes are overlooked."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "The more individuals, who participate in democratic decision-making, the more will the laws be in accordance with the individuals’ aggregated preferences.",
+     "source": "lecture5-deck",
+     "page": "slide 18",
+     "use": "The deck's 'utilitarian argument for democracy'."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "cassidy",
+     "topic_hint": "Gilens & Page",
+     "why": "If policy follows elites anyway, are the excluded protected?"
+    },
+    {
+     "thinker_id": "burke",
+     "topic_hint": "virtual representation and order",
+     "why": "Burke trusts the privileged few to guard order."
+    },
+    {
+     "thinker_id": "harriet-taylor-mill",
+     "topic_hint": "Enfranchisement of Women",
+     "why": "The same logic extended to women's suffrage."
+    },
+    {
+     "thinker_id": "madison",
+     "topic_hint": "Federalist",
+     "why": "Representation as filter vs representation as protection of every interest."
+    }
+   ],
+   "keywords": [
+    "representative government",
+    "no guaranty",
+    "franchise",
+    "working class",
+    "two criteria of good government"
+   ]
+  },
+  {
+   "id": "js-mill-active-character",
+   "thinker": "John Stuart Mill",
+   "thinker_id": "js-mill",
+   "dates": "1806–1873",
+   "module": "Module 5",
+   "notes_anchor": "mill-repgov",
+   "topic": "The educative argument — active vs passive character",
+   "themes": [
+    "democracy",
+    "human-nature"
+   ],
+   "position": "Popular government is best above all because participation forms the active, self-reliant character on which all improvement depends.",
+   "thought": "Mill's second criterion asks what a government does to people. Despotism, even benevolent, breeds a passive character that endures evils; participation breeds an active one that struggles against them. All improvement in human affairs is the work of the 'uncontented'. He even links passivity to envy. Pair with Tocqueville's associations: both make participation the school of citizens.",
+   "argument": [
+    "Two character types: active (struggles) vs passive (endures).",
+    "Intellectual and practical excellence come from active effort.",
+    "Passivity breeds envy, not real contentment.",
+    "Popular government cultivates the active type → better citizens."
+   ],
+   "context": "Victorian faith in self-help and progress; note the excerpt's ethnic stereotypes ('Orientals', 'Southern Europeans') – a reminder of Mill's civilisational hierarchy.",
+   "quotes": [
+    {
+     "text": "which of two common types of character, for the general good of humanity, it is most desirable should predominate—the active or the passive type; that which struggles against evils, or that which endures them",
+     "source": "mill-repgov",
+     "page": "ch. 3 (docx, no page)",
+     "use": "The core question of the educative argument."
+    },
+    {
+     "text": "Yet nothing is more certain than that improvement in human affairs is wholly the work of the uncontented characters",
+     "source": "mill-repgov",
+     "page": "ch. 3 (docx, no page)",
+     "use": "Why active character matters."
+    },
+    {
+     "text": "It is an adherent condition of human affairs that no intention, however sincere, of protecting the interests of others can make it safe or salutary to tie up their own hands.",
+     "source": "mill-repgov",
+     "page": "ch. 3 (docx, no page)",
+     "use": "Against benevolent despotism."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "associations as schools of freedom",
+     "why": "Same idea, sociological vs moral argument."
+    },
+    {
+     "thinker_id": "plato",
+     "topic_hint": "philosopher-kings",
+     "why": "Rule by the wise breeds passive subjects, Mill would say."
+    },
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "absolute sovereign",
+     "why": "Security under a sovereign at the price of passivity."
+    }
+   ],
+   "keywords": [
+    "educative argument",
+    "active character",
+    "uncontented characters",
+    "benevolent despotism",
+    "participation"
+   ],
+   "secondary": []
+  },
+  {
+   "id": "js-mill-civilisation-limits",
+   "thinker": "John Stuart Mill",
+   "thinker_id": "js-mill",
+   "dates": "1806–1873",
+   "module": "Module 5",
+   "notes_anchor": "mill-harm",
+   "topic": "The limits of Mill's liberalism — children and 'barbarians'",
+   "themes": [
+    "international",
+    "liberty"
+   ],
+   "position": "The harm principle applies only to people 'in the maturity of their faculties'; for 'backward states of society' Mill accepts despotism if it aims at their improvement.",
+   "thought": "Mill explicitly excludes children and peoples he considers not yet capable of improvement by free discussion. For them 'despotism is a legitimate mode of government', provided it improves them. This is the liberal-imperial side of Mill (he worked for the East India Company). It is a key critical point for essays on liberalism and empire, universal rights, or Eurocentrism.",
+   "argument": [
+    "Liberty presupposes the capacity to be improved by free and equal discussion.",
+    "Children and 'backward' societies lack it, Mill says.",
+    "For them benevolent despotism is justified by its results.",
+    "So Mill's universalism has a civilisational hierarchy built in."
+   ],
+   "context": "Mill worked at the East India Company (1823–58), which ruled India until 1858.",
+   "quotes": [
+    {
+     "text": "Despotism is a legitimate mode of government in dealing with barbarians, provided the end be their improvement, and the means justified by actually effecting that end.",
+     "source": "mill-on-liberty",
+     "page": "ch. 1 (docx, no page)",
+     "use": "Critical point: the imperial limit of liberty."
+    },
+    {
+     "text": "this doctrine is meant to apply only to human beings in the maturity of their faculties.",
+     "source": "mill-on-liberty",
+     "page": "ch. 1 (docx, no page)",
+     "use": "Scope of the harm principle."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "The others were James and John Stuart Mill; all served the John Company, as by then it was known, without ever going to India",
+     "source": "galbraith-1987",
+     "page": "77",
+     "use": "Galbraith: Malthus, James Mill and J. S. Mill all worked for the East India Company – context for Mill's imperial view."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "kautsky-lenin",
+     "topic_hint": "imperialism",
+     "why": "Marxist critics see empire as capitalism's need, not a civilising mission."
+    },
+    {
+     "thinker_id": "herder",
+     "topic_hint": "plurality of peoples",
+     "why": "Herder rejects ranking peoples on one scale of civilisation."
+    },
+    {
+     "thinker_id": "smith",
+     "topic_hint": "colonies",
+     "why": "Smith criticised the costs of colonial monopoly."
+    }
+   ],
+   "keywords": [
+    "civilisation",
+    "barbarians",
+    "benevolent despotism",
+    "empire",
+    "East India Company",
+    "Eurocentrism"
+   ]
+  },
+  {
+   "id": "js-mill-subjection-of-women",
+   "thinker": "John Stuart Mill",
+   "thinker_id": "js-mill",
+   "dates": "1806–1873",
+   "module": "Module 5",
+   "notes_anchor": "mill-women",
+   "topic": "The Subjection of Women — legal subordination is wrong and a hindrance to progress",
+   "themes": [
+    "gender",
+    "liberty",
+    "inequality"
+   ],
+   "position": "The legal subordination of women is wrong in itself and a chief obstacle to human improvement, and must give way to perfect equality.",
+   "thought": "Mill argues that women's subjection is a relic of the 'law of the strongest' that modern society has abolished everywhere else. The burden of proof lies on those who want to restrict freedom, not on those who want equality. Appeals to experience fail because equality has never been tried. And any woman who succeeds in a profession proves she is fit for it. Use with Wollstonecraft and Harriet Taylor Mill for gender-equality essays.",
+   "argument": [
+    "Presumption in favour of freedom and impartiality; restrictions must be proved.",
+    "Women's subjection is a lone relic of an exploded old order.",
+    "Experience cannot decide between two systems when only one has been tried.",
+    "Open the professions: success itself proves qualification."
+   ],
+   "context": "Published 1869, two years after Mill's failed amendment to give women the vote in the 1867 Reform Act; co-thought with Harriet Taylor Mill.",
+   "quotes": [
+    {
+     "text": "the legal subordination of one sex to the other—is wrong itself, and now one of the chief hindrances to human improvement; and that it ought to be replaced by a principle of perfect equality, admitting no power or privilege on the one side, nor disability on the other.",
+     "source": "mill-subjection",
+     "page": "2",
+     "use": "The thesis (Penn State text reads 'wrong itself')."
+    },
+    {
+     "text": "Experience cannot possibly have decided between two courses, so long as there has only been experience of one.",
+     "source": "mill-subjection",
+     "page": "4",
+     "use": "Against the appeal to tradition."
+    },
+    {
+     "text": "any woman, who succeeds in an open profession, proves by that very fact that she is qualified for it.",
+     "source": "mill-subjection",
+     "page": "7",
+     "use": "Self-proving competence (source misprint 'succeeds n' corrected)."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Mill’s liberalism knows no gender difference: the harm principle applies to all human beings.",
+     "source": "lecture5-deck",
+     "page": "slide 26",
+     "use": "Connect the harm principle to gender."
+    },
+    {
+     "text": "Let every occupation be open to all, without favour or discouragement to any, and employments will fall into the hands of those men and women who are found by experience to be most capable or worthily exercising them.",
+     "source": "lecture5-deck",
+     "page": "slide 27",
+     "use": "J. S. Mill & Harriet Taylor Mill, Enfranchisement of Women (1851), as quoted on the slide."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "women in democracy",
+     "why": "Tocqueville prescribes domestic seclusion; Mill attacks subjection."
+    },
+    {
+     "thinker_id": "wollstonecraft",
+     "topic_hint": "Vindication of the Rights of Woman",
+     "why": "Earlier liberal-feminist case built on reason and education."
+    },
+    {
+     "thinker_id": "harriet-taylor-mill",
+     "topic_hint": "Enfranchisement of Women",
+     "why": "Co-author of the occupational-equality argument."
+    },
+    {
+     "thinker_id": "pankhurst",
+     "topic_hint": "suffrage militancy",
+     "why": "Later movement that fought for the vote Mill argued for."
+    }
+   ],
+   "keywords": [
+    "Subjection of Women",
+    "perfect equality",
+    "burden of proof",
+    "first male feminist",
+    "professions"
+   ]
+  },
+  {
+   "id": "js-mill-benefits-of-equality",
+   "thinker": "John Stuart Mill",
+   "thinker_id": "js-mill",
+   "dates": "1806–1873",
+   "module": "Module 5",
+   "notes_anchor": "mill-women",
+   "topic": "Benefits of sex equality — justice, doubling talent, private happiness (and the limits of Mill's feminism)",
+   "themes": [
+    "gender",
+    "human-nature"
+   ],
+   "position": "Equality of the sexes brings justice in the family, doubles society's stock of talent and gives women the happiness of freedom — though Mill still sees the domestic division of labour as generally suitable.",
+   "thought": "Ch. 4 runs both of Mill's engines: justice (the family as a school of injustice) and utility (doubling the mental faculties available to humanity; the 'unspeakable gain in private happiness'). His ideal is a marriage of equals. But he also writes that the husband earning and the wife running the household is 'the most suitable division of labour' — often cited as the conservative ceiling of his feminism. Good for nuanced gender essays.",
+   "argument": [
+    "Justice: the unjust family breeds selfishness and self-worship.",
+    "Utility 1: refusing half the talent pool is a serious loss.",
+    "Utility 2: freedom is the first want after food and clothing.",
+    "But: married women will in general choose the household (limit)."
+   ],
+   "context": "Victorian coverture: married women had no separate property or legal personality until the Married Women's Property Acts (1870, 1882).",
+   "quotes": [
+    {
+     "text": "All the selfish propensities, the self-worship, the unjust self-preference, which exist among mankind, have their source and root in, and derive their principal nourishment from, the present constitution of the relation between men and women.",
+     "source": "mill-subjection",
+     "page": "10",
+     "use": "Justice argument – family as school of injustice."
+    },
+    {
+     "text": "the loss to the world, by refusing to make use of one half of the whole quantity of talent it possesses, is extremely serious.",
+     "source": "mill-subjection",
+     "page": "10",
+     "use": "Utilitarian talent-pool argument."
+    },
+    {
+     "text": "After the primary necessities of food and raiment, freedom is the first and strongest want of human nature.",
+     "source": "mill-subjection",
+     "page": "12",
+     "use": "Happiness argument."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "“unspeakable gain in private happiness” for women (utilitarian argument)",
+     "source": "lecture5-deck",
+     "page": "slide 26",
+     "use": "Slide's list of benefits."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "wollstonecraft",
+     "topic_hint": "education of women",
+     "why": "Wollstonecraft also stresses women's lost talent through bad education."
+    },
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "women and stability",
+     "why": "Tocqueville sees domesticity as stabilising; Mill as unjust."
+    },
+    {
+     "thinker_id": "butler",
+     "topic_hint": "gender as performance",
+     "why": "Later theory questions the natural division Mill still half-accepts."
+    }
+   ],
+   "keywords": [
+    "doubling talent",
+    "private happiness",
+    "marriage of equals",
+    "division of labour",
+    "justice in the family"
+   ]
+  },
+  {
+   "id": "js-mill-production-vs-distribution",
+   "thinker": "John Stuart Mill",
+   "thinker_id": "js-mill",
+   "dates": "1806–1873",
+   "module": "Exercise class 4 · Module 5",
+   "notes_anchor": "ex4-distribution",
+   "topic": "Political economy: laws of production are natural, laws of distribution are human",
+   "themes": [
+    "markets",
+    "inequality",
+    "method"
+   ],
+   "position": "Production of wealth follows quasi-physical laws, but distribution depends on human institutions and can therefore be reformed.",
+   "thought": "Mill defines political economy as the study of the moral and social causes of wealth, taking physical conditions as given. His decisive move: the laws of production are 'not an arbitrary thing', but distribution is 'partly of human institution' — it depends on laws and customs. Societies choose their institutions, though they cannot choose how those institutions then work. This breaks Ricardo's fatalism and grounds social-liberal reform, co-operatives and qualified socialism.",
+   "argument": [
+    "Physical conditions of production are fixed by nature and knowledge.",
+    "Political economy studies the human (moral, institutional) causes of wealth.",
+    "Distribution depends on 'statutes or usages' → it can be changed.",
+    "But chosen institutions still have law-like consequences → reform must be studied scientifically."
+   ],
+   "context": "Principles of Political Economy (1848), the leading textbook until Marshall (1890), written in the year of European revolutions.",
+   "quotes": [
+    {
+     "text": "But in so far as the causes are moral or psychological, dependent on institutions and social relations, or on the principles of human nature, their investigation belongs not to physical, but to moral and social science, and is the object of what is called Political Economy.",
+     "source": "mill-principles",
+     "page": "6",
+     "use": "Mill's definition of political economy."
+    },
+    {
+     "text": "Unlike the laws of Production, those of Distribution are partly of human institution: since the manner in which wealth is distributed in any given society, depends on the statutes or usages therein obtaining.",
+     "source": "mill-principles",
+     "page": "6",
+     "use": "The key distinction."
+    },
+    {
+     "text": "But though governments or nations have the power of deciding what institutions shall exist, they cannot arbitrarily determine how those institutions shall work.",
+     "source": "mill-principles",
+     "page": "6",
+     "use": "The guardrail – no utopian freedom over outcomes."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Social reform therefore involved redesigning the institutions of capitalism.",
+     "source": "backhouse-2002",
+     "page": "155",
+     "use": "Backhouse's gloss on the distinction (2002 1st ed.)."
+    },
+    {
+     "text": "Perhaps the main significance of Mill’s Principles, however, was that, although it retained the basic Ricardian framework, it embodied a radically different social philosophy.",
+     "source": "backhouse-2002",
+     "page": "154",
+     "use": "Ricardian theory, reformist outlook."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "ricardo",
+     "topic_hint": "iron law of wages",
+     "why": "Ricardo treats distribution as fixed by natural law; Mill makes it a choice."
+    },
+    {
+     "thinker_id": "marx",
+     "topic_hint": "relations of production",
+     "why": "Marx also historicises distribution but goes further, to property itself."
+    },
+    {
+     "thinker_id": "smith",
+     "topic_hint": "natural progress of opulence",
+     "why": "Mill updates Smith's project with a reform agenda."
+    }
+   ],
+   "keywords": [
+    "laws of production",
+    "laws of distribution",
+    "human institution",
+    "social reform",
+    "political economy as moral science"
+   ]
+  },
+  {
+   "id": "js-mill-stationary-state",
+   "thinker": "John Stuart Mill",
+   "thinker_id": "js-mill",
+   "dates": "1806–1873",
+   "module": "Exercise class 4",
+   "notes_anchor": "ex4-mill-stationary",
+   "topic": "The stationary state welcomed — limits to growth and the 'art of living'",
+   "themes": [
+    "growth",
+    "markets",
+    "human-nature"
+   ],
+   "position": "A stationary state of capital and population would be an improvement, not a disaster: it ends the struggle for riches and leaves room for human improvement and nature.",
+   "thought": "Like Smith and Ricardo, Mill expects growth to end. Unlike them he welcomes it. Rich societies do not need more wealth but better distribution and population restraint. A world with every hedgerow ploughed up and no solitude is 'a very poor ideal'. A stationary economy still allows endless moral and cultural progress. Zweig calls him the forerunner of a humane no-growth society. Use for degrowth, sustainability and 'growth vs wellbeing' essays.",
+   "argument": [
+    "Growth must end eventually (classical view shared).",
+    "In rich countries more wealth adds little; better distribution matters.",
+    "Unlimited growth would destroy nature and solitude.",
+    "Better to choose stationarity before necessity forces it; progress continues in the 'art of living'."
+   ],
+   "context": "Principles Bk IV ch. 6 (1848), in rapidly industrialising Britain; this chapter is not in the course handout but is quoted by Zweig.",
+   "quotes": [
+    {
+     "text": "I am inclined to believe that the stationary state would be, on the whole, a very considerable improvement on our present condition.",
+     "source": "zweig-1979",
+     "page": "519",
+     "use": "Mill quoted in Zweig – the stationary state welcomed."
+    },
+    {
+     "text": "I sincerely hope, for the sake of posterity, that they will be content to be stationary, long before necessity compels them to it.",
+     "source": "zweig-1979",
+     "page": "519",
+     "use": "Choose limits before nature imposes them."
+    },
+    {
+     "text": "in most advanced countries, what is economically needed is a better distribution to relieve poverty, of which one indispensable means is a strict restraint on population.",
+     "source": "zweig-1979",
+     "page": "519",
+     "use": "Distribution over growth."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Mill, the social reformer-advocate of birth control and of a more equitable distribution of income and wealth-does not view the distant stationary state with “the unaffected aversion” of his predecessors.",
+     "source": "zweig-1979",
+     "page": "518",
+     "use": "Zweig on Mill's difference from Smith/Ricardo."
+    },
+    {
+     "text": "This outlook also affected his view of the stationary state. Growth might slow down, but if workers turned to self-improvement there would be no cause for concern.",
+     "source": "backhouse-2002",
+     "page": "156",
+     "use": "Backhouse (2002 1st ed.)."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "smith",
+     "topic_hint": "stationary state as dull",
+     "why": "Smith: the stationary state is 'dull' and 'melancholy'."
+    },
+    {
+     "thinker_id": "ricardo",
+     "topic_hint": "falling profits",
+     "why": "Ricardo fears the stationary state as the end of accumulation."
+    },
+    {
+     "thinker_id": "raworth",
+     "topic_hint": "doughnut economics",
+     "why": "Modern 'agnostic about growth' echo of Mill."
+    },
+    {
+     "thinker_id": "jevons",
+     "topic_hint": "coal and growth",
+     "why": "Jevons chooses 'brief greatness' instead of slower use."
+    }
+   ],
+   "keywords": [
+    "stationary state",
+    "limits to growth",
+    "degrowth",
+    "art of living",
+    "struggle for riches",
+    "nature"
+   ]
+  },
+  {
+   "id": "js-mill-laissez-faire-exceptions",
+   "thinker": "John Stuart Mill",
+   "thinker_id": "js-mill",
+   "dates": "1806–1873",
+   "module": "Module 5",
+   "notes_anchor": "mill-economics",
+   "topic": "Qualified laissez-faire, co-operatives and a socialism that keeps incentives",
+   "themes": [
+    "markets",
+    "state",
+    "inequality"
+   ],
+   "position": "Laissez-faire is the general rule, but the exceptions are 'large'; Mill backs peasant proprietors, co-operatives and profit-sharing that give workers control while keeping incentives.",
+   "thought": "Backhouse shows Mill as a classical liberal who still opened wide room for the state. He listed five classes of actions the state must perform, from education to poor relief, and even said almost anything might in some circumstances become a government task. Under Harriet Taylor's and the Saint-Simonians' influence he grew sympathetic to a socialism that preserves incentives (unlike communism). This is the economics of social liberalism.",
+   "argument": [
+    "Default: presumption in favour of laissez-faire.",
+    "Exceptions: where people are poor judges of their interest (education) or must act for others (poor relief).",
+    "Prefer institutions that give individuals control over their own lives.",
+    "Socialism (incentives kept) acceptable; communism (incentives destroyed) not."
+   ],
+   "context": "1848–73 editions of the Principles, as the 'social question' and early socialism grew.",
+   "secondary": [
+    {
+     "text": "He was even prepared to argue that there should be a general presumption in favour of laissez-faire. However, he was far from an unqualified supporter of laissez-faire, going so far as to describe the exceptions as ‘large’.",
+     "source": "backhouse-2002",
+     "page": "156",
+     "use": "Qualified laissez-faire (2002 1st ed.)."
+    },
+    {
+     "text": "‘In the particular circumstances of a given age or nation, there is scarcely anything, really important to the general interest, which it may not be desirable, or necessary, that the government should take upon itself, not because private individuals cannot effectually perform it, but because they will not.’",
+     "source": "backhouse-2002",
+     "page": "156",
+     "use": "Mill's own words, quoted by Backhouse."
+    },
+    {
+     "text": "The institutions through which Mill sought to improve society were ones that gave individuals control over their own lives.",
+     "source": "backhouse-2002",
+     "page": "155",
+     "use": "Co-operatives, peasant proprietorship."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "smith",
+     "topic_hint": "system of natural liberty",
+     "why": "Smith's limited state duties vs Mill's 'large' exceptions."
+    },
+    {
+     "thinker_id": "marx",
+     "topic_hint": "communism",
+     "why": "Marx rejects the market framework Mill keeps."
+    },
+    {
+     "thinker_id": "keynes",
+     "topic_hint": "state intervention",
+     "why": "Keynes later justifies a far larger role for the state."
+    },
+    {
+     "thinker_id": "hayek",
+     "topic_hint": "planning",
+     "why": "Hayek warns against the slide Mill thought manageable."
+    }
+   ],
+   "keywords": [
+    "laissez-faire",
+    "exceptions",
+    "co-operatives",
+    "profit-sharing",
+    "socialism vs communism",
+    "social liberalism"
+   ],
+   "quotes": []
+  },
+  {
+   "id": "cassidy-gilens-page-oligarchy",
+   "thinker": "John Cassidy (reporting Gilens & Page)",
+   "thinker_id": "cassidy",
+   "dates": "2014 (article)",
+   "module": "Module 5",
+   "notes_anchor": "m5-cassidy",
+   "topic": "Is America an oligarchy? — economic elites, not the majority, shape policy",
+   "themes": [
+    "democracy",
+    "inequality"
+   ],
+   "position": "Empirical evidence (Gilens & Page 2014) suggests US policy follows economic elites and organised interests, not the median voter.",
+   "thought": "Cassidy reports a statistical study of which groups' preferences predict US policy outcomes. When average citizens and economic elites disagree, the elites usually win; the chance of a policy passing barely depends on how many ordinary citizens want it. The authors prefer 'economic-elite domination' to 'oligarchy'. For the module this flips Tocqueville: the danger may be minority rule behind democratic forms. It also tests Mill's protective argument — the excluded may lack a guaranty even with the vote.",
+   "argument": [
+    "Model policy outcomes on preferences of the rich, the median citizen and interest groups.",
+    "Elite and group preferences predict outcomes; median preferences add little.",
+    "So formal democracy coexists with elite influence.",
+    "Implication: Mill's protection depends on real responsiveness, not just suffrage."
+   ],
+   "context": "Post-2008 inequality debate and the Citizens United (2010) campaign-finance ruling in the US.",
+   "quotes": [
+    {
+     "text": "the majority does not rule — at least not in the causal sense of actually determining policy outcomes.",
+     "source": "cassidy-2014",
+     "page": "online (no page)",
+     "use": "UNVERIFIED – taken from the notes (Gilens & Page's sentence as quoted by Cassidy); check the article before quoting."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "tyranny of the majority",
+     "why": "The data point to the opposite danger: elite minority rule."
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "no guaranty for the excluded",
+     "why": "Tests whether the vote alone protects interests."
+    },
+    {
+     "thinker_id": "mudde-kaltwasser",
+     "topic_hint": "populism: people vs elite",
+     "why": "Populists exploit exactly this perceived elite capture."
+    }
+   ],
+   "keywords": [
+    "oligarchy",
+    "Gilens and Page",
+    "economic-elite domination",
+    "median voter",
+    "responsiveness"
+   ],
+   "secondary": []
+  },
+  {
+   "id": "burke-inheritance-1688",
+   "thinker": "Edmund Burke",
+   "thinker_id": "burke",
+   "dates": "1729–1797",
+   "module": "Module 6",
+   "notes_anchor": "m6-burke-ideas",
+   "topic": "Liberty as an inheritance — 1688 preserved, 1789 fabricated",
+   "themes": [
+    "state",
+    "liberty"
+   ],
+   "position": "English liberties are an inheritance from our forefathers, secured by hereditary succession, not rights derived from abstract reason or popular choice.",
+   "thought": "Burke attacks Dr Price and the Revolution Society, who claimed 1688 gave the English a right to choose their governors. Burke replies that 1688 fixed a hereditary succession and was made to preserve ancient laws and liberties. Real rights are concrete, tested and handed down, like a plant that must not be grafted with an alien shoot. 'The very idea of the fabrication of a new government' fills him with disgust. Core text for conservatism, tradition and the critique of abstract rights.",
+   "argument": [
+    "1688 confirmed a hereditary crown, so it gave no right to elect kings.",
+    "Liberties are secure because they are inherited, not invented.",
+    "Reforms must follow precedent and analogy with the old constitution.",
+    "The French fabricate a new order from theory — the opposite of England."
+   ],
+   "context": "Written in 1790 as a reply to Richard Price's sermon (Nov. 1789) praising the French Revolution; before the Terror.",
+   "quotes": [
+    {
+     "text": "We wished at the period of the Revolution, and do now wish, to derive all we possess as an inheritance from our forefathers.",
+     "source": "burke-reflections",
+     "page": "31",
+     "use": "Inheritance as the basis of legitimacy."
+    },
+    {
+     "text": "The very idea of the fabrication of a new government, is enough to fill us with disgust and horror.",
+     "source": "burke-reflections",
+     "page": "31",
+     "use": "Against building government from scratch."
+    },
+    {
+     "text": "They look upon the legal hereditary succession of their crown as among their rights, not as among their wrongs; as a benefit, not as a grievance; as a security for their liberty, not as a badge of servitude.",
+     "source": "burke-reflections",
+     "page": "26",
+     "use": "Hereditary order as security of liberty."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "In Reflections, Burke critizices the ‘claims of the Revolution Society’ for being excessive.",
+     "source": "lecture6-deck",
+     "page": "slide 22",
+     "use": "The three 'rights' Burke rejects (choose, cashier, frame a government)."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "locke",
+     "topic_hint": "consent and resistance",
+     "why": "Price reads Locke's 1688 as a right to choose governors; Burke denies it."
+    },
+    {
+     "thinker_id": "paine",
+     "topic_hint": "rights of man",
+     "why": "Paine's Rights of Man (1791) answered Burke with abstract natural rights."
+    },
+    {
+     "thinker_id": "wollstonecraft",
+     "topic_hint": "Vindication of the Rights of Men",
+     "why": "Wollstonecraft's direct reply to Burke."
+    },
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "French Revolution",
+     "why": "Tocqueville stresses continuity with absolutism, not rupture."
+    }
+   ],
+   "keywords": [
+    "inheritance",
+    "1688",
+    "Glorious Revolution",
+    "hereditary succession",
+    "Revolution Society",
+    "Price",
+    "prescription"
+   ]
+  },
+  {
+   "id": "burke-revolution-last-resort",
+   "thinker": "Edmund Burke",
+   "thinker_id": "burke",
+   "dates": "1729–1797",
+   "module": "Module 6",
+   "notes_anchor": "m6-burke-context",
+   "topic": "Against a right to 'cashier' kings — revolution as war, the last resort",
+   "themes": [
+    "state",
+    "crisis"
+   ],
+   "position": "There is no constitutional right to depose rulers for 'misconduct'; revolution is an extraordinary act of war outside the law, justified only by grave necessity.",
+   "thought": "Burke grants that 1688 removed James II, but only because he broke the original contract and tried to subvert church and state — not for vague misconduct. No government could survive if it could be blown down by an opinion of misconduct. Removing a king is a question of war, not of constitution, and the line between obedience and resistance is 'faint, obscure'. Revolution is 'the very last resource of the thinking and the good'. Use in essays on resistance, legitimacy and stability.",
+   "argument": [
+    "A right to cashier for 'misconduct' would make every government unstable.",
+    "1688 rested on necessity, not a general principle.",
+    "Deposing kings needs force → it is war, outside law.",
+    "So revolution is a last resort, never a routine right."
+   ],
+   "context": "English radicals were celebrating 1789 as a sequel to 1688; Burke feared revolution spreading to Britain.",
+   "quotes": [
+    {
+     "text": "No government could stand a moment, if it could be blown down with any thing so loose and indefinite as an opinion of ‘misconduct.’",
+     "source": "burke-reflections",
+     "page": "27",
+     "use": "Against a loose right of resistance."
+    },
+    {
+     "text": "It then becomes a case of war, and not of constitution.",
+     "source": "burke-reflections",
+     "page": "30",
+     "use": "Revolution is outside law."
+    },
+    {
+     "text": "but, with or without right, a revolution will be the very last resource of the thinking and the good.",
+     "source": "burke-reflections",
+     "page": "31",
+     "use": "The last-resort principle (also on Lecture 6, slide 23)."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "The rule laid down for government in the Declaration of Right [Bill of Rights] [is] infinitely a better security not only for their constitutional liberty, but against the vices of administration",
+     "source": "lecture6-deck",
+     "page": "slide 22",
+     "use": "Burke p. 28 as quoted on the slide: institutions beat a right of revolution."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "locke",
+     "topic_hint": "right of revolution",
+     "why": "Locke allows the people to resist a ruler who breaks trust; Burke narrows it to extreme necessity."
+    },
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "no right to resist",
+     "why": "Lund's slide: Burke here echoes Hobbes's dislike of challenging the sovereign."
+    },
+    {
+     "thinker_id": "marx",
+     "topic_hint": "revolution",
+     "why": "Marx makes revolution the motor of history."
+    }
+   ],
+   "keywords": [
+    "cashiering kings",
+    "misconduct",
+    "resistance",
+    "revolution",
+    "last resort",
+    "1688"
+   ]
+  },
+  {
+   "id": "burke-change-to-preserve",
+   "thinker": "Edmund Burke",
+   "thinker_id": "burke",
+   "dates": "1729–1797",
+   "module": "Module 6",
+   "notes_anchor": "m6-burke-ideas",
+   "topic": "Gradual, organic reform — change in order to preserve",
+   "themes": [
+    "state",
+    "method"
+   ],
+   "position": "Reform should be cautious and in the style of the existing building: 'even when I changed, it should be to preserve.'",
+   "thought": "Burke is not against all change. A state that cannot change cannot conserve itself. But change should follow a real grievance, imitate ancestors, and repair the old structure rather than knock it down. The French assembly destroyed everything to remove some grievances; its improvements are superficial and its errors fundamental. The 'aeronauts of France' float off in desperate flights while the English stand on firm ground. The classic statement of incremental reform.",
+   "argument": [
+    "Some change is needed for conservation.",
+    "Change only for a great grievance, following precedent.",
+    "Keep what works; add rather than demolish.",
+    "Revolutionary demolition gains little and costs much."
+   ],
+   "context": "1790, contrasting the English constitution's slow growth with the National Assembly's wholesale reconstruction of France.",
+   "quotes": [
+    {
+     "text": "I would not exclude alteration neither; but even when I changed, it should be to preserve.",
+     "source": "burke-reflections",
+     "page": "248",
+     "use": "Burke's method in one line."
+    },
+    {
+     "text": "The improvements of the national assembly are superficial, their errors fundamental.",
+     "source": "burke-reflections",
+     "page": "248",
+     "use": "Verdict on the revolution."
+    },
+    {
+     "text": "Let us add, if we please, but let us preserve what they have left; and, standing on the firm ground of the British constitution, let us be satisfied to admire rather than attempt to follow in their desperate flights the aëronauts of France.",
+     "source": "burke-reflections",
+     "page": "249",
+     "use": "Firm ground vs the aeronauts."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "A state without the means of some change is without the means of its conservation.",
+     "source": "lecture6-deck",
+     "page": "slide 23",
+     "use": "Famous Burke line (Reflections p. 21, not in the assigned pages – cite the slide)."
+    },
+    {
+     "text": "I would make the reparation as nearly as possible in the style of the building.",
+     "source": "lecture6-deck",
+     "page": "slide 24",
+     "use": "Line cut off at the top of p. 249 in the scan – cite the slide."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "popper",
+     "topic_hint": "piecemeal social engineering",
+     "why": "Incrementalism vs utopian blueprints."
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "remaking society",
+     "why": "The French drew on Rousseau's call to found society anew."
+    },
+    {
+     "thinker_id": "smith",
+     "topic_hint": "natural progress",
+     "why": "Lund's slide links Burke's slow 'process of growth' to Smith's natural progress."
+    }
+   ],
+   "keywords": [
+    "organic reform",
+    "gradualism",
+    "change to preserve",
+    "aeronauts of France",
+    "conservatism",
+    "incrementalism"
+   ]
+  },
+  {
+   "id": "burke-liberty-and-restraint",
+   "thinker": "Edmund Burke",
+   "thinker_id": "burke",
+   "dates": "1729–1797",
+   "module": "Module 6",
+   "notes_anchor": "m6-burke-ideas",
+   "topic": "Liberty needs wisdom and restraint; revolutionary assemblies radicalise",
+   "themes": [
+    "liberty",
+    "democracy"
+   ],
+   "position": "Liberty without wisdom and virtue is the greatest evil; a free government must 'temper together' liberty and restraint, which popular leaders outbidding each other cannot do.",
+   "thought": "Burke refuses to praise liberty in the abstract. Making a government (teach obedience) or giving freedom (let go the rein) is easy; combining the two in a free government needs deep reflection. In the National Assembly, leaders become flatterers bidding for popularity; anyone offering limited liberty is outbid, so 'moderation will be stigmatized as the virtue of cowards'. An early theory of revolutionary radicalisation and of demagogy in democracy.",
+   "argument": [
+    "Liberty is good only with wisdom and virtue.",
+    "A free government balances liberty and restraint — a hard craft.",
+    "Popular leaders compete by promising more.",
+    "Moderates are outbid → radicalisation."
+   ],
+   "context": "The National Assembly's rapid radicalisation, 1789–90; Burke predicted violence and military rule before the Terror and Napoleon.",
+   "quotes": [
+    {
+     "text": "But what is liberty without wisdom, and without virtue? It is the greatest of all possible evils",
+     "source": "burke-reflections",
+     "page": "246",
+     "use": "Against abstract liberty."
+    },
+    {
+     "text": "But to form a free government; that is, to temper together these opposite elements of liberty and restraint in one consistent work, requires much thought, deep reflection, a sagacious, powerful, and combining mind.",
+     "source": "burke-reflections",
+     "page": "247",
+     "use": "Free government as balance."
+    },
+    {
+     "text": "Moderation will be stigmatized as the virtue of cowards; and compromise as the prudence of traitors",
+     "source": "burke-reflections",
+     "page": "247",
+     "use": "Radicalisation by outbidding."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Burke spoke against democracy (mob rule: ‘see what happened in France’)",
+     "source": "lecture6-deck",
+     "page": "slide 25",
+     "use": "Lecture take-away."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "harm principle",
+     "why": "Mill wants liberty limited only by harm, not by virtue."
+    },
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "tyranny of the majority",
+     "why": "Both fear unchecked popular power."
+    },
+    {
+     "thinker_id": "plato",
+     "topic_hint": "democracy and demagogues",
+     "why": "Plato's worry that democracy breeds flatterers and tyrants."
+    }
+   ],
+   "keywords": [
+    "liberty and restraint",
+    "wisdom and virtue",
+    "demagogy",
+    "radicalisation",
+    "moderation",
+    "mob rule"
+   ]
+  },
+  {
+   "id": "burke-settled-order-property",
+   "thinker": "Edmund Burke",
+   "thinker_id": "burke",
+   "dates": "1729–1797",
+   "module": "Module 6",
+   "notes_anchor": "m6-burke-ideas",
+   "topic": "The settled order — property, subordination and distrust of financiers",
+   "themes": [
+    "inequality",
+    "markets",
+    "state"
+   ],
+   "position": "Social order rests on natural subordination and respect for property; the poor must accept what they cannot share, and paper finance is no substitute for settled order.",
+   "thought": "Burke defends hierarchy openly. The people must keep 'the principles of natural subordination' and 'respect that property of which they cannot partake', finding consolation in eternal justice; whoever removes that consolation endangers all acquisition. He mocks financiers who see revenue only as banks, annuities and tontines. Burke's conservatism thus includes a defence of landed property and a suspicion of speculative finance — useful for inequality essays and for contrasting conservatism with market liberalism.",
+   "argument": [
+    "Order requires obedience, reverence for magistrates and authority of law.",
+    "The poor must respect property and accept inequality.",
+    "Religion consoles them; removing it endangers property and industry.",
+    "Finance is good only on top of a settled order, not as its replacement."
+   ],
+   "context": "Revolutionary France confiscated church lands and issued assignats (paper money) against them.",
+   "quotes": [
+    {
+     "text": "The body of the people must not find the principles of natural subordination by art rooted out of their minds. They must respect that property of which they cannot partake.",
+     "source": "burke-reflections",
+     "page": "246",
+     "use": "Hierarchy and property."
+    },
+    {
+     "text": "Too many of the financiers by profession are apt to see nothing in revenue, but banks, and circulations, and annuities on lives, and tontines, and perpetual rents, and all the small wares of the shop.",
+     "source": "burke-reflections",
+     "page": "246",
+     "use": "Distrust of speculative finance."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "The privileged few guarantee the social order (the nobility/aristocracy)",
+     "source": "lecture6-deck",
+     "page": "slide 25",
+     "use": "Lecture take-away on Burke's elitism."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "ricardo",
+     "topic_hint": "landlords as parasites",
+     "why": "Ricardo attacks the landed interest Burke defends."
+    },
+    {
+     "thinker_id": "malthus",
+     "topic_hint": "landlords' useful spending",
+     "why": "Malthus also defends the landed class, on economic grounds."
+    },
+    {
+     "thinker_id": "marx",
+     "topic_hint": "class and property",
+     "why": "Marx sees property relations as exploitation, not natural order."
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "origin of inequality",
+     "why": "Rousseau treats property as the root of inequality."
+    }
+   ],
+   "keywords": [
+    "natural subordination",
+    "property",
+    "hierarchy",
+    "settled order",
+    "financiers",
+    "aristocracy"
+   ]
+  },
+  {
+   "id": "burke-fallibility-against-reason",
+   "thinker": "Edmund Burke",
+   "thinker_id": "burke",
+   "dates": "1729–1797",
+   "module": "Module 6",
+   "notes_anchor": "m6-burke-ideas",
+   "topic": "Against abstract reason — the ignorance and fallibility of mankind",
+   "themes": [
+    "human-nature",
+    "method"
+   ],
+   "position": "Because human reason is fallible, inherited institutions tested by time are wiser than any single generation's clever theories.",
+   "thought": "Burke turns the Enlightenment's 'light' against itself. The English ancestors were not 'illuminated' by the light the French boast of; they acted under a strong sense of the ignorance and fallibility of mankind, and were rewarded for it. The English 'will not ape the fashions they have never tried'. Experience and history, not deduction, are the proper guides in politics. Use for method essays (theory vs experience) and the conservative view of human nature.",
+   "argument": [
+    "Individual reason is weak and fallible.",
+    "Institutions embody the trial and error of generations.",
+    "Abstract schemes ignore this accumulated experience.",
+    "So prefer the tested to the untried."
+   ],
+   "context": "Burke wrote against the Enlightenment rationalism of the philosophes and the 'sophisters, economists, and calculators' he saw directing France.",
+   "quotes": [
+    {
+     "text": "Not being illuminated with the light of which the gentlemen of France tell us they have got so abundant a share, they acted under a strong impression of the ignorance and fallibility of mankind.",
+     "source": "burke-reflections",
+     "page": "249",
+     "use": "Fallibility vs Enlightenment light."
+    },
+    {
+     "text": "The people of England will not ape the fashions they have never tried; nor go back to those which they have found mischievous on trial.",
+     "source": "burke-reflections",
+     "page": "26",
+     "use": "Experience over novelty."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Historical experience and tradition is essential",
+     "source": "lecture6-deck",
+     "page": "slide 25",
+     "use": "Lecture take-away."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "political science from reason",
+     "why": "Hobbes builds the state by deduction – what Burke distrusts."
+    },
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "new science of politics",
+     "why": "Tocqueville also prefers observation, but accepts democracy."
+    },
+    {
+     "thinker_id": "malthus",
+     "topic_hint": "Newtonian social science",
+     "why": "Malthus applies reason to society but also doubts perfectibility."
+    }
+   ],
+   "keywords": [
+    "fallibility",
+    "abstract reason",
+    "Enlightenment",
+    "experience",
+    "tradition",
+    "prejudice"
+   ]
+  },
+  {
+   "id": "malthus-population-principle",
+   "thinker": "Thomas Robert Malthus",
+   "thinker_id": "malthus",
+   "dates": "1766–1834",
+   "module": "Module 6 · Exercise class 4",
+   "notes_anchor": "m6-population",
+   "topic": "The principle of population — geometric vs arithmetic growth",
+   "themes": [
+    "growth",
+    "human-nature"
+   ],
+   "position": "Population, unchecked, grows geometrically while food grows only arithmetically, so population always presses on subsistence and is held down by checks.",
+   "thought": "Malthus's Essay (1798) answers utopians like Godwin and Condorcet. Food is necessary and sexual passion constant, so numbers outrun the means of subsistence. Positive checks (war, famine, disease) raise deaths; preventive checks lower births; from 1803/1805 he adds moral restraint (late marriage), which opens a door to progress. Any gain in living standards tends to be eaten by more mouths — the 'Malthusian trap'. Key card for growth, population and limits essays.",
+   "argument": [
+    "Food is necessary; the passion between the sexes is constant.",
+    "Population grows geometrically, food arithmetically.",
+    "So population is always checked by misery, vice or moral restraint.",
+    "Hence no redistribution can permanently end poverty."
+   ],
+   "context": "Britain's population explosion and wartime grain prices; the Essay attacks the optimism of the French Revolution's supporters.",
+   "quotes": [
+    {
+     "text": "Population when unchecked increases in a geometrical ratio and subsistence in an arithmetical ratio.",
+     "source": "zweig-1979",
+     "page": "515",
+     "use": "Malthus quoted in Zweig – the core principle."
+    },
+    {
+     "text": "The power of population is infinitely greater than the power in the earth to produce subsistence for men",
+     "source": "zweig-1979",
+     "page": "515",
+     "use": "Malthus quoted in Zweig."
+    },
+    {
+     "text": "(…) population when unchecked goes on doubling itself every twenty-five years, or increases in a geometrical ratio.",
+     "source": "lecture6-deck",
+     "page": "slide 5",
+     "use": "Slide version with the 25-year doubling."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Moral restraint was very important because it opened up the possibility of progress.",
+     "source": "backhouse-2002",
+     "page": "134",
+     "use": "Backhouse on the 2nd-edition third check (2002 1st ed.)."
+    },
+    {
+     "text": "Malthus lives as the prophet of what came to be called the population explosion; by the even less gifted in metaphor, the population bomb.",
+     "source": "galbraith-1987",
+     "page": "79",
+     "use": "Galbraith on Malthus's afterlife."
+    },
+    {
+     "text": "the Malthusian population theory, which underlay the whole of classical economics, was becoming hard to defend.",
+     "source": "backhouse-2002",
+     "page": "165",
+     "use": "Why the theory faded as real wages rose after the 1850s."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "godwin",
+     "topic_hint": "perfectibility",
+     "why": "Malthus's target: Godwin's hope that reason would end poverty."
+    },
+    {
+     "thinker_id": "smith",
+     "topic_hint": "general plenty",
+     "why": "Smith's optimism about growth spreading to all ranks."
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "stationary state",
+     "why": "Mill accepts Malthus but hopes birth control and education will win the race."
+    },
+    {
+     "thinker_id": "raworth",
+     "topic_hint": "planetary boundaries",
+     "why": "Modern limits arguments shift from food to ecology."
+    }
+   ],
+   "keywords": [
+    "population principle",
+    "geometric ratio",
+    "arithmetic ratio",
+    "positive checks",
+    "preventive checks",
+    "moral restraint",
+    "Malthusian trap"
+   ]
+  },
+  {
+   "id": "malthus-poor-laws",
+   "thinker": "Thomas Robert Malthus",
+   "thinker_id": "malthus",
+   "dates": "1766–1834",
+   "module": "Module 6",
+   "notes_anchor": "m6-poorlaws",
+   "topic": "The social question and the poor laws — relief is counterproductive",
+   "themes": [
+    "inequality",
+    "state"
+   ],
+   "position": "Poor relief cannot cure poverty and makes it worse: it encourages larger families, lower wages and dependence on the state; private property is the basis of growth.",
+   "thought": "For Malthus poverty follows from a natural law, so charity only shifts the problem. Giving money to the poor does not create more food unless someone else consumes less. Speenhamland-style wage top-ups encourage more children and lower wages, and destroy personal responsibility. His remedies are moral restraint and abolishing the poor laws. Galbraith: no one put 'the poverty of the poor on the shoulders of the poor' more completely. A classic for welfare-state essays.",
+   "argument": [
+    "Poverty is rooted in the population principle, not institutions.",
+    "Relief adds no resources, only shifts them.",
+    "Relief creates perverse incentives (children, low wages, idleness).",
+    "So abolish poor relief; rely on property and moral restraint."
+   ],
+   "context": "The Speenhamland system (1795) topped up wages by bread price and family size; fear of revolution after 1789.",
+   "quotes": [
+    {
+     "text": "Giving money to the poor would not improve their condition unless someone else was prepared to consume less, for it would have no effect on the quantity of resources available.",
+     "source": "backhouse-2002",
+     "page": "134",
+     "use": "Backhouse paraphrasing Malthus (2002 1st ed.) – cite as Backhouse."
+    },
+    {
+     "text": "Malthus: Poor relief is counterproductive.",
+     "source": "lecture6-deck",
+     "page": "slide 10",
+     "use": "Slide list: incentives to more children, lower wages, idleness; loss of personal responsibility."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "But among the many who sought to put the poverty of the poor on the shoulders of the poor — or remove it from those of the more affluent — none did so more completely than Malthus.",
+     "source": "galbraith-1987",
+     "page": "79",
+     "use": "Galbraith's verdict."
+    },
+    {
+     "text": "Malthus thus provided a powerful case against public or private charity and a greatly serviceable support to those who found it publicly convenient or personally economical to forgo help to the unfortunate.",
+     "source": "galbraith-1987",
+     "page": "79",
+     "use": "Whose interests the theory served."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "ricardo",
+     "topic_hint": "poor laws",
+     "why": "Ricardo agrees on abolishing poor relief."
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "state duties incl. poor relief",
+     "why": "Mill lists poor relief among proper state tasks."
+    },
+    {
+     "thinker_id": "keynes",
+     "topic_hint": "welfare and demand",
+     "why": "Keynes sees spending on the poor as supporting demand."
+    },
+    {
+     "thinker_id": "hayek",
+     "topic_hint": "safety net",
+     "why": "Hayek accepts a minimum income outside the market."
+    }
+   ],
+   "keywords": [
+    "poor laws",
+    "Speenhamland",
+    "social question",
+    "perverse incentives",
+    "dependence",
+    "personal responsibility"
+   ]
+  },
+  {
+   "id": "malthus-market-gluts",
+   "thinker": "Thomas Robert Malthus",
+   "thinker_id": "malthus",
+   "dates": "1766–1834",
+   "module": "Module 6",
+   "notes_anchor": "m6-gluts",
+   "topic": "General gluts — demand can fall short (against Say's Law)",
+   "themes": [
+    "crisis",
+    "markets"
+   ],
+   "position": "An economy can produce more than it can sell: workers are too poor and capitalists save too much, so landowners' 'unproductive consumption' is needed to keep demand up.",
+   "thought": "Malthus doubted Say's Law. With workers at subsistence and capitalists reinvesting rather than spending, more goods may be produced than bought: a general glut, with stagnation and unemployment. The spending of landlords, servants, statesmen and clergy absorbs the surplus — an economic defence of the aristocracy. Ricardo won the argument for a century, but Keynes revived Malthus as a forerunner of demand-side macroeconomics.",
+   "argument": [
+    "Workers' poverty limits their demand.",
+    "Capitalists save and invest rather than consume.",
+    "So supply can exceed demand → general overproduction.",
+    "Unproductive consumers (landlords etc.) soak up the surplus."
+   ],
+   "context": "Principles of Political Economy (1820), after the post-1815 slump.",
+   "quotes": [
+    {
+     "text": "‘Unproductive consumption’ by the rich will fight unemployment.",
+     "source": "lecture6-deck",
+     "page": "slide 10",
+     "use": "Slide summary of Malthus's remedy for gluts."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "In this matter Malthus survives and, more important, in the larger idea that all income might not be spent, that demand for goods might be inadequate, that there could, in consequence, be general overproduction, economic stagnation and despair.",
+     "source": "galbraith-1987",
+     "page": "80",
+     "use": "Galbraith on the glut idea."
+    },
+    {
+     "text": "This Malthus saw as being partly ameliorated by the existence of a nonproductive class of consumers",
+     "source": "galbraith-1987",
+     "page": "80",
+     "use": "The unproductive consumers."
+    },
+    {
+     "text": "And Ricardo rescued Say’s Law from Malthus's attack; the flow of income from the production of goods did indeed, he held, create its own sufficient demand.",
+     "source": "galbraith-1987",
+     "page": "80",
+     "use": "Ricardo vs Malthus."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "say",
+     "topic_hint": "Say's Law",
+     "why": "Say: supply creates its own demand, so no general glut."
+    },
+    {
+     "thinker_id": "ricardo",
+     "topic_hint": "Say's Law",
+     "why": "Ricardo sided with Say."
+    },
+    {
+     "thinker_id": "keynes",
+     "topic_hint": "effective demand",
+     "why": "Keynes vindicates Malthus and repeals Say's Law."
+    },
+    {
+     "thinker_id": "marx",
+     "topic_hint": "overproduction crises",
+     "why": "Marx also sees crises built into capitalism."
+    }
+   ],
+   "keywords": [
+    "market gluts",
+    "overproduction",
+    "effective demand",
+    "unproductive consumption",
+    "Say's Law",
+    "Keynes"
+   ]
+  },
+  {
+   "id": "malthus-limits-to-improvement",
+   "thinker": "Thomas Robert Malthus",
+   "thinker_id": "malthus",
+   "dates": "1766–1834",
+   "module": "Exercise class 4",
+   "notes_anchor": "ex4-malthusricardo",
+   "topic": "No sustained growth — a limit to improvement",
+   "themes": [
+    "growth",
+    "human-nature"
+   ],
+   "position": "Growth cannot last: whatever technology does, food increments shrink and population is reined back to subsistence, so there is a limit to improvement.",
+   "thought": "In Zweig's reading Malthus accepts capital, division of labour and machinery as engines of growth, but they are overwhelmed by population. Better farming and new land only push cultivation onto poorer soils. Malthus is sure progress has a limit 'though we do not exactly know where it is'. Backhouse adds that he still believed in reason — he saw himself applying Newton to society — but not in human perfectibility.",
+   "argument": [
+    "Growth requires food to rise as fast as population.",
+    "New land and capital in farming give diminishing extra food.",
+    "Population is checked back to subsistence.",
+    "Growth halts; progress has a limit."
+   ],
+   "context": "Debate with the utopians of the 1790s; the 1803 edition after empirical research on the Continent.",
+   "quotes": [
+    {
+     "text": "If progress were really unlimited it might be increased ad infinitum, but this is so gross an absurdity that we may be quite sure there is a limit to improvement, though we do not exactly know where it is.",
+     "source": "zweig-1979",
+     "page": "516",
+     "use": "Malthus quoted in Zweig (scan reads 'injnitum')."
+    },
+    {
+     "text": "This natural inequality of the two powers of population and of production in the earth . . . appears insurmountable in the way of perfectibility of society.",
+     "source": "zweig-1979",
+     "page": "515",
+     "use": "Against perfectibility (Malthus quoted in Zweig)."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "He criticized them for endangering the enlightened, Newtonian, view of science by fostering hopes of progress that could never be realized.",
+     "source": "backhouse-2002",
+     "page": "135",
+     "use": "Malthus vs Godwin/Condorcet (2002 1st ed.)."
+    },
+    {
+     "text": "Population must eventually be reined back into equilibrium with food supplies, in turn ending economic growth.",
+     "source": "zweig-1979",
+     "page": "516",
+     "use": "Zweig's summary."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "condorcet",
+     "topic_hint": "progress",
+     "why": "Condorcet's faith in indefinite progress."
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "birth control and progress",
+     "why": "Mill believes the race between capital and population can be won."
+    },
+    {
+     "thinker_id": "zweig",
+     "topic_hint": "limits to growth",
+     "why": "Zweig maps Malthus onto the MIT world model."
+    }
+   ],
+   "keywords": [
+    "limits to growth",
+    "perfectibility",
+    "diminishing returns",
+    "subsistence",
+    "Godwin",
+    "Condorcet"
+   ]
+  },
+  {
+   "id": "ricardo-differential-rent",
+   "thinker": "David Ricardo",
+   "thinker_id": "ricardo",
+   "dates": "1772–1823",
+   "module": "Module 6",
+   "notes_anchor": "m6-rent",
+   "topic": "Differential rent and diminishing returns — the landlord against society",
+   "themes": [
+    "markets",
+    "inequality"
+   ],
+   "position": "Rent is the surplus of better land over the worst land in use; as growth pushes farming onto poorer land, rents rise, so the landlords' interest is opposed to the rest of society.",
+   "thought": "Ricardo's theory of rent (worked out in 1815 with Malthus, West and Torrens) is an early use of marginal reasoning. The least fertile land in use earns no rent; better land yields a surplus the landlord collects. As population grows, poorer land is cultivated, corn prices rise, and rent swells — not from any effort by landlords. Ricardo concludes that landlords gain from everyone else's difficulty. Use for distribution, class conflict and unearned income essays.",
+   "argument": [
+    "Land differs in fertility and has no alternative use.",
+    "The marginal plot earns no rent; better plots earn a surplus.",
+    "Growth → worse land cultivated → higher corn price → higher rents.",
+    "Landlords gain passively; their interest opposes society's."
+   ],
+   "context": "Napoleonic Wars (to 1815): corn prices and rents soared and cultivation spread to marginal land.",
+   "quotes": [
+    {
+     "text": "Rent is the portion of the produce of the earth, which is paid to the Landlord for the use of the original and indestructible power of the soil.",
+     "source": "zweig-1979",
+     "page": "518",
+     "use": "Ricardo's definition quoted in Zweig (Galbraith p. 83 has 'powers')."
+    },
+    {
+     "text": "Peasants pay (rent) to be allowed to work (on somebody’s land); workers are paid (wages) to work.",
+     "source": "lecture6-deck",
+     "page": "slide 13",
+     "use": "Slide's contrast of rent and wages."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Ricardo sought to demonstrate two propositions; that, contrary to what Smith had argued, the interests of the landlords were opposed to the interests of the rest of society, and that the only cause of a declining rate of profit was a shortage of cultivable land.",
+     "source": "backhouse-2002",
+     "page": "137",
+     "use": "Backhouse's summary of Ricardo's two propositions (2002 1st ed.)."
+    },
+    {
+     "text": "The result was that rent emerged as the surplus earned by land that was more fertile than the least fertile land under cultivation.",
+     "source": "backhouse-2002",
+     "page": "138",
+     "use": "Differential rent defined."
+    },
+    {
+     "text": "“The rise of rent is always the effect of the increasing wealth of the country, and of the difficulty of providing food for its augmented population.”",
+     "source": "galbraith-1987",
+     "page": "84",
+     "use": "Ricardo quoted in Galbraith."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "malthus",
+     "topic_hint": "landlords",
+     "why": "Malthus defends landlords as useful consumers."
+    },
+    {
+     "thinker_id": "smith",
+     "topic_hint": "harmony of interests",
+     "why": "Smith saw harmony; Ricardo class conflict."
+    },
+    {
+     "thinker_id": "burke",
+     "topic_hint": "landed property",
+     "why": "Burke's settled landed order is Ricardo's obstacle to growth."
+    },
+    {
+     "thinker_id": "jevons",
+     "topic_hint": "marginal utility",
+     "why": "Marginalists generalise Ricardo's margin to value."
+    }
+   ],
+   "keywords": [
+    "differential rent",
+    "diminishing returns",
+    "margin of cultivation",
+    "landlords",
+    "unearned income",
+    "class conflict"
+   ]
+  },
+  {
+   "id": "ricardo-iron-law-of-wages",
+   "thinker": "David Ricardo",
+   "thinker_id": "ricardo",
+   "dates": "1772–1823",
+   "module": "Module 6",
+   "notes_anchor": "m6-distribution",
+   "topic": "The iron law of wages — labour as a commodity at subsistence",
+   "themes": [
+    "inequality",
+    "markets"
+   ],
+   "position": "Labour is a commodity whose natural price is the wage that lets workers subsist and reproduce; market wages oscillate around it, so workers stay at subsistence and no one should interfere.",
+   "thought": "Against Smith's 'general plenty', Ricardo argues that higher wages raise population until wages fall back to their natural price. Galbraith stresses the political message: workers 'were meant to be poor' and could not be rescued by the state, employers or unions; wages should be left to free competition. Ricardo did allow that 'subsistence' includes habitual comforts. Use for inequality, welfare and labour-market essays.",
+   "argument": [
+    "Natural price of labour = subsistence and reproduction (tracks the price of grain).",
+    "Market wage > natural → population grows → wages fall back.",
+    "So workers live at the margin of subsistence.",
+    "Policy: leave wages to the market; legislation cannot help."
+   ],
+   "context": "Principles of Political Economy and Taxation (1817), amid post-war distress and early labour unrest.",
+   "quotes": [
+    {
+     "text": "The natural price of labour = Wages that just about secure labour’s own reproduction",
+     "source": "lecture6-deck",
+     "page": "slide 14",
+     "use": "Slide definition."
+    },
+    {
+     "text": "The worker will always live on the margin of subsistence",
+     "source": "lecture6-deck",
+     "page": "slide 14",
+     "use": "The iron law's conclusion."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "it established that those who worked were meant to be poor and were not to be rescued from their poverty by a compassionate state or employer or through trade unions or by other action of their own.",
+     "source": "galbraith-1987",
+     "page": "84",
+     "use": "Galbraith on the iron law's message."
+    },
+    {
+     "text": "“Like all other contracts, wages should be left to the fair and free competition of the market, and should never be controlled by the interference of the legislature.”",
+     "source": "galbraith-1987",
+     "page": "85–86",
+     "use": "Ricardo quoted in Galbraith (runs over the page break)."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "smith",
+     "topic_hint": "general plenty",
+     "why": "Smith expects growth to raise wages."
+    },
+    {
+     "thinker_id": "marx",
+     "topic_hint": "exploitation and reserve army",
+     "why": "Marx builds on the subsistence wage."
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "distribution is human",
+     "why": "Mill denies distribution is fixed by natural law."
+    }
+   ],
+   "keywords": [
+    "iron law of wages",
+    "subsistence wage",
+    "natural price of labour",
+    "labour as commodity",
+    "no interference"
+   ]
+  },
+  {
+   "id": "ricardo-stationary-state",
+   "thinker": "David Ricardo",
+   "thinker_id": "ricardo",
+   "dates": "1772–1823",
+   "module": "Module 6 · Exercise class 4",
+   "notes_anchor": "ex4-malthusricardo",
+   "topic": "Rising rent, falling profits and the stationary state",
+   "themes": [
+    "growth",
+    "markets"
+   ],
+   "position": "Accumulation raises wages and population, pushes cultivation onto worse land and raises rents; profits fall until investment stops in a stationary state.",
+   "thought": "Profit is the residual after rent and wages. As growth extends cultivation, rents rise and, since wages cannot fall below subsistence, profits are squeezed. Falling profits choke accumulation and growth ends. Zweig calls this a deterministic outcome of Ricardo's model; Backhouse shows its weak spot — Ricardo ignored that improvements pay off for individual farmers, which undermines the prediction.",
+   "argument": [
+    "High profits → investment → more demand for labour → population growth.",
+    "More food needed → poorer land → higher corn prices and rents.",
+    "Wages pinned at subsistence → profits fall.",
+    "Profit falls to a minimum → accumulation stops → stationary state."
+   ],
+   "context": "Post-1815 Britain, with the Corn Laws keeping grain dear.",
+   "quotes": [
+    {
+     "text": "Growth → population increases → corn prices go up → upward pressure on wages → profits in industry go down → investment decreases → growth stops. Welcome to the stationary society.",
+     "source": "lecture6-deck",
+     "page": "slide 13",
+     "use": "The whole chain on one slide."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "As this happened, rents would rise, eating away at profits (wages could not fall, at least for very long, below subsistence, so could not be reduced).",
+     "source": "backhouse-2002",
+     "page": "139",
+     "use": "Backhouse (2002 1st ed.)."
+    },
+    {
+     "text": "Profit on new investment would therefore decline, until it reached a minimum when it would no longer be worthwhile to invest in new productive capacities.",
+     "source": "zweig-1979",
+     "page": "518",
+     "use": "Zweig's summary."
+    },
+    {
+     "text": "One of the most significant points about Ricardo's predictions is that they were based on a fallacy in his reasoning.",
+     "source": "backhouse-2002",
+     "page": "141",
+     "use": "Critique: improvements undermine the prediction."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "smith",
+     "topic_hint": "stationary state",
+     "why": "Smith also expected a dull stationary state."
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "stationary state welcomed",
+     "why": "Mill accepts the end but welcomes it."
+    },
+    {
+     "thinker_id": "marx",
+     "topic_hint": "falling rate of profit",
+     "why": "Marx's own falling-rate-of-profit thesis."
+    },
+    {
+     "thinker_id": "zweig",
+     "topic_hint": "limits to growth",
+     "why": "Zweig makes Ricardo a forerunner of the 1972 report."
+    }
+   ],
+   "keywords": [
+    "stationary state",
+    "falling rate of profit",
+    "accumulation",
+    "rent squeeze",
+    "limits to growth"
+   ]
+  },
+  {
+   "id": "ricardo-free-trade-corn-laws",
+   "thinker": "David Ricardo",
+   "thinker_id": "ricardo",
+   "dates": "1772–1823",
+   "module": "Module 6",
+   "notes_anchor": "m6-freetrade",
+   "topic": "Free trade and the Corn Laws — comparative advantage",
+   "themes": [
+    "international",
+    "markets"
+   ],
+   "position": "Repeal the Corn Laws: cheap imported corn lowers rents, protects profits and keeps growth going, and free trade lets nations exploit comparative advantage.",
+   "thought": "If dear home-grown corn is the bottleneck, import cheaper corn and pay with manufactures. That hurts landlords but secures industrial profits, investment and growth. Free trade exploits each country's comparative advantage. Backhouse notes the implication — Britain as 'workshop of the world' — was unacceptable to conservatives like Malthus. Repeal came in 1846, and Jevons later says it threw Britain 'from corn upon coal'.",
+   "argument": [
+    "Corn Laws keep food dear.",
+    "Dear food → high wages and rents → low profits.",
+    "Free imports → cheaper food → profits and growth restored.",
+    "Specialisation by comparative advantage benefits all trading nations."
+   ],
+   "context": "The Corn Laws (1815) protected landlords; repeal 1846; free trade sealed by the 1860 Cobden Treaty.",
+   "quotes": [
+    {
+     "text": "Tariff free imports of corn (wheat) may harm landowners but will secure industry’s profits",
+     "source": "lecture6-deck",
+     "page": "slide 15",
+     "use": "Ricardo's free-trade case."
+    },
+    {
+     "text": "Free trade exploits the comparative advantages of trade (international division of labour)",
+     "source": "lecture6-deck",
+     "page": "slide 15",
+     "use": "Comparative advantage."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Britain would become the workshop of the world, exporting manufactured goods and importing corn. This was unacceptable to conservatives such as Malthus.",
+     "source": "backhouse-2002",
+     "page": "140",
+     "use": "Political implication (2002 1st ed.)."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "malthus",
+     "topic_hint": "free trade",
+     "why": "Malthus feared free trade would undermine the social order."
+    },
+    {
+     "thinker_id": "list",
+     "topic_hint": "infant industry protection",
+     "why": "List attacks free trade as a policy of the already-strong."
+    },
+    {
+     "thinker_id": "smith",
+     "topic_hint": "free trade",
+     "why": "Smith's absolute-advantage case Ricardo refines."
+    },
+    {
+     "thinker_id": "jevons",
+     "topic_hint": "corn to coal",
+     "why": "Jevons: repeal made coal the binding limit."
+    }
+   ],
+   "keywords": [
+    "Corn Laws",
+    "free trade",
+    "comparative advantage",
+    "1846 repeal",
+    "workshop of the world"
+   ]
+  },
+  {
+   "id": "ricardo-labour-theory-of-value",
+   "thinker": "David Ricardo",
+   "thinker_id": "ricardo",
+   "dates": "1772–1823",
+   "module": "Module 6",
+   "notes_anchor": "m6-value",
+   "topic": "The labour theory of value, the 'Ricardian detour' and the road to Marx",
+   "themes": [
+    "markets",
+    "inequality",
+    "method"
+   ],
+   "position": "Value of reproducible goods is set by the labour needed to produce them; this led economics away from demand and utility, and unintentionally armed Marx.",
+   "thought": "Ricardo needed a value theory to compare food and manufactures and chose the labour theory, knowing it fails when capital intensities differ. Lund calls this the 'Ricardian detour': neglect of demand (Smith) and subjective utility (Say). Galbraith shows the political sting: if labour creates value but workers get subsistence, profit looks like theft — Marx's starting point. Ricardo's abstract, deductive method also became a model for economics.",
+   "argument": [
+    "Utility is necessary for value but does not measure it.",
+    "Value of reproducible goods ∝ labour required.",
+    "Profit then looks like a deduction from labour's product.",
+    "Marx turns this into the theory of exploitation."
+   ],
+   "context": "Ricardo, a wealthy stockbroker and MP, built the most rigorous system of his time (1817).",
+   "quotes": [
+    {
+     "text": "‘The Ricardian detour’: Focusing on Labour Theory of Value and neglecting both the demand side (Smith) and subjective utility value (Say)",
+     "source": "lecture6-deck",
+     "page": "slide 18",
+     "use": "Lund's critical point."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "If profits reflect the return to labor employed in the past in making capital, then any income accruing to the capitalist is an unsubtle form of theft.",
+     "source": "galbraith-1987",
+     "page": "86",
+     "use": "How Ricardo armed Marx."
+    },
+    {
+     "text": "‘If Marx and Lenin deserve busts [in the gallery of revolutionary heroes], somewhere in the background there should be room for an effigy of Ricardo,’",
+     "source": "galbraith-1987",
+     "page": "87",
+     "use": "Galbraith quoting Gray."
+    },
+    {
+     "text": "For this he turned to the labour theory of value - the theory that prices of commodities will be proportional to the labour required to produce them.",
+     "source": "backhouse-2002",
+     "page": "139",
+     "use": "Backhouse (2002 1st ed.; text layer misprints 'be' as 'he')."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "smith",
+     "topic_hint": "water-diamond paradox",
+     "why": "Smith's value in use vs exchange."
+    },
+    {
+     "thinker_id": "say",
+     "topic_hint": "subjective utility",
+     "why": "Say's utility theory of value."
+    },
+    {
+     "thinker_id": "marx",
+     "topic_hint": "surplus value",
+     "why": "Marx's exploitation theory rests on Ricardo."
+    },
+    {
+     "thinker_id": "jevons",
+     "topic_hint": "marginal utility",
+     "why": "Jevons: value depends entirely on utility."
+    }
+   ],
+   "keywords": [
+    "labour theory of value",
+    "Ricardian detour",
+    "exploitation",
+    "Marx",
+    "deductive method"
+   ]
+  },
+  {
+   "id": "say-law-of-markets",
+   "thinker": "Jean-Baptiste Say",
+   "thinker_id": "say",
+   "dates": "1767–1832",
+   "module": "Module 6",
+   "notes_anchor": "m6-gluts",
+   "topic": "Say's Law — supply creates its own demand",
+   "themes": [
+    "crisis",
+    "markets"
+   ],
+   "position": "Production generates exactly enough income to buy what is produced, so a general glut or general shortage of demand is impossible.",
+   "thought": "From every sale come wages, interest, profit or rent; 'somebody, somewhere, gets it all' and spends it, and savings are invested. Slumps can only be shortages of demand for particular goods. Galbraith shows the law became a test of respectability and a barrier against monetary or fiscal demand management — until Keynes repealed it in the Great Depression, giving birth to macroeconomics. Use for crisis, unemployment and state-intervention essays.",
+   "argument": [
+    "Every product's price is paid out as income to someone.",
+    "That income is spent or saved-and-invested.",
+    "So aggregate demand always equals aggregate supply.",
+    "No general overproduction → no need for the state to manage demand."
+   ],
+   "context": "Traité d'économie politique (1803), popularising Smith in France; accepted by Ricardo and James Mill.",
+   "quotes": [
+    {
+     "text": "Contradicts Malthus’ market gluts: Every production creates its own demand (Say’s Law of Markets).",
+     "source": "lecture6-deck",
+     "page": "slide 18",
+     "use": "Slide statement of Say's Law."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Say’s Law held that out of the production of goods came an effective (that is to say, actually expended) aggregate of demand sufficient to purchase the total supply of goods.",
+     "source": "galbraith-1987",
+     "page": "75",
+     "use": "Galbraith's definition."
+    },
+    {
+     "text": "Say’s Law survived in triumph until the Great Depression. Then it was repealed by John Maynard Keynes",
+     "source": "galbraith-1987",
+     "page": "76",
+     "use": "Keynes ends the reign of Say."
+    },
+    {
+     "text": "He also developed the law of markets. This was the proposition, previously put forward by Bentham and James Mill, and accepted by Ricardo, that there could never be a shortage of demand in general: that supply creates its own demand.",
+     "source": "backhouse-2002",
+     "page": "142",
+     "use": "Backhouse (2002 1st ed.)."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "malthus",
+     "topic_hint": "general gluts",
+     "why": "Malthus: demand can fall short."
+    },
+    {
+     "thinker_id": "keynes",
+     "topic_hint": "effective demand",
+     "why": "Keynes repeals Say's Law."
+    },
+    {
+     "thinker_id": "friedman",
+     "topic_hint": "monetarism",
+     "why": "Later market-liberal confidence in self-correcting markets."
+    },
+    {
+     "thinker_id": "marx",
+     "topic_hint": "crises",
+     "why": "Marx sees crises of overproduction as inherent."
+    }
+   ],
+   "keywords": [
+    "Say's Law",
+    "law of markets",
+    "supply creates its own demand",
+    "general glut",
+    "macroeconomics",
+    "Keynes"
+   ]
+  },
+  {
+   "id": "say-entrepreneur-utility",
+   "thinker": "Jean-Baptiste Say",
+   "thinker_id": "say",
+   "dates": "1767–1832",
+   "module": "Module 6",
+   "notes_anchor": "m6-value",
+   "topic": "The entrepreneur and subjective utility value",
+   "themes": [
+    "markets",
+    "method"
+   ],
+   "position": "Value comes from usefulness to the buyer (subjective utility), and the entrepreneur is the motive force of economic change.",
+   "thought": "Say broke with the Ricardian labour theory: he advocated a subjective theory of value in the French tradition (Condillac). He also celebrated the entrepreneur who spots and exploits opportunity — an idea Galbraith links forward to Schumpeter. Lund presents Say as the road not taken by the 'Ricardian detour', anticipating marginalism.",
+   "argument": [
+    "Goods have value because buyers find them useful.",
+    "So value is subjective, not embodied labour.",
+    "Production is organised by entrepreneurs bearing risk.",
+    "Entrepreneurs drive change and improvement."
+   ],
+   "context": "A businessman (life insurance) turned professor at the Collège de France; wrote outside the dominant British tradition.",
+   "quotes": [
+    {
+     "text": "subjective utility value",
+     "source": "lecture6-deck",
+     "page": "slide 18",
+     "use": "Slide label for Say's alternative to the labour theory."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "His business background led Say to celebrate the distinctive, even decisive, role of the entrepreneur, the man who conceives or takes charge of an enterprise, sees and exploits opportunity and is the motive force for economic change and improvement.",
+     "source": "galbraith-1987",
+     "page": "75",
+     "use": "Say on the entrepreneur."
+    },
+    {
+     "text": "Though a supporter of Smithian ideas, he advocated a subjective theory of value, consistent with a long-standing French tradition going back at least to Condillac.",
+     "source": "backhouse-2002",
+     "page": "142",
+     "use": "Say's value theory (2002 1st ed.)."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "ricardo",
+     "topic_hint": "labour theory of value",
+     "why": "Say's utility vs Ricardo's labour."
+    },
+    {
+     "thinker_id": "schumpeter",
+     "topic_hint": "creative destruction",
+     "why": "Schumpeter's entrepreneur continues Say's."
+    },
+    {
+     "thinker_id": "jevons",
+     "topic_hint": "marginal utility",
+     "why": "Marginalists revive utility-based value."
+    },
+    {
+     "thinker_id": "menger",
+     "topic_hint": "subjective value",
+     "why": "Austrian subjective value theory."
+    }
+   ],
+   "keywords": [
+    "entrepreneur",
+    "subjective value",
+    "utility",
+    "Condillac",
+    "Schumpeter"
+   ]
+  },
+  {
+   "id": "galbraith-economists-ruling-class",
+   "thinker": "John Kenneth Galbraith",
+   "thinker_id": "galbraith",
+   "dates": "1908–2006",
+   "module": "Module 6",
+   "notes_anchor": "m6-value",
+   "topic": "Classical economists as spokesmen for the new ruling class",
+   "themes": [
+    "method",
+    "inequality"
+   ],
+   "position": "Economic ideas reflect their time and audience: Smith, Malthus and Ricardo spoke for the rising industrial order, yet their doctrines also supplied the texts for revolt.",
+   "thought": "Galbraith writes a 'functional' history of economics: ideas matter for their relation to economic life and their modern relevance. Smith's liberalism voiced industrialists wanting freedom from restrictions; Malthus and Ricardo spoke 'to and for their constituency'. Yet Ricardo's iron law and labour theory armed Marx. Galbraith also reminds us that industrial capitalism, cruel as it was, was 'a great step up' from what came before. Use for method essays on the context of economic ideas.",
+   "argument": [
+    "Economic ideas respond to the economic life of their time.",
+    "Classical economists addressed the new industrial ruling class.",
+    "They did not see that their doctrines could justify revolt.",
+    "From Malthus and Ricardo came ideas serving both sides of the class divide."
+   ],
+   "context": "Galbraith (1987), a Keynesian critic of orthodox economics, writing in the Reagan–Thatcher era.",
+   "quotes": [
+    {
+     "text": "Malthus and Ricardo were spokesmen for the new ruling class in a new economic order. As would generations of economists to come, they spoke to and for their constituency.",
+     "source": "galbraith-1987",
+     "page": "87",
+     "use": "Ideas and interests."
+    },
+    {
+     "text": "He addressed “an audience that was ready to receive his message. . . [and with] the voice of the industrialists who were anxious to sweep away all restrictions on the market and on the supply of labor — the remnants of the out-of-date regime of merchant capital and the landed interest.”",
+     "source": "galbraith-1987",
+     "page": "73",
+     "use": "Smith as voice of the industrialists (Galbraith quoting Eric Roll)."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "marx",
+     "topic_hint": "ideology",
+     "why": "Marx: ruling ideas are the ideas of the ruling class."
+    },
+    {
+     "thinker_id": "list",
+     "topic_hint": "national economics",
+     "why": "The Historical School also ties theory to national context."
+    },
+    {
+     "thinker_id": "kuhn",
+     "topic_hint": "paradigms",
+     "why": "Ideas change with communities and circumstances."
+    }
+   ],
+   "keywords": [
+    "functional history",
+    "ideas and interests",
+    "ruling class",
+    "context of economic ideas",
+    "seeds of revolt"
+   ],
+   "secondary": []
+  },
+  {
+   "id": "jevons-coal-question",
+   "thinker": "William Stanley Jevons",
+   "thinker_id": "jevons",
+   "dates": "1835–1882",
+   "module": "Exercise class 4",
+   "notes_anchor": "ex4-coalquestion",
+   "topic": "The Coal Question — energy as the limit to British growth",
+   "themes": [
+    "growth",
+    "international"
+   ],
+   "position": "Britain's industrial supremacy rests on cheap coal; as deeper seams make coal dearer, Britain will lose its advantage — an economic, not physical, exhaustion.",
+   "thought": "Jevons transposes Malthus from corn to coal: after the repeal of the Corn Laws Britain lives by exporting coal-made manufactures. Coal is finite; mining deeper raises costs, and consumption grows exponentially, so what matters is the rate of consumption, not the size of reserves. The mines are 'literally inexhaustible' physically, but fuel will become dear. He wrongly dismissed substitutes such as oil and hydro, and treated electricity as only a carrier of energy.",
+   "argument": [
+    "British growth depends on cheap coal.",
+    "Repeal of the Corn Laws shifts the binding limit from land to coal.",
+    "Deeper mining → rising cost; consumption grows exponentially.",
+    "Rivals with cheap coal overtake Britain → stagnation."
+   ],
+   "context": "1865, when Parliament worried about coal reserves; Jevons wrote the book in one summer and it made his name.",
+   "quotes": [
+    {
+     "text": "Our subsistence no longer depends upon our produce of corn. The momentous repeal of the Corn Laws throws us from corn upon coal",
+     "source": "clark-foster-2001",
+     "page": "94",
+     "use": "Jevons quoted in Clark & Foster – Malthus transposed to energy."
+    },
+    {
+     "text": "it will appear that the exact quantity of coal existing is a less important point in this question than the rate at which our consumption increases",
+     "source": "missemer-2012",
+     "page": "PDF p. 5",
+     "use": "Jevons quoted in Missemer (2012) – rate, not stock (no printed page; cite PDF page)."
+    },
+    {
+     "text": "our mines are literally inexhaustible. We cannot [economically and technically] get to the bottom of them; and though we may some day have to pay dear for fuel, it will never be positively wanting.",
+     "source": "missemer-2012",
+     "page": "PDF p. 6",
+     "use": "Economic, not physical, exhaustion (Jevons quoted in Missemer; brackets are Missemer's)."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Jevons was stunningly wrong in his calculations. His chief mistake was to underestimate the importance of coal substitutes such as petroleum and hydroelectric power.",
+     "source": "clark-foster-2001",
+     "page": "94",
+     "use": "Substitution pessimism."
+    },
+    {
+     "text": "Electricity, in short, is to the present age what the perpetual motion was to an age not far removed.",
+     "source": "missemer-2012",
+     "page": "PDF p. 7",
+     "use": "Jevons on electricity (quoted in Missemer)."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "malthus",
+     "topic_hint": "population and food",
+     "why": "Same logic, new resource."
+    },
+    {
+     "thinker_id": "ricardo",
+     "topic_hint": "diminishing returns",
+     "why": "Coal mining as a Ricardian margin."
+    },
+    {
+     "thinker_id": "raworth",
+     "topic_hint": "planetary boundaries",
+     "why": "Modern energy/ecology limits."
+    }
+   ],
+   "keywords": [
+    "Coal Question",
+    "exhaustion",
+    "energy limit",
+    "corn to coal",
+    "substitutes",
+    "exponential growth"
+   ]
+  },
+  {
+   "id": "jevons-paradox",
+   "thinker": "William Stanley Jevons",
+   "thinker_id": "jevons",
+   "dates": "1835–1882",
+   "module": "Exercise class 4",
+   "notes_anchor": "ex4-paradox",
+   "topic": "The Jevons paradox — efficiency increases consumption",
+   "themes": [
+    "growth",
+    "markets"
+   ],
+   "position": "Using a resource more efficiently does not reduce its consumption; by making it cheaper and the economy bigger, efficiency increases total use.",
+   "thought": "Each improvement of the steam engine made power cheaper and so spread steam into new uses, accelerating coal consumption. A blast furnace using less coal per ton makes iron cheaper, attracts capital and multiplies furnaces. Today this is the rebound effect; when rebound exceeds 100% it is 'backfire'. The paradox is the classic objection to 'green growth' through efficiency alone.",
+   "argument": [
+    "Efficiency lowers the effective cost of using coal.",
+    "Profits rise, capital flows in, prices fall, demand grows.",
+    "New uses open and other industries expand.",
+    "Total consumption rises faster than efficiency saves per unit."
+   ],
+   "context": "Ch. 7 'Of the Economy of Fuel' of The Coal Question (1865), reprinted with Clark & Foster's introduction.",
+   "quotes": [
+    {
+     "text": "to suppose that the economical use of fuel is equivalent to a diminished consumption. The very contrary is the truth.",
+     "source": "clark-foster-2001",
+     "page": "95",
+     "use": "The paradox – the sentence opens 'It is wholly a confusion of ideas' (Jevons quoted in Clark & Foster)."
+    },
+    {
+     "text": "If the quantity of coal used in a blast-furnace, for instance, be diminished in comparison with the yield, the profits of the trade will increase, new capital will be attracted, the price of pig-iron will fall, but the demand for it increase; and eventually the greater number of furnaces will more than make up for the diminished consumption of each.",
+     "source": "clark-foster-2001",
+     "page": "95",
+     "use": "The mechanism."
+    },
+    {
+     "text": "“Every such improvement of the engine,” he observed, “when effected, does but accelerate anew the consumption of coal.",
+     "source": "clark-foster-2001",
+     "page": "95",
+     "use": "Watt's engine as proof."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Here, Jevons argued that increased efficiency in using a natural resource, such as coal, only generated increased demand for that resource, not decreased demand as one might expect.",
+     "source": "clark-foster-2001",
+     "page": "95",
+     "use": "Clark & Foster's summary."
+    },
+    {
+     "text": "The introduction of more energy-efficient automobiles in the United States in the mid-1970s did not decrease the demand of fuel because driving increased, and the number of cars on the road eventually doubled.",
+     "source": "clark-foster-2001",
+     "page": "95",
+     "use": "Modern example."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "clark-foster",
+     "topic_hint": "treadmill of production",
+     "why": "They locate the cause in capital accumulation."
+    },
+    {
+     "thinker_id": "raworth",
+     "topic_hint": "green growth",
+     "why": "Challenges decoupling through efficiency alone."
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "stationary state",
+     "why": "Mill's chosen limit vs Jevons's runaway use."
+    }
+   ],
+   "keywords": [
+    "Jevons paradox",
+    "rebound effect",
+    "backfire",
+    "efficiency",
+    "green growth",
+    "steam engine"
+   ]
+  },
+  {
+   "id": "jevons-momentous-choice",
+   "thinker": "William Stanley Jevons",
+   "thinker_id": "jevons",
+   "dates": "1835–1882",
+   "module": "Exercise class 4",
+   "notes_anchor": "ex4-jevons-why",
+   "topic": "Brief greatness or longer mediocrity — policy, coal tax and intergenerational compensation",
+   "themes": [
+    "growth",
+    "state",
+    "international"
+   ],
+   "position": "Britain must choose between brief greatness and longer mediocrity; Jevons chose rapid use, rejected a coal tax, and proposed compensating posterity by paying off the National Debt.",
+   "thought": "Jevons had no real answer to his paradox. Because coal underlies everything, taxing it would tax every good at every stage. His constructive idea was intergenerational compensation: use coal wealth for education, capital and public works, and reduce public debt so future generations are not doubly burdened. Clark & Foster: he simply chose glory now. Missemer sees him as a pioneer of environmental economics. Good for sustainability and intergenerational-justice essays.",
+   "argument": [
+    "Coal use cannot be both intensive and lasting.",
+    "A coal tax would tax the whole economy and harm competitiveness.",
+    "So use coal boldly but turn the wealth into lasting assets.",
+    "Repay debt to compensate future generations."
+   ],
+   "context": "Gladstone took up Jevons's debt argument in the 1860s; British power and imperial reach were the stakes.",
+   "quotes": [
+    {
+     "text": "We have to make the momentous choice between brief but true greatness and longer continued mediocrity.",
+     "source": "clark-foster-2001",
+     "page": "97",
+     "use": "Jevons's conclusion (quoted in Clark & Foster)."
+    },
+    {
+     "text": "through coal we shall be taxed in everything and at every moment.",
+     "source": "missemer-2012",
+     "page": "PDF p. 9",
+     "use": "Why he rejects a coal tax (Jevons quoted in Missemer)."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "In the end, Jevons chose to use it up rapidly",
+     "source": "clark-foster-2001",
+     "page": "97",
+     "use": "Clark & Foster's verdict."
+    },
+    {
+     "text": "Jevons concludes that the only effective collective action is the intergenerational compensation principle through the reduction of public debt.",
+     "source": "missemer-2012",
+     "page": "PDF p. 9",
+     "use": "Missemer on his policy."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "choose stationarity",
+     "why": "Mill prefers to stop before necessity compels."
+    },
+    {
+     "thinker_id": "zweig",
+     "topic_hint": "interventionist order",
+     "why": "Zweig thinks only planning can manage limits."
+    },
+    {
+     "thinker_id": "keynes",
+     "topic_hint": "public debt",
+     "why": "Keynes sees debt as a tool, not a burden to repay."
+    }
+   ],
+   "keywords": [
+    "momentous choice",
+    "intergenerational equity",
+    "coal tax",
+    "National Debt",
+    "carbon tax",
+    "sustainability"
+   ]
+  },
+  {
+   "id": "zweig-forerunners-limits",
+   "thinker": "Konrad Zweig",
+   "thinker_id": "zweig",
+   "dates": "1979 (article)",
+   "module": "Exercise class 4",
+   "notes_anchor": "ex4-zweig",
+   "topic": "The classical economists as forerunners of 'limits to growth'",
+   "themes": [
+    "growth",
+    "method"
+   ],
+   "position": "Smith, Malthus, Ricardo and Mill all saw growth as desirable but temporary, ending in a stationary state — anticipating the 1972 MIT 'Limits to Growth' models.",
+   "thought": "Zweig shows that each classical economist built an end to growth into his system: diminishing returns, population pressure, falling profits and subsistence wages. Smith, Malthus and Ricardo feared this end; only Mill welcomed it, but his version needs social reform. Their mental models 'remarkably' match the MIT computer runs, though their limit was land and food, not energy and pollution. Boulding's 'cowboy economy' becomes 'spaceship Earth'.",
+   "argument": [
+    "All four classicals expected growth to stop.",
+    "Mechanisms: diminishing returns, population, falling profit.",
+    "Three feared collapse; Mill hoped for a humane stationary state.",
+    "Their visions match modern limits-to-growth models."
+   ],
+   "context": "Written in 1979, after the 1972 Club of Rome report and the 1970s oil shocks.",
+   "quotes": [
+    {
+     "text": "Classical economists realised that the growth of wealth could not continue indefinitely; they expected and feared eventual collapse. Only John Stuart Mill believed that collapse could be avoided and a stationary state achieved.",
+     "source": "zweig-1979",
+     "page": "510",
+     "use": "Thesis (abstract)."
+    },
+    {
+     "text": "They saw the economic process as ending in a state of precariousness and indigence.",
+     "source": "zweig-1979",
+     "page": "511",
+     "use": "The classical common vision."
+    },
+    {
+     "text": "The great classical economists were the first to anticipate, at the take-off of the industrial revolution, limits to continuous growth",
+     "source": "zweig-1979",
+     "page": "521",
+     "use": "Forerunners claim."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "the cowboy economy of the expanding frontier would become the spaceship Earth of finite resources, pollution, and intractable obstacles by the physical environment to ever-continuing growth.",
+     "source": "zweig-1979",
+     "page": "521",
+     "use": "Boulding quoted by Zweig."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "smith",
+     "topic_hint": "stationary state",
+     "why": "Smith's 'dull' stationary state."
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "stationary state welcomed",
+     "why": "The only optimist."
+    },
+    {
+     "thinker_id": "raworth",
+     "topic_hint": "doughnut economics",
+     "why": "Modern successor of the limits debate."
+    },
+    {
+     "thinker_id": "keynes",
+     "topic_hint": "economic possibilities",
+     "why": "Keynes 1930 saw growth solving the economic problem."
+    }
+   ],
+   "keywords": [
+    "limits to growth",
+    "stationary state",
+    "Club of Rome",
+    "MIT model",
+    "spaceship Earth",
+    "cowboy economy"
+   ]
+  },
+  {
+   "id": "zweig-interventionist-order",
+   "thinker": "Konrad Zweig",
+   "thinker_id": "zweig",
+   "dates": "1979 (article)",
+   "module": "Exercise class 4",
+   "notes_anchor": "ex4-notinherent",
+   "topic": "Can the market economy survive a stationary state? — the 'new interventionist order'",
+   "themes": [
+    "growth",
+    "state",
+    "markets"
+   ],
+   "position": "A stationary economy cannot be run by a free market; it will need central planning, non-market distribution and population control.",
+   "thought": "Zweig's own provocative conclusion goes beyond the classicals. A no-growth economy cannot meet everyone's rising claims through market forces, so distribution must be decided centrally on environmental criteria; property rights change; the free entrepreneur disappears; population control becomes normal. He ends with Schumpeter ('Can capitalism survive? No') and Smith ('Life is hard in the stationary state'). Use it to debate whether growth is inherent in capitalism and what limits mean for liberty.",
+   "argument": [
+    "The stationary state is now a necessity, not a heuristic.",
+    "Markets cannot reconcile no growth with rising claims.",
+    "So planning, controls and central distribution are needed.",
+    "Market economies become obsolete — a cost to liberty."
+   ],
+   "context": "Late-1970s stagflation and environmental alarm; Cold War debate on planned vs market economies.",
+   "quotes": [
+    {
+     "text": "Far from being a heuristic contrivance, the stationary state is a dire necessity for survival.",
+     "source": "zweig-1979",
+     "page": "521",
+     "use": "Limits now binding."
+    },
+    {
+     "text": "Central planning and controls will be essential, to adapt the economy to the exogenous constraints of the environment.",
+     "source": "zweig-1979",
+     "page": "521",
+     "use": "Planning thesis."
+    },
+    {
+     "text": "Stringent population control, the greatest interference with personal liberty, will be an accepted way of life.",
+     "source": "zweig-1979",
+     "page": "522",
+     "use": "Liberty cost."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hayek",
+     "topic_hint": "road to serfdom",
+     "why": "Hayek warns that planning destroys liberty."
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "liberty in the stationary state",
+     "why": "Mill hoped for a free stationary state."
+    },
+    {
+     "thinker_id": "schumpeter",
+     "topic_hint": "can capitalism survive?",
+     "why": "Zweig ends with Schumpeter's 'No'."
+    },
+    {
+     "thinker_id": "clark-foster",
+     "topic_hint": "change social relations",
+     "why": "Clark & Foster also call for systemic change, from the left."
+    }
+   ],
+   "keywords": [
+    "interventionist order",
+    "planning",
+    "stationary economy",
+    "population control",
+    "can capitalism survive"
+   ],
+   "secondary": []
+  },
+  {
+   "id": "clark-foster-accumulation-treadmill",
+   "thinker": "Brett Clark & John Bellamy Foster",
+   "thinker_id": "clark-foster",
+   "dates": "2001 (article)",
+   "module": "Exercise class 4",
+   "notes_anchor": "ex4-jevons-why",
+   "topic": "The cause behind the Jevons paradox — capital accumulation, not individual behaviour",
+   "themes": [
+    "growth",
+    "markets",
+    "inequality"
+   ],
+   "position": "Jevons saw the paradox but not its cause: capitalism's class-based drive to accumulate, so the way out is changing the social relations of production, not just technology.",
+   "thought": "As an early neoclassical, Jevons treated capitalism as natural and explained rising demand by individual behaviour and population. Clark & Foster (ecological Marxists) argue the real engine is accumulation, which makes efficiency gains feed expansion. If technology alone cannot solve environmental problems, we must either accept Jevons's choice or transform the economy towards needs and socio-ecological sustainability. They draw on Marx's 'metabolic rift' and Engels on ecological destruction.",
+   "argument": [
+    "Efficiency gains are reinvested in expansion.",
+    "The driver is class-based capital accumulation.",
+    "Neoclassical static equilibrium cannot see this dynamic.",
+    "So the answer is social change, not just better technology."
+   ],
+   "context": "2001, debates on climate policy through fuel efficiency; Foster's 'metabolic rift' reading of Marx (1999).",
+   "quotes": [
+    {
+     "text": "The idea of class-based accumulation of capital, as the source of capitalism’s unrelenting growth dynamic, was beyond his vision of things.",
+     "source": "clark-foster-2001",
+     "page": "96",
+     "use": "Their core critique."
+    },
+    {
+     "text": "the transformation of the social relations of production in the direction of a society governed not by the search for profit but by people’s genuine needs and the requirements of socio-ecological sustainability.",
+     "source": "clark-foster-2001",
+     "page": "97",
+     "use": "Their alternative."
+    },
+    {
+     "text": "Although Jevons is credited for introducing his paradox, the main impetus behind the problem he raises is not analyzed in The Coal Question.",
+     "source": "clark-foster-2001",
+     "page": "95",
+     "use": "Mechanism without cause."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "jevons",
+     "topic_hint": "the paradox",
+     "why": "Their target."
+    },
+    {
+     "thinker_id": "marx",
+     "topic_hint": "metabolic rift",
+     "why": "Marx and Engels as ecological critics."
+    },
+    {
+     "thinker_id": "zweig",
+     "topic_hint": "interventionist order",
+     "why": "Also calls for system change, but via planning."
+    },
+    {
+     "thinker_id": "raworth",
+     "topic_hint": "regenerative economy",
+     "why": "Another redesign of the economy for ecological limits."
+    }
+   ],
+   "keywords": [
+    "treadmill of production",
+    "capital accumulation",
+    "ecological Marxism",
+    "metabolic rift",
+    "social relations of production"
+   ],
+   "secondary": []
+  },
+  {
+   "id": "clark-foster-jevons-not-ecological",
+   "thinker": "Brett Clark & John Bellamy Foster",
+   "thinker_id": "clark-foster",
+   "dates": "2001 (article)",
+   "module": "Exercise class 4",
+   "notes_anchor": "ex4-jevons-why",
+   "topic": "Jevons cared about British power, not ecology",
+   "themes": [
+    "growth",
+    "international"
+   ],
+   "position": "Despite becoming environmentalism's tool, Jevons ignored pollution and miners' hazards; his concern was Britain's growth, competitiveness and power.",
+   "thought": "Clark & Foster stress the irony: the Jevons paradox matters for global warming today, but Jevons himself never raised ecological sustainability. He ignored air, land and water pollution and occupational disease, and wanted to perpetuate British industry even if it meant exhausting coal. Use this to separate a thinker's intentions from his later use, and in essays on empire and energy.",
+   "argument": [
+    "Jevons framed coal as a question of national power.",
+    "He ignored pollution and mining hazards.",
+    "He treated degradation of the earth as natural.",
+    "So his ecological reputation is borrowed, not earned."
+   ],
+   "context": "Victorian Britain's industrial and imperial rivalry with the USA and Germany.",
+   "quotes": [
+    {
+     "text": "He even failed to address the air, land, and water pollution that accompanied coal production.",
+     "source": "clark-foster-2001",
+     "page": "96",
+     "use": "Ecological blind spot."
+    },
+    {
+     "text": "Jevons’s primary concern was how the rapid rate of coal consumption would affect the economic growth, competitiveness, and power of Great Britain within the global capitalist system.",
+     "source": "clark-foster-2001",
+     "page": "96",
+     "use": "National power focus."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "love of nature",
+     "why": "Mill valued untouched nature for its own sake."
+    },
+    {
+     "thinker_id": "list",
+     "topic_hint": "national power",
+     "why": "Economics as an instrument of national strength."
+    }
+   ],
+   "keywords": [
+    "pollution",
+    "British power",
+    "competitiveness",
+    "ecology",
+    "irony"
+   ],
+   "secondary": []
+  },
+  {
+   "id": "wilder-labour-value-thrift",
+   "thinker": "Laura Ingalls Wilder (Farmer Boy)",
+   "thinker_id": "wilder",
+   "dates": "1867–1957",
+   "module": "Exercise class 5",
+   "notes_anchor": "ex5-farmerboy",
+   "topic": "Money as stored work — labour value, thrift and capital accumulation on the family farm",
+   "themes": [
+    "markets",
+    "growth",
+    "human-nature"
+   ],
+   "position": "A coin is worth the work it stands for; saving it and investing it (a pig that breeds piglets) is the road to wealth and independence.",
+   "thought": "Father Wilder teaches nine-year-old Almanzo that a half-dollar 'is work': all the labour of growing a bushel of potatoes. Almanzo then chooses to save rather than spend on lemonade, and invest in a suckling pig. The scene dramatises a folk labour theory of value (Smith/Ricardo), thrift and deferred gratification, and Smithian capital accumulation on a self-sufficient yeoman farm with stable local markets. Read it against Butcher's Crossing.",
+   "argument": [
+    "Money represents the labour embodied in goods.",
+    "Spending now (lemonade) vs saving (pig).",
+    "Saved money becomes capital that reproduces itself.",
+    "Hard work + thrift + reinvestment → wealth and independence."
+   ],
+   "context": "Novel of 1933 (Great Depression), set in upstate New York in 1866; part of the Little House series.",
+   "quotes": [
+    {
+     "text": "No, this is work, son.",
+     "source": "wilder-farmer-boy",
+     "page": "PDF p. 2",
+     "use": "Labour theory of value in one line (handout, no printed page)."
+    },
+    {
+     "text": "So this half-dollar represents all of the work that goes into growing a bushel of potatoes.",
+     "source": "wilder-farmer-boy",
+     "page": "PDF p. 2",
+     "use": "Value = embodied labour."
+    },
+    {
+     "text": "No, I think I’m going to save it and buy a suckling pig instead.",
+     "source": "wilder-farmer-boy",
+     "page": "PDF p. 2",
+     "use": "Thrift and investment."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "john-williams",
+     "topic_hint": "Butcher's Crossing",
+     "why": "Williams shows labour guaranteeing nothing in a real market."
+    },
+    {
+     "thinker_id": "ricardo",
+     "topic_hint": "labour theory of value",
+     "why": "Father Wilder's catechism is Ricardian value."
+    },
+    {
+     "thinker_id": "smith",
+     "topic_hint": "capital accumulation",
+     "why": "Saving → investment → growth at family scale."
+    },
+    {
+     "thinker_id": "jevons",
+     "topic_hint": "marginal utility",
+     "why": "Marginalists deny labour sets value."
+    }
+   ],
+   "keywords": [
+    "labour theory of value",
+    "thrift",
+    "deferred gratification",
+    "capital accumulation",
+    "yeoman farmer",
+    "use-value"
+   ],
+   "secondary": []
+  },
+  {
+   "id": "williams-market-collapse",
+   "thinker": "John Williams (Butcher's Crossing)",
+   "thinker_id": "john-williams",
+   "dates": "1922–1994",
+   "module": "Exercise class 5",
+   "notes_anchor": "ex5-butchers",
+   "topic": "The market's verdict — demand, fashion, gluts and speculation destroy the value of labour",
+   "themes": [
+    "markets",
+    "crisis"
+   ],
+   "position": "In a market economy value is set by demand, not labour: a year of deadly work yields hides worth almost nothing once fashion changes and the market is flooded.",
+   "thought": "The hunters return with the promise of four bits a hide, but the trader McDonald is ruined: 'the bottom's dropped out of the whole market'. Buffalo robes went out of demand like beaver hats; overproduction by the hunters themselves 'ruined the market'; speculation in hides and railroad land failed. Value is subjective and volatile; effort and thrift guarantee nothing. A literary illustration of marginal/subjective value, gluts and boom–bust.",
+   "argument": [
+    "Hunters expect labour and a contract to secure their reward.",
+    "Demand for robes collapses (fashion).",
+    "Overproduction drives prices to nothing.",
+    "Even the trader who speculated is ruined → the market decides, not effort."
+   ],
+   "context": "Novel of 1960 set in 1870s Kansas during the buffalo-hide boom and the coming of the railroads.",
+   "quotes": [
+    {
+     "text": "The bottom’s dropped out of the whole market; the hide business is finished. For good.",
+     "source": "williams-butchers-crossing",
+     "page": "247",
+     "use": "Collapse of value."
+    },
+    {
+     "text": "You flood the market with hides and ruin the market",
+     "source": "williams-butchers-crossing",
+     "page": "248",
+     "use": "Overproduction / glut."
+    },
+    {
+     "text": "Thirty, forty thousand hides down at the pits that I bought and paid for this last fall. All the money I had.",
+     "source": "williams-butchers-crossing",
+     "page": "246",
+     "use": "Speculation – the trader's ruin."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "wilder",
+     "topic_hint": "Farmer Boy",
+     "why": "Refutes Father Wilder's faith that work stores value."
+    },
+    {
+     "thinker_id": "jevons",
+     "topic_hint": "marginal utility",
+     "why": "Value at the margin, not labour."
+    },
+    {
+     "thinker_id": "malthus",
+     "topic_hint": "market gluts",
+     "why": "A general glut against Say's Law."
+    },
+    {
+     "thinker_id": "say",
+     "topic_hint": "Say's Law",
+     "why": "Supply did not create its own demand."
+    }
+   ],
+   "keywords": [
+    "subjective value",
+    "demand",
+    "fashion",
+    "market glut",
+    "speculation",
+    "boom and bust",
+    "disjunction of labour and reward"
+   ],
+   "secondary": []
+  },
+  {
+   "id": "williams-commons-destruction",
+   "thinker": "John Williams (Butcher's Crossing)",
+   "thinker_id": "john-williams",
+   "dates": "1922–1994",
+   "module": "Exercise class 5",
+   "notes_anchor": "ex5-implication",
+   "topic": "Destroying the commons — the buffalo slaughter as a 'cowboy economy'",
+   "themes": [
+    "growth",
+    "markets"
+   ],
+   "position": "Unchecked market extraction of an unowned resource destroys both the resource and the producers who depend on it.",
+   "thought": "The buffalo are a common resource slaughtered for a short boom: hides are left to rot, meat is wasted, the land 'stunk up', wolves poisoned. McDonald blames the hunters: they ruin themselves 'every day of your life'. This is the tragedy of the commons and Boulding's 'cowboy economy' that Zweig contrasts with 'spaceship Earth'. Use as a vivid example in growth-and-limits or market-failure essays.",
+   "argument": [
+    "The buffalo herd is unowned and open to all.",
+    "Each hunter kills as much as possible for profit.",
+    "The resource is exhausted and much is wasted.",
+    "Producers are ruined along with the commons."
+   ],
+   "context": "The near-extermination of the American bison in the 1870s–80s, fuelled by the hide trade and railroads.",
+   "quotes": [
+    {
+     "text": "they’re letting the hides lay where they skin them, to rot in the sun.",
+     "source": "williams-butchers-crossing",
+     "page": "248",
+     "use": "Waste of the resource."
+    },
+    {
+     "text": "You go your own way, stinking the land up with what you kill.",
+     "source": "williams-butchers-crossing",
+     "page": "248",
+     "use": "Environmental destruction."
+    },
+    {
+     "text": "You could have got maybe five cents a pound for all that meat you let lay for the flies and the timber wolves.",
+     "source": "williams-butchers-crossing",
+     "page": "248",
+     "use": "Waste of use-value."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "zweig",
+     "topic_hint": "cowboy economy",
+     "why": "Boulding's image cited by Zweig."
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "nature in the stationary state",
+     "why": "Mill wanted nature left alone."
+    },
+    {
+     "thinker_id": "ansell",
+     "topic_hint": "tragedy of the commons",
+     "why": "Collective-action problem (other course)."
+    }
+   ],
+   "keywords": [
+    "tragedy of the commons",
+    "cowboy economy",
+    "resource depletion",
+    "waste",
+    "extinction",
+    "market failure"
+   ],
+   "secondary": []
+  }
+ ]
+}

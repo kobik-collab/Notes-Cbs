@@ -1,0 +1,822 @@
+[
+{
+"id": "tools",
+"type": "choice",
+"title": "Which analytical tool do you need?",
+"short": "Analytical tools",
+"help": "A tool is a **question you ask of the thinkers**. Each one turns facts into analysis. You don't need all of them. Every essay needs tools 1–3. Then add **2–3 more** that fit your question. Not sure which? Start with the last card, **Match the tool to the question**.",
+"options": [
+{"label": "1. Argument vs description", "cue": "Turns a tour of thinkers (“first Locke, then Smith…”) into one claim that answers the question. Use it on every essay. This is what decides the grade.", "to": "tool-argument"},
+{"label": "2. The comparison grid", "cue": "Ask every thinker the same five questions: problem, diagnosis, solution, human nature, state and market. Use it to plan any essay with 2–4 thinkers.", "to": "tool-grid"},
+{"label": "3. Define the key concept", "cue": "Show that thinkers mean different things by the same word (liberty, democracy, nation, state). Use it for “What is…?” questions and any question built on a big word.", "to": "tool-concept"},
+{"label": "4. Text in context", "cue": "Explain why a thinker thought this at that time (Hobbes and the Civil War, Keynes and the Depression). Use it for every “why” and to hit learning objective 3.", "to": "tool-context"},
+{"label": "5. Normative vs empirical claims", "cue": "Sort “is” claims (facts you can check) from “ought” claims (values). Use it when a question says “should” or a thinker mixes facts and values.", "to": "tool-normative"},
+{"label": "6. Lines of influence", "cue": "Show who builds on, inverts or answers whom (Hegel → Marx, Hobbes → Locke → Rousseau). Use it for “how has X changed?” and to tie sections into one story.", "to": "tool-lines"},
+{"label": "7. Human nature as the root", "cue": "Dig out what each thinker assumes people are like. The whole theory usually follows from it. Use it when thinkers recommend very different states.", "to": "tool-human-nature"},
+{"label": "8. Levels of analysis", "cue": "Is the cause in individuals, in states or in the system (Waltz)? Do structures decide, or people's choices? Use it for “why” questions about war, crises and change.", "to": "tool-levels"},
+{"label": "9. Ideal types and typologies", "cue": "Sort cases into a few boxes with clear criteria (Weber, Montesquieu, Payne). Use it for “which kinds of…?” and “is X really a Y?”.", "to": "tool-ideal-types"},
+{"label": "10. Paradigms, anomalies, lacunae, antinomies", "cue": "Explain why a whole way of thinking holds, breaks and is replaced (Kuhn, Hall, Ashbee). Use it for the rise and fall of economic ideas.", "to": "tool-paradigms"},
+{"label": "11. Why ideas win: the three families", "cue": "Is an idea strong because of its content, its sellers or the structures behind it? Use it for “why did X gain or lose influence?”.", "to": "tool-traction"},
+{"label": "12. Ideas vs interests", "cue": "Marx: ideas serve economic interests. Weber: ideas are “switchmen” that set the tracks. Use it when a question asks what drives history or why ideas changed.", "to": "tool-ideas-interests"},
+{"label": "13. Political + economic lens", "cue": "Join both halves of the course through the state–market relation. Use it when a question needs “both political and economic aspects”, and to impress both examiners.", "to": "tool-pol-econ"},
+{"label": "14. Internal tension (immanent critique)", "cue": "Judge a theory by its own standards and find where it contradicts itself (Mill, Wollstonecraft's dilemma, Breuilly). Use it for your sharpest evaluation.", "to": "tool-immanent"},
+{"label": "15. The book vs the practice", "cue": "The founding text is not the same as the “actually existing” version (Hayek vs Thatcher, Marx vs Stalin). Use it when you judge whether an idea “failed”.", "to": "tool-actually-existing"},
+{"label": "16. Present-day application", "cue": "Link your findings to one current issue (tariffs, populism, climate) without losing the argument. Use it for the optional section, or the hook and the conclusion.", "to": "tool-present"},
+{"label": "17. Strengths and weaknesses", "cue": "Test a thinker: coherent? fits the evidence? survives critics? Then turn the test on your own essay. Use it in every section and in the conclusion.", "to": "tool-evaluate"},
+{"label": "18. Counter-argument and rebuttal", "cue": "State the best objection to your thesis, admit what is right in it, and show why your claim still holds. Use it once or twice per essay.", "to": "tool-counter"},
+{"label": "Not sure? Match the tool to the question", "cue": "A table from question words (how, why, which kinds, what is, should, are there) to the tools that fit them.", "to": "tool-match"}
+]
+},
+
+{
+"id": "tool-argument",
+"type": "page",
+"section": "tools",
+"title": "Argument vs description: turn a tour of thinkers into a thesis",
+"short": "Argument vs description",
+"what": "**Description** retells what each thinker said, one after another. **Argument** makes a claim about the question and uses the thinkers as evidence for it. The exam deck says this is the line between a weak and a strong paper: repeating “what first Locke, then Smith, and finally Montesquieu thought about ‘liberty’” is “description, not an argument” (Lund, PET Exam Workshop, 2026, slide 8).",
+"when": [
+"Always. Every essay needs this tool.",
+"Your plan is a list of names in date order.",
+"Your section headings are thinkers' names (“Locke”, “Smith”).",
+"You can't say your answer in one sentence.",
+"A paragraph would still make sense if you swapped the thinkers around."
+],
+"how": [
+"Find the **shared question** hidden inside the exam question (e.g. “What threatens liberty?”).",
+"Write each thinker's answer to that shared question in **one line**.",
+"Look for the **pattern**: does the answer move over time, split into camps, or get turned upside down?",
+"Turn the pattern into **one claim sentence**: “X moves from A to B because C.”",
+"Order the thinkers **by the claim**, not just by date.",
+"Explain each difference with context, influence or assumptions (the “because”).",
+"End each section by saying **what it adds to your answer**."
+],
+"example": {
+"label": "Worked example — Locke, Montesquieu, Smith on liberty (the deck's own case)",
+"body": "**Description (what the deck warns against):**\n\n“Locke believed that people are born free and equal and form a government to protect life, liberty and property. Smith believed in natural liberty and free markets. Montesquieu believed in the separation of powers.”\n\n**Argument (what the deck asks for):**\n\n“Early liberals agree that liberty matters, but they disagree about **what threatens it**, and that explains their different remedies. For Locke the threat is the **arbitrary ruler**, so liberty rests on consent and, in the last resort, a right of resistance. Montesquieu moves the threat **inside the design of the state**: liberty is ‘tranquillity without fear’, secured only where power checks power. Smith moves it again, to the **alliance of merchants and the state** under mercantilism, so liberty becomes ‘natural liberty’ in exchange, though still inside a framework of justice that only the sovereign can provide.”\n\n**What changed:**\n\n1. The first sentence makes a **claim**.\n2. The thinkers are **ordered by the claim** (the threat moves: ruler → institutions → economy).\n3. Each thinker gets a **concept and a reason**, not just a label.\n4. The comparison sits **inside the sentences** (“moves the threat… moves it again”).\n5. The paragraph is **heading somewhere**: a conclusion about how liberal liberty developed."
+},
+"template": "**The claim-first paragraph**\n\n[Shared question] gets [two/three] different answers in the course, and the difference is explained by [cause].\n\nFor [Thinker A], [concept] means [x], because [reason or context] ([A year, page]).\n\n[Thinker B] moves the problem [from … to …]: [concept] now means [y] ([B year, page]).\n\nThis shows that [pattern], which supports my claim that [thesis].\n\n**Three-second test for any paragraph:**\n\n- Does the first sentence make a claim someone could disagree with?\n- If I swap the order of the thinkers, does anything break? (If nothing breaks, it's description.)\n- Is there a “because”?",
+"traps": [
+"Opening a paragraph with a name and a birth date (“Hobbes was born in 1588…”). **Fix:** open with the claim; bring the name in the second sentence.",
+"Summarising the whole book. **Fix:** take only the part of the thinker that answers your shared question.",
+"Ending with “so they all had different views”. **Fix:** say what the pattern shows, or whose view holds up better and why.",
+"Thinking a thesis must be dramatic. **Fix:** it only has to be disputable and defended from the readings.",
+"Keeping a fascinating detail that doesn't serve the claim. **Fix:** cut it (Sussex rule: leave it out “even if it is interesting”)."
+],
+"links": [
+{"label": "Next tool: the comparison grid", "to": "tool-grid"},
+{"label": "How to build a thesis sentence", "to": "w-thesis"},
+{"label": "Paragraph anatomy", "to": "w-paragraph"},
+{"label": "Theme: liberty", "to": "theme-liberty"}
+]
+},
+
+{
+"id": "tool-grid",
+"type": "page",
+"section": "tools",
+"title": "The comparison grid: ask every thinker the same questions",
+"short": "Comparison grid",
+"what": "A grid asks **every thinker the same five questions**. When the answers sit side by side, the differences jump out and the comparison is built in. It is the fastest planning tool in a sit-in exam: ten minutes on a grid saves you from writing a tour. Learning objective 2 asks you to “analyze, compare, and discuss”. The grid is how you compare **on the same criteria**.",
+"when": [
+"The question says “compare”, “discuss”, or “how do they differ?”.",
+"Any essay with 2–4 thinkers.",
+"“Which problems… and how should they be overcome?” questions: the problem and solution rows do most of the work.",
+"You feel you know a lot about each thinker but can't see the essay."
+],
+"how": [
+"Draw a table with the thinkers **across the top** and five rows **down the side**.",
+"Fill row 1: **what problem** does each thinker see?",
+"Fill row 2: **what causes it** (the diagnosis)?",
+"Fill row 3: **what is the solution**?",
+"Fill row 4: **what do they assume about human nature**?",
+"Fill row 5: **what role do they give the state and the market**?",
+"Circle the row where the thinkers **differ most**. That row is your argument.",
+"Write each section **around a row**, not around a thinker."
+],
+"example": {
+"label": "Worked example — Hobbes, Locke, Rousseau (the social-contract line)",
+"body": "| | **Hobbes** | **Locke** | **Rousseau** |\n|---|---|---|---|\n| **Problem** | war of all against all | rights are insecure | inequality and dependence |\n| **Diagnosis** | equal, fearful people with no common power | in the state of nature everyone judges their own case | society (force and fraud) turned harmless natural differences into rich and poor |\n| **Solution** | a covenant that creates one undivided sovereign | consent, government held in trust, a right of resistance | the general will: the people are sovereign and subject at once |\n| **Human nature** | competitive, fearful, glory-seeking | social, rational, “born free and equal” | born free and good, corrupted by society |\n| **State and market** | the sovereign even defines “mine and yours” (property) | the state exists to protect property earned by labour | property is the root of inequality |\n\n**Reading across:** the human-nature row predicts the solution row. The darker the picture of people, the stronger the sovereign. The more people are trusted, the more the people themselves hold power. That one observation is a claim you can argue in a whole essay, and it lets you write by **row** (“The problem: …”, “The remedy: …”) instead of by thinker."
+},
+"template": "**Blank grid (copy into your plan)**\n\n| | [Thinker A] | [Thinker B] | [Thinker C] |\n|---|---|---|---|\n| Problem | | | |\n| Diagnosis (cause) | | | |\n| Solution | | | |\n| Human nature | | | |\n| State / market | | | |\n\n**Sentence frames for writing a row:**\n\n- On [row], A and B agree that [x], but they split on [y].\n- For A, [problem] comes from [cause]; for B, from [other cause].\n- The difference follows from their assumptions: A thinks people are [x], B that they are [y].\n- C breaks the pattern, because [context / influence].\n- So the real disagreement is about [row], not about [other row].",
+"traps": [
+"Filling the grid, then writing it out thinker by thinker. **Fix:** write by row; each section compares on one or two rows.",
+"Using all five rows. **Fix:** keep the 1–2 rows that matter for your question; drop the rest.",
+"Guessing an empty cell. **Fix:** if the course says nothing, write “silent”. That silence is a **lacuna** you can use as evaluation.",
+"Rows that don't fit the question (e.g. human nature in a question about growth). **Fix:** swap in a better row, such as “what limits growth?” or “who are ‘the people’?”."
+],
+"links": [
+{"label": "Human nature as the root", "to": "tool-human-nature"},
+{"label": "Political + economic lens (row 5)", "to": "tool-pol-econ"},
+{"label": "Lacunae: using the empty cells", "to": "tool-paradigms"},
+{"label": "Thinker: Hobbes", "to": "t-hobbes"},
+{"label": "Thinker: Locke", "to": "t-locke"},
+{"label": "Thinker: Rousseau", "to": "t-rousseau"},
+{"label": "Theme: the state", "to": "theme-state"}
+]
+},
+
+{
+"id": "tool-concept",
+"type": "page",
+"section": "tools",
+"title": "Define the key concept and show how definitions change",
+"short": "Concept analysis",
+"what": "Most PET questions hang on **one contested word**: liberty, democracy, nation, state, growth. Thinkers don't only give different answers. They often **mean different things by the word**. Concept analysis lists the rival meanings, ties each to a thinker, and says which meaning you will use. The top paper did this in its first paragraphs: growth = real GDP, and a “limit” is a **permanent** obstacle, not a fluctuation.",
+"when": [
+"“What is…?” questions (a concept-based question).",
+"Any question built on a big abstract noun.",
+"Two thinkers seem to disagree, but may just be using the word differently.",
+"Your introduction needs a definition (it always does)."
+],
+"how": [
+"Underline the key word in the question.",
+"List **2–3 rival meanings** from the course.",
+"Tie each meaning to a **thinker and a short quote**.",
+"Say what each meaning **includes and leaves out** (what the concept is NOT).",
+"Choose the meaning you will use, and **say why** it fits the question.",
+"Track the word through the essay: flag it when a thinker **shifts** the meaning.",
+"Come back to the definition in the conclusion: did your analysis change it?"
+],
+"example": {
+"label": "Worked example — what is liberty? (Mill, Rousseau, Marx)",
+"body": "Liberty means at least three different things in the course. For **Mill** it is a protected zone around the individual: “The only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others” (Mill [1859], ch. 1 — add the page of your edition). This is what later theorists call **negative** liberty, freedom *from* interference. For **Rousseau**, a people is free when it obeys laws it gave itself through the general will. So a dissenter can be “forced to be free”, coerced back to his own real will. That is **positive** liberty, freedom as self-rule. **Marx** attacks both as merely **formal**: a worker who is legally free but must sell his labour to survive is not really free. The word stays the same, but its content moves from a fence around the individual, to self-rule by the people, to material conditions. An essay on liberty must say which of the three it is measuring.\n\n**More contested concepts you can run the same way:**\n\n| Concept | Rival meanings in the course |\n|---|---|\n| Democracy | the corrupt rule of the poor (Aristotle) · equality of conditions (Tocqueville) · government by discussion vs identity of rulers and ruled (Schmitt) |\n| Nation | a unique cultural community · a society that should have its own state · the body of citizens (Breuilly's three meanings) |\n| State strength | undivided sovereignty · strength through limits · scope · capacity (see the rival meanings in the notes' Q3 map) |\n| Growth | real GDP · versus well-being (Mill's stationary state, Raworth's doughnut) |"
+},
+"template": "**Definition paragraph (introduction)**\n\nIn this essay, [concept] means [definition] ([source]).\n\nThis is narrower than [rival meaning] ([thinker]), which also counts [x] as [concept].\n\nI use this sense because [reason tied to the question].\n\nA [concept] is not the same as [neighbour concept]: [the difference].\n\n**Shift sentence (body)**\n\n[Thinker B] keeps the word [concept] but changes its content: where [A] meant [x], [B] means [y]. This shift matters because [consequence for your argument].",
+"traps": [
+"Using a dictionary definition. **Fix:** use the course thinkers' definitions; they are your evidence.",
+"Defining once, then forgetting. **Fix:** return to the definition in the conclusion.",
+"Putting later labels in old mouths (“Mill's theory of negative liberty”). **Fix:** write “what later theorists call negative liberty”.",
+"Forgetting that Aristotle's “democracy” is the **corrupt** form of rule by the many. **Fix:** check what the word meant to that thinker before you compare.",
+"Listing meanings without choosing. **Fix:** pick one and justify it; that choice is part of your argument."
+],
+"links": [
+{"label": "Ideal types and typologies", "to": "tool-ideal-types"},
+{"label": "Internal tension: Breuilly's three meanings of “nation”", "to": "tool-immanent"},
+{"label": "How the introduction uses the definition", "to": "w-intro"},
+{"label": "Thinker: J. S. Mill", "to": "t-js-mill"},
+{"label": "Thinker: Rousseau", "to": "t-rousseau"},
+{"label": "Theme: liberty", "to": "theme-liberty"},
+{"label": "Theme: democracy", "to": "theme-democracy"},
+{"label": "Theme: nation", "to": "theme-nation"}
+]
+},
+
+{
+"id": "tool-context",
+"type": "page",
+"section": "tools",
+"title": "Text in context: how history shapes a thought",
+"short": "Text in context",
+"what": "Every thinker answered a problem of their own time. Context explains **why the idea took that shape**. Learning objective 3 asks for a “contextual overview”, and the deck's analysis slide says your discussion “should briefly address the possible influence of the historical context” (Lund, PET Exam Workshop, 2026, slide 13). The rule: context must **explain** the idea, not decorate it. Two sentences per thinker is usually enough.",
+"when": [
+"“Why” questions (“How and **why** has X changed?”).",
+"A thinker's idea looks strange today (Hobbes's absolutism, Malthus's pessimism).",
+"You need to explain a **change** between two thinkers.",
+"Your essay has no dates in it at all."
+],
+"how": [
+"Name the **event or condition** the thinker lived through (one sentence).",
+"Name the **problem** it created.",
+"Show how the idea **answers that problem**.",
+"Link it back to your claim with “so” or “this is why”.",
+"Stop. Move on to the argument."
+],
+"example": {
+"label": "Worked example — Hobbes and the Civil War; Keynes and the Depression",
+"body": "Hobbes's insistence on undivided sovereignty is not abstract. He wrote *Leviathan* (1651) out of the English Civil War (1642–51), which he blamed on power split between “the King, the Lords, and the House of Commons”. When he writes that “a kingdom divided in itself cannot stand” (Hobbes [1651] 1996, ch. 18 — add the page), he is generalising from a war he lived through. **This is why** his social contract does the opposite of earlier ones: it justifies the ruler instead of limiting him.\n\nKeynes's claim that a market economy can get stuck in mass unemployment answered the **Great Depression**, when the neoclassical advice to “do nothing” and wait for markets to clear visibly failed. **So** the context explains why demand, not supply, became the centre of his theory.\n\n**Context bank (one line each):**\n\n| Thinker | Context | What it explains |\n|---|---|---|\n| Plato | Athens defeated (404 BC); Socrates executed (399 BC) | his distrust of democracy |\n| Hobbes | English Civil War (1642–51) | undivided sovereignty |\n| Smith | the mercantilist alliance of merchants and state | natural liberty against monopoly |\n| Malthus | the poor laws and the French Revolution debate (1798) | the population principle against reform |\n| Burke | the French Revolution (1790) vs England's 1688 | tradition and gradual reform |\n| Fichte | Berlin under French occupation (1807–8) | an exclusive German nationalism |\n| Marx | industrial revolution, the social question | exploitation and class struggle |\n| Schmitt | the Weimar Republic | the crisis of parliamentarism |\n| Keynes | the Great Depression | demand management |\n| Hayek, Friedman | wartime planning (1944); 1970s stagflation | why their ideas won after 1979 |"
+},
+"template": "[Thinker] wrote [work] ([year]) during / after [event].\n\n[Event] made [problem] urgent.\n\nThis is why [thinker] argues that [idea] ([source]).\n\nContext explains why the idea appeared then, but not whether it is right: [evaluation follows].\n\n**For a change between two thinkers:**\n\nBetween [A] and [B], [event] changed [condition]. So the same question, [shared question], got a new answer: [B's idea].",
+"traps": [
+"A history lecture: half a page on the Civil War. **Fix:** two sentences per thinker, always followed by “this is why…”.",
+"Context as an excuse (“he was a man of his time”). **Fix:** use context to explain, then still evaluate the argument.",
+"Determinism (“the Depression caused Keynes's theory”). **Fix:** say context made the problem urgent; the idea was still the thinker's answer.",
+"“Unicorn” links (deck slide 11): “Herder caused Hitler”. **Fix:** every link needs a date, a reading or an explicit influence. Herder was a cultural pluralist.",
+"Getting dates wrong under pressure. **Fix:** check the thinker finder table in the notes before you write a date."
+],
+"links": [
+{"label": "Lines of influence", "to": "tool-lines"},
+{"label": "Ideas vs interests", "to": "tool-ideas-interests"},
+{"label": "Thinker: Hobbes", "to": "t-hobbes"},
+{"label": "Thinker: Keynes", "to": "t-keynes"},
+{"label": "Thinker: Malthus", "to": "t-malthus"},
+{"label": "Theme: crisis", "to": "theme-crisis"}
+]
+},
+
+{
+"id": "tool-normative",
+"type": "page",
+"section": "tools",
+"title": "Normative vs empirical claims: “is” and “ought”",
+"short": "Normative vs empirical",
+"what": "An **empirical** (analytical) claim says how the world **is**. You can check it against evidence. A **normative** claim says how the world **ought** to be. You judge it by values and consistency. Lecture 1 put both on a continuum: **theory** aims at objectivity (a positive starting point, but never value-free), while **ideology** is openly normative. An ideology (Heywood) ① describes the existing order, ② pictures a good society, and ③ says how to get from ① to ②.",
+"when": [
+"The question says “should”, “ought” or “how should… be overcome?”.",
+"A thinker mixes facts and values (Malthus, Smith, Marx, Aristotle).",
+"Words like “natural”, “just” or “right” appear. Lecture 1: they sound like theory but smuggle in norms.",
+"Two thinkers disagree and you need to say what **kind** of disagreement it is."
+],
+"how": [
+"Split the thinker's argument into its **“is” claims** and its **“ought” claims**.",
+"Test the “is” claims with **evidence and hindsight**: did it happen?",
+"Test the “ought” claims with **values and consistency**: is it fair? does it follow?",
+"Check whether an “ought” is **hiding inside an “is”** (a “natural” hierarchy).",
+"Say whether two thinkers disagree about **facts** or about **values**.",
+"For ideologies, run Heywood's three parts: the picture of today, the good society, the road between."
+],
+"example": {
+"label": "Worked example — Malthus and Aristotle",
+"body": "**Malthus.** His empirical claim is that “the power of population is indefinitely greater than the power in the earth to produce subsistence” (Malthus 2012, 15): population grows geometrically, food only arithmetically. That claim can be tested, and hindsight shows that technology broke the trap. His normative claim is different. Population **ought** to be checked by moral restraint rather than encouraged by poor relief. Data alone cannot settle that; it rests on values about the poor and about responsibility. So an essay can say: **the empirical half failed, but the normative half has to be judged on other grounds.**\n\n**Aristotle.** Some people are “slaves by nature” sounds like an observation about nature. It is really a norm (some should rule, others serve) dressed as a fact. Spotting this move is analysis; just repeating it is description.\n\n**Lecture 1's map:**\n\n| | Aims at | Example |\n|---|---|---|\n| Theory | objectivity, a positive starting point (never value-free) | Waltz's structural theory of war |\n| Ideology | a programme for action: today → good society → the road between | Marx's *Manifesto*; Payne's fascism |"
+},
+"template": "[Thinker]'s argument mixes two kinds of claim.\n\nThe **empirical** claim is that [x] ([source]). This can be checked, and [evidence or hindsight] shows [result].\n\nThe **normative** claim is that we ought to [y]. This rests on the value of [z].\n\nSo even if the empirical claim [fails / holds], the normative claim [still stands / falls with it], because [reason].\n\n**For two thinkers:** A and B do not disagree about the facts of [x]; they disagree about whether [value 1] or [value 2] should come first.",
+"traps": [
+"Refuting a value with a fact, or a fact with a value. **Fix:** match the test to the claim.",
+"Treating economics as value-free. **Fix:** Lecture 1, theory has a viewpoint too; name it.",
+"Calling a thinker “wrong” about an “ought”. **Fix:** write “unconvincing because…” and name the value conflict.",
+"Forgetting that your own thesis is often normative (“should be overcome by…”). **Fix:** say which values you rank first, and why."
+],
+"links": [
+{"label": "Strengths and weaknesses", "to": "tool-evaluate"},
+{"label": "Ideas vs interests", "to": "tool-ideas-interests"},
+{"label": "Thinker: Malthus", "to": "t-malthus"},
+{"label": "Thinker: Aristotle", "to": "t-aristotle"},
+{"label": "Theme: method", "to": "theme-method"}
+]
+},
+
+{
+"id": "tool-lines",
+"type": "page",
+"section": "tools",
+"title": "Continuity and change: lines of influence between thinkers",
+"short": "Lines of influence",
+"what": "Thinkers answer each other. One **builds on** another, **inverts** them, **radicalises** them or **rejects** them. Drawing these lines turns three separate boxes into **one story through time**. That is learning objective 1, “roots and trajectories”, and the top paper's move 8: “Malthus → Club of Rome; Mill → Daly… in the vein of Mill and Marx”.",
+"when": [
+"“How has X changed?”, “trace”, “develop”, “roots of”.",
+"Your thinkers come from different centuries.",
+"You need a red thread that ties the sections together.",
+"The deck's slide 8: show how thinkers “may have been influenced by other thinkers”."
+],
+"how": [
+"Put your thinkers on a **timeline**.",
+"For each pair, choose the **verb**: builds on, sharpens, inverts, radicalises, answers, rejects.",
+"Name **what was kept** and **what was changed**.",
+"Give the **evidence** for the link: a reading, a date, an explicit response.",
+"Draw the whole line in **one sentence** for your introduction and conclusion."
+],
+"example": {
+"label": "Worked example — Hegel → Marx, and Smith → Ricardo → Marx",
+"body": "Marx did not invent history in stages. He took the **dialectic** from Hegel and turned it upside down. For Hegel, ideas drive history. For Marx, the **base** (how people produce, and who owns the means of production) shapes law, politics and ideas. The structure is kept: conflict pushes history to a higher stage. The motor is swapped: matter instead of mind. That inversion is why Marx says philosophers have only interpreted the world; the point is to change it.\n\nThe economic line works the same way. Smith and Ricardo hold a **labour theory of value**. Ricardo adds wages that tend to subsistence. Put together, profit starts to look like value taken from the worker, and Marx builds his theory of exploitation on exactly that **Ricardian** base. Galbraith's quip fits: if Marx and Lenin deserve busts, there should be room in the background for an effigy of Ricardo.\n\n**Lines you can reuse:**\n\n| Line | Verb | What moved |\n|---|---|---|\n| Hegel → Marx | inverts | the dialectic kept; ideas replaced by material conditions |\n| Smith → Ricardo → Marx | builds on, then turns against | the labour theory of value becomes a theory of exploitation |\n| Hobbes → Locke → Rousseau | answers | the contract: absolute sovereign → limited government by consent → the people as sovereign |\n| Herder → Fichte | radicalises | a cultural nation among equals → an exclusive, political German nation |\n| Malthus → Mill → Raworth | reverses the value | a limit as disaster → the stationary state as an ideal → growth inside planetary boundaries |\n| Say's Law → Malthus's gluts → Keynes | revives | demand failure first dismissed, then made central |\n| Montesquieu → Tocqueville | builds on | intermediate bodies as a shield against despotism |\n| Keynes → Hayek, Friedman | rejects | full employment → low inflation as the main goal |"
+},
+"template": "[B] takes over [element] from [A], but changes [element]: where A [x], B [y].\n\nThis shift reflects [context / a new problem].\n\nThe line runs on to [C], who [verb] it by [z].\n\nOver time, [concept] moves from [start] to [end].\n\n**Verb bank:**\n\n- builds on / extends\n- sharpens / radicalises\n- inverts / turns upside down\n- answers / reacts against\n- revives / rediscovers\n- rejects / breaks with",
+"traps": [
+"Claiming influence without evidence (“Locke must have read Aristotle”). **Fix:** write “echoes” or “parallels” unless the reading shows a real link.",
+"A straight-line progress story where everything leads to today. **Fix:** show reversals and dead ends; fascism was “refuted by its own test” in 1945.",
+"The line exists but doesn't answer the question. **Fix:** say what the trajectory proves about the question.",
+"Unicorn links (deck slide 11). **Fix:** Herder → Fichte is documented; Herder → Hitler is not."
+],
+"links": [
+{"label": "Text in context", "to": "tool-context"},
+{"label": "Paradigms: when the line breaks", "to": "tool-paradigms"},
+{"label": "Thinker: Marx", "to": "t-marx"},
+{"label": "Thinker: Ricardo", "to": "t-ricardo"},
+{"label": "Thinker: Herder", "to": "t-herder"},
+{"label": "Theme: markets", "to": "theme-markets"},
+{"label": "Theme: growth", "to": "theme-growth"}
+]
+},
+
+{
+"id": "tool-human-nature",
+"type": "page",
+"section": "tools",
+"title": "Assumptions about human nature: the root of a theory",
+"short": "Human nature",
+"what": "Under almost every political and economic theory there is a **picture of what people are like**. Change the picture and the whole theory changes. Digging out this assumption is one of the fastest ways to **explain why** two thinkers disagree. The notes put it plainly for Hobbes and Grotius: both start from self-preservation, “but they split on human nature, and that split drives everything”.",
+"when": [
+"Thinkers recommend very different states or markets, and you need to say why.",
+"Questions like “Is a strong ruler necessary?” or “Can markets be trusted?”.",
+"Questions about who counts as a full, rational person (Aristotle, Rousseau, Wollstonecraft).",
+"Realism and war: Morgenthau's drive to dominate vs Waltz's structure."
+],
+"how": [
+"Find what the thinker assumes people **want** (safety, gain, glory, sympathy, community).",
+"Find **how rational** they think people are.",
+"Ask: are people **fixed by nature** or **shaped by society**?",
+"Show how the political or economic **solution follows** from that assumption.",
+"Test the assumption: is it **argued** or just **asserted**? Who is **left out** of “human”?"
+],
+"example": {
+"label": "Worked example — Hobbes vs Grotius, and the human-nature map",
+"body": "Hobbes and Grotius both build on self-preservation, yet they reach opposite results. For **Hobbes**, people are competitive, fearful and hungry for glory, and equal enough to kill each other. Life without a common power is “solitary, poore, nasty, brutish, and short”. So covenants without the sword are only words, and only an undivided sovereign can keep the peace. For **Grotius**, people are naturally **sociable** (*appetitus societatis*). So natural law can bind even sovereigns without a world Leviathan. The disagreement about institutions is really a disagreement about human beings.\n\n| Thinker | Picture of people | So… |\n|---|---|---|\n| Hobbes | competitive, fearful, glory-seeking | one undivided sovereign |\n| Grotius | sociable | a law-governed society of states |\n| Locke | social, rational, “born free and equal” | limited government by consent |\n| Rousseau | born free and good, corrupted by society | remake society through the general will |\n| Smith | self-interest **plus** sympathy (*Moral Sentiments*) | markets work inside a framework of justice |\n| Marx | made by the mode of production | change the base and you change people |\n| Wollstonecraft | rational regardless of sex; “femininity” is made by false education | educate women; equal rights |\n| Morgenthau | the drive to dominate (*animus dominandi*) | power politics |\n| Waltz | not needed: structure does the work | anarchy explains war |"
+},
+"template": "[A] and [B] disagree about [solution] because they start from different pictures of human beings.\n\nFor A, people are [x] ([source]). So [solution A] follows.\n\nFor B, people are [y] ([source]). So [solution B] follows.\n\nThe disagreement is therefore not really about [institutions]; it is about [human nature].\n\nWhich picture is more convincing? [evidence / critic / who it leaves out].",
+"traps": [
+"Treating human nature as the whole story. **Fix:** Waltz shows structure can produce war even if no one is evil; mention it as a limit.",
+"Ignoring who is excluded from “human”. **Fix:** Aristotle's “natural slaves”, Rousseau's exclusion of women, and Wollstonecraft's answer.",
+"Quoting “nasty, brutish, and short” as Hobbes's view of people's character. **Fix:** it describes **life in the state of nature**, not human beings.",
+"Reducing Smith to self-interest. **Fix:** *The Theory of Moral Sentiments* adds sympathy and the impartial spectator."
+],
+"links": [
+{"label": "Levels of analysis", "to": "tool-levels"},
+{"label": "The comparison grid", "to": "tool-grid"},
+{"label": "Thinker: Hobbes", "to": "t-hobbes"},
+{"label": "Thinker: Grotius", "to": "t-grotius"},
+{"label": "Thinker: Wollstonecraft", "to": "t-wollstonecraft"},
+{"label": "Theme: human nature", "to": "theme-human-nature"}
+]
+},
+
+{
+"id": "tool-levels",
+"type": "page",
+"section": "tools",
+"title": "Levels of analysis (Waltz) and structure vs agency",
+"short": "Levels of analysis",
+"what": "Where do you look for the cause? Waltz sorted all theories of war into **three “images”**: ① **the individual** (human nature), ② **the state** (its regime, economy, ideology, domestic politics), ③ **the international system** (anarchy, the distribution of power). The move works far beyond war. A related question is **structure vs agency**: do big forces outside people's control decide, or do people's choices, leaders and beliefs?",
+"when": [
+"“Why” questions about war, crises, revolutions or the rise of an idea.",
+"Two thinkers explain the same thing, but in different places.",
+"Structure-minded thinkers (Marx's base, Durkheim's social facts, Waltz) meet agency-minded ones (Weber's meaningful action, Ashbee's ideational entrepreneurs).",
+"You want a clear way to organise a “why” essay."
+],
+"how": [
+"Name the **outcome** you want to explain.",
+"Ask: is the cause in **individuals**, **inside states or societies**, or in the **system**?",
+"Place each thinker on a level.",
+"Ask: **structure** (forces people can't control) or **agency** (choices, leaders, ideas)?",
+"Argue which level does **most of the work** for your question.",
+"Say what that level **cannot** explain."
+],
+"example": {
+"label": "Worked example — Morgenthau vs Waltz on the causes of conflict",
+"body": "Morgenthau explains conflict from the **first image**: “drives to live, to propagate, and to dominate are common to all men”. Waltz moves to the **third**. You don't need evil men to get war. In an anarchic system there is no world police, so “the source of one's own comfort is the source of another's worry” (Waltz 1988, 619). Even states that only want safety arm and fear each other (the security dilemma). The move from human nature to structure lets Waltz explain why war **recurs** among very different regimes. The cost: it cannot explain why **this** state started **this** war. That needs the first or second image again.\n\n**The same tool across the course:**\n\n| Thinker | Level / side | Cause they point to |\n|---|---|---|\n| Morgenthau | 1st image (plus domestic politics) | the drive to dominate |\n| Lenin (Ex 6) | 2nd image | capitalism in its imperialist stage |\n| Waltz | 3rd image | anarchy and the security dilemma |\n| Marx | structure | the base: forces and relations of production |\n| Durkheim | structure | social facts: external, constraining |\n| Weber | agency and meaning | why people act as they do (*Verstehen*) |\n| Ashbee | both | entrepreneurs (agency) vs classes, coalitions, institutions (structure) |"
+},
+"template": "[Outcome] can be explained at three levels.\n\nAt the **individual** level, [thinker] points to [x].\n\nAt the level of the **state or society**, [thinker] points to [y].\n\nAt the level of the **system**, [thinker] points to [z].\n\nI argue that the [level] explanation is strongest for this question, because [reason]. However, it cannot explain [gap], which needs [other level].\n\n**Structure vs agency frame:** [Outcome] was made likely by [structure], but it took [actor]'s choice to [action] for it to happen.",
+"traps": [
+"Mixing levels without noticing. **Fix:** label the level each time you switch.",
+"Pure structure (“capitalism made it happen”). **Fix:** ask who acted and what they believed (Weber).",
+"Pure agency (“Thatcher did it”). **Fix:** Ashbee, entrepreneurs often fail when the context is wrong (Farage campaigned for years before 2016).",
+"Using Waltz outside IR without saying so. **Fix:** write “borrowing Waltz's levels of analysis…”."
+],
+"links": [
+{"label": "Why ideas win: the three families", "to": "tool-traction"},
+{"label": "Human nature as the root", "to": "tool-human-nature"},
+{"label": "Thinker: Waltz", "to": "t-waltz"},
+{"label": "Thinker: Morgenthau", "to": "t-morgenthau"},
+{"label": "Thinker: Durkheim", "to": "t-durkheim"},
+{"label": "Thinker: Weber", "to": "t-weber"},
+{"label": "Theme: international order", "to": "theme-international"}
+]
+},
+
+{
+"id": "tool-ideal-types",
+"type": "page",
+"section": "tools",
+"title": "Ideal types (Weber) and typologies",
+"short": "Ideal types & typologies",
+"what": "An **ideal type** is a deliberately one-sided, purified model that no real case matches exactly (Weber). You use it as a **yardstick**: hold reality up to it and measure the gap. A **typology** sorts cases into a few boxes using clear **criteria**. Both turn a list of examples into analysis. The exam notes put it simply: “Which kinds of…” asks you to **build a typology**, not to list examples.",
+"when": [
+"“Which kinds of…?” questions.",
+"“Is X really a Y?” (Was Franco's Spain fascist? Is this party populist?)",
+"Comparing regimes, types of action or ideologies.",
+"You have many examples and need to sort them."
+],
+"how": [
+"Pick a typology from the course, or build one from **two clear criteria**.",
+"State the **criteria** for each box.",
+"Place your cases in the boxes.",
+"Discuss the cases that **don't fit**. That is where the analysis happens.",
+"Say what the typology **shows** that a plain list would hide."
+],
+"example": {
+"label": "Worked example — was Franco's Spain fascist? (Payne's three Rights)",
+"body": "Payne defines fascism as “a form of organic revolutionary ultra-nationalism seeking national rebirth, based on a primarily vitalist and non-rationalist philosophy…” (Payne 2003, 124). That definition works as an **ideal type**. Franco's core coalition was authoritarian and violent, but it was socially elitist, religious, not revolutionary, and weak at mass mobilisation. Held against the yardstick, it sits in Payne's **radical right**, not in fascism. The typology also explains an outcome: authoritarian regimes had no built-in drive to expand, which is why Franco and Salazar died in their beds, while mobilisation regimes went to war.\n\n**Typologies you already have:**\n\n| Typology | Criteria | Boxes |\n|---|---|---|\n| Aristotle's six constitutions | who rules (one, few, many) × in whose interest | monarchy / tyranny · aristocracy / oligarchy · *politeia* / democracy |\n| Montesquieu's governments | nature (who rules, how) + principle (the passion that sustains it) | republic: virtue · monarchy: honour · despotism: fear |\n| Weber's types of action | what drives the action | traditional · affectual · value-rational · instrumental-rational |\n| Payne's three Rights | revolutionary? mass mobilisation? cult of violence? | fascism · radical right · moderate authoritarian right |\n| Approaches to populism | what *kind of thing* populism is | discourse (Laclau) · style · thin-centred ideology (Mudde & Kaltwasser) · strategy (Weyland) · moral anti-pluralism (Müller) |"
+},
+"template": "To sort [cases], I use [typology / ideal type] ([source]). It distinguishes [boxes] by [criteria].\n\n[Case 1] fits [box], because [criterion].\n\n[Case 2] is harder: it has [trait] but lacks [trait].\n\nThis gap shows [insight].\n\nAn ideal type is a yardstick, so no real case has to match it perfectly.",
+"traps": [
+"Treating an ideal type as a description of a real case. **Fix:** write “measured against the ideal type…”.",
+"Listing examples under “which kinds of”. **Fix:** name the **criterion** that makes them kinds.",
+"Too many boxes. **Fix:** 3–4 boxes is enough for an exam essay.",
+"Using a typology without saying whose it is. **Fix:** cite it (Payne 2003; Mudde and Rovira Kaltwasser 2013)."
+],
+"links": [
+{"label": "Define the key concept", "to": "tool-concept"},
+{"label": "Thinker: Weber", "to": "t-weber"},
+{"label": "Thinker: Montesquieu", "to": "t-montesquieu"},
+{"label": "Thinker: Aristotle", "to": "t-aristotle"},
+{"label": "Thinker: Mudde & Kaltwasser", "to": "t-mudde-kaltwasser"},
+{"label": "Theme: democracy", "to": "theme-democracy"}
+]
+},
+
+{
+"id": "tool-paradigms",
+"type": "page",
+"section": "tools",
+"title": "Paradigms, anomalies, lacunae, antinomies: why ideas rise and fall",
+"short": "Paradigms & anomalies",
+"what": "A **paradigm** is “a framework of thought” (Kuhn): a whole taken-for-granted way of seeing, not a single theory. Peter Hall applied it to economic policy. A **policy paradigm** fixes three things: the **goals**, the **nature of the problem**, and the **instruments**. It holds until facts pile up that it can't handle. Ashbee gives three words for the weak spots: an **anomaly** (a fact the idea can't explain), a **lacuna** (a gap it says nothing about), an **antinomy** (two parts of the idea that clash).",
+"when": [
+"“Why did X lose (or gain) influence?”, “the rise and fall of…”.",
+"Economic ideas changing after crises: the 1930s, the 1970s, 2008.",
+"You want sharp words for weaknesses in a theory.",
+"A “how and why has X changed?” question needs a “why” engine."
+],
+"how": [
+"Name the paradigm and fill in Hall's three parts: **goals, problem, instruments**.",
+"Name the weak spot: an **anomaly**, a **lacuna** or an **antinomy**.",
+"Trace the response in Hall's three orders: **1st** = new settings, **2nd** = new tools, **3rd** = new goals.",
+"Show the **rival** that explained the anomaly.",
+"Mark the moment the **goals** changed, and the political event that settled it.",
+"Evaluate: was it the idea, the actors or power? Test against a counter-case (2008: a crisis without a shift)."
+],
+"example": {
+"label": "Worked example — stagflation and the fall of Keynesianism (Ashbee)",
+"body": "Post-war Keynesianism aimed at **full employment**, saw the problem as **too little demand**, and used **fiscal policy**. In practice it ran on the **Phillips curve**, a menu that traded a bit more inflation for a bit less unemployment. In the 1970s inflation and unemployment rose **together**. That was an **anomaly**: the paradigm said it could not happen. Governments first changed settings (1st order), then tried new tools (2nd order). Both failed. By 1976 a Labour Prime Minister, Callaghan, told his own party: “You cannot now, if you ever could, spend your way out of a recession” (Ashbee, PET Lecture 14, 2026, slide 36). Friedman's theory of expectations had predicted the anomaly, so the rival was ready. In 1979 the **goal** itself changed, from full employment to low inflation: a 3rd-order shift to neoliberalism.\n\n**The three weak spots, kept apart:**\n\n| Word | Means | Course example |\n|---|---|---|\n| **Anomaly** | the world does something the idea forbids | stagflation for the Phillips curve |\n| **Lacuna** | a gap: the idea says nothing about it | Marx on how a post-revolutionary society is governed |\n| **Antinomy** | two parts of the idea clash | Marxism: the state withers away **and** a dictatorship of the proletariat |"
+},
+"template": "**The paradigm-change chain (fill the slots)**\n\n1. The dominant paradigm was [name]. Its goal was [x], it saw the problem as [y], and its instrument was [z].\n2. It had traction because [idea / sellers / coalition].\n3. Its weak spot was [anomaly / lacuna / antinomy]: [what].\n4. First, policymakers [1st-order fix]; then they [2nd-order fix]. Both failed.\n5. A rival, [name], could explain [the anomaly], and [entrepreneurs / coalition] carried it.\n6. The goals changed in [year / event]: a third-order shift.\n7. But [evaluation]: was it the better idea, or the stronger backers?",
+"traps": [
+"Calling every idea a “paradigm”. **Fix:** a paradigm is a taken-for-granted framework of goals, problem and tools.",
+"Mixing up the three words. **Fix:** lacuna = missing, antinomy = clashing inside, anomaly = the world doesn't fit.",
+"Assuming a crisis automatically brings a shift. **Fix:** 2008 was a crisis without a paradigm shift; you also need a rival, sellers and a coalition.",
+"Using it only for economics. **Fix:** it also works for fascism (defeat as the anomaly that killed it) and for populism (a response to neoliberal lacunae)."
+],
+"links": [
+{"label": "Why ideas win: the three families", "to": "tool-traction"},
+{"label": "Internal tension (antinomies)", "to": "tool-immanent"},
+{"label": "Thinker: Ashbee", "to": "t-ashbee"},
+{"label": "Thinker: Keynes", "to": "t-keynes"},
+{"label": "Thinker: Friedman", "to": "t-friedman"},
+{"label": "Theme: crisis", "to": "theme-crisis"},
+{"label": "Theme: method", "to": "theme-method"}
+]
+},
+
+{
+"id": "tool-traction",
+"type": "page",
+"section": "tools",
+"title": "Why ideas win: ideas, entrepreneurs, structures (Ashbee)",
+"short": "Why ideas win",
+"what": "Ashbee's central question: why do some ideas gain traction while others stay at the margins? He gives **three families** of explanation. ① **Ideational qualities** (internal): the idea is simple, emotive, or rests on everyday images. ② **Ideational entrepreneurs** (external): skilled people sell it. ③ **Structures and context** (external): it serves dominant classes or coalitions, is backed by interests and written into institutions, or fits a changed context. Marks come from **weighing** the three, not listing them.",
+"when": [
+"“Why did X become dominant?” or “Why did X lose influence?”.",
+"The same idea is strong in one place and weak in another.",
+"You want to explain **timing**: why now, and not earlier?",
+"You want to show the examiner you can separate “good idea” from “strong idea”."
+],
+"how": [
+"State the puzzle: which idea, where, when.",
+"Run family 1: what in the **idea itself** made it attractive (or weak)?",
+"Run family 2: **who sold it**, and how?",
+"Run family 3: which **class, coalition, interest or institution** carried it? Did the **context** change?",
+"Weigh them: which was **decisive** here? If the idea stayed the same but its influence changed, the answer is external.",
+"Separate **traction** from **truth**: an idea can win because it feels true."
+],
+"example": {
+"label": "Worked example — why has populism gained traction? (Ashbee's case 1)",
+"body": "Ashbee runs all three families on populism. **Ideationally**, insider/outsider and anti-elite ideas arguably have an innate appeal: “the pure people vs the corrupt elite” names a villain and flatters the listener. **Entrepreneurs** such as Trump, Le Pen, Orbán and Farage are skilled communicators who dominate media attention. **Structurally**, there is economic decline in de-industrialised regions, weak state capacity and weak mainstream parties. The weighing is where the marks are. The anti-elite story is old (the US People's Party of the 1890s), so the idea alone **cannot explain timing**. The best argument is that structure explains **why now**, and the entrepreneurs explain **what form** it took.\n\n**A second test of traction vs truth:** austerity won support after 2010 through a household image (“families can't spend beyond their means”), even though a state in a slump is not like a household. High traction, weak evidence."
+},
+"template": "Why did [idea] gain traction in [place / period]? Three explanations compete.\n\n**The idea itself:** [simple / emotive / everyday image].\n\n**Its sellers:** [entrepreneurs] turned it into [slogan / programme].\n\n**The structures behind it:** [class / coalition / interest / institution / changed context].\n\nThe decisive factor was [x], because [the idea was constant but its influence varied / the timing / the place].\n\nThis also shows that traction is not the same as truth: [evidence].",
+"traps": [
+"Listing all three families with no verdict. **Fix:** say which was decisive, and why.",
+"The “great person” fallacy. **Fix:** check whether the entrepreneur failed before the context changed.",
+"Treating ideas as mere masks for interests. **Fix:** “Power, not economic theory, created neoliberalism” is one side; weigh it against the theory that predicted stagflation.",
+"Confusing a strong idea with a good one. **Fix:** test it separately (coherent? fits the evidence?)."
+],
+"links": [
+{"label": "Paradigms and anomalies", "to": "tool-paradigms"},
+{"label": "Ideas vs interests", "to": "tool-ideas-interests"},
+{"label": "Strengths and weaknesses", "to": "tool-evaluate"},
+{"label": "Thinker: Ashbee", "to": "t-ashbee"},
+{"label": "Thinker: Mudde & Kaltwasser", "to": "t-mudde-kaltwasser"},
+{"label": "Theme: democracy", "to": "theme-democracy"}
+]
+},
+
+{
+"id": "tool-ideas-interests",
+"type": "page",
+"section": "tools",
+"title": "Interests vs ideas: base and superstructure vs Weber's switchmen",
+"short": "Ideas vs interests",
+"what": "This is the course's opening puzzle (Lecture 1): do **ideas** move history, or do **material interests**? **Marx**: the economic base shapes the superstructure of law, politics and ideas, so ask whose interest an idea serves. **Weber**: “Interests (material and ideal), not ideas, dominate directly the actions of men. Yet the ‘images of the world’ created by these ideas have very often served as switches determining the tracks on which the dynamism of interests kept actions moving” (quoted in Morgenthau, ch. 1, pp. 10–12 of the course extract). **Keynes** goes furthest: “the world is ruled by little else” than ideas (Keynes [1936] 1964, 383).",
+"when": [
+"“Why did X change?”, “What drives history?”, “Do ideas change the world?”.",
+"You explain why an idea won, and need a deeper “why” than the events.",
+"Marx, Weber, Gramsci (hegemony), Keynes's last chapter, or Ashbee's “power, not economic theory”."
+],
+"how": [
+"Ask **Marx's question**: whose economic interest does this idea serve, and which mode of production produced it?",
+"Ask **Weber's question**: did the idea change **how people acted**, setting the tracks?",
+"Find evidence for each: who gained, and did the beliefs come **before** the interests?",
+"Weigh: which came first in this case, the interest or the idea?",
+"Take a position, and keep the other side as your counter-argument."
+],
+"example": {
+"label": "Worked example — why did capitalism arise in the West? (Marx vs Weber)",
+"body": "Marx answers from the **base**: new forces and relations of production created a capitalist class, and the ruling ideas of the age became the ideas of that class. Weber answers that a **religious idea** helped set the tracks. The Protestant ethic, with its sense of a calling and of success as a sign of grace, produced the methodical work and saving that the spirit of capitalism needed. Weber is not simply the anti-Marx. He agrees that interests drive the train; his point is that ideas decide which track it runs on. An essay can use this to argue that **ideas matter most at turning points**, when the tracks are being switched.\n\n**Use it on the present too:** a magazine headline on Ashbee's slides says “Power, Not Economic Theory, Created Neoliberalism”. That is the Marx side. The Weber side is that Friedman's theory explained stagflation and told the new coalition what to do."
+},
+"template": "One explanation of [change] starts from interests: [idea] served [class / group], because [how it benefited them] ([source]).\n\nAnother starts from ideas: [idea] changed how [actors] understood [problem], and so set the tracks for [outcome] ([source]).\n\nIn this case, the [interest / idea] explanation is stronger, because [evidence: timing, who gained, who believed].\n\nBut the other side still matters: [qualification].",
+"traps": [
+"Reductionism: “ideas are just masks for interests”. **Fix:** show a case where the idea came first or changed behaviour.",
+"Idealism: ideas floating free. **Fix:** Schmidt via Ashbee, ideas are “not simply ideas floating above the fray”; show who carried them.",
+"Treating Weber as anti-Marx. **Fix:** quote the switchmen line, which keeps interests as the motor.",
+"Forgetting the softer reading of base and superstructure. **Fix:** note that the superstructure can react back on the base."
+],
+"links": [
+{"label": "Why ideas win: the three families", "to": "tool-traction"},
+{"label": "Text in context", "to": "tool-context"},
+{"label": "Thinker: Marx", "to": "t-marx"},
+{"label": "Thinker: Weber", "to": "t-weber"},
+{"label": "Thinker: Keynes", "to": "t-keynes"},
+{"label": "Theme: method", "to": "theme-method"}
+]
+},
+
+{
+"id": "tool-pol-econ",
+"type": "page",
+"section": "tools",
+"title": "Economic vs political lens: joining both sides",
+"short": "Political + economic lens",
+"what": "PET joins two disciplines. The course plan stresses “the evolution of economics and political science as social sciences, and the disciplinary division between them”. Both examiners read every paper: JL teaches mostly the economic and historical side, BAP mostly political theory. The joint between the two halves is the **state–market relation**: who decides, the sovereign, the people or the market? Most thinkers have a political answer **and** an economic answer, and the two usually fit together. Some questions demand both: Q3 (2022) required “both political and economic aspects”.",
+"when": [
+"The question says “political and economic”, or names a concept with two sides (state, freedom, crisis, inequality).",
+"Your plan uses only political thinkers, or only economists.",
+"You want one link that holds the whole essay together."
+],
+"how": [
+"For each thinker, write their **political** claim: who rules, and how power is limited.",
+"Write their **economic** claim: what the state should do in the economy.",
+"Find the **link** between the two (e.g. Friedman: economic freedom is a condition of political freedom).",
+"Organise each section **around the link**, not by discipline.",
+"Check: does every section touch **both** sides?"
+],
+"example": {
+"label": "Worked example — does economic freedom protect political freedom? (Friedman vs Keynes)",
+"body": "Friedman argues that economic freedom is a **condition** of political freedom: markets spread power out, so the state cannot control everyone's living. Yet he admits the link is not automatic. Fascist Italy and Spain show that capitalism is “necessary but not sufficient” for freedom (Friedman 1962, 10). Keynes starts from the **same value** and reaches the opposite policy. Capitalism's two faults, its failure to provide full employment and its arbitrary and unequal distribution (Keynes [1936] 1964, 372), threaten the system itself, so limited central controls are the only way to **preserve** individual freedom. The political goal is shared; the economic diagnosis splits them. That is the link to argue about.\n\n**Political and economic answers side by side:**\n\n| Thinker | Political | Economic | The link |\n|---|---|---|---|\n| Mercantilists | the nation-state's power | regulate trade, run a surplus | wealth = power |\n| Smith | sovereign with three duties (defence, justice, public works) | natural liberty | justice is the precondition of the market |\n| Mill | representative government | distribution is “a matter of human institution” | the people can choose the distribution |\n| Marx | the state as class rule | exploitation in capitalism | the base shapes the state |\n| Hayek | rule of law | against central planning | planning leads to serfdom |\n| Keynes | liberal democracy | demand management | controls save freedom |"
+},
+"template": "[Thinker]'s political claim is that [x]. Their economic claim is that [y].\n\nThe two are linked: [link].\n\nFor [Thinker B], the same link runs the other way: [z].\n\nSo the disagreement is not between politics and economics; it is about [the state–market relation].\n\n**Check line for every section:** Political side: [ ] Economic side: [ ] Link stated: [ ]",
+"traps": [
+"Two essays glued together: a political half, then an economic half. **Fix:** join the halves in every section through the state–market link.",
+"Dropping one side when the question requires both. **Fix:** read the constraint as part of the question; it is a requirement, not a hint.",
+"Smith as a pure laissez-faire thinker. **Fix:** he gives the sovereign real duties and attacks merchants who capture the state.",
+"Treating economists as non-political. **Fix:** every economic theory implies a view of what the state should be."
+],
+"links": [
+{"label": "The comparison grid (row 5)", "to": "tool-grid"},
+{"label": "Thinker: Smith", "to": "t-smith"},
+{"label": "Thinker: Friedman", "to": "t-friedman"},
+{"label": "Thinker: Keynes", "to": "t-keynes"},
+{"label": "Thinker: Hayek", "to": "t-hayek"},
+{"label": "Theme: markets", "to": "theme-markets"},
+{"label": "Theme: the state", "to": "theme-state"}
+]
+},
+
+{
+"id": "tool-immanent",
+"type": "page",
+"section": "tools",
+"title": "Immanent critique: find the internal tension",
+"short": "Internal tension",
+"what": "**Immanent critique** judges a theory **by its own standards**. Instead of attacking from outside (“I don't share his values”), you show that the theory's own premises don't support its conclusion, or that two parts of it pull against each other. Ashbee's first test, “Is it coherent?”, asks exactly this: does it proceed logically, step by step, from its foundational assumptions? It is the strongest critique, because the thinker can't brush it off.",
+"when": [
+"You want to evaluate a thinker sharply, not just disagree with them.",
+"A thinker holds two commitments at once (liberty and utility; equality and difference).",
+"An ideology makes a jump (from cultural nation to political state).",
+"An idea sets its own test and fails it (fascism)."
+],
+"how": [
+"State the theory's **own goal or premise**.",
+"Follow the argument **step by step**.",
+"Find the **jump** (a step that doesn't follow) or the **clash** (two parts that can't both hold).",
+"Show the **consequence**: what breaks?",
+"Give the **best defence** the thinker or their defenders could make.",
+"Give your verdict: does the defence work?"
+],
+"example": {
+"label": "Worked example — Breuilly's “sleight of hand” in nationalism",
+"body": "Nationalist ideology uses the word “nation” in **three incompatible ways**: a unique cultural community, a society that should have its own state, and the body of citizens. Breuilly shows the jump: “Nationalist ideology never makes a rational connection between the cultural and the political concept of the nation because no such connection is possible. Instead, by a sort of sleight of hand dependent upon using the same term, ‘nation’, in different ways, it appears to demonstrate … that each nation should have its nation-state” (Breuilly 1994, 109). The irony is internal: the claim to be **unique** is used to demand a state **just like any other**. The critique works without rejecting nationalism's values. It shows that its own argument doesn't go through.\n\n**More internal tensions in the course:**\n\n| Thinker / idea | The tension |\n|---|---|\n| J. S. Mill | liberty is grounded in utility, so what stops a majority from calculating that overriding one person raises total happiness? |\n| Wollstonecraft's dilemma (Pateman) | demand equality and women's care work counts for nothing; demand recognition of difference and they are sent back home |\n| Fascism | truth = successful action, so defeat refuted it: “they had failed completely at their own test” (Payne) |\n| Marxism | the state should wither away, yet the road there is a dictatorship of the proletariat |\n| Neoliberalism | a minimal state that needs a strong state to break unions and enforce markets |"
+},
+"template": "By its own standard, [theory] aims to [goal / premise].\n\nBut its argument moves from [step A] to [step B] without [missing link].\n\nAs a result, [consequence: what breaks].\n\n[Thinker / defender] could reply that [best defence].\n\nThis defence [works / only partly works], because [reason].",
+"traps": [
+"Calling any disagreement a contradiction. **Fix:** show that **both** sides of the tension are inside the theory itself.",
+"Leaving out the defence. **Fix:** Mill answers with “utility in the largest sense… of man as a progressive being”; deal with it.",
+"Turning the critique into a takedown. **Fix:** a tension can be productive. Wollstonecraft holds both routes because she is reaching for a new idea of citizenship.",
+"Quoting the critic without the original. **Fix:** give the thinker's own words first, then the critic's."
+],
+"links": [
+{"label": "Paradigms: antinomies and lacunae", "to": "tool-paradigms"},
+{"label": "Strengths and weaknesses", "to": "tool-evaluate"},
+{"label": "Thinker: J. S. Mill", "to": "t-js-mill"},
+{"label": "Thinker: Wollstonecraft", "to": "t-wollstonecraft"},
+{"label": "Thinker: Herder", "to": "t-herder"},
+{"label": "Theme: nation", "to": "theme-nation"},
+{"label": "Theme: gender", "to": "theme-gender"}
+]
+},
+
+{
+"id": "tool-actually-existing",
+"type": "page",
+"section": "tools",
+"title": "The book vs the practice: “actually existing” ideas",
+"short": "Book vs practice",
+"what": "Every idea has its **founding texts** and its **“actually existing”** forms: the versions parties and governments really put into practice (Ashbee). The two are never the same. Ideas “can be stable” but are “shaped and continuously reshaped by day-to-day politics and practices”. They are “not simply ideas floating above the fray” (Schmidt, quoted by Ashbee). Thatcher's neoliberalism is not Hayek's book. Stalin's state is not Marx's. The Phillips curve is not Keynes's *General Theory*.",
+"when": [
+"You judge whether an idea “failed” or “succeeded”.",
+"“Is X back?” questions about today.",
+"Comparing a thinker with a regime that claimed them (Marx and the USSR, Gentile and Nazi “concrete chaos”).",
+"Italian Fascism vs German Nazism: the same family in different settings."
+],
+"how": [
+"Say **which version** of the idea you are discussing: the book or a practice.",
+"Give the founding text's claim (with a quote).",
+"Give what the practice actually did.",
+"Name the **gap** between them.",
+"Decide what the success or failure tells you about: **the practice**, or **the idea itself**?",
+"Name the move when defenders exclude every failure (“that wasn't real…”)."
+],
+"example": {
+"label": "Worked example — Keynes vs the Phillips curve",
+"body": "Post-war governments ran Keynesianism through the **Phillips curve**, a menu that traded inflation against unemployment. Keynes himself never drew it. A. W. Phillips found the pattern in British data in 1958, and US economists turned it into a policy menu. When stagflation broke the menu in the 1970s, critics declared Keynesianism refuted. Defenders replied that the **actually existing** version had failed, not Keynes: he never recommended permanent deficits in a boom. An essay that says which version it is testing avoids both mistakes: blaming the book for everything done in its name, and letting defenders off the hook every time.\n\n**Three “actually existing” pairs on Ashbee's slides:**\n\n| Idea | The book | The practice |\n|---|---|---|\n| Neoliberalism | Hayek, *The Road to Serfdom* (1944) | Thatcher and Reagan: free-market rhetoric plus a strong state |\n| Fascism | *Mein Kampf*; Gentile's total state | Nazi Germany vs Fascist Italy: “different forms in different settings” |\n| Marxism | Marx | Lenin, Stalin, Trotsky, Luxemburg, Mao, Che, each claiming to be the real one |"
+},
+"template": "When I discuss [idea], I mean [the founding text / the practice of …], because [reason].\n\nThe founding text ([thinker]) says [x] ([source]).\n\nThe practice ([government / period]) did [y].\n\nSo the [failure / success] of [practice] tells us about [the practice / the idea itself], because [the gap mattered / the gap was small].",
+"traps": [
+"The “no true Scotsman” move: defenders exclude every failure. **Fix:** name the move and ask what would count as a test.",
+"Blaming the book for everything done in its name. **Fix:** show the steps from text to practice.",
+"Forgetting to say which version you mean. **Fix:** one sentence in the introduction does it."
+],
+"links": [
+{"label": "Paradigms and anomalies", "to": "tool-paradigms"},
+{"label": "Present-day application", "to": "tool-present"},
+{"label": "Thinker: Ashbee", "to": "t-ashbee"},
+{"label": "Thinker: Hayek", "to": "t-hayek"},
+{"label": "Thinker: Marx", "to": "t-marx"},
+{"label": "Thinker: Keynes", "to": "t-keynes"}
+]
+},
+
+{
+"id": "tool-present",
+"type": "page",
+"section": "tools",
+"title": "Present-day application: link a thinker to today",
+"short": "Present-day link",
+"what": "The deck's **optional** section asks you to discuss your findings' “relevance to one or more present day political and/or economic issues of your own choosing, critically assessing the application of political and economic concepts and theories in current public discourse” (Lund, PET Exam Workshop, 2026, slide 14). The key word is **critically**: show where the old idea **illuminates** today's issue and where it **misleads**. The top paper didn't write a separate section; it wove the present into its hook and conclusion.",
+"when": [
+"You have time left and a strong case from the course.",
+"Your hook already uses a current event, so the conclusion can return to it.",
+"The conclusion asks how to use your findings “in a broader perspective”.",
+"Course cases: tariffs and “Is mercantilism back?”, populism, Russia and Ukraine, 2008 and austerity, climate and green growth, inequality."
+],
+"how": [
+"Pick **one** current issue, not five.",
+"Name the **concept** from your analysis that you will apply.",
+"Show where the old idea **illuminates** the issue.",
+"Show where it **misleads**: a different context, or an actually existing form.",
+"Tie it back to your thesis in **one sentence**."
+],
+"example": {
+"label": "Worked example — “Is mercantilism back?” (Ghani 2018 and Smith)",
+"body": "Ghani argues that Trump-era tariffs and “America First” revive mercantilism: protect domestic industry, run a trade surplus, treat trade as rivalry. Smith's critique **illuminates** the case. He asked who gains when merchants capture the state, and argued that trade is mutually beneficial when countries specialise. The tit-for-tat retaliation Ghani describes is the self-defeating spiral that Smith and Hume predicted. But the label also **misleads**. Old mercantilism measured wealth in bullion and colonies; nobody today is stockpiling silver. So the concept fits the **logic** (zero-sum, surplus-seeking, industry-protecting) better than the details. That is the critical assessment the deck asks for."
+},
+"template": "**One paragraph (or a short section)**\n\nMy findings matter for a current debate: [issue].\n\n[Concept] from [thinker] helps explain [aspect], because [link].\n\nBut the application has limits: today [difference in context].\n\nSo the old idea fits [part] better than [part].\n\nThis supports my claim that [thesis].\n\n**Hooks the course gives you:**\n\n- Tariffs and trade wars: Ghani (M3), Smith vs mercantilism, List.\n- Russia's war on Ukraine: Grotius's just war, geopolitics (Ex 6), realism (M12).\n- Populism and attacks on institutions: Tocqueville, Mill, Schmitt, Mudde & Kaltwasser.\n- 2008, stimulus and austerity: Keynes vs Hayek and Friedman (M11, Ex 7, M14).\n- Climate and green growth: Malthus, Mill, Jevons, Raworth (Ex 4, Ex 9).\n- Inequality and oligarchy: Tocqueville, Marx, Mill, Piketty (Ex 9).",
+"traps": [
+"A news report instead of analysis. **Fix:** every sentence about today needs a concept from the course.",
+"Five issues in one page. **Fix:** one issue, done critically.",
+"Putting words in dead mouths (“Smith would have hated Trump”). **Fix:** write “Smith's argument implies…”.",
+"Letting the optional part eat the analysis. **Fix:** keep it to about 5–10% of the paper, or weave it into the hook and the conclusion.",
+"Facts about today you can't back up in an open-book sit-in. **Fix:** use cases the course already covered."
+],
+"links": [
+{"label": "The book vs the practice", "to": "tool-actually-existing"},
+{"label": "How to write the optional section", "to": "w-present"},
+{"label": "Thinker: Smith", "to": "t-smith"},
+{"label": "Thinker: Raworth", "to": "t-raworth"},
+{"label": "Theme: markets", "to": "theme-markets"},
+{"label": "Theme: growth", "to": "theme-growth"}
+]
+},
+
+{
+"id": "tool-evaluate",
+"type": "page",
+"section": "tools",
+"title": "Strengths and weaknesses: evaluating a thinker (and your own account)",
+"short": "Strengths & weaknesses",
+"what": "To evaluate is to **judge whether an argument holds up**, and on what grounds. Ashbee's tests give you the words: Is it **coherent** (do the conclusions follow from its assumptions)? Is it **comprehensive** (does it fit the evidence)? How does it stand against **competing ideas**? Does it have **lacunae** or **antinomies**? Is it **resilient**? The top paper adds **hindsight** and **critics** (move 7). The deck's conclusion slide then turns the test on **you**: “What are the strengths and weaknesses of your account?” (Lund, PET Exam Workshop, 2026, slide 15).",
+"when": [
+"In every analysis section: after you present a thinker, judge them.",
+"In the conclusion: the strengths and weaknesses of **your** account (required).",
+"Questions with “discuss”, “assess”, “evaluate”, “to what extent”."
+],
+"how": [
+"Pick **2–3 tests** per thinker. Don't run all six on everyone.",
+"**Coherence:** do the conclusions really follow from the premises?",
+"**Comprehensiveness:** does it fit the evidence? Use hindsight.",
+"Bring **one critic** from the course.",
+"Give a **verdict**: holds up / holds up partly / fails, and on which point.",
+"In the conclusion, run the same tests on **your own essay**: what does your choice of thinkers show well, and what does it miss?"
+],
+"example": {
+"label": "Worked example — Malthus and Marx under test",
+"body": "**Malthus** is coherent: if population grows geometrically and food arithmetically, a check must come. But he is not comprehensive. With hindsight, his scepticism about technology was ill-placed, as the top paper notes with World Bank data. **Verdict:** a valid argument from a premise history disproved.\n\n**Marx** is often praised as highly coherent: one logic runs from base to superstructure to revolution. Ashbee's five questions test whether he is comprehensive. Did he underestimate capitalism's resilience? The growth of a middle class? Did revolution come in agrarian Russia and China instead of Britain and Germany? Did he leave post-revolutionary government blank (a lacuna)? **Fair verdict:** largely not comprehensive. But defenders reply that he described tendencies, not timetables, and that the welfare state was itself a response to the “spectre” of socialism.\n\n**Your own account (conclusion):** “Focusing on four canonical thinkers shows the long trajectory clearly, but it underplays non-Western and female voices.”"
+},
+"template": "**Verdict on a thinker**\n\n[Thinker]'s argument is [coherent / not coherent]: [premise] [does / does not] lead to [conclusion].\n\nIt is less convincing on [comprehensiveness]: [evidence / hindsight / critic] shows [problem].\n\nOn balance, [thinker] is right about [x] but not about [y].\n\n**Strengths and weaknesses of your account (conclusion)**\n\nThe strength of this account is that [selection / lens] shows [what it shows clearly].\n\nIts weakness is that it leaves out [thinker / perspective / period], so [what it may miss].\n\nA fuller answer would add [x].",
+"traps": [
+"A list of strengths and weaknesses with no verdict. **Fix:** end with “on balance…”.",
+"Judging only by today's values. **Fix:** judge first by the thinker's own goals and the evidence, then add your view.",
+"Confusing traction with truth. **Fix:** austerity and the Laffer curve won support their evidence didn't earn.",
+"Forgetting the strengths and weaknesses of **your** account. **Fix:** the deck asks for it; the top paper skipped it, so it's an easy way to beat it."
+],
+"links": [
+{"label": "Internal tension", "to": "tool-immanent"},
+{"label": "Counter-argument and rebuttal", "to": "tool-counter"},
+{"label": "How to write the conclusion", "to": "w-conclusion"},
+{"label": "Thinker: Malthus", "to": "t-malthus"},
+{"label": "Thinker: Marx", "to": "t-marx"},
+{"label": "Thinker: Ashbee", "to": "t-ashbee"}
+]
+},
+
+{
+"id": "tool-counter",
+"type": "page",
+"section": "tools",
+"title": "Counter-argument and rebuttal",
+"short": "Counter-argument",
+"what": "A strong essay **meets the best objection** to its own thesis. The Sussex guide the deck recommends says: find at least one counter-argument, acknowledge it, and show why it is weaker. The Iowa guide adds: use evidence to answer opposing interpretations. Handled well, the counter-argument makes your thesis **sharper**, not weaker.",
+"when": [
+"Once or twice per essay, usually near the end of a section or before the conclusion.",
+"Your thesis has an obvious rival in the course (Keynes vs Hayek, Marx vs Weber, ideas vs power).",
+"Your claim sounds too neat."
+],
+"how": [
+"State the **strongest** objection to your thesis, fairly.",
+"Give its **best evidence**: a thinker, a quote or a fact.",
+"**Concede** what is right in it.",
+"**Rebut**: show why your claim still holds. Narrow it, re-weigh it, or show the objection answers a different question.",
+"Say what your thesis looks like **after** the objection. It is usually more precise."
+],
+"example": {
+"label": "Worked example — why did neoliberalism win in the 1970s?",
+"body": "**Thesis:** neoliberalism won because its theory explained the anomaly Keynesianism couldn't: Friedman's expectations argument had predicted stagflation.\n\n**Counter:** “Power, not economic theory, created neoliberalism”, as a headline on Ashbee's slides puts it (Ashbee, PET Lecture 14, 2026, slide 44). The Winter of Discontent (1978–79) discredited the unions; Reagan's firing of the striking air-traffic controllers (1981) and the defeat of the British miners' strike (1984–85) broke them. Power shifted from labour to capital, especially finance.\n\n**Concede:** the shift in power explains **when** the new ideas could be imposed, and whom they served.\n\n**Rebut:** power alone doesn't explain **why this** idea was chosen. A coalition needs a theory that tells it what to do, and only monetarism explained the anomaly.\n\n**Sharper thesis:** the theory decided **which** paradigm replaced Keynesianism; the shift in power decided **when**."
+},
+"template": "One could object that [counter-argument] ([source]).\n\nThis has force: [concession].\n\nBut [rebuttal], because [evidence].\n\nSo my claim needs one qualification: [refined thesis].\n\n**Rebuttal moves (pick one):**\n\n- **Narrow:** the objection holds for [cases], but not for [my cases].\n- **Re-weigh:** both matter, but [x] was decisive because [reason].\n- **Different question:** the objection explains [when / who], not [why / what].",
+"traps": [
+"A straw man (a weak version of the other side). **Fix:** give the objection its best evidence.",
+"Leaving the counter hanging with no answer. **Fix:** always concede, then rebut.",
+"Five objections. **Fix:** one or two strong ones.",
+"Changing your thesis completely after the counter. **Fix:** refine it, don't abandon it, or your essay loses its line."
+],
+"links": [
+{"label": "Strengths and weaknesses", "to": "tool-evaluate"},
+{"label": "Ideas vs interests", "to": "tool-ideas-interests"},
+{"label": "Building a thesis", "to": "w-thesis"},
+{"label": "Thinker: Friedman", "to": "t-friedman"},
+{"label": "Thinker: Ashbee", "to": "t-ashbee"}
+]
+},
+
+{
+"id": "tool-match",
+"type": "page",
+"section": "tools",
+"title": "Match the tool to the question",
+"short": "Tool finder",
+"what": "Read the **question words** first. Each one asks for a certain kind of analysis, and a few tools fit it best. Pick the first tool in the row, add one or two more, and you have a plan. Tools 1 (argument), 2 (grid) and 3 (concept) go in every essay anyway.",
+"when": [
+"You have just read the exam questions and don't know where to start.",
+"You have picked a question and need a plan in ten minutes.",
+"A practice question from the theme map."
+],
+"how": [
+"Circle the **question word** (how, why, which kinds, what is, should, are there).",
+"Find its row in the table below.",
+"Open the first tool in the row and follow its steps.",
+"Add one tool for evaluation (17 or 18).",
+"Check the **constraint** in the question (number of thinkers, both political and economic)."
+],
+"example": {
+"label": "The finder table",
+"body": "| Question word | It asks you to… | Best tools |\n|---|---|---|\n| **How** has X changed? | describe the stages (the trajectory) | Lines of influence · Text in context · Define the concept |\n| **Why** has X changed? | explain the change | Text in context · Paradigms · Why ideas win · Ideas vs interests · Levels of analysis |\n| **Which kinds** of…? | build a typology, not a list | Ideal types and typologies · Comparison grid |\n| **How should** X be overcome? | compare remedies and take a position | Comparison grid · Normative vs empirical · Counter-argument |\n| **What is** X? | define a contested concept | Define the concept · Ideal types · Political + economic lens |\n| **Are there** X? | answer yes / no / yes, but… | Argument vs description · Strengths and weaknesses · Counter-argument |\n| **Is X back? / today** | apply critically | Book vs practice · Present-day application |\n| “**both political and economic**” | join both halves | Political + economic lens |\n| “**no more than four thinkers**” | choose sharp contrasts | Comparison grid · Human nature |"
+},
+"template": "**Ten-minute plan line**\n\nQuestion word: [ ] → It asks me to: [ ]\n\nMain tool: [ ] · Second tool: [ ] · Evaluation tool: [ ]\n\nConstraint: [ ] → met by: [ ]",
+"traps": [
+"Using every tool. **Fix:** 2–3 tools used well beat eight used thinly.",
+"Answering only “how” in a “how and why” question. **Fix:** add one explaining tool for the “why”.",
+"Ignoring the constraint. **Fix:** the cap is a cap, not a target; a requirement is a requirement."
+],
+"links": [
+{"label": "Back to all tools", "to": "tools"},
+{"label": "Picking your question", "to": "w-pick"},
+{"label": "Argument vs description", "to": "tool-argument"}
+]
+}
+]

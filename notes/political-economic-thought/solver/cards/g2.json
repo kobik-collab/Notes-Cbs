@@ -1,0 +1,4318 @@
+{
+ "sources": [
+  {
+   "id": "backhouse-2002",
+   "short": "Backhouse, The Penguin History of Economics (2002 1st ed.), chs 3, 5, 6",
+   "file": "Roger E. Backhouse - THE PENGUIN HISTORY OF ECONOMICS - libgen.li (2).pdf",
+   "chicago": "Backhouse, Roger E. 2002. *The Penguin History of Economics*. London: Penguin Books. [check: course plan assigns the 2nd ed., 2023]",
+   "intext": "Backhouse 2002",
+   "pages": "51–65 (ch. 3) and 99–131 (chs 5–6; ch. 7 runs 132–142)",
+   "module": "Module 3",
+   "page_note": "This PDF is the 2002 1st edition, not the 2023 edition in the course plan. Cite the printed numbers at the foot of each page. PDF page = printed page + 11 (PDF 69 = p. 58). Course plan 'pp 53–65' = here ch. 3 'The Emergence of the Modern World View', pp. 51–65 (Mercantilism p. 57). Course plan 'pp 106–142' = here ch. 5 from 'The Enlightenment' p. 99, Physiocracy p. 100 and Turgot p. 104, then ch. 6 'The Scottish Enlightenment' pp. 110–131 and ch. 7 up to p. 142. The 2nd-edition match is approximate [check]. Mun (pp. 77–79, ch. 4) lies outside the assigned range."
+  },
+  {
+   "id": "ghani-2018",
+   "short": "Ghani, 'Is the Mercantilism back?', Modern Diplomacy (2018)",
+   "file": "Module 3 The Roots of Modern Economics (Mercantilism to Economic Liberalism 1500-1790)/Is Mercantilism Back (Modern Diplomacy 2018).txt",
+   "chicago": "Ghani, Muhammad Usman. 2018. \"Is the Mercantilism Back?\" *Modern Diplomacy*, September 28, 2018. https://moderndiplomacy.eu/2018/09/28/is-the-mercantilism-back/.",
+   "intext": "Ghani 2018",
+   "pages": "online article",
+   "module": "Module 3",
+   "page_note": "A web article with no page numbers. Cite it as (Ghani 2018) without a page."
+  },
+  {
+   "id": "waldron-locke",
+   "short": "Waldron, 'Locke', in Boucher & Kelly, Political Thinkers (2003), ch. 11",
+   "file": "Module 4/Waldron on Locke.pdf",
+   "chicago": "Waldron, Jeremy. 2003. \"Locke.\" In *Political Thinkers: From Socrates to the Present*, edited by David Boucher and Paul Kelly, 181–97. Oxford: Oxford University Press.",
+   "intext": "Waldron 2003",
+   "pages": "181–97",
+   "module": "Module 4",
+   "page_note": "A scan with no text layer and two book pages per PDF page. Printed page numbers sit at the top or bottom corner. PDF page N holds pp. 178+2N (left) and 179+2N (right), so PDF p. 1 right = p. 181 and PDF p. 5 = pp. 188–189. Locke's own words are quoted by Waldron with Treatise paragraph numbers. Cite them as (Locke, Second Treatise §X, quoted in Waldron 2003, p. Y)."
+  },
+  {
+   "id": "mcclelland-montesquieu",
+   "short": "McClelland, A History of Western Political Thought (1996), ch. 16 (Montesquieu)",
+   "file": "Module 4/McClelland on Montesquieu.pdf",
+   "chicago": "McClelland, J. S. 1996. \"Enlightenment and Government through Law: Montesquieu.\" In *A History of Western Political Thought*, 315–38. London: Routledge.",
+   "intext": "McClelland 1996",
+   "pages": "315–338",
+   "module": "Module 4",
+   "page_note": "A scan with no text layer. The pages are rotated 90° and there are two book pages per PDF page. Printed numbers are at the bottom. PDF page N holds pp. 312+2N and 313+2N, so PDF p. 2 = pp. 316–317 and PDF p. 7 = pp. 326–327."
+  },
+  {
+   "id": "mcclelland-rousseau",
+   "short": "McClelland, A History of Western Political Thought (1996), ch. 13 'Social Contract III: The Rousseauist Version'",
+   "file": "Module 4/Rousseau.pdf",
+   "chicago": "McClelland, J. S. 1996. \"Social Contract III: The Rousseauist Version.\" In *A History of Western Political Thought*. London: Routledge. [check: course plan gives pp. 250–74; this PDF prints pp. 238–262]",
+   "intext": "McClelland 1996",
+   "pages": "238–262 in this PDF (course plan: 250–274)",
+   "module": "Module 4 (optional reading)",
+   "page_note": "A text PDF, probably an e-book printing whose pagination differs from the course plan's pp. 250–74. Cite the page number printed in the running head at the top of each page. PDF page k = p. 237+k, so PDF p. 2 = p. 239. PDF p. 1 (p. 238) has no number."
+  },
+  {
+   "id": "wollstonecraft-vindication",
+   "short": "Wollstonecraft, A Vindication of the Rights of Woman (1792): Dedication + Introduction",
+   "file": "(online) https://www.gutenberg.org/ebooks/3420 (no file in the course folder)",
+   "chicago": "Wollstonecraft, Mary. (1792) 2002. *A Vindication of the Rights of Woman*. Project Gutenberg eBook #3420. https://www.gutenberg.org/ebooks/3420.",
+   "intext": "Wollstonecraft 1792",
+   "pages": "Dedication 'To M. Talleyrand-Périgord' + Introduction (as assigned); ch. 2 quoted once",
+   "module": "Module 4 (also Exercise class 8)",
+   "page_note": "The Gutenberg e-text has no page numbers. Cite by section: (Wollstonecraft 1792, Dedication), (Wollstonecraft 1792, Introduction) or (Wollstonecraft 1792, ch. 2)."
+  },
+  {
+   "id": "lund-lecture4",
+   "short": "Lund, PET Lecture 4 slides (2026): Enlightenment and political liberalism",
+   "file": "Module 4/PET Lecture 4 2026.pptx",
+   "chicago": "Lund, Joachim. 2026. \"Enlightenment and Political Liberalism: Locke, Montesquieu, Rousseau, Wollstonecraft.\" PET Lecture 4, lecture slides. Copenhagen Business School.",
+   "intext": "Lund, PET Lecture 4, 2026",
+   "pages": "slides 1–23",
+   "module": "Module 4",
+   "page_note": "Cite by slide number, e.g. (Lund, PET Lecture 4, 2026, slide 10)."
+  },
+  {
+   "id": "montesquieu-spirit-laws",
+   "short": "Montesquieu, The Spirit of Laws (1748), Nugent trans., Books II, III, VIII (extracts)",
+   "file": "Excersies class 3/Montesquieu and Tocqueville, extracts.docx",
+   "chicago": "Montesquieu, Charles de Secondat, baron de. (1748) 1752. *The Spirit of Laws*. Translated by Thomas Nugent. Extracts from Books II, III and VIII. [check edition details]",
+   "intext": "Montesquieu 1748",
+   "pages": "Books II, III, VIII",
+   "module": "Exercise class 3",
+   "page_note": "A Word file with no page numbers. Cite book and chapter, e.g. (Montesquieu 1748, bk II, ch. 2). Chapters are numbered at the start of each paragraph."
+  },
+  {
+   "id": "tocqueville-democracy",
+   "short": "Tocqueville, Democracy in America (1835/1840), Reeve trans.: Intro, Bk 1 chs 4, 8, 9; Bk 4 ch. 6 (extracts)",
+   "file": "Excersies class 3/Montesquieu and Tocqueville, extracts.docx",
+   "chicago": "Tocqueville, Alexis de. (1835–40) 1835–40. *Democracy in America*. Translated by Henry Reeve. Extracts: Introduction; Book 1, chs 4, 8, 9; Book 4, ch. 6. [check: Book 4 ch. 6 is from vol. II, 1840]",
+   "intext": "Tocqueville 1835",
+   "pages": "Introduction; Bk 1 chs 4, 8, 9; Bk 4 ch. 6",
+   "module": "Exercise class 3",
+   "page_note": "No page numbers; the extract follows Montesquieu in the same Word file. Cite by part: (Tocqueville 1835, Introduction), (Tocqueville 1835, bk 1, ch. 4), etc. 'What Sort of Despotism Democratic Nations Have to Fear' (Bk 4, ch. 6) belongs to vol. II (1840)."
+  }
+ ],
+ "cards": [
+  {
+   "id": "mercantilists-what-is-mercantilism",
+   "thinker": "Mercantilist writers and statesmen (e.g. Colbert, Mun)",
+   "thinker_id": "mercantilists",
+   "dates": "c. 1500–1776",
+   "module": "Module 3",
+   "notes_anchor": "m3-what-mercantilism",
+   "topic": "What mercantilism is: national wealth = treasure, built by the state",
+   "themes": [
+    "markets",
+    "state",
+    "international"
+   ],
+   "position": "Wealth means gold and silver, so the state should build industry, run a trade surplus and pile up precious metals to strengthen the nation.",
+   "thought": "Mercantilism is the family of ideas and policies of the new nation-states (16th–18th c.). The nation is a competitor in a struggle with other nations. Treasure pays for armies and may raise production. Backhouse warns that the word is a later, hostile label: Mirabeau coined it and Adam Smith popularised it to attack it. There was never one doctrine. Use it for the 'state manages wealth' starting point of economic thought.",
+   "argument": [
+    "New nation-states need money for armies and navies but have weak tax systems",
+    "Precious metals = money = national power (and may stimulate output and jobs)",
+    "So the state should promote exports, restrict imports, build industry and accumulate bullion",
+    "→ Trade is a zero-sum contest between nations"
+   ],
+   "context": "The rise of nation-states with a monopoly of force but chronic shortage of money, and American silver flowing into Europe.",
+   "quotes": [],
+   "secondary": [
+    {
+     "text": "Mercantilist policies include the use of state power to build up industry, to obtain and to increase the surplus of exports over imports, and to accumulate stocks of precious metals.",
+     "source": "backhouse-2002",
+     "page": "58",
+     "use": "Textbook definition of mercantilism"
+    },
+    {
+     "text": "Mercantilist economics, unlike ancient or medieval economics, was centred on the nation state, which was viewed as being in a competitive struggle with other nations.",
+     "source": "backhouse-2002",
+     "page": "58",
+     "use": "The zero-sum, nation-centred logic"
+    },
+    {
+     "text": "It is therefore not surprising that there was no uniform mercantilist doctrine.",
+     "source": "backhouse-2002",
+     "page": "59",
+     "use": "Caveat: mercantilism is a loose label, not one theory"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "smith",
+     "topic_hint": "critique of the mercantile system",
+     "why": "Smith coined the target and argued that wealth = labour and free competition, not bullion"
+    },
+    {
+     "thinker_id": "hume",
+     "topic_hint": "price-specie flow",
+     "why": "Hume showed that a trade surplus defeats itself because money finds its own level"
+    },
+    {
+     "thinker_id": "ghani",
+     "topic_hint": "is mercantilism back?",
+     "why": "Ghani reads Trump-era tariffs as a revival of mercantilism"
+    }
+   ],
+   "keywords": [
+    "mercantilism",
+    "bullionism",
+    "balance of trade",
+    "Colbert",
+    "economic nationalism",
+    "zero-sum"
+   ]
+  },
+  {
+   "id": "mercantilists-nation-state-origins",
+   "thinker": "Mercantilist era (the rise of the nation-state)",
+   "thinker_id": "mercantilists",
+   "dates": "15th–17th c.",
+   "module": "Module 3",
+   "notes_anchor": "m3-nationstate",
+   "topic": "Why the nation-state turned economics into national power",
+   "themes": [
+    "state",
+    "international",
+    "markets"
+   ],
+   "position": "Economic thought became national once kings held a monopoly of force but were always short of money.",
+   "thought": "Backhouse traces mercantilist thinking to the new European nation-state. Each had a defined territory, a shared identity and a king with a monopoly of military power. But administration and taxes were weak, so kings were 'chronically short of money'. Rulers and writers therefore asked how to increase the nation's economic power. This card gives the context for any essay on the state and the economy.",
+   "argument": [
+    "Medieval power was fragmented (emperor, pope, nobles)",
+    "From the 15th c. kings monopolise military and political power",
+    "But revenue is meagre while armies and navies are expensive",
+    "→ Economic strength becomes a question of national power and state policy"
+   ],
+   "context": "England, France and Spain consolidate; transatlantic trade and American silver change the European economy.",
+   "quotes": [],
+   "secondary": [
+    {
+     "text": "There emerged several powerful nation states, each of which comprised a defined geographical area in which the inhabitants shared a common national identity and were ruled by a king who held a monopoly of military power and hence political power.",
+     "source": "backhouse-2002",
+     "page": "56",
+     "use": "Define the nation-state"
+    },
+    {
+     "text": "Kings, even of the most prosperous parts of Europe, were chronically short of money.",
+     "source": "backhouse-2002",
+     "page": "57",
+     "use": "The fiscal motive behind mercantilism"
+    },
+    {
+     "text": "Economic strength was vital to national power, and much thought was given to designing policies that would achieve this.",
+     "source": "backhouse-2002",
+     "page": "64",
+     "use": "Link the economy to state power"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "sovereignty",
+     "why": "The same consolidation of sovereign states that Hobbes theorised politically"
+    },
+    {
+     "thinker_id": "smith",
+     "topic_hint": "natural liberty",
+     "why": "Smith later shrinks the state's economic role to justice, defence and public works"
+    }
+   ],
+   "keywords": [
+    "nation-state",
+    "monopoly of force",
+    "fiscal weakness",
+    "national power"
+   ]
+  },
+  {
+   "id": "mun-balance-of-trade",
+   "thinker": "Thomas Mun",
+   "thinker_id": "mun",
+   "dates": "1571–1641",
+   "module": "Module 3 (Backhouse ch. 4, just outside the assigned pages)",
+   "notes_anchor": "m3-what-mercantilism",
+   "topic": "The balance-of-trade doctrine: money as working capital for trade",
+   "themes": [
+    "markets",
+    "international",
+    "growth"
+   ],
+   "position": "A nation gains treasure through a favourable balance of trade, so money should be used actively in trade rather than hoarded.",
+   "thought": "Mun, an East India Company director, is the clearest exponent of the balance-of-trade view (England's Treasure by Forraign Trade, 1664). He argued that goods flows govern money flows, not the reverse. Exporting money to buy foreign goods for re-export would bring in more treasure later. Backhouse calls it a theory of growth centred on foreign trade. It was also a self-serving defence of his company's bullion exports to India.",
+   "argument": [
+    "Treasure is needed, but money is working capital that drives trade",
+    "Reduce unnecessary imports and raise exports → favourable balance",
+    "Even exporting bullion is fine if it buys wares that are re-exported at a higher value",
+    "→ National wealth grows through foreign trade"
+   ],
+   "context": "England's commercial crisis of the 1620s and Dutch commercial power. Mun defended the East India Company.",
+   "quotes": [
+    {
+     "text": "to enlarge our trade by enabling us to bring in more forraign wares, which being sent out again will in due time much encrease our Treasure.",
+     "source": "backhouse-2002",
+     "page": "79",
+     "use": "Mun's own words (1664), quoted in Backhouse. Cite as (Mun 1664, quoted in Backhouse 2002, p. 79). OCR fixed 'mote' to 'more' and 'lime' to 'time'."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "They viewed money not as wealth to be accumulated but as working capital. For Mun, the clearest exponent of this view, money was needed to drive trade.",
+     "source": "backhouse-2002",
+     "page": "78",
+     "use": "Mun is more sophisticated than crude bullionism"
+    },
+    {
+     "text": "It was a theory of growth centred on foreign trade",
+     "source": "backhouse-2002",
+     "page": "79",
+     "use": "Classify Mun's theory"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hume",
+     "topic_hint": "money finds its own level",
+     "why": "Hume says the inflow from a trade surplus raises prices and destroys the surplus"
+    },
+    {
+     "thinker_id": "smith",
+     "topic_hint": "wealth = labour",
+     "why": "Smith rejects treasure as wealth"
+    }
+   ],
+   "keywords": [
+    "balance of trade",
+    "England's Treasure by Forraign Trade",
+    "East India Company",
+    "bullion"
+   ]
+  },
+  {
+   "id": "machiavelli-self-interest-method",
+   "thinker": "Niccolò Machiavelli",
+   "thinker_id": "machiavelli",
+   "dates": "1469–1527",
+   "module": "Module 3",
+   "notes_anchor": "m3-machiavelli-econ",
+   "topic": "Assuming self-interest as a method (economics' borrowed premise)",
+   "themes": [
+    "method",
+    "human-nature"
+   ],
+   "position": "Rulers should assume that people act self-interestedly, not because they lack morals but because it is the safest assumption.",
+   "thought": "Backhouse uses Machiavelli for his method, not his ruthless advice. He separated politics from morality and reasoned from observation and from a fixed assumption about human nature. The self-interest assumption became the starting point of economics (Thomas Smith, Steuart, Adam Smith).",
+   "argument": [
+    "Separate the state's interests from religion and politics from morality",
+    "Observe what past policies achieved and deduce from human nature",
+    "Assume self-interest because relying on virtue is foolish",
+    "→ A 'scientific' style that later economic writers copy"
+   ],
+   "context": "Written in 1513 for Italian city-states, before the Reformation.",
+   "quotes": [],
+   "secondary": [
+    {
+     "text": "He based his advice on the assumption that people would behave unscrupulously, in a self-interested way — not because he believed that men had no moral principles, but because this was the safest and most reliable assumption to make.",
+     "source": "backhouse-2002",
+     "page": "60",
+     "use": "Self-interest as a methodological assumption"
+    },
+    {
+     "text": "The interests of the state were clearly separated from religion, and the science of politics was seen as separate from morality.",
+     "source": "backhouse-2002",
+     "page": "60",
+     "use": "Machiavelli's break with the past"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "steuart",
+     "topic_hint": "self-interest as the statesman's key",
+     "why": "Backhouse places Steuart in the line that runs from Machiavelli through Hobbes and Locke"
+    },
+    {
+     "thinker_id": "smith",
+     "topic_hint": "self-interest within justice",
+     "why": "Smith keeps self-interest but embeds it in morality and justice"
+    }
+   ],
+   "keywords": [
+    "self-interest",
+    "politics vs morality",
+    "method",
+    "The Prince"
+   ]
+  },
+  {
+   "id": "salamanca-school-quantity-theory",
+   "thinker": "School of Salamanca (Navarrus, Mercado) and Jean Bodin",
+   "thinker_id": "salamanca-school",
+   "dates": "Navarrus d. 1586; Mercado d. 1585; Bodin 1530–96",
+   "module": "Module 3",
+   "notes_anchor": "m3-salamanca",
+   "topic": "The quantity theory of money and the price revolution",
+   "themes": [
+    "crisis",
+    "markets",
+    "method"
+   ],
+   "position": "Prices rose because American gold and silver made money abundant: money is a commodity whose value falls when it is plentiful.",
+   "thought": "Faced with American treasure and rising prices, the Spanish scholastics (Navarrus, Mercado) and the Frenchman Bodin developed the quantity theory of money. Navarrus said money is merchandise and so becomes dearer when scarce. Mercado showed that bans on exporting money fail. Bodin blamed the price revolution on abundant gold and silver. This was the first step from moral 'just price' talk toward analysis of what actually happens.",
+   "argument": [
+    "Money is a commodity, governed by supply and demand",
+    "American treasure floods Spain → money falls in value → prices rise",
+    "Money leaves where it is valued more abroad, so export bans fail",
+    "→ Monetary analysis replaces moral rules about the 'just price'"
+   ],
+   "context": "The 16th-century 'price revolution' after the conquest of the Americas.",
+   "quotes": [
+    {
+     "text": "all merchandise becomes dearer when it is in great demand and short supply, and that money, in so far as it may be sold, bartered, or exchanged by some other form of contract, is merchandise and therefore becomes dearer when it is in great demand and short supply.",
+     "source": "backhouse-2002",
+     "page": "61",
+     "use": "Navarrus (1556), quoted in Backhouse: money as a commodity. OCR fixed 'nil' to 'all'."
+    },
+    {
+     "text": "after the discovery of the Indies, which flooded the country with gold and silver",
+     "source": "backhouse-2002",
+     "page": "61",
+     "use": "Navarrus on the cause of rising prices (quoted in Backhouse)"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "He claimed that the principal reason for this was not scarcity or monopoly (two reasons often given for high prices), but the abundance of gold and silver.",
+     "source": "backhouse-2002",
+     "page": "62",
+     "use": "Bodin's explanation of inflation"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hume",
+     "topic_hint": "money and prices",
+     "why": "Hume develops the quantity theory into an attack on mercantilism"
+    },
+    {
+     "thinker_id": "aristotle",
+     "topic_hint": "purpose of money",
+     "why": "The Salamancans start from Aristotle but break with the condemnation of profit"
+    }
+   ],
+   "keywords": [
+    "quantity theory of money",
+    "price revolution",
+    "Navarrus",
+    "Bodin",
+    "American treasure",
+    "just price"
+   ]
+  },
+  {
+   "id": "thomas-smith-incentives",
+   "thinker": "Sir Thomas Smith (Discourse of the Common Weal)",
+   "thinker_id": "thomas-smith",
+   "dates": "1513–77",
+   "module": "Module 3",
+   "notes_anchor": "m3-tudor",
+   "topic": "Incentives and the price mechanism (enclosure and inflation)",
+   "themes": [
+    "markets",
+    "inequality",
+    "method"
+   ],
+   "position": "People respond to rewards, so you cannot legislate against enclosure. Change the profitability instead.",
+   "thought": "The Discourse of the Common Weal (1549, revised 1581) explains Tudor inflation (first by debasement, later by the inflow of silver). It shows that rising prices hurt people on fixed incomes. On enclosure, Smith argues that landlords turn tillage to pasture because wool pays better. The fix is to remove the tariffs that make wool exports profitable, not to pass more laws. He still favoured balance-of-trade policies, but his reasoning from self-interest was a major break with scholasticism.",
+   "argument": [
+    "Men will not do hard work without an appropriate reward",
+    "Wool prices are high relative to grain → land goes to sheep",
+    "Laws against enclosure fail while the profit gap persists",
+    "→ Change the incentives (remove wool-export tariffs)"
+   ],
+   "context": "Tudor England: the Great Debasement of 1542–51, inflation, and enclosure of common land for sheep.",
+   "quotes": [
+    {
+     "text": "pasture shall ever encroach on tillage for all the laws that ever can be made to the contrary",
+     "source": "backhouse-2002",
+     "page": "64",
+     "use": "Thomas Smith (quoted in Backhouse): laws can't beat incentives"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "However, he showed a keen awareness of the price mechanism, assuming that men were motivated by self-interest. In this, his work marks a major break with scholastic economics.",
+     "source": "backhouse-2002",
+     "page": "64",
+     "use": "Why Thomas Smith matters"
+    },
+    {
+     "text": "Instead of disputing the morality of profit, such writers were beginning to take profit-seeking behaviour for granted and attempted to work out its implications",
+     "source": "backhouse-2002",
+     "page": "65",
+     "use": "The general shift in 16th-c. economic thinking"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "smith",
+     "topic_hint": "invisible hand",
+     "why": "Adam Smith turns incentive reasoning into a full theory of market coordination"
+    }
+   ],
+   "keywords": [
+    "enclosure",
+    "incentives",
+    "price mechanism",
+    "inflation",
+    "fixed incomes",
+    "Discourse of the Common Weal"
+   ]
+  },
+  {
+   "id": "quesnay-productive-sterile",
+   "thinker": "François Quesnay (Physiocrats)",
+   "thinker_id": "quesnay",
+   "dates": "1694–1774",
+   "module": "Module 3",
+   "notes_anchor": "m3-quesnay",
+   "topic": "Only agriculture is productive: the net product",
+   "themes": [
+    "markets",
+    "growth",
+    "inequality"
+   ],
+   "position": "Only agriculture yields a net surplus. Trade and manufacturing are 'sterile' because they only cover their costs.",
+   "thought": "The Physiocrats were 'the first organized group of economists'. Quesnay, a court physician, studied society like a body: to understand it you must see how it feeds itself. Agriculture alone produces a surplus over costs (net revenue, which goes to landowners as rent). Capital-rich tenant farmers are the key to growth. The premise is wrong, since industry adds value too, as Turgot and Smith later showed. But it gave a clear theory of where surplus and growth come from.",
+   "argument": [
+    "Society rests on how it obtains its subsistence",
+    "Agricultural 'advances' (capital) produce more than they cost → net product",
+    "Industry is useful but produces no surplus",
+    "→ Agricultural capital is the key to economic growth"
+   ],
+   "context": "1750s–60s France: ruined agriculture, heavy taxation and the strain of the Seven Years War. Physiocracy grew out of the Enlightenment.",
+   "quotes": [],
+   "secondary": [
+    {
+     "text": "The Physiocrats, or Les Economistes, were the first organized group of economists.",
+     "source": "backhouse-2002",
+     "page": "100",
+     "use": "Introduce the Physiocrats"
+    },
+    {
+     "text": "They expressed this by describing agriculture as productive and other sectors (trade and manufacturing) as sterile.",
+     "source": "backhouse-2002",
+     "page": "101",
+     "use": "Productive vs sterile classes"
+    },
+    {
+     "text": "In contrast, though it was essential in order to produce goods that people needed, industry produced no surplus. It simply covered its costs. Agricultural capital was therefore the key to economic growth.",
+     "source": "backhouse-2002",
+     "page": "101–102",
+     "use": "Why land is special"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "smith",
+     "topic_hint": "productive labour",
+     "why": "Smith generalises productive labour beyond agriculture and criticises the 'agricultural system'"
+    },
+    {
+     "thinker_id": "turgot",
+     "topic_hint": "capital and interest",
+     "why": "Turgot shows lending and industry also create wealth"
+    },
+    {
+     "thinker_id": "mercantilists",
+     "topic_hint": "Colbertism",
+     "why": "The Physiocrats attack the Colbertist push of resources into manufacturing"
+    }
+   ],
+   "keywords": [
+    "Physiocracy",
+    "net product",
+    "productive vs sterile",
+    "rule of nature",
+    "tenant farmers"
+   ]
+  },
+  {
+   "id": "quesnay-tableau-economique",
+   "thinker": "François Quesnay (Physiocrats)",
+   "thinker_id": "quesnay",
+   "dates": "1694–1774",
+   "module": "Module 3",
+   "notes_anchor": "m3-tableau",
+   "topic": "The Tableau économique: the first model of the economy as a circular flow",
+   "themes": [
+    "method",
+    "markets",
+    "growth"
+   ],
+   "position": "The economy is a circular flow of money and goods among three classes, and only agriculture regenerates the surplus.",
+   "thought": "The Tableau économique (1758) is a diagram of how money and goods circulate in a year between proprietors, farmers and artisans. With £2m of farm capital and £2m of rent, all money ends up back in agriculture. Agriculture alone ends with a £1m surplus, paid as rent. Quesnay used real French statistics and ran 'experiments' (e.g. a small tax shrinks next year's output). It is the ancestor of national-income and input-output analysis and it inspired Marx.",
+   "argument": [
+    "Start: farmers' capital £2m (corn), proprietors' money £2m, 100% agricultural surplus",
+    "Spending circulates in rounds; each sector receives £2m",
+    "Manufacturing buys raw materials from agriculture and keeps no surplus",
+    "→ Only land regenerates the surplus. Taxes and meddling shrink the flow"
+   ],
+   "context": "Quesnay's medical background: an analogy between the circulation of money and the circulation of blood.",
+   "quotes": [],
+   "secondary": [
+    {
+     "text": "This was a diagram that showed the circulation of money and goods between the three classes in society (proprietors, farmers and artisans) on the assumption that policies were ideal for agricultural development",
+     "source": "backhouse-2002",
+     "page": "102",
+     "use": "Define the Tableau"
+    },
+    {
+     "text": "Although the fundamental insight about the circulation of income came from Boisguilbert and Cantillon, Quesnay tried to develop his argument with a degree of rigour that was absent from their work.",
+     "source": "backhouse-2002",
+     "page": "103",
+     "use": "Quesnay as the first modeller (method)"
+    },
+    {
+     "text": "Though his economic views could hardly be more different, the Tableau economique inspired Karl Marx",
+     "source": "backhouse-2002",
+     "page": "109",
+     "use": "Legacy of the Tableau"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "marx",
+     "topic_hint": "reproduction schemes",
+     "why": "Marx was inspired by the Tableau"
+    },
+    {
+     "thinker_id": "keynes",
+     "topic_hint": "circular flow / spending",
+     "why": "Both treat spending as the source of others' income"
+    }
+   ],
+   "keywords": [
+    "Tableau économique",
+    "circular flow",
+    "three classes",
+    "model",
+    "rent"
+   ]
+  },
+  {
+   "id": "quesnay-laws-of-nature-policy",
+   "thinker": "François Quesnay (Physiocrats)",
+   "thinker_id": "quesnay",
+   "dates": "1694–1774",
+   "module": "Module 3",
+   "notes_anchor": "m3-physiocracy",
+   "topic": "Physiocracy ('rule of nature'): the state must respect natural economic laws",
+   "themes": [
+    "state",
+    "markets",
+    "liberty"
+   ],
+   "position": "Bourbon taxes, regulation and cheap-food policies wreck the circular flow and should be abandoned. The state must work with nature.",
+   "thought": "Quesnay used the Tableau to defend a radical reform agenda. Taxation, interference with agriculture, artificial support for manufacturing and keeping food prices low (all policies of Louis XIV and XV) reduce output. 'Physiocracy' means the rule of nature: the economy has natural laws that limit what the state can do. This was the first systematic case for economic liberty, but it was not anti-state. The state still maintains markets and may tax the proprietors' surplus moderately.",
+   "argument": [
+    "The Tableau works only under ideal conditions (free trade in produce, low taxes, free cultivation)",
+    "None of these conditions held in France",
+    "Running the model shows that meddling cuts next year's output",
+    "→ Abandon the harmful policies and respect the laws of nature"
+   ],
+   "context": "The ancien régime's fiscal crisis and stifling regulation. The Physiocrats' ideas shaped Turgot's reforms of 1774–76.",
+   "quotes": [],
+   "secondary": [
+    {
+     "text": "Taxation, interference with agriculture, artificial stimulation of manufacturing, keeping food prices low - all policies pursued by the governments of Louis XIV and Louis XV - were all harmful and should be abandoned.",
+     "source": "backhouse-2002",
+     "page": "104",
+     "use": "The Physiocratic policy programme"
+    },
+    {
+     "text": "The laws of nature provided constraints on what the state could undertake without undermining the prosperity on which it depended.",
+     "source": "backhouse-2002",
+     "page": "104",
+     "use": "Natural law limits on the state"
+    },
+    {
+     "text": "It is tempting to suggest that the term 'Physiocracy', meaning the rule of nature, reflected the attitude of an experienced physician who knew the importance of working with nature in effecting a cure.",
+     "source": "backhouse-2002",
+     "page": "101",
+     "use": "Meaning of 'Physiocracy'"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "mercantilists",
+     "topic_hint": "state-led industry",
+     "why": "Directly reverses Colbertist state promotion of manufacturing"
+    },
+    {
+     "thinker_id": "grotius",
+     "topic_hint": "natural law",
+     "why": "Carries natural-law thinking from politics into economics"
+    },
+    {
+     "thinker_id": "smith",
+     "topic_hint": "system of natural liberty",
+     "why": "Smith keeps the free-market conclusion but drops the agriculture-only premise"
+    }
+   ],
+   "keywords": [
+    "Physiocracy",
+    "rule of nature",
+    "natural law",
+    "laissez-faire",
+    "Louis XV",
+    "reform"
+   ]
+  },
+  {
+   "id": "gournay-laissez-faire",
+   "thinker": "Vincent de Gournay",
+   "thinker_id": "gournay",
+   "dates": "1712–59",
+   "module": "Module 3",
+   "notes_anchor": "m3-laissezfaire",
+   "topic": "'Laissez faire, laissez passer': free competition against guild and city regulation",
+   "themes": [
+    "markets",
+    "liberty",
+    "state"
+   ],
+   "position": "Mercantilist regulations make no sense. Free commerce excites competition and gives buyers the best price.",
+   "thought": "Gournay was a businessman who bought the post of Intendant of Commerce. He was not a Physiocrat but backed their free-trade policy. He popularised the slogan 'laissez faire, laissez passer'. Seeing cities treat other Frenchmen as foreigners and guilds ruin weavers made him think regulation was nonsense. As Turgot reported, he held that in unrestrained commerce individual and general interest coincide. So government should remove barriers, simplify taxes and give everyone the right to work.",
+   "argument": [
+    "Guild and city regulations exclude workers and punish 'inferior' cloth",
+    "In free commerce individual interest equals the general interest",
+    "So leave individuals at liberty",
+    "→ The greatest competition gives the best manufactures and prices"
+   ],
+   "context": "1750s France, a maze of internal tariffs, guild monopolies and Colbertist rules.",
+   "quotes": [
+    {
+     "text": "when the interest of individuals is precisely the same as the general interest, every man ought best to be left at liberty to do what he likes. Now in the case of unrestrained commerce, M. de Gournay thought it impossible for the individual interest not to concur with the general interest.",
+     "source": "backhouse-2002",
+     "page": "105",
+     "use": "Gournay's principle in Turgot's eulogy (1759), quoted in Backhouse"
+    },
+    {
+     "text": "excite the greatest competition in the market, which will infallibly produce the greatest perfection in manufacturing, and the most advantageous price to buyers",
+     "source": "backhouse-2002",
+     "page": "105",
+     "use": "Benefits of free competition (Turgot on Gournay)"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Gournay popularized the phrase 'laissez faire, laissez passer'",
+     "source": "backhouse-2002",
+     "page": "104",
+     "use": "Origin of the slogan. The PDF's OCR garbles the phrase; the verbatim wording is as given here."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "smith",
+     "topic_hint": "invisible hand",
+     "why": "The same harmony of private and public interest that Smith grounds in competition"
+    },
+    {
+     "thinker_id": "steuart",
+     "topic_hint": "the statesman",
+     "why": "Steuart insists the statesman must balance supply and demand"
+    }
+   ],
+   "keywords": [
+    "laissez-faire",
+    "laissez passer",
+    "guilds",
+    "free trade",
+    "competition"
+   ]
+  },
+  {
+   "id": "turgot-self-interest-reforms",
+   "thinker": "Anne Robert Jacques Turgot",
+   "thinker_id": "turgot",
+   "dates": "1727–81",
+   "module": "Module 3",
+   "notes_anchor": "m3-laissezfaire",
+   "topic": "Every man knows his own interest best, and laissez-faire in practice (1774–76 reforms)",
+   "themes": [
+    "markets",
+    "liberty",
+    "state"
+   ],
+   "position": "Since each person knows their own interest better than anyone else, government should free trade and work. Turgot tried to do so as minister.",
+   "thought": "Turgot gave Gournay's maxims a principle: everyone knows their own interest better than a stranger does. As Controller-General (1774–76) he freed the grain trade, planned to abolish guilds and forced labour (corvée), and wanted roads paid by a land tax. These measures 'trampled on numerous vested interests'. He was dismissed and many reforms were reversed. The case shows economic liberalism as a practical programme meeting political resistance.",
+   "argument": [
+    "Every man knows his own interest best",
+    "Where private and general interest coincide, liberty serves the public",
+    "So remove barriers to trade and work (grain trade, guilds, corvée)",
+    "→ But reforms hit privileged interests and fall with the minister"
+   ],
+   "context": "Late ancien régime France on the eve of the Revolution, with the parlements and vested interests blocking reform.",
+   "quotes": [
+    {
+     "text": "in general every man knows his own interest better than another to whom it is of no concern",
+     "source": "backhouse-2002",
+     "page": "104",
+     "use": "Turgot's core liberal principle (quoted in Backhouse)"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "These measures, however, trampled on numerous vested interests.",
+     "source": "backhouse-2002",
+     "page": "105",
+     "use": "Why Turgot's reforms failed (political economy of reform)"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "smith",
+     "topic_hint": "natural liberty",
+     "why": "Smith was strongly influenced by Turgot"
+    },
+    {
+     "thinker_id": "montesquieu",
+     "topic_hint": "parlements / intermediate powers",
+     "why": "The parlements Montesquieu praised as checks on the crown helped block Turgot's reforms"
+    }
+   ],
+   "keywords": [
+    "Turgot",
+    "self-interest",
+    "grain trade",
+    "guilds",
+    "corvée",
+    "vested interests",
+    "reform"
+   ]
+  },
+  {
+   "id": "turgot-capital-value",
+   "thinker": "Anne Robert Jacques Turgot",
+   "thinker_id": "turgot",
+   "dates": "1727–81",
+   "module": "Module 3",
+   "notes_anchor": "m3-laissezfaire",
+   "topic": "Beyond Physiocracy: capital, interest as a price, subjective value",
+   "themes": [
+    "markets",
+    "growth",
+    "method"
+   ],
+   "position": "Lending and industry also create wealth. Interest is a price set by supply and demand, and value is subjective.",
+   "thought": "In the Reflections (1766) Turgot starts as a Physiocrat but breaks away. Savings become capital that can be lent (interest), put into land (rent) or put into industry (profit). Competition links the three returns, adjusted for risk. The interest rate 'depends directly on the relation between the demand of the borrowers and the offer of the lenders'. He defined national wealth in essentially modern terms and built a subjective theory of value (esteem value → exchange value). These ideas fed into Smith.",
+   "argument": [
+    "Savings = capital with three uses: loans, land, industry",
+    "Competition equalises returns, adjusted for risk",
+    "So the interest rate is a market price like any other",
+    "→ Industry and finance create wealth too (not only land)"
+   ],
+   "context": "Written while Turgot was intendant of the backward Limousin (1761–74).",
+   "quotes": [
+    {
+     "text": "depends directly on the relation between the demand of the borrowers and the offer of the lenders",
+     "source": "backhouse-2002",
+     "page": "106",
+     "use": "Turgot on the interest rate (quoted in Backhouse)"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "This view led him to insist that the rate of interest was a price like any other and should therefore be determined by 'the course of trade' like the price of any commodity.",
+     "source": "backhouse-2002",
+     "page": "107",
+     "use": "Interest as a market price"
+    },
+    {
+     "text": "French ideas fed into English classical economics through Adam Smith, who was strongly influenced by Quesnay and Turgot",
+     "source": "backhouse-2002",
+     "page": "109",
+     "use": "Turgot → Smith link"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "quesnay",
+     "topic_hint": "productive vs sterile",
+     "why": "Turgot drops the claim that only land is productive"
+    },
+    {
+     "thinker_id": "smith",
+     "topic_hint": "capital accumulation",
+     "why": "Smith's Book 2 on capital is closer to Turgot than to Hume"
+    }
+   ],
+   "keywords": [
+    "capital",
+    "interest rate",
+    "supply and demand",
+    "subjective value",
+    "esteem value",
+    "Reflections"
+   ]
+  },
+  {
+   "id": "scottish-enlightenment-four-stages",
+   "thinker": "The Scottish Enlightenment (Hume, Ferguson, Smith)",
+   "thinker_id": "scottish-enlightenment",
+   "dates": "c. 1730–1790",
+   "module": "Module 3",
+   "notes_anchor": "m3-scottish",
+   "topic": "The four stages of society and a historical science of society",
+   "themes": [
+    "method",
+    "growth",
+    "human-nature"
+   ],
+   "position": "Human nature is constant but its environment changes, so societies progress through stages: hunting, pasture, agriculture, commerce.",
+   "thought": "The Scottish thinkers made social thought secular, detached and historical. They followed Montesquieu but tried to explain how societies change. Each stage has its own property, inequality and law. In the commercial stage the division of labour raises productivity and makes people dependent on each other. Economics, politics and law are bound together, which is the frame for Smith's Wealth of Nations.",
+   "argument": [
+    "Human nature is the same at all times",
+    "The environment (property, institutions) changes through human action",
+    "Hunting → pasture (property, inequality) → agriculture (land, inheritance, law) → commerce",
+    "→ Progress, and judging each society by its own age (historical relativism)"
+   ],
+   "context": "Scotland's backwardness after the 1707 Union, Presbyterian individualism and a Roman/natural-law legal system.",
+   "quotes": [],
+   "secondary": [
+    {
+     "text": "Division of labour raised productivity and also made people more dependent on each other. This was an evolutionary theory of social organization in which economics, politics and law were all bound up together.",
+     "source": "backhouse-2002",
+     "page": "111",
+     "use": "The commercial stage and its interdependence"
+    },
+    {
+     "text": "A major theme in these studies was that human nature was the same at all times.",
+     "source": "backhouse-2002",
+     "page": "111",
+     "use": "Constant human nature, changing environment. The OCR reads 'Amajor'."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "montesquieu",
+     "topic_hint": "Spirit of the Laws",
+     "why": "The Scots follow Montesquieu's comparative method but add historical change"
+    },
+    {
+     "thinker_id": "marx",
+     "topic_hint": "historical materialism",
+     "why": "A stages theory where the mode of subsistence shapes law and politics"
+    }
+   ],
+   "keywords": [
+    "four stages",
+    "commercial society",
+    "historical relativism",
+    "Ferguson",
+    "progress"
+   ]
+  },
+  {
+   "id": "mandeville-private-vices",
+   "thinker": "Bernard Mandeville",
+   "thinker_id": "mandeville",
+   "dates": "1670?–1733",
+   "module": "Module 3",
+   "notes_anchor": "m3-hutcheson-hume",
+   "topic": "'Private vices, public benefits': selfishness and luxury drive prosperity",
+   "themes": [
+    "human-nature",
+    "markets"
+   ],
+   "position": "People are naturally selfish, but in a well-ordered society their vices (luxury, vanity) create employment and public prosperity.",
+   "thought": "The Fable of the Bees (1714) describes a prosperous hive full of vice. High consumption gives everyone work, and even burglars employ locksmiths. A puritan moral revolution brings unemployment and collapse. Mandeville challenged the idea that Christian morality holds society together. But he was no laissez-faire thinker: he still wanted foreign trade regulated to create jobs. He opened the debate Smith answers.",
+   "argument": [
+    "People are naturally selfish (lust, vanity)",
+    "Luxury consumption keeps every bee employed",
+    "Imposed virtue (thrift) causes unemployment and collapse",
+    "→ Private vices, public benefits: harness vice, don't abolish it"
+   ],
+   "context": "An attack on puritan morality and a public scandal in early 18th-c. England.",
+   "quotes": [],
+   "secondary": [
+    {
+     "text": "The moral of the tale was clear. People are naturally selfish, but in a well-ordered society they will be induced voluntarily to do what is best. Private vices produce public benefits.",
+     "source": "backhouse-2002",
+     "page": "113",
+     "use": "Mandeville's thesis"
+    },
+    {
+     "text": "Mandeville challenged the notion that Christian morality was what held society together.",
+     "source": "backhouse-2002",
+     "page": "113",
+     "use": "Why Mandeville matters for social order"
+    },
+    {
+     "text": "Mandeville did not advocate laissez-faire, however.",
+     "source": "backhouse-2002",
+     "page": "113",
+     "use": "Caveat: still mercantilist on trade"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hutcheson",
+     "topic_hint": "altruism",
+     "why": "Hutcheson denies that people are purely selfish"
+    },
+    {
+     "thinker_id": "smith",
+     "topic_hint": "saving vs luxury",
+     "why": "Smith denies that luxury spending is needed, since saving is also spending"
+    },
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "selfish human nature",
+     "why": "Both start from selfishness, but Mandeville sees it producing order through markets"
+    }
+   ],
+   "keywords": [
+    "Fable of the Bees",
+    "private vices public benefits",
+    "luxury",
+    "selfishness",
+    "employment"
+   ]
+  },
+  {
+   "id": "hutcheson-altruism",
+   "thinker": "Francis Hutcheson",
+   "thinker_id": "hutcheson",
+   "dates": "1694–1746",
+   "module": "Module 3",
+   "notes_anchor": "m3-hutcheson-hume",
+   "topic": "Humans have mixed motives, including real altruism",
+   "themes": [
+    "human-nature",
+    "markets"
+   ],
+   "position": "People are not purely selfish. They care for others, look after themselves and want to better their condition.",
+   "thought": "Hutcheson, Smith's teacher and the 'originator' of the Scottish Enlightenment, rejected Mandeville's pure selfishness. Because people care for each other, luxury spending is not needed for prosperity. He handed Smith a supply-and-demand theory of value, the importance of the division of labour (he coined the phrase) and a Lockean labour theory of property.",
+   "argument": [
+    "Mandeville assumes pure selfishness",
+    "But people also feel for others",
+    "So prosperity need not depend on vice and luxury",
+    "→ Human motives are a mix: self-care, sympathy, ambition to improve"
+   ],
+   "context": "Moral philosophy at Edinburgh, drawing on Pufendorf and Carmichael's natural law.",
+   "quotes": [],
+   "secondary": [
+    {
+     "text": "Men were, Hutcheson claimed, altruistic and cared for their fellows.",
+     "source": "backhouse-2002",
+     "page": "113",
+     "use": "Hutcheson against Mandeville. OCR fixed the name's spelling."
+    },
+    {
+     "text": "Whereas Mandeville had assumed that people were selfish, Hutcheson, like many of his fellow Scots, viewed people as driven by a variety of motives.",
+     "source": "backhouse-2002",
+     "page": "113",
+     "use": "Mixed motives"
+    },
+    {
+     "text": "The phrase 'division of labour' was coined by Hutcheson",
+     "source": "backhouse-2002",
+     "page": "130",
+     "use": "Hutcheson's legacy to Smith"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "mandeville",
+     "topic_hint": "private vices",
+     "why": "Direct opponent"
+    },
+    {
+     "thinker_id": "smith",
+     "topic_hint": "sympathy",
+     "why": "Smith's sympathy and impartial spectator develop Hutcheson's moral sense"
+    }
+   ],
+   "keywords": [
+    "altruism",
+    "moral sense",
+    "division of labour",
+    "mixed motives"
+   ]
+  },
+  {
+   "id": "hume-labour-money",
+   "thinker": "David Hume",
+   "thinker_id": "hume",
+   "dates": "1711–76",
+   "module": "Module 3",
+   "notes_anchor": "m3-hutcheson-hume",
+   "topic": "Labour, not money, is wealth",
+   "themes": [
+    "markets",
+    "crisis",
+    "state"
+   ],
+   "position": "Labour is the real source of wealth. Money is only the 'oil' of trade, and more of it just raises prices.",
+   "thought": "In his Political Discourses (1752) Hume argued that the strength of a state rests on labour and commerce. Manufactures 'store up' labour that the sovereign can call on in war. Money is not wealth: a larger stock of money only raises prices. But a rising money supply can stimulate industry for a while, before prices catch up. He defends 'refined' abstract reasoning in economics.",
+   "argument": [
+    "Everything is purchased by labour, and passions (desire for luxuries) make people work",
+    "Manufactures store up labour that the state can draw on",
+    "Money only lubricates trade; more money → proportionally higher prices",
+    "→ But an increasing money supply gives a temporary boost to industry"
+   ],
+   "context": "Mid-18th-century Scotland. Hume was a historian and philosopher, a friend of Smith and translator of Montesquieu.",
+   "quotes": [
+    {
+     "text": "Every thing in the world is purchased by labour; and our passions are the only causes of labour.",
+     "source": "backhouse-2002",
+     "page": "115",
+     "use": "Hume (1752), quoted in Backhouse: labour as the source of wealth"
+    },
+    {
+     "text": "the oil which renders the motions of the wheels [of trade] more smooth and easy",
+     "source": "backhouse-2002",
+     "page": "115",
+     "use": "Hume (quoted in Backhouse): money is not wealth"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Having established that the strength of a state depends on labour and commerce, Hume proceeds to demolish the argument that money is wealth.",
+     "source": "backhouse-2002",
+     "page": "115",
+     "use": "Hume's anti-bullionism"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "mercantilists",
+     "topic_hint": "treasure = wealth",
+     "why": "Hume rejects the bullionist premise"
+    },
+    {
+     "thinker_id": "friedman",
+     "topic_hint": "monetarism",
+     "why": "An early quantity theory with short-run effects of money on output"
+    }
+   ],
+   "keywords": [
+    "labour",
+    "money",
+    "quantity theory",
+    "Political Discourses",
+    "oil of trade"
+   ]
+  },
+  {
+   "id": "hume-against-mercantilism",
+   "thinker": "David Hume",
+   "thinker_id": "hume",
+   "dates": "1711–76",
+   "module": "Module 3",
+   "notes_anchor": "m3-hutcheson-hume",
+   "topic": "The price-specie flow: why mercantilist trade surpluses defeat themselves",
+   "themes": [
+    "international",
+    "markets"
+   ],
+   "position": "A trade surplus brings in money, which raises prices, drives manufacturing abroad and erodes the surplus. Money finds its own level like water.",
+   "thought": "Hume's most famous economic argument destroys the logic of bullionism. An inflow of money raises domestic prices, so manufacturing moves abroad where costs are lower and the surplus disappears. Money, like the sea, finds its own level between connected regions. Mercantilist policy only interferes with trade. If you want war reserves, hoard gold rather than circulate it. This is the classic economic case against protectionism, and Ghani's 2018 article echoes it.",
+   "argument": [
+    "A surplus brings money in",
+    "More money → higher prices at home",
+    "Higher costs push manufacturing abroad → exports fall",
+    "→ The surplus erodes; money finds its own level, so mercantilism is self-defeating"
+   ],
+   "context": "The era of Anglo-French trade rivalry and mercantilist regulation.",
+   "quotes": [],
+   "secondary": [
+    {
+     "text": "Attempting to maintain a balance-of-payments surplus would be self-defeating, for the inflow of money would raise prices, causing manufacturing to go abroad, thus undermining the policy.",
+     "source": "backhouse-2002",
+     "page": "116",
+     "use": "Hume's anti-mercantilist argument"
+    },
+    {
+     "text": "If there is communication between different regions, money will, like water, find its own level. The only effect of mercantilist policies, therefore, was to interfere with trade.",
+     "source": "backhouse-2002",
+     "page": "116",
+     "use": "The water metaphor"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "mun",
+     "topic_hint": "balance of trade",
+     "why": "Mun wanted a lasting surplus; Hume says it cannot last"
+    },
+    {
+     "thinker_id": "ghani",
+     "topic_hint": "trade wars fail",
+     "why": "The modern verdict on tariffs echoes Hume"
+    }
+   ],
+   "keywords": [
+    "price-specie flow",
+    "balance of payments",
+    "self-defeating",
+    "protectionism",
+    "money finds its level"
+   ]
+  },
+  {
+   "id": "steuart-statesman",
+   "thinker": "Sir James Steuart",
+   "thinker_id": "steuart",
+   "dates": "1712–80",
+   "module": "Module 3",
+   "notes_anchor": "m3-hutcheson-hume",
+   "topic": "The statesman must manage supply and demand and keep people employed",
+   "themes": [
+    "state",
+    "crisis",
+    "markets"
+   ],
+   "position": "A wise statesman must actively balance supply and demand and maintain employment, using self-interest as his tool.",
+   "thought": "Steuart's Principles of Political Oeconomy (1767) was the first systematic English treatise. It introduced 'political economy' and 'supply and demand' into English. A Jacobite exile, he distrusted general rules and stressed each country's circumstances. He addressed his book to a 'statesman' who uses public money and the money supply to keep employment up. He was not a totalitarian planner: self-interest is 'the main spring' the statesman works with. Smith's Wealth of Nations made him forgotten in Britain, but he was read in Germany.",
+   "argument": [
+    "Employment fails from time to time",
+    "Demand must be neither too high nor too low",
+    "So the statesman must balance hands in work with demand for labour (public money, money supply)",
+    "→ Self-interest is the lever, not something to abolish"
+   ],
+   "context": "Written after years of exile in Europe. It went against the prevailing pro-liberty mood and was eclipsed by Smith in 1776.",
+   "quotes": [
+    {
+     "text": "The greatest care must be taken to support a perfect balance between the hands in work and the demand for their labour.",
+     "source": "backhouse-2002",
+     "page": "119",
+     "use": "Steuart (1767), quoted in Backhouse: proto-Keynesian employment duty"
+    },
+    {
+     "text": "The principle of self-interest will serve as a general key to this inquiry; and it may, in one sense, be considered as the ruling principle of my subject.",
+     "source": "backhouse-2002",
+     "page": "120",
+     "use": "Self-interest as the statesman's tool (Steuart, quoted in Backhouse)"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "This went against the prevailing mood, which was in favour of liberty and playing down the importance of state action.",
+     "source": "backhouse-2002",
+     "page": "118",
+     "use": "Steuart as the interventionist exception"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "smith",
+     "topic_hint": "no state role in employment",
+     "why": "Smith saw no government role in maintaining employment"
+    },
+    {
+     "thinker_id": "keynes",
+     "topic_hint": "demand management",
+     "why": "An early version of managing aggregate demand"
+    },
+    {
+     "thinker_id": "list",
+     "topic_hint": "national economy",
+     "why": "Steuart's statist ideas found a receptive audience in Germany"
+    }
+   ],
+   "keywords": [
+    "statesman",
+    "political economy",
+    "supply and demand",
+    "employment",
+    "intervention"
+   ]
+  },
+  {
+   "id": "smith-moral-sentiments-justice",
+   "thinker": "Adam Smith",
+   "thinker_id": "smith",
+   "dates": "1723–90",
+   "module": "Module 3",
+   "notes_anchor": "m3-moralsentiments",
+   "topic": "What holds commercial society together: sympathy, and above all justice",
+   "themes": [
+    "human-nature",
+    "markets",
+    "state"
+   ],
+   "position": "A commercial society can run without love, by mercenary exchange, but it cannot survive without justice.",
+   "thought": "In The Theory of Moral Sentiments (1759) Smith asks how selfish people can live together. His answer is sympathy: seeing our conduct through the eyes of an 'impartial spectator', backed by moral rules and, where needed, positive law. Beneficence is nice but optional. Justice is essential. So the Wealth of Nations always assumes a framework of justice, which is why it is not a Hobbesian war of all against all. In his lifetime this, not the Wealth of Nations, was his famous book.",
+   "argument": [
+    "We want others' approval and judge ourselves as an impartial spectator would",
+    "That motive is too weak alone, so moral rules and positive law back it up",
+    "Society can subsist on 'mercenary exchange' without mutual love",
+    "→ But injustice destroys it: justice is the precondition of markets"
+   ],
+   "context": "Scottish moral philosophy, and the Hobbes–Mandeville debate on whether religion or something else holds society together.",
+   "quotes": [
+    {
+     "text": "Society may subsist among different men, as among different merchants, from a sense of its utility, without any mutual love or affection",
+     "source": "backhouse-2002",
+     "page": "123",
+     "use": "Smith (TMS), quoted in Backhouse: commerce without love"
+    },
+    {
+     "text": "Beneficence, therefore, is less essential to the existence of society than justice. Society may subsist, though not in the most comfortable state, without beneficence; but the prevalence of injustice must utterly destroy it.",
+     "source": "backhouse-2002",
+     "page": "123",
+     "use": "Smith (TMS), quoted in Backhouse: justice is essential. OCR fixed 'nor' to 'not'."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "He is, however, assuming a framework of justice, without which society would be destroyed. The society he is talking about differs from a Hobbesian state of nature in that men are assumed to be guided by morality and restrained by a just legal system.",
+     "source": "backhouse-2002",
+     "page": "123",
+     "use": "Smith vs Hobbes: markets presuppose justice"
+    },
+    {
+     "text": "Smith was exploring the question of what makes it possible for men to live in society.",
+     "source": "backhouse-2002",
+     "page": "122",
+     "use": "The core question of TMS"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "state of nature",
+     "why": "Smith assumes justice and morality, not a war of all against all"
+    },
+    {
+     "thinker_id": "mandeville",
+     "topic_hint": "private vices",
+     "why": "Self-interest works only within justice, not through vice"
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "self-interest vs conscience",
+     "why": "Rousseau thinks commercial society corrupts; Smith thinks it can be moral"
+    }
+   ],
+   "keywords": [
+    "Theory of Moral Sentiments",
+    "sympathy",
+    "impartial spectator",
+    "justice",
+    "beneficence"
+   ]
+  },
+  {
+   "id": "smith-division-of-labour",
+   "thinker": "Adam Smith",
+   "thinker_id": "smith",
+   "dates": "1723–90",
+   "module": "Module 3",
+   "notes_anchor": "m3-division",
+   "topic": "The division of labour as the engine of growth, limited by the extent of the market",
+   "themes": [
+    "growth",
+    "markets"
+   ],
+   "position": "The most important cause of economic growth is the division of labour, which is limited by the extent of the market.",
+   "thought": "Smith opens the Wealth of Nations (1776) with growth. In a pin factory, one untrained worker makes perhaps one pin a day. Ten men splitting the work into 18 operations make over 48,000. Just as important is the social division of labour: people specialise and trade, from a natural 'propensity to truck, barter, and exchange'. A village carpenter must do everything, while a city supports specialists. Bigger markets (e.g. through water transport) mean more specialisation and growth.",
+   "argument": [
+    "Specialisation multiplies productivity (pin factory: 1 vs 48,000 pins)",
+    "It arises from the human propensity to exchange",
+    "So it is limited by the extent of the market",
+    "→ Wider markets and trade drive growth"
+   ],
+   "context": "Published in 1776, the year of the American Declaration of Independence, in a commercialising Britain.",
+   "quotes": [
+    {
+     "text": "the necessary, though very slow and gradual consequence of a certain propensity in human nature ... to truck, barter, and exchange one thing for another",
+     "source": "backhouse-2002",
+     "page": "124",
+     "use": "Smith (WN), quoted in Backhouse: the origin of the division of labour"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "The most important cause of economic growth, Smith claimed, is the division of labour.",
+     "source": "backhouse-2002",
+     "page": "124",
+     "use": "Thesis statement"
+    },
+    {
+     "text": "a team of ten men could make upward of 48,000 pins per day.",
+     "source": "backhouse-2002",
+     "page": "124",
+     "use": "The pin-factory example"
+    },
+    {
+     "text": "This led him to the proposition that the division of labour was limited by the extent of the market.",
+     "source": "backhouse-2002",
+     "page": "124",
+     "use": "Market size → growth"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "marx",
+     "topic_hint": "alienation",
+     "why": "Marx sees the factory division of labour as degrading the worker"
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "social differentiation corrupts",
+     "why": "Rousseau rejects the Enlightenment's optimism about the division of labour"
+    },
+    {
+     "thinker_id": "ricardo",
+     "topic_hint": "comparative advantage",
+     "why": "Ricardo extends specialisation to trade between nations"
+    }
+   ],
+   "keywords": [
+    "division of labour",
+    "pin factory",
+    "extent of the market",
+    "specialisation",
+    "truck barter exchange"
+   ]
+  },
+  {
+   "id": "smith-invisible-hand",
+   "thinker": "Adam Smith",
+   "thinker_id": "smith",
+   "dates": "1723–90",
+   "module": "Module 3",
+   "notes_anchor": "m3-invisiblehand",
+   "topic": "The invisible hand: self-interest plus competition gives an unintended public good",
+   "themes": [
+    "markets",
+    "human-nature",
+    "liberty"
+   ],
+   "position": "Free to move capital and labour, self-interested individuals are led 'by an invisible hand' to serve society without intending it.",
+   "thought": "Market prices move with supply and demand, but competition pulls them toward the 'natural price', which just covers wages, profit and rent. If hat-making pays above normal, capital moves in, supply rises and the price falls back. This mechanism is the invisible hand: people produce what others want with no intention of helping them. Its crucial condition is 'liberty', the freedom to move capital and labour. Backhouse notes Smith used the phrase only once in each major book. Later generations made it his emblem.",
+   "argument": [
+    "Market price rises or falls with supply and demand",
+    "If profits or wages are above natural rates, capital or labour moves in",
+    "Supply adjusts and the price gravitates to its natural level",
+    "→ Self-interest under competition serves society, unintended (requires liberty)"
+   ],
+   "context": "Smith's contribution to the Hobbes–Mandeville debate on what holds society together.",
+   "quotes": [
+    {
+     "text": "led by an invisible hand to promote an end which was no part of his intention",
+     "source": "backhouse-2002",
+     "page": "128",
+     "use": "Smith (WN), quoted in Backhouse: the classic phrase"
+    },
+    {
+     "text": "the central price, to which the prices of all commodities are continually gravitating",
+     "source": "backhouse-2002",
+     "page": "125",
+     "use": "Smith on the natural price (quoted in Backhouse)"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "can work like an invisible hand, causing people to produce what other members of society want, even when individuals have no intention to do anything for anyone else.",
+     "source": "backhouse-2002",
+     "page": "125–126",
+     "use": "Backhouse's plain explanation of the mechanism"
+    },
+    {
+     "text": "Though Smith made little use of the phrase 'the invisible hand' (it appears once in each of his major books), this can be seen as his contribution to the debate on what holds society together, opened up by Hobbes over a century earlier.",
+     "source": "backhouse-2002",
+     "page": "128",
+     "use": "Caveat on the phrase + link to Hobbes"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "Leviathan creates order",
+     "why": "Order arises spontaneously from exchange, not only from a sovereign"
+    },
+    {
+     "thinker_id": "keynes",
+     "topic_hint": "market failure / unemployment",
+     "why": "Keynes denies that markets self-correct to full employment"
+    },
+    {
+     "thinker_id": "hayek",
+     "topic_hint": "spontaneous order",
+     "why": "Hayek's price system as a knowledge-coordinating mechanism"
+    }
+   ],
+   "keywords": [
+    "invisible hand",
+    "natural price",
+    "market price",
+    "competition",
+    "unintended consequences",
+    "liberty"
+   ]
+  },
+  {
+   "id": "smith-capital-saving",
+   "thinker": "Adam Smith",
+   "thinker_id": "smith",
+   "dates": "1723–90",
+   "module": "Module 3",
+   "notes_anchor": "m3-capital",
+   "topic": "Capital accumulation: parsimony, productive labour, saving = spending",
+   "themes": [
+    "growth",
+    "crisis",
+    "markets"
+   ],
+   "position": "Growth needs capital, which grows by saving and productive labour. Saving is not a drain on demand because it is spent too, by productive workers.",
+   "thought": "In Book 2 Smith makes capital ('stock') the precondition of the division of labour. Productive labour 'fixes' itself in a vendible commodity (manufacturer, farmer). Unproductive labour leaves nothing behind (servants, and even the sovereign, judges and army). 'Capitals are increased by parsimony.' Against Mandeville, saving does not reduce demand: it is consumed by labourers who reproduce its value with a profit. This is why Smith saw no employment problem. That view separated monetary economics from growth until Keynes.",
+   "argument": [
+    "Division of labour requires accumulated stock",
+    "Stock grows only if labour is employed productively",
+    "Saving = investment = spending on productive labourers",
+    "→ Thrift drives growth; luxury is not needed for demand"
+   ],
+   "context": "Smith's answer to defenders of luxury spending (Mandeville) and to mercantilist worries about deficient demand.",
+   "quotes": [
+    {
+     "text": "Capitals are increased by parsimony, and diminished by prodigality and misconduct.",
+     "source": "backhouse-2002",
+     "page": "127",
+     "use": "Smith (WN), quoted in Backhouse: saving drives growth"
+    },
+    {
+     "text": "What is annually saved is as regularly consumed as what is annually spent, and in nearly the same time too; but it is consumed by a different set of people.",
+     "source": "backhouse-2002",
+     "page": "127",
+     "use": "Smith (quoted in Backhouse): saving is spending"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "In other words, saving (which for Smith means investment, for otherwise savers could not earn a profit, which is their objective) is employing productive labour, whereas consumption is employing unproductive labour.",
+     "source": "backhouse-2002",
+     "page": "127",
+     "use": "Backhouse's gloss"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "mandeville",
+     "topic_hint": "luxury creates jobs",
+     "why": "Smith denies that luxury is needed"
+    },
+    {
+     "thinker_id": "keynes",
+     "topic_hint": "paradox of thrift",
+     "why": "Keynes argues saving can reduce demand and output"
+    },
+    {
+     "thinker_id": "malthus",
+     "topic_hint": "general gluts",
+     "why": "Malthus doubts that saving is always spent"
+    }
+   ],
+   "keywords": [
+    "capital accumulation",
+    "parsimony",
+    "productive labour",
+    "unproductive labour",
+    "saving",
+    "Say's Law"
+   ]
+  },
+  {
+   "id": "smith-natural-liberty-state-duties",
+   "thinker": "Adam Smith",
+   "thinker_id": "smith",
+   "dates": "1723–90",
+   "module": "Module 3",
+   "notes_anchor": "m3-smith-laissezfaire",
+   "topic": "The system of natural liberty and the three duties of the sovereign (limits of laissez-faire)",
+   "themes": [
+    "state",
+    "markets",
+    "liberty"
+   ],
+   "position": "Let everyone bring their capital into free competition, but the state must provide justice, defence and public works. Smith is not a pure laissez-faire thinker.",
+   "thought": "Smith's 'system of natural liberty' means free competition, with no government-granted monopolies ('a great enemy to good management'). But the state has three duties. Justice: without it natural liberty cannot function, and it is the first duty. Defence: he even backed the anti-competitive Navigation Acts for the Navy's sake. Public works and institutions that no individual would profitably build: roads, bridges, canals, primary education, preferably funded by tolls and fees. He saw no role for government in maintaining employment.",
+   "argument": [
+    "Natural liberty = freedom to bring capital into competition; oppose monopoly",
+    "But markets presuppose justice → the first duty of the sovereign",
+    "Defence comes before efficiency (Navigation Acts)",
+    "Public works that are unprofitable for individuals → third duty (with user fees)",
+    "→ A limited but real state"
+   ],
+   "context": "Book 5 of the Wealth of Nations, written against the mercantile system and the Physiocrats' 'agricultural system'.",
+   "quotes": [
+    {
+     "text": "Monopoly ... is a great enemy to good management, which can never be universally established but in consequence of that free and universal competition which forces every body to have recourse to it for the sake of self-defence.",
+     "source": "backhouse-2002",
+     "page": "128",
+     "use": "Smith (WN), quoted in Backhouse: against monopoly. OCR fixed 'chat' to 'that'."
+    },
+    {
+     "text": "erecting and maintaining those publick institutions and those publick works, which, though they may be in the highest degree advantageous to a great society, are, however, of such a nature, that the profit could never repay the expence to any individual or small number of individuals",
+     "source": "backhouse-2002",
+     "page": "128",
+     "use": "Smith's third duty of the sovereign (quoted in Backhouse). OCR fixed 'chose' to 'those' and 'expcncc' to 'expence'."
+    }
+   ],
+   "secondary": [
+    {
+     "text": "However, Smith was not arguing for complete laissez-faire, for he saw an important role for government.",
+     "source": "backhouse-2002",
+     "page": "128",
+     "use": "Correct the 'laissez-faire Smith' myth"
+    },
+    {
+     "text": "Without justice, the system of natural liberty would be unable to function.",
+     "source": "backhouse-2002",
+     "page": "128",
+     "use": "Justice as the first duty"
+    },
+    {
+     "text": "Smith supported the Navigation Acts (which severely restricted competition in shipping), on the grounds that they contributed to the strength of the Royal Navy.",
+     "source": "backhouse-2002",
+     "page": "128",
+     "use": "Defence before efficiency"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "steuart",
+     "topic_hint": "active statesman",
+     "why": "Steuart's state manages demand; Smith's does not"
+    },
+    {
+     "thinker_id": "friedman",
+     "topic_hint": "role of government",
+     "why": "Friedman's minimal state echoes Smith's duties"
+    },
+    {
+     "thinker_id": "keynes",
+     "topic_hint": "state and employment",
+     "why": "Smith sees no employment role for the state"
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "laissez-faire with exceptions",
+     "why": "Mill also keeps a default of non-interference with exceptions"
+    }
+   ],
+   "keywords": [
+    "system of natural liberty",
+    "three duties",
+    "justice",
+    "defence",
+    "public works",
+    "Navigation Acts",
+    "monopoly",
+    "education"
+   ]
+  },
+  {
+   "id": "smith-mercantilism-critique",
+   "thinker": "Adam Smith",
+   "thinker_id": "smith",
+   "dates": "1723–90",
+   "module": "Module 3",
+   "notes_anchor": "m3-invisiblehand",
+   "topic": "Smith against the mercantile system",
+   "themes": [
+    "international",
+    "markets",
+    "state"
+   ],
+   "position": "Mercantilist restrictions benefit particular merchants and producers but obstruct competition and so the wealth of the nation.",
+   "thought": "Smith coined the 'mercantile system' as a target. Book 4 of the Wealth of Nations attacks both it and the Physiocrats' 'agricultural system'. Because the invisible hand works through liberty, restrictions on trade and industry harm the public while enriching insiders. Wealth is the produce of labour, not gold. Backhouse adds that Smith 'grossly oversimplified' his predecessors. Ghani uses Smith's case for mutually beneficial, specialised trade against Trump's tariffs.",
+   "argument": [
+    "National wealth = the annual produce of labour, not bullion",
+    "Growth comes from the division of labour and free competition",
+    "Mercantilist restrictions serve particular interests and block competition",
+    "→ Replace the mercantile system with natural liberty"
+   ],
+   "context": "Britain's tariffs, monopolies (e.g. trading companies) and colonial trade rules in 1776.",
+   "quotes": [],
+   "secondary": [
+    {
+     "text": "It was a concern to promote liberty that led Smith to denounce mercantilist restrictions on industry and trade. Such restrictions would benefit particular individuals but would hinder the operation of competition.",
+     "source": "backhouse-2002",
+     "page": "126",
+     "use": "Smith's core objection"
+    },
+    {
+     "text": "Smith used it as a label for a set of policies he was criticizing.",
+     "source": "backhouse-2002",
+     "page": "58",
+     "use": "Smith popularised 'mercantilism' as a polemical term"
+    },
+    {
+     "text": "He then turns to government policy, offering in Book 4 critiques of both the 'mercantile system' and the 'agricultural system' (Physiocracy)",
+     "source": "backhouse-2002",
+     "page": "124",
+     "use": "Structure of WN's policy critique"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "mercantilists",
+     "topic_hint": "trade surplus",
+     "why": "The target"
+    },
+    {
+     "thinker_id": "ghani",
+     "topic_hint": "Trump tariffs",
+     "why": "Ghani deploys Smith against modern protectionism"
+    },
+    {
+     "thinker_id": "list",
+     "topic_hint": "infant-industry protection",
+     "why": "A later defence of protection against Smith"
+    }
+   ],
+   "keywords": [
+    "mercantile system",
+    "free trade",
+    "monopoly",
+    "Book IV",
+    "protectionism"
+   ]
+  },
+  {
+   "id": "smith-legacy-not-laissez-faire",
+   "thinker": "Adam Smith",
+   "thinker_id": "smith",
+   "dates": "1723–90",
+   "module": "Module 3",
+   "notes_anchor": "m3-smith-laissezfaire",
+   "topic": "Smith's reputation: moral philosopher, synthesiser, not a free-market dogmatist",
+   "themes": [
+    "method",
+    "markets"
+   ],
+   "position": "Smith wrote moral philosophy about commercial society. The image of him as the champion of laissez-faire came later.",
+   "thought": "Backhouse stresses that the Wealth of Nations grew out of the debate (Hobbes, Mandeville) about whether Christian morality holds society together. Smith answered from moral philosophy. When this origin was forgotten, Smith became 'the advocate of laissez-faire', which would have surprised contemporaries who saw him as less radical than the French. His ideas were largely borrowed (division of labour from Hutcheson, capital from Turgot, spontaneous order from Mandeville), but his synthesis shaped 19th-century economics. Use this to nuance any 'Smith = free market' claim.",
+   "argument": [
+    "WN answers the Hobbes–Mandeville question about social order",
+    "It approaches the economy from moral philosophy (TMS + WN form one project)",
+    "Later readers forgot this context",
+    "→ The myth of Smith the laissez-faire dogmatist"
+   ],
+   "context": "Reception history: 19th-century classical economics and the later 'free-market' Smith.",
+   "quotes": [],
+   "secondary": [
+    {
+     "text": "He became seen as the advocate of laissez-faire - a perspective that would have surprised his contemporaries, who would have been aware how much further he was from such a position than, for example, many French authors.",
+     "source": "backhouse-2002",
+     "page": "130",
+     "use": "Debunk the laissez-faire caricature"
+    },
+    {
+     "text": "Smith's debts to his predecessors and contemporaries are so great that some commentators have gone so far as to argue that the Wealth of Nations contains not a single original idea.",
+     "source": "backhouse-2002",
+     "page": "130",
+     "use": "Smith as synthesiser"
+    },
+    {
+     "text": "In Smith's lifetime, however, his reputation was based not on this book, but on The Theory of Moral Sentiments",
+     "source": "backhouse-2002",
+     "page": "121",
+     "use": "TMS was his famous book in his lifetime"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "friedman",
+     "topic_hint": "free-market Smith",
+     "why": "Modern neoliberals claim Smith as their ancestor"
+    },
+    {
+     "thinker_id": "gournay",
+     "topic_hint": "French laissez-faire",
+     "why": "The French were more laissez-faire than Smith"
+    }
+   ],
+   "keywords": [
+    "laissez-faire myth",
+    "moral philosophy",
+    "synthesis",
+    "reception",
+    "commercial society"
+   ]
+  },
+  {
+   "id": "ghani-mercantilism-back",
+   "thinker": "Muhammad Usman Ghani",
+   "thinker_id": "ghani",
+   "dates": "article 2018",
+   "module": "Module 3",
+   "notes_anchor": "m3-article",
+   "topic": "Trump's tariffs as mercantilism reborn",
+   "themes": [
+    "international",
+    "markets",
+    "nation"
+   ],
+   "position": "Trump's 'America First' tariffs, trade war with China and anti-globalisation rhetoric revive mercantilist economic nationalism.",
+   "thought": "Ghani's short op-ed reads Trump's trade policy as a return to mercantilism. Tariffs on manufactures, the obsession with the deficit with China ($315bn in 2017), and even immigration restriction are all cast as mercantilist reflexes. He uses Adam Smith's argument that specialisation makes trade mutually beneficial as the yardstick. Use it as the 'so what today' case for Module 3, but note Backhouse's caution that 'mercantilism' is a loose label.",
+   "argument": [
+    "Mercantilism = economic nationalism that limits trade",
+    "Trump rejects globalisation and imposes tariffs on China, the EU, Mexico and Canada",
+    "Tariffs on manufactures are 'the universal hallmark' of mercantilism",
+    "→ Mercantilism is back, against Smith's case for mutual gains from trade"
+   ],
+   "context": "The 2018 US–China trade war and Trump's UN General Assembly speech.",
+   "quotes": [
+    {
+     "text": "Enacting tariffs, primarily on manufactured goods, is the universal hallmark of mercantilism policy.",
+     "source": "ghani-2018",
+     "page": "n.p. (online)",
+     "use": "Define modern mercantilism"
+    },
+    {
+     "text": "The cerebral Adam Smith demonstrated in his book ‘’The Wealth,’’ of Nations that trade is mutually beneficial when countries specialize in producing the goods they are best at making.",
+     "source": "ghani-2018",
+     "page": "n.p. (online)",
+     "use": "Smith as the yardstick (quote the second half if the odd quotation marks bother you)"
+    },
+    {
+     "text": "”We reject the ideology of Globalization and embrace Patriotism,” Mr. Trump uttered when he took the podium of the UNGA.",
+     "source": "ghani-2018",
+     "page": "n.p. (online)",
+     "use": "Trump's own words: economic nationalism"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "smith",
+     "topic_hint": "mercantilism critique",
+     "why": "Ghani's critique is Smith's"
+    },
+    {
+     "thinker_id": "mercantilists",
+     "topic_hint": "16th–18th c. doctrine",
+     "why": "The historical original"
+    },
+    {
+     "thinker_id": "mudde-kaltwasser",
+     "topic_hint": "populism",
+     "why": "'America First' as populist economic nationalism"
+    }
+   ],
+   "keywords": [
+    "mercantilism",
+    "Trump",
+    "tariffs",
+    "trade war",
+    "China",
+    "economic nationalism",
+    "America First"
+   ],
+   "secondary": []
+  },
+  {
+   "id": "ghani-trade-wars-fail",
+   "thinker": "Muhammad Usman Ghani",
+   "thinker_id": "ghani",
+   "dates": "article 2018",
+   "module": "Module 3",
+   "notes_anchor": "m3-article",
+   "topic": "History's verdict: trade wars fail (1930s, Bretton Woods, Bush steel tariffs)",
+   "themes": [
+    "international",
+    "crisis"
+   ],
+   "position": "Protectionism has repeatedly backfired, and the post-war order (Bretton Woods, IMF, World Bank, WTO) was built to bury mercantilism.",
+   "thought": "Ghani gives the historical frame. Mercantilism flourished in the 16th century and was embraced by fascist Italy and Germany in the 1930s. Tit-for-tat tariffs cut world trade by up to 65% and deepened the Great Depression (Smoot–Hawley). Bretton Woods created the IMF and World Bank to get rid of mercantilism, and the WTO (1994) continued liberalisation. Bush's 2002–05 steel tariffs brought inflation and 200,000 lost jobs. He is cautious about predicting the outcome. Pair with the 1930s crisis material and Hume's self-defeating-surplus argument.",
+   "argument": [
+    "1930s tariff wars → world trade down ~65% → a deeper Depression",
+    "After WWII, Bretton Woods institutions are designed to stop mercantilism",
+    "Later tariffs (Bush steel) brought inflation and job losses",
+    "→ Mercantilism is 'outmoded' in an interconnected world"
+   ],
+   "context": "The post-1945 liberal trade order under strain in 2018.",
+   "quotes": [
+    {
+     "text": "The purpose of the formation of these two organizations was to get rid of mercantilism, which is a kind of economic nationalism.",
+     "source": "ghani-2018",
+     "page": "n.p. (online)",
+     "use": "Bretton Woods as anti-mercantilist order"
+    },
+    {
+     "text": "Countries began to impose tariffs on each other’s imports, which resulted in a fall in the world trade up to 65%.",
+     "source": "ghani-2018",
+     "page": "n.p. (online)",
+     "use": "The 1930s case"
+    },
+    {
+     "text": "The course of history is witness to the fact that the trade wars have not achieved their desired results.",
+     "source": "ghani-2018",
+     "page": "n.p. (online)",
+     "use": "Ghani's verdict"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hume",
+     "topic_hint": "self-defeating surplus",
+     "why": "The same logic in 18th-c. form"
+    },
+    {
+     "thinker_id": "keynes",
+     "topic_hint": "Bretton Woods",
+     "why": "Keynes helped design the Bretton Woods order"
+    },
+    {
+     "thinker_id": "o-rourke",
+     "topic_hint": "1930s vs 2008",
+     "why": "Comparison of 1930s protectionism with the 2008 crisis"
+    }
+   ],
+   "keywords": [
+    "Bretton Woods",
+    "IMF",
+    "World Bank",
+    "WTO",
+    "Smoot-Hawley",
+    "Great Depression",
+    "trade war"
+   ],
+   "secondary": []
+  },
+  {
+   "id": "locke-consent-social-contract",
+   "thinker": "John Locke",
+   "thinker_id": "locke",
+   "dates": "1632–1704",
+   "module": "Module 4",
+   "notes_anchor": "loc-contract",
+   "topic": "Why we need government: consent and the social contract (against absolutism)",
+   "themes": [
+    "state",
+    "liberty",
+    "democracy"
+   ],
+   "position": "Everyone is born free, so political authority arises only from each person's consent. Government exists to remedy the 'inconveniences' of the state of nature, not to rule absolutely.",
+   "thought": "Waldron reads the Two Treatises (1689) as 'the earliest example we have of a well-worked-out liberal political theory'. Locke's target is absolutism: power unconstrained by law. Government exists because in the state of nature 'every Man' is 'Judge in his own case'. But submitting to one absolute man is worse than the state of nature. The contract works hypothetically (no rational person would agree to absolutism) and literally (each person is born free and bound only by their own express or tacit consent). Consent makes you one of 'the people', who may hold rulers to account.",
+   "argument": [
+    "Humans are born free and equal under natural law",
+    "In the state of nature each is judge in his own case → insecurity",
+    "People consent to political society to remedy this, never to be worse off",
+    "→ Absolute power is illegitimate; government is a limited trust"
+   ],
+   "context": "Written in the Exclusion Crisis of the 1680s and published after the Glorious Revolution of 1688. A 'call for a revolution' that could have cost Locke his life.",
+   "quotes": [
+    {
+     "text": "to avoid, and remedy those inconveniences of the State of Nature, which necessarily follow from every Man’s being Judge in his own case",
+     "source": "waldron-locke",
+     "page": "184",
+     "use": "Locke, Second Treatise §90 (quoted in Waldron): why government exists"
+    },
+    {
+     "text": "he being in a much worse condition, who is exposed to the arbitrary power of one man, who has the command of 100,000, than he that is exposed to the arbitrary power of 100,000 single men",
+     "source": "waldron-locke",
+     "page": "185",
+     "use": "Locke, ST §137 (quoted in Waldron): absolutism is worse than anarchy"
+    },
+    {
+     "text": "nothing being able to put him into subjection to any earthly power, but only his own consent",
+     "source": "waldron-locke",
+     "page": "187",
+     "use": "Locke, ST §119 (quoted in Waldron): consent as the only basis of obligation"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "The political writings of John Locke offer the earliest example we have of a well-worked-out liberal political theory; and it is still one of the most influential.",
+     "source": "waldron-locke",
+     "page": "183",
+     "use": "Locke as founder of liberalism"
+    },
+    {
+     "text": "His most consistent target is political absolutism, understood as the exercise of power unconstrained by law or by any procedures for settling disputes between rulers and ruled.",
+     "source": "waldron-locke",
+     "page": "184",
+     "use": "What Locke is against"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "absolute sovereign",
+     "why": "Hobbes thinks absolute power is needed for peace; Locke thinks it is worse than the state of nature"
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "general will",
+     "why": "Rousseau rejects the 'more-or-less' trade of liberty for security"
+    },
+    {
+     "thinker_id": "montesquieu",
+     "topic_hint": "separation of powers",
+     "why": "Montesquieu secures liberty by institutions rather than one contract"
+    }
+   ],
+   "keywords": [
+    "social contract",
+    "consent",
+    "tacit consent",
+    "state of nature",
+    "absolutism",
+    "born free",
+    "Two Treatises"
+   ]
+  },
+  {
+   "id": "locke-equality-natural-law",
+   "thinker": "John Locke",
+   "thinker_id": "locke",
+   "dates": "1632–1704",
+   "module": "Module 4",
+   "notes_anchor": "loc-natural",
+   "topic": "Human nature: natural equality, reason and inalienable rights",
+   "themes": [
+    "human-nature",
+    "liberty",
+    "state"
+   ],
+   "position": "Humans are naturally equal because all share reason and are God's 'workmanship'. Rights to life and liberty are inalienable, so no one can consent to slavery.",
+   "thought": "Equality is the starting point: no one has a natural mark of superiority, so no one may rule another without consent. Waldron argues the real ground is the capacity for abstract reason, which lets us know God and our duties. That makes each person God's 'property' and his 'workmanship'. Natural law (the law of reason) commands us to preserve ourselves and the rest of mankind. Because self-preservation is a duty to God, the right is inalienable. No government can rest on consent to one's own enslavement.",
+   "argument": [
+    "No natural mark of superiority → natural equality",
+    "Grounded in shared reason ('power of abstracting') → special relation to God",
+    "Natural law: preserve yourself and, where possible, others",
+    "→ Rights are inalienable; no consent to slavery or absolute power"
+   ],
+   "context": "Protestant natural-law thinking. The Essay Concerning Human Understanding (1690): knowledge from experience (tabula rasa).",
+   "quotes": [
+    {
+     "text": "his property, whose workmanship they are, made to last during his, not one another’s pleasure",
+     "source": "waldron-locke",
+     "page": "189",
+     "use": "Locke, ST §6 (quoted in Waldron): humans as God's workmanship"
+    },
+    {
+     "text": "Every one... is bound to preserve himself, and... by the like reason, when his own preservation comes not in competition, to preserve the rest of mankind",
+     "source": "waldron-locke",
+     "page": "189",
+     "use": "Locke, ST §6 (quoted in Waldron): duties of natural law"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Because we are naturally one another’s equals, no one may be put under the political authority of another except by his own consent",
+     "source": "waldron-locke",
+     "page": "188",
+     "use": "Equality → consent"
+    },
+    {
+     "text": "no one may give up his right to preserve his own life or subject himself to the arbitrary power of another.",
+     "source": "waldron-locke",
+     "page": "189–190",
+     "use": "Inalienability"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "rational egoist",
+     "why": "Locke's man is social and bound by natural-law duties to others"
+    },
+    {
+     "thinker_id": "aristotle",
+     "topic_hint": "natural slaves",
+     "why": "Locke rejects any natural hierarchy among humans"
+    },
+    {
+     "thinker_id": "wollstonecraft",
+     "topic_hint": "reason is not sex-specific",
+     "why": "She extends the reason-based equality argument to women"
+    }
+   ],
+   "keywords": [
+    "natural equality",
+    "natural law",
+    "reason",
+    "workmanship",
+    "inalienable rights",
+    "tabula rasa"
+   ]
+  },
+  {
+   "id": "locke-property-labour",
+   "thinker": "John Locke",
+   "thinker_id": "locke",
+   "dates": "1632–1704",
+   "module": "Module 4",
+   "notes_anchor": "loc-property",
+   "topic": "Property: mixing one's labour, the provisos, and the colonist critique",
+   "themes": [
+    "markets",
+    "inequality",
+    "liberty"
+   ],
+   "position": "Property arises before government when people mix their labour with nature, within limits. Government must respect it, but extreme need gives the poor a claim.",
+   "thought": "The earth is given in common, but labouring on something 'annexes' it to you, at least where 'enough, and as good' is left for others and nothing is wasted. These natural property rights exist before positive law. The state may regulate them but not confiscate them. When land runs out, Locke argues everyone still gains: an American 'king' lives worse than an English day-labourer. Charity remains a trump: the desperate have a title to others' surplus. Waldron notes that Locke 'took the side of the colonist and the encloser'.",
+   "argument": [
+    "God gave the earth to all in common",
+    "Mixing labour with it appropriates it (labour also creates most of its value)",
+    "Limits: enough and as good left, no waste; the right to subsistence trumps",
+    "→ Pre-political property that government must protect, not seize"
+   ],
+   "context": "Enclosure in England and colonisation of America, where Locke treated land not intensively farmed as available.",
+   "quotes": [
+    {
+     "text": "hath by this labor, something annexed to it, that excludes the common right of other men",
+     "source": "waldron-locke",
+     "page": "191",
+     "use": "Locke, ST §27 (quoted in Waldron): labour creates property. The PDF's OCR misreads the page number as '194'; the printed page is 191."
+    },
+    {
+     "text": "a king of a large and fruitful territory there, feeds, lodges, and is clad worse than a day-labourer in England",
+     "source": "waldron-locke",
+     "page": "191",
+     "use": "Locke, ST §41 (quoted in Waldron): everyone gains from private property"
+    },
+    {
+     "text": "every man a title to so much out of another’s plenty, as will keep him from extreme want, where he has no means to subsist otherwise",
+     "source": "waldron-locke",
+     "page": "192",
+     "use": "Locke, First Treatise §42 (quoted in Waldron): the subsistence trump"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "this was seen (quite accurately) as Locke’s taking the side of the colonist and the encloser",
+     "source": "waldron-locke",
+     "page": "192",
+     "use": "The colonial critique of Locke"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "property founds inequality",
+     "why": "Rousseau: the first enclosure began civil society's inequality and fraud"
+    },
+    {
+     "thinker_id": "marx",
+     "topic_hint": "private property",
+     "why": "Marx sees property as class exploitation"
+    },
+    {
+     "thinker_id": "grotius",
+     "topic_hint": "property by convention",
+     "why": "Locke rejects Grotius and Pufendorf's view that property rests on convention"
+    }
+   ],
+   "keywords": [
+    "labour theory of property",
+    "mixing labour",
+    "enough and as good",
+    "no waste",
+    "enclosure",
+    "colonialism",
+    "charity"
+   ]
+  },
+  {
+   "id": "locke-limited-government-revolution",
+   "thinker": "John Locke",
+   "thinker_id": "locke",
+   "dates": "1632–1704",
+   "module": "Module 4",
+   "notes_anchor": "loc-revolution",
+   "topic": "Limited government, the rule of law and the right of revolution ('appeal to heaven')",
+   "themes": [
+    "state",
+    "liberty",
+    "democracy"
+   ],
+   "position": "Rulers must be bound by settled laws. If they break their trust, the people may resist and replace them, with the 'appeal to heaven' as a last resort.",
+   "thought": "The supreme power is not absolute: it cannot take property without consent and must rule by 'settled, standing laws'. Rulers themselves must be under the law, or society is like a farmyard where the farmer protects the animals only to prey on them. But when people and rulers disagree about whether the law was broken, there is 'no judge on earth', only an 'appeal to heaven', meaning fighting. Waldron says this is 'not an answer at all' to Hobbes's institutional dilemma. The real difference is that Locke thinks the practice of accusing and resisting a lawbreaking ruler is worth its risks.",
+   "argument": [
+    "Government is a trust to protect life, liberty and property",
+    "It must rule by settled laws and be bound by them",
+    "If it breaks the trust and no earthly judge can settle it → appeal to heaven",
+    "→ Occasional revolution is the lesser evil compared with permanent tyranny"
+   ],
+   "context": "The Glorious Revolution (1688) and the Bill of Rights (1689), which limited the English king's powers.",
+   "quotes": [
+    {
+     "text": "The supreme Power cannot take from any man any part of his Property without his own consent",
+     "source": "waldron-locke",
+     "page": "193",
+     "use": "Locke, ST §138 (quoted in Waldron): limits on the legislature"
+    },
+    {
+     "text": "Which is best for mankind, that the people should be always exposed to the boundless will of tyranny, or that the rulers should be sometimes liable to be opposed, when they grow exorbitant in the use of their power",
+     "source": "waldron-locke",
+     "page": "195",
+     "use": "Locke (quoted in Waldron): revolution as the lesser evil"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "But it is not an answer at all.",
+     "source": "waldron-locke",
+     "page": "195",
+     "use": "Waldron: Locke does not solve Hobbes's institutional problem"
+    },
+    {
+     "text": "there is no judge on earth who can determine the issue between them.",
+     "source": "waldron-locke",
+     "page": "193",
+     "use": "Why it ends in an appeal to heaven"
+    },
+    {
+     "text": "If they were ruled by a prince’s ”extemporary, arbitrary decrees”, they would be in effect ”in a far worse condition than in the state of nature”.",
+     "source": "lund-lecture4",
+     "page": "slide 10",
+     "use": "Lecture's framing of Locke's right to depose rulers"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "no right to resist",
+     "why": "Hobbes thinks the opinion that the sovereign is subject to law dissolves the commonwealth"
+    },
+    {
+     "thinker_id": "montesquieu",
+     "topic_hint": "separation of powers",
+     "why": "Montesquieu answers the umpire problem with institutional checks"
+    },
+    {
+     "thinker_id": "burke",
+     "topic_hint": "against revolution",
+     "why": "Burke fears that tinkering with government leads to chaos"
+    }
+   ],
+   "keywords": [
+    "rule of law",
+    "limited government",
+    "trust",
+    "right of revolution",
+    "appeal to heaven",
+    "Glorious Revolution",
+    "Bill of Rights"
+   ]
+  },
+  {
+   "id": "locke-toleration",
+   "thinker": "John Locke",
+   "thinker_id": "locke",
+   "dates": "1632–1704",
+   "module": "Module 4",
+   "notes_anchor": "loc-revolution",
+   "topic": "Religious toleration and its limits (A Letter Concerning Toleration, 1689)",
+   "themes": [
+    "liberty",
+    "state",
+    "human-nature"
+   ],
+   "position": "The state has no business in religious belief, because belief cannot be coerced. But atheists and Catholics are not to be tolerated.",
+   "thought": "Locke argues for toleration on three grounds. Force cannot produce inner conviction. No one would trust the magistrate with the salvation of their soul. People are not harmed by others' beliefs. The state may still regulate religious practice for secular reasons (e.g. animal slaughter on health grounds). The limits: atheists cannot be trusted to keep oaths, since Locke's whole system is religiously grounded, and Catholics owe allegiance to Rome. If ruler and subjects disagree, it again comes down to an 'appeal to heaven'.",
+   "argument": [
+    "Belief cannot be coerced by state force",
+    "No one consents to entrust their soul to a ruler",
+    "Others' beliefs do not harm us → toleration",
+    "→ But no toleration for atheists (no basis for promises) or Catholics (foreign allegiance)"
+   ],
+   "context": "Religious conflict in Restoration England and the post-Reformation 'problem of political obligation'.",
+   "quotes": [
+    {
+     "text": "but the question is not here concerning the doubtfulness of the event, but the rule of right",
+     "source": "waldron-locke",
+     "page": "196",
+     "use": "Locke, Letter (quoted in Waldron): what's right vs who wins"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Locke’s basic position in the Letter is that the state has no business in the realm of religious belief, in part because the tools of government are ineffective in this matter (belief cannot be coerced)",
+     "source": "waldron-locke",
+     "page": "196",
+     "use": "Core argument for toleration"
+    },
+    {
+     "text": "Catholics have a primary obligation to Rome, and atheists have no foundations for their promises and thus constitute a danger to the state",
+     "source": "waldron-locke",
+     "page": "183",
+     "use": "The limits of Lockean toleration (Waldron's key-ideas box)"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "religious censorship",
+     "why": "Hobbes gives the sovereign control over doctrine"
+    },
+    {
+     "thinker_id": "voltaire",
+     "topic_hint": "toleration in France",
+     "why": "Voltaire carried Lockean toleration to France"
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "freedom of thought",
+     "why": "Mill's liberty of thought has no exceptions for atheists"
+    }
+   ],
+   "keywords": [
+    "toleration",
+    "Letter Concerning Toleration",
+    "freedom of religion",
+    "atheists",
+    "Catholics",
+    "church and state"
+   ]
+  },
+  {
+   "id": "locke-filmer-women",
+   "thinker": "John Locke",
+   "thinker_id": "locke",
+   "dates": "1632–1704",
+   "module": "Module 4",
+   "notes_anchor": "case-filmer",
+   "topic": "Against patriarchal power (Filmer) and Locke's ambiguity on women",
+   "themes": [
+    "gender",
+    "state",
+    "liberty"
+   ],
+   "position": "Political power is not fatherly power. Man and woman were both created in God's image, though Locke was inconsistent on women's subordination.",
+   "thought": "The First Treatise refutes Sir Robert Filmer, who derived royal absolutism from God's gift of patriarchal authority to Adam. Locke denies that Scripture makes Adam's heirs rulers or that anyone has a natural right to be king. In the First Treatise he insists man and woman share God's image and intellect. But Waldron notes he was 'far from consistent' (cf. Second Treatise §82 on the husband's authority). There is also 'some dispute' over whether women count as equal in the state of nature. Useful for 'who are the people?' and as a bridge to Wollstonecraft.",
+   "argument": [
+    "Filmer: kings inherit Adam's fatherly authority",
+    "Locke: Scripture doesn't support that; no one is naturally king",
+    "Man and woman both have God's image and intellect",
+    "→ Political power ≠ patriarchal power (but Locke wobbles on wives)"
+   ],
+   "context": "Royalist patriarchalism (Filmer's Patriarcha, published 1680) in the Exclusion Crisis.",
+   "quotes": [
+    {
+     "text": "there cannot be any Multitude of Men whatsoever, either great or small . . . but that in the same Multitude ... there is one man amongst them, that in Nature hath a Right to be King of all the rest",
+     "source": "waldron-locke",
+     "page": "184",
+     "use": "Filmer's claim, which Locke rejects (First Treatise §104, quoted in Waldron)"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "he is adamant that man and woman were both created in God’s image, with Godlike intellectual powers",
+     "source": "waldron-locke",
+     "page": "184",
+     "use": "Locke's First Treatise on the sexes"
+    },
+    {
+     "text": "In general Locke was far from consistent on this issue",
+     "source": "waldron-locke",
+     "page": "184",
+     "use": "Locke's inconsistency on women"
+    },
+    {
+     "text": "Equality: everyone in the state of nature is born equal, although there is some dispute over whether women were included in this conception.",
+     "source": "waldron-locke",
+     "page": "182",
+     "use": "Were women among Locke's equals?"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "wollstonecraft",
+     "topic_hint": "rights of woman",
+     "why": "She makes the inclusion of women explicit and consistent"
+    },
+    {
+     "thinker_id": "aristotle",
+     "topic_hint": "household rule",
+     "why": "Aristotle treats the husband's rule as natural"
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "subjection of women",
+     "why": "Mill attacks the husband's legal power"
+    }
+   ],
+   "keywords": [
+    "Filmer",
+    "patriarchalism",
+    "divine right",
+    "Adam",
+    "women",
+    "First Treatise"
+   ]
+  },
+  {
+   "id": "locke-legacy-democracy",
+   "thinker": "John Locke",
+   "thinker_id": "locke",
+   "dates": "1632–1704",
+   "module": "Module 4",
+   "notes_anchor": "loc-legacy",
+   "topic": "Locke's legacy: democratic in spirit, not a democrat. Who are 'the people'?",
+   "themes": [
+    "democracy",
+    "state"
+   ],
+   "position": "Locke founded liberal constitutionalism, but he was not committed to democracy. His firm position was a part-time representative assembly as supreme legislature.",
+   "thought": "Waldron sums up Locke's legacy: rule of law, toleration, government by consent and a moderate commitment to markets and property. Two common readings go beyond Locke. He only gestured at the separation of powers, which Montesquieu and the Federalist Papers developed. And he was 'democratic in spirit' but not committed to democracy as a principle; his views on the franchise are contested. The lecture stresses that the people, not the king, are sovereign. Use this for essays on liberalism vs democracy.",
+   "argument": [
+    "People are sovereign; government handles only common affairs",
+    "Supreme legislature = an assembly of part-time representatives",
+    "The franchise is left vague (property-holding men in practice)",
+    "→ A liberal, constitutional theory more than a democratic one"
+   ],
+   "context": "Post-1688 England, a parliamentary monarchy with a narrow franchise.",
+   "quotes": [],
+   "secondary": [
+    {
+     "text": "And though his political theory is democratic in spirit, Locke was by no means committed to political democracy as a matter of principle",
+     "source": "waldron-locke",
+     "page": "196–197",
+     "use": "Locke ≠ democrat"
+    },
+    {
+     "text": "he motioned towards the constitutional principle of the separation of powers, but he did not develop it in anything like the detail that we find in Montesquieu, for example, or The Federalist Papers.",
+     "source": "waldron-locke",
+     "page": "196",
+     "use": "Bridge to Montesquieu"
+    },
+    {
+     "text": "The people is sovereign = The social contract is between the people and the sovereign (comp. Hobbes)",
+     "source": "lund-lecture4",
+     "page": "slide 10",
+     "use": "Lecture's summary of Locke's popular sovereignty"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "popular sovereignty",
+     "why": "Rousseau makes the assembled people sovereign and calls representation a sham"
+    },
+    {
+     "thinker_id": "montesquieu",
+     "topic_hint": "separation of powers",
+     "why": "Develops what Locke only sketched"
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "representative government",
+     "why": "Mill's case for broad representation"
+    }
+   ],
+   "keywords": [
+    "liberal constitutionalism",
+    "franchise",
+    "representative assembly",
+    "popular sovereignty",
+    "legacy"
+   ]
+  },
+  {
+   "id": "voltaire-cautious-liberalism",
+   "thinker": "Voltaire",
+   "thinker_id": "voltaire",
+   "dates": "1694–1778",
+   "module": "Module 4",
+   "notes_anchor": "loc-voltaire",
+   "topic": "Spreading English liberalism to France: free speech, toleration, habeas corpus",
+   "themes": [
+    "liberty",
+    "state"
+   ],
+   "position": "Voltaire promoted freedom of speech and press, separation of church and state, and religious toleration. His was a cautious liberalism, wanting neither revolution nor democracy.",
+   "thought": "On the lecture deck (no reading), Voltaire carries English, Lockean liberalism to France. His causes were freedom of speech and press, separation of church and state, and toleration (cf. Locke's Letter). Habeas corpus (England, 1679), the right to be brought before a court, guarantees the 'personal freedom' from arbitrary imprisonment that the deck lists for Locke. The deck's label 'cautious liberalism: neither revolutions nor democracy!' captures the moderate early Enlightenment.",
+   "argument": [
+    "Admire English liberties (Locke, habeas corpus)",
+    "Demand free speech and press, toleration, and church–state separation",
+    "Don't demand revolution or popular rule",
+    "→ Cautious liberalism: rights without democracy"
+   ],
+   "context": "Absolutist France under Louis XV, with censorship. Voltaire's English exile and the Lettres philosophiques.",
+   "quotes": [
+    {
+     "text": "‘Cautious liberalism’. Neither revolutions nor democracy!",
+     "source": "lund-lecture4",
+     "page": "slide 11",
+     "use": "Characterise early Enlightenment liberalism (deck only)"
+    },
+    {
+     "text": "Habeas Corpus (no unlawful detentions. England: act of 1679). The right to be put before the court.",
+     "source": "lund-lecture4",
+     "page": "slide 11",
+     "use": "The institution behind personal freedom"
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "locke",
+     "topic_hint": "toleration",
+     "why": "Voltaire's source"
+    },
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "religious censorship",
+     "why": "The deck contrasts him with Hobbes"
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "radical democracy",
+     "why": "Rousseau is the radical, democratic turn"
+    }
+   ],
+   "keywords": [
+    "Voltaire",
+    "freedom of speech",
+    "freedom of the press",
+    "toleration",
+    "habeas corpus",
+    "cautious liberalism"
+   ]
+  },
+  {
+   "id": "montesquieu-esprit-general",
+   "thinker": "Montesquieu",
+   "thinker_id": "montesquieu",
+   "dates": "1689–1755",
+   "module": "Module 4",
+   "notes_anchor": "mon-spirit",
+   "topic": "The spirit of the laws: laws must fit a society's esprit général",
+   "themes": [
+    "method",
+    "state"
+   ],
+   "position": "Laws are 'the necessary relations deriving from the nature of things'. Good laws fit each society's esprit général, its mix of climate, religion, custom and history.",
+   "thought": "Montesquieu brings Enlightenment science to society: human laws vary, but for reasons. A society's esprit général grows from physical causes (climate, soil) and later moral causes (religion, laws, government, customs, manners). It is the legislator's raw material. Legislate against it 'at his peril'. Yet he is no fatalist: the complexity gives room for reform. The lecture: little interest in speculation and social contracts; 'What matters is… Nature and History!' Use him for method essays (comparative, empirical) and for 'why do states differ?'.",
+   "argument": [
+    "All beings have their laws, including man",
+    "Human positive laws vary because societies differ",
+    "Each society's culture comes from physical × moral causes",
+    "→ Wise legislation works within the esprit général (sometimes against it, carefully)"
+   ],
+   "context": "The Spirit of the Laws (1748), Montesquieu's life's work. He was a Bordeaux magistrate of the noblesse de robe, writing under Louis XIV and Louis XV.",
+   "quotes": [
+    {
+     "text": "in this sense, all beings have their laws: the divinity has its laws, the material world has its laws, the intelligences superior to man have their laws, the beasts have their laws, man has his laws.",
+     "source": "mcclelland-montesquieu",
+     "page": "319",
+     "use": "Montesquieu's definition of law (quoted in McClelland)"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "It is the interaction of these causes acting on human behaviour which forms the famous esprit général, the (moral, social and political) culture of a given society.",
+     "source": "mcclelland-montesquieu",
+     "page": "319",
+     "use": "Define esprit général"
+    },
+    {
+     "text": "He legislates against it at his peril, and at the peril of the whole of that society.",
+     "source": "mcclelland-montesquieu",
+     "page": "320",
+     "use": "Limits on the legislator"
+    },
+    {
+     "text": "Little interest in speculation and social contracts. What matters is…: Nature and History!",
+     "source": "lund-lecture4",
+     "page": "slide 12",
+     "use": "The lecture's framing of Montesquieu's method. The slide breaks this over several lines."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "social contract",
+     "why": "Montesquieu explains laws by causes, not by a contract"
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "Legislator and national spirit",
+     "why": "Rousseau's Legislator also reads a people's spirit"
+    },
+    {
+     "thinker_id": "herder",
+     "topic_hint": "Volksgeist",
+     "why": "Herder later develops each people's own spirit"
+    },
+    {
+     "thinker_id": "scottish-enlightenment",
+     "topic_hint": "historical method",
+     "why": "The Scots follow Montesquieu's comparative method"
+    }
+   ],
+   "keywords": [
+    "Spirit of the Laws",
+    "esprit général",
+    "physical and moral causes",
+    "legislator",
+    "comparative method"
+   ]
+  },
+  {
+   "id": "montesquieu-climate",
+   "thinker": "Montesquieu",
+   "thinker_id": "montesquieu",
+   "dates": "1689–1755",
+   "module": "Module 4",
+   "notes_anchor": "mon-climate",
+   "topic": "The theory of climate: 'climate is the first of all empires'",
+   "themes": [
+    "method",
+    "human-nature",
+    "nation"
+   ],
+   "position": "Climate shapes bodies, passions, manners and forms of government. Hot climates breed indolence and despotism, and cold ones vigour and liberty.",
+   "thought": "McClelland calls the doctrine 'impeccably materialist'. Cold contracts the body's fibres, making northerners courageous and frank with 'fewer vices'. Heat relaxes them, giving southerners imagination but indolence, exotic pleasures, monasticism and despotism. At the extremes the legislator must legislate against climate, using religion, manners and law. It is stereotype-laden 18th-century 'science', useful as an early environmental-determinist theory and as an example of Enlightenment othering of 'the East'.",
+   "argument": [
+    "Temperature acts on the body's fibres and nerves",
+    "North: vigour and courage; South/East: sensitivity and indolence",
+    "Hence different manners, morals and governments (despotism in the East)",
+    "→ At the extremes, legislate against climate"
+   ],
+   "context": "Montesquieu's travels (he took an interest in the air of Rome) and 18th-century medical materialism.",
+   "quotes": [],
+   "secondary": [
+    {
+     "text": "Montesquieu says that climate is the first of all empires as it effects a nation’s esprit général.",
+     "source": "mcclelland-montesquieu",
+     "page": "322",
+     "use": "State the doctrine"
+    },
+    {
+     "text": "Northerners have therefore fewer vices by nature, and southerners fewer virtues.",
+     "source": "mcclelland-montesquieu",
+     "page": "323",
+     "use": "The stereotype at its core (useful for critique)"
+    },
+    {
+     "text": "you have to flay a Muscovite alive to make him feel anything at all.",
+     "source": "mcclelland-montesquieu",
+     "page": "323",
+     "use": "Memorable illustration"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "herder",
+     "topic_hint": "climate and peoples",
+     "why": "Herder also links environment to national character"
+    },
+    {
+     "thinker_id": "aristotle",
+     "topic_hint": "climate and Greeks vs barbarians",
+     "why": "An ancient version of climatic politics"
+    }
+   ],
+   "keywords": [
+    "climate",
+    "first of all empires",
+    "materialism",
+    "despotism in the East",
+    "environmental determinism"
+   ]
+  },
+  {
+   "id": "montesquieu-troglodytes-virtue",
+   "thinker": "Montesquieu",
+   "thinker_id": "montesquieu",
+   "dates": "1689–1755",
+   "module": "Module 4",
+   "notes_anchor": "case-troglodytes",
+   "topic": "Human nature vs Hobbes: the Troglodytes and natural virtue",
+   "themes": [
+    "human-nature",
+    "state"
+   ],
+   "position": "A society of pure self-interest destroys itself. Nature prompts men to virtue, and some virtue is necessary for any society to function.",
+   "thought": "In the Persian Letters (1721) the Troglodytes throw out their king and live in a Hobbesian state of nature. Everyone pursues self-interest, the strong prey on the weak, and they won't pay the doctor who cured their plague. Only two virtuous families survive, and their society prospers. When it grows they choose a king, and the old man chosen weeps that virtue alone no longer suffices. McClelland: this exposes a weakness in Hobbes. If men were as anti-social as he says, how could they ever live in society?",
+   "argument": [
+    "Hobbesian self-interest → disintegration (the Troglodytes nearly die out)",
+    "Virtuous families prosper and are left in peace",
+    "So virtue is natural and needed for social life",
+    "→ Laws formalise virtue when it alone is not enough"
+   ],
+   "context": "The satirical Persian Letters (1721), which made Montesquieu famous.",
+   "quotes": [],
+   "secondary": [
+    {
+     "text": "Montesquieu never gave up the idea that nature, properly understood, prompts men to virtue, where by virtue one means benevolence and altruism",
+     "source": "mcclelland-montesquieu",
+     "page": "321",
+     "use": "Montesquieu's view of human nature"
+    },
+    {
+     "text": "but what it does mean is that there has to be some virtue in a society for that society to function at all.",
+     "source": "mcclelland-montesquieu",
+     "page": "322",
+     "use": "The moral of the Troglodytes"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "state of nature",
+     "why": "The fable is explicitly anti-Hobbesian"
+    },
+    {
+     "thinker_id": "smith",
+     "topic_hint": "justice and sympathy",
+     "why": "Both hold that society needs a moral minimum"
+    },
+    {
+     "thinker_id": "aristotle",
+     "topic_hint": "political animal",
+     "why": "Natural sociability"
+    }
+   ],
+   "keywords": [
+    "Troglodytes",
+    "Persian Letters",
+    "virtue",
+    "anti-Hobbes",
+    "self-interest",
+    "human nature"
+   ]
+  },
+  {
+   "id": "montesquieu-types-principles",
+   "thinker": "Montesquieu",
+   "thinker_id": "montesquieu",
+   "dates": "1689–1755",
+   "module": "Module 4 · Exercise class 3",
+   "notes_anchor": "mon-types",
+   "topic": "Forms of government: nature and principle (republic/virtue, monarchy/honour, despotism/fear)",
+   "themes": [
+    "state",
+    "democracy"
+   ],
+   "position": "Each government has a nature (who rules, how) and a principle (the passion that drives it): virtue in a republic, honour in a monarchy, fear in a despotism.",
+   "thought": "Montesquieu builds the argument in stages: Book II gives the nature of each government, Book III its principle. A republic is the whole people (democracy) or part of it (aristocracy). A monarchy is one ruling by fixed laws. A despotism is one ruling by 'will and caprice'. The principles are negative definitions: without virtue a republic cannot survive, without honour a monarchy cannot, and so on. Despotism is the form he most dislikes: lawless, unstable, 'the silence of the subjugated'. All non-despotic forms are 'moderate', meaning government by law. The lecture: Hobbes replaced fear in the state of nature with fear of the state, but good government means 'tranquility without fear'.",
+   "argument": [
+    "Nature: who holds supreme power and how (Book II)",
+    "Principle: the human passion that sets it in motion (Book III)",
+    "Republic → virtue; monarchy → honour; despotism → fear",
+    "→ Moderate (law-governed) government vs despotism"
+   ],
+   "context": "An update of Aristotle's typology, aimed at Louis XIV's absolutism.",
+   "quotes": [
+    {
+     "text": "There are three species of government: republican, monarchical, and despotic.",
+     "source": "montesquieu-spirit-laws",
+     "page": "bk II, ch. 1",
+     "use": "Opening of the typology"
+    },
+    {
+     "text": "a republican government is that in which the body, or only a part of the people, is possessed of the supreme power; monarchy, that in which a single person governs by fixed and established laws; a despotic government, that in which a single person directs everything by his own will and caprice.",
+     "source": "montesquieu-spirit-laws",
+     "page": "bk II, ch. 1",
+     "use": "Definitions of the three natures"
+    },
+    {
+     "text": "As virtue is necessary in a republic, and in a monarchy honour, so fear is necessary in a despotic government",
+     "source": "montesquieu-spirit-laws",
+     "page": "bk III, ch. 9",
+     "use": "The three principles in one sentence"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Montesquieu’s definitions are really negative: he is saying that without virtue republics cannot survive, just as monarchies and despotisms cannot survive without honour and fear.",
+     "source": "mcclelland-montesquieu",
+     "page": "326",
+     "use": "How to read the principles"
+    },
+    {
+     "text": "Hobbes simply replaced fear in the ’state of nature’ by fear of the state,",
+     "source": "lund-lecture4",
+     "page": "slide 13",
+     "use": "Lecture's Hobbes contrast"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "aristotle",
+     "topic_hint": "six constitutions",
+     "why": "Montesquieu re-cuts Aristotle's typology by principle"
+    },
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "sovereignty by fear",
+     "why": "Despotism by fear is Montesquieu's answer to Hobbesian sovereignty"
+    },
+    {
+     "thinker_id": "cicero",
+     "topic_hint": "forms of government",
+     "why": "The classical typology tradition"
+    }
+   ],
+   "keywords": [
+    "nature and principle",
+    "republic",
+    "monarchy",
+    "despotism",
+    "virtue",
+    "honour",
+    "fear",
+    "moderate government"
+   ]
+  },
+  {
+   "id": "montesquieu-separation-of-powers",
+   "thinker": "Montesquieu",
+   "thinker_id": "montesquieu",
+   "dates": "1689–1755",
+   "module": "Module 4",
+   "notes_anchor": "mon-separation",
+   "topic": "The separation of powers and English liberty (and the 'two Montesquieus')",
+   "themes": [
+    "state",
+    "liberty",
+    "democracy"
+   ],
+   "position": "Liberty is secured where not all the powers of government are in the same hands. Legislative, executive and judicial powers must be separate and balanced.",
+   "thought": "Montesquieu studied England (1729–31) and saw its end as liberty. Liberty is the feeling of security within the law. It is secured where the powers are divided, especially by an independent judiciary (juries, judges serving 'during good behaviour'). McClelland notes he was accused of naïveté, since in Hanoverian England king and Parliament overlapped through veto and patronage. What really kept English liberty was mixed government (king, lords, commons) corrected by 'King Mob'. The American founders inherited 'two Montesquieus': separation makes government difficult, mixed government makes it easy (Jefferson vs Hamilton).",
+   "argument": [
+    "Power tends to corrupt; despotism = all powers in one hand",
+    "Separate legislative, executive and judicial powers, in different hands",
+    "An independent judiciary is the core (even in monarchy)",
+    "→ 'Power checks power': liberty as security within the law"
+   ],
+   "context": "Walpole-era England seen through the eyes of the opposition. Later shaped the US Constitution and the Federalist Papers.",
+   "quotes": [],
+   "secondary": [
+    {
+     "text": "Montesquieu's view of liberty in general is that it is secured where not all of the powers of government are exercised by the same hands.",
+     "source": "mcclelland-montesquieu",
+     "page": "333",
+     "use": "Core doctrine"
+    },
+    {
+     "text": "Montesquieu is often accused of naiveté because he could not, or would not, see that the English system worked because powers were not entirely separate.",
+     "source": "mcclelland-montesquieu",
+     "page": "333",
+     "use": "The standard critique"
+    },
+    {
+     "text": "The Montesquieu of the separation of powers is a Montesquieu who wants to make government difficult, and the Montesquieu of mixed government is a Montesquieu who wants to make government easy.",
+     "source": "mcclelland-montesquieu",
+     "page": "336",
+     "use": "The 'two Montesquieus' and the American founding"
+    },
+    {
+     "text": "The closer the connections, the more overlaps, the higher the risk of despotism",
+     "source": "lund-lecture4",
+     "page": "slide 15",
+     "use": "Lecture's statement of the doctrine"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "locke",
+     "topic_hint": "appeal to heaven",
+     "why": "Montesquieu answers Locke's missing umpire with institutions"
+    },
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "indivisible sovereignty",
+     "why": "Hobbes thinks divided sovereignty means civil war"
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "indivisible general will",
+     "why": "Rousseau's sovereignty is undivided"
+    },
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "checks on the majority",
+     "why": "Tocqueville praises American federal checks"
+    }
+   ],
+   "keywords": [
+    "separation of powers",
+    "checks and balances",
+    "independent judiciary",
+    "England",
+    "mixed government",
+    "King Mob",
+    "Federalist Papers"
+   ]
+  },
+  {
+   "id": "montesquieu-intermediate-powers",
+   "thinker": "Montesquieu",
+   "thinker_id": "montesquieu",
+   "dates": "1689–1755",
+   "module": "Module 4 · Exercise class 3",
+   "notes_anchor": "mon-intermediaries",
+   "topic": "Intermediate powers: nobility, parlements and towns stop monarchy becoming despotism",
+   "themes": [
+    "state",
+    "liberty"
+   ],
+   "position": "Monarchy stays moderate only if intermediate powers (nobility, courts, chartered towns, Church) channel royal power: 'no monarch, no nobility; no nobility, no monarch'.",
+   "thought": "Monarchy is moderate but always at risk of sliding into despotism. What prevents this are pouvoirs intermédiaires: the legal nobility (noblesse de robe), corporate privileges of towns and Church, and above all the parlements, which reviewed royal edicts. They are not rivals to the king but channels between his will and his subjects. Abolish them and you get a popular state or a despotism. That is why an Enlightenment thinker defended 'feudal' privileges. Tocqueville later fears that democracy destroys such intermediate bodies.",
+   "argument": [
+    "Monarchy = one ruling by fixed laws through intermediate channels",
+    "Nobility, parlements, towns and Church mediate the royal will",
+    "Remove them → popular state or despotism",
+    "→ Defend corporate privileges as guarantors of liberty"
+   ],
+   "context": "Montesquieu was a président à mortier of the Bordeaux parlement. The parlements reasserted themselves after Louis XIV.",
+   "quotes": [
+    {
+     "text": "The most natural, intermediate, and subordinate power is that of the nobility. This in some measure seems to be essential to a monarchy, whose fundamental maxim is: no monarch, no nobility; no nobility, no monarch; but there may be a despotic prince.",
+     "source": "montesquieu-spirit-laws",
+     "page": "bk II, ch. 4",
+     "use": "The maxim on nobility and monarchy"
+    },
+    {
+     "text": "Abolish the privileges of the lords, the clergy and cities in a monarchy, and you will soon have a popular state, or else a despotic government.",
+     "source": "montesquieu-spirit-laws",
+     "page": "bk II, ch. 4",
+     "use": "What happens without intermediaries"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "It is a power which is in no sense a rival power to that of monarchy; rather it mediates between the. king’s will and his subjects.",
+     "source": "mcclelland-montesquieu",
+     "page": "331",
+     "use": "Function of the legal aristocracy. A stray full stop after 'the' is in the OCR; the printed text likely reads 'between the king's will'."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "loss of intermediate bodies / associations",
+     "why": "Tocqueville's associations play the same role in democracy"
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "no partial associations",
+     "why": "Rousseau sees estates as states within the state that block the general will"
+    },
+    {
+     "thinker_id": "burke",
+     "topic_hint": "little platoons",
+     "why": "Both defend inherited corporate institutions"
+    }
+   ],
+   "keywords": [
+    "pouvoirs intermédiaires",
+    "intermediate powers",
+    "nobility",
+    "parlements",
+    "noblesse de robe",
+    "corporate privileges"
+   ]
+  },
+  {
+   "id": "montesquieu-democracy-virtue",
+   "thinker": "Montesquieu",
+   "thinker_id": "montesquieu",
+   "dates": "1689–1755",
+   "module": "Exercise class 3",
+   "notes_anchor": "ex3-virtue",
+   "topic": "Democracy needs political virtue: love of country and equality",
+   "themes": [
+    "democracy",
+    "human-nature"
+   ],
+   "position": "Democracy depends on its citizens' political virtue, meaning love of the republic and of equality, more than any other government does.",
+   "thought": "In a monarchy the force of law and in a despotism the prince's arm keep order. But in a popular state, where rulers are also subject to the laws, 'one spring more is necessary, namely, virtue'. His footnote stresses he means political virtue, 'moral virtue as it is directed to the public good', not private or religious virtue. When virtue goes, ambition and avarice take over. Athens had the same forces in its glory and its fall; only its virtue differed. Use this for 'what makes democracy work?': character, not just institutions.",
+   "argument": [
+    "In a democracy, those who execute the laws are subject to them too",
+    "So only an inner devotion to the public good keeps it honest",
+    "That devotion = political virtue (love of country and equality)",
+    "→ Without virtue, ambition and avarice destroy the republic"
+   ],
+   "context": "Classical republics (Athens, Sparta, Rome) as models. Montesquieu thought virtuous republics a thing of the past.",
+   "quotes": [
+    {
+     "text": "But in a popular state, one spring more is necessary, namely, virtue.",
+     "source": "montesquieu-spirit-laws",
+     "page": "bk III, ch. 3",
+     "use": "Democracy's principle"
+    },
+    {
+     "text": "I speak here of political virtue, which is also moral virtue as it is directed to the public good; very little of private moral virtue, and not at all of that virtue which relates to revealed truths.",
+     "source": "montesquieu-spirit-laws",
+     "page": "bk III, footnote 9",
+     "use": "What 'virtue' means"
+    },
+    {
+     "text": "When virtue is banished, ambition invades the minds of those who are disposed to receive it, and avarice possesses the whole community.",
+     "source": "montesquieu-spirit-laws",
+     "page": "bk III, ch. 3",
+     "use": "What happens when virtue fails"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Virtue is love of one’s country, a self-sacrificing passion for equality and frugality for which the republic stands.",
+     "source": "mcclelland-montesquieu",
+     "page": "327",
+     "use": "McClelland's definition"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "mores and self-interest rightly understood",
+     "why": "Tocqueville's mœurs replace classical virtue in mass democracy"
+    },
+    {
+     "thinker_id": "machiavelli",
+     "topic_hint": "virtù and republics",
+     "why": "The republican-virtue tradition"
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "civic virtue / general will",
+     "why": "Rousseau also demands citizen virtue, Sparta-style"
+    }
+   ],
+   "keywords": [
+    "political virtue",
+    "democracy",
+    "love of country",
+    "equality",
+    "frugality",
+    "republic"
+   ]
+  },
+  {
+   "id": "montesquieu-people-choose-not-govern",
+   "thinker": "Montesquieu",
+   "thinker_id": "montesquieu",
+   "dates": "1689–1755",
+   "module": "Exercise class 3",
+   "notes_anchor": "ex3-types",
+   "topic": "The people are good at choosing rulers, bad at governing: suffrage as democracy's core",
+   "themes": [
+    "democracy"
+   ],
+   "position": "In a democracy the people are sovereign through suffrage. They judge merit well, but they cannot conduct complex affairs themselves.",
+   "thought": "In a democracy the people are 'in some respects the sovereign, and in others the subject'. Sovereignty works only through suffrage, so the laws establishing the right to vote are fundamental. The people judge by 'facts that are obvious to sense' (a general's victories, a judge's record), so they elect well. But they cannot conduct 'an intricate affair' or seize the right moment. This is the root of the case for representative rather than direct democracy.",
+   "argument": [
+    "Popular sovereignty is exercised through votes",
+    "So suffrage laws are fundamental",
+    "People judge visible merit well → good electors",
+    "→ But poor administrators: entrust government to those they choose"
+   ],
+   "context": "Athenian and Roman elections as evidence.",
+   "quotes": [
+    {
+     "text": "In a democracy the people are in some respects the sovereign, and in others the subject.",
+     "source": "montesquieu-spirit-laws",
+     "page": "bk II, ch. 2",
+     "use": "Dual status of the people"
+    },
+    {
+     "text": "The people are extremely well qualified for choosing those whom they are to entrust with part of their authority.",
+     "source": "montesquieu-spirit-laws",
+     "page": "bk II, ch. 2",
+     "use": "Pro: good electors"
+    },
+    {
+     "text": "But are they capable of conducting an intricate affair, of seizing and improving the opportunity and critical moment of action? No; this surpasses their abilities.",
+     "source": "montesquieu-spirit-laws",
+     "page": "bk II, ch. 2",
+     "use": "Con: poor administrators"
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "representation as a sham",
+     "why": "Rousseau rejects representing the people's will"
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "representative government",
+     "why": "Mill: the people control, experts administer"
+    },
+    {
+     "thinker_id": "plato",
+     "topic_hint": "rule by experts",
+     "why": "Plato denies the people even the capacity to choose well"
+    }
+   ],
+   "keywords": [
+    "suffrage",
+    "popular sovereignty",
+    "electors",
+    "representative democracy",
+    "competence"
+   ]
+  },
+  {
+   "id": "montesquieu-extreme-equality",
+   "thinker": "Montesquieu",
+   "thinker_id": "montesquieu",
+   "dates": "1689–1755",
+   "module": "Exercise class 3",
+   "notes_anchor": "ex3-corruption",
+   "topic": "How democracy dies: the spirit of extreme equality, demagogues and despotism",
+   "themes": [
+    "democracy",
+    "inequality",
+    "crisis"
+   ],
+   "position": "Democracy is corrupted by losing equality or by 'extreme equality', when no one accepts any authority. Then demagogues rise and a single tyrant follows.",
+   "thought": "Book VIII: corruption begins with the principle. True equality means we 'obey or command our equals'. Extreme equality means citizens want to be level with those they elected: to debate for the senate, execute for the magistrate and judge for the judges. Respect for magistrates, elders and parents collapses. Corruptors buy votes with largesse. 'The greater the advantages they seem to derive from their liberty, the nearer they approach towards the critical moment of losing it.' Petty tyrants, then a single tyrant. Principles trump laws: corrupt the principle and the best laws turn bad. Good for populism and democratic backsliding essays (CNN 2021 case).",
+   "argument": [
+    "Two dangers: inequality (→ aristocracy or monarchy) and extreme equality (→ despotism)",
+    "Extreme equality: the people take over every function and respect for authority collapses",
+    "Demagogues corrupt the people with money and flattery",
+    "→ Petty tyrants, then a single tyrant: democracy ends in despotism"
+   ],
+   "context": "Greek republics (Athens, Syracuse) as warnings.",
+   "quotes": [
+    {
+     "text": "Democracy has, therefore, two excesses to avoid — the spirit of inequality, which leads to aristocracy or monarchy, and the spirit of extreme equality, which leads to despotic power",
+     "source": "montesquieu-spirit-laws",
+     "page": "bk VIII, ch. 2",
+     "use": "The two corruptions"
+    },
+    {
+     "text": "Then the people, incapable of bearing the very power they have delegated, want to manage everything themselves, to debate for the senate, to execute for the magistrate, and to decide for the judges.",
+     "source": "montesquieu-spirit-laws",
+     "page": "bk VIII, ch. 2",
+     "use": "What extreme equality looks like"
+    },
+    {
+     "text": "The greater the advantages they seem to derive from their liberty, the nearer they approach towards the critical moment of losing it. Petty tyrants arise who have all the vices of a single tyrant.",
+     "source": "montesquieu-spirit-laws",
+     "page": "bk VIII, ch. 2",
+     "use": "Demagogy → tyranny"
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "plato",
+     "topic_hint": "democracy → tyranny",
+     "why": "Plato's Republic gives the same decline from license to tyranny"
+    },
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "soft despotism",
+     "why": "Tocqueville's despotism comes from apathy, not turbulence"
+    },
+    {
+     "thinker_id": "mudde-kaltwasser",
+     "topic_hint": "populism",
+     "why": "Populist leaders who claim the people against all intermediaries"
+    }
+   ],
+   "keywords": [
+    "extreme equality",
+    "corruption of principles",
+    "demagogues",
+    "tyranny",
+    "Book VIII",
+    "democratic decline"
+   ]
+  },
+  {
+   "id": "montesquieu-principles-over-laws",
+   "thinker": "Montesquieu",
+   "thinker_id": "montesquieu",
+   "dates": "1689–1755",
+   "module": "Exercise class 3",
+   "notes_anchor": "ex3-corruption",
+   "topic": "Principles matter more than laws: corrupt the spirit and the best laws become bad",
+   "themes": [
+    "state",
+    "democracy",
+    "method"
+   ],
+   "position": "A regime stands or falls on its animating principle, not on its paper laws.",
+   "thought": "'The corruption of each government generally begins with that of the principles.' When the principle is corrupted, even the best laws turn against the state. When it is sound, even bad laws work. Once a republic is corrupted, the only remedy is to restore its lost principles. This is the class's shared lesson with Tocqueville's mœurs: constitutions depend on the character of the people.",
+   "argument": [
+    "Each government is driven by a principle (virtue, honour, fear)",
+    "Corruption starts with the principle",
+    "Then good laws turn bad, while with a sound principle bad laws still work",
+    "→ Reform means restoring the principle, not just changing laws"
+   ],
+   "context": "Roman history (the censors, the Gracchi) and Crete's 'insurrection' as examples.",
+   "quotes": [
+    {
+     "text": "The corruption of this government generally begins with that of the principles.",
+     "source": "montesquieu-spirit-laws",
+     "page": "bk VIII, ch. 1",
+     "use": "Opening principle of Book VIII. The extract's wording is 'this government', where other translations read 'each government'."
+    },
+    {
+     "text": "When once the principles of government are corrupted, the very best laws become bad, and turn against the state: but when the principles are sound, even bad laws have the same effect as good; the force of the principle draws everything to it.",
+     "source": "montesquieu-spirit-laws",
+     "page": "bk VIII, ch. 11",
+     "use": "Principles over institutions"
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "mores over laws",
+     "why": "The same claim that mores matter more than laws"
+    },
+    {
+     "thinker_id": "machiavelli",
+     "topic_hint": "return to first principles",
+     "why": "Machiavelli's Discourses: renew the republic by returning to its origins"
+    }
+   ],
+   "keywords": [
+    "principles vs laws",
+    "corruption",
+    "mores",
+    "reform",
+    "first principles"
+   ]
+  },
+  {
+   "id": "montesquieu-small-republic",
+   "thinker": "Montesquieu",
+   "thinker_id": "montesquieu",
+   "dates": "1689–1755",
+   "module": "Exercise class 3 · Module 4",
+   "notes_anchor": "ex3-size",
+   "topic": "Size and regime: republics must be small (unless federated)",
+   "themes": [
+    "democracy",
+    "state",
+    "international"
+   ],
+   "position": "Small states suit republics, middling states monarchies and large empires despotism. Only a federation of republics can be large and free.",
+   "thought": "In a large republic there are great fortunes and less moderation, and 'the public good is sacrificed to a thousand private views'. In a small one the public interest is obvious and within every citizen's reach. Hence the scaling law: small → republic, middling → monarchy, large → despotism ('monarchies lose themselves in despotic power'). The exception is the federated republic (the Greek leagues), which the Federalist Papers used to argue a vast America could be republican. McClelland: 'Homer's revenge'.",
+   "argument": [
+    "Large states → big fortunes, private interests, less moderation",
+    "Small states → visible public good, citizen oversight",
+    "So regime type follows territory size",
+    "→ Exception: federations of small republics (→ USA)"
+   ],
+   "context": "The ancient city-republics vs the large monarchies of 18th-century Europe. Later, the American founding debate.",
+   "quotes": [
+    {
+     "text": "It is natural for a republic to have only a small territory; otherwise it cannot long subsist.",
+     "source": "montesquieu-spirit-laws",
+     "page": "bk VIII, ch. 16",
+     "use": "The small-republic thesis"
+    },
+    {
+     "text": "In an extensive republic the public good is sacrificed to a thousand private views; it is subordinate to exceptions, and depends on accidents.",
+     "source": "montesquieu-spirit-laws",
+     "page": "bk VIII, ch. 16",
+     "use": "Why size kills republics"
+    },
+    {
+     "text": "If it be, therefore, the natural property of small states to be governed as a republic, of middling ones to be subject to a monarch, and of large empires to be swayed by a despotic prince",
+     "source": "montesquieu-spirit-laws",
+     "page": "bk VIII, ch. 20",
+     "use": "The scaling law"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "The United States of America is Homer’s revenge on the kings whose fortunes he sings in The Iliad.",
+     "source": "mcclelland-montesquieu",
+     "page": "330",
+     "use": "The federated republic → USA"
+    },
+    {
+     "text": "Montesquieu plainly admires the ancient republics at their best, but equally plainly he regards virtuous republics as a thing of the past.",
+     "source": "mcclelland-montesquieu",
+     "page": "329",
+     "use": "Why he prefers monarchy for modern states"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "size dilutes sovereignty",
+     "why": "Rousseau: sovereignty per citizen = 1/N"
+    },
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "federalism in America",
+     "why": "Tocqueville shows a large democracy working through federalism"
+    },
+    {
+     "thinker_id": "aristotle",
+     "topic_hint": "size of the polis",
+     "why": "The classical ideal of a small polis"
+    }
+   ],
+   "keywords": [
+    "small republic",
+    "territory",
+    "federation",
+    "Federalist Papers",
+    "scaling law",
+    "empire"
+   ]
+  },
+  {
+   "id": "rousseau-born-free-inequality",
+   "thinker": "Jean-Jacques Rousseau",
+   "thinker_id": "rousseau",
+   "dates": "1712–78",
+   "module": "Module 4 (optional)",
+   "notes_anchor": "m4-rousseau",
+   "topic": "Human nature and inequality: 'Man was born free, and everywhere he is in chains'",
+   "themes": [
+    "human-nature",
+    "inequality",
+    "liberty"
+   ],
+   "position": "Natural inequality is harmless. Society, through property, force and fraud, creates the inequality of rich and poor that matters, and corrupts us.",
+   "thought": "In the Discourse on Inequality (1755) Rousseau's state of nature is peaceful and asocial, unlike Hobbes's and Locke's. Inequality matters only in society. The first man to fence land and find others 'foolish enough to believe him' founded civil society. Then law, 'the next fraud', makes everyone pay to protect the gains of the rich. Society divides each person between conscience and self-interest. The famous opening of the Social Contract is moral as well as political: those who do best in a corrupt world are its greatest slaves.",
+   "argument": [
+    "In the state of nature, unequal men have nothing to quarrel about",
+    "Property makes inequality matter: rich vs poor",
+    "Law and the state are a fraud that protects the rich",
+    "→ Society enslaves and divides us; the 'master' is the greater slave"
+   ],
+   "context": "Rousseau's humiliations as a man of the people in ancien-régime salons (Confessions), and his Genevan Calvinist roots.",
+   "quotes": [
+    {
+     "text": "One thinks himself the master of others, and still remains a greater slave than they.",
+     "source": "mcclelland-rousseau",
+     "page": "249",
+     "use": "Rousseau (Social Contract I.1, quoted in McClelland): the moral sting"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "The first man to claim a piece of land as his and to find others foolish enough to believe him was the true founder of civil society",
+     "source": "mcclelland-rousseau",
+     "page": "245",
+     "use": "McClelland paraphrasing the Discourse: property founds civil society"
+    },
+    {
+     "text": "Law is the next fraud perpetrated against the human race.",
+     "source": "mcclelland-rousseau",
+     "page": "245",
+     "use": "The state as protection racket for the rich"
+    },
+    {
+     "text": "‘Man was born free and is everywhere in chains’ sums up in nine words the entire history of the human race.",
+     "source": "mcclelland-rousseau",
+     "page": "243",
+     "use": "The famous line, in McClelland's 'ideology' reading"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "state of nature",
+     "why": "Rousseau's natural man is not at war"
+    },
+    {
+     "thinker_id": "locke",
+     "topic_hint": "property",
+     "why": "Locke's labour property becomes Rousseau's original fraud"
+    },
+    {
+     "thinker_id": "marx",
+     "topic_hint": "class and the state",
+     "why": "The state as an instrument of the propertied"
+    },
+    {
+     "thinker_id": "smith",
+     "topic_hint": "commercial society",
+     "why": "Smith is optimistic where Rousseau sees corruption"
+    }
+   ],
+   "keywords": [
+    "born free",
+    "in chains",
+    "Discourse on Inequality",
+    "property",
+    "state of nature",
+    "corruption"
+   ]
+  },
+  {
+   "id": "rousseau-general-will",
+   "thinker": "Jean-Jacques Rousseau",
+   "thinker_id": "rousseau",
+   "dates": "1712–78",
+   "module": "Module 4 (optional)",
+   "notes_anchor": "rou-generalwill",
+   "topic": "The social contract and the general will: popular sovereignty",
+   "themes": [
+    "democracy",
+    "state",
+    "liberty"
+   ],
+   "position": "A legitimate association lets each person obey only himself. Everyone gives themselves wholly to the community under the general will, and the people are sovereign.",
+   "thought": "The Social Contract (1762) seeks a form of association in which each, uniting with all, 'may still obey himself alone, and remain as free as before'. Each person puts himself and all his power under the general will and is received back as an indivisible part of the whole. This creates a 'public person': the state (passive), the sovereign (active). At the moment of equality everyone consults the same interest, so decisions are free. The sovereign 'is always what it should be'. A Legislator, a wise outsider, may be needed to help a people see what it really wills. The lecture asks: 'who were the people? Did they include women?'",
+   "argument": [
+    "Existing societies are illegitimate and divide right from interest",
+    "The contract: total self-surrender to the community, equally by all",
+    "At that moment of equality each wills the common interest → the general will",
+    "→ Obeying the general will = obeying oneself; the people are sovereign"
+   ],
+   "context": "Written in 1762 against the absolutist French monarchy, with republican Geneva and Sparta as models. Burke later blamed him for the French Revolution.",
+   "quotes": [
+    {
+     "text": "The problem is to find a form of association which will defend and protect with the whole common force the person and goods of each associate, and which each, while uniting himself with all, may still obey himself alone, and remain as free as before.",
+     "source": "mcclelland-rousseau",
+     "page": "249",
+     "use": "Rousseau's statement of the problem (quoted in McClelland)"
+    },
+    {
+     "text": "Each of us puts his person and all his power in common under the supreme direction of the general will, and, in our corporate capacity, we receive each member as an indivisible part of the whole.",
+     "source": "mcclelland-rousseau",
+     "page": "250",
+     "use": "The social contract formula (quoted in McClelland)"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "the Sovereign, merely by virtue of what it is, is always what it should be.",
+     "source": "mcclelland-rousseau",
+     "page": "250",
+     "use": "McClelland's rendering of Rousseau's claim (no quotation marks in the text)"
+    },
+    {
+     "text": "Problem: who were the people? Who expresses its will? Did ‘the people’ include women?",
+     "source": "lund-lecture4",
+     "page": "slide 16",
+     "use": "Lecture's critical question → Wollstonecraft. The slide puts each question on its own line."
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "hobbes",
+     "topic_hint": "sovereign authorised by contract",
+     "why": "Hobbes's sovereign stands outside the people; Rousseau's sovereign is the people"
+    },
+    {
+     "thinker_id": "locke",
+     "topic_hint": "consent and representative legislature",
+     "why": "Locke keeps representation and individual rights against the state"
+    },
+    {
+     "thinker_id": "wollstonecraft",
+     "topic_hint": "who counts as 'the people'",
+     "why": "She exposes the exclusion of women"
+    },
+    {
+     "thinker_id": "montesquieu",
+     "topic_hint": "separation of powers",
+     "why": "Rousseau's sovereignty is undivided"
+    }
+   ],
+   "keywords": [
+    "general will",
+    "volonté générale",
+    "social contract",
+    "popular sovereignty",
+    "Legislator",
+    "public person"
+   ]
+  },
+  {
+   "id": "rousseau-forced-to-be-free",
+   "thinker": "Jean-Jacques Rousseau",
+   "thinker_id": "rousseau",
+   "dates": "1712–78",
+   "module": "Module 4 (optional)",
+   "notes_anchor": "m4-rousseau",
+   "topic": "Liberty: 'forced to be free', positive vs negative liberty",
+   "themes": [
+    "liberty",
+    "state",
+    "democracy"
+   ],
+   "position": "Liberty is 'either-or', not 'more-or-less'. Coercing a dissenter to follow the general will is forcing him to be free, since it returns him to his own real will.",
+   "thought": "Unlike Hobbes and Locke, who trade some liberty for security, Rousseau wants complete liberty of a new, civil kind. A minority coerced to follow the general will is 'forced to be free'. McClelland calls this the most famous of his paradoxes. It rests on positive liberty (Berlin): freedom as self-mastery, the better self ruling the worse, helped by others. Liberals insist on negative liberty and call giving up liberty for something else by its right name. We are citizens when we make law and subjects when we obey it. The sovereign is 'sole judge of what is important'. This is the seed of the totalitarianism debate.",
+   "argument": [
+    "Individualist liberty is 'more-or-less' and unequal",
+    "Rousseau wants complete civil liberty under self-made law",
+    "The general will expresses each person's real will",
+    "→ Coercing dissenters restores their freedom (positive liberty)"
+   ],
+   "context": "Ancient Sparta and Calvinist Geneva as 'free' cities where law was strict. Later, the Jacobins and 20th-century totalitarian readings.",
+   "quotes": [
+    {
+     "text": "but it must also be granted that the Sovereign is sole judge of what is important.",
+     "source": "mcclelland-rousseau",
+     "page": "256",
+     "use": "Rousseau (Social Contract II.4, quoted in McClelland): limits on individual rights are set by the sovereign"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "liberty is not going to be ‘more-or-less’ but ‘either-or’; either men are going to be completely free, or they are not going to be free at all.",
+     "source": "mcclelland-rousseau",
+     "page": "249",
+     "use": "Rousseau vs Hobbes and Locke on liberty"
+    },
+    {
+     "text": "Rousseau says that forcing them to do so is forcing them to be free, the most famous of all his paradoxes.",
+     "source": "mcclelland-rousseau",
+     "page": "251",
+     "use": "The paradox"
+    },
+    {
+     "text": "The idea of being forced to be free will always stick in the craw of those for whom liberty must always be unremedially negative.",
+     "source": "mcclelland-rousseau",
+     "page": "254",
+     "use": "The liberal objection"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "harm principle / negative liberty",
+     "why": "Mill defends individual liberty against the majority"
+    },
+    {
+     "thinker_id": "berlin",
+     "topic_hint": "two concepts of liberty",
+     "why": "McClelland uses Berlin's positive/negative distinction"
+    },
+    {
+     "thinker_id": "locke",
+     "topic_hint": "inalienable rights",
+     "why": "Locke keeps rights against government"
+    },
+    {
+     "thinker_id": "hayek",
+     "topic_hint": "road to serfdom",
+     "why": "A liberal critique of collective goals overriding liberty"
+    }
+   ],
+   "keywords": [
+    "forced to be free",
+    "positive liberty",
+    "negative liberty",
+    "citizen vs subject",
+    "totalitarian democracy",
+    "Berlin"
+   ]
+  },
+  {
+   "id": "rousseau-representation-size",
+   "thinker": "Jean-Jacques Rousseau",
+   "thinker_id": "rousseau",
+   "dates": "1712–78",
+   "module": "Module 4 (optional)",
+   "notes_anchor": "m4-rousseau",
+   "topic": "Democracy without representation: England isn't free, and size corrupts",
+   "themes": [
+    "democracy",
+    "state"
+   ],
+   "position": "Representation is a sham, and the English are free only at elections. Large states dilute sovereignty, so true self-rule fits small, simple societies.",
+   "thought": "Rousseau denies, against French admirers of England, that England is free. Its representatives, chosen every seven years, are corrupted by executive patronage. 'Rousseau himself plainly regards representation as a sham': a representative represents at best his idea of me, and more likely his own interest. Sovereignty per citizen shrinks as numbers grow, so vigilance drops and governments usurp the people. Hence his love of Sparta, rural simplicity and small societies like Corsica: 'Men were not designed to live in ant-heaps.' He also rejects estates and corporations as states within the state.",
+   "argument": [
+    "Sovereignty cannot be represented; it is the people's own will",
+    "Representatives follow their own interest or the executive's patronage",
+    "As numbers grow, each citizen's share of sovereignty shrinks → apathy",
+    "→ True democracy needs small, simple, virtuous societies"
+   ],
+   "context": "Ancien-régime France with privileged estates, Hanoverian England's patronage politics, and his projects for Corsica and Poland.",
+   "quotes": [
+    {
+     "text": "Men were not designed to live in ant-heaps… The closer you pack them the more they spoil… Towns are the sink of the human species.",
+     "source": "mcclelland-rousseau",
+     "page": "258",
+     "use": "Rousseau (Emile, quoted in McClelland): against large urban societies"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "However, Rousseau himself plainly regards representation as a sham.",
+     "source": "mcclelland-rousseau",
+     "page": "259",
+     "use": "Rousseau vs representative democracy"
+    },
+    {
+     "text": "When numbers increase sovereignty declines",
+     "source": "mcclelland-rousseau",
+     "page": "258",
+     "use": "Size dilutes sovereignty"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "montesquieu",
+     "topic_hint": "small republics / England",
+     "why": "Both think republics must be small; Montesquieu admires England, Rousseau doesn't"
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "representative government",
+     "why": "Mill defends representation as the ideal modern form"
+    },
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "township democracy",
+     "why": "Tocqueville finds local participation within a large republic"
+    },
+    {
+     "thinker_id": "constant",
+     "topic_hint": "liberty of the ancients vs moderns",
+     "why": "Constant attacks Rousseau's ancient liberty in a modern state"
+    }
+   ],
+   "keywords": [
+    "representation",
+    "direct democracy",
+    "size",
+    "England",
+    "patronage",
+    "Sparta",
+    "Corsica"
+   ]
+  },
+  {
+   "id": "rousseau-revolution-legacy",
+   "thinker": "Jean-Jacques Rousseau",
+   "thinker_id": "rousseau",
+   "dates": "1712–78",
+   "module": "Module 4 (optional)",
+   "notes_anchor": "m4-rousseau",
+   "topic": "Rousseau blamed for the French Revolution and totalitarianism: the critics",
+   "themes": [
+    "state",
+    "democracy",
+    "nation"
+   ],
+   "position": "Rousseau's critics (Burke, Taine, Talmon) see his ideas as the ideology behind the Revolution, the nation-state and totalitarian democracy.",
+   "thought": "Rousseau is 'the first political theorist to be blamed for a great political event, the French Revolution'. Burke saw his abstract a-priori reasoning as a handbook for revolutionaries. Cobban sees in him the modern nation-state, hostile to intermediate loyalties. Talmon sees totalitarian democracy: a manipulated general will 'could be used to justify anything'. Rousseau thought societies were tough enough to survive their governments being remade, which makes revolution thinkable. McClelland concludes he 'may not be so much mistaken as dangerous'.",
+   "argument": [
+    "Existing states are illegitimate; a just contract lies in the future",
+    "Societies are tough enough to survive changing their rulers",
+    "So revolution becomes both possible and necessary",
+    "→ But a manipulable general will can justify terror"
+   ],
+   "context": "The French Revolution and the Terror, and 19th–20th-century nationalism and totalitarianism.",
+   "quotes": [],
+   "secondary": [
+    {
+     "text": "Rousseau (with the partial exception of Machiavelli) is the first political theorist to be blamed for a great political event, the French Revolution",
+     "source": "mcclelland-rousseau",
+     "page": "239",
+     "use": "Rousseau and 1789"
+    },
+    {
+     "text": "That is the sense in which Talmon regards Rousseau as a totalitarian democrat: a manipulated General Will could be used to justify anything.",
+     "source": "mcclelland-rousseau",
+     "page": "260",
+     "use": "The totalitarian critique"
+    },
+    {
+     "text": "Rousseau may not be so much mistaken as dangerous.",
+     "source": "mcclelland-rousseau",
+     "page": "260",
+     "use": "McClelland's verdict"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "burke",
+     "topic_hint": "Reflections on the Revolution",
+     "why": "Burke blamed Rousseau's abstract reasoning"
+    },
+    {
+     "thinker_id": "tocqueville",
+     "topic_hint": "French vs American revolutions",
+     "why": "Tocqueville: 'the Revolution of America terminated when that of France began'"
+    },
+    {
+     "thinker_id": "schmitt",
+     "topic_hint": "identity of rulers and ruled",
+     "why": "Schmitt's homogeneous democracy draws on a Rousseauian identity of the people"
+    }
+   ],
+   "keywords": [
+    "French Revolution",
+    "Burke",
+    "Talmon",
+    "totalitarian democracy",
+    "nation-state",
+    "revolution"
+   ]
+  },
+  {
+   "id": "wollstonecraft-parity-of-reasoning",
+   "thinker": "Mary Wollstonecraft",
+   "thinker_id": "wollstonecraft",
+   "dates": "1759–97",
+   "module": "Module 4 (also Exercise class 8)",
+   "notes_anchor": "wol-dedication",
+   "topic": "The rights of man imply the rights of woman (Dedication to Talleyrand)",
+   "themes": [
+    "gender",
+    "liberty",
+    "democracy"
+   ],
+   "position": "If rights rest on reason and women share reason, excluding them from rights and government is inconsistent and tyrannical.",
+   "thought": "Wollstonecraft dedicates the Vindication (1792) to Talleyrand, whose plan for French national education left out girls. She turns the Revolution's own premise against it. If the abstract rights of man 'bear discussion', those of woman 'by a parity of reasoning' pass the same test. Who made man 'the exclusive judge', if woman shares reason? A constitution 'founded on reason' that excludes half the race shows that man acts 'like a tyrant'. She ends by demanding JUSTICE for one half of the human race. Pair this with the lecture's question: did 'the people' include women?",
+   "argument": [
+    "The new French constitution claims to rest on reason and the rights of man",
+    "Women share the gift of reason",
+    "So by parity of reasoning women have the same rights",
+    "→ Excluding them is unjust, inconsistent and tyrannical"
+   ],
+   "context": "The French Revolution, Talleyrand's 1791 education report, and the 'Revolution Controversy' with Burke (she wrote the Rights of Men in 1790).",
+   "quotes": [
+    {
+     "text": "If the abstract rights of man will bear discussion and explanation, those of woman, by a parity of reasoning, will not shrink from the same test",
+     "source": "wollstonecraft-vindication",
+     "page": "Dedication",
+     "use": "The consistency argument"
+    },
+    {
+     "text": "Who made man the exclusive judge, if woman partake with him the gift of reason?",
+     "source": "wollstonecraft-vindication",
+     "page": "Dedication",
+     "use": "Reason is not sex-specific"
+    },
+    {
+     "text": "this flaw in your NEW CONSTITUTION, the first constitution founded on reason, will ever show that man must, in some shape, act like a tyrant, and tyranny, in whatever part of society it rears its brazen front, will ever undermine morality.",
+     "source": "wollstonecraft-vindication",
+     "page": "Dedication",
+     "use": "Exclusion = tyranny"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "If society is to be based on Reason, it must include both men and women",
+     "source": "lund-lecture4",
+     "page": "slide 18",
+     "use": "Lecture's summary"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "who are the people",
+     "why": "Rousseau's sovereign people left out women"
+    },
+    {
+     "thinker_id": "locke",
+     "topic_hint": "natural equality",
+     "why": "She makes Locke's reason-based equality consistent"
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "Subjection of Women",
+     "why": "Mill continues the argument in 1869"
+    },
+    {
+     "thinker_id": "pankhurst",
+     "topic_hint": "suffrage",
+     "why": "The later campaign for women's political rights"
+    }
+   ],
+   "keywords": [
+    "rights of woman",
+    "parity of reasoning",
+    "Talleyrand",
+    "French constitution",
+    "reason",
+    "tyranny",
+    "equality"
+   ]
+  },
+  {
+   "id": "wollstonecraft-education",
+   "thinker": "Mary Wollstonecraft",
+   "thinker_id": "wollstonecraft",
+   "dates": "1759–97",
+   "module": "Module 4 (also Exercise class 8)",
+   "notes_anchor": "wol-introduction",
+   "topic": "False education makes women weak: gender hierarchy is socially constructed",
+   "themes": [
+    "gender",
+    "human-nature",
+    "inequality"
+   ],
+   "position": "Women's apparent weakness comes from an education designed by men to make them 'alluring mistresses' rather than 'rational wives'. It is made by society, not by nature.",
+   "thought": "In the Introduction, the 'neglected education' of her fellow creatures is 'the grand source of the misery' she deplores. Like flowers in too rich a soil, women sacrifice strength and usefulness to beauty. Books by men treat females 'rather as women than human creatures'. She concedes men's greater physical strength but denies it justifies keeping women intellectually low. The lecture: nature provides for physical differences, not for social hierarchies. The goal: 'to obtain a character as a human being, regardless of the distinction of sex'.",
+   "argument": [
+    "Women appear weak, vain and frivolous",
+    "The cause is a false, ornamental education written by men to please men",
+    "Nature gives only physical differences, not mental or moral hierarchy",
+    "→ Educate women as rational human beings"
+   ],
+   "context": "The 18th-century conduct-book culture of female 'accomplishments'. She addresses the middle class.",
+   "quotes": [
+    {
+     "text": "One cause of this barren blooming I attribute to a false system of education, gathered from the books written on this subject by men, who, considering females rather as women than human creatures, have been more anxious to make them alluring mistresses than rational wives",
+     "source": "wollstonecraft-vindication",
+     "page": "Introduction",
+     "use": "The miseducation thesis"
+    },
+    {
+     "text": "the first object of laudable ambition is to obtain a character as a human being, regardless of the distinction of sex",
+     "source": "wollstonecraft-vindication",
+     "page": "Introduction",
+     "use": "Her positive ideal"
+    },
+    {
+     "text": "My own sex, I hope, will excuse me, if I treat them like rational creatures, instead of flattering their FASCINATING graces, and viewing them as if they were in a state of perpetual childhood, unable to stand alone.",
+     "source": "wollstonecraft-vindication",
+     "page": "Introduction",
+     "use": "Women kept in 'perpetual childhood' (compare Tocqueville's soft despotism)"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Hierarchies between men and women are not natural but socially constructed",
+     "source": "lund-lecture4",
+     "page": "slide 18",
+     "use": "Lecture's social-construction reading"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "Sophie's education (Emile)",
+     "why": "Her main target"
+    },
+    {
+     "thinker_id": "aristotle",
+     "topic_hint": "women's natural inferiority",
+     "why": "She denies that the hierarchy is natural"
+    },
+    {
+     "thinker_id": "butler",
+     "topic_hint": "gender as construction",
+     "why": "An early version of the constructed-gender argument"
+    },
+    {
+     "thinker_id": "harriet-taylor-mill",
+     "topic_hint": "enfranchisement of women",
+     "why": "A later liberal feminist"
+    }
+   ],
+   "keywords": [
+    "education",
+    "miseducation",
+    "alluring mistresses",
+    "rational wives",
+    "social construction",
+    "accomplishments"
+   ]
+  },
+  {
+   "id": "wollstonecraft-vs-rousseau",
+   "thinker": "Mary Wollstonecraft",
+   "thinker_id": "wollstonecraft",
+   "dates": "1759–97",
+   "module": "Module 4 (also Exercise class 8)",
+   "notes_anchor": "case-sophie",
+   "topic": "Against Rousseau's Sophie: women educated only to please men",
+   "themes": [
+    "gender",
+    "liberty"
+   ],
+   "position": "Rousseau and other writers on female education have made women 'more artificial, weaker characters' and so more useless members of society.",
+   "thought": "In the body of the book (ch. 2, outside the assigned sections) Wollstonecraft names Rousseau. In Émile his ideal woman, Sophie, is educated to be charming, dependent and pleasing to her husband. She admires his genius, but 'indignation always takes place of admiration'. The irony: the champion of Spartan virtue and popular sovereignty designs women as ornaments. The lecture: she attacks 'Rousseau for his sexist views that women should not be allowed an education'.",
+   "argument": [
+    "Rousseau designs Sophie to please and depend on Émile",
+    "This rests on a false principle about women's nature",
+    "Such education makes women artificial and weak",
+    "→ The radical democrat's 'people' silently excludes women"
+   ],
+   "context": "Rousseau's Émile (1762) shaped late-18th-century ideas of female education.",
+   "quotes": [
+    {
+     "text": "all the writers who have written on the subject of female education and manners, from Rousseau to Dr. Gregory, have contributed to render women more artificial, weaker characters, than they would otherwise have been; and, consequently, more useless members of society.",
+     "source": "wollstonecraft-vindication",
+     "page": "ch. 2",
+     "use": "Indictment of Rousseau (outside the assigned Dedication + Introduction)"
+    },
+    {
+     "text": "warmly as I admire the genius of that able writer, whose opinions I shall often have occasion to cite, indignation always takes place of admiration",
+     "source": "wollstonecraft-vindication",
+     "page": "ch. 2",
+     "use": "Admiration turns to indignation"
+    }
+   ],
+   "secondary": [
+    {
+     "text": "Attacking Rousseau for his sexist views that women should not be allowed an education",
+     "source": "lund-lecture4",
+     "page": "slide 19",
+     "use": "Lecture's framing"
+    }
+   ],
+   "contrast": [
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "general will / Émile",
+     "why": "Direct target"
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "women's nature is artificial",
+     "why": "Mill also argues women's 'nature' is an artificial product"
+    }
+   ],
+   "keywords": [
+    "Rousseau",
+    "Sophie",
+    "Émile",
+    "female education",
+    "dependence"
+   ]
+  },
+  {
+   "id": "wollstonecraft-civic-virtue",
+   "thinker": "Mary Wollstonecraft",
+   "thinker_id": "wollstonecraft",
+   "dates": "1759–97",
+   "module": "Module 4 (also Exercise class 8)",
+   "notes_anchor": "wol-dedication",
+   "topic": "Why the republic needs free women: patriot mothers, private virtue, no slaves",
+   "themes": [
+    "gender",
+    "democracy",
+    "human-nature"
+   ],
+   "position": "Denying women rights corrupts both sexes. A free republic needs rational, patriotic mothers, and slavery degrades master and slave alike.",
+   "thought": "Her case is not only about justice for women but about the health of society. Truth must be common to all or it will not shape practice. Children cannot learn patriotism unless their mother is a patriot. Women confined to ornament gain power indirectly through cunning: 'if women are not permitted to enjoy legitimate rights, they will render both men and themselves vicious, to obtain illicit privileges.' Women kept as 'convenient slaves' degrade 'the master and the abject dependent'. Private virtue is 'the only security of public freedom'. Use this to show women's rights as a civic-republican argument.",
+   "argument": [
+    "Virtue must rest on understood reason, not imposed authority",
+    "Uneducated, rightless women gain power through cunning",
+    "That corrupts husbands, children and public morals",
+    "→ Educated, free women are needed for public freedom"
+   ],
+   "context": "Revolutionary debates on citizenship and national education (Talleyrand's report).",
+   "quotes": [
+    {
+     "text": "If children are to be educated to understand the true principle of patriotism, their mother must be a patriot",
+     "source": "wollstonecraft-vindication",
+     "page": "Dedication",
+     "use": "Civic motherhood"
+    },
+    {
+     "text": "if women are not permitted to enjoy legitimate rights, they will render both men and themselves vicious, to obtain illicit privileges.",
+     "source": "wollstonecraft-vindication",
+     "page": "Dedication",
+     "use": "Exclusion corrupts both sexes"
+    },
+    {
+     "text": "They may be convenient slaves, but slavery will have its constant effect, degrading the master and the abject dependent.",
+     "source": "wollstonecraft-vindication",
+     "page": "Dedication",
+     "use": "Domination harms the dominator too"
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "montesquieu",
+     "topic_hint": "virtue as democracy's principle",
+     "why": "She extends republican virtue to women"
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "civic virtue",
+     "why": "Rousseau wants citizen virtue but domestic, dependent women"
+    },
+    {
+     "thinker_id": "hegel",
+     "topic_hint": "master–slave",
+     "why": "Domination degrades the master too"
+    }
+   ],
+   "keywords": [
+    "patriotism",
+    "motherhood",
+    "civic virtue",
+    "slavery",
+    "public freedom",
+    "corruption"
+   ]
+  },
+  {
+   "id": "tocqueville-equality-providential",
+   "thinker": "Alexis de Tocqueville",
+   "thinker_id": "tocqueville",
+   "dates": "1805–59",
+   "module": "Exercise class 3 (also Module 5)",
+   "notes_anchor": "toc-equality",
+   "topic": "Democracy as an irresistible social condition: the equality of conditions",
+   "themes": [
+    "democracy",
+    "inequality",
+    "method"
+   ],
+   "position": "The spread of equality of conditions is a 'providential fact', universal and durable. Democracy cannot be stopped, only guided.",
+   "thought": "In the Introduction Tocqueville argues that for centuries every event has pushed toward equality. Even its opponents have been 'blind instruments' of it. So democracy is not a regime to choose, as it was for Montesquieu, but a social condition to manage. To resist it 'would be to resist the will of God'. The real question is whether it will be guided toward freedom or toward despotism: 'their fate is in their hands'.",
+   "argument": [
+    "The equality of conditions has advanced for centuries",
+    "It is universal, durable and beyond human control",
+    "Resisting it is futile ('the will of God')",
+    "→ The task is to guide democracy, not to stop it"
+   ],
+   "context": "Post-1830 France, still unsettled after 1789. Tocqueville wrote after his 1831 journey to Jacksonian America.",
+   "quotes": [
+    {
+     "text": "The gradual development of the equality of conditions is therefore a providential fact, and it possesses all the characteristics of a divine decree: it is universal, it is durable, it constantly eludes all human interference, and all events as well as all men contribute to its progress.",
+     "source": "tocqueville-democracy",
+     "page": "Introduction",
+     "use": "Democracy as irresistible"
+    },
+    {
+     "text": "To attempt to check democracy would be in that case to resist the will of God",
+     "source": "tocqueville-democracy",
+     "page": "Introduction",
+     "use": "Futility of resistance"
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "montesquieu",
+     "topic_hint": "democracy as one regime type",
+     "why": "For Montesquieu democracy is a small-state regime; for Tocqueville it is a modern social condition"
+    },
+    {
+     "thinker_id": "burke",
+     "topic_hint": "aristocracy and tradition",
+     "why": "Tocqueville accepts the end of aristocracy"
+    },
+    {
+     "thinker_id": "marx",
+     "topic_hint": "historical inevitability",
+     "why": "Both see a deep historical trend"
+    }
+   ],
+   "keywords": [
+    "equality of conditions",
+    "providential fact",
+    "democratic revolution",
+    "inevitability",
+    "guide democracy"
+   ]
+  },
+  {
+   "id": "tocqueville-sovereignty-people",
+   "thinker": "Alexis de Tocqueville",
+   "thinker_id": "tocqueville",
+   "dates": "1805–59",
+   "module": "Exercise class 3",
+   "notes_anchor": "ex3-sovereignty",
+   "topic": "Sovereignty of the people in America: real, not a fiction, and self-radicalising",
+   "themes": [
+    "democracy",
+    "state"
+   ],
+   "position": "In America popular sovereignty is a working, all-pervading principle: society governs itself for itself. Once the franchise widens, nothing stops it short of universal suffrage.",
+   "thought": "In Europe 'the will of the nation' is a slogan 'abused by the wily and the despotic'. In America the sovereignty of the people is open and practical: the people choose legislators and executive agents and serve on juries. 'Society governs itself for itself.' Suffrage expansion is a ratchet: each concession raises the ambition of those still excluded, until 'no stop can be made short of universal suffrage'.",
+   "argument": [
+    "Elsewhere the people's will is a fiction used by despots",
+    "In America the people really make and execute the laws (elections, juries)",
+    "Every widening of the franchise strengthens demands for more",
+    "→ Democracy tends toward universal suffrage"
+   ],
+   "context": "Jacksonian America (1830s), with property qualifications falling state by state.",
+   "quotes": [
+    {
+     "text": "“The will of the nation” is one of those expressions which have been most profusely abused by the wily and the despotic of every age.",
+     "source": "tocqueville-democracy",
+     "page": "bk 1, ch. 4",
+     "use": "Popular sovereignty as a slogan elsewhere"
+    },
+    {
+     "text": "But nothing of the kind is to be seen in the United States; there society governs itself for itself.",
+     "source": "tocqueville-democracy",
+     "page": "bk 1, ch. 4",
+     "use": "Real self-government"
+    },
+    {
+     "text": "The exception at last becomes the rule, concession follows concession, and no stop can be made short of universal suffrage.",
+     "source": "tocqueville-democracy",
+     "page": "bk 1, ch. 4",
+     "use": "The suffrage ratchet"
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "popular sovereignty",
+     "why": "Rousseau's ideal is realised, through representation, on a continental scale"
+    },
+    {
+     "thinker_id": "montesquieu",
+     "topic_hint": "suffrage laws are fundamental",
+     "why": "Montesquieu also makes suffrage the core of democracy"
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "extension of the franchise",
+     "why": "Mill's case for wider representation"
+    }
+   ],
+   "keywords": [
+    "sovereignty of the people",
+    "universal suffrage",
+    "self-government",
+    "juries",
+    "America"
+   ]
+  },
+  {
+   "id": "tocqueville-federal-constitution",
+   "thinker": "Alexis de Tocqueville",
+   "thinker_id": "tocqueville",
+   "dates": "1805–59",
+   "module": "Exercise class 3",
+   "notes_anchor": "ex3-maintains",
+   "topic": "What maintains the American republic: federalism and peaceful constitutional self-correction",
+   "themes": [
+    "democracy",
+    "state"
+   ],
+   "position": "America's federal constitution channels popular sovereignty. The states remain the rule, the Union the exception, and constitutional failure was fixed without bloodshed.",
+   "thought": "Book 1, ch. 8 admires the federal design. The Union's powers are carefully enumerated, and 'the government of the States remained the rule, and that of the Confederation the exception'. When the first confederation failed, the nation calmly drafted a new constitution (1787–89) without a drop of blood. 'The Revolution of America terminated when that of France began' sums up his comparison: one revolution built a lasting order, the other opened decades of turmoil.",
+   "argument": [
+    "Federal powers are limited and enumerated; states keep most power",
+    "The Senate represents the states and the House the nation",
+    "A failed constitution was replaced peacefully by deliberation",
+    "→ Institutions plus moderate mores keep democracy free"
+   ],
+   "context": "The Articles of Confederation (1781) replaced by the 1787 Constitution, against France's revolutionary instability.",
+   "quotes": [
+    {
+     "text": "The Revolution of America terminated when that of France began.",
+     "source": "tocqueville-democracy",
+     "page": "bk 1, ch. 8",
+     "use": "America vs France in one line"
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "montesquieu",
+     "topic_hint": "federated republic",
+     "why": "Montesquieu's federal exception to the small-republic rule"
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "French Revolution",
+     "why": "The French path Tocqueville contrasts"
+    },
+    {
+     "thinker_id": "burke",
+     "topic_hint": "French Revolution",
+     "why": "Both see 1789 as a break America avoided"
+    }
+   ],
+   "keywords": [
+    "federalism",
+    "Constitution",
+    "American vs French Revolution",
+    "enumerated powers",
+    "states"
+   ]
+  },
+  {
+   "id": "tocqueville-majority-rule",
+   "thinker": "Alexis de Tocqueville",
+   "thinker_id": "tocqueville",
+   "dates": "1805–59",
+   "module": "Exercise class 3",
+   "notes_anchor": "ex3-threats",
+   "topic": "The majority governs in the name of the people (the doorway to tyranny of the majority)",
+   "themes": [
+    "democracy",
+    "liberty"
+   ],
+   "position": "In America the people, through the majority, are the real directing power, and nothing durable checks its opinions and passions.",
+   "thought": "Book 1, ch. 9 pivots from praise to danger. Although the form is representative, the community's opinions, prejudices, interests 'and even the passions' face 'no durable obstacles'. 'In the United States the majority governs in the name of the people.' The majority is mostly peaceful citizens, but parties constantly try to win it over. This opens his theme of the tyranny of the majority, developed beyond the assigned extract.",
+   "argument": [
+    "The people are the real power, above all institutions",
+    "In practice the people means the majority",
+    "Nothing durably checks the majority's passions and prejudices",
+    "→ The risk of majority tyranny over minorities and dissenters"
+   ],
+   "context": "Jacksonian mass politics and party competition.",
+   "quotes": [
+    {
+     "text": "In the United States the majority governs in the name of the people, as is the case in all the countries in which the people is supreme.",
+     "source": "tocqueville-democracy",
+     "page": "bk 1, ch. 9",
+     "use": "Majority = the people"
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "tyranny of the majority",
+     "why": "Mill takes up the concept in On Liberty"
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "general will",
+     "why": "Rousseau: the majority is always right (under the general will)"
+    },
+    {
+     "thinker_id": "montesquieu",
+     "topic_hint": "checks and balances",
+     "why": "Institutional checks on any single power"
+    }
+   ],
+   "keywords": [
+    "majority",
+    "tyranny of the majority",
+    "public opinion",
+    "passions",
+    "parties"
+   ]
+  },
+  {
+   "id": "tocqueville-soft-despotism",
+   "thinker": "Alexis de Tocqueville",
+   "thinker_id": "tocqueville",
+   "dates": "1805–59",
+   "module": "Exercise class 3 (also Module 5)",
+   "notes_anchor": "ex3-tutelary",
+   "topic": "Soft (tutelary) despotism: the danger democracies have to fear",
+   "themes": [
+    "democracy",
+    "liberty",
+    "state"
+   ],
+   "position": "Democratic despotism will be mild: an immense, tutelary power that keeps isolated, comfort-seeking citizens in 'perpetual childhood' while they elect their own guardians.",
+   "thought": "Book 4, ch. 6 imagines a new despotism. Equal, alike citizens withdraw into private pleasures. Above them stands 'an immense and tutelary power' that is absolute, minute, regular, provident and mild. It does not tyrannise but 'compresses, enervates, extinguishes, and stupefies' a people into 'a flock of timid and industrious animals, of which the government is the shepherd'. It can coexist with popular sovereignty: people console themselves for being in tutelage because they chose their own guardians. Its root is 'general apathy', the consequence of individualism.",
+   "argument": [
+    "Equality → individualism: citizens retreat into private life",
+    "A central, benevolent state takes over their concerns",
+    "It regulates everything, softly, and keeps them dependent",
+    "→ Despotism under the forms of freedom (elections)"
+   ],
+   "context": "Fears of centralisation in post-revolutionary France and the growing administrative state.",
+   "quotes": [
+    {
+     "text": "Above this race of men stands an immense and tutelary power, which takes upon itself alone to secure their gratifications, and to watch over their fate.",
+     "source": "tocqueville-democracy",
+     "page": "bk 4, ch. 6",
+     "use": "Define soft despotism"
+    },
+    {
+     "text": "till each nation is reduced to be nothing better than a flock of timid and industrious animals, of which the government is the shepherd.",
+     "source": "tocqueville-democracy",
+     "page": "bk 4, ch. 6",
+     "use": "The flock image"
+    },
+    {
+     "text": "the nature of him I am to obey signifies less to me than the fact of extorted obedience.",
+     "source": "tocqueville-democracy",
+     "page": "bk 4, ch. 6",
+     "use": "Electing your master doesn't make you free"
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "montesquieu",
+     "topic_hint": "despotism by fear",
+     "why": "Montesquieu's despotism is fear and turbulence; Tocqueville's is comfort"
+    },
+    {
+     "thinker_id": "wollstonecraft",
+     "topic_hint": "perpetual childhood",
+     "why": "She uses the same image for the dependence of women"
+    },
+    {
+     "thinker_id": "hayek",
+     "topic_hint": "road to serfdom",
+     "why": "Hayek's warning about the benevolent planning state"
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "forced to be free",
+     "why": "Collective sovereignty can still mean subjection"
+    }
+   ],
+   "keywords": [
+    "soft despotism",
+    "tutelary power",
+    "perpetual childhood",
+    "individualism",
+    "apathy",
+    "centralisation"
+   ]
+  },
+  {
+   "id": "tocqueville-apathy-individualism",
+   "thinker": "Alexis de Tocqueville",
+   "thinker_id": "tocqueville",
+   "dates": "1805–59",
+   "module": "Exercise class 3",
+   "notes_anchor": "ex3-threats",
+   "topic": "General apathy and individualism as the root threat to democracy",
+   "themes": [
+    "democracy",
+    "human-nature"
+   ],
+   "position": "The greatest danger is neither anarchy nor despotism as such but the 'general apathy' produced by individualism, which can breed either.",
+   "thought": "In his own note to Book 4, ch. 6 Tocqueville says the danger is not license or tyranny in themselves. Both flow from the same cause: 'general apathy', the consequence of 'individualism'. When citizens withdraw from public life, a handful of troops or a party of thirty men can oppress them. The cure, developed in Module 5, is participation: associations, local self-government, juries. They re-weave the social bonds that equality dissolves.",
+   "argument": [
+    "Equality isolates individuals (individualism)",
+    "Isolation breeds political apathy",
+    "Apathetic citizens can't resist small groups or central power",
+    "→ Anarchy and despotism alike follow; the remedy is participation"
+   ],
+   "context": "France's repeated revolutions and coups after 1789.",
+   "quotes": [
+    {
+     "text": "Both are equally to be feared; and the one may as easily proceed as the other from the selfsame cause, namely, that “general apathy,” which is the consequence of what I have termed “individualism”",
+     "source": "tocqueville-democracy",
+     "page": "bk 4, ch. 6 (author's note)",
+     "use": "Apathy as root threat"
+    }
+   ],
+   "secondary": [],
+   "contrast": [
+    {
+     "thinker_id": "montesquieu",
+     "topic_hint": "virtue",
+     "why": "Loss of civic virtue vs loss of civic engagement"
+    },
+    {
+     "thinker_id": "rousseau",
+     "topic_hint": "vigilance declines with size",
+     "why": "Rousseau also fears declining civic vigilance"
+    },
+    {
+     "thinker_id": "js-mill",
+     "topic_hint": "participation educates",
+     "why": "Mill values participation as civic education"
+    }
+   ],
+   "keywords": [
+    "apathy",
+    "individualism",
+    "participation",
+    "associations",
+    "anarchy",
+    "despotism"
+   ]
+  }
+ ]
+}
