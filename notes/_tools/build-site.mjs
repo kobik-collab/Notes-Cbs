@@ -198,6 +198,19 @@ for (const slug of subjects) {
       videos.push({ slug: `video-${vslug}`, title: f.replace(/-web\.mp4$/i, '').replace(/-/g, ' ').replace(/^PET /, 'PET — '), mp4: rel(dest), sizeKB: kb(dest), chapters });
       log(`  ✓ ${slug}/video ${vslug}`);
     }
+    // topic videos: video/topics/web/videos.json (+ <id>.mp4) from video/topics/make_web.py
+    const topicIdx = path.join(vidDir, 'topics', 'web', 'videos.json');
+    if (fs.existsSync(topicIdx)) {
+      const vOut = path.join(DOCS, 'videos', slug); ensureDir(vOut);
+      for (const v of JSON.parse(fs.readFileSync(topicIdx, 'utf8')).videos || []) {
+        const srcMp4 = path.join(vidDir, 'topics', 'web', v.file);
+        if (!fs.existsSync(srcMp4)) continue;
+        const dest = path.join(vOut, v.file);
+        fs.copyFileSync(srcMp4, dest);
+        videos.push({ slug: `video-${v.id}`, title: v.title, subtitle: v.subtitle, mp4: rel(dest), sizeKB: kb(dest), chapters: v.chapters || [] });
+        log(`  ✓ ${slug}/video ${v.id}`);
+      }
+    }
     if (videos.length) subj.videos = videos;
   }
   // ---- extras: offline exam source index (PET: solver/Exam-Source-Index.pdf from solver/_build.py)

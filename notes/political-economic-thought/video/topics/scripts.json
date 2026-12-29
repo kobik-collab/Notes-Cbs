@@ -1,0 +1,3367 @@
+{
+ "videos": [
+  {
+   "id": "01-economic-thinking",
+   "title": "Gold, Land, Labour, Money",
+   "subtitle": "How economic thinking developed, from Aristotle to Friedman",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "Here's a strange fact. For most of history, the smartest people alive thought that getting rich just to get richer was slightly disgusting.",
+     "visual": {
+      "headline": "Getting rich was disgusting?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": "💰"
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "title",
+     "narration": "So how did we end up in a world run on markets? Through a two-thousand-year argument, where every round answers the one before.",
+     "visual": {
+      "headline": "How economic thinking developed",
+      "sub": "A 2,000-year argument about wealth",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Mercantilists",
+       "Physiocrats",
+       "Smith",
+       "Malthus & Ricardo",
+       "Marx",
+       "Marginalists",
+       "Keynes",
+       "Hayek & Friedman"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "thinker",
+     "narration": "Round one, ancient Greece: for Aristotle the economy is the household, the oikos, and wealth is fine if it serves the good life. But money-making for its own sake is unnatural. And lending at interest? Immoral.",
+     "visual": {
+      "headline": "Economy = household ethics",
+      "sub": null,
+      "who": "Aristotle",
+      "year": "384–322 BC",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Mercantilists",
+       "Physiocrats",
+       "Smith",
+       "Malthus & Ricardo",
+       "Marx",
+       "Marginalists",
+       "Keynes",
+       "Hayek & Friedman"
+      ],
+      "highlight": 0,
+      "icon": "🏛️"
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "thinker",
+     "narration": "Then came the kings. The new nation-states had armies and a monopoly of force, but they were always short of money. So the mercantilists turned wealth into national power: pile up gold and silver, export more than you import, build industry with state help.",
+     "visual": {
+      "headline": "Wealth = national power",
+      "sub": "Gold, trade surpluses, state-built industry",
+      "who": "Mercantilists (Mun, Colbert)",
+      "year": "1500–1776",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Mercantilists",
+       "Physiocrats",
+       "Smith",
+       "Malthus & Ricardo",
+       "Marx",
+       "Marginalists",
+       "Keynes",
+       "Hayek & Friedman"
+      ],
+      "highlight": 1,
+      "icon": "👑"
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "clash",
+     "narration": "But in 1750s France, a court physician named Quesnay looked at the economy the way a doctor looks at blood. It circulates naturally, and only farming creates a real surplus. Gournay's advice to the state: let it run, laissez-faire.",
+     "visual": {
+      "headline": "Let it run: laissez-faire",
+      "sub": null,
+      "who": "Quesnay & Gournay",
+      "year": "1750s",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Regulate",
+       "Let it run"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": "🌾"
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "thinker",
+     "narration": "Then 1776, the year America declared independence. A Scottish moral philosopher, Adam Smith, kept the freedom but swapped land for labour. The real engine of wealth is the division of labour, limited only by the size of the market.",
+     "visual": {
+      "headline": "The engine: division of labour",
+      "sub": "Land → labour",
+      "who": "Adam Smith",
+      "year": "1776",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Mercantilists",
+       "Physiocrats",
+       "Smith",
+       "Malthus & Ricardo",
+       "Marx",
+       "Marginalists",
+       "Keynes",
+       "Hayek & Friedman"
+      ],
+      "highlight": 3,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "quote",
+     "narration": "And then his most famous idea. Chase your own interest in a free market, and you are led by an invisible hand to promote an end which was no part of his intention.",
+     "visual": {
+      "headline": "The invisible hand",
+      "sub": null,
+      "who": "Adam Smith",
+      "year": "1776",
+      "quote": "led by an invisible hand to promote an end which was no part of his intention",
+      "cite": "(Backhouse 2002, 128)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "thinker",
+     "narration": "Careful, though. Smith is no pure laissez-faire guy. The state still owes us justice, defence and public works. Knowing that is an easy way to look sharp in an essay.",
+     "visual": {
+      "headline": "Not pure laissez-faire",
+      "sub": "Justice · defence · public works",
+      "who": "Adam Smith",
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "thinker",
+     "narration": "Smith was an optimist. His heirs were not. Malthus, a clergyman, warned that population races ahead of food.",
+     "visual": {
+      "headline": "Population outruns food",
+      "sub": null,
+      "who": "Thomas Malthus",
+      "year": "1798",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Mercantilists",
+       "Physiocrats",
+       "Smith",
+       "Malthus & Ricardo",
+       "Marx",
+       "Marginalists",
+       "Keynes",
+       "Hayek & Friedman"
+      ],
+      "highlight": 4,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "clash",
+     "narration": "Ricardo, a stockbroker who made a fortune and retired to a landed estate, added that growth pushes farming onto worse land. Rents rise, profits fall, growth stops. Carlyle called it the dismal science.",
+     "visual": {
+      "headline": "The dismal science",
+      "sub": null,
+      "who": "David Ricardo",
+      "year": "1817",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Optimism",
+       "Scarcity"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": "📉"
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "thinker",
+     "narration": "Then Marx grabbed Ricardo's own tool, the labour theory of value, and turned it into a weapon. If labour creates value, profit is just unpaid labour, so exploitation and crises are built in. Galbraith joked that Ricardo deserves a spot in the background, behind the busts of Marx and Lenin.",
+     "visual": {
+      "headline": "Profit = unpaid labour",
+      "sub": null,
+      "who": "Karl Marx",
+      "year": "1848–1867",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Mercantilists",
+       "Physiocrats",
+       "Smith",
+       "Malthus & Ricardo",
+       "Marx",
+       "Marginalists",
+       "Keynes",
+       "Hayek & Friedman"
+      ],
+      "highlight": 5,
+      "icon": "✊"
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "thinker",
+     "narration": "Economics needed a way out of that trap, and around 1871 it found one. Jevons, Menger and Walras dropped labour value altogether. What matters is how much you want the next unit: the margin.",
+     "visual": {
+      "headline": "The marginal revolution",
+      "sub": "Labour value → marginal utility",
+      "who": "Jevons, Menger, Walras",
+      "year": "1871",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Mercantilists",
+       "Physiocrats",
+       "Smith",
+       "Malthus & Ricardo",
+       "Marx",
+       "Marginalists",
+       "Keynes",
+       "Hayek & Friedman"
+      ],
+      "highlight": 6,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "quote",
+     "narration": "Jevons announced it with glorious understatement: Repeated reflection and inquiry have led me to the somewhat novel opinion, that value depends entirely upon utility. Somewhat novel. It ended classical political economy.",
+     "visual": {
+      "headline": "Value = utility",
+      "sub": null,
+      "who": "William Stanley Jevons",
+      "year": "1871",
+      "quote": "Repeated reflection and inquiry have led me to the somewhat novel opinion, that value depends entirely upon utility.",
+      "cite": "(Jevons 1871/1888, 1)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "thinker",
+     "narration": "Marshall then made peace: supply and demand are the two blades of one pair of scissors. Economics turned into maths, and markets settled into equilibrium. Everyone relax.",
+     "visual": {
+      "headline": "Two blades of the scissors",
+      "sub": null,
+      "who": "Alfred Marshall",
+      "year": "1890",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": "✂️"
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "clash",
+     "narration": "Nobody relaxed. The Great Depression kept millions out of work for years, and markets did not clear. In 1936 Keynes, Marshall's own student, said classical theory describes only one special case: full employment. Demand can fall short, so the state must manage it.",
+     "visual": {
+      "headline": "Demand can fall short",
+      "sub": null,
+      "who": "John Maynard Keynes",
+      "year": "1936",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Markets clear",
+       "State manages demand"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "clash",
+     "narration": "Then the backlash. In 1944 Hayek warned that planning threatens freedom. When the 1970s brought stagflation, high inflation and high unemployment at once, Friedman's answer won: stop fine-tuning, keep the money supply growing steadily. Thatcher and Reagan were listening.",
+     "visual": {
+      "headline": "Steady money, freer markets",
+      "sub": null,
+      "who": "Hayek & Friedman",
+      "year": "1944–1980s",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Keynes",
+       "Friedman"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": "💵"
+     }
+    },
+    {
+     "id": "s17",
+     "kind": "timeline",
+     "narration": "Zoom out and the pattern jumps out. Every big shift in economics answers a new crisis.",
+     "visual": {
+      "headline": "Each shift answers a crisis",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Mercantilists",
+       "Physiocrats",
+       "Smith",
+       "Malthus & Ricardo",
+       "Marx",
+       "Marginalists",
+       "Keynes",
+       "Hayek & Friedman"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s18",
+     "kind": "clash",
+     "narration": "And under all of it runs one question. Does the market order itself, or does it need someone steering?",
+     "visual": {
+      "headline": "Self-ordering or steered?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Smith, marginalists, Hayek",
+       "Mercantilists, Marx, Keynes"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s19",
+     "kind": "exam",
+     "narration": "How to use this in the exam. Build your thesis on that fault line: does the market order itself, or need steering? Compare Smith, Keynes and Friedman, and explain each shift by its crisis: kings short of money, the Depression, stagflation.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "Self-ordering vs steered market",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Smith",
+       "Keynes"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": "📝"
+     }
+    },
+    {
+     "id": "s20",
+     "kind": "exam",
+     "narration": "It fits the 2022 question: which problems does a market economy create, and how should they be overcome? Four thinkers maximum, so choose.",
+     "visual": {
+      "headline": "Past question: 2022",
+      "sub": "Market problems, and how to overcome them",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Smith",
+       "Keynes",
+       "Friedman"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "02-democracy",
+   "title": "Mob Rule to the People's Voice",
+   "subtitle": "How the view of democracy changed, from Plato to populism",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "In 399 BC, the democracy of Athens put a philosopher on trial and executed him. His name was Socrates. His student never forgave democracy. That student was Plato.",
+     "visual": {
+      "headline": "Democracy killed Socrates",
+      "sub": null,
+      "who": null,
+      "year": "399 BC",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": "⚖️"
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "title",
+     "narration": "This is how democracy went from the worst idea in politics to the only legitimate one, and why the fight still isn't over.",
+     "visual": {
+      "headline": "Democracy: from mob rule to populism",
+      "sub": "How the view of democracy changed",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Montesquieu",
+       "Rousseau",
+       "Madison & Constant",
+       "Tocqueville",
+       "Mill",
+       "Schmitt",
+       "Populism"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "thinker",
+     "narration": "Plato's argument is simple and brutal. Ruling needs knowledge of the Good, and very few people have it. Hand power to the many, and you hand it to the ignorant. Let philosophers rule.",
+     "visual": {
+      "headline": "Rule by knowledge, not numbers",
+      "sub": null,
+      "who": "Plato",
+      "year": "c. 375 BC",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Montesquieu",
+       "Rousseau",
+       "Madison & Constant",
+       "Tocqueville",
+       "Mill",
+       "Schmitt",
+       "Populism"
+      ],
+      "highlight": 0,
+      "icon": "🧠"
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "thinker",
+     "narration": "His student Aristotle was more of a fieldworker. He compared over a hundred and fifty real constitutions. His verdict: rule by the many for themselves is the corrupt form, and that's what he calls democracy. The good version, a law-bound polity, can work.",
+     "visual": {
+      "headline": "Democracy = the corrupt form",
+      "sub": "Polity is the good version",
+      "who": "Aristotle",
+      "year": "384–322 BC",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Montesquieu",
+       "Rousseau",
+       "Madison & Constant",
+       "Tocqueville",
+       "Mill",
+       "Schmitt",
+       "Populism"
+      ],
+      "highlight": 1,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "thinker",
+     "narration": "Two thousand years later, Montesquieu was kinder, with a catch. Democracy runs on citizens' virtue, their love of equality and the republic. That only survives in small states. And the people should choose their rulers, not govern themselves.",
+     "visual": {
+      "headline": "Democracy runs on virtue",
+      "sub": "Only in small republics",
+      "who": "Montesquieu",
+      "year": "1748",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Montesquieu",
+       "Rousseau",
+       "Madison & Constant",
+       "Tocqueville",
+       "Mill",
+       "Schmitt",
+       "Populism"
+      ],
+      "highlight": 2,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "thinker",
+     "narration": "Rousseau wanted more. Sovereignty can't be represented. The English think they're free, he sneered, but they're free only at election time. Real democracy is the people ruling directly, through the general will.",
+     "visual": {
+      "headline": "Free only at elections?",
+      "sub": null,
+      "who": "Jean-Jacques Rousseau",
+      "year": "1762",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Montesquieu",
+       "Rousseau",
+       "Madison & Constant",
+       "Tocqueville",
+       "Mill",
+       "Schmitt",
+       "Populism"
+      ],
+      "highlight": 3,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "clash",
+     "narration": "Then came the American and French revolutions, and big modern states. Madison and Constant answered Rousseau: you can't run a large country from an assembly. Modern people want private freedom, so they rule through representatives.",
+     "visual": {
+      "headline": "Direct vs representative",
+      "sub": null,
+      "who": "Madison & Constant",
+      "year": "1788–1819",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Rousseau",
+       "Madison & Constant"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "thinker",
+     "narration": "Then a young French aristocrat spent nine months in America and came home worried. For Tocqueville, democracy isn't just institutions. It's an unstoppable equality of conditions. And it breeds a new tyrant: the majority, ruling over minds.",
+     "visual": {
+      "headline": "Tyranny of the majority",
+      "sub": null,
+      "who": "Alexis de Tocqueville",
+      "year": "1835",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Montesquieu",
+       "Rousseau",
+       "Madison & Constant",
+       "Tocqueville",
+       "Mill",
+       "Schmitt",
+       "Populism"
+      ],
+      "highlight": 5,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "quote",
+     "narration": "His verdict on the land of the free is savage: I know no country in which, generally speaking, there is less independence of mind and true freedom of discussion than in America.",
+     "visual": {
+      "headline": "Less freedom of mind",
+      "sub": null,
+      "who": "Alexis de Tocqueville",
+      "year": "1835",
+      "quote": "I know no country in which, generally speaking, there is less independence of mind and true freedom of discussion than in America.",
+      "cite": "(Popp-Madsen 2026, Lecture 5, slide 11)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "thinker",
+     "narration": "John Stuart Mill took the warning and answered it. Representative democracy is still the best government, because anyone left out has their interests ignored. And free discussion keeps the majority honest.",
+     "visual": {
+      "headline": "Government by discussion",
+      "sub": null,
+      "who": "John Stuart Mill",
+      "year": "1861",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Montesquieu",
+       "Rousseau",
+       "Madison & Constant",
+       "Tocqueville",
+       "Mill",
+       "Schmitt",
+       "Populism"
+      ],
+      "highlight": 6,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "clash",
+     "narration": "Then Weimar Germany, a fragile republic in crisis, produced Mill's worst reader: Carl Schmitt. His attack was brutal. Discussion has nothing to do with democracy.",
+     "visual": {
+      "headline": "Liberalism is not democracy",
+      "sub": null,
+      "who": "Carl Schmitt",
+      "year": "1923",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Mill",
+       "Schmitt"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "quote",
+     "narration": "In his words: The belief in parliamentarism, in government by discussion, belongs to the intellectual world of liberalism. It does not belong to democracy.",
+     "visual": {
+      "headline": "Discussion is liberal",
+      "sub": null,
+      "who": "Carl Schmitt",
+      "year": "1923",
+      "quote": "The belief in parliamentarism, in government by discussion, belongs to the intellectual world of liberalism. It does not belong to democracy.",
+      "cite": "(Schmitt 1926/1985, 5–6)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "thinker",
+     "narration": "For Schmitt, real democracy is a homogeneous people identical with its rulers, cheering them on. By that logic, a dictatorship can be democratic. Ten years later he joined the Nazi party.",
+     "visual": {
+      "headline": "Identity, not discussion",
+      "sub": "Dictatorship can be democratic",
+      "who": "Carl Schmitt",
+      "year": "1923",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Montesquieu",
+       "Rousseau",
+       "Madison & Constant",
+       "Tocqueville",
+       "Mill",
+       "Schmitt",
+       "Populism"
+      ],
+      "highlight": 7,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "thinker",
+     "narration": "And the idea is back. Today's populists split society into the pure people and the corrupt elite. Jan-Werner Müller calls that poison: populists claim a moral monopoly on the true people, so they're anti-pluralist.",
+     "visual": {
+      "headline": "Pure people vs corrupt elite",
+      "sub": null,
+      "who": "Jan-Werner Müller",
+      "year": "2016",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Montesquieu",
+       "Rousseau",
+       "Madison & Constant",
+       "Tocqueville",
+       "Mill",
+       "Schmitt",
+       "Populism"
+      ],
+      "highlight": 8,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "clash",
+     "narration": "Mudde and Kaltwasser are less sure. Populism is democratic in claiming the people's will, but illiberal. It can be a threat and a corrective at the same time.",
+     "visual": {
+      "headline": "Threat and corrective",
+      "sub": null,
+      "who": "Mudde & Kaltwasser",
+      "year": "2017",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Threat",
+       "Corrective"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "timeline",
+     "narration": "So the question flipped. The ancients asked whether to have democracy at all. The moderns ask how to protect it: from majorities, from apathy, and from its own champions.",
+     "visual": {
+      "headline": "From whether to how",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Montesquieu",
+       "Rousseau",
+       "Madison & Constant",
+       "Tocqueville",
+       "Mill",
+       "Schmitt",
+       "Populism"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s17",
+     "kind": "clash",
+     "narration": "And the fault line is clear. Is democracy the people's will in action, or a liberal system of rights, representation and checks?",
+     "visual": {
+      "headline": "People's will or liberal system?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Rousseau, Schmitt, populists",
+       "Montesquieu, Madison, Mill"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s18",
+     "kind": "exam",
+     "narration": "How to use this in the exam. This is the actual 2022 question: how and why has the view on democratic government changed? Compare Aristotle, Tocqueville and Schmitt: democracy as the corrupt form, as an unstoppable social fact, and as identity instead of discussion. Explain every why: the revolutions, mass politics, Weimar.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "2022: how and why did democracy's image change?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Tocqueville",
+       "Schmitt"
+      ],
+      "highlight": null,
+      "icon": "📝"
+     }
+    }
+   ]
+  },
+  {
+   "id": "03-state-sovereignty",
+   "title": "Why Obey Anyone?",
+   "subtitle": "The state and sovereignty, from social contract to the strong state",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "Imagine no police, no courts, no government. Thomas Hobbes didn't have to imagine it. He was living through the English Civil War.",
+     "visual": {
+      "headline": "Imagine: no state at all",
+      "sub": null,
+      "who": null,
+      "year": "1642–1651",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": "🔥"
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "title",
+     "narration": "So why do we need a state at all, and what makes one strong? The answers run from fear, to freedom, to something very dark.",
+     "visual": {
+      "headline": "The state & sovereignty",
+      "sub": "From social contract to the strong state",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Rousseau",
+       "Smith",
+       "Burke",
+       "Tocqueville",
+       "Marx",
+       "Weber",
+       "Schmitt",
+       "Gentile"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "thinker",
+     "narration": "For the ancient Greeks it was a silly question. Aristotle says humans are political animals. The city is natural, because only there can you live a good life. No contract required.",
+     "visual": {
+      "headline": "The state is natural",
+      "sub": null,
+      "who": "Aristotle",
+      "year": "384–322 BC",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Rousseau",
+       "Smith",
+       "Burke",
+       "Tocqueville",
+       "Marx",
+       "Weber",
+       "Schmitt",
+       "Gentile"
+      ],
+      "highlight": 0,
+      "icon": "🏛️"
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "thinker",
+     "narration": "Hobbes was born in 1588, as the Spanish Armada approached, and said that he and fear were born twins. He thought you could take the state apart and rebuild it from scratch. Take it away, and you get a war of every man against every man.",
+     "visual": {
+      "headline": "Fear and I were born twins",
+      "sub": null,
+      "who": "Thomas Hobbes",
+      "year": "1588",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Rousseau",
+       "Smith",
+       "Burke",
+       "Tocqueville",
+       "Marx",
+       "Weber",
+       "Schmitt",
+       "Gentile"
+      ],
+      "highlight": 1,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "quote",
+     "narration": "In that world, in his famous words, the life of man is solitary, poor, nasty, brutish and short.",
+     "visual": {
+      "headline": "Life without a state",
+      "sub": null,
+      "who": "Thomas Hobbes",
+      "year": "1651",
+      "quote": "And the life of man, solitary, poore, nasty, brutish and short.",
+      "cite": "(McClelland 1996, 194)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "thinker",
+     "narration": "So frightened people make a deal. Everyone hands the right to govern themselves to one sovereign. And here's the trick: the sovereign isn't part of the deal, so he can never break it. Power must be absolute and undivided, because covenants without the sword are just words.",
+     "visual": {
+      "headline": "One undivided sovereign",
+      "sub": null,
+      "who": "Thomas Hobbes",
+      "year": "1651",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": "⚔️"
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "clash",
+     "narration": "Locke, writing around the Glorious Revolution of 1688, thought this was mad. The state of nature isn't hell, just inconvenient. So why hand everything to one man?",
+     "visual": {
+      "headline": "Absolute vs limited",
+      "sub": null,
+      "who": "John Locke",
+      "year": "1689",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Hobbes",
+       "Locke"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "quote",
+     "narration": "You'd be far worse off, he says, exposed to the arbitrary power of one man, who has the command of a hundred thousand. So government rests on consent. Break the trust, and the people may resist.",
+     "visual": {
+      "headline": "Worse than the state of nature",
+      "sub": null,
+      "who": "John Locke",
+      "year": "1689",
+      "quote": "exposed to the arbitrary power of one man, who has the command of 100,000",
+      "cite": "(Waldron 2003, 185)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "thinker",
+     "narration": "Montesquieu turned Locke's limits into engineering. Power must check power. Separate the powers, keep nobles, courts and towns in between, and monarchy won't slide into despotism.",
+     "visual": {
+      "headline": "Power checks power",
+      "sub": null,
+      "who": "Montesquieu",
+      "year": "1748",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Rousseau",
+       "Smith",
+       "Burke",
+       "Tocqueville",
+       "Marx",
+       "Weber",
+       "Schmitt",
+       "Gentile"
+      ],
+      "highlight": 3,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "thinker",
+     "narration": "Rousseau went the other way. Forget government on trust. The people themselves are sovereign. Each gives himself wholly to the community and obeys only the general will.",
+     "visual": {
+      "headline": "The people are sovereign",
+      "sub": null,
+      "who": "Jean-Jacques Rousseau",
+      "year": "1762",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Rousseau",
+       "Smith",
+       "Burke",
+       "Tocqueville",
+       "Marx",
+       "Weber",
+       "Schmitt",
+       "Gentile"
+      ],
+      "highlight": 4,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "clash",
+     "narration": "Then came the attacks on the contract idea itself. Burke, horrified by the French Revolution, said liberties are an inheritance, not a deal each generation rewrites. Marx said the state is no deal at all, just a committee running the affairs of the ruling class.",
+     "visual": {
+      "headline": "Contract? What contract?",
+      "sub": null,
+      "who": null,
+      "year": "1790 / 1848",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Burke: inheritance",
+       "Marx: class rule"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "thinker",
+     "narration": "Weber, writing in Germany's crisis after 1918, dropped the question of purpose. A state is whatever holds the monopoly of legitimate force, run by a rational bureaucracy. Strength means capacity.",
+     "visual": {
+      "headline": "Monopoly of legitimate force",
+      "sub": null,
+      "who": "Max Weber",
+      "year": "1919–1922",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Rousseau",
+       "Smith",
+       "Burke",
+       "Tocqueville",
+       "Marx",
+       "Weber",
+       "Schmitt",
+       "Gentile"
+      ],
+      "highlight": 9,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "clash",
+     "narration": "Strength has an economic side too. The mercantilist kings made wealth a weapon of state power. Adam Smith answered that a state should do a few things well: justice, defence and public works.",
+     "visual": {
+      "headline": "The economic strong state",
+      "sub": null,
+      "who": "Adam Smith",
+      "year": "1776",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Mercantilists: wealth = power",
+       "Smith: few duties, done well"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "thinker",
+     "narration": "Tocqueville added a twist: big isn't strong. A mild state that provides everything keeps its citizens in perpetual childhood. Huge state, weak people.",
+     "visual": {
+      "headline": "Big is not strong",
+      "sub": null,
+      "who": "Alexis de Tocqueville",
+      "year": "1840",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Rousseau",
+       "Smith",
+       "Burke",
+       "Tocqueville",
+       "Marx",
+       "Weber",
+       "Schmitt",
+       "Gentile"
+      ],
+      "highlight": 7,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "thinker",
+     "narration": "Then the dark turn. In Weimar's crisis, Carl Schmitt said real strength comes from a homogeneous people acclaiming its leader against the foreign. In 1933 he joined the Nazi party.",
+     "visual": {
+      "headline": "Strength = a homogeneous people",
+      "sub": null,
+      "who": "Carl Schmitt",
+      "year": "1923–1939",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Rousseau",
+       "Smith",
+       "Burke",
+       "Tocqueville",
+       "Marx",
+       "Weber",
+       "Schmitt",
+       "Gentile"
+      ],
+      "highlight": 10,
+      "icon": null
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "clash",
+     "narration": "Mussolini's education minister, the philosopher Gentile, dreamed of a total state that contains everything. The irony is that the Nazi version dissolved state and law into racial mobilisation, what Jan-Werner Müller calls concrete chaos. Total turned out to mean no state at all.",
+     "visual": {
+      "headline": "Total state, no state",
+      "sub": null,
+      "who": null,
+      "year": "1932–1945",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Gentile: the total state",
+       "Nazi rule: concrete chaos"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s17",
+     "kind": "clash",
+     "narration": "So here's the fault line. Is a strong state one that concentrates power, like Hobbes and Schmitt? Or one limited and balanced enough to last, like Montesquieu and Smith?",
+     "visual": {
+      "headline": "Concentrate or balance?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Hobbes, Schmitt, Gentile",
+       "Montesquieu, Smith"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s18",
+     "kind": "exam",
+     "narration": "How to use this in the exam. The 2022 paper asked: what is a strong state? And it demanded both political and economic aspects.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "2022: What is a strong state?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": "📝"
+     }
+    },
+    {
+     "id": "s19",
+     "kind": "exam",
+     "narration": "Define strong first, because the whole essay turns on it. Compare Hobbes, Montesquieu and Smith, then use Tocqueville to show that big isn't strong. Forget the economic half and you lose half the question.",
+     "visual": {
+      "headline": "Define \"strong\" first",
+      "sub": "Concentration vs balance; big is not strong",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Hobbes",
+       "Montesquieu",
+       "Smith"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "04-liberty",
+   "title": "Forced to Be Free?",
+   "subtitle": "What does it mean to be free? From Plato to Friedman",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "Can someone force you to be free? Rousseau said yes. And he meant it as a defence of freedom.",
+     "visual": {
+      "headline": "Forced to be free?",
+      "sub": null,
+      "who": "Jean-Jacques Rousseau",
+      "year": "1762",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": "🔓"
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "title",
+     "narration": "Liberty is the word everyone loves and nobody agrees on. Let's watch two thousand years of people fighting over what it means.",
+     "visual": {
+      "headline": "What is liberty?",
+      "sub": "Freedom from the state, or through it?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Rousseau",
+       "Constant",
+       "Marx",
+       "Mill",
+       "Hayek & Friedman"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "thinker",
+     "narration": "Start with Plato. Freedom isn't doing whatever you happen to want; that's just appetite. Real freedom is living by reason, by your real interests. So yes, censoring art can make you freer.",
+     "visual": {
+      "headline": "Freedom = rule of reason",
+      "sub": null,
+      "who": "Plato",
+      "year": "c. 375 BC",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Rousseau",
+       "Constant",
+       "Marx",
+       "Mill",
+       "Hayek & Friedman"
+      ],
+      "highlight": 0,
+      "icon": "🧠"
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "thinker",
+     "narration": "Hobbes, writing after a civil war and a beheaded king, had no patience for this. Think safety first. Hand your liberty to an absolute sovereign, because the alternative isn't freedom. It's civil war.",
+     "visual": {
+      "headline": "Security before liberty",
+      "sub": null,
+      "who": "Thomas Hobbes",
+      "year": "1651",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Rousseau",
+       "Constant",
+       "Marx",
+       "Mill",
+       "Hayek & Friedman"
+      ],
+      "highlight": 1,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "clash",
+     "narration": "Locke hit back. Liberty is a natural right, and you can't sign it away, not even into slavery. Government exists to protect it with settled laws, and if rulers betray that trust, revolution is justified.",
+     "visual": {
+      "headline": "Liberty as a natural right",
+      "sub": null,
+      "who": "John Locke",
+      "year": "1689",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Hobbes: security",
+       "Locke: natural right"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "thinker",
+     "narration": "Montesquieu would rather not need a revolution at all. Build liberty into the design. Separate the powers, balance them, and nobody ever holds them all.",
+     "visual": {
+      "headline": "Liberty by design",
+      "sub": "Separate and balance the powers",
+      "who": "Montesquieu",
+      "year": "1748",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Rousseau",
+       "Constant",
+       "Marx",
+       "Mill",
+       "Hayek & Friedman"
+      ],
+      "highlight": 3,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "thinker",
+     "narration": "Then Rousseau flipped the whole thing. Freedom isn't protection from power, it's sharing in power: obeying the general will you helped make. So if you dissent, the community can force you to be free. Plato would nod.",
+     "visual": {
+      "headline": "Freedom = self-rule",
+      "sub": null,
+      "who": "Jean-Jacques Rousseau",
+      "year": "1762",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Rousseau",
+       "Constant",
+       "Marx",
+       "Mill",
+       "Hayek & Friedman"
+      ],
+      "highlight": 4,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "clash",
+     "narration": "In the French Revolution the Jacobins tried to impose ancient republican virtue, and it ended in the Terror. Benjamin Constant drew the lesson in 1819. Ancient liberty meant constant participation. Modern liberty means enjoying your private life in security, guaranteed by institutions.",
+     "visual": {
+      "headline": "Ancients vs moderns",
+      "sub": null,
+      "who": "Benjamin Constant",
+      "year": "1819",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Ancient: take part",
+       "Modern: be left alone"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "thinker",
+     "narration": "Marx wasn't impressed. Your rights look fine on paper, but if you own nothing and must sell your labour to survive, how free are you really? Liberal liberty is formal. Real freedom needs economic freedom.",
+     "visual": {
+      "headline": "Formal vs real freedom",
+      "sub": null,
+      "who": "Karl Marx",
+      "year": "1848",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Rousseau",
+       "Constant",
+       "Marx",
+       "Mill",
+       "Hayek & Friedman"
+      ],
+      "highlight": 6,
+      "icon": "✊"
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "thinker",
+     "narration": "Mill, working with Harriet Taylor, feared a quieter tyrant: public opinion. His answer was one bright line, the harm principle. You may be coerced only to stop harm to others. Never for your own good.",
+     "visual": {
+      "headline": "The harm principle",
+      "sub": null,
+      "who": "John Stuart Mill",
+      "year": "1859",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Rousseau",
+       "Constant",
+       "Marx",
+       "Mill",
+       "Hayek & Friedman"
+      ],
+      "highlight": 7,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "quote",
+     "narration": "And then the line that ends a thousand arguments: Over himself, over his own body and mind, the individual is sovereign.",
+     "visual": {
+      "headline": "Sovereign over yourself",
+      "sub": null,
+      "who": "John Stuart Mill",
+      "year": "1859",
+      "quote": "Over himself, over his own body and mind, the individual is sovereign.",
+      "cite": "(Mill 1859, ch. 1)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "thinker",
+     "narration": "Then the Cold War. Hayek and Friedman said Mill had forgotten the market. Economic freedom spreads power around, so it's a condition of political freedom. A socialist society, Friedman argued, cannot also be free.",
+     "visual": {
+      "headline": "No political freedom without markets",
+      "sub": null,
+      "who": "Hayek & Friedman",
+      "year": "1944–1962",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Hobbes",
+       "Locke",
+       "Montesquieu",
+       "Rousseau",
+       "Constant",
+       "Marx",
+       "Mill",
+       "Hayek & Friedman"
+      ],
+      "highlight": 8,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "quote",
+     "narration": "His favourite example is a loaf of bread. No one who buys bread knows whether the wheat from which it is made was grown by a Communist or a Republican. The market doesn't ask about your politics.",
+     "visual": {
+      "headline": "The market is blind",
+      "sub": null,
+      "who": "Milton Friedman",
+      "year": "1962",
+      "quote": "No one who buys bread knows whether the wheat from which it is made was grown by a Communist or a Republican",
+      "cite": "(Friedman 1962, 21)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": "🍞"
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "clash",
+     "narration": "So the whole debate splits in two. One camp says freedom means being left alone. The other says freedom is something you achieve, through reason, community or equality.",
+     "visual": {
+      "headline": "Negative vs positive liberty",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Freedom from: Locke, Constant, Mill, Friedman",
+       "Freedom through: Plato, Rousseau, Marx"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "clash",
+     "narration": "And notice the twist: each side accuses the other of fake freedom. For Marx, liberal rights are empty without economic power. For Friedman, a state that plans the economy destroys freedom itself.",
+     "visual": {
+      "headline": "Each side calls the other unfree",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Marx",
+       "Friedman"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "exam",
+     "narration": "How to use this in the exam. Your fault line: freedom from the state, or freedom through it? Compare Locke, Rousseau and Marx, then let Mill or Friedman answer.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "Freedom from the state, or through it?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Locke",
+       "Rousseau",
+       "Marx"
+      ],
+      "highlight": null,
+      "icon": "📝"
+     }
+    },
+    {
+     "id": "s17",
+     "kind": "exam",
+     "narration": "And a warning from the exam slide itself: first Locke, then Smith, then Montesquieu on liberty is description, not argument. Organise by the idea, not the name.",
+     "visual": {
+      "headline": "Description is not argument",
+      "sub": "Organise by idea, not by name",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "05-market-problems",
+   "title": "Spend or Tighten?",
+   "subtitle": "What goes wrong with markets, and who fixes it?",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "October 1932. Britain is deep in depression. A group of economists, Keynes among them, writes to The Times with a shocking message: stop saving. Two days later, the other side, Hayek among them, writes back.",
+     "visual": {
+      "headline": "Stop saving, says Keynes",
+      "sub": null,
+      "who": null,
+      "year": "1932",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": "📰"
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "quote",
+     "narration": "Their line: to spend less money than we should like to do is not patriotic. Thrift, the virtue Adam Smith had praised, was suddenly the problem.",
+     "visual": {
+      "headline": "Thrift is the problem",
+      "sub": null,
+      "who": "Keynes and colleagues",
+      "year": "1932",
+      "quote": "to spend less money than we should like to do is not patriotic.",
+      "cite": "(Macgregor et al. 1932, n.p.)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "title",
+     "narration": "So what goes wrong with markets? Every thinker names a different disease and prescribes a different cure. Welcome to the clinic.",
+     "visual": {
+      "headline": "What goes wrong with markets?",
+      "sub": "And who fixes it?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Smith",
+       "Say vs Malthus",
+       "Marx",
+       "Durkheim & Weber",
+       "1930s orthodoxy",
+       "Keynes",
+       "Hayek",
+       "Friedman",
+       "2008",
+       "Austerity"
+      ],
+      "highlight": null,
+      "icon": "🩺"
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "thinker",
+     "narration": "The oldest diagnosis is moral. For Aristotle, money-making without limit is unnatural. Wealth should serve the good life, not grow forever.",
+     "visual": {
+      "headline": "Disease: limitless greed",
+      "sub": null,
+      "who": "Aristotle",
+      "year": "384–322 BC",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Smith",
+       "Say vs Malthus",
+       "Marx",
+       "Durkheim & Weber",
+       "1930s orthodoxy",
+       "Keynes",
+       "Hayek",
+       "Friedman",
+       "2008",
+       "Austerity"
+      ],
+      "highlight": 0,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "thinker",
+     "narration": "Adam Smith is fine with self-interest. His villain is the merchant who captures the state to win a monopoly. The cure: competition, plus a state that guarantees justice.",
+     "visual": {
+      "headline": "Disease: monopoly",
+      "sub": "Cure: competition plus justice",
+      "who": "Adam Smith",
+      "year": "1776",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Smith",
+       "Say vs Malthus",
+       "Marx",
+       "Durkheim & Weber",
+       "1930s orthodoxy",
+       "Keynes",
+       "Hayek",
+       "Friedman",
+       "2008",
+       "Austerity"
+      ],
+      "highlight": 1,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "clash",
+     "narration": "But can a whole market just stall? In 1803 Say said no: supply creates its own demand, so a general glut is impossible. Malthus disagreed, because workers are too poor and capitalists save too much. Demand can fall short.",
+     "visual": {
+      "headline": "Can demand fail?",
+      "sub": null,
+      "who": null,
+      "year": "1803 / 1820",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Say: no general gluts",
+       "Malthus: demand can fail"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "thinker",
+     "narration": "Marx went further. Crises of overproduction aren't a hiccup. They're built in, and they keep coming back, until the workers capitalism created bring it down. The cure: revolution.",
+     "visual": {
+      "headline": "Disease: capitalism itself",
+      "sub": null,
+      "who": "Karl Marx",
+      "year": "1848",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Smith",
+       "Say vs Malthus",
+       "Marx",
+       "Durkheim & Weber",
+       "1930s orthodoxy",
+       "Keynes",
+       "Hayek",
+       "Friedman",
+       "2008",
+       "Austerity"
+      ],
+      "highlight": 3,
+      "icon": "✊"
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "clash",
+     "narration": "Not everyone wanted barricades. Durkheim saw a quieter disease, anomie: a deregulated economy leaves people without norms, so regulate it. Weber was gloomier. Capitalism is an iron cage, and there's no exit.",
+     "visual": {
+      "headline": "Anomie and the iron cage",
+      "sub": null,
+      "who": null,
+      "year": "1893–1905",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Durkheim: regulate",
+       "Weber: no exit"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "thinker",
+     "narration": "Then the Depression. The orthodox answer: Hayek blamed the credit boom, Pigou blamed rigid wages, so let wages fall, balance the budget and wait it out. Governments did, and unemployment stayed brutal.",
+     "visual": {
+      "headline": "Wait it out",
+      "sub": null,
+      "who": "Hayek & Pigou",
+      "year": "1931–1933",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Smith",
+       "Say vs Malthus",
+       "Marx",
+       "Durkheim & Weber",
+       "1930s orthodoxy",
+       "Keynes",
+       "Hayek",
+       "Friedman",
+       "2008",
+       "Austerity"
+      ],
+      "highlight": 5,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "clash",
+     "narration": "Keynes said the waiting was the disease. Demand sets output, so cutting wages cuts demand, and if everyone saves at once, everyone gets poorer. So the state must spend, not to replace capitalism, but to save it from itself.",
+     "visual": {
+      "headline": "Spend out of the slump",
+      "sub": null,
+      "who": "John Maynard Keynes",
+      "year": "1936",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Wait it out",
+       "Spend"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "thinker",
+     "narration": "Hayek's counterattack: the real danger is organised capital and organised labour chasing monopoly, and the planners who help them. The cure: restore competition.",
+     "visual": {
+      "headline": "Disease: organised monopoly",
+      "sub": null,
+      "who": "Friedrich Hayek",
+      "year": "1944",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Smith",
+       "Say vs Malthus",
+       "Marx",
+       "Durkheim & Weber",
+       "1930s orthodoxy",
+       "Keynes",
+       "Hayek",
+       "Friedman",
+       "2008",
+       "Austerity"
+      ],
+      "highlight": 7,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "thinker",
+     "narration": "Then the 1970s and stagflation: prices and unemployment rising together. Friedman had predicted it in 1967. In 1976 the Labour Prime Minister Callaghan told his own party that you can no longer spend your way out of a recession. The cure became controlling money.",
+     "visual": {
+      "headline": "Spending → money supply",
+      "sub": null,
+      "who": "Milton Friedman",
+      "year": "1967–1979",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Smith",
+       "Say vs Malthus",
+       "Marx",
+       "Durkheim & Weber",
+       "1930s orthodoxy",
+       "Keynes",
+       "Hayek",
+       "Friedman",
+       "2008",
+       "Austerity"
+      ],
+      "highlight": 8,
+      "icon": "💵"
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "thinker",
+     "narration": "Then 2008. Another debt bubble, another crash. This time governments remembered the 1930s: stimulus, bailouts, flexible money. Paul Krugman's verdict was blunt.",
+     "visual": {
+      "headline": "2008: Keynes returns",
+      "sub": null,
+      "who": "Paul Krugman",
+      "year": "2008–2009",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Smith",
+       "Say vs Malthus",
+       "Marx",
+       "Durkheim & Weber",
+       "1930s orthodoxy",
+       "Keynes",
+       "Hayek",
+       "Friedman",
+       "2008",
+       "Austerity"
+      ],
+      "highlight": 9,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "quote",
+     "narration": "What saved us? The answer, basically, is Big Government.",
+     "visual": {
+      "headline": "Big Government saved us",
+      "sub": null,
+      "who": "Paul Krugman",
+      "year": "2009",
+      "quote": "What saved us? The answer, basically, is Big Government.",
+      "cite": "(Krugman 2009, n.p.)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "thinker",
+     "narration": "And then everyone forgot again. From 2010 Europe switched to austerity and repeated the mistake of 1937, sold by a simple image: a state, like a family, must not overspend. O'Rourke's summary: history explains why it's destructive, but policymakers haven't been listening.",
+     "visual": {
+      "headline": "Lesson forgotten: austerity",
+      "sub": null,
+      "who": "O'Rourke & Stanley",
+      "year": "2010s",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle",
+       "Smith",
+       "Say vs Malthus",
+       "Marx",
+       "Durkheim & Weber",
+       "1930s orthodoxy",
+       "Keynes",
+       "Hayek",
+       "Friedman",
+       "2008",
+       "Austerity"
+      ],
+      "highlight": 10,
+      "icon": null
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "clash",
+     "narration": "So the clinic splits three ways. Some say the problems are flaws that policy can fix. Some say they're built into capitalism. And some say the state itself is the disease.",
+     "visual": {
+      "headline": "Fixable, built in, or the state?",
+      "sub": "Smith, Keynes · Marx, Weber · Hayek, Friedman",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s17",
+     "kind": "exam",
+     "narration": "How to use this in the exam. This is the 2022 question: which problems does a market economy create, and how should they be overcome? Build a typology of problems, not a list, and take a side on the cure.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "2022: market problems and their cures",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": "📝"
+     }
+    },
+    {
+     "id": "s18",
+     "kind": "exam",
+     "narration": "Compare Smith, Marx and Keynes, then let Hayek hit back. For crises, set the 1930s against 2008.",
+     "visual": {
+      "headline": "Three diseases, three cures",
+      "sub": "Crises: 1930s vs 2008",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Smith",
+       "Marx",
+       "Keynes"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "06-growth-limits",
+   "title": "Can Growth Go On Forever?",
+   "subtitle": "From Malthus's trap to Raworth's doughnut",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "Here's a paradox. Build a more efficient engine, and the country burns more coal, not less. A Victorian economist spotted it in 1865, and it still haunts every green growth plan.",
+     "visual": {
+      "headline": "Efficiency burns more coal",
+      "sub": null,
+      "who": null,
+      "year": "1865",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": "🔥"
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "title",
+     "narration": "Can an economy grow forever? Economists have been fighting about it since the very first economists.",
+     "visual": {
+      "headline": "Can growth go on forever?",
+      "sub": "Growth and its limits",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Smith",
+       "Malthus",
+       "Ricardo",
+       "Mill",
+       "Jevons",
+       "Zweig",
+       "Clark & Foster",
+       "Jackson",
+       "Raworth"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "thinker",
+     "narration": "Adam Smith was the optimist. Growth comes from dividing up work and saving capital, and the only limit is the size of the market. Bigger market, more growth. Simple.",
+     "visual": {
+      "headline": "Growth through specialisation",
+      "sub": null,
+      "who": "Adam Smith",
+      "year": "1776",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Smith",
+       "Malthus",
+       "Ricardo",
+       "Mill",
+       "Jevons",
+       "Zweig",
+       "Clark & Foster",
+       "Jackson",
+       "Raworth"
+      ],
+      "highlight": 0,
+      "icon": null
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "thinker",
+     "narration": "Then Malthus ruined the party. Britain's population was exploding, and he did the maths: population grows geometrically, food only arithmetically. One, two, four, eight, against one, two, three, four. Living standards always get dragged back to subsistence.",
+     "visual": {
+      "headline": "The population trap",
+      "sub": "Geometric vs arithmetic",
+      "who": "Thomas Malthus",
+      "year": "1798",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Smith",
+       "Malthus",
+       "Ricardo",
+       "Mill",
+       "Jevons",
+       "Zweig",
+       "Clark & Foster",
+       "Jackson",
+       "Raworth"
+      ],
+      "highlight": 1,
+      "icon": "👶"
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "thinker",
+     "narration": "Ricardo added land. As population grows, farmers plough worse and worse soil, rents rise, profits fall, and investment stops: a stationary state. His emergency brake was free trade in corn, to delay it.",
+     "visual": {
+      "headline": "Diminishing returns",
+      "sub": "→ the stationary state",
+      "who": "David Ricardo",
+      "year": "1817",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Smith",
+       "Malthus",
+       "Ricardo",
+       "Mill",
+       "Jevons",
+       "Zweig",
+       "Clark & Foster",
+       "Jackson",
+       "Raworth"
+      ],
+      "highlight": 2,
+      "icon": "🌾"
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "clash",
+     "narration": "Then John Stuart Mill said something no economist had dared to say. What if the stationary state is actually good? No more scramble for riches. Room for human improvement, and for nature.",
+     "visual": {
+      "headline": "Dread it, or welcome it?",
+      "sub": null,
+      "who": "John Stuart Mill",
+      "year": "1848",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Ricardo: dread it",
+       "Mill: welcome it"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "quote",
+     "narration": "In his words: I am inclined to believe that the stationary state would be, on the whole, a very considerable improvement on our present condition. Written in 1848, in the middle of the industrial revolution. Bold.",
+     "visual": {
+      "headline": "Stop growing? Good.",
+      "sub": null,
+      "who": "John Stuart Mill",
+      "year": "1848",
+      "quote": "I am inclined to believe that the stationary state would be, on the whole, a very considerable improvement on our present condition.",
+      "cite": "(Zweig 1979, 519)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "thinker",
+     "narration": "Back to the coal. In 1865 Jevons wrote The Coal Question. Britain's power ran on cheap coal, and the deep seams were getting dearer. Then the paradox: efficient engines make coal cheaper to use, so industry grows, and total consumption rises.",
+     "visual": {
+      "headline": "The Jevons paradox",
+      "sub": "Efficiency raises total use",
+      "who": "William Stanley Jevons",
+      "year": "1865",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Smith",
+       "Malthus",
+       "Ricardo",
+       "Mill",
+       "Jevons",
+       "Zweig",
+       "Clark & Foster",
+       "Jackson",
+       "Raworth"
+      ],
+      "highlight": 4,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "thinker",
+     "narration": "His own answer is surprising. Britain faced a choice between brief greatness and longer mediocrity, and Jevons chose greatness. Burn it fast.",
+     "visual": {
+      "headline": "Brief greatness or mediocrity?",
+      "sub": null,
+      "who": "William Stanley Jevons",
+      "year": "1865",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "thinker",
+     "narration": "In 1979, after the oil shocks and the Club of Rome report on limits to growth, Konrad Zweig reread the classics and called them its forerunners. His warning: a stationary economy would need planning.",
+     "visual": {
+      "headline": "The classics saw it first",
+      "sub": null,
+      "who": "Konrad Zweig",
+      "year": "1979",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Smith",
+       "Malthus",
+       "Ricardo",
+       "Mill",
+       "Jevons",
+       "Zweig",
+       "Clark & Foster",
+       "Jackson",
+       "Raworth"
+      ],
+      "highlight": 5,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "clash",
+     "narration": "Clark and Foster, reading Jevons through Marx, said everyone missed the real cause. The paradox isn't about engines. It's capitalism's class-based drive to accumulate. Change the social system, not just the technology.",
+     "visual": {
+      "headline": "The limit is capitalism",
+      "sub": null,
+      "who": "Clark & Foster",
+      "year": "2001",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Jevons: technology",
+       "Clark & Foster: capitalism"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "thinker",
+     "narration": "Tim Jackson, writing right after the 2008 crash, refused both comfort and revolution. Growth is unsustainable, and decoupling is a myth. But degrowth is unstable. So redefine prosperity: flourishing within limits.",
+     "visual": {
+      "headline": "Prosperity without growth",
+      "sub": null,
+      "who": "Tim Jackson",
+      "year": "2009",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Smith",
+       "Malthus",
+       "Ricardo",
+       "Mill",
+       "Jevons",
+       "Zweig",
+       "Clark & Foster",
+       "Jackson",
+       "Raworth"
+      ],
+      "highlight": 7,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "thinker",
+     "narration": "Kate Raworth, who first drew her idea while working with Oxfam, goes a step further. Drop GDP as the goal altogether. Meet everyone's needs without breaking the planet's limits. That ring in between is the doughnut: a safe and just space.",
+     "visual": {
+      "headline": "The doughnut",
+      "sub": "Needs met, planet intact",
+      "who": "Kate Raworth",
+      "year": "2017",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Smith",
+       "Malthus",
+       "Ricardo",
+       "Mill",
+       "Jevons",
+       "Zweig",
+       "Clark & Foster",
+       "Jackson",
+       "Raworth"
+      ],
+      "highlight": 8,
+      "icon": "🍩"
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "quote",
+     "narration": "Her diagnosis of the old economics fits in seven words: GDP is a cuckoo in the economic nest.",
+     "visual": {
+      "headline": "GDP: the cuckoo",
+      "sub": null,
+      "who": "Kate Raworth",
+      "year": "2017",
+      "quote": "GDP is a cuckoo in the economic nest.",
+      "cite": "(Raworth 2017, 32)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "clash",
+     "narration": "So what sets the limit? For some it's nature, from population and land to energy and the planet; for others it's the system and our choices. And can technology escape it? Jevons would say: careful what you wish for.",
+     "visual": {
+      "headline": "Nature or the system?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Nature: Malthus, Jevons, Raworth",
+       "System: Mill, Clark & Foster"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "exam",
+     "narration": "How to use this in the exam. The 2021 question was exactly this: are there limits to economic growth? The top paper said yes, but whether they're desirable depends on the school.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "2021: Are there limits to economic growth?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": "📝"
+     }
+    },
+    {
+     "id": "s17",
+     "kind": "exam",
+     "narration": "Compare Malthus, Mill and Jevons, then bring in Raworth for today. Your fault line: limits set by nature, or by the system?",
+     "visual": {
+      "headline": "Nature or the system?",
+      "sub": "Then Raworth for today",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Malthus",
+       "Mill",
+       "Jevons"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "07-nation-fascism-empire",
+   "title": "Us Against Them",
+   "subtitle": "Nation, fascism and empire, from Herder to Putin",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "Berlin, 1807. Napoleon has crushed Prussia, and French troops occupy the city. In a lecture hall, a philosopher tells the Germans they are the one authentic nation. Nationalism has just picked up a sword.",
+     "visual": {
+      "headline": "Occupied Berlin, 1807",
+      "sub": null,
+      "who": "Johann Gottlieb Fichte",
+      "year": "1807",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": "⚔️"
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "title",
+     "narration": "This is how a gentle idea about language turned into fascism, empire, and a war in Ukraine.",
+     "visual": {
+      "headline": "Nation, fascism & empire",
+      "sub": "From culture to conquest",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Herder",
+       "Fichte",
+       "List",
+       "Ratzel",
+       "Lenin",
+       "Mussolini",
+       "Schmitt",
+       "Hitler",
+       "Breuilly",
+       "Putin"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "thinker",
+     "narration": "It started gently. Herder, writing against the dominance of French universal reason, said each people is made by its language and culture. Every nation has equal worth, and conquest is unnatural. His nationalism had no sword in hand.",
+     "visual": {
+      "headline": "Every nation, equal worth",
+      "sub": null,
+      "who": "Johann Gottfried Herder",
+      "year": "1770s–1790s",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Herder",
+       "Fichte",
+       "List",
+       "Ratzel",
+       "Lenin",
+       "Mussolini",
+       "Schmitt",
+       "Hitler",
+       "Breuilly",
+       "Putin"
+      ],
+      "highlight": 0,
+      "icon": "📖"
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "clash",
+     "narration": "Fichte took Herder's cultural nation and made it political and exclusive. Germans are uniquely authentic, and must assert themselves against the foreigner.",
+     "visual": {
+      "headline": "Culture becomes politics",
+      "sub": null,
+      "who": "Johann Gottlieb Fichte",
+      "year": "1808",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Herder: all nations equal",
+       "Fichte: against the foreigner"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "thinker",
+     "narration": "Friedrich List gave the nation an economy. In 1841, with Britain dominating industry, he said catching-up nations should protect their young industries before opening up to free trade.",
+     "visual": {
+      "headline": "The nation as economic unit",
+      "sub": null,
+      "who": "Friedrich List",
+      "year": "1841",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Herder",
+       "Fichte",
+       "List",
+       "Ratzel",
+       "Lenin",
+       "Mussolini",
+       "Schmitt",
+       "Hitler",
+       "Breuilly",
+       "Putin"
+      ],
+      "highlight": 2,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "thinker",
+     "narration": "Meanwhile, in the age of empire, Ratzel turned states into organisms: grow or die. Peoples struggle for living space. Lebensraum. Remember that word.",
+     "visual": {
+      "headline": "Grow or die: Lebensraum",
+      "sub": null,
+      "who": "Friedrich Ratzel",
+      "year": "1890s",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Herder",
+       "Fichte",
+       "List",
+       "Ratzel",
+       "Lenin",
+       "Mussolini",
+       "Schmitt",
+       "Hitler",
+       "Breuilly",
+       "Putin"
+      ],
+      "highlight": 3,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "clash",
+     "narration": "Socialists fought over where empire comes from. Kautsky said imperialism was just a policy, and the great powers might even form a cartel and end the arms race. Lenin, in Swiss exile, called that ultra-nonsense. Imperialism is capitalism's monopoly stage, and once the world is carved up, war over redivision is inevitable.",
+     "visual": {
+      "headline": "A choice or a stage?",
+      "sub": null,
+      "who": null,
+      "year": "1914–1916",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Kautsky: a policy choice",
+       "Lenin: a stage of capitalism"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "thinker",
+     "narration": "Then the First World War, and Italy's so-called mutilated victory. Mussolini took Sorel's idea that masses are moved by myths, not truth, and made the nation the myth.",
+     "visual": {
+      "headline": "The nation as myth",
+      "sub": null,
+      "who": "Benito Mussolini",
+      "year": "1922",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Herder",
+       "Fichte",
+       "List",
+       "Ratzel",
+       "Lenin",
+       "Mussolini",
+       "Schmitt",
+       "Hitler",
+       "Breuilly",
+       "Putin"
+      ],
+      "highlight": 5,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "quote",
+     "narration": "Our myth is the nation, our myth is the greatness of the nation. And war, he said, ennobles the nations that dare to face it.",
+     "visual": {
+      "headline": "Our myth is the nation",
+      "sub": null,
+      "who": "Benito Mussolini",
+      "year": "1922",
+      "quote": "Our myth is the nation, our myth is the greatness of the nation.",
+      "cite": "(Müller 2011, 101)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "thinker",
+     "narration": "Carl Schmitt gave the mood a lawyer's concepts. Politics is friend against enemy. Democracy means a homogeneous people identical with its rulers, not discussion.",
+     "visual": {
+      "headline": "Friend versus enemy",
+      "sub": null,
+      "who": "Carl Schmitt",
+      "year": "1923",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Herder",
+       "Fichte",
+       "List",
+       "Ratzel",
+       "Lenin",
+       "Mussolini",
+       "Schmitt",
+       "Hitler",
+       "Breuilly",
+       "Putin"
+      ],
+      "highlight": 6,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "thinker",
+     "narration": "Hitler went from nation to race: history is races fighting for living space. One blood, one Reich. Conquered land, not its people, was to be Germanised. The enemy was now biological.",
+     "visual": {
+      "headline": "Nation becomes race",
+      "sub": null,
+      "who": "Adolf Hitler",
+      "year": "1925",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Herder",
+       "Fichte",
+       "List",
+       "Ratzel",
+       "Lenin",
+       "Mussolini",
+       "Schmitt",
+       "Hitler",
+       "Breuilly",
+       "Putin"
+      ],
+      "highlight": 7,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "quote",
+     "narration": "And then fascism failed the very test it had set itself. As Stanley Payne puts it: Fascists had proclaimed war as the highest test of a polity and a culture, and had failed completely at their own test.",
+     "visual": {
+      "headline": "Failed its own test",
+      "sub": null,
+      "who": "Stanley Payne",
+      "year": "after 1945",
+      "quote": "Fascists had proclaimed war as the highest test of a polity and a culture, and had failed completely at their own test.",
+      "cite": "(Payne 2003, 148)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "thinker",
+     "narration": "Historians like John Breuilly then pulled back the curtain. Nations aren't ancient or natural. Nationalism is modern, and it joins culture and state by a sleight of hand.",
+     "visual": {
+      "headline": "Nations are constructed",
+      "sub": null,
+      "who": "John Breuilly",
+      "year": "1982",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Herder",
+       "Fichte",
+       "List",
+       "Ratzel",
+       "Lenin",
+       "Mussolini",
+       "Schmitt",
+       "Hitler",
+       "Breuilly",
+       "Putin"
+      ],
+      "highlight": 8,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "thinker",
+     "narration": "But the pieces survive. In July 2021, seven months before the full-scale invasion, Putin published an essay saying Russians and Ukrainians are one people, and Ukraine is a Soviet creation on historical Russian land.",
+     "visual": {
+      "headline": "One people?",
+      "sub": null,
+      "who": "Vladimir Putin",
+      "year": "2021",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Herder",
+       "Fichte",
+       "List",
+       "Ratzel",
+       "Lenin",
+       "Mussolini",
+       "Schmitt",
+       "Hitler",
+       "Breuilly",
+       "Putin"
+      ],
+      "highlight": 9,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "thinker",
+     "narration": "And after Russia lost Kherson in 2022, Alexander Dugin called for a Schmittian dictator and named the West a satanic civilisation. Friend against enemy, gone global.",
+     "visual": {
+      "headline": "Friend–enemy goes civilisational",
+      "sub": null,
+      "who": "Alexander Dugin",
+      "year": "2022",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "clash",
+     "narration": "So the fault line runs twice. Is the nation natural, or constructed? And is empire driven by economics, or by race, space and identity?",
+     "visual": {
+      "headline": "Natural or constructed?",
+      "sub": "Empire: economics or identity?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Herder, Fichte, Putin",
+       "Breuilly"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s17",
+     "kind": "exam",
+     "narration": "How to use this in the exam. Pick one fault line and build on it: natural versus constructed nation, or economic versus racial empire. Compare Herder, Lenin and Hitler, and use Putin for the present-day section. It also feeds the 2022 question, what is a strong state: Schmitt's homogeneous people is one answer you can attack.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "Natural vs constructed · economics vs race",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Herder",
+       "Lenin",
+       "Hitler"
+      ],
+      "highlight": null,
+      "icon": "📝"
+     }
+    }
+   ]
+  },
+  {
+   "id": "08-gender-equality",
+   "title": "Did 'The People' Include Women?",
+   "subtitle": "Gender equality, from Plato to Pateman",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "Hartford, Connecticut, November 1913. A British woman walks on stage and introduces herself as a soldier on leave from a civil war. Her name is Emmeline Pankhurst, and back home she is under a prison sentence.",
+     "visual": {
+      "headline": "A soldier on leave",
+      "sub": null,
+      "who": "Emmeline Pankhurst",
+      "year": "1913",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": "🎙️"
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "quote",
+     "narration": "Her opening: I am here as a soldier who has temporarily left the field of battle. So how did a fight for the vote end up in the language of war? Let's go back. Way back.",
+     "visual": {
+      "headline": "Women at war",
+      "sub": null,
+      "who": "Emmeline Pankhurst",
+      "year": "1913",
+      "quote": "I am here as a soldier who has temporarily left the field of battle",
+      "cite": "(Pankhurst 1913, ¶2)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "title",
+     "narration": "This is the story of one question. When thinkers said the people, did they mean women too?",
+     "visual": {
+      "headline": "Gender equality",
+      "sub": "Who counts as 'the people'?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Locke",
+       "Wollstonecraft",
+       "Tocqueville",
+       "Taylor Mill",
+       "J. S. Mill",
+       "Pankhurst",
+       "Pateman"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "thinker",
+     "narration": "Surprisingly, Plato says yes, sort of. Women with the same natural talents should get the same education and jobs as male guardians. Radical for Athens. But only for the ruling class, and only by abolishing the family.",
+     "visual": {
+      "headline": "Equal talent, equal role",
+      "sub": "Only for the guardians",
+      "who": "Plato",
+      "year": "c. 375 BC",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Locke",
+       "Wollstonecraft",
+       "Tocqueville",
+       "Taylor Mill",
+       "J. S. Mill",
+       "Pankhurst",
+       "Pateman"
+      ],
+      "highlight": 0,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "clash",
+     "narration": "His student Aristotle slammed the door. The household has natural hierarchies. Husbands rule wives by nature, as masters rule slaves. That idea had a very long life.",
+     "visual": {
+      "headline": "Natural hierarchy",
+      "sub": null,
+      "who": "Aristotle",
+      "year": "384–322 BC",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Plato: equal talent",
+       "Aristotle: rule by nature"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "thinker",
+     "narration": "Locke opened it a crack. Political power is not a father's power, and both sexes bear God's image. But he stayed inconsistent about wives' subordination.",
+     "visual": {
+      "headline": "Not a father's power",
+      "sub": null,
+      "who": "John Locke",
+      "year": "1689",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Locke",
+       "Wollstonecraft",
+       "Tocqueville",
+       "Taylor Mill",
+       "J. S. Mill",
+       "Pankhurst",
+       "Pateman"
+      ],
+      "highlight": 2,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "thinker",
+     "narration": "Then the French Revolution, with its rights of man. In 1792 Mary Wollstonecraft asked the obvious question. If rights rest on reason, and women reason, where exactly is the problem?",
+     "visual": {
+      "headline": "Rights of man, of woman?",
+      "sub": null,
+      "who": "Mary Wollstonecraft",
+      "year": "1792",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Locke",
+       "Wollstonecraft",
+       "Tocqueville",
+       "Taylor Mill",
+       "J. S. Mill",
+       "Pankhurst",
+       "Pateman"
+      ],
+      "highlight": 3,
+      "icon": "📜"
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "quote",
+     "narration": "Who made man the exclusive judge, if woman partake with him the gift of reason? Women's weakness, she argued, is made by a bad education, not by nature. And she took on Rousseau's ideas about educating girls directly.",
+     "visual": {
+      "headline": "Who made man the judge?",
+      "sub": null,
+      "who": "Mary Wollstonecraft",
+      "year": "1792",
+      "quote": "Who made man the exclusive judge, if woman partake with him the gift of reason?",
+      "cite": "(Wollstonecraft 1792, Dedication)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "thinker",
+     "narration": "She died in 1797, days after giving birth to her daughter, Mary Shelley, the future author of Frankenstein.",
+     "visual": {
+      "headline": "Mother of Frankenstein's author",
+      "sub": null,
+      "who": "Mary Wollstonecraft",
+      "year": "1797",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "thinker",
+     "narration": "Not everyone was convinced. Tocqueville thought democracy needed women kept in a strictly ordered home, their morals calming restless democratic desires.",
+     "visual": {
+      "headline": "Women as democracy's anchor",
+      "sub": null,
+      "who": "Alexis de Tocqueville",
+      "year": "1840",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Locke",
+       "Wollstonecraft",
+       "Tocqueville",
+       "Taylor Mill",
+       "J. S. Mill",
+       "Pankhurst",
+       "Pateman"
+      ],
+      "highlight": 4,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "clash",
+     "narration": "Harriet Taylor Mill had no patience for that. In 1851 she wrote that democrats who exclude women contradict their own principles. And no one may decide another person's proper sphere. Open every occupation, and see who's good at it.",
+     "visual": {
+      "headline": "No 'proper sphere'",
+      "sub": null,
+      "who": "Harriet Taylor Mill",
+      "year": "1851",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Tocqueville: the home",
+       "Taylor Mill: every occupation"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "thinker",
+     "narration": "She married John Stuart Mill that same year. In Parliament in 1867 he tried to give women the vote and failed. Two years later came The Subjection of Women: legal subordination is wrong and blocks human progress. Though he still thought the home generally suited women.",
+     "visual": {
+      "headline": "The Subjection of Women",
+      "sub": null,
+      "who": "John Stuart Mill",
+      "year": "1869",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Locke",
+       "Wollstonecraft",
+       "Tocqueville",
+       "Taylor Mill",
+       "J. S. Mill",
+       "Pankhurst",
+       "Pateman"
+      ],
+      "highlight": 6,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "thinker",
+     "narration": "By 1913 Pankhurst was done with arguments. Without the vote, she said, you can only submit or revolt. Suffragettes smashed windows and cut telegraph wires, but insisted human life was sacred. Government rests on consent, not force, and hunger strikes withdrew that consent.",
+     "visual": {
+      "headline": "Submit or revolt",
+      "sub": "Government rests on consent",
+      "who": "Emmeline Pankhurst",
+      "year": "1913",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Locke",
+       "Wollstonecraft",
+       "Tocqueville",
+       "Taylor Mill",
+       "J. S. Mill",
+       "Pankhurst",
+       "Pateman"
+      ],
+      "highlight": 7,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "thinker",
+     "narration": "Then Carole Pateman asked a harder question. What if equal rights aren't enough? Behind the social contract sits a hidden sexual contract that gives men power over women.",
+     "visual": {
+      "headline": "The sexual contract",
+      "sub": null,
+      "who": "Carole Pateman",
+      "year": "1988",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Plato",
+       "Aristotle",
+       "Locke",
+       "Wollstonecraft",
+       "Tocqueville",
+       "Taylor Mill",
+       "J. S. Mill",
+       "Pankhurst",
+       "Pateman"
+      ],
+      "highlight": 8,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "clash",
+     "narration": "That leaves women with Wollstonecraft's dilemma. Demand equality on men's terms, or demand recognition of what's different about women's lives. Under patriarchal citizenship, both routes fail.",
+     "visual": {
+      "headline": "Wollstonecraft's dilemma",
+      "sub": null,
+      "who": "Carole Pateman",
+      "year": "1989",
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Equality",
+       "Difference"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "clash",
+     "narration": "So the deep fault line: equality through sameness, because women reason like men, or equality through recognising difference? And is gender nature, or made by society?",
+     "visual": {
+      "headline": "Sameness or difference?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Sameness: Wollstonecraft, the Mills",
+       "Difference: Pankhurst, Pateman"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s17",
+     "kind": "exam",
+     "narration": "How to use this in the exam. Build your thesis on sameness versus difference. Compare Wollstonecraft, Taylor Mill and Pateman, with Aristotle as the starting point.",
+     "visual": {
+      "headline": "Use this in the exam",
+      "sub": "Sameness vs difference",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Wollstonecraft",
+       "Taylor Mill",
+       "Pateman"
+      ],
+      "highlight": null,
+      "icon": "📝"
+     }
+    },
+    {
+     "id": "s18",
+     "kind": "exam",
+     "narration": "And reuse it in the 2022 democracy question: who are the people? Wollstonecraft shows the democratic story isn't finished while half the people are left out.",
+     "visual": {
+      "headline": "Past question: 2022",
+      "sub": "Democracy: who are \"the people\"?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
+  }
+ ]
+}

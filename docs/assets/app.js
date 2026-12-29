@@ -193,7 +193,7 @@ function renderSubject(subject, partSlug) {
 
   const listHtml = `
     <div class="doc-list">
-      ${videoItems.length ? `<div class="doc-group-label">Course video</div>${videoItems.map(itemHtml).join('')}` : ''}
+      ${videoItems.length ? `<div class="doc-group-label">Topic videos</div>${videoItems.map(itemHtml).join('')}` : ''}
       ${solverHtml ? `<div class="doc-group-label">Exam question solver</div>${solverHtml}` : ''}
       ${maps.length ? `<div class="doc-group-label">Concept maps</div>${maps.map(mapHtml).join('')}` : ''}
       ${banks.length ? `<div class="doc-group-label">Assignment bank</div>${banks.map(bankHtml).join('')}` : ''}
