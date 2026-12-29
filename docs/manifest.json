@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:33:39.898Z",
+  "generatedAt": "2026-12-29T23:12:32.913Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -361,7 +361,7 @@
           "title": "1. Gold, Land, Labour, Money",
           "subtitle": "How economic thinking developed, from Aristotle to Friedman",
           "mp4": "videos/political-economic-thought/01-economic-thinking.mp4",
-          "sizeKB": 24716,
+          "sizeKB": 24585,
           "chapters": [
             {
               "t": 0,
@@ -450,7 +450,7 @@
           "title": "2. Mob Rule to the People's Voice",
           "subtitle": "How the view of democracy changed, from Plato to populism",
           "mp4": "videos/political-economic-thought/02-democracy.mp4",
-          "sizeKB": 22299,
+          "sizeKB": 22241,
           "chapters": [
             {
               "t": 0,
@@ -534,7 +534,7 @@
           "title": "3. Why Obey Anyone?",
           "subtitle": "The state and sovereignty, from social contract to the strong state",
           "mp4": "videos/political-economic-thought/03-state-sovereignty.mp4",
-          "sizeKB": 20117,
+          "sizeKB": 22101,
           "chapters": [
             {
               "t": 0,
@@ -542,8 +542,8 @@
               "label": "Imagine: no state at all"
             },
             {
-              "t": 8,
-              "at": "0:08",
+              "t": 9,
+              "at": "0:09",
               "label": "The state & sovereignty"
             },
             {
@@ -552,68 +552,68 @@
               "label": "Aristotle — The state is natural"
             },
             {
-              "t": 26,
-              "at": "0:26",
+              "t": 28,
+              "at": "0:28",
               "label": "Thomas Hobbes — Fear and I were born twins"
             },
             {
-              "t": 46,
-              "at": "0:46",
+              "t": 51,
+              "at": "0:51",
               "label": "Thomas Hobbes — One undivided sovereign"
             },
             {
-              "t": 60,
-              "at": "1:00",
+              "t": 68,
+              "at": "1:08",
               "label": "John Locke — Absolute vs limited"
             },
             {
-              "t": 83,
-              "at": "1:23",
+              "t": 93,
+              "at": "1:33",
               "label": "Montesquieu — Power checks power"
             },
             {
-              "t": 94,
-              "at": "1:34",
+              "t": 105,
+              "at": "1:45",
               "label": "Jean-Jacques Rousseau — The people are sovereign"
             },
             {
-              "t": 103,
-              "at": "1:43",
+              "t": 115,
+              "at": "1:55",
               "label": "Contract? What contract?"
             },
             {
-              "t": 118,
-              "at": "1:58",
+              "t": 132,
+              "at": "2:12",
               "label": "Max Weber — Monopoly of legitimate force"
             },
             {
-              "t": 130,
-              "at": "2:10",
+              "t": 147,
+              "at": "2:27",
               "label": "Adam Smith — The economic strong state"
             },
             {
-              "t": 141,
-              "at": "2:21",
+              "t": 159,
+              "at": "2:39",
               "label": "Alexis de Tocqueville — Big is not strong"
             },
             {
-              "t": 150,
-              "at": "2:30",
+              "t": 169,
+              "at": "2:49",
               "label": "Carl Schmitt — Strength = a homogeneous people"
             },
             {
-              "t": 160,
-              "at": "2:40",
+              "t": 182,
+              "at": "3:02",
               "label": "Total state, no state"
             },
             {
-              "t": 176,
-              "at": "2:56",
+              "t": 201,
+              "at": "3:21",
               "label": "Concentrate or balance?"
             },
             {
-              "t": 186,
-              "at": "3:06",
+              "t": 211,
+              "at": "3:31",
               "label": "How to use this in the exam"
             }
           ]
@@ -623,7 +623,7 @@
           "title": "4. Forced to Be Free?",
           "subtitle": "What does it mean to be free? From Plato to Friedman",
           "mp4": "videos/political-economic-thought/04-liberty.mp4",
-          "sizeKB": 17613,
+          "sizeKB": 19336,
           "chapters": [
             {
               "t": 0,
@@ -636,63 +636,63 @@
               "label": "What is liberty?"
             },
             {
-              "t": 13,
-              "at": "0:13",
+              "t": 14,
+              "at": "0:14",
               "label": "Plato — Freedom = rule of reason"
             },
             {
-              "t": 24,
-              "at": "0:24",
+              "t": 27,
+              "at": "0:27",
               "label": "Thomas Hobbes — Security before liberty"
             },
             {
-              "t": 36,
-              "at": "0:36",
+              "t": 40,
+              "at": "0:40",
               "label": "John Locke — Liberty as a natural right"
             },
             {
-              "t": 48,
-              "at": "0:48",
+              "t": 53,
+              "at": "0:53",
               "label": "Montesquieu — Liberty by design"
             },
             {
-              "t": 57,
-              "at": "0:57",
+              "t": 63,
+              "at": "1:03",
               "label": "Jean-Jacques Rousseau — Freedom = self-rule"
             },
             {
-              "t": 69,
-              "at": "1:09",
+              "t": 76,
+              "at": "1:16",
               "label": "Benjamin Constant — Ancients vs moderns"
-            },
-            {
-              "t": 85,
-              "at": "1:25",
-              "label": "Karl Marx — Formal vs real freedom"
             },
             {
               "t": 96,
               "at": "1:36",
+              "label": "Karl Marx — Formal vs real freedom"
+            },
+            {
+              "t": 109,
+              "at": "1:49",
               "label": "John Stuart Mill — The harm principle"
             },
             {
-              "t": 115,
-              "at": "1:55",
+              "t": 130,
+              "at": "2:10",
               "label": "Hayek & Friedman — No political freedom without markets"
             },
             {
-              "t": 138,
-              "at": "2:18",
+              "t": 157,
+              "at": "2:37",
               "label": "Negative vs positive liberty"
             },
             {
-              "t": 147,
-              "at": "2:27",
+              "t": 168,
+              "at": "2:48",
               "label": "Each side calls the other unfree"
             },
             {
-              "t": 158,
-              "at": "2:38",
+              "t": 181,
+              "at": "3:01",
               "label": "How to use this in the exam"
             }
           ]
@@ -702,7 +702,7 @@
           "title": "5. Spend or Tighten?",
           "subtitle": "What goes wrong with markets, and who fixes it?",
           "mp4": "videos/political-economic-thought/05-market-problems.mp4",
-          "sizeKB": 19573,
+          "sizeKB": 21325,
           "chapters": [
             {
               "t": 0,
@@ -710,73 +710,73 @@
               "label": "Stop saving, says Keynes"
             },
             {
-              "t": 23,
-              "at": "0:23",
+              "t": 24,
+              "at": "0:24",
               "label": "What goes wrong with markets?"
             },
             {
-              "t": 30,
-              "at": "0:30",
+              "t": 32,
+              "at": "0:32",
               "label": "Aristotle — Disease: limitless greed"
             },
             {
-              "t": 38,
-              "at": "0:38",
+              "t": 42,
+              "at": "0:42",
               "label": "Adam Smith — Disease: monopoly"
             },
             {
-              "t": 48,
-              "at": "0:48",
+              "t": 53,
+              "at": "0:53",
               "label": "Can demand fail?"
             },
             {
-              "t": 62,
-              "at": "1:02",
+              "t": 69,
+              "at": "1:09",
               "label": "Karl Marx — Disease: capitalism itself"
             },
             {
-              "t": 73,
-              "at": "1:13",
+              "t": 81,
+              "at": "1:21",
               "label": "Anomie and the iron cage"
             },
             {
-              "t": 86,
-              "at": "1:26",
+              "t": 96,
+              "at": "1:36",
               "label": "Hayek & Pigou — Wait it out"
             },
             {
-              "t": 98,
-              "at": "1:38",
+              "t": 109,
+              "at": "1:49",
               "label": "John Maynard Keynes — Spend out of the slump"
             },
             {
-              "t": 112,
-              "at": "1:52",
+              "t": 124,
+              "at": "2:04",
               "label": "Friedrich Hayek — Disease: organised monopoly"
             },
             {
-              "t": 121,
-              "at": "2:01",
+              "t": 135,
+              "at": "2:15",
               "label": "Milton Friedman — Spending → money supply"
             },
             {
-              "t": 138,
-              "at": "2:18",
+              "t": 155,
+              "at": "2:35",
               "label": "Paul Krugman — 2008: Keynes returns"
             },
             {
-              "t": 153,
-              "at": "2:33",
+              "t": 172,
+              "at": "2:52",
               "label": "O'Rourke & Stanley — Lesson forgotten: austerity"
             },
             {
-              "t": 170,
-              "at": "2:50",
+              "t": 191,
+              "at": "3:11",
               "label": "Fixable, built in, or the state?"
             },
             {
-              "t": 180,
-              "at": "3:00",
+              "t": 202,
+              "at": "3:22",
               "label": "How to use this in the exam"
             }
           ]
@@ -786,7 +786,7 @@
           "title": "6. Can Growth Go On Forever?",
           "subtitle": "From Malthus's trap to Raworth's doughnut",
           "mp4": "videos/political-economic-thought/06-growth-limits.mp4",
-          "sizeKB": 18855,
+          "sizeKB": 20439,
           "chapters": [
             {
               "t": 0,
@@ -794,68 +794,68 @@
               "label": "Efficiency burns more coal"
             },
             {
-              "t": 12,
-              "at": "0:12",
+              "t": 14,
+              "at": "0:14",
               "label": "Can growth go on forever?"
             },
             {
-              "t": 18,
-              "at": "0:18",
+              "t": 20,
+              "at": "0:20",
               "label": "Adam Smith — Growth through specialisation"
             },
             {
-              "t": 27,
-              "at": "0:27",
+              "t": 31,
+              "at": "0:31",
               "label": "Thomas Malthus — The population trap"
             },
             {
-              "t": 44,
-              "at": "0:44",
+              "t": 49,
+              "at": "0:49",
               "label": "David Ricardo — Diminishing returns"
             },
             {
-              "t": 58,
-              "at": "0:58",
+              "t": 63,
+              "at": "1:03",
               "label": "John Stuart Mill — Dread it, or welcome it?"
             },
             {
-              "t": 80,
-              "at": "1:20",
+              "t": 90,
+              "at": "1:30",
               "label": "William Stanley Jevons — The Jevons paradox"
             },
             {
-              "t": 95,
-              "at": "1:35",
+              "t": 108,
+              "at": "1:48",
               "label": "William Stanley Jevons — Brief greatness or mediocrity?"
             },
             {
-              "t": 104,
-              "at": "1:44",
+              "t": 118,
+              "at": "1:58",
               "label": "Konrad Zweig — The classics saw it first"
             },
             {
-              "t": 116,
-              "at": "1:56",
+              "t": 131,
+              "at": "2:11",
               "label": "Clark & Foster — The limit is capitalism"
             },
             {
-              "t": 129,
-              "at": "2:09",
+              "t": 146,
+              "at": "2:26",
               "label": "Tim Jackson — Prosperity without growth"
             },
             {
-              "t": 143,
-              "at": "2:23",
+              "t": 161,
+              "at": "2:41",
               "label": "Kate Raworth — The doughnut"
             },
             {
-              "t": 163,
-              "at": "2:43",
+              "t": 185,
+              "at": "3:05",
               "label": "Nature or the system?"
             },
             {
-              "t": 175,
-              "at": "2:55",
+              "t": 199,
+              "at": "3:19",
               "label": "How to use this in the exam"
             }
           ]
@@ -873,73 +873,73 @@
               "label": "Johann Gottlieb Fichte — Occupied Berlin, 1807"
             },
             {
-              "t": 13,
-              "at": "0:13",
+              "t": 16,
+              "at": "0:16",
               "label": "Nation, fascism & empire"
             },
             {
-              "t": 19,
-              "at": "0:19",
+              "t": 22,
+              "at": "0:22",
               "label": "Johann Gottfried Herder — Every nation, equal worth"
             },
             {
-              "t": 33,
-              "at": "0:33",
+              "t": 38,
+              "at": "0:38",
               "label": "Johann Gottlieb Fichte — Culture becomes politics"
             },
             {
-              "t": 41,
-              "at": "0:41",
+              "t": 48,
+              "at": "0:48",
               "label": "Friedrich List — The nation as economic unit"
-            },
-            {
-              "t": 51,
-              "at": "0:51",
-              "label": "Friedrich Ratzel — Grow or die: Lebensraum"
             },
             {
               "t": 61,
               "at": "1:01",
+              "label": "Friedrich Ratzel — Grow or die: Lebensraum"
+            },
+            {
+              "t": 72,
+              "at": "1:12",
               "label": "A choice or a stage?"
             },
             {
-              "t": 80,
-              "at": "1:20",
+              "t": 93,
+              "at": "1:33",
               "label": "Benito Mussolini — The nation as myth"
             },
             {
-              "t": 97,
-              "at": "1:37",
+              "t": 113,
+              "at": "1:53",
               "label": "Carl Schmitt — Friend versus enemy"
             },
             {
-              "t": 107,
-              "at": "1:47",
+              "t": 124,
+              "at": "2:04",
               "label": "Adolf Hitler — Nation becomes race"
             },
             {
-              "t": 130,
-              "at": "2:10",
+              "t": 149,
+              "at": "2:29",
               "label": "John Breuilly — Nations are constructed"
             },
             {
-              "t": 139,
-              "at": "2:19",
+              "t": 161,
+              "at": "2:41",
               "label": "Vladimir Putin — One people?"
             },
             {
-              "t": 152,
-              "at": "2:32",
+              "t": 176,
+              "at": "2:56",
               "label": "Alexander Dugin — Friend–enemy goes civilisational"
             },
             {
-              "t": 163,
-              "at": "2:43",
+              "t": 188,
+              "at": "3:08",
               "label": "Natural or constructed?"
             },
             {
-              "t": 172,
-              "at": "2:52",
+              "t": 198,
+              "at": "3:18",
               "label": "How to use this in the exam"
             }
           ]
@@ -957,73 +957,73 @@
               "label": "Emmeline Pankhurst — A soldier on leave"
             },
             {
-              "t": 23,
-              "at": "0:23",
+              "t": 26,
+              "at": "0:26",
               "label": "Gender equality"
             },
             {
-              "t": 28,
-              "at": "0:28",
+              "t": 31,
+              "at": "0:31",
               "label": "Plato — Equal talent, equal role"
             },
             {
-              "t": 41,
-              "at": "0:41",
+              "t": 46,
+              "at": "0:46",
               "label": "Aristotle — Natural hierarchy"
             },
             {
-              "t": 52,
-              "at": "0:52",
+              "t": 58,
+              "at": "0:58",
               "label": "John Locke — Not a father's power"
             },
             {
-              "t": 60,
-              "at": "1:00",
+              "t": 68,
+              "at": "1:08",
               "label": "Mary Wollstonecraft — Rights of man, of woman?"
             },
             {
-              "t": 85,
-              "at": "1:25",
+              "t": 97,
+              "at": "1:37",
               "label": "Mary Wollstonecraft — Mother of Frankenstein's author"
             },
             {
-              "t": 92,
-              "at": "1:32",
+              "t": 106,
+              "at": "1:46",
               "label": "Alexis de Tocqueville — Women as democracy's anchor"
             },
             {
-              "t": 101,
-              "at": "1:41",
+              "t": 116,
+              "at": "1:56",
               "label": "Harriet Taylor Mill — No 'proper sphere'"
             },
             {
-              "t": 114,
-              "at": "1:54",
+              "t": 132,
+              "at": "2:12",
               "label": "John Stuart Mill — The Subjection of Women"
             },
             {
-              "t": 129,
-              "at": "2:09",
+              "t": 150,
+              "at": "2:30",
               "label": "Emmeline Pankhurst — Submit or revolt"
             },
             {
-              "t": 146,
-              "at": "2:26",
+              "t": 169,
+              "at": "2:49",
               "label": "Carole Pateman — The sexual contract"
             },
             {
-              "t": 155,
-              "at": "2:35",
+              "t": 180,
+              "at": "3:00",
               "label": "Carole Pateman — Wollstonecraft's dilemma"
             },
             {
-              "t": 167,
-              "at": "2:47",
+              "t": 193,
+              "at": "3:13",
               "label": "Sameness or difference?"
             },
             {
-              "t": 177,
-              "at": "2:57",
+              "t": 204,
+              "at": "3:24",
               "label": "How to use this in the exam"
             }
           ]

@@ -3,7 +3,7 @@
 
 Usage (run from anywhere, ideally with `python3 -I`):
 
-    python3 -I build.py tts     <video-id|all> [--engine auto|eleven|say]
+    python3 -I build.py tts     <video-id|all> [--engine auto|kokoro|eleven|say] [--cache-only]
     python3 -I build.py compose <video-id|all>
     python3 -I build.py render  <video-id|all>
     python3 -I build.py all     <video-id|all> [--engine ...]
@@ -12,17 +12,18 @@ Usage (run from anywhere, ideally with `python3 -I`):
 
 Steps
   tts      One mp3 per scene in work/<id>/audio/sNN.mp3 plus work/<id>/timing.json.
-           ElevenLabs when ~/.config/elevenlabs/key exists (engine "auto"), else the
-           macOS `say` placeholder voice. Audio is cached in work/_tts_cache by a hash of
-           text + voice + model + settings, so re-runs never re-bill a scene.
+           Engines: kokoro (default, free, local Kokoro-82M via `hyperframes tts`),
+           eleven (ElevenLabs API, key in ~/.config/elevenlabs/key), say (macOS).
+           Audio is cached in work/_tts_cache by a hash of text + voice + settings,
+           so re-runs never regenerate (or re-bill) a scene.
   compose  Builds a HyperFrames project in work/<id>/project/ from scripts.json +
            timing.json, using composition.template.html (HTML + GSAP, seekable).
   render   Renders the silent picture with `npx hyperframes render`, mixes voice +
            music bed with ffmpeg and writes out/<id>.mp4.
 
-Real voice: with the key in ~/.config/elevenlabs/key, `python3 -I build.py all <id|all>`
-(tts -> compose -> render). Cached scenes are never re-billed; `status` shows how many
-characters are still missing. Use `--engine say` to force the placeholder voice.
+Current setup: 01-02 use cached ElevenLabs audio (`all 01 --engine eleven --cache-only`
+never calls the API); 03-20 use Kokoro (`all 03 --engine kokoro`). `status` shows the
+ElevenLabs cache coverage and which videos are rendered.
 """
 
 import argparse
@@ -48,6 +49,13 @@ KEY_FILE = Path.home() / ".config" / "elevenlabs" / "key"
 
 SAY_VOICE = "Daniel"
 SAY_RATE = 185
+
+KOKORO_VOICE = "af_heart"    # free local Kokoro-82M voice via `hyperframes tts`
+KOKORO_SPEED = 1.0
+KOKORO_PYTHON = Path.home() / ".venvs" / "kokoro" / "bin" / "python"
+KOKORO_WORKERS = 4           # scenes voiced in parallel
+
+DEFAULT_ENGINE = "kokoro"    # used by --engine auto (ElevenLabs only when asked for)
 
 BREATH = 0.35        # silence after each scene's narration
 LEAD_IN = 0.9        # picture before the first word
@@ -268,7 +276,9 @@ def read_key():
 
 
 def cache_name(engine, text):
-    if engine == "eleven":
+    if engine == "kokoro":
+        ident = json.dumps({"e": "kokoro", "v": KOKORO_VOICE, "s": KOKORO_SPEED, "t": text}, sort_keys=True)
+    elif engine == "eleven":
         ident = json.dumps({"e": "eleven", "v": VOICE_ID, "m": ELEVEN_MODEL, "s": ELEVEN_SETTINGS, "f": ELEVEN_FORMAT, "t": text}, sort_keys=True)
     else:
         ident = json.dumps({"e": "say", "v": SAY_VOICE, "r": SAY_RATE, "t": text}, sort_keys=True)
@@ -321,11 +331,45 @@ def tts_say(text, dest):
         run([FFMPEG, "-y", "-v", "error", "-i", str(aiff), "-ar", "44100", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "160k", str(dest)])
 
 
-def cmd_tts(video, engine_pref):
-    key = read_key() if engine_pref in ("auto", "eleven") else None
-    if engine_pref == "eleven" and not key:
-        sys.exit(f"error: --engine eleven but no key at {KEY_FILE}")
-    engine = "eleven" if key else "say"
+def tts_kokoro(text, dest):
+    with tempfile.TemporaryDirectory() as td:
+        txt = Path(td) / "t.txt"
+        wav = Path(td) / "t.wav"
+        txt.write_text(text, encoding="utf-8")
+        env = dict(os.environ, HYPERFRAMES_PYTHON=str(KOKORO_PYTHON))
+        last = None
+        for attempt in range(3):
+            r = subprocess.run(["npx", "-y", f"hyperframes@{HF_VERSION}", "tts", "--text-file", str(txt),
+                                "--voice", KOKORO_VOICE, "--speed", str(KOKORO_SPEED), "-o", str(wav)],
+                               cwd=td, env=env, capture_output=True, text=True)
+            if r.returncode == 0 and wav.exists() and wav.stat().st_size > 1000:
+                break
+            last = (r.stdout + r.stderr)[-800:]
+            time.sleep(1 + attempt)
+        else:
+            raise SystemExit(f"error: Kokoro TTS failed: {last}")
+        tmp = dest.with_suffix(".part.mp3")
+        run([FFMPEG, "-y", "-v", "error", "-i", str(wav), "-ar", "44100", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "160k", str(tmp)])
+        tmp.replace(dest)
+
+
+def resolve_engine(pref):
+    if pref == "auto":
+        pref = DEFAULT_ENGINE
+        if pref == "kokoro" and not KOKORO_PYTHON.exists():
+            pref = "say"
+    if pref == "kokoro" and not KOKORO_PYTHON.exists():
+        sys.exit(f"error: --engine kokoro but {KOKORO_PYTHON} is missing")
+    return pref
+
+
+def cmd_tts(video, engine_pref, cache_only=False):
+    engine = resolve_engine(engine_pref)
+    key = None
+    if engine == "eleven":
+        key = read_key()
+        if not key and not cache_only:
+            sys.exit(f"error: --engine eleven but no key at {KEY_FILE}")
     vid = video["id"]
     wd = WORK / vid
     ad = wd / "audio"
@@ -335,6 +379,15 @@ def cmd_tts(video, engine_pref):
     billed = 0
     t = 0.0
     rows = []
+    missing = [sc["narration"].strip() for sc in scenes
+               if not (CACHE / cache_name(engine, sc["narration"].strip())).exists()]
+    if missing and cache_only:
+        sys.exit(f"error: --cache-only: {vid} has {len(missing)} uncached {engine} scenes; nothing was generated")
+    if engine == "kokoro" and missing:
+        from concurrent.futures import ThreadPoolExecutor
+        print(f"  [{vid}] Kokoro: voicing {len(missing)} scenes ({KOKORO_VOICE}, speed {KOKORO_SPEED})", flush=True)
+        with ThreadPoolExecutor(max_workers=KOKORO_WORKERS) as ex:
+            list(ex.map(lambda tx: tts_kokoro(tx, CACHE / cache_name("kokoro", tx)), missing))
     for i, sc in enumerate(scenes):
         text = sc["narration"].strip()
         cached = CACHE / cache_name(engine, text)
@@ -355,7 +408,8 @@ def cmd_tts(video, engine_pref):
         rows.append({"id": sc["id"], "file": f"audio/s{i+1:02d}.mp3", "start": round(t, 3), "dur": dur,
                      "voice_at": round(t + lead, 3), "audio": round(a, 3)})
         t += dur
-    timing = {"video": vid, "engine": engine, "voice": VOICE_ID if engine == "eleven" else f"say:{SAY_VOICE}@{SAY_RATE}",
+    voice = {"eleven": VOICE_ID, "kokoro": f"kokoro:{KOKORO_VOICE}@{KOKORO_SPEED}"}.get(engine, f"say:{SAY_VOICE}@{SAY_RATE}")
+    timing = {"video": vid, "engine": engine, "voice": voice,
               "scenes": rows, "end_start": round(t, 3), "total": round(t + END_CARD, 3)}
     (wd / "timing.json").write_text(json.dumps(timing, indent=1), encoding="utf-8")
     print(f"  [{vid}] tts done: engine={engine}, {len(rows)} scenes, {timing['total']:.1f}s"
@@ -431,7 +485,8 @@ def build_data(video, timing, videos):
         vd = r["audio"]
         pre, num, suf = split_year(v.get("year"))
         d = {"id": s["id"], "kind": kind, "start": r["start"], "dur": r["dur"], "v0": v0, "vd": vd,
-             "acc": acc, "eraName": era[1], "visual": v, "initials": initials(v.get("who")),
+             "acc": acc, "eraName": era[1], "visual": v,
+             "initials": initials(v.get("who")) if v.get("who") else ("?" if (v.get("headline") or "").strip().endswith("?") else (v.get("headline") or "?")[0].upper()),
              "yearPre": pre, "yearNum": num, "yearSuf": suf, "phrases": [], "items": [], "winner": False}
         tlist = v.get("timeline")
         if tlist:
@@ -501,8 +556,9 @@ def build_data(video, timing, videos):
 
     idx = [v["id"] for v in videos].index(video["id"])
     nxt = videos[idx + 1] if idx + 1 < len(videos) else None
-    voice_credit = ("Narration: ElevenLabs “George”" if timing["engine"] == "eleven"
-                    else "Narration: placeholder voice (macOS Daniel)")
+    voice_credit = {"eleven": "Narration: ElevenLabs “George”",
+                    "kokoro": "Narration: Kokoro-82M (open-source TTS)"}.get(
+                        timing["engine"], "Narration: placeholder voice (macOS Daniel)")
     return {
         "id": video["id"], "title": video["title"], "subtitle": video.get("subtitle"),
         "kicker": f"PET · Video {idx + 1} of {len(videos)}",
@@ -613,8 +669,10 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("step", choices=["tts", "compose", "render", "all", "list", "status"])
     ap.add_argument("which", nargs="?", default="all", help="video id (e.g. 01-economic-thinking or 01) or 'all'")
-    ap.add_argument("--engine", choices=["auto", "eleven", "say"], default="auto",
-                    help="TTS engine: auto = ElevenLabs if the key file exists, else macOS say")
+    ap.add_argument("--engine", choices=["auto", "kokoro", "eleven", "say"], default="auto",
+                    help=f"TTS engine (auto = {DEFAULT_ENGINE}; ElevenLabs only when asked for)")
+    ap.add_argument("--cache-only", action="store_true",
+                    help="never generate audio: fail if any scene is not already cached (e.g. --engine eleven with no quota)")
     a = ap.parse_args()
     videos = load_videos()
     if a.step == "status":
@@ -638,7 +696,7 @@ def main():
     billed = 0
     for v in todo:
         if a.step in ("tts", "all"):
-            billed += cmd_tts(v, a.engine)
+            billed += cmd_tts(v, a.engine, a.cache_only)
         if a.step in ("compose", "all"):
             cmd_compose(v, videos)
         if a.step in ("render", "all"):
