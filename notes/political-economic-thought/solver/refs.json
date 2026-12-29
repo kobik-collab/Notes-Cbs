@@ -1,0 +1,512 @@
+{
+ "reeve-plato": {
+  "intext": "Reeve 2003",
+  "ref": "Reeve, C. D. C. 2003. “Plato.” In Political Thinkers: From Socrates to the Present, edited by David Boucher and Paul Kelly, 54–72. Oxford: Oxford University Press.",
+  "ref_italic": "Political Thinkers: From Socrates to the Present",
+  "note": "1st edition (2003), ch. 4. The chapter opener (p. 54) has no page number printed."
+ },
+ "burns-aristotle": {
+  "intext": "Burns 2003",
+  "ref": "Burns, Tony. 2003. “Aristotle.” In Political Thinkers: From Socrates to the Present, edited by David Boucher and Paul Kelly, 73–91. Oxford: Oxford University Press.",
+  "ref_italic": "Political Thinkers: From Socrates to the Present",
+  "note": "Same 1st-edition volume as Reeve (ch. 5). Not on the course-plan reading list, but it is in the Module 1 PDF."
+ },
+ "mcclelland-aristotle": {
+  "intext": "McClelland 1996",
+  "ref": "McClelland, J. S. 1996. A History of Western Political Thought. London: Routledge.",
+  "ref_italic": "A History of Western Political Thought",
+  "note": "One bibliography entry covers every McClelland chapter you use. Aristotle = pp. 52–68."
+ },
+ "galbraith-landscape": {
+  "intext": "Galbraith 1987",
+  "ref": "Galbraith, John Kenneth. 1987. A History of Economics: The Past as the Present. London: Hamish Hamilton.",
+  "ref_italic": "A History of Economics: The Past as the Present",
+  "note": "The scans have no title or copyright page. The running head “A History of Economics” is the UK title, so this is the UK edition the course plan dates 1987 (the US edition is called Economics in Perspective). Cite the printed page numbers. Reading = pp. 1–8."
+ },
+ "mcclelland-hobbes": {
+  "intext": "McClelland 1996",
+  "ref": "McClelland, J. S. 1996. A History of Western Political Thought. London: Routledge.",
+  "ref_italic": "A History of Western Political Thought",
+  "note": "Same entry as the other McClelland chapters. Hobbes = ch. 11, pp. 191–228 (the scan stops at p. 227)."
+ },
+ "mcclelland-machiavelli": {
+  "intext": "McClelland 1996",
+  "ref": "McClelland, J. S. 1996. A History of Western Political Thought. London: Routledge.",
+  "ref_italic": "A History of Western Political Thought",
+  "note": "Same entry as the other McClelland chapters. Machiavelli = ch. 9, pp. 149–67."
+ },
+ "boisen-grotius": {
+  "intext": "Boisen 2017",
+  "ref": "Boisen, Camilla. 2017. “Hugo Grotius.” In Political Thinkers: From Socrates to the Present, 3rd ed., edited by David Boucher and Paul Kelly, 196–213. Oxford: Oxford University Press.",
+  "ref_italic": "Political Thinkers: From Socrates to the Present",
+  "note": "The course plan says “Boucher and Kelly (2003)”, but the Grotius chapter only exists in the 3rd edition (2017; ch. 11), and the scan has that edition’s layout. Cite 2017 with these pages."
+ },
+ "hobbes-leviathan": {
+  "intext": "Hobbes [1651] 1996",
+  "ref": "Hobbes, Thomas. (1651) 1996. Leviathan. Edited by J. C. A. Gaskin. Oxford: Oxford University Press.",
+  "ref_italic": "Leviathan",
+  "note": "Gaskin’s Oxford World’s Classics edition (modern spelling, the “Head Edition” title page, asterisked notes). Cite the printed page at the foot, not the bracketed 1651 numbers. The guide’s example page (117) is from a different edition, so don’t copy it."
+ },
+ "cicero-republica": {
+  "intext": "Cicero [54–51 BC] 1877",
+  "ref": "Cicero, Marcus Tullius. (54–51 BC) 1877. “On the Commonwealth.” In Cicero’s Tusculan Disputations; Also, Treatises on the Nature of the Gods, and on the Commonwealth, translated by C. D. Yonge. New York: Harper & Brothers.",
+  "ref_italic": "Cicero’s Tusculan Disputations; Also, Treatises on the Nature of the Gods, and on the Commonwealth",
+  "note": "Checked against the source: the Word text is this 1877 edition, Yonge’s revision of Francis Barham’s 1841 translation (Project Gutenberg eBook 14988). Cite book and section, e.g. (Cicero [54–51 BC] 1877, bk. 1, §XXV). The stray numbers 377–394 in the text are this edition’s page numbers, so you can also cite those."
+ },
+ "machiavelli-prince": {
+  "intext": "Machiavelli [1513] 1909",
+  "ref": "Machiavelli, Niccolò. (1513) 1909. The Prince. Translated by Luigi Ricci. London: Oxford University Press.",
+  "ref_italic": "The Prince",
+  "note": "Checked against the source: the Word text matches Ricci’s 1909 translation word for word (Project Gutenberg eBook 57037), so it is not Vincent’s later revision. No page numbers, so cite by chapter: (Machiavelli [1513] 1909, ch. IX). Written in 1513, first printed in 1532."
+ },
+ "lecture1-deck": {
+  "intext": "Lund and Popp-Madsen, PET Lecture 1, 2026",
+  "ref": "Lund, Joachim, and Benjamin Ask Popp-Madsen. 2026. “Welcome to a (Very Brief) History of Political and Economic Thought.” PET Lecture 1, lecture slides, Political and Economic Thought, Copenhagen Business School.",
+  "ref_italic": null,
+  "note": "Deck format from the exam guide: (Lund and Popp-Madsen, PET Lecture 1, 2026, slide N). Slide N = position in the deck. Title taken from slide 1."
+ },
+ "lecture2-deck": {
+  "intext": "Popp-Madsen, PET Lecture 2, 2026",
+  "ref": "Popp-Madsen, Benjamin Ask. 2026. “Thomas Hobbes and Hugo Grotius: The Foundation of the State and the International Order.” PET Lecture 2, lecture slides, Political and Economic Thought, Copenhagen Business School.",
+  "ref_italic": null,
+  "note": "Cite as (Popp-Madsen, PET Lecture 2, 2026, slide N). Slide numbers are printed on the slides."
+ },
+ "backhouse-2002": {
+  "intext": "Backhouse 2002",
+  "ref": "Backhouse, Roger E. 2002. The Penguin History of Economics. London: Penguin.",
+  "ref_italic": "The Penguin History of Economics",
+  "note": "1st edition (2002), checked on the copyright page. The course plan cites the 2023 2nd edition, but these page numbers are from 2002, so cite 2002. PDF page = printed page + 11."
+ },
+ "ghani-2018": {
+  "intext": "Ghani 2018",
+  "ref": "Ghani, Muhammad Usman. 2018. “Is the Mercantilism Back?” Modern Diplomacy, September 28, 2018. https://moderndiplomacy.eu/2018/09/28/is-the-mercantilism-back/.",
+  "ref_italic": "Modern Diplomacy",
+  "note": "Web article with no page numbers: cite (Ghani 2018). The title’s odd grammar is the original."
+ },
+ "waldron-locke": {
+  "intext": "Waldron 2003",
+  "ref": "Waldron, Jeremy. 2003. “John Locke.” In Political Thinkers: From Socrates to the Present, edited by David Boucher and Paul Kelly, 181–97. Oxford: Oxford University Press.",
+  "ref_italic": "Political Thinkers: From Socrates to the Present",
+  "note": "The chapter is titled “John Locke” (ch. 11, 1st edition), not “Locke”. Locke’s own words: (Locke, Second Treatise §X, quoted in Waldron 2003, Y)."
+ },
+ "mcclelland-montesquieu": {
+  "intext": "McClelland 1996",
+  "ref": "McClelland, J. S. 1996. A History of Western Political Thought. London: Routledge.",
+  "ref_italic": "A History of Western Political Thought",
+  "note": "Same entry as the other McClelland chapters. Montesquieu = ch. 16, pp. 315–38."
+ },
+ "mcclelland-rousseau": {
+  "intext": "McClelland [1996] 2005",
+  "ref": "McClelland, J. S. (1996) 2005. A History of Western Political Thought. London: Routledge. E-book, Taylor & Francis e-Library.",
+  "ref_italic": "A History of Western Political Thought",
+  "note": "UNCERTAIN. This PDF was printed from an e-book. Its pages (238–62) don’t match the print edition (course plan: pp. 250–74), so it is most likely the 2005 Taylor & Francis e-Library version. If you cite this PDF’s pages, use this entry. If you have the print book, use the plain McClelland 1996 entry with its pages."
+ },
+ "wollstonecraft-vindication": {
+  "intext": "Wollstonecraft [1792] 2002",
+  "ref": "Wollstonecraft, Mary. (1792) 2002. A Vindication of the Rights of Woman. Project Gutenberg eBook 3420. https://www.gutenberg.org/ebooks/3420.",
+  "ref_italic": "A Vindication of the Rights of Woman",
+  "note": "Gutenberg release date: 1 September 2002. No page numbers: cite by section, e.g. (Wollstonecraft [1792] 2002, Introduction)."
+ },
+ "lund-lecture4": {
+  "intext": "Lund, PET Lecture 4, 2026",
+  "ref": "Lund, Joachim. 2026. “Enlightenment and Political Liberalism: Locke, Montesquieu, Rousseau, Wollstonecraft.” PET Lecture 4, lecture slides, Political and Economic Thought, Copenhagen Business School.",
+  "ref_italic": null,
+  "note": "Cite as (Lund, PET Lecture 4, 2026, slide N)."
+ },
+ "montesquieu-spirit-laws": {
+  "intext": "Montesquieu [1748] 1914",
+  "ref": "Montesquieu, Charles de Secondat, baron de. (1748) 1914. The Spirit of Laws. Translated by Thomas Nugent. Revised by J. V. Prichard. London: G. Bell & Sons.",
+  "ref_italic": "The Spirit of Laws",
+  "note": "Checked against the source: the Word extract matches the Constitution Society online text, which is based on the 1914 G. Bell & Sons edition of Nugent’s translation (revised by Prichard). No page numbers: cite book and chapter, e.g. (Montesquieu [1748] 1914, bk. II, ch. 2)."
+ },
+ "tocqueville-democracy": {
+  "intext": "Tocqueville [1835–40] 2006",
+  "ref": "Tocqueville, Alexis de. (1835–40) 2006. Democracy in America. Translated by Henry Reeve. 2 vols. Project Gutenberg eBooks 815 and 816. https://www.gutenberg.org/ebooks/815.",
+  "ref_italic": "Democracy in America",
+  "note": "Checked against the source: the extract is the Project Gutenberg text of Reeve’s translation (both volumes released January 2006). No page numbers: cite e.g. (Tocqueville [1835–40] 2006, vol. 1, ch. 4). “Book 4, ch. 6” on despotism is in vol. 2 (1840): cite it as vol. 2, bk. 4, ch. 6."
+ },
+ "welch-tocqueville": {
+  "intext": "Welch 2017",
+  "ref": "Welch, Cheryl. 2017. “Tocqueville.” In Political Thinkers: From Socrates to the Present, 3rd ed., edited by David Boucher and Paul Kelly, 389–408. Oxford: Oxford University Press.",
+  "ref_italic": "Political Thinkers: From Socrates to the Present",
+  "note": "Ch. 21 of the 3rd edition (same layout as Boisen). The chapter opens on p. 389 (p. 388 is the end of the Bentham chapter) and its notes end on p. 408. The course plan’s “Cheryl French … pp. 288–306” is a slip. Tocqueville’s words: (Tocqueville, quoted in Welch 2017, X)."
+ },
+ "lecture5-deck": {
+  "intext": "Popp-Madsen, PET Lecture 5, 2026",
+  "ref": "Popp-Madsen, Benjamin Ask. 2026. “American and French Experiments: Social Liberalism and Liberal Democracy in the 19th Century.” PET Lecture 5, lecture slides, Political and Economic Thought, Copenhagen Business School.",
+  "ref_italic": null,
+  "note": "Cite as (Popp-Madsen, PET Lecture 5, 2026, slide N). Slide numbers are printed bottom-right."
+ },
+ "mill-on-liberty": {
+  "intext": "Mill 1859",
+  "ref": "Mill, John Stuart. 1859. On Liberty. London: John W. Parker and Son.",
+  "ref_italic": "On Liberty",
+  "note": "The course excerpt names no edition and has no page numbers, so cite the 1859 first edition by chapter: (Mill 1859, ch. 2)."
+ },
+ "mill-repgov": {
+  "intext": "Mill 1861",
+  "ref": "Mill, John Stuart. 1861. Considerations on Representative Government. London: Parker, Son, and Bourn.",
+  "ref_italic": "Considerations on Representative Government",
+  "note": "No edition or page numbers in the excerpt: cite (Mill 1861, ch. 3)."
+ },
+ "mill-subjection": {
+  "intext": "Mill [1869] 2006",
+  "ref": "Mill, John Stuart. (1869) 2006. The Subjection of Women. Electronic Classics Series. Hazleton: Pennsylvania State University.",
+  "ref_italic": "The Subjection of Women",
+  "note": "Checked on the title page: Penn State Electronic Classics Series, © 2006, ed. Jim Manis. Cite the printed page numbers (= PDF page)."
+ },
+ "cassidy-2014": {
+  "intext": "Cassidy 2014",
+  "ref": "Cassidy, John. 2014. “Is America an Oligarchy?” New Yorker, April 18, 2014. https://www.newyorker.com/news/john-cassidy/is-america-an-oligarchy.",
+  "ref_italic": "New Yorker",
+  "note": "Online, with no page numbers: cite (Cassidy 2014). Check the quote on the card against the article before using it word for word."
+ },
+ "burke-reflections": {
+  "intext": "Burke [1790] 1993",
+  "ref": "Burke, Edmund. (1790) 1993. Reflections on the Revolution in France. Edited by L. G. Mitchell. Oxford: Oxford University Press.",
+  "ref_italic": "Reflections on the Revolution in France",
+  "note": "Checked on the scanned title page (The World’s Classics, Oxford University Press, 1993)."
+ },
+ "galbraith-1987": {
+  "intext": "Galbraith 1987",
+  "ref": "Galbraith, John Kenneth. 1987. A History of Economics: The Past as the Present. London: Hamish Hamilton.",
+  "ref_italic": "A History of Economics: The Past as the Present",
+  "note": "The scans have no title or copyright page. The running head “A History of Economics” is the UK title, so this is the UK edition the course plan dates 1987 (the US edition is called Economics in Perspective). Cite the printed page numbers. Reading = pp. 73–88."
+ },
+ "lecture6-deck": {
+  "intext": "Lund, PET Lecture 6, 2026",
+  "ref": "Lund, Joachim. 2026. “Political Conservatism and Classical Political Economy, 1790–1830.” PET Lecture 6, lecture slides, Political and Economic Thought, Copenhagen Business School.",
+  "ref_italic": null,
+  "note": "Cite as (Lund, PET Lecture 6, 2026, slide N). No printed slide numbers: N = position in the deck."
+ },
+ "mill-principles": {
+  "intext": "Mill 1848",
+  "ref": "Mill, John Stuart. 1848. “Preliminary Remarks.” In Principles of Political Economy. London: John W. Parker.",
+  "ref_italic": "Principles of Political Economy",
+  "note": "The handout is taken from www.john-mill.com. Its page numbers 1–6 are handout pages, not book pages, so cite without a page or by section: (Mill 1848, Preliminary Remarks)."
+ },
+ "zweig-1979": {
+  "intext": "Zweig 1979",
+  "ref": "Zweig, Konrad. 1979. “Smith, Malthus, Ricardo, and Mill: The Forerunners of Limits to Growth.” Futures 11 (6): 510–23.",
+  "ref_italic": "Futures",
+  "note": "Checked: the PDF footer says Futures, December 1979 (vol. 11, no. 6). Quotations inside: (Mill, quoted in Zweig 1979, X)."
+ },
+ "clark-foster-2001": {
+  "intext": "Clark and Foster 2001",
+  "ref": "Clark, Brett, and John Bellamy Foster. 2001. “William Stanley Jevons and The Coal Question: An Introduction to Jevons’s ‘Of the Economy of Fuel.’” Organization & Environment 14 (1): 93–98.",
+  "ref_italic": "Organization & Environment",
+  "note": "Also italicise “The Coal Question” inside the article title. Checked on the PDF (March 2001)."
+ },
+ "missemer-2012": {
+  "intext": "Missemer 2012",
+  "ref": "Missemer, Antoine. 2012. “William Stanley Jevons’ The Coal Question (1865), beyond the Rebound Effect.” Ecological Economics 82: 97–103. https://doi.org/10.1016/j.ecolecon.2012.07.010.",
+  "ref_italic": "Ecological Economics",
+  "note": "Also italicise “The Coal Question” inside the title. The PDF is the HAL author version: journal pages appear only as margin marks (97 | 98 …), so cite those journal pages, not PDF pages."
+ },
+ "wilder-farmer-boy": {
+  "intext": "Wilder 1933",
+  "ref": "Wilder, Laura Ingalls. 1933. Farmer Boy. New York: Harper & Brothers.",
+  "ref_italic": "Farmer Boy",
+  "note": "The handout has no book page numbers, and its dialogue may be adapted from the novel. Cite (Wilder 1933) without a page."
+ },
+ "williams-butchers-crossing": {
+  "intext": "Williams [1960] 2007",
+  "ref": "Williams, John. (1960) 2007. Butcher’s Crossing. Introduction by Michelle Latiolais. New York: New York Review Books.",
+  "ref_italic": "Butcher’s Crossing",
+  "note": "Checked on the scanned title page (NYRB, introduction by Michelle Latiolais). Extract = pp. 244–49."
+ },
+ "lund-l7": {
+  "intext": "Lund, PET Lecture 7, 2026",
+  "ref": "Lund, Joachim. 2026. “From Political Economy to (Micro)Economics, 1871–1933.” PET Lecture 7, lecture slides, Political and Economic Thought, Copenhagen Business School.",
+  "ref_italic": null,
+  "note": "Cite as (Lund, PET Lecture 7, 2026, slide N)."
+ },
+ "jevons-1871": {
+  "intext": "Jevons [1871] 1888",
+  "ref": "Jevons, William Stanley. (1871) 1888. The Theory of Political Economy. 3rd ed. London: Macmillan.",
+  "ref_italic": "The Theory of Political Economy",
+  "note": "Checked on the scanned title page: 3rd edition, London: Macmillan, 1888."
+ },
+ "marshall-1920": {
+  "intext": "Marshall [1890] 1920",
+  "ref": "Marshall, Alfred. (1890) 1920. Principles of Economics. 8th ed. London: Macmillan.",
+  "ref_italic": "Principles of Economics",
+  "note": "Reading = bk. V, ch. III, “Equilibrium of Normal Demand and Supply”, pp. 281–91. That page range matches the 8th edition’s table of contents."
+ },
+ "marx-selections": {
+  "intext": "Marx and Engels [1845–46] 2010; Marx and Engels [1848] 2010; Marx [1853] 2010; Marx [1859] 2010",
+  "ref": "Marx, Karl, and Friedrich Engels. (1845–46) 2010. “The German Ideology.” In Selections from Marx/Engels, compiled by Morten Ougaard, 2–9. Course compendium, Political and Economic Thought, Copenhagen Business School.\nMarx, Karl, and Friedrich Engels. (1848) 2010. “The Communist Manifesto.” In Selections from Marx/Engels, compiled by Morten Ougaard, 10–14. Course compendium, Political and Economic Thought, Copenhagen Business School.\nMarx, Karl. (1853) 2010. “The Future Results of British Rule in India.” In Selections from Marx/Engels, compiled by Morten Ougaard, 15–17. Course compendium, Political and Economic Thought, Copenhagen Business School.\nMarx, Karl. (1859) 2010. “Preface.” In A Contribution to the Critique of Political Economy. In Selections from Marx/Engels, compiled by Morten Ougaard, 18–20. Course compendium, Political and Economic Thought, Copenhagen Business School.",
+  "ref_italic": "Selections from Marx/Engels",
+  "note": "Four bibliography entries, one per line: one for each text in the compendium (compiled by Ougaard, July 2010). Use the in-text form that matches the text you quote, e.g. (Marx and Engels [1848] 2010, 12). In the last entry, also italicise “A Contribution to the Critique of Political Economy”."
+ },
+ "popp-madsen-l8": {
+  "intext": "Popp-Madsen, PET Lecture 8, 2026",
+  "ref": "Popp-Madsen, Benjamin Ask. 2026. “Reactions to Liberalism: Historical Materialism, Socialism, Communism.” PET Lecture 8, lecture slides, Political and Economic Thought, Copenhagen Business School.",
+  "ref_italic": null,
+  "note": "Cite as (Popp-Madsen, PET Lecture 8, 2026, slide N)."
+ },
+ "guneriussen-durkheim": {
+  "intext": "Guneriussen 2000",
+  "ref": "Guneriussen, Willy. 2000. “Emile Durkheim.” In Classical and Modern Social Theory, edited by Heine Andersen and Lars Bo Kaspersen, 57–74. Oxford: Blackwell.",
+  "ref_italic": "Classical and Modern Social Theory",
+  "note": "Ch. 5. Checked on the scan: the chapter opens on p. 57 (p. 56 ends the previous chapter) and ends on p. 74."
+ },
+ "manson-weber": {
+  "intext": "Månson 2000",
+  "ref": "Månson, Per. 2000. “Max Weber.” In Classical and Modern Social Theory, edited by Heine Andersen and Lars Bo Kaspersen, 75–95. Oxford: Blackwell.",
+  "ref_italic": "Classical and Modern Social Theory",
+  "note": "Ch. 6. Checked on the scan: it starts on p. 75 and its bibliography ends on p. 95."
+ },
+ "durkheim-social-fact": {
+  "intext": "Durkheim [1895] 2003",
+  "ref": "Durkheim, Émile. (1895) 2003. “What Is a Social Fact?” In Philosophies of Social Science: The Classic and Contemporary Readings, edited by Gerard Delanty and Piet Strydom, 26–30. Maidenhead: Open University Press.",
+  "ref_italic": "Philosophies of Social Science: The Classic and Contemporary Readings",
+  "note": "The 2003 volume was published at Maidenhead (library catalogues). The course plan’s “Buckingham” is the press’s older address."
+ },
+ "weber-pe-intro": {
+  "intext": "Weber [1904–5] 1930",
+  "ref": "Weber, Max. (1904–5) 1930. The Protestant Ethic and the Spirit of Capitalism. Translated by Talcott Parsons. London: Unwin University Books.",
+  "ref_italic": "The Protestant Ethic and the Spirit of Capitalism",
+  "note": "Checked on the scanned title page (London: Unwin University Books; first published in this translation in 1930). The reading is the “Author’s Introduction”, pp. 13–31. Weber wrote it in 1920, but follow the course plan’s 1904 dating."
+ },
+ "popp-madsen-l9": {
+  "intext": "Popp-Madsen, PET Lecture 9, 2026",
+  "ref": "Popp-Madsen, Benjamin Ask. 2026. “Emile Durkheim and Max Weber.” PET Lecture 9, lecture slides, Political and Economic Thought, Copenhagen Business School.",
+  "ref_italic": null,
+  "note": "Cite as (Popp-Madsen, PET Lecture 9, 2026, slide N)."
+ },
+ "mcclelland-herder": {
+  "intext": "McClelland 1996",
+  "ref": "McClelland, J. S. 1996. A History of Western Political Thought. London: Routledge.",
+  "ref_italic": "A History of Western Political Thought",
+  "note": "Same entry as the other McClelland chapters. Herder = ch. 26, “The Moral Exclusiveness of Nationalism”, pp. 615–36."
+ },
+ "herder-political-organisation": {
+  "intext": "Herder [1784–91] 1969",
+  "ref": "Herder, Johann Gottfried. (1784–91) 1969. “Ideas for a Philosophy of the History of Mankind.” In J. G. Herder on Social and Political Culture, translated and edited by F. M. Barnard. Cambridge: Cambridge University Press.",
+  "ref_italic": "J. G. Herder on Social and Political Culture",
+  "note": "Checked on the copyright page (© 1969). The course extract is pp. 316–26, from bk. IX, ch. IV (“Political organization consists of set rules…”). Cite those printed pages."
+ },
+ "breuilly-sources": {
+  "intext": "Breuilly 1994",
+  "ref": "Breuilly, John. 1994. “The Sources of Nationalist Ideology.” In Nationalism, edited by John Hutchinson and Anthony D. Smith, 103–13. Oxford: Oxford University Press.",
+  "ref_italic": "Nationalism",
+  "note": "Oxford Readers volume (1994). Checked on the scan: the extract runs from p. 103 to the top of p. 113, where Smith’s piece starts."
+ },
+ "payne-fascism": {
+  "intext": "Payne 2003",
+  "ref": "Payne, Stanley G. 2003. “Fascism and Racism.” In The Cambridge History of Twentieth-Century Political Thought, edited by Terence Ball and Richard Bellamy, 123–50. Cambridge: Cambridge University Press.",
+  "ref_italic": "The Cambridge History of Twentieth-Century Political Thought",
+  "note": null
+ },
+ "muller-fascist-subjects": {
+  "intext": "Müller 2011",
+  "ref": "Müller, Jan-Werner. 2011. Contesting Democracy: Political Ideas in Twentieth-Century Europe. New Haven: Yale University Press.",
+  "ref_italic": "Contesting Democracy: Political Ideas in Twentieth-Century Europe",
+  "note": "Reading = ch. 3, “Fascist Subjects: The Total State and Volksgemeinschaft”, pp. 91–124. Ignore the margin line numbers."
+ },
+ "lund-l10": {
+  "intext": "Lund, PET Lecture 10, 2026",
+  "ref": "Lund, Joachim. 2026. “Fascism: Ideology and Practice.” PET Lecture 10, lecture slides, Political and Economic Thought, Copenhagen Business School.",
+  "ref_italic": null,
+  "note": "Cite as (Lund, PET Lecture 10, 2026, slide N)."
+ },
+ "kautsky-lenin": {
+  "intext": "Kautsky 1914; Lenin 1917",
+  "ref": "Kautsky, Karl. 1914. “Ultra-imperialism.” Translation of “Der Imperialismus,” Die Neue Zeit 32 (2): 908–22. Marxists Internet Archive. https://www.marxists.org/archive/kautsky/1914/09/ultra-imp.htm.\nLenin, V. I. 1917. Imperialism, the Highest Stage of Capitalism: A Popular Outline. Marxists Internet Archive. https://www.marxists.org/archive/lenin/works/1916/imp-hsc/.",
+  "ref_italic": "Imperialism, the Highest Stage of Capitalism: A Popular Outline",
+  "note": "Two bibliography entries, one per line. In the Kautsky entry, also italicise “Die Neue Zeit”. Lenin wrote it in 1916 and it was published in 1917, which is the date used here. The compilation’s page numbers (Kautsky 1–8, Lenin 9–44) are not original pages, so cite by chapter or without a page."
+ },
+ "weikart-2009": {
+  "intext": "Weikart 2009",
+  "ref": "Weikart, Richard. 2009. Hitler’s Ethic: The Nazi Pursuit of Evolutionary Progress. New York: Palgrave Macmillan.",
+  "ref_italic": "Hitler’s Ethic: The Nazi Pursuit of Evolutionary Progress",
+  "note": "Reading = ch. 8, “The Struggle for Living Space: War and Expansionism”, pp. 159–78."
+ },
+ "hitler-1939": {
+  "intext": "Hitler 1939",
+  "ref": "Hitler, Adolf. 1939. “Speech to the Commanders in Chief, August 22, 1939.” English translation in Documents on German Foreign Policy, 1918–1945, Series D, vol. 7, doc. 192, 200–204. Washington, DC: United States Government Printing Office. Reprinted in German History in Documents and Images, vol. 7, Nazi Germany, 1933–1945. Washington, DC: German Historical Institute.",
+  "ref_italic": "Documents on German Foreign Policy, 1918–1945",
+  "note": "Source details checked against the GHDI source note in the PDF. The GHDI page numbers 1–5 are not original pages, so cite without a page."
+ },
+ "putin-2021": {
+  "intext": "Putin 2021",
+  "ref": "Putin, Vladimir. 2021. “On the Historical Unity of Russians and Ukrainians.” President of Russia, July 12, 2021. http://en.kremlin.ru/events/president/news/66181.",
+  "ref_italic": null,
+  "note": "Word file with no page numbers: cite (Putin 2021)."
+ },
+ "dugin-2022": {
+  "intext": "Dugin 2022",
+  "ref": "Dugin, Alexander. 2022. “Kherson: The Last Line of Retreat.” Tsargrad, November 15, 2022. Google translation supplied in the course materials. https://tsargrad.tv/articles/aleksandr-dugin-herson-poslednij-rubezh-otstuplenija_662480.",
+  "ref_italic": "Tsargrad",
+  "note": "UNCERTAIN. The title is translated from the article’s URL (“Kherson – poslednii rubezh otstupleniia”). The course file gives no title and the original page couldn’t be opened. No page numbers."
+ },
+ "keynes-gt": {
+  "intext": "Keynes [1936] 1964",
+  "ref": "Keynes, John Maynard. (1936) 1964. The General Theory of Employment, Interest and Money. London: Macmillan.",
+  "ref_italic": "The General Theory of Employment, Interest and Money",
+  "note": "Checked on the scanned title page (London: Macmillan & Co, 1964)."
+ },
+ "hayek-serfdom": {
+  "intext": "Hayek [1944] 2001",
+  "ref": "Hayek, F. A. (1944) 2001. The Road to Serfdom. Routledge Classics. London: Routledge.",
+  "ref_italic": "The Road to Serfdom",
+  "note": "The scanned title page shows the Routledge Classics edition (London and New York). Its copyright page isn’t scanned. 2001 is that edition’s first printing, and the page numbers are the same in later reprints."
+ },
+ "friedman-cf": {
+  "intext": "Friedman 1962",
+  "ref": "Friedman, Milton. 1962. Capitalism and Freedom. Chicago: University of Chicago Press.",
+  "ref_italic": "Capitalism and Freedom",
+  "note": "The scan is a later printing (“With a new Preface by the Author”), but ch. 1 has the same pages (7–21) as the 1962 original, so 1962 follows the course plan."
+ },
+ "galbraith-keynes": {
+  "intext": "Galbraith 1987",
+  "ref": "Galbraith, John Kenneth. 1987. A History of Economics: The Past as the Present. London: Hamish Hamilton.",
+  "ref_italic": "A History of Economics: The Past as the Present",
+  "note": "The scans have no title or copyright page. The running head “A History of Economics” is the UK title, so this is the UK edition the course plan dates 1987 (the US edition is called Economics in Perspective). Cite the printed page numbers. Reading = pp. 221–36."
+ },
+ "galbraith-mars": {
+  "intext": "Galbraith 1987",
+  "ref": "Galbraith, John Kenneth. 1987. A History of Economics: The Past as the Present. London: Hamish Hamilton.",
+  "ref_italic": "A History of Economics: The Past as the Present",
+  "note": "The scans have no title or copyright page. The running head “A History of Economics” is the UK title, so this is the UK edition the course plan dates 1987 (the US edition is called Economics in Perspective). Cite the printed page numbers. Reading = pp. 237–50."
+ },
+ "nove-ussr": {
+  "intext": "Nove 1989",
+  "ref": "Nove, Alec. 1989. An Economic History of the USSR. 2nd ed. Harmondsworth: Penguin.",
+  "ref_italic": "An Economic History of the USSR",
+  "note": "UNCERTAIN EDITION. It is NOT the 1992 3rd edition: there ch. 9 starts on p. 226, but in the scan it starts on p. 215. The text is the same typesetting as the 3rd edition, shifted 11 pages, so the 1989 2nd edition is most likely. Cite the printed pages."
+ },
+ "speeches": {
+  "intext": "Thatcher 1983; Thatcher 1986; May 2018; Truss 2022; Badenoch 2024; Frederiksen 2025",
+  "ref": "Badenoch, Kemi. 2024. “Speech to the Confederation of British Industry.” November 25, 2024. Excerpt in “Neoliberalism Speeches,” course compilation, Political and Economic Thought, Copenhagen Business School.\nFrederiksen, Mette. 2025. “Presentation of the Danish Presidency Priorities.” European Parliament, Strasbourg, July 8, 2025. Excerpt in “Neoliberalism Speeches,” course compilation, Political and Economic Thought, Copenhagen Business School.\nMay, Theresa. 2018. “Speech to Conservative Party Conference.” October 3, 2018. Excerpt in “Neoliberalism Speeches,” course compilation, Political and Economic Thought, Copenhagen Business School.\nThatcher, Margaret. 1983. “Speech to Conservative Party Conference.” October 14, 1983. Excerpt in “Neoliberalism Speeches,” course compilation, Political and Economic Thought, Copenhagen Business School.\nThatcher, Margaret. 1986. “Speech to Conservative Party Conference.” October 10, 1986. Excerpt in “Neoliberalism Speeches,” course compilation, Political and Economic Thought, Copenhagen Business School.\nTruss, Liz. 2022. “Speech to Conservative Party Conference.” October 5, 2022. Excerpt in “Neoliberalism Speeches,” course compilation, Political and Economic Thought, Copenhagen Business School.",
+  "ref_italic": null,
+  "note": "Six bibliography entries, one per line, in alphabetical order. Dates and titles checked against the headings in the PDF. Cite speaker and year only, e.g. (Thatcher 1983). The compiler isn’t named."
+ },
+ "deck-l11": {
+  "intext": "Lund, PET Lecture 11, 2026",
+  "ref": "Lund, Joachim. 2026. “From Keynes to Friedman.” PET Lecture 11, lecture slides, Political and Economic Thought, Copenhagen Business School.",
+  "ref_italic": null,
+  "note": "Cite as (Lund, PET Lecture 11, 2026, slide N)."
+ },
+ "lrb-sb": {
+  "intext": "Sutcliffe-Braithwaite 2025",
+  "ref": "Sutcliffe-Braithwaite, Florence. 2025. “It’s a Shitshow.” Review of Inside Thatcher’s Monetarism Experiment: The Promise, the Failure, the Legacy, by Tim Lankester. London Review of Books 47 (8), May 8, 2025. https://www.lrb.co.uk/the-paper/v47/n08/florence-sutcliffe-braithwaite/it-s-a-shitshow.",
+  "ref_italic": "London Review of Books",
+  "note": "Also italicise the reviewed book’s title. Online, with no page numbers: cite (Sutcliffe-Braithwaite 2025)."
+ },
+ "times-1932": {
+  "intext": "Macgregor et al. 1932",
+  "ref": "Macgregor, D. H., A. C. Pigou, J. M. Keynes, Walter Layton, Arthur Salter, and J. C. Stamp. 1932. “Private Spending: Money for Productive Investment.” Letter to the editor. The Times (London), October 17, 1932.",
+  "ref_italic": "The Times",
+  "note": "No page numbers: cite (Macgregor et al. 1932). The 19 October LSE reply is not in the file."
+ },
+ "orourke": {
+  "intext": "O’Rourke 2016",
+  "ref": "O’Rourke, Kevin Hjortshøj. 2016. “The Great Depression of the 1930s and the World Economic Crisis after 2008.” In A History of the Global Economy: 1500 to the Present, edited by Joerg Baten, 110–14. Cambridge: Cambridge University Press.",
+  "ref_italic": "A History of the Global Economy: 1500 to the Present",
+  "note": "FIXED PAGES: the book’s contents list puts this essay (I3) on pp. 110–14. The page numbers cut off in the scan are 110–13, not 10–13, so cite 110, 111, 112 or 113."
+ },
+ "krugman-2009": {
+  "intext": "Krugman 2009",
+  "ref": "Krugman, Paul. 2009. “Averting the Worst.” New York Times, August 10, 2009.",
+  "ref_italic": "New York Times",
+  "note": "Op-ed with no page numbers: cite (Krugman 2009)."
+ },
+ "jgalbraith-review": {
+  "intext": "Galbraith 2019",
+  "ref": "Galbraith, James K. 2019. “Who’s Afraid of John Maynard Keynes?” Review of Who’s Afraid of John Maynard Keynes? Challenging Economic Governance in an Age of Growing Inequality, by Paul Davidson. Institute for New Economic Thinking, August 30, 2019. https://www.ineteconomics.org/perspectives/blog/whos-afraid-of-john-maynard-keynes.",
+  "ref_italic": "Who’s Afraid of John Maynard Keynes? Challenging Economic Governance in an Age of Growing Inequality",
+  "note": "This is the INET web version (the one checked). A journal version of the review may exist but couldn’t be confirmed. No page numbers: cite (Galbraith 2019). Don’t confuse with J. K. Galbraith 1987."
+ },
+ "moller-2021": {
+  "intext": "Møller 2021",
+  "ref": "Møller, Jørgen Ørstrøm. 2021. “Capitalism Gone Awry Could Pave the Way for the Era of Scarcities.” National Interest, August 20, 2021.",
+  "ref_italic": "National Interest",
+  "note": "Online, with no page numbers: cite (Møller 2021)."
+ },
+ "deck-m14": {
+  "intext": "Ashbee, PET Lecture 14, 2026",
+  "ref": "Ashbee, Edward. 2026. “Political and Economic Thought in 2026.” PET Lecture 14, guest lecture slides, Political and Economic Thought, Copenhagen Business School.",
+  "ref_italic": null,
+  "note": "Cite as (Ashbee, PET Lecture 14, 2026, slide N): the deck format, kept the same as the other lectures. Slide N = position in the deck."
+ },
+ "deck-m14-preview": {
+  "intext": "Ashbee, PET Lecture 14 preview, 2026",
+  "ref": "Ashbee, Edward. 2026. “Political and Economic Thought in 2026.” PET Lecture 14, preview version of the guest lecture slides, Political and Economic Thought, Copenhagen Business School.",
+  "ref_italic": null,
+  "note": "Earlier version of the deck (21 Nov). Prefer the final deck if the slide is in both."
+ },
+ "deck-ex9": {
+  "intext": "Lund, PET Exercise class 9, 2026",
+  "ref": "Lund, Joachim. 2026. “Heterodox Economics: Pathways to a New Economic Theory?” With contributions by Inge Røpke. PET Exercise class 9, slides, Political and Economic Thought, Copenhagen Business School.",
+  "ref_italic": null,
+  "note": "Cite as (Lund, PET Exercise class 9, 2026, slide N)."
+ },
+ "raworth-2017": {
+  "intext": "Raworth 2017",
+  "ref": "Raworth, Kate. 2017. Doughnut Economics: Seven Ways to Think Like a 21st-Century Economist. London: Random House Business Books.",
+  "ref_italic": "Doughnut Economics: Seven Ways to Think Like a 21st-Century Economist",
+  "note": "Chapter 1, pp. 31–60. The PDF prints the book page numbers."
+ },
+ "jackson-2009": {
+  "intext": "Jackson 2009",
+  "ref": "Jackson, Tim. 2009. Prosperity without Growth? The Transition to a Sustainable Economy. London: Sustainable Development Commission.",
+  "ref_italic": "Prosperity without Growth? The Transition to a Sustainable Economy",
+  "note": "Cite the report’s printed page numbers (= PDF page − 2). Reading = pp. 6–13."
+ },
+ "williams-intro": {
+  "intext": "Williams 2007",
+  "ref": "Williams, Michael C. 2007. “Introduction.” In Realism Reconsidered: The Legacy of Hans Morgenthau in International Relations, edited by Michael C. Williams. Oxford: Oxford University Press.",
+  "ref_italic": "Realism Reconsidered: The Legacy of Hans Morgenthau in International Relations",
+  "note": "The book came out in 2007. The “© 2008” in the footer is the ProQuest e-book’s date. The reading is pp. 1–9, but the introduction runs past p. 9, so no chapter page range is given."
+ },
+ "morgenthau-pan": {
+  "intext": "Morgenthau [1948] 1985",
+  "ref": "Morgenthau, Hans J. (1948) 1985. Politics among Nations: The Struggle for Power and Peace. 6th ed. Revised by Kenneth W. Thompson. New York: Alfred A. Knopf.",
+  "ref_italic": "Politics among Nations: The Struggle for Power and Peace",
+  "note": "The PDF is a Peking University Press facsimile of the 6th edition (1985, revised by Thompson), so the pages match. Its reprint year isn’t printed. First edition 1948 (the course plan says 1949)."
+ },
+ "waltz-origins": {
+  "intext": "Waltz 1988",
+  "ref": "Waltz, Kenneth N. 1988. “The Origins of War in Neorealist Theory.” Journal of Interdisciplinary History 18 (4): 615–28.",
+  "ref_italic": "Journal of Interdisciplinary History",
+  "note": "Checked on the JSTOR cover sheet. Skip PDF p. 1 (the cover sheet)."
+ },
+ "mudde-kaltwasser-populism": {
+  "intext": "Mudde and Rovira Kaltwasser 2013",
+  "ref": "Mudde, Cas, and Cristóbal Rovira Kaltwasser. 2013. “Populism.” In The Oxford Handbook of Political Ideologies, edited by Michael Freeden, Lyman Tower Sargent, and Marc Stears, 493–512. Oxford: Oxford University Press. https://doi.org/10.1093/oxfordhb/9780199585977.013.0026.",
+  "ref_italic": "The Oxford Handbook of Political Ideologies",
+  "note": "Library catalogues list three editors (the course plan names only Freeden and Stears). Cite the book page markers inside the text (“p. 494” …), not the printout’s pages."
+ },
+ "schmitt-crisis-preface": {
+  "intext": "Schmitt [1926] 1985",
+  "ref": "Schmitt, Carl. (1926) 1985. “Preface to the Second Edition (1926): On the Contradiction between Parliamentarism and Democracy.” In The Crisis of Parliamentary Democracy, translated by Ellen Kennedy, 3–17. Cambridge, MA: MIT Press.",
+  "ref_italic": "The Crisis of Parliamentary Democracy",
+  "note": "Pages from the excerpt’s header (book pp. 3–17). The excerpt’s own page numbers 1–12 are NOT book pages. Cite without a page, or write e.g. “(Schmitt [1926] 1985, course excerpt p. 4)”. The book first appeared in 1923; this preface is from 1926."
+ },
+ "popp-madsen-populism-deck": {
+  "intext": "Popp-Madsen, PET Lecture 13, 2026",
+  "ref": "Popp-Madsen, Benjamin Ask. 2026. “Populism and Democracy: Political Threat or Necessary Critique of Democracy?” PET Lecture 13, lecture slides, Political and Economic Thought, Copenhagen Business School.",
+  "ref_italic": null,
+  "note": "Cite as (Popp-Madsen, PET Lecture 13, 2026, slide N). The file was last saved in November 2026, so 2026 is right."
+ },
+ "pateman-wollstonecraft": {
+  "intext": "Pateman 2003",
+  "ref": "Pateman, Carole. 2003. “Wollstonecraft.” In Political Thinkers: From Socrates to the Present, edited by David Boucher and Paul Kelly, 270–87. Oxford: Oxford University Press.",
+  "ref_italic": "Political Thinkers: From Socrates to the Present",
+  "note": "Checked on the scan: ch. 16 is titled “Wollstonecraft” (not “Mary Wollstonecraft”), opens on p. 270 and ends on p. 287."
+ },
+ "taylor-mill-enfranchisement": {
+  "intext": "Taylor Mill 1851",
+  "ref": "Taylor Mill, Harriet. 1851. “Enfranchisement of Women.” Westminster and Foreign Quarterly Review 55 (July): 289–311. Reprinted as a pamphlet, 1852. https://en.wikisource.org/wiki/Enfranchisement_of_women.",
+  "ref_italic": "Westminster and Foreign Quarterly Review",
+  "note": "First published anonymously. Volume and pages: Reading Experience Database. The Wikisource text has no page numbers, so cite by paragraph, e.g. (Taylor Mill 1851, para. 3)."
+ },
+ "pankhurst-freedom-or-death": {
+  "intext": "Pankhurst 1913",
+  "ref": "Pankhurst, Emmeline. 1913. “Freedom or Death.” Speech delivered at Hartford, Connecticut, November 13, 1913. Wikisource. https://en.wikisource.org/wiki/Freedom_or_death.",
+  "ref_italic": null,
+  "note": "No page numbers: cite by paragraph, e.g. (Pankhurst 1913, para. 12)."
+ }
+}

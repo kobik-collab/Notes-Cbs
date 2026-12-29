@@ -212,7 +212,7 @@ def refhtml(s):
     elif not s.get('ref'):  # draft entry: italicise *…* from markdown
         r = html.escape(re.sub(r'\s*\[check[^\]]*\]', '', s.get('chicago') or ''))
         r = re.sub(r'\*([^*]+)\*', r'<i>\1</i>', r)
-    return r
+    return r.replace('\n', '<br>')
 
 def opt(to, label, cue='', right=''):
     return (f'<div class="opt"><div class="top">{link(to, m(label) + " <span class=arr>→</span>", "lab")}{right}</div>'
