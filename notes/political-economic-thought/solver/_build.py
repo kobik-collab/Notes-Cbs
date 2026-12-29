@@ -366,11 +366,20 @@ def order():
     seen = set(); return [x for x in o if x in N and not (x in seen or seen.add(x))]
 
 css = open(os.path.join(HERE, '_style.css')).read()
-cover = ('<section class="cover"><h1>Political &amp; Economic Thought<br>Exam Source Index</h1>'
-         '<p>Who thought what, on which topic — and <b>exactly where you can quote it from</b>.</p>'
-         '<p class="big"><a href="#start">→ Topics</a> &nbsp; <a href="#themes">🗂 Themes</a> &nbsp; <a href="#thinkers">👤 Thinkers</a> &nbsp; <a href="#tools">🧰 Tools</a> &nbsp; <a href="#writing">✍️ Writing</a></p>'
-         f'<p class="small">{len(CARDS)} thought cards · {len(thinkers)} thinkers · {len(SOURCES)} sources. Every page has a path at the top and a Back button.</p></section>')
+NAV = [('start', 'Topics', 'Pick your exam question: a timeline of who said what, why, and what changed.'),
+       ('themes', 'Themes', 'Every card on a theme (democracy, state, markets, nation...), by thinker.'),
+       ('thinkers', 'Thinkers A–Z', 'Jump to one thinker and everything they argued.'),
+       ('sources', 'Sources & references', 'Every reading with its in-text cite and reference-list entry.'),
+       ('tools', 'Analytical tools', 'How to compare, analyse and argue instead of describe.'),
+       ('writing', 'Writing the paper', 'Structure, requirements, referencing and checklists.')]
+cover = ('<section class="cover"><div class="eyebrow">Political &amp; Economic Thought · Final exam 2027</div>'
+         '<h1>Exam Source Index</h1>'
+         '<p class="lede">Who thought what, on which topic, and exactly where you can quote it from.</p>'
+         '<div class="navgrid">' + ''.join(f'<a class="navbtn" href="#{i}"><span class="nt">{html.escape(t)}</span><span class="nd">{html.escape(d)}</span></a>' for i, t, d in NAV) + '</div>'
+         f'<p class="small">{len(CARDS)} thought cards · {len(thinkers)} thinkers · {len(SOURCES)} sources · every page has a path at the top and a Back button</p></section>')
 doc = f'<!doctype html><html><head><meta charset="utf-8"><title>PET — Exam Source Index</title><style>{css}</style></head><body>{cover}{"".join(page(i) for i in order())}</body></html>'
+EMOJI = re.compile('[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D\u20E3]')
+doc = re.sub(r'(>)\s+', r'\1', EMOJI.sub('', doc).replace('  ', ' ')) if False else EMOJI.sub('', doc)
 hp = os.path.join(HERE, '_index.html'); open(hp, 'w').write(doc)
 pdf = os.path.join(HERE, 'Exam-Source-Index.pdf')
 subprocess.run([CHROME, '--headless=new', '--disable-gpu', '--no-pdf-header-footer', '--allow-file-access-from-files',
