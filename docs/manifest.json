@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:12:32.913Z",
+  "generatedAt": "2026-12-30T01:21:47.447Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -865,7 +865,7 @@
           "title": "7. Us Against Them",
           "subtitle": "Nation, fascism and empire, from Herder to Putin",
           "mp4": "videos/political-economic-thought/07-nation-fascism-empire.mp4",
-          "sizeKB": 19031,
+          "sizeKB": 20946,
           "chapters": [
             {
               "t": 0,
@@ -949,7 +949,7 @@
           "title": "8. Did 'The People' Include Women?",
           "subtitle": "Gender equality, from Plato to Pateman",
           "mp4": "videos/political-economic-thought/08-gender-equality.mp4",
-          "sizeKB": 19365,
+          "sizeKB": 21390,
           "chapters": [
             {
               "t": 0,
@@ -1024,6 +1024,322 @@
             {
               "t": 204,
               "at": "3:24",
+              "label": "How to use this in the exam"
+            }
+          ]
+        },
+        {
+          "slug": "video-09-value-theory",
+          "title": "9. Water, Diamonds and Sweat",
+          "subtitle": "What creates value? From labour to utility",
+          "mp4": "videos/political-economic-thought/09-value-theory.mp4",
+          "sizeKB": 21376,
+          "chapters": [
+            {
+              "t": 0,
+              "at": "0:00",
+              "label": "Water cheap, diamonds dear?"
+            },
+            {
+              "t": 11,
+              "at": "0:11",
+              "label": "What creates value?"
+            },
+            {
+              "t": 19,
+              "at": "0:19",
+              "label": "David Hume — Labour, not gold"
+            },
+            {
+              "t": 40,
+              "at": "0:40",
+              "label": "Turgot — Value lives in the mind"
+            },
+            {
+              "t": 55,
+              "at": "0:55",
+              "label": "Jean-Baptiste Say — Value = usefulness"
+            },
+            {
+              "t": 65,
+              "at": "1:05",
+              "label": "David Ricardo — Back to labour"
+            },
+            {
+              "t": 81,
+              "at": "1:21",
+              "label": "Karl Marx — The worker's missing share"
+            },
+            {
+              "t": 99,
+              "at": "1:39",
+              "label": "Jevons & Menger — It's the last unit"
+            },
+            {
+              "t": 135,
+              "at": "2:15",
+              "label": "William Stanley Jevons — Scarce, not sweaty"
+            },
+            {
+              "t": 167,
+              "at": "2:47",
+              "label": "Alfred Marshall — Short run demand, long run cost"
+            },
+            {
+              "t": 176,
+              "at": "2:56",
+              "label": "Inge Røpke — Price is not value"
+            },
+            {
+              "t": 194,
+              "at": "3:14",
+              "label": "Objective or subjective?"
+            },
+            {
+              "t": 215,
+              "at": "3:35",
+              "label": "How to use this in the exam"
+            }
+          ]
+        },
+        {
+          "slug": "video-10-state-and-trade",
+          "title": "10. Who Steers the Economy?",
+          "subtitle": "The state, the market and free trade, from Mun to Trump",
+          "mp4": "videos/political-economic-thought/10-state-and-trade.mp4",
+          "sizeKB": 24179,
+          "chapters": [
+            {
+              "t": 0,
+              "at": "0:00",
+              "label": "Tariffs at the UN"
+            },
+            {
+              "t": 26,
+              "at": "0:26",
+              "label": "State, market and trade"
+            },
+            {
+              "t": 35,
+              "at": "0:35",
+              "label": "Hugo Grotius — The sea belongs to no one"
+            },
+            {
+              "t": 51,
+              "at": "0:51",
+              "label": "Mun & Colbert — Trade is a contest"
+            },
+            {
+              "t": 66,
+              "at": "1:06",
+              "label": "Vincent de Gournay — Let it be, let it pass"
+            },
+            {
+              "t": 80,
+              "at": "1:20",
+              "label": "David Hume — Surpluses defeat themselves"
+            },
+            {
+              "t": 91,
+              "at": "1:31",
+              "label": "Adam Smith — Free, inside a frame"
+            },
+            {
+              "t": 107,
+              "at": "1:47",
+              "label": "David Ricardo — Everyone gains from specialising"
+            },
+            {
+              "t": 125,
+              "at": "2:05",
+              "label": "Friedrich List — Free trade for the strong"
+            },
+            {
+              "t": 141,
+              "at": "2:21",
+              "label": "John Maynard Keynes — Steer demand, not factories"
+            },
+            {
+              "t": 175,
+              "at": "2:55",
+              "label": "Friedrich Hayek — Planning leads to serfdom"
+            },
+            {
+              "t": 193,
+              "at": "3:13",
+              "label": "Friedman & Thatcher — Sound money, small state"
+            },
+            {
+              "t": 206,
+              "at": "3:26",
+              "label": "Paul Krugman — The state returns"
+            },
+            {
+              "t": 220,
+              "at": "3:40",
+              "label": "Muhammad Usman Ghani — Mercantilism reborn"
+            },
+            {
+              "t": 232,
+              "at": "3:52",
+              "label": "Cure or danger?"
+            },
+            {
+              "t": 241,
+              "at": "4:01",
+              "label": "How to use this in the exam"
+            }
+          ]
+        },
+        {
+          "slug": "video-11-economics-discipline",
+          "title": "11. From Sermons to Equations",
+          "subtitle": "How economics split from politics, and why its paradigms fall",
+          "mp4": "videos/political-economic-thought/11-economics-discipline.mp4",
+          "sizeKB": 23847,
+          "chapters": [
+            {
+              "t": 0,
+              "at": "0:00",
+              "label": "From sermons to equations"
+            },
+            {
+              "t": 14,
+              "at": "0:14",
+              "label": "Economics becomes a science"
+            },
+            {
+              "t": 23,
+              "at": "0:23",
+              "label": "Aristotle — Economics inside ethics"
+            },
+            {
+              "t": 43,
+              "at": "0:43",
+              "label": "Adam Smith — Still moral philosophy"
+            },
+            {
+              "t": 59,
+              "at": "0:59",
+              "label": "David Ricardo — Abstract laws"
+            },
+            {
+              "t": 75,
+              "at": "1:15",
+              "label": "John Stuart Mill — Distribution is a choice"
+            },
+            {
+              "t": 107,
+              "at": "1:47",
+              "label": "Menger vs Schmoller — The battle over method"
+            },
+            {
+              "t": 131,
+              "at": "2:11",
+              "label": "Alfred Marshall — Exact but realistic"
+            },
+            {
+              "t": 143,
+              "at": "2:23",
+              "label": "John Kenneth Galbraith — Ideas belong to their time"
+            },
+            {
+              "t": 159,
+              "at": "2:39",
+              "label": "Thomas Kuhn — Paradigms and revolutions"
+            },
+            {
+              "t": 179,
+              "at": "2:59",
+              "label": "Kuhn & Hall — Economics has revolutions too"
+            },
+            {
+              "t": 199,
+              "at": "3:19",
+              "label": "Roger Backhouse — Mainstream and rebels"
+            },
+            {
+              "t": 234,
+              "at": "3:54",
+              "label": "Science or moral study?"
+            },
+            {
+              "t": 245,
+              "at": "4:05",
+              "label": "How to use this in the exam"
+            }
+          ]
+        },
+        {
+          "slug": "video-13-war-order",
+          "title": "13. Why Do States Fight?",
+          "subtitle": "War and international order, from Grotius to Waltz",
+          "mp4": "videos/political-economic-thought/13-war-order.mp4",
+          "sizeKB": 22155,
+          "chapters": [
+            {
+              "t": 0,
+              "at": "0:00",
+              "label": "Hugo Grotius — Escape in a book chest"
+            },
+            {
+              "t": 15,
+              "at": "0:15",
+              "label": "War and international order"
+            },
+            {
+              "t": 25,
+              "at": "0:25",
+              "label": "Hugo Grotius — War under law"
+            },
+            {
+              "t": 40,
+              "at": "0:40",
+              "label": "Thomas Hobbes — No judge above states"
+            },
+            {
+              "t": 61,
+              "at": "1:01",
+              "label": "Vladimir Lenin — War from capitalism"
+            },
+            {
+              "t": 78,
+              "at": "1:18",
+              "label": "Adolf Hitler — War as a law of life"
+            },
+            {
+              "t": 96,
+              "at": "1:36",
+              "label": "John Maynard Keynes — Full employment, then peace"
+            },
+            {
+              "t": 112,
+              "at": "1:52",
+              "label": "Hans Morgenthau — Interest defined as power"
+            },
+            {
+              "t": 145,
+              "at": "2:25",
+              "label": "Kenneth Waltz — Structure, not nature"
+            },
+            {
+              "t": 172,
+              "at": "2:52",
+              "label": "Kenneth Waltz — Two powers plus the bomb"
+            },
+            {
+              "t": 192,
+              "at": "3:12",
+              "label": "Vladimir Putin — Security plus identity"
+            },
+            {
+              "t": 210,
+              "at": "3:30",
+              "label": "Nature, capital or structure?"
+            },
+            {
+              "t": 223,
+              "at": "3:43",
               "label": "How to use this in the exam"
             }
           ]
