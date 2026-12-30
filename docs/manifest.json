@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:21:47.447Z",
+  "generatedAt": "2026-12-30T02:04:33.530Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -1271,6 +1271,80 @@
           ]
         },
         {
+          "slug": "video-12-best-government",
+          "title": "12. One, Few or Many?",
+          "subtitle": "The best form of government and the mixed constitution",
+          "mp4": "videos/political-economic-thought/12-best-government.mp4",
+          "sizeKB": 20575,
+          "chapters": [
+            {
+              "t": 0,
+              "at": "0:00",
+              "label": "Cicero — Nailed up in the Forum"
+            },
+            {
+              "t": 17,
+              "at": "0:17",
+              "label": "The best form of government"
+            },
+            {
+              "t": 26,
+              "at": "0:26",
+              "label": "Plato — Rule of the wise"
+            },
+            {
+              "t": 39,
+              "at": "0:39",
+              "label": "Aristotle — Who rules, for whom?"
+            },
+            {
+              "t": 59,
+              "at": "0:59",
+              "label": "Polybius — Mix the three"
+            },
+            {
+              "t": 90,
+              "at": "1:30",
+              "label": "Cicero — Mixed and moderate"
+            },
+            {
+              "t": 102,
+              "at": "1:42",
+              "label": "Thomas Hobbes — Never divide power"
+            },
+            {
+              "t": 130,
+              "at": "2:10",
+              "label": "John Locke — Limit it instead"
+            },
+            {
+              "t": 143,
+              "at": "2:23",
+              "label": "Montesquieu — Separate the powers"
+            },
+            {
+              "t": 161,
+              "at": "2:41",
+              "label": "Madison & Tocqueville — Federal checks, big republic"
+            },
+            {
+              "t": 176,
+              "at": "2:56",
+              "label": "John Stuart Mill — Representative democracy wins"
+            },
+            {
+              "t": 193,
+              "at": "3:13",
+              "label": "Concentrate or divide?"
+            },
+            {
+              "t": 207,
+              "at": "3:27",
+              "label": "How to use this in the exam"
+            }
+          ]
+        },
+        {
           "slug": "video-13-war-order",
           "title": "13. Why Do States Fight?",
           "subtitle": "War and international order, from Grotius to Waltz",
@@ -1340,6 +1414,534 @@
             {
               "t": 223,
               "at": "3:43",
+              "label": "How to use this in the exam"
+            }
+          ]
+        },
+        {
+          "slug": "video-14-class-inequality",
+          "title": "14. Born Unequal?",
+          "subtitle": "Class, property and inequality, from Aristotle to Piketty",
+          "mp4": "videos/political-economic-thought/14-class-inequality.mp4",
+          "sizeKB": 19062,
+          "chapters": [
+            {
+              "t": 0,
+              "at": "0:00",
+              "label": "Who really rules Washington?"
+            },
+            {
+              "t": 23,
+              "at": "0:23",
+              "label": "Class, property and inequality"
+            },
+            {
+              "t": 30,
+              "at": "0:30",
+              "label": "Aristotle — Inequality is natural"
+            },
+            {
+              "t": 44,
+              "at": "0:44",
+              "label": "The Stoics (Seneca) — Equal reason for all"
+            },
+            {
+              "t": 60,
+              "at": "1:00",
+              "label": "John Locke — Equal birth, earned property"
+            },
+            {
+              "t": 78,
+              "at": "1:18",
+              "label": "Jean-Jacques Rousseau — Inequality is social"
+            },
+            {
+              "t": 94,
+              "at": "1:34",
+              "label": "David Ricardo — Inequality as iron law"
+            },
+            {
+              "t": 110,
+              "at": "1:50",
+              "label": "John Stuart Mill — Distribution is a choice"
+            },
+            {
+              "t": 125,
+              "at": "2:05",
+              "label": "Karl Marx — Class struggle"
+            },
+            {
+              "t": 142,
+              "at": "2:22",
+              "label": "John Maynard Keynes — No excuse for the rentier"
+            },
+            {
+              "t": 165,
+              "at": "2:45",
+              "label": "Thomas Piketty — r > g"
+            },
+            {
+              "t": 178,
+              "at": "2:58",
+              "label": "Natural or made?"
+            },
+            {
+              "t": 184,
+              "at": "3:04",
+              "label": "How to use this in the exam"
+            }
+          ]
+        },
+        {
+          "slug": "video-15-religion-society",
+          "title": "15. God, Culture and Capital",
+          "subtitle": "Religion, culture and society, from Augustine to Durkheim",
+          "mp4": "videos/political-economic-thought/15-religion-society.mp4",
+          "sizeKB": 20929,
+          "chapters": [
+            {
+              "t": 0,
+              "at": "0:00",
+              "label": "Time is money, amen"
+            },
+            {
+              "t": 13,
+              "at": "0:13",
+              "label": "Religion, culture and society"
+            },
+            {
+              "t": 21,
+              "at": "0:21",
+              "label": "Augustine — Politics under God"
+            },
+            {
+              "t": 44,
+              "at": "0:44",
+              "label": "Niccolò Machiavelli — Politics on its own terms"
+            },
+            {
+              "t": 56,
+              "at": "0:56",
+              "label": "Hugo Grotius — Natural law without God"
+            },
+            {
+              "t": 71,
+              "at": "1:11",
+              "label": "John Locke — Religion goes private"
+            },
+            {
+              "t": 83,
+              "at": "1:23",
+              "label": "Montesquieu — Laws fit the culture"
+            },
+            {
+              "t": 96,
+              "at": "1:36",
+              "label": "Alexis de Tocqueville — Mores over laws"
+            },
+            {
+              "t": 123,
+              "at": "2:03",
+              "label": "Max Weber — Ideas can move the base"
+            },
+            {
+              "t": 140,
+              "at": "2:20",
+              "label": "Max Weber — The Protestant ethic"
+            },
+            {
+              "t": 167,
+              "at": "2:47",
+              "label": "Émile Durkheim — Religion = society"
+            },
+            {
+              "t": 185,
+              "at": "3:05",
+              "label": "Facts or meanings?"
+            },
+            {
+              "t": 198,
+              "at": "3:18",
+              "label": "Ideas or material life?"
+            },
+            {
+              "t": 210,
+              "at": "3:30",
+              "label": "How to use this in the exam"
+            }
+          ]
+        },
+        {
+          "slug": "video-16-human-nature",
+          "title": "16. Wolves, Bees or Clay?",
+          "subtitle": "Human nature and politics, from Aristotle to Morgenthau",
+          "mp4": "videos/political-economic-thought/16-human-nature.mp4",
+          "sizeKB": 19734,
+          "chapters": [
+            {
+              "t": 0,
+              "at": "0:00",
+              "label": "Bernard Mandeville — Greedy bees, rich hive"
+            },
+            {
+              "t": 19,
+              "at": "0:19",
+              "label": "Human nature and politics"
+            },
+            {
+              "t": 28,
+              "at": "0:28",
+              "label": "Aristotle — The political animal"
+            },
+            {
+              "t": 56,
+              "at": "0:56",
+              "label": "Hugo Grotius — Natural sociability"
+            },
+            {
+              "t": 72,
+              "at": "1:12",
+              "label": "Thomas Hobbes — War of all against all"
+            },
+            {
+              "t": 100,
+              "at": "1:40",
+              "label": "John Locke — Reasonable and equal"
+            },
+            {
+              "t": 112,
+              "at": "1:52",
+              "label": "Mandeville vs Hutcheson — Vice as an engine?"
+            },
+            {
+              "t": 128,
+              "at": "2:08",
+              "label": "Jean-Jacques Rousseau — Society corrupts"
+            },
+            {
+              "t": 144,
+              "at": "2:24",
+              "label": "Karl Marx — Nature made by production"
+            },
+            {
+              "t": 154,
+              "at": "2:34",
+              "label": "Hans Morgenthau — The drive to dominate"
+            },
+            {
+              "t": 171,
+              "at": "2:51",
+              "label": "Social, selfish, or made?"
+            },
+            {
+              "t": 199,
+              "at": "3:19",
+              "label": "How to use this in the exam"
+            }
+          ]
+        },
+        {
+          "slug": "video-17-conservatism-liberalism",
+          "title": "17. Tear It Down or Repair It?",
+          "subtitle": "Conservatism vs liberalism, from Locke to Thatcher",
+          "mp4": "videos/political-economic-thought/17-conservatism-liberalism.mp4",
+          "sizeKB": 20699,
+          "chapters": [
+            {
+              "t": 0,
+              "at": "0:00",
+              "label": "Edmund Burke — A sermon and a fury"
+            },
+            {
+              "t": 19,
+              "at": "0:19",
+              "label": "Conservatism vs liberalism"
+            },
+            {
+              "t": 27,
+              "at": "0:27",
+              "label": "John Locke — Consent and resistance"
+            },
+            {
+              "t": 42,
+              "at": "0:42",
+              "label": "Jean-Jacques Rousseau — The people is sovereign"
+            },
+            {
+              "t": 54,
+              "at": "0:54",
+              "label": "Edmund Burke — Reason vs inheritance"
+            },
+            {
+              "t": 83,
+              "at": "1:23",
+              "label": "Edmund Burke — The prophet of the Terror"
+            },
+            {
+              "t": 99,
+              "at": "1:39",
+              "label": "Mary Wollstonecraft — Back to reason"
+            },
+            {
+              "t": 115,
+              "at": "1:55",
+              "label": "Alexis de Tocqueville — Liberty needs mores"
+            },
+            {
+              "t": 147,
+              "at": "2:27",
+              "label": "Friedrich Hayek — Distrust the grand design"
+            },
+            {
+              "t": 165,
+              "at": "2:45",
+              "label": "Margaret Thatcher — Conservatism adopts the market"
+            },
+            {
+              "t": 192,
+              "at": "3:12",
+              "label": "Reason or tradition?"
+            },
+            {
+              "t": 208,
+              "at": "3:28",
+              "label": "How to use this in the exam"
+            }
+          ]
+        },
+        {
+          "slug": "video-18-ideas-interests",
+          "title": "18. Do Ideas Change the World?",
+          "subtitle": "Ideas vs interests, from Thrasymachus to Ashbee",
+          "mp4": "videos/political-economic-thought/18-ideas-interests.mp4",
+          "sizeKB": 21715,
+          "chapters": [
+            {
+              "t": 0,
+              "at": "0:00",
+              "label": "Karl Marx — Words on a gravestone"
+            },
+            {
+              "t": 25,
+              "at": "0:25",
+              "label": "Ideas or interests?"
+            },
+            {
+              "t": 41,
+              "at": "0:41",
+              "label": "Thrasymachus — Justice serves the strong"
+            },
+            {
+              "t": 55,
+              "at": "0:55",
+              "label": "Karl Marx — Base makes the ideas"
+            },
+            {
+              "t": 66,
+              "at": "1:06",
+              "label": "Max Weber — Ideas as switchmen"
+            },
+            {
+              "t": 96,
+              "at": "1:36",
+              "label": "Friedrich Hayek — Prisoners of our ideas"
+            },
+            {
+              "t": 108,
+              "at": "1:48",
+              "label": "Thomas Kuhn — Paradigms, not single ideas"
+            },
+            {
+              "t": 116,
+              "at": "1:56",
+              "label": "John Kenneth Galbraith — Vested interests resist"
+            },
+            {
+              "t": 127,
+              "at": "2:07",
+              "label": "Peter Hall — Three orders of change"
+            },
+            {
+              "t": 151,
+              "at": "2:31",
+              "label": "Edward Ashbee — Three families of explanation"
+            },
+            {
+              "t": 169,
+              "at": "2:49",
+              "label": "Edward Ashbee — 2008: the paradigm survived"
+            },
+            {
+              "t": 185,
+              "at": "3:05",
+              "label": "Edward Ashbee — The book vs the practice"
+            },
+            {
+              "t": 197,
+              "at": "3:17",
+              "label": "Ideas or interests?"
+            },
+            {
+              "t": 209,
+              "at": "3:29",
+              "label": "How to use this in the exam"
+            }
+          ]
+        },
+        {
+          "slug": "video-19-markets-in-fiction",
+          "title": "19. This Is Work, Son",
+          "subtitle": "Economic culture: the market in American fiction",
+          "mp4": "videos/political-economic-thought/19-markets-in-fiction.mp4",
+          "sizeKB": 21185,
+          "chapters": [
+            {
+              "t": 0,
+              "at": "0:00",
+              "label": "Just a nickel, Father?"
+            },
+            {
+              "t": 28,
+              "at": "0:28",
+              "label": "The market in American fiction"
+            },
+            {
+              "t": 36,
+              "at": "0:36",
+              "label": "Laura Ingalls Wilder — A Depression-era memory"
+            },
+            {
+              "t": 49,
+              "at": "0:49",
+              "label": "Smith & Ricardo — Value = labour"
+            },
+            {
+              "t": 59,
+              "at": "0:59",
+              "label": "Almanzo Wilder — Save the coin, buy a pig"
+            },
+            {
+              "t": 74,
+              "at": "1:14",
+              "label": "John Williams — A year of brutal work"
+            },
+            {
+              "t": 105,
+              "at": "1:45",
+              "label": "Jevons & Menger — They lost their buyers"
+            },
+            {
+              "t": 120,
+              "at": "2:00",
+              "label": "Malthus — Flood the market"
+            },
+            {
+              "t": 131,
+              "at": "2:11",
+              "label": "McDonald (Butcher's Crossing) — Even the trader goes broke"
+            },
+            {
+              "t": 145,
+              "at": "2:25",
+              "label": "John Williams — A tragedy of the commons"
+            },
+            {
+              "t": 160,
+              "at": "2:40",
+              "label": "Potatoes beat hides"
+            },
+            {
+              "t": 175,
+              "at": "2:55",
+              "label": "Wilder vs Williams — Father Wilder's blind spot"
+            },
+            {
+              "t": 194,
+              "at": "3:14",
+              "label": "Labour or demand?"
+            },
+            {
+              "t": 203,
+              "at": "3:23",
+              "label": "How to use this in the exam"
+            }
+          ]
+        },
+        {
+          "slug": "video-20-crisis-management",
+          "title": "20. Two Crashes, Two Cures",
+          "subtitle": "Crisis management: the 1930s and 2008, from gold to Biden",
+          "mp4": "videos/political-economic-thought/20-crisis-management.mp4",
+          "sizeKB": 24366,
+          "chapters": [
+            {
+              "t": 0,
+              "at": "0:00",
+              "label": "One ship of gold"
+            },
+            {
+              "t": 11,
+              "at": "0:11",
+              "label": "Two crashes, two cures"
+            },
+            {
+              "t": 21,
+              "at": "0:21",
+              "label": "Kevin O'Rourke — Same crash, different cure"
+            },
+            {
+              "t": 57,
+              "at": "0:57",
+              "label": "Sweden (Galbraith) — The Swedish revolution"
+            },
+            {
+              "t": 77,
+              "at": "1:17",
+              "label": "Alec Nove — Plan, not prices"
+            },
+            {
+              "t": 96,
+              "at": "1:36",
+              "label": "Hitler's Germany — Jobs without freedom"
+            },
+            {
+              "t": 111,
+              "at": "1:51",
+              "label": "John Kenneth Galbraith — Affirmation by Mars"
+            },
+            {
+              "t": 125,
+              "at": "2:05",
+              "label": "Paul Krugman — This time, the lessons held"
+            },
+            {
+              "t": 145,
+              "at": "2:25",
+              "label": "Kevin O'Rourke — Europe forgets"
+            },
+            {
+              "t": 177,
+              "at": "2:57",
+              "label": "James K. Galbraith — The incomes policy of fear"
+            },
+            {
+              "t": 192,
+              "at": "3:12",
+              "label": "Joe Biden — The state as investor"
+            },
+            {
+              "t": 208,
+              "at": "3:28",
+              "label": "Jørgen Ørstrøm Møller — An era of scarcities"
+            },
+            {
+              "t": 230,
+              "at": "3:50",
+              "label": "Wait it out, or step in?"
+            },
+            {
+              "t": 243,
+              "at": "4:03",
               "label": "How to use this in the exam"
             }
           ]

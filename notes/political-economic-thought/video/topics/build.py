@@ -646,9 +646,15 @@ def cmd_render(video, videos):
     silent = wd / "silent.mp4"
     t0 = time.time()
     print(f"  [{vid}] rendering picture ({timing['total']:.1f}s at {FPS} fps)...", flush=True)
-    r = subprocess.run(["npx", "-y", f"hyperframes@{HF_VERSION}", "render", "-o", str(silent), "--fps", str(FPS),
-                        "--quality", "looks", "--crf", "20", "--workers", "auto"], cwd=proj, capture_output=True, text=True)
-    if r.returncode != 0 or not silent.exists():
+    for attempt, workers in enumerate(["auto", "3", "2", "1"]):  # Chrome sometimes times out a screenshot: retry with fewer workers
+        if silent.exists():
+            silent.unlink()
+        r = subprocess.run(["npx", "-y", f"hyperframes@{HF_VERSION}", "render", "-o", str(silent), "--fps", str(FPS),
+                            "--quality", "looks", "--crf", "20", "--workers", workers], cwd=proj, capture_output=True, text=True)
+        if r.returncode == 0 and silent.exists():
+            break
+        print(f"  [{vid}] render attempt {attempt + 1} failed, retrying...", flush=True)
+    else:
         sys.stderr.write(r.stdout[-6000:] + "\n" + r.stderr[-6000:])
         sys.exit(f"error: hyperframes render failed for {vid}")
     t1 = time.time()

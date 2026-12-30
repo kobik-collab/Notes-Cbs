@@ -36,7 +36,7 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--
 /* ---------- hook ---------- */
 .h-wrap { position: absolute; left: 120px; right: 120px; top: 60px; height: 770px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
 .h-icon { font-size: 200px; line-height: 1; position: relative; margin-bottom: 26px; }
-.h-icon .em { display: inline-block; }
+.h-icon .em { display: flex; align-items: center; justify-content: center; width: 176px; height: 176px; border-radius: 50%; background: var(--acc); color: var(--paper2); font-family: var(--serif); font-weight: 900; font-size: 128px; line-height: 1; font-variation-settings: 'opsz' 144; box-shadow: 0 20px 44px rgba(27,42,74,.22), inset 0 -10px 0 rgba(0,0,0,.10); padding-bottom: 6px; }
 .h-burst { position: absolute; left: 50%; top: 50%; width: 0; height: 0; }
 .h-burst i { position: absolute; left: -5px; top: -150px; width: 10px; height: 46px; border-radius: 5px; background: var(--acc); transform-origin: 5px 150px; }
 .h-head { font-family: var(--serif); font-weight: 900; color: var(--ink); line-height: 1.02; letter-spacing: -.02em; max-width: 1640px; font-variation-settings: 'opsz' 144; }
@@ -324,12 +324,9 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--
   builders.hook = function (sc, cam, S, V) {
     var v = sc.visual;
     var wrap = el("div", "h-wrap", cam);
-    var icon = null, bst = null;
-    if (v.icon) {
-      icon = el("div", "h-icon", wrap);
-      bst = burst(icon, 12, "h-burst");
-      el("span", "em", icon, v.icon);
-    }
+    // typographic badge (no emoji anywhere): "?" for questions, "!" otherwise
+    var icon = el("div", "h-icon", wrap), bst = burst(icon, 12, "h-burst");
+    el("span", "em", icon, /\?\s*$/.test(v.headline || "") ? "?" : "!");
     var size = fit(v.headline.length, [[14, 188], [22, 170], [30, 146], [40, 124], [999, 104]]);
     var head = el("div", "h-head", wrap, wordsHTML(v.headline));
     head.style.fontSize = size + "px";
@@ -405,7 +402,7 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--
     var ring = el("div", "t-ring", badge);
     var disc = el("div", "t-disc", badge, "<span>" + esc(sc.initials) + "</span>");
     disc.firstChild.style.fontSize = fit(sc.initials.length, [[1, 240], [2, 180], [3, 132]]) + "px";
-    var icon = v.icon ? el("div", "t-icon", badge, v.icon) : null;
+    var icon = null; // no emoji stickers
     var col = el("div", "t-col", cam);
     var year = null;
     if (v.year && sc.yearNum) {
@@ -416,6 +413,7 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--
     }
     var nsize = fit((v.who || "").length, [[10, 122], [15, 104], [20, 90], [26, 78], [999, 68]]);
     var name = el("div", "t-name", col, '<span class="mask"><span class="in">' + esc(v.who || "") + "</span></span>");
+    if (!v.who) name.style.display = "none";
     name.style.fontSize = nsize + "px";
     var rule = el("div", "t-rule", col);
     var card = el("div", "t-card", col);
@@ -473,7 +471,7 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--
     var v = sc.visual;
     if (!v.vs || v.vs.length < 2) return builders.thinker(sc, cam, S, V);
     var top = el("div", "c-top", cam);
-    var head = el("div", "c-head", top, (v.icon ? '<span class="em">' + v.icon + "</span>" : "") + wordsHTML(v.headline || ""));
+    var head = el("div", "c-head", top, wordsHTML(v.headline || ""));
     head.style.fontSize = fit((v.headline || "").length, [[24, 84], [32, 74], [999, 62]]) + "px";
     var chipTxt = [v.who, v.year].filter(Boolean).join("  ·  ");
     var chip = chipTxt ? el("div", "c-chip", top, esc(chipTxt)) : null;
@@ -481,7 +479,8 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--
     var L = el("div", "c-side c-l", arena), Rr = el("div", "c-side c-r", arena);
     el("div", "c-tag", L, "SIDE A"); el("div", "c-tag", Rr, "SIDE B");
     var labL = el("div", "c-lab", L, esc(v.vs[0])), labR = el("div", "c-lab", Rr, esc(v.vs[1]));
-    var ls = Math.min(fit(v.vs[0].length, [[8, 104], [14, 88], [22, 70], [999, 56]]), fit(v.vs[1].length, [[8, 104], [14, 88], [22, 70], [999, 56]]));
+    var LT = [[8, 104], [14, 88], [22, 70], [32, 58], [999, 50]];
+    var ls = Math.min(fit(v.vs[0].length, LT), fit(v.vs[1].length, LT));
     labL.style.fontSize = ls + "px"; labR.style.fontSize = ls + "px";
     var vsw = el("div", "c-vsw", arena);
     var bst = burst(vsw, 14, "c-burst");
@@ -489,7 +488,7 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--
 
     FT(L, { x: -1000 }, { x: 0, duration: 0.7, ease: "power4.out" }, S + 0.1);
     FT(Rr, { x: 1000 }, { x: 0, duration: 0.7, ease: "power4.out" }, S + 0.1);
-    var hw = head.querySelectorAll(".w, .em");
+    var hw = head.querySelectorAll(".w");
     FT(hw, { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.7)", stagger: 0.07 }, S + 0.3);
     if (chip) FT(chip, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, S + 0.75);
     FT(labL, { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2)" }, S + 0.55);
@@ -526,8 +525,13 @@ html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--
     var body = el("div", "q-body", cam);
     var qlen = (v.quote || "").length;
     var qt = el("div", "q-text", body);
-    qt.style.fontSize = fit(qlen, [[50, 86], [80, 76], [110, 66], [140, 60], [999, 54]]) + "px";
-    qt.innerHTML = sc.phrases.map(function (p) { return '<span class="q-ph">' + esc(p.text) + "</span>"; }).join(" ") + '<span class="q-close">&rdquo;</span>';
+    qt.style.fontSize = fit(qlen, [[50, 86], [80, 76], [110, 66], [140, 60], [175, 54], [999, 50]]) + "px";
+    // the closing mark is glued to the last word so it can never wrap onto its own line
+    qt.innerHTML = sc.phrases.map(function (p, i) {
+      if (i < sc.phrases.length - 1) return '<span class="q-ph">' + esc(p.text) + "</span>";
+      var ws = String(p.text).split(" "), lastW = ws.splice(Math.max(0, ws.length - 2)).join(" ");
+      return '<span class="q-ph">' + (ws.length ? esc(ws.join(" ")) + " " : "") + '<span style="white-space:nowrap">' + esc(lastW) + '<span class="q-close">&rdquo;</span></span></span>';
+    }).join(" ");
     var cite = el("div", "q-cite", body, '<span class="bar"></span><div><div class="q-who">' + esc([v.who, v.year].filter(Boolean).join(", ")) + '</div><div class="q-src">' + esc(v.cite || "") + "</div></div>");
     var phs = qt.querySelectorAll(".q-ph");
     var close = qt.querySelector(".q-close");
