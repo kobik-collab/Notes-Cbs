@@ -7888,6 +7888,714 @@
      }
     }
    ]
+  },
+  {
+   "id": "00-course-overview",
+   "title": "The Whole Course in 5 Minutes",
+   "subtitle": "Five red threads through 14 modules and 9 exercise classes",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "Plato, Hobbes, Keynes, Putin. Fourteen modules, nine exercise classes and two and a half thousand years. It looks like a pile of names. It isn't. Almost everyone in this course is arguing about the same five things.",
+     "visual": {
+      "headline": "Dozens of thinkers, five arguments",
+      "sub": null,
+      "who": null,
+      "year": "c. 375 BC–2026",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "title",
+     "narration": "Here's the map. Five red threads run through the whole course, and every thinker you've met sits on at least one of them. Watch this first, and again the night before the exam.",
+     "visual": {
+      "headline": "Five red threads, one map",
+      "sub": "Watch it first, and again the night before",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Who rules?",
+       "Who are the people?",
+       "State or market?",
+       "Us and them",
+       "Ideas or interests?"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "thinker",
+     "narration": "The first lecture sets the big question. Political theory is about the authoritative distribution of scarce resources. Economic theory is about the creation and distribution of wealth. Put simply: who should rule, and who should get what? Every module after that is another round of the same fight.",
+     "visual": {
+      "headline": "Who rules? Who gets what?",
+      "sub": "Power and wealth: the course's two questions",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "timeline",
+     "narration": "Thread one: authority. Aristotle judges every constitution by one test. Does it serve the common good, or just the rulers? Cicero says mix the forms, or they decay. Then comes England's civil war, and Hobbes wants one undivided sovereign. Locke and Montesquieu pull back the other way: consent, limits, and power checking power.",
+     "visual": {
+      "headline": "Who rules, and how much?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle: the common good",
+       "Cicero: mix the forms",
+       "Hobbes: one sovereign",
+       "Locke: consent and limits",
+       "Montesquieu: power checks power"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "clash",
+     "narration": "So the fault line is simple. Is a strong central power the cure for disorder, or the threat to freedom? That's Exercise class one in a sentence, and the 2022 strong-state question too.",
+     "visual": {
+      "headline": "Concentrate or balance power?",
+      "sub": null,
+      "who": "Exercise class 1",
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Concentrate: Hobbes",
+       "Balance: Cicero, Montesquieu"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "timeline",
+     "narration": "Thread two: who counts as the people? For Aristotle, democracy is the corrupt rule of the poor. For Rousseau, the people are the sovereign. Tocqueville fears the majority itself. Wollstonecraft and Mill ask why women are left out. And Schmitt, and today's populists, draw a line between the true people and everyone else.",
+     "visual": {
+      "headline": "Who counts as the people?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Aristotle: rule of the poor",
+       "Rousseau: the people are sovereign",
+       "Tocqueville: tyranny of the majority",
+       "Wollstonecraft & Mill: women too",
+       "Schmitt & populists: the true people"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "timeline",
+     "narration": "Thread three is the biggest: state or market? The mercantilists make wealth the king's power. Smith frees the market, inside a frame of justice. Marx says the system itself exploits. Keynes says markets can stall, so the state must spend. Hayek and Friedman answer that the planners are the danger. Growth and its limits, from Malthus to the doughnut, hangs on this thread too.",
+     "visual": {
+      "headline": "State or market?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Mercantilists: wealth is power",
+       "Smith: natural liberty",
+       "Marx: the system exploits",
+       "Keynes: manage demand",
+       "Hayek & Friedman: limit the state"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "clash",
+     "narration": "Underneath it all sits one question. Does the market order itself, or does somebody have to steer it?",
+     "visual": {
+      "headline": "Does the market order itself?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Self-ordering: Smith, Hayek",
+       "Steered: mercantilists, Keynes"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "timeline",
+     "narration": "Thread four: us and them. Herder's gentle idea that every people has its own language and soul turns, with Fichte, exclusive and political. Lenin explains empire by capital, Hitler by race and living space. And the realists, Morgenthau and Waltz, say states fight over power, whatever they believe. Putin's speeches are the present-day test.",
+     "visual": {
+      "headline": "Us and them",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Herder: every nation unique",
+       "Fichte: the exclusive nation",
+       "Lenin: empire from capital",
+       "Hitler: race and space",
+       "Morgenthau & Waltz: power"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "timeline",
+     "narration": "Thread five sits under all the others. Do ideas change the world, or do interests? Marx says the economic base shapes the ideas. Weber says interests drive, but ideas lay the tracks, like switchmen. Keynes bets on ideas.",
+     "visual": {
+      "headline": "Ideas or interests?",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Marx: the base decides",
+       "Weber: ideas as switchmen",
+       "Keynes: ideas rule",
+       "Kuhn & Hall: paradigms",
+       "Ashbee: ideas, actors, structure"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "quote",
+     "narration": "He ends the General Theory with it: soon or late, it is ideas, not vested interests, which are dangerous for good or evil.",
+     "visual": {
+      "headline": "Ideas, not vested interests",
+      "sub": null,
+      "who": "John Maynard Keynes",
+      "year": "1936",
+      "quote": "soon or late, it is ideas, not vested interests, which are dangerous for good or evil.",
+      "cite": "(Keynes [1936] 1964, 384)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "timeline",
+     "narration": "And what throws the switch? Usually a crisis. Civil war gives you Hobbes, the French Revolution gives you Burke, the factory towns give you Marx, the Depression Keynes, stagflation Friedman, and 2008 brought Keynes back. Kuhn and Hall call it a paradigm shift: anomalies pile up until a rival idea, carried by the right people, takes over. That's context, and the examiners grade it.",
+     "visual": {
+      "headline": "Crisis is the engine",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Civil war: Hobbes",
+       "1789: Burke",
+       "Factory towns: Marx",
+       "1929: Keynes",
+       "Stagflation: Friedman",
+       "2008: Keynes returns"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "timeline",
+     "narration": "Now hang the twenty topic videos on the map. Authority gets four: obedience, liberty, the best government and human nature. The people get two, democracy and women. The market gets seven, from value and growth to inequality and fiction. Us and them gets two, nations and war. And ideas get five, from the birth of economics and religion to conservatism and the two great crashes.",
+     "visual": {
+      "headline": "Where the 20 videos sit",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Who rules: 3, 4, 12, 16",
+       "The people: 2, 8",
+       "State or market: 1, 5, 6, 9, 10, 14, 19",
+       "Us and them: 7, 13",
+       "Ideas: 11, 15, 17, 18, 20"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "exam",
+     "narration": "How to use this in the exam. Find the thread your question pulls on. Pick three thinkers on it who disagree, and explain each turn by its crisis. Then borrow one point from a second thread: political if your question is economic, economic if it's political. Both examiners read every paper.",
+     "visual": {
+      "headline": "Use the map in the exam",
+      "sub": "Thread, fault line, three thinkers",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "exam",
+     "narration": "Can you name the five threads without looking? Can you place any thinker on one of them, with a date? Can you name the crisis behind each turn? Then you're ready. And when it's time to write, the last video turns this map into an essay.",
+     "visual": {
+      "headline": "The night-before check",
+      "sub": "Five threads, one map",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
+  },
+  {
+   "id": "21-exam-essay",
+   "title": "How to Write the PET Exam Essay",
+   "subtitle": "From question to thesis to bibliography, with one past question worked through",
+   "scenes": [
+    {
+     "id": "s1",
+     "kind": "hook",
+     "narration": "You know every thinker. So you write: first Locke, then Smith, then Montesquieu. The exam deck has a name for that essay, and it isn't a compliment. Description, not an argument.",
+     "visual": {
+      "headline": "First Locke, then Smith, then…",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s2",
+     "kind": "title",
+     "narration": "Here's the fix, in seven moves, with one real past question worked from the first minute to the bibliography.",
+     "visual": {
+      "headline": "One question, one argument",
+      "sub": "A past question, worked from start to finish",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Decode",
+       "Thesis",
+       "Structure",
+       "Thinkers",
+       "Tool",
+       "Quotes",
+       "Clock"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s3",
+     "kind": "clash",
+     "narration": "Description retells thinkers one after another. An argument makes a claim about the question, and uses the thinkers as evidence: compared, placed in context, and built into your own answer. That answer becomes your conclusion.",
+     "visual": {
+      "headline": "Argument beats description",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Description: A said, B said",
+       "Argument: a claim, thinkers as evidence"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s4",
+     "kind": "thinker",
+     "narration": "Our running example, from January 2022: What is a strong state? Your answer must include both political and economic aspects. Read that constraint as part of the question. An essay on Hobbes alone answers half of it.",
+     "visual": {
+      "headline": "What is a strong state?",
+      "sub": "January 2022 · political and economic aspects",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s5",
+     "kind": "thinker",
+     "narration": "Move one: decode it. The words what is signal a concept question, so everything turns on one word: strong. Big? Undivided? Capable? The course gives you rival meanings, and they pull apart. A state can be big and still weak.",
+     "visual": {
+      "headline": "1. Find the contested word",
+      "sub": "Strong means big? Undivided? Capable?",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s6",
+     "kind": "clash",
+     "narration": "Move two: turn the question into a claim, with a because. Saying that thinkers have seen the strong state differently is true, and useless, because nobody could disagree. Try this: a strong state is defined by capacity, not size, because each thinker defines strength against the danger of his own time. That's one plausible answer. Yours can differ, if you can prove it.",
+     "visual": {
+      "headline": "2. A thesis someone could dispute",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": [
+       "Weak: views have differed",
+       "Strong: capacity, not size"
+      ],
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s7",
+     "kind": "timeline",
+     "narration": "Move three: structure by fault line, not by thinker. For a concept question, each section is one meaning of strong, with a claim as its heading. Every section compares at least two thinkers, and ends with a mini-conclusion.",
+     "visual": {
+      "headline": "3. Sections are claims, not names",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Intro: max 1 page",
+       "I. One final authority",
+       "II. Strength through limits",
+       "III. Power to act in a slump",
+       "Conclusion: max 1 page"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s8",
+     "kind": "timeline",
+     "narration": "Move four: pick three thinkers who give the sharpest contrast, and say in the introduction who you leave out, and why. Hobbes covers the political side, Smith and Keynes the economic side.",
+     "visual": {
+      "headline": "4. Three thinkers, three dangers",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Hobbes 1651: civil war",
+       "Smith 1776: merchant privilege",
+       "Keynes 1936: Depression"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s9",
+     "kind": "thinker",
+     "narration": "Hobbes writes in the shadow of England's civil war. Divide power between king, lords and commons, he says, and the people divide and fall into war. So strength means one undivided sovereign.",
+     "visual": {
+      "headline": "Strength = one final authority",
+      "sub": "Divided power means civil war",
+      "who": "Thomas Hobbes",
+      "year": "1651",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Hobbes 1651: civil war",
+       "Smith 1776: merchant privilege",
+       "Keynes 1936: Depression"
+      ],
+      "highlight": 0,
+      "icon": null
+     }
+    },
+    {
+     "id": "s10",
+     "kind": "thinker",
+     "narration": "Smith answers a different danger: merchants capturing the state to win monopolies. So his state is strong because it's limited: justice, defence and public works, done well. He's no pure laissez-faire thinker.",
+     "visual": {
+      "headline": "Strength = few duties, done well",
+      "sub": "Against merchants capturing the state",
+      "who": "Adam Smith",
+      "year": "1776",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Hobbes 1651: civil war",
+       "Smith 1776: merchant privilege",
+       "Keynes 1936: Depression"
+      ],
+      "highlight": 1,
+      "icon": null
+     }
+    },
+    {
+     "id": "s11",
+     "kind": "thinker",
+     "narration": "Keynes faces mass unemployment. Now strength means the capacity to manage demand, to save capitalism, not to replace it. Three dangers, three meanings of strong: that's your trajectory.",
+     "visual": {
+      "headline": "Strength = acting in a slump",
+      "sub": "Saving capitalism from itself",
+      "who": "John Maynard Keynes",
+      "year": "1936",
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "Hobbes 1651: civil war",
+       "Smith 1776: merchant privilege",
+       "Keynes 1936: Depression"
+      ],
+      "highlight": 2,
+      "icon": null
+     }
+    },
+    {
+     "id": "s12",
+     "kind": "thinker",
+     "narration": "Move five: the right tool. Here it's a comparison grid: ask every thinker the same questions. What makes a state strong? What threatens it? Then text in context explains why the answers differ. A question asking which kinds would want ideal types instead, and one asking why something changed, paradigms and anomalies.",
+     "visual": {
+      "headline": "5. Grid first, then context",
+      "sub": "Same questions to every thinker",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s13",
+     "kind": "thinker",
+     "narration": "Move six: quotes. It's open book, and your USB stick holds the Exam Source Index. Pick the topic, here sovereignty and the strong state, and you get its timeline. Click Hobbes. His card gives the quote, the page, the in-text cite and the reference entry, ready to paste. Then check the page in the PDF itself.",
+     "visual": {
+      "headline": "6. Quotes from your USB stick",
+      "sub": "Exam Source Index: timeline, card, cite",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s14",
+     "kind": "quote",
+     "narration": "Quote him briefly, at a key point: covenants, without the sword, are but words, and of no strength to secure a man at all. Then explain it in your own words: no power, no peace.",
+     "visual": {
+      "headline": "Short, introduced, analysed",
+      "sub": null,
+      "who": "Thomas Hobbes",
+      "year": "1651",
+      "quote": "covenants, without the sword, are but words, and of no strength to secure a man at all.",
+      "cite": "(Hobbes [1651] 1996, 111)",
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s15",
+     "kind": "thinker",
+     "narration": "Cite in Chicago author-date: author, year and page, right after the idea. A classic gets its original year in square brackets, then your edition. Every cite gets a bibliography entry. Forget one, and it's plagiarism, even by accident.",
+     "visual": {
+      "headline": "Chicago author-date",
+      "sub": "(Hobbes [1651] 1996, 111)",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s16",
+     "kind": "timeline",
+     "narration": "Move seven: the clock. This is only a suggestion. The duration and the aids aren't on the slides, so check the course description on Canvas. Assuming four hours: forty minutes to choose and plan, almost two hours of analysis, and the last fifty minutes protected for the conclusion, the bibliography and a final check.",
+     "visual": {
+      "headline": "7. A suggested clock",
+      "sub": null,
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": [
+       "0:00 Pick the question",
+       "0:15 Plan, find quotes",
+       "0:40 Introduction",
+       "1:05 Analysis",
+       "2:55 Present day (optional)",
+       "3:10 Conclusion",
+       "3:30 References, check"
+      ],
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s17",
+     "kind": "exam",
+     "narration": "State the exact question, and define strong. Give your thesis, so the answer is out on page one. Name your three thinkers and why, and who you leave out and why. End with a road map.",
+     "visual": {
+      "headline": "The introduction, max one page",
+      "sub": "Give the answer away",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s18",
+     "kind": "thinker",
+     "narration": "The conclusion, max one page, opens with your answer in one sentence. Then the pattern, then the strengths and weaknesses of your account. Three thinkers show the line clearly, but they miss the total states of the 1930s. No new thinkers here.",
+     "visual": {
+      "headline": "Conclusion: the answer first",
+      "sub": "Then the weaknesses of your account",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s19",
+     "kind": "exam",
+     "narration": "One section per thinker is still a tour. Forgetting the economic half breaks the constraint. A long quote with no page number is padding, not evidence. An answer that only appears on the last page is a detective story.",
+     "visual": {
+      "headline": "Common traps",
+      "sub": "Spot them before the examiners do",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    },
+    {
+     "id": "s20",
+     "kind": "exam",
+     "narration": "Does the conclusion open with the answer? Is there a sentence on who you left out? Does every cite have a bibliography entry, with no reminder to add a page left in the text? Then save, submit, and listen to Pet Sounds, as the deck tells you to.",
+     "visual": {
+      "headline": "The last fifteen minutes",
+      "sub": "Quick fixes only",
+      "who": null,
+      "year": null,
+      "quote": null,
+      "cite": null,
+      "vs": null,
+      "timeline": null,
+      "highlight": null,
+      "icon": null
+     }
+    }
+   ]
   }
  ]
 }

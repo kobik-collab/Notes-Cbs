@@ -23,7 +23,9 @@ Steps
 
 Current setup: 01-02 use cached ElevenLabs audio (`all 01 --engine eleven --cache-only`
 never calls the API); 03-20 use Kokoro (`all 03 --engine kokoro`). `status` shows the
-ElevenLabs cache coverage and which videos are rendered.
+ElevenLabs cache coverage and which videos are rendered. 00 (course overview, "Start here")
+and 21 (the exam essay) are appended after 20 in scripts.json and use Kokoro; kickers and
+"Next up" follow the id number, so 00 -> 01 -> ... -> 20 -> 21.
 """
 
 import argparse
@@ -242,6 +244,15 @@ def quote_phrases(quote):
 # ----------------------------------------------------------------- io helpers
 def load_videos():
     return json.loads(SCRIPTS.read_text(encoding="utf-8"))["videos"]
+
+
+SPECIAL_KICKERS = {0: "Start here", 21: "The exam essay"}   # not counted in "Video N of 20"
+
+
+def vnum(video):
+    """Number from the id prefix: '00-course-overview' -> 0, '21-exam-essay' -> 21."""
+    m = re.match(r"(\d+)-", video["id"])
+    return int(m.group(1)) if m else None
 
 
 def select(videos, which):
@@ -554,15 +565,23 @@ def build_data(video, timing, videos):
             caps.append({"t0": round(t0, 3), "t1": round(t1, 3), "text": c, "lift": mini is None})
         out_scenes.append(d)
 
+    # numbering comes from the id prefix, not the list position: 00 is "Start here",
+    # 01-20 are the topic videos, 21 is the essay video (both appended after 20 in scripts.json)
     idx = [v["id"] for v in videos].index(video["id"])
-    nxt = videos[idx + 1] if idx + 1 < len(videos) else None
+    num = vnum(video)
+    topics = sum(1 for v in videos if vnum(v) is not None and vnum(v) not in SPECIAL_KICKERS)
+    if num is None:
+        kicker, nxt = "PET", (videos[idx + 1] if idx + 1 < len(videos) else None)
+    else:
+        kicker = f"PET · {SPECIAL_KICKERS[num]}" if num in SPECIAL_KICKERS else f"PET · Video {num} of {topics}"
+        nxt = next((v for v in videos if vnum(v) == num + 1), None)
     voice_credit = {"eleven": "Narration: ElevenLabs “George”",
                     "kokoro": "Narration: Kokoro-82M (open-source TTS)"}.get(
                         timing["engine"], "Narration: placeholder voice (macOS Daniel)")
     return {
         "id": video["id"], "title": video["title"], "subtitle": video.get("subtitle"),
-        "kicker": f"PET · Video {idx + 1} of {len(videos)}",
-        "next": f"{idx + 2} · {nxt['title']}" if nxt else None,
+        "kicker": kicker,
+        "next": f"{vnum(nxt) if vnum(nxt) is not None else idx + 2} · {nxt['title']}" if nxt else None,
         "credits": f"{voice_credit}   ·   {MUSIC_CREDIT}",
         "total": timing["total"], "endStart": timing["end_start"], "seed": 7 + idx * 13,
         "scenes": out_scenes, "caps": caps, "timelines": timelines,

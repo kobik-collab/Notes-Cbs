@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:04:33.530Z",
+  "generatedAt": "2026-12-31T13:52:19.648Z",
   "subjects": [
     {
       "slug": "applied-micro",
@@ -356,6 +356,45 @@
         }
       ],
       "videos": [
+        {
+          "slug": "video-00-course-overview",
+          "title": "Start here: The Whole Course in 5 Minutes",
+          "subtitle": "Five red threads through 14 modules and 9 exercise classes",
+          "mp4": "videos/political-economic-thought/00-course-overview.mp4",
+          "sizeKB": 19793,
+          "chapters": [
+            {
+              "t": 0,
+              "at": "0:00",
+              "label": "Dozens of thinkers, five arguments"
+            },
+            {
+              "t": 15,
+              "at": "0:15",
+              "label": "Five red threads, one map"
+            },
+            {
+              "t": 25,
+              "at": "0:25",
+              "label": "Who rules? Who gets what?"
+            },
+            {
+              "t": 66,
+              "at": "1:06",
+              "label": "Exercise class 1 — Concentrate or balance power?"
+            },
+            {
+              "t": 122,
+              "at": "2:02",
+              "label": "Does the market order itself?"
+            },
+            {
+              "t": 221,
+              "at": "3:41",
+              "label": "How to use this in the exam"
+            }
+          ]
+        },
         {
           "slug": "video-01-economic-thinking",
           "title": "1. Gold, Land, Labour, Money",
@@ -1942,6 +1981,90 @@
             {
               "t": 243,
               "at": "4:03",
+              "label": "How to use this in the exam"
+            }
+          ]
+        },
+        {
+          "slug": "video-21-exam-essay",
+          "title": "21. How to Write the PET Exam Essay",
+          "subtitle": "From question to thesis to bibliography, with one past question worked through",
+          "mp4": "videos/political-economic-thought/21-exam-essay.mp4",
+          "sizeKB": 25690,
+          "chapters": [
+            {
+              "t": 0,
+              "at": "0:00",
+              "label": "First Locke, then Smith, then…"
+            },
+            {
+              "t": 12,
+              "at": "0:12",
+              "label": "One question, one argument"
+            },
+            {
+              "t": 18,
+              "at": "0:18",
+              "label": "Argument beats description"
+            },
+            {
+              "t": 33,
+              "at": "0:33",
+              "label": "What is a strong state?"
+            },
+            {
+              "t": 48,
+              "at": "0:48",
+              "label": "1. Find the contested word"
+            },
+            {
+              "t": 63,
+              "at": "1:03",
+              "label": "2. A thesis someone could dispute"
+            },
+            {
+              "t": 111,
+              "at": "1:51",
+              "label": "Thomas Hobbes — Strength = one final authority"
+            },
+            {
+              "t": 124,
+              "at": "2:04",
+              "label": "Adam Smith — Strength = few duties, done well"
+            },
+            {
+              "t": 138,
+              "at": "2:18",
+              "label": "John Maynard Keynes — Strength = acting in a slump"
+            },
+            {
+              "t": 151,
+              "at": "2:31",
+              "label": "5. Grid first, then context"
+            },
+            {
+              "t": 172,
+              "at": "2:52",
+              "label": "6. Quotes from your USB stick"
+            },
+            {
+              "t": 203,
+              "at": "3:23",
+              "label": "Chicago author-date"
+            },
+            {
+              "t": 239,
+              "at": "3:59",
+              "label": "How to use this in the exam"
+            },
+            {
+              "t": 251,
+              "at": "4:11",
+              "label": "Conclusion: the answer first"
+            },
+            {
+              "t": 267,
+              "at": "4:27",
               "label": "How to use this in the exam"
             }
           ]

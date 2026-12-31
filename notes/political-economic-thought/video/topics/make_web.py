@@ -2,7 +2,7 @@
 Run after build.py render:  python3 -I make_web.py"""
 import json, os, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__))
-S = json.load(open(os.path.join(HERE, 'scripts.json')))['videos']
+S = sorted(json.load(open(os.path.join(HERE, 'scripts.json')))['videos'], key=lambda v: v['id'])
 os.makedirs(os.path.join(HERE, 'web'), exist_ok=True)
 out = []
 for v in S:
@@ -21,6 +21,6 @@ for v in S:
             if label != last and sc['id'] in T:
                 t = int(T[sc['id']]['start']); chapters.append({'t': t, 'at': f'{t // 60}:{t % 60:02d}', 'label': label}); last = label
     num = int(v['id'].split('-')[0])
-    out.append({'id': v['id'], 'title': f"{num}. {v['title']}", 'subtitle': v.get('subtitle', ''), 'file': v['id'] + '.mp4', 'chapters': chapters})
+    out.append({'id': v['id'], 'title': (f"Start here: {v['title']}" if num == 0 else f"{num}. {v['title']}"), 'subtitle': v.get('subtitle', ''), 'file': v['id'] + '.mp4', 'chapters': chapters})
     print(v['id'], os.path.getsize(dst) // 1024 // 1024, 'MB', len(chapters), 'chapters')
 json.dump({'videos': out}, open(os.path.join(HERE, 'web', 'videos.json'), 'w'), ensure_ascii=False, indent=1)

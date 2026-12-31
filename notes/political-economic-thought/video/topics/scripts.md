@@ -1,9 +1,10 @@
 # PET topic videos: narration scripts
 
-Twenty short explainer videos (3–5 min each); together they cover every module and exercise class (coverage check: `coverage.md`) for the PET essay exam, 11 Jan 2027. Each video follows one or more topic timelines in `solver/lines.json`. Quotes are verbatim from the cards in `solver/cards/`. Machine-readable version: `scripts.json`.
+Twenty short explainer videos (3–5 min each); together they cover every module and exercise class (coverage check: `coverage.md`) for the PET essay exam, 11 Jan 2027. Each video follows one or more topic timelines in `solver/lines.json`. Quotes are verbatim from the cards in `solver/cards/`. Machine-readable version: `scripts.json`. Two extra videos sit around the series: **0** (*start here*) maps the whole course onto five red threads, and **21** shows how to write the exam essay, with the January 2022 strong-state question worked through.
 
 | # | Title | Timeline(s) | Scenes | Words | ~Minutes |
 |---|---|---|---|---|---|
+| 0 | The Whole Course in 5 Minutes (start here) | five red threads: `social-contract`, `democracy`, `state-economy`, `nationalism`, `ideas-interests` (+ `crises-policy`) | 15 | 680 | 4.5 |
 | 1 | Gold, Land, Labour, Money | `economic-thought` | 20 | 641 | 4.3 |
 | 2 | Mob Rule to the People's Voice | `democracy`, `populism` | 18 | 578 | 3.9 |
 | 3 | Why Obey Anyone? | `social-contract`, `strong-state` | 19 | 597 | 4.0 |
@@ -24,6 +25,7 @@ Twenty short explainer videos (3–5 min each); together they cover every module
 | 18 | Do Ideas Change the World? | `ideas-interests` | 16 | 572 | 3.8 |
 | 19 | This Is Work, Son | Exercise class 5 (no timeline) | 16 | 571 | 3.8 |
 | 20 | Two Crashes, Two Cures | `crises-policy` (Exercise class 7, Module 11 cases) | 16 | 641 | 4.3 |
+| 21 | How to Write the PET Exam Essay | `strong-state` (worked example: Jan 2022 Q3); exam guide | 20 | 787 | 5.2 |
 
 ---
 
@@ -1795,4 +1797,194 @@ So the fault line. Can a market economy cure a collapse in demand by itself, as 
 How to use this in the exam. Your fault line: wait it out, or step in? Set 1929 against 2008 on cause, response and outcome. It's your evidence for the 2022 market question. Compare Keynes, Hayek and Friedman on the crises, back them with O'Rourke's two lessons, and use Biden or Møller for the present day.
 
 *timeline:* Keynes → Hayek → Friedman
+
+---
+
+## 0. The Whole Course in 5 Minutes
+
+*Five red threads through 14 modules and 9 exercise classes*. `00-course-overview` · 680 words · 15 scenes
+
+**s1 · hook** · on screen: **Dozens of thinkers, five arguments** · c. 375 BC–2026
+
+Plato, Hobbes, Keynes, Putin. Fourteen modules, nine exercise classes and two and a half thousand years. It looks like a pile of names. It isn't. Almost everyone in this course is arguing about the same five things.
+
+**s2 · title** · on screen: **Five red threads, one map** / Watch it first, and again the night before
+
+Here's the map. Five red threads run through the whole course, and every thinker you've met sits on at least one of them. Watch this first, and again the night before the exam.
+
+*timeline:* Who rules? → Who are the people? → State or market? → Us and them → Ideas or interests?
+
+**s3 · thinker** · on screen: **Who rules? Who gets what?** / Power and wealth: the course's two questions
+
+The first lecture sets the big question. Political theory is about the authoritative distribution of scarce resources. Economic theory is about the creation and distribution of wealth. Put simply: who should rule, and who should get what? Every module after that is another round of the same fight.
+
+**s4 · timeline** · on screen: **Who rules, and how much?**
+
+Thread one: authority. Aristotle judges every constitution by one test. Does it serve the common good, or just the rulers? Cicero says mix the forms, or they decay. Then comes England's civil war, and Hobbes wants one undivided sovereign. Locke and Montesquieu pull back the other way: consent, limits, and power checking power.
+
+*timeline:* Aristotle: the common good → Cicero: mix the forms → Hobbes: one sovereign → Locke: consent and limits → Montesquieu: power checks power
+
+**s5 · clash** · on screen: **Concentrate or balance power?** · Exercise class 1
+
+So the fault line is simple. Is a strong central power the cure for disorder, or the threat to freedom? That's Exercise class one in a sentence, and the 2022 strong-state question too.
+
+*vs:* Concentrate: Hobbes ↔ Balance: Cicero, Montesquieu
+
+**s6 · timeline** · on screen: **Who counts as the people?**
+
+Thread two: who counts as the people? For Aristotle, democracy is the corrupt rule of the poor. For Rousseau, the people are the sovereign. Tocqueville fears the majority itself. Wollstonecraft and Mill ask why women are left out. And Schmitt, and today's populists, draw a line between the true people and everyone else.
+
+*timeline:* Aristotle: rule of the poor → Rousseau: the people are sovereign → Tocqueville: tyranny of the majority → Wollstonecraft & Mill: women too → Schmitt & populists: the true people
+
+**s7 · timeline** · on screen: **State or market?**
+
+Thread three is the biggest: state or market? The mercantilists make wealth the king's power. Smith frees the market, inside a frame of justice. Marx says the system itself exploits. Keynes says markets can stall, so the state must spend. Hayek and Friedman answer that the planners are the danger. Growth and its limits, from Malthus to the doughnut, hangs on this thread too.
+
+*timeline:* Mercantilists: wealth is power → Smith: natural liberty → Marx: the system exploits → Keynes: manage demand → Hayek & Friedman: limit the state
+
+**s8 · clash** · on screen: **Does the market order itself?**
+
+Underneath it all sits one question. Does the market order itself, or does somebody have to steer it?
+
+*vs:* Self-ordering: Smith, Hayek ↔ Steered: mercantilists, Keynes
+
+**s9 · timeline** · on screen: **Us and them**
+
+Thread four: us and them. Herder's gentle idea that every people has its own language and soul turns, with Fichte, exclusive and political. Lenin explains empire by capital, Hitler by race and living space. And the realists, Morgenthau and Waltz, say states fight over power, whatever they believe. Putin's speeches are the present-day test.
+
+*timeline:* Herder: every nation unique → Fichte: the exclusive nation → Lenin: empire from capital → Hitler: race and space → Morgenthau & Waltz: power
+
+**s10 · timeline** · on screen: **Ideas or interests?**
+
+Thread five sits under all the others. Do ideas change the world, or do interests? Marx says the economic base shapes the ideas. Weber says interests drive, but ideas lay the tracks, like switchmen. Keynes bets on ideas.
+
+*timeline:* Marx: the base decides → Weber: ideas as switchmen → Keynes: ideas rule → Kuhn & Hall: paradigms → Ashbee: ideas, actors, structure
+
+**s11 · quote** · on screen: **Ideas, not vested interests** · John Maynard Keynes · 1936
+
+He ends the General Theory with it: soon or late, it is ideas, not vested interests, which are dangerous for good or evil.
+
+> "soon or late, it is ideas, not vested interests, which are dangerous for good or evil." (Keynes [1936] 1964, 384)
+
+**s12 · timeline** · on screen: **Crisis is the engine**
+
+And what throws the switch? Usually a crisis. Civil war gives you Hobbes, the French Revolution gives you Burke, the factory towns give you Marx, the Depression Keynes, stagflation Friedman, and 2008 brought Keynes back. Kuhn and Hall call it a paradigm shift: anomalies pile up until a rival idea, carried by the right people, takes over. That's context, and the examiners grade it.
+
+*timeline:* Civil war: Hobbes → 1789: Burke → Factory towns: Marx → 1929: Keynes → Stagflation: Friedman → 2008: Keynes returns
+
+**s13 · timeline** · on screen: **Where the 20 videos sit**
+
+Now hang the twenty topic videos on the map. Authority gets four: obedience, liberty, the best government and human nature. The people get two, democracy and women. The market gets seven, from value and growth to inequality and fiction. Us and them gets two, nations and war. And ideas get five, from the birth of economics and religion to conservatism and the two great crashes.
+
+*timeline:* Who rules: 3, 4, 12, 16 → The people: 2, 8 → State or market: 1, 5, 6, 9, 10, 14, 19 → Us and them: 7, 13 → Ideas: 11, 15, 17, 18, 20
+
+**s14 · exam** · on screen: **Use the map in the exam** / Thread, fault line, three thinkers
+
+How to use this in the exam. Find the thread your question pulls on. Pick three thinkers on it who disagree, and explain each turn by its crisis. Then borrow one point from a second thread: political if your question is economic, economic if it's political. Both examiners read every paper.
+
+**s15 · exam** · on screen: **The night-before check** / Five threads, one map
+
+Can you name the five threads without looking? Can you place any thinker on one of them, with a date? Can you name the crisis behind each turn? Then you're ready. And when it's time to write, the last video turns this map into an essay.
+
+
+---
+
+## 21. How to Write the PET Exam Essay
+
+*From question to thesis to bibliography, with one past question worked through*. `21-exam-essay` · 787 words · 20 scenes
+
+**s1 · hook** · on screen: **First Locke, then Smith, then…**
+
+You know every thinker. So you write: first Locke, then Smith, then Montesquieu. The exam deck has a name for that essay, and it isn't a compliment. Description, not an argument.
+
+**s2 · title** · on screen: **One question, one argument** / A past question, worked from start to finish
+
+Here's the fix, in seven moves, with one real past question worked from the first minute to the bibliography.
+
+*timeline:* Decode → Thesis → Structure → Thinkers → Tool → Quotes → Clock
+
+**s3 · clash** · on screen: **Argument beats description**
+
+Description retells thinkers one after another. An argument makes a claim about the question, and uses the thinkers as evidence: compared, placed in context, and built into your own answer. That answer becomes your conclusion.
+
+*vs:* Description: A said, B said ↔ Argument: a claim, thinkers as evidence
+
+**s4 · thinker** · on screen: **What is a strong state?** / January 2022 · political and economic aspects
+
+Our running example, from January 2022: What is a strong state? Your answer must include both political and economic aspects. Read that constraint as part of the question. An essay on Hobbes alone answers half of it.
+
+**s5 · thinker** · on screen: **1. Find the contested word** / Strong means big? Undivided? Capable?
+
+Move one: decode it. The words what is signal a concept question, so everything turns on one word: strong. Big? Undivided? Capable? The course gives you rival meanings, and they pull apart. A state can be big and still weak.
+
+**s6 · clash** · on screen: **2. A thesis someone could dispute**
+
+Move two: turn the question into a claim, with a because. Saying that thinkers have seen the strong state differently is true, and useless, because nobody could disagree. Try this: a strong state is defined by capacity, not size, because each thinker defines strength against the danger of his own time. That's one plausible answer. Yours can differ, if you can prove it.
+
+*vs:* Weak: views have differed ↔ Strong: capacity, not size
+
+**s7 · timeline** · on screen: **3. Sections are claims, not names**
+
+Move three: structure by fault line, not by thinker. For a concept question, each section is one meaning of strong, with a claim as its heading. Every section compares at least two thinkers, and ends with a mini-conclusion.
+
+*timeline:* Intro: max 1 page → I. One final authority → II. Strength through limits → III. Power to act in a slump → Conclusion: max 1 page
+
+**s8 · timeline** · on screen: **4. Three thinkers, three dangers**
+
+Move four: pick three thinkers who give the sharpest contrast, and say in the introduction who you leave out, and why. Hobbes covers the political side, Smith and Keynes the economic side.
+
+*timeline:* Hobbes 1651: civil war → Smith 1776: merchant privilege → Keynes 1936: Depression
+
+**s9 · thinker** · on screen: **Strength = one final authority** / Divided power means civil war · Thomas Hobbes · 1651
+
+Hobbes writes in the shadow of England's civil war. Divide power between king, lords and commons, he says, and the people divide and fall into war. So strength means one undivided sovereign.
+
+**s10 · thinker** · on screen: **Strength = few duties, done well** / Against merchants capturing the state · Adam Smith · 1776
+
+Smith answers a different danger: merchants capturing the state to win monopolies. So his state is strong because it's limited: justice, defence and public works, done well. He's no pure laissez-faire thinker.
+
+**s11 · thinker** · on screen: **Strength = acting in a slump** / Saving capitalism from itself · John Maynard Keynes · 1936
+
+Keynes faces mass unemployment. Now strength means the capacity to manage demand, to save capitalism, not to replace it. Three dangers, three meanings of strong: that's your trajectory.
+
+**s12 · thinker** · on screen: **5. Grid first, then context** / Same questions to every thinker
+
+Move five: the right tool. Here it's a comparison grid: ask every thinker the same questions. What makes a state strong? What threatens it? Then text in context explains why the answers differ. A question asking which kinds would want ideal types instead, and one asking why something changed, paradigms and anomalies.
+
+**s13 · thinker** · on screen: **6. Quotes from your USB stick** / Exam Source Index: timeline, card, cite
+
+Move six: quotes. It's open book, and your USB stick holds the Exam Source Index. Pick the topic, here sovereignty and the strong state, and you get its timeline. Click Hobbes. His card gives the quote, the page, the in-text cite and the reference entry, ready to paste. Then check the page in the PDF itself.
+
+**s14 · quote** · on screen: **Short, introduced, analysed** · Thomas Hobbes · 1651
+
+Quote him briefly, at a key point: covenants, without the sword, are but words, and of no strength to secure a man at all. Then explain it in your own words: no power, no peace.
+
+> "covenants, without the sword, are but words, and of no strength to secure a man at all." (Hobbes [1651] 1996, 111)
+
+**s15 · thinker** · on screen: **Chicago author-date** / (Hobbes [1651] 1996, 111)
+
+Cite in Chicago author-date: author, year and page, right after the idea. A classic gets its original year in square brackets, then your edition. Every cite gets a bibliography entry. Forget one, and it's plagiarism, even by accident.
+
+**s16 · timeline** · on screen: **7. A suggested clock**
+
+Move seven: the clock. This is only a suggestion. The duration and the aids aren't on the slides, so check the course description on Canvas. Assuming four hours: forty minutes to choose and plan, almost two hours of analysis, and the last fifty minutes protected for the conclusion, the bibliography and a final check.
+
+*timeline:* 0:00 Pick the question → 0:15 Plan, find quotes → 0:40 Introduction → 1:05 Analysis → 2:55 Present day (optional) → 3:10 Conclusion → 3:30 References, check
+
+**s17 · exam** · on screen: **The introduction, max one page** / Give the answer away
+
+State the exact question, and define strong. Give your thesis, so the answer is out on page one. Name your three thinkers and why, and who you leave out and why. End with a road map.
+
+**s18 · thinker** · on screen: **Conclusion: the answer first** / Then the weaknesses of your account
+
+The conclusion, max one page, opens with your answer in one sentence. Then the pattern, then the strengths and weaknesses of your account. Three thinkers show the line clearly, but they miss the total states of the 1930s. No new thinkers here.
+
+**s19 · exam** · on screen: **Common traps** / Spot them before the examiners do
+
+One section per thinker is still a tour. Forgetting the economic half breaks the constraint. A long quote with no page number is padding, not evidence. An answer that only appears on the last page is a detective story.
+
+**s20 · exam** · on screen: **The last fifteen minutes** / Quick fixes only
+
+Does the conclusion open with the answer? Is there a sentence on who you left out? Does every cite have a bibliography entry, with no reminder to add a page left in the text? Then save, submit, and listen to Pet Sounds, as the deck tells you to.
+
 
